@@ -1,11 +1,13 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import { Settings } from './storage';
-import { WORDS, LANGS } from './words';
+import { LANGS, Word } from './words';
+import { nextSlots, wordAt } from './wordPicker';
 
 // iOS en fazla 64 bekleyen yerel bildirime izin verir; 60 tanesini planlıyoruz.
-// Uygulama her açıldığında liste yenilenir.
+// Uygulama her açıldığında ve ayar değiştiğinde liste yenilenir.
 const MAX = 60;
+const CHANNEL = 'words';
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -16,57 +18,72 @@ Notifications.setNotificationHandler({
   }),
 });
 
+export async function ensureChannel() {
+  if (Platform.OS !== 'android') return;
+  await Notifications.setNotificationChannelAsync(CHANNEL, {
+    name: 'Kelimeler',
+    importance: Notifications.AndroidImportance.HIGH,
+    lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
+    enableVibrate: false,
+    showBadge: false,
+  });
+}
+
 export async function ensurePermission(): Promise<boolean> {
-  if (Platform.OS === 'android') {
-    await Notifications.setNotificationChannelAsync('words', {
-      name: 'Kelimeler',
-      importance: Notifications.AndroidImportance.DEFAULT,
-      lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
-    });
-  }
+  await ensureChannel();
   const cur = await Notifications.getPermissionsAsync();
   if (cur.granted) return true;
   const req = await Notifications.requestPermissionsAsync();
   return req.granted;
 }
 
-function nextTimes(s: Settings, count: number): Date[] {
-  const out: Date[] = [];
-  const t = new Date();
-  t.setSeconds(0, 0);
-  t.setMinutes(t.getMinutes() + s.intervalMin);
-  while (out.length < count) {
-    const h = t.getHours();
-    if (h >= s.startHour && h < s.endHour) out.push(new Date(t));
-    t.setMinutes(t.getMinutes() + s.intervalMin);
-  }
-  return out;
+export async function permissionGranted(): Promise<boolean> {
+  return (await Notifications.getPermissionsAsync()).granted;
+}
+
+export function formatWord(w: Word, s: Settings) {
+  const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
+  const [main, ...rest] = s.langs;
+  return {
+    title: w[main],
+    body: rest.map((l) => `${names[l]}: ${w[l]}`).join('\n'),
+  };
 }
 
 export async function rescheduleAll(s: Settings) {
   await Notifications.cancelAllScheduledNotificationsAsync();
   if (!s.enabled || s.langs.length < 2) return;
+  await ensureChannel();
 
-  const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
-  const times = nextTimes(s, MAX);
-  const pool = WORDS.filter((w) => s.levels.includes(w.level));
-  if (pool.length === 0) return;
-  // Karıştır ki her seferinde aynı sıra gelmesin
-  const shuffled = [...pool].sort(() => Math.random() - 0.5);
-
-  for (let i = 0; i < times.length; i++) {
-    const w = shuffled[i % shuffled.length];
-    const [main, ...rest] = s.langs;
+  for (const date of nextSlots(s, MAX)) {
+    const w = wordAt(date, s);
+    if (!w) return;
+    const { title, body } = formatWord(w, s);
     await Notifications.scheduleNotificationAsync({
-      content: {
-        title: `${w[main]}`,
-        body: rest.map((l) => `${names[l]}: ${w[l]}`).join('\n'),
-      },
+      content: { title, body },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
-        date: times[i],
-        channelId: 'words',
+        date,
+        channelId: CHANNEL,
       },
     });
   }
+}
+
+export async function scheduledCount(): Promise<number> {
+  return (await Notifications.getAllScheduledNotificationsAsync()).length;
+}
+
+export async function sendTest(s: Settings) {
+  await ensureChannel();
+  const w = wordAt(new Date(), s);
+  const { title, body } = w ? formatWord(w, s) : { title: 'Test', body: 'Bildirimler çalışıyor' };
+  await Notifications.scheduleNotificationAsync({
+    content: { title, body },
+    trigger: {
+      type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL,
+      seconds: 5,
+      channelId: CHANNEL,
+    },
+  });
 }
