@@ -3,6 +3,7 @@ import { Platform } from 'react-native';
 import { Settings } from './storage';
 import { LANGS, Word } from './words';
 import { nextSlots, wordAt } from './wordPicker';
+import { themeOf } from './theme';
 
 // iOS en fazla 64 bekleyen yerel bildirime izin verir; 60 tanesini planlıyoruz.
 // Uygulama her açıldığında ve ayar değiştiğinde liste yenilenir.
@@ -23,6 +24,7 @@ export async function ensureChannel() {
   await Notifications.setNotificationChannelAsync(CHANNEL, {
     name: 'Kelimeler',
     importance: Notifications.AndroidImportance.HIGH,
+    lightColor: '#FF7A59',
     lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
     enableVibrate: false,
     showBadge: false,
@@ -60,7 +62,7 @@ export async function rescheduleAll(s: Settings) {
     if (!w) return;
     const { title, body } = formatWord(w, s);
     await Notifications.scheduleNotificationAsync({
-      content: { title, body },
+      content: { title, body, color: themeOf(s.theme).accent },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
         date,
@@ -79,7 +81,7 @@ export async function sendTest(s: Settings) {
   const w = wordAt(new Date(), s);
   const { title, body } = w ? formatWord(w, s) : { title: 'Test', body: 'Bildirimler çalışıyor' };
   await Notifications.scheduleNotificationAsync({
-    content: { title, body },
+    content: { title, body, color: themeOf(s.theme).accent },
     trigger: {
       type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL,
       seconds: 5,

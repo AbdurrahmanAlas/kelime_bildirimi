@@ -4,6 +4,7 @@ import {
   StyleSheet, Switch, Text, View,
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
+import { LinearGradient } from 'expo-linear-gradient';
 import { LANGS, LEVELS, Lang, Level } from './src/words';
 import { DEFAULTS, Settings, loadSettings, saveSettings } from './src/storage';
 import {
@@ -11,7 +12,7 @@ import {
 } from './src/scheduler';
 import { wordAt } from './src/wordPicker';
 import { refreshWidgets } from './src/widget/refresh';
-import { C } from './src/theme';
+import { C, THEMES, ThemeId, themeOf } from './src/theme';
 
 const INTERVALS = [
   { label: '10 dk', min: 10 },
@@ -31,9 +32,9 @@ function Card({ title, hint, children }: { title: string; hint?: string; childre
   );
 }
 
-function Chip({ label, on, onPress }: { label: string; on: boolean; onPress: () => void }) {
+function Chip({ label, on, onPress, accent }: { label: string; on: boolean; onPress: () => void; accent: string }) {
   return (
-    <Pressable onPress={onPress} style={[s.chip, on && s.chipOn]}>
+    <Pressable onPress={onPress} style={[s.chip, on && { backgroundColor: accent, borderColor: accent }]}>
       <Text style={[s.chipText, on && s.chipTextOn]}>{label}</Text>
     </Pressable>
   );
@@ -114,25 +115,26 @@ export default function App() {
 
   if (!ready) return null;
 
+  const t = themeOf(st.theme);
   const preview = wordAt(new Date(), st);
   const fmt = preview ? formatWord(preview, st) : null;
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
 
   return (
-    <View style={s.root}>
+    <LinearGradient colors={[t.bg1, t.bg2]} style={s.root}>
       <StatusBar style="light" />
       <ScrollView contentContainerStyle={s.content} showsVerticalScrollIndicator={false}>
-        <Text style={s.brand}>KELİME</Text>
+        <Text style={[s.brand, { color: t.g2 }]}>KELİME</Text>
         <Text style={s.title}>Her gün yeni kelimeler</Text>
         <Text style={s.sub}>Kelimeler bildirim ve widget olarak telefonuna gelir.</Text>
 
-        <View style={s.hero}>
+        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
           <Text style={s.heroMain}>{fmt?.title ?? '—'}</Text>
           {fmt?.body.split('\n').map((line) => (
             <Text key={line} style={s.heroLine}>{line}</Text>
           ))}
-        </View>
+        </LinearGradient>
 
         <View style={[s.card, s.rowCard]}>
           <View style={{ flex: 1 }}>
@@ -144,21 +146,35 @@ export default function App() {
           <Switch
             value={st.enabled}
             onValueChange={(enabled) => update({ enabled })}
-            trackColor={{ true: C.accent, false: C.border }}
+            trackColor={{ true: t.accent, false: 'rgba(255,255,255,0.2)' }}
             thumbColor="#fff"
           />
         </View>
 
+        <Card title="Tema" hint="Uygulama, widget ve bildirim rengi">
+          <View style={s.themes}>
+            {THEMES.map((th) => (
+              <Pressable key={th.id} onPress={() => update({ theme: th.id as ThemeId })} style={s.themeItem}>
+                <LinearGradient
+                  colors={[th.g1, th.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
+                  style={[s.swatch, st.theme === th.id && s.swatchOn]}
+                />
+                <Text style={[s.themeName, st.theme === th.id && { color: C.text }]}>{th.name}</Text>
+              </Pressable>
+            ))}
+          </View>
+        </Card>
+
         <Card title="Diller" hint="2 ile 5 dil arasında seç">
           <View style={s.chips}>
             {LANGS.map((l) => (
-              <Chip key={l.code} label={l.name} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
+              <Chip accent={t.accent} key={l.code} label={l.name} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
             ))}
           </View>
           <Text style={s.subLabel}>Ana dil (bildirim başlığında görünür)</Text>
           <View style={s.chips}>
             {st.langs.map((code, i) => (
-              <Chip key={code} label={`${i === 0 ? '★ ' : ''}${names[code]}`} on={i === 0} onPress={() => setPrimary(code)} />
+              <Chip accent={t.accent} key={code} label={`${i === 0 ? '★ ' : ''}${names[code]}`} on={i === 0} onPress={() => setPrimary(code)} />
             ))}
           </View>
         </Card>
@@ -166,7 +182,7 @@ export default function App() {
         <Card title="Seviye">
           <View style={s.chips}>
             {LEVELS.map((lv) => (
-              <Chip key={lv} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />
+              <Chip accent={t.accent} key={lv} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />
             ))}
           </View>
         </Card>
@@ -174,7 +190,7 @@ export default function App() {
         <Card title="Sıklık" hint="Ne kadar sürede bir yeni kelime gelsin">
           <View style={s.chips}>
             {INTERVALS.map((i) => (
-              <Chip key={i.min} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
+              <Chip accent={t.accent} key={i.min} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
             ))}
           </View>
         </Card>
@@ -198,7 +214,7 @@ export default function App() {
             </Text>
           </View>
           <View style={s.btnRow}>
-            <Pressable style={s.btnPrimary} onPress={onTest}>
+            <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onTest}>
               <Text style={s.btnPrimaryText}>Test bildirimi gönder</Text>
             </Pressable>
             <Pressable style={s.btnGhost} onPress={() => Linking.openSettings()}>
@@ -217,44 +233,48 @@ export default function App() {
           <View />
         </Card>
       </ScrollView>
-    </View>
+    </LinearGradient>
   );
 }
 
 const s = StyleSheet.create({
-  root: { flex: 1, backgroundColor: C.bg, paddingTop: RNStatusBar.currentHeight ?? 44 },
+  root: { flex: 1, paddingTop: RNStatusBar.currentHeight ?? 44 },
   content: { padding: 20, paddingBottom: 48 },
-  brand: { color: C.accent, fontSize: 12, fontWeight: '800', letterSpacing: 3, marginTop: 12 },
+  brand: { fontSize: 12, fontWeight: '800', letterSpacing: 3, marginTop: 12 },
   title: { color: C.text, fontSize: 30, fontWeight: '800', marginTop: 6 },
   sub: { color: C.muted, fontSize: 15, marginTop: 6, marginBottom: 20 },
-  hero: { backgroundColor: C.cardAlt, borderRadius: 24, padding: 22, borderWidth: 1, borderColor: C.border, marginBottom: 14 },
-  heroLabel: { color: C.muted, fontSize: 11, letterSpacing: 2, fontWeight: '700' },
-  heroMain: { color: C.text, fontSize: 34, fontWeight: '800', marginTop: 8 },
-  heroLine: { color: '#9DB4FF', fontSize: 16, marginTop: 6 },
-  card: { backgroundColor: C.card, borderRadius: 20, padding: 18, borderWidth: 1, borderColor: C.border, marginBottom: 14 },
+  hero: { borderRadius: 28, padding: 24, marginBottom: 14, minHeight: 150 },
+  heroLabel: { color: 'rgba(255,255,255,0.8)', fontSize: 11, letterSpacing: 2, fontWeight: '700' },
+  heroMain: { color: '#fff', fontSize: 40, fontWeight: '800', marginTop: 8 },
+  heroLine: { color: '#fff', fontSize: 18, marginTop: 6, opacity: 0.95 },
+  card: { backgroundColor: C.card, borderRadius: 22, padding: 18, borderWidth: 1, borderColor: C.cardBorder, marginBottom: 14 },
   rowCard: { flexDirection: 'row', alignItems: 'center' },
   cardTitle: { color: C.text, fontSize: 17, fontWeight: '700' },
   cardHint: { color: C.muted, fontSize: 13, marginTop: 4, lineHeight: 18 },
   subLabel: { color: C.muted, fontSize: 13, marginTop: 16, marginBottom: 8 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 14, backgroundColor: C.bg, borderWidth: 1, borderColor: C.border },
-  chipOn: { backgroundColor: C.accent, borderColor: C.accent },
-  chipText: { color: C.muted, fontWeight: '600' },
+  chip: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 16, backgroundColor: C.chip, borderWidth: 1, borderColor: C.cardBorder },
+  chipText: { color: 'rgba(255,255,255,0.8)', fontWeight: '600' },
   chipTextOn: { color: '#fff' },
   stepRowWrap: { flexDirection: 'row', gap: 12 },
   stepper: { flex: 1 },
   stepLabel: { color: C.muted, fontSize: 13, marginBottom: 8 },
-  stepRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: C.bg, borderRadius: 14, borderWidth: 1, borderColor: C.border, padding: 6 },
-  stepBtn: { width: 38, height: 38, borderRadius: 10, backgroundColor: C.card, alignItems: 'center', justifyContent: 'center' },
+  stepRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: C.chip, borderRadius: 16, borderWidth: 1, borderColor: C.cardBorder, padding: 6 },
+  stepBtn: { width: 38, height: 38, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' },
   stepBtnText: { color: C.text, fontSize: 20, fontWeight: '700' },
   stepValue: { color: C.text, fontSize: 17, fontWeight: '700' },
   statusRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   dot: { width: 10, height: 10, borderRadius: 5 },
   statusText: { color: C.text, fontSize: 15 },
   btnRow: { flexDirection: 'row', gap: 10, marginTop: 14, flexWrap: 'wrap' },
-  btnPrimary: { backgroundColor: C.accent, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 14 },
+  btnPrimary: { paddingHorizontal: 16, paddingVertical: 12, borderRadius: 16 },
   btnPrimaryText: { color: '#fff', fontWeight: '700' },
-  btnGhost: { borderWidth: 1, borderColor: C.border, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 14 },
+  btnGhost: { borderWidth: 1, borderColor: C.cardBorder, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 16 },
   btnGhostText: { color: C.text, fontWeight: '600' },
+  themes: { flexDirection: 'row', flexWrap: 'wrap', gap: 14 },
+  themeItem: { alignItems: 'center', width: 62 },
+  swatch: { width: 54, height: 54, borderRadius: 18, borderWidth: 2, borderColor: 'transparent' },
+  swatchOn: { borderColor: '#fff' },
+  themeName: { color: C.muted, fontSize: 11, marginTop: 6, textAlign: 'center' },
   tip: { color: C.warn, fontSize: 13, marginTop: 14, lineHeight: 19 },
 });

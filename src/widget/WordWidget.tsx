@@ -2,10 +2,12 @@ import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
 import { LANGS, Word } from '../words';
+import { themeOf } from '../theme';
 
 export function WordWidget({ word, settings }: { word: Word | null; settings: Settings }) {
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const [main, ...rest] = settings.langs;
+  const t = themeOf(settings.theme);
 
   return (
     <FlexWidget
@@ -13,7 +15,7 @@ export function WordWidget({ word, settings }: { word: Word | null; settings: Se
       style={{
         height: 'match_parent',
         width: 'match_parent',
-        backgroundGradient: { from: '#1A2540', to: '#0B1220', orientation: 'TL_BR' },
+        backgroundGradient: { from: t.g1 as `#${string}`, to: t.g2 as `#${string}`, orientation: 'TL_BR' },
         borderRadius: 24,
         padding: 16,
         flexDirection: 'column',
@@ -24,7 +26,7 @@ export function WordWidget({ word, settings }: { word: Word | null; settings: Se
         <>
           <TextWidget
             text={names[main].toUpperCase()}
-            style={{ fontSize: 10, color: '#8A97B0', letterSpacing: 1 } as any}
+            style={{ fontSize: 10, color: '#FFFFFFB3', letterSpacing: 1 } as any}
           />
           <TextWidget
             text={word[main]}
@@ -36,7 +38,7 @@ export function WordWidget({ word, settings }: { word: Word | null; settings: Se
             <TextWidget
               key={l}
               text={`${names[l]}: ${word[l]}`}
-              style={{ fontSize: 14, color: '#9DB4FF' }}
+              style={{ fontSize: 15, color: '#FFFFFF' }}
               maxLines={1}
             />
           ))}

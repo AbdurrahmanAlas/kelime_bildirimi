@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Lang, Level } from './words';
+import { ThemeId } from './theme';
 
 export type Settings = {
   langs: Lang[];          // seçilen diller (2-5)
@@ -7,6 +8,7 @@ export type Settings = {
   startHour: number;      // günlük başlangıç saati
   endHour: number;        // günlük bitiş saati
   levels: Level[];        // kelime seviyeleri
+  theme: ThemeId;         // renk teması
   enabled: boolean;
 };
 
@@ -16,6 +18,7 @@ export const DEFAULTS: Settings = {
   startHour: 9,
   endHour: 23,
   levels: ['A1'],
+  theme: 'sunset',
   enabled: false,
 };
 
