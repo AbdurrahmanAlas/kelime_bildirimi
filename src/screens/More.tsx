@@ -4,6 +4,7 @@ import { C } from '../theme';
 import { WORDS } from '../words';
 import { Card } from '../ui';
 import { ScreenProps } from './types';
+import { clearShown } from '../scheduler';
 import appJson from '../../app.json';
 
 const PRIVACY = `Gizlilik Politikası
@@ -32,6 +33,9 @@ export function More({ st, t, granted, count, onTest }: ScreenProps & { granted:
         <View style={s.btnRow}>
           <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onTest}>
             <Text style={s.btnPrimaryText}>Test bildirimi gönder</Text>
+          </Pressable>
+          <Pressable style={s.btnGhost} onPress={() => clearShown()}>
+            <Text style={s.btnGhostText}>Bildirimleri temizle</Text>
           </Pressable>
           <Pressable style={s.btnGhost} onPress={() => Linking.openSettings()}>
             <Text style={s.btnGhostText}>Telefon ayarları</Text>

@@ -98,3 +98,8 @@ export async function sendTest(s: Settings) {
     },
   });
 }
+
+/** Bildirim panelindeki tüm kelime bildirimlerini siler (planlananlara dokunmaz). */
+export async function clearShown() {
+  await Notifications.dismissAllNotificationsAsync();
+}

@@ -44,3 +44,14 @@ export function nextSlots(s: Settings, count: number, from = new Date()): Date[]
   }
   return out;
 }
+
+/** Ekranda kalacak son N kelime (en yeni başta). Her kelime N zaman dilimi boyunca görünür. */
+export function recentWords(s: Settings, now = new Date()): Word[] {
+  const n = Math.max(1, s.visibleCount);
+  const out: Word[] = [];
+  for (let k = 0; k < n; k++) {
+    const w = wordAt(new Date(now.getTime() - k * s.intervalMin * 60000), s);
+    if (w && !out.includes(w)) out.push(w);
+  }
+  return out;
+}

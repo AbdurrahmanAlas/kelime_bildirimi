@@ -6,8 +6,9 @@ import { MAIN_SIZE, REST_SIZE, bgSpec, langColor } from '../appearance';
 
 type Hex = `#${string}`;
 
+// Son N kelime: en yenisi büyük ve parlak, eskileri küçük ve soluk. Eskiler döngüyle kaybolur.
 // Tüm görünüm (boyut, renk, arka plan, hizalama) uygulamadaki ayarlardan gelir.
-export function WordWidget({ word, settings }: { word: Word | null; settings: Settings }) {
+export function WordWidget({ words, settings }: { words: Word[]; settings: Settings }) {
   const [main, ...rest] = settings.langs;
   const bg = bgSpec(settings);
   const bgStyle =
@@ -35,34 +36,48 @@ export function WordWidget({ word, settings }: { word: Word | null; settings: Se
         ...bgStyle,
       }}
     >
-      {word ? (
-        <>
-          <TextWidget
-            text={word[main]}
-            maxLines={2}
-            style={{
-              fontSize: Math.round(MAIN_SIZE * k),
-              fontWeight: 'bold',
-              textAlign: align,
-              color: langColor(settings, main) as Hex,
-              ...shadow,
-            }}
-          />
-          {rest.map((l) => (
-            <TextWidget
-              key={l}
-              text={word[l]}
-              maxLines={1}
+      {words.length > 0 ? (
+        words.map((word, i) => {
+          const newest = i === 0;
+          const scale = newest ? 1 : 0.55;
+          const fade = newest ? '' : i === 1 ? 'CC' : '99';
+          return (
+            <FlexWidget
+              key={word.en}
               style={{
-                fontSize: Math.round(REST_SIZE * k),
-                fontWeight: 'bold',
-                textAlign: align,
-                color: langColor(settings, l) as Hex,
-                ...shadow,
+                flexDirection: 'column',
+                alignItems: align === 'center' ? 'center' : 'flex-start',
+                marginTop: newest ? 0 : 8,
               }}
-            />
-          ))}
-        </>
+            >
+              <TextWidget
+                text={word[main]}
+                maxLines={newest ? 2 : 1}
+                style={{
+                  fontSize: Math.round(MAIN_SIZE * k * scale),
+                  fontWeight: 'bold',
+                  textAlign: align,
+                  color: `${langColor(settings, main)}${fade}` as Hex,
+                  ...shadow,
+                }}
+              />
+              {rest.map((l) => (
+                <TextWidget
+                  key={l}
+                  text={word[l]}
+                  maxLines={1}
+                  style={{
+                    fontSize: Math.round(REST_SIZE * k * scale),
+                    fontWeight: 'bold',
+                    textAlign: align,
+                    color: `${langColor(settings, l)}${fade}` as Hex,
+                    ...shadow,
+                  }}
+                />
+              ))}
+            </FlexWidget>
+          );
+        })
       ) : (
         <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
       )}

@@ -6,7 +6,7 @@ import { Word } from './words';
 import { MAIN_SIZE, REST_SIZE, bgSpec, langColor } from './appearance';
 
 /** Widget'ın telefonda nasıl görüneceğini, sahte bir duvar kâğıdı üstünde gösterir. */
-export function WidgetPreview({ st, word }: { st: Settings; word: Word | null }) {
+export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
   const [main, ...rest] = st.langs;
   const bg = bgSpec(st);
   const k = st.fontScale;
@@ -15,18 +15,22 @@ export function WidgetPreview({ st, word }: { st: Settings; word: Word | null })
     : {};
   const alignItems = st.align === 'center' ? 'center' : 'flex-start';
 
-  const content = word ? (
-    <>
-      <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k, color: langColor(st, main), textAlign: st.align }]}>
-        {word[main]}
-      </Text>
-      {rest.map((l) => (
-        <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k, color: langColor(st, l), textAlign: st.align }]}>
-          {word[l]}
+  const content = words.map((word, i) => {
+    const scale = i === 0 ? 1 : 0.55;
+    const fade = i === 0 ? '' : i === 1 ? 'CC' : '99';
+    return (
+      <View key={word.en} style={{ alignItems, marginTop: i === 0 ? 0 : 8 }}>
+        <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale, color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
+          {word[main]}
         </Text>
-      ))}
-    </>
-  ) : null;
+        {rest.map((l) => (
+          <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k * scale, color: `${langColor(st, l)}${fade}`, textAlign: st.align }]}>
+            {word[l]}
+          </Text>
+        ))}
+      </View>
+    );
+  });
 
   const boxStyle = [p.box, { alignItems } as const];
 

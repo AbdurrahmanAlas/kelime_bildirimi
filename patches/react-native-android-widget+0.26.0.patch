@@ -1,0 +1,49 @@
+diff --git a/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java b/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java
+index f1e16e7..afa87ed 100644
+--- a/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java
++++ b/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java
+@@ -1,10 +1,13 @@
+ package com.reactnativeandroidwidget;
+ 
++import android.app.AlarmManager;
++import android.app.PendingIntent;
+ import android.appwidget.AppWidgetManager;
+ import android.appwidget.AppWidgetProvider;
+ import android.content.Context;
+ import android.content.Intent;
+ import android.net.Uri;
++import android.os.Build;
+ import android.os.Bundle;
+ 
+ import androidx.work.Data;
+@@ -35,6 +38,30 @@ public class RNWidgetProvider extends AppWidgetProvider {
+             Data data = RNWidgetJsCommunication.buildData(context, getClass().getSimpleName(), widgetId, widgetAction);
+             RNWidgetJsCommunication.startBackgroundTask(context, data);
+         }
++
++        // [kelime-app patch] Widget kendini 5 dakikada bir yeniler (sistemin 30 dk sınırını aşmak için).
++        scheduleNextTick(context, appWidgetIds);
++    }
++
++    private void scheduleNextTick(Context context, int[] appWidgetIds) {
++        try {
++            AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
++            if (alarmManager == null) return;
++            Intent tick = new Intent(context, getClass());
++            tick.setAction(AppWidgetManager.ACTION_APPWIDGET_UPDATE);
++            tick.putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, appWidgetIds);
++            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
++            if (Build.VERSION.SDK_INT >= 23) flags |= PendingIntent.FLAG_IMMUTABLE;
++            PendingIntent pending = PendingIntent.getBroadcast(context, 7311, tick, flags);
++            long triggerAt = System.currentTimeMillis() + 5L * 60L * 1000L;
++            if (Build.VERSION.SDK_INT >= 23) {
++                alarmManager.setAndAllowWhileIdle(AlarmManager.RTC, triggerAt, pending);
++            } else {
++                alarmManager.set(AlarmManager.RTC, triggerAt, pending);
++            }
++        } catch (Exception e) {
++            e.printStackTrace();
++        }
+     }
+ 
+     @Override

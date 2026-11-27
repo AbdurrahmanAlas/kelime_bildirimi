@@ -2,7 +2,7 @@ import React from 'react';
 import { Platform } from 'react-native';
 import { requestWidgetUpdate } from 'react-native-android-widget';
 import { Settings } from '../storage';
-import { wordAt } from '../wordPicker';
+import { recentWords } from '../wordPicker';
 import { WordWidget } from './WordWidget';
 
 export async function refreshWidgets(settings: Settings) {
@@ -10,7 +10,7 @@ export async function refreshWidgets(settings: Settings) {
   try {
     await requestWidgetUpdate({
       widgetName: 'WordWidget',
-      renderWidget: () => <WordWidget word={wordAt(new Date(), settings)} settings={settings} />,
+      renderWidget: () => <WordWidget words={recentWords(settings)} settings={settings} />,
     });
   } catch {
     // widget eklenmemişse sessizce geç

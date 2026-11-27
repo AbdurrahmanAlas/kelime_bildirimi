@@ -1,5 +1,6 @@
 import React from 'react';
-import { Alert, Switch, Text, View } from 'react-native';
+import { Alert, Platform, Pressable, Switch, Text, View } from 'react-native';
+import { requestPinWidget } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level } from '../words';
 import { LANG_COLORS, C } from '../theme';
@@ -37,6 +38,17 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
     update({ levels: has ? st.levels.filter((x) => x !== lv) : [...st.levels, lv] });
   };
 
+  const addWidget = async () => {
+    let ok = false;
+    try { ok = await requestPinWidget({ widgetName: 'WordWidget' }); } catch { ok = false; }
+    if (!ok) {
+      Alert.alert(
+        'Widget ekle',
+        "Ana ekranda boş bir yere uzun bas → Widget'lar → Kelime Bildirimi'ni seç ve ana ekrana sürükle."
+      );
+    }
+  };
+
   return (
     <>
       <Text style={[h.brand, { color: t.g2 }]}>KELİME</Text>
@@ -51,11 +63,19 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
         ))}
       </LinearGradient>
 
+      {Platform.OS === 'android' && (
+        <Card title="Ana ekranda göster" hint="Kelimeler bildirim gibi değil, duvar kâğıdının bir parçası gibi ana ekranda durur. Boyut, renk ve arka planı Görünüm sekmesinden ayarla.">
+          <Pressable style={[h.addBtn, { backgroundColor: t.accent }]} onPress={addWidget}>
+            <Text style={h.addBtnText}>Widget'ı ana ekrana ekle</Text>
+          </Pressable>
+        </Card>
+      )}
+
       <Card>
         <View style={h.rowBetween}>
           <View style={{ flex: 1 }}>
             <Text style={h.rowTitle}>Kelime bildirimleri</Text>
-            <Text style={h.rowHint}>{st.enabled ? `Açık · ${count} bildirim planlandı` : 'Kapalı'}</Text>
+            <Text style={h.rowHint}>{st.enabled ? `Açık · ${count} bildirim planlandı` : 'Kapalı · sadece widget kullanabilirsin'}</Text>
           </View>
           <Switch value={st.enabled} onValueChange={(enabled) => update({ enabled })}
             trackColor={{ true: t.accent, false: 'rgba(255,255,255,0.2)' }} thumbColor="#fff" />
@@ -99,7 +119,7 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
       </Card>
 
       <Card title="Ekranda kalacak kelime" hint={st.visibleCount > 0
-        ? `Aynı anda en fazla ${st.visibleCount} kelime görünür, eskiler kendiliğinden silinir (döngü)`
+        ? `Aynı anda en fazla ${st.visibleCount} kelime görünür (widget ve bildirim), eskiler kendiliğinden silinir (döngü)`
         : 'Sınırsız: bildirimler sen silene kadar birikir'}>
         <Stepper valueText={st.visibleCount > 0 ? String(st.visibleCount) : 'Sınırsız'}
           onMinus={() => update({ visibleCount: Math.max(0, st.visibleCount - 1) })}
@@ -128,6 +148,8 @@ const h = StyleSheet.create({
   heroLabel: { color: 'rgba(255,255,255,0.85)', fontSize: 11, letterSpacing: 2, fontWeight: '700' },
   heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 42, fontWeight: '800', marginTop: 8 },
   heroLine: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 24, fontWeight: '700', marginTop: 4 },
+  addBtn: { paddingVertical: 14, borderRadius: 16, alignItems: 'center' },
+  addBtnText: { color: '#fff', fontWeight: '800', fontSize: 16 },
   rowBetween: { flexDirection: 'row', alignItems: 'center' },
   rowTitle: { color: C.text, fontSize: 17, fontWeight: '700' },
   rowHint: { color: C.muted, fontSize: 13, marginTop: 4 },

@@ -6,7 +6,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Pressable, StyleSheet } from 'react-native';
 import { Card, Chip, Row, Stepper, Swatches } from '../ui';
 import { PALETTE, langColor } from '../appearance';
-import { wordAt } from '../wordPicker';
+import { recentWords } from '../wordPicker';
 import { WidgetPreview } from '../WidgetPreview';
 import { WidgetBg } from '../storage';
 import { ScreenProps } from './types';
@@ -20,7 +20,7 @@ const BGS: { id: WidgetBg; label: string }[] = [
 
 export function Look({ st, t, update }: ScreenProps) {
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
-  const word = wordAt(new Date(), st);
+  const words = recentWords(st);
   const pct = Math.round(st.fontScale * 100);
   const setScale = (v: number) => update({ fontScale: Math.round(Math.max(0.6, Math.min(2.0, v)) * 10) / 10 });
   const setOpacity = (v: number) => update({ widgetOpacity: Math.max(0, Math.min(100, v)) });
@@ -30,7 +30,7 @@ export function Look({ st, t, update }: ScreenProps) {
       <Text style={l.title}>Görünüm</Text>
       <Text style={l.sub}>Değişiklikler anında widget'a ve bildirime yansır. Yeni sürüm indirmene gerek yok.</Text>
 
-      <WidgetPreview st={st} word={word} />
+      <WidgetPreview st={st} words={words} />
 
       <Card title="Yazı boyutu" hint="Widget ve önizlemedeki yazıları büyütüp küçültür">
         <Stepper valueText={`%${pct}`} onMinus={() => setScale(st.fontScale - 0.1)} onPlus={() => setScale(st.fontScale + 0.1)} />
