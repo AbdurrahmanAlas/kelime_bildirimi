@@ -1,0 +1,17 @@
+diff --git a/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/notifications/presentation/builders/ExpoNotificationBuilder.kt b/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/notifications/presentation/builders/ExpoNotificationBuilder.kt
+index 769b552..d675ee4 100644
+--- a/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/notifications/presentation/builders/ExpoNotificationBuilder.kt
++++ b/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/notifications/presentation/builders/ExpoNotificationBuilder.kt
+@@ -126,6 +126,12 @@ open class ExpoNotificationBuilder(
+       builder.setExtras(extras)
+     }
+ 
++    // [kelime-app patch] data.timeoutAfterMs varsa Android bildirimi bu süre sonra otomatik siler.
++    content.body?.let { b ->
++      val timeoutMs = b.optLong("timeoutAfterMs", 0L)
++      if (timeoutMs > 0L) builder.setTimeoutAfter(timeoutMs)
++    }
++
+     // Save the notification request in extras for later usage
+     // eg. in ExpoPresentationDelegate when we fetch active notifications.
+     // Otherwise we'd have to create expo.Notification from android.Notification

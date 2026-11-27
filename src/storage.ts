@@ -12,6 +12,7 @@ export type Settings = {
   levels: Level[];        // kelime seviyeleri
   theme: ThemeId;         // renk teması
   enabled: boolean;       // bildirimler açık mı
+  visibleCount: number;   // ekranda aynı anda kalacak kelime sayısı (0 = sınırsız)
   // Görünüm (uygulama içinden ayarlanır, yeniden derleme gerekmez)
   fontScale: number;      // yazı boyutu çarpanı (0.6 - 2.0)
   widgetBg: WidgetBg;     // widget arka planı
@@ -30,6 +31,7 @@ export const DEFAULTS: Settings = {
   levels: ['A1', 'A2'],
   theme: 'sunset',
   enabled: false,
+  visibleCount: 3,
   fontScale: 1,
   widgetBg: 'clear',
   widgetOpacity: 60,

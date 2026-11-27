@@ -92,6 +92,14 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
         </Row>
       </Card>
 
+      <Card title="Ekranda kalacak kelime" hint={st.visibleCount > 0
+        ? `Aynı anda en fazla ${st.visibleCount} kelime görünür, eskiler kendiliğinden silinir (döngü)`
+        : 'Sınırsız: bildirimler sen silene kadar birikir'}>
+        <Stepper valueText={st.visibleCount > 0 ? String(st.visibleCount) : 'Sınırsız'}
+          onMinus={() => update({ visibleCount: Math.max(0, st.visibleCount - 1) })}
+          onPlus={() => update({ visibleCount: Math.min(10, st.visibleCount + 1) })} />
+      </Card>
+
       <Card title="Saat aralığı" hint="Sadece bu saatler arasında bildirim gelir">
         <View style={{ flexDirection: 'row', gap: 12 }}>
           <Stepper label="Başlangıç" valueText={`${String(st.startHour).padStart(2, '0')}:00`}

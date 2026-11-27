@@ -67,8 +67,11 @@ export async function rescheduleAll(s: Settings) {
     const w = wordAt(date, s);
     if (!w) return;
     const { title, body } = formatWord(w, s);
+    // Android: bildirim, (kelime sayısı × sıklık) süre sonra kendiliğinden silinir.
+    // Böylece ekranda hep son N kelime kalır, eskiler döngü halinde kaybolur.
+    const data = s.visibleCount > 0 ? { timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 } : {};
     await Notifications.scheduleNotificationAsync({
-      content: { title, body, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT },
+      content: { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
         date,
