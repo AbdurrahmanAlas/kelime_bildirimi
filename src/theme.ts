@@ -32,3 +32,12 @@ export const THEMES: Theme[] = [
 export function themeOf(id?: string): Theme {
   return THEMES.find((t) => t.id === id) ?? THEMES[0];
 }
+
+// Her dilin kendi rengi (ana ekranda ve widget'ta okunaklı, canlı renkler)
+export const LANG_COLORS: Record<string, string> = {
+  tr: '#FFD60A',
+  en: '#FFFFFF',
+  de: '#7DD3FC',
+  es: '#FF8FAB',
+  fr: '#C4B5FD',
+};

@@ -12,7 +12,7 @@ import {
 } from './src/scheduler';
 import { wordAt } from './src/wordPicker';
 import { refreshWidgets } from './src/widget/refresh';
-import { C, THEMES, ThemeId, themeOf } from './src/theme';
+import { C, LANG_COLORS, THEMES, ThemeId, themeOf } from './src/theme';
 
 const INTERVALS = [
   { label: '5 dk', min: 5 },
@@ -132,9 +132,9 @@ export default function App() {
 
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
-          <Text style={s.heroMain}>{fmt?.title ?? '—'}</Text>
-          {fmt?.body.split('\n').map((line) => (
-            <Text key={line} style={s.heroLine}>{line}</Text>
+          <Text style={[s.heroMain, { color: LANG_COLORS[st.langs[0]] }]}>{fmt?.title ?? '—'}</Text>
+          {st.langs.slice(1).map((l, i) => (
+            <Text key={l} style={[s.heroLine, { color: LANG_COLORS[l] }]}>{preview?.[l] ?? ''}</Text>
           ))}
         </LinearGradient>
 
@@ -164,6 +164,13 @@ export default function App() {
                 <Text style={[s.themeName, st.theme === th.id && { color: C.text }]}>{th.name}</Text>
               </Pressable>
             ))}
+          </View>
+        </Card>
+
+        <Card title="Widget arka planı" hint="Şeffaf: kelime direkt duvar kâğıdının üstünde büyük görünür">
+          <View style={s.chips}>
+            <Chip accent={t.accent} label="Şeffaf" on={st.widgetBg === 'clear'} onPress={() => update({ widgetBg: 'clear' })} />
+            <Chip accent={t.accent} label="Renkli" on={st.widgetBg === 'color'} onPress={() => update({ widgetBg: 'color' })} />
           </View>
         </Card>
 
@@ -247,8 +254,8 @@ const s = StyleSheet.create({
   sub: { color: C.muted, fontSize: 15, marginTop: 6, marginBottom: 20 },
   hero: { borderRadius: 28, padding: 24, marginBottom: 14, minHeight: 150 },
   heroLabel: { color: 'rgba(255,255,255,0.8)', fontSize: 11, letterSpacing: 2, fontWeight: '700' },
-  heroMain: { color: '#fff', fontSize: 40, fontWeight: '800', marginTop: 8 },
-  heroLine: { color: '#fff', fontSize: 18, marginTop: 6, opacity: 0.95 },
+  heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 42, fontWeight: '800', marginTop: 8 },
+  heroLine: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 24, fontWeight: '700', marginTop: 4 },
   card: { backgroundColor: C.card, borderRadius: 22, padding: 18, borderWidth: 1, borderColor: C.cardBorder, marginBottom: 14 },
   rowCard: { flexDirection: 'row', alignItems: 'center' },
   cardTitle: { color: C.text, fontSize: 17, fontWeight: '700' },

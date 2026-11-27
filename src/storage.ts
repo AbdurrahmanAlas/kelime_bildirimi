@@ -8,6 +8,7 @@ export type Settings = {
   startHour: number;      // günlük başlangıç saati
   endHour: number;        // günlük bitiş saati
   levels: Level[];        // kelime seviyeleri
+  widgetBg: 'clear' | 'color'; // widget arka planı: şeffaf ya da renkli
   theme: ThemeId;         // renk teması
   enabled: boolean;
 };
@@ -18,6 +19,7 @@ export const DEFAULTS: Settings = {
   startHour: 9,
   endHour: 23,
   levels: ['A1'],
+  widgetBg: 'clear',
   theme: 'sunset',
   enabled: false,
 };

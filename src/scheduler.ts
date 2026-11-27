@@ -1,7 +1,7 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import { Settings } from './storage';
-import { LANGS, Word } from './words';
+import { Word } from './words';
 import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
 
@@ -9,7 +9,8 @@ import { themeOf } from './theme';
 // Android'de daha fazlası mümkün (5 dk sıklıkta gün boyu yetsin diye 150).
 // Uygulama her açıldığında ve ayar değiştiğinde liste yenilenir.
 const MAX = Platform.OS === 'android' ? 150 : 60;
-const CHANNEL = 'words';
+const CHANNEL = 'words_silent';
+const OLD_CHANNELS = ['words'];
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -22,9 +23,13 @@ Notifications.setNotificationHandler({
 
 export async function ensureChannel() {
   if (Platform.OS !== 'android') return;
+  // Android kanal ayarları sonradan değişmez; eski (sesli) kanalı silip sessiz yenisini açıyoruz.
+  for (const id of OLD_CHANNELS) await Notifications.deleteNotificationChannelAsync(id);
   await Notifications.setNotificationChannelAsync(CHANNEL, {
-    name: 'Kelimeler',
-    importance: Notifications.AndroidImportance.HIGH,
+    name: 'Kelimeler (sessiz)',
+    importance: Notifications.AndroidImportance.DEFAULT,
+    sound: null,
+    vibrationPattern: null,
     lightColor: '#FF7A59',
     lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
     enableVibrate: false,
@@ -44,12 +49,12 @@ export async function permissionGranted(): Promise<boolean> {
   return (await Notifications.getPermissionsAsync()).granted;
 }
 
+// Dil adı yazmadan: başlıkta ana dildeki kelime, altta diğer dillerdeki karşılıkları.
 export function formatWord(w: Word, s: Settings) {
-  const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const [main, ...rest] = s.langs;
   return {
     title: w[main],
-    body: rest.map((l) => `${names[l]}: ${w[l]}`).join('\n'),
+    body: rest.map((l) => w[l]).join('\n'),
   };
 }
 
@@ -63,7 +68,7 @@ export async function rescheduleAll(s: Settings) {
     if (!w) return;
     const { title, body } = formatWord(w, s);
     await Notifications.scheduleNotificationAsync({
-      content: { title, body, color: themeOf(s.theme).accent, autoDismiss: false, priority: Notifications.AndroidNotificationPriority.HIGH },
+      content: { title, body, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
         date,
@@ -82,7 +87,7 @@ export async function sendTest(s: Settings) {
   const w = wordAt(new Date(), s);
   const { title, body } = w ? formatWord(w, s) : { title: 'Test', body: 'Bildirimler çalışıyor' };
   await Notifications.scheduleNotificationAsync({
-    content: { title, body, color: themeOf(s.theme).accent },
+    content: { title, body, color: themeOf(s.theme).accent, sound: false },
     trigger: {
       type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL,
       seconds: 5,
