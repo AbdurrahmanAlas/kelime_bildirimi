@@ -1,0 +1,1114 @@
+[
+ {
+  "tr": "merhaba",
+  "en": "hello",
+  "de": "hallo",
+  "es": "hola",
+  "fr": "bonjour",
+  "level": "A1"
+ },
+ {
+  "tr": "hoşça kal",
+  "en": "goodbye",
+  "de": "auf Wiedersehen",
+  "es": "adiós",
+  "fr": "au revoir",
+  "level": "A1"
+ },
+ {
+  "tr": "lütfen",
+  "en": "please",
+  "de": "bitte",
+  "es": "por favor",
+  "fr": "s'il vous plaît",
+  "level": "A1"
+ },
+ {
+  "tr": "teşekkürler",
+  "en": "thank you",
+  "de": "danke",
+  "es": "gracias",
+  "fr": "merci",
+  "level": "A1"
+ },
+ {
+  "tr": "evet",
+  "en": "yes",
+  "de": "ja",
+  "es": "sí",
+  "fr": "oui",
+  "level": "A1"
+ },
+ {
+  "tr": "hayır",
+  "en": "no",
+  "de": "nein",
+  "es": "no",
+  "fr": "non",
+  "level": "A1"
+ },
+ {
+  "tr": "su",
+  "en": "water",
+  "de": "Wasser",
+  "es": "agua",
+  "fr": "eau",
+  "level": "A1"
+ },
+ {
+  "tr": "ekmek",
+  "en": "bread",
+  "de": "Brot",
+  "es": "pan",
+  "fr": "pain",
+  "level": "A1"
+ },
+ {
+  "tr": "süt",
+  "en": "milk",
+  "de": "Milch",
+  "es": "leche",
+  "fr": "lait",
+  "level": "A1"
+ },
+ {
+  "tr": "kahve",
+  "en": "coffee",
+  "de": "Kaffee",
+  "es": "café",
+  "fr": "café",
+  "level": "A1"
+ },
+ {
+  "tr": "çay",
+  "en": "tea",
+  "de": "Tee",
+  "es": "té",
+  "fr": "thé",
+  "level": "A1"
+ },
+ {
+  "tr": "yemek",
+  "en": "food",
+  "de": "Essen",
+  "es": "comida",
+  "fr": "nourriture",
+  "level": "A1"
+ },
+ {
+  "tr": "elma",
+  "en": "apple",
+  "de": "Apfel",
+  "es": "manzana",
+  "fr": "pomme",
+  "level": "A1"
+ },
+ {
+  "tr": "peynir",
+  "en": "cheese",
+  "de": "Käse",
+  "es": "queso",
+  "fr": "fromage",
+  "level": "A1"
+ },
+ {
+  "tr": "et",
+  "en": "meat",
+  "de": "Fleisch",
+  "es": "carne",
+  "fr": "viande",
+  "level": "A1"
+ },
+ {
+  "tr": "balık",
+  "en": "fish",
+  "de": "Fisch",
+  "es": "pescado",
+  "fr": "poisson",
+  "level": "A1"
+ },
+ {
+  "tr": "yumurta",
+  "en": "egg",
+  "de": "Ei",
+  "es": "huevo",
+  "fr": "œuf",
+  "level": "A1"
+ },
+ {
+  "tr": "ev",
+  "en": "house",
+  "de": "Haus",
+  "es": "casa",
+  "fr": "maison",
+  "level": "A1"
+ },
+ {
+  "tr": "oda",
+  "en": "room",
+  "de": "Zimmer",
+  "es": "habitación",
+  "fr": "chambre",
+  "level": "A1"
+ },
+ {
+  "tr": "kapı",
+  "en": "door",
+  "de": "Tür",
+  "es": "puerta",
+  "fr": "porte",
+  "level": "A1"
+ },
+ {
+  "tr": "pencere",
+  "en": "window",
+  "de": "Fenster",
+  "es": "ventana",
+  "fr": "fenêtre",
+  "level": "A1"
+ },
+ {
+  "tr": "masa",
+  "en": "table",
+  "de": "Tisch",
+  "es": "mesa",
+  "fr": "table",
+  "level": "A1"
+ },
+ {
+  "tr": "sandalye",
+  "en": "chair",
+  "de": "Stuhl",
+  "es": "silla",
+  "fr": "chaise",
+  "level": "A1"
+ },
+ {
+  "tr": "yatak",
+  "en": "bed",
+  "de": "Bett",
+  "es": "cama",
+  "fr": "lit",
+  "level": "A1"
+ },
+ {
+  "tr": "anne",
+  "en": "mother",
+  "de": "Mutter",
+  "es": "madre",
+  "fr": "mère",
+  "level": "A1"
+ },
+ {
+  "tr": "baba",
+  "en": "father",
+  "de": "Vater",
+  "es": "padre",
+  "fr": "père",
+  "level": "A1"
+ },
+ {
+  "tr": "kardeş",
+  "en": "sibling",
+  "de": "Geschwister",
+  "es": "hermano",
+  "fr": "frère ou sœur",
+  "level": "A1"
+ },
+ {
+  "tr": "çocuk",
+  "en": "child",
+  "de": "Kind",
+  "es": "niño",
+  "fr": "enfant",
+  "level": "A1"
+ },
+ {
+  "tr": "arkadaş",
+  "en": "friend",
+  "de": "Freund",
+  "es": "amigo",
+  "fr": "ami",
+  "level": "A1"
+ },
+ {
+  "tr": "adam",
+  "en": "man",
+  "de": "Mann",
+  "es": "hombre",
+  "fr": "homme",
+  "level": "A1"
+ },
+ {
+  "tr": "kadın",
+  "en": "woman",
+  "de": "Frau",
+  "es": "mujer",
+  "fr": "femme",
+  "level": "A1"
+ },
+ {
+  "tr": "okul",
+  "en": "school",
+  "de": "Schule",
+  "es": "escuela",
+  "fr": "école",
+  "level": "A1"
+ },
+ {
+  "tr": "kitap",
+  "en": "book",
+  "de": "Buch",
+  "es": "libro",
+  "fr": "livre",
+  "level": "A1"
+ },
+ {
+  "tr": "kalem",
+  "en": "pen",
+  "de": "Stift",
+  "es": "bolígrafo",
+  "fr": "stylo",
+  "level": "A1"
+ },
+ {
+  "tr": "öğretmen",
+  "en": "teacher",
+  "de": "Lehrer",
+  "es": "profesor",
+  "fr": "professeur",
+  "level": "A1"
+ },
+ {
+  "tr": "iş",
+  "en": "work",
+  "de": "Arbeit",
+  "es": "trabajo",
+  "fr": "travail",
+  "level": "A1"
+ },
+ {
+  "tr": "para",
+  "en": "money",
+  "de": "Geld",
+  "es": "dinero",
+  "fr": "argent",
+  "level": "A1"
+ },
+ {
+  "tr": "şehir",
+  "en": "city",
+  "de": "Stadt",
+  "es": "ciudad",
+  "fr": "ville",
+  "level": "A1"
+ },
+ {
+  "tr": "sokak",
+  "en": "street",
+  "de": "Straße",
+  "es": "calle",
+  "fr": "rue",
+  "level": "A1"
+ },
+ {
+  "tr": "araba",
+  "en": "car",
+  "de": "Auto",
+  "es": "coche",
+  "fr": "voiture",
+  "level": "A1"
+ },
+ {
+  "tr": "otobüs",
+  "en": "bus",
+  "de": "Bus",
+  "es": "autobús",
+  "fr": "bus",
+  "level": "A1"
+ },
+ {
+  "tr": "tren",
+  "en": "train",
+  "de": "Zug",
+  "es": "tren",
+  "fr": "train",
+  "level": "A1"
+ },
+ {
+  "tr": "uçak",
+  "en": "airplane",
+  "de": "Flugzeug",
+  "es": "avión",
+  "fr": "avion",
+  "level": "A1"
+ },
+ {
+  "tr": "bisiklet",
+  "en": "bicycle",
+  "de": "Fahrrad",
+  "es": "bicicleta",
+  "fr": "vélo",
+  "level": "A1"
+ },
+ {
+  "tr": "köpek",
+  "en": "dog",
+  "de": "Hund",
+  "es": "perro",
+  "fr": "chien",
+  "level": "A1"
+ },
+ {
+  "tr": "kedi",
+  "en": "cat",
+  "de": "Katze",
+  "es": "gato",
+  "fr": "chat",
+  "level": "A1"
+ },
+ {
+  "tr": "kuş",
+  "en": "bird",
+  "de": "Vogel",
+  "es": "pájaro",
+  "fr": "oiseau",
+  "level": "A1"
+ },
+ {
+  "tr": "at",
+  "en": "horse",
+  "de": "Pferd",
+  "es": "caballo",
+  "fr": "cheval",
+  "level": "A1"
+ },
+ {
+  "tr": "ağaç",
+  "en": "tree",
+  "de": "Baum",
+  "es": "árbol",
+  "fr": "arbre",
+  "level": "A1"
+ },
+ {
+  "tr": "çiçek",
+  "en": "flower",
+  "de": "Blume",
+  "es": "flor",
+  "fr": "fleur",
+  "level": "A1"
+ },
+ {
+  "tr": "güneş",
+  "en": "sun",
+  "de": "Sonne",
+  "es": "sol",
+  "fr": "soleil",
+  "level": "A1"
+ },
+ {
+  "tr": "ay",
+  "en": "moon",
+  "de": "Mond",
+  "es": "luna",
+  "fr": "lune",
+  "level": "A1"
+ },
+ {
+  "tr": "yıldız",
+  "en": "star",
+  "de": "Stern",
+  "es": "estrella",
+  "fr": "étoile",
+  "level": "A1"
+ },
+ {
+  "tr": "yağmur",
+  "en": "rain",
+  "de": "Regen",
+  "es": "lluvia",
+  "fr": "pluie",
+  "level": "A1"
+ },
+ {
+  "tr": "kar",
+  "en": "snow",
+  "de": "Schnee",
+  "es": "nieve",
+  "fr": "neige",
+  "level": "A1"
+ },
+ {
+  "tr": "rüzgar",
+  "en": "wind",
+  "de": "Wind",
+  "es": "viento",
+  "fr": "vent",
+  "level": "A1"
+ },
+ {
+  "tr": "deniz",
+  "en": "sea",
+  "de": "Meer",
+  "es": "mar",
+  "fr": "mer",
+  "level": "A1"
+ },
+ {
+  "tr": "dağ",
+  "en": "mountain",
+  "de": "Berg",
+  "es": "montaña",
+  "fr": "montagne",
+  "level": "A1"
+ },
+ {
+  "tr": "nehir",
+  "en": "river",
+  "de": "Fluss",
+  "es": "río",
+  "fr": "rivière",
+  "level": "A1"
+ },
+ {
+  "tr": "gün",
+  "en": "day",
+  "de": "Tag",
+  "es": "día",
+  "fr": "jour",
+  "level": "A1"
+ },
+ {
+  "tr": "gece",
+  "en": "night",
+  "de": "Nacht",
+  "es": "noche",
+  "fr": "nuit",
+  "level": "A1"
+ },
+ {
+  "tr": "sabah",
+  "en": "morning",
+  "de": "Morgen",
+  "es": "mañana",
+  "fr": "matin",
+  "level": "A1"
+ },
+ {
+  "tr": "akşam",
+  "en": "evening",
+  "de": "Abend",
+  "es": "tarde",
+  "fr": "soir",
+  "level": "A1"
+ },
+ {
+  "tr": "bugün",
+  "en": "today",
+  "de": "heute",
+  "es": "hoy",
+  "fr": "aujourd'hui",
+  "level": "A1"
+ },
+ {
+  "tr": "yarın",
+  "en": "tomorrow",
+  "de": "morgen",
+  "es": "mañana",
+  "fr": "demain",
+  "level": "A1"
+ },
+ {
+  "tr": "dün",
+  "en": "yesterday",
+  "de": "gestern",
+  "es": "ayer",
+  "fr": "hier",
+  "level": "A1"
+ },
+ {
+  "tr": "hafta",
+  "en": "week",
+  "de": "Woche",
+  "es": "semana",
+  "fr": "semaine",
+  "level": "A1"
+ },
+ {
+  "tr": "ay (takvim)",
+  "en": "month",
+  "de": "Monat",
+  "es": "mes",
+  "fr": "mois",
+  "level": "A1"
+ },
+ {
+  "tr": "yıl",
+  "en": "year",
+  "de": "Jahr",
+  "es": "año",
+  "fr": "an",
+  "level": "A1"
+ },
+ {
+  "tr": "saat",
+  "en": "hour",
+  "de": "Stunde",
+  "es": "hora",
+  "fr": "heure",
+  "level": "A1"
+ },
+ {
+  "tr": "zaman",
+  "en": "time",
+  "de": "Zeit",
+  "es": "tiempo",
+  "fr": "temps",
+  "level": "A1"
+ },
+ {
+  "tr": "bir",
+  "en": "one",
+  "de": "eins",
+  "es": "uno",
+  "fr": "un",
+  "level": "A1"
+ },
+ {
+  "tr": "iki",
+  "en": "two",
+  "de": "zwei",
+  "es": "dos",
+  "fr": "deux",
+  "level": "A1"
+ },
+ {
+  "tr": "üç",
+  "en": "three",
+  "de": "drei",
+  "es": "tres",
+  "fr": "trois",
+  "level": "A1"
+ },
+ {
+  "tr": "dört",
+  "en": "four",
+  "de": "vier",
+  "es": "cuatro",
+  "fr": "quatre",
+  "level": "A1"
+ },
+ {
+  "tr": "beş",
+  "en": "five",
+  "de": "fünf",
+  "es": "cinco",
+  "fr": "cinq",
+  "level": "A1"
+ },
+ {
+  "tr": "on",
+  "en": "ten",
+  "de": "zehn",
+  "es": "diez",
+  "fr": "dix",
+  "level": "A1"
+ },
+ {
+  "tr": "kırmızı",
+  "en": "red",
+  "de": "rot",
+  "es": "rojo",
+  "fr": "rouge",
+  "level": "A1"
+ },
+ {
+  "tr": "mavi",
+  "en": "blue",
+  "de": "blau",
+  "es": "azul",
+  "fr": "bleu",
+  "level": "A1"
+ },
+ {
+  "tr": "yeşil",
+  "en": "green",
+  "de": "grün",
+  "es": "verde",
+  "fr": "vert",
+  "level": "A1"
+ },
+ {
+  "tr": "sarı",
+  "en": "yellow",
+  "de": "gelb",
+  "es": "amarillo",
+  "fr": "jaune",
+  "level": "A1"
+ },
+ {
+  "tr": "siyah",
+  "en": "black",
+  "de": "schwarz",
+  "es": "negro",
+  "fr": "noir",
+  "level": "A1"
+ },
+ {
+  "tr": "beyaz",
+  "en": "white",
+  "de": "weiß",
+  "es": "blanco",
+  "fr": "blanc",
+  "level": "A1"
+ },
+ {
+  "tr": "büyük",
+  "en": "big",
+  "de": "groß",
+  "es": "grande",
+  "fr": "grand",
+  "level": "A1"
+ },
+ {
+  "tr": "küçük",
+  "en": "small",
+  "de": "klein",
+  "es": "pequeño",
+  "fr": "petit",
+  "level": "A1"
+ },
+ {
+  "tr": "güzel",
+  "en": "beautiful",
+  "de": "schön",
+  "es": "hermoso",
+  "fr": "beau",
+  "level": "A1"
+ },
+ {
+  "tr": "iyi",
+  "en": "good",
+  "de": "gut",
+  "es": "bueno",
+  "fr": "bon",
+  "level": "A1"
+ },
+ {
+  "tr": "kötü",
+  "en": "bad",
+  "de": "schlecht",
+  "es": "malo",
+  "fr": "mauvais",
+  "level": "A1"
+ },
+ {
+  "tr": "yeni",
+  "en": "new",
+  "de": "neu",
+  "es": "nuevo",
+  "fr": "nouveau",
+  "level": "A1"
+ },
+ {
+  "tr": "eski",
+  "en": "old",
+  "de": "alt",
+  "es": "viejo",
+  "fr": "vieux",
+  "level": "A1"
+ },
+ {
+  "tr": "sıcak",
+  "en": "hot",
+  "de": "heiß",
+  "es": "caliente",
+  "fr": "chaud",
+  "level": "A1"
+ },
+ {
+  "tr": "soğuk",
+  "en": "cold",
+  "de": "kalt",
+  "es": "frío",
+  "fr": "froid",
+  "level": "A1"
+ },
+ {
+  "tr": "hızlı",
+  "en": "fast",
+  "de": "schnell",
+  "es": "rápido",
+  "fr": "rapide",
+  "level": "A1"
+ },
+ {
+  "tr": "yavaş",
+  "en": "slow",
+  "de": "langsam",
+  "es": "lento",
+  "fr": "lent",
+  "level": "A1"
+ },
+ {
+  "tr": "mutlu",
+  "en": "happy",
+  "de": "glücklich",
+  "es": "feliz",
+  "fr": "heureux",
+  "level": "A1"
+ },
+ {
+  "tr": "üzgün",
+  "en": "sad",
+  "de": "traurig",
+  "es": "triste",
+  "fr": "triste",
+  "level": "A1"
+ },
+ {
+  "tr": "yorgun",
+  "en": "tired",
+  "de": "müde",
+  "es": "cansado",
+  "fr": "fatigué",
+  "level": "A1"
+ },
+ {
+  "tr": "aç",
+  "en": "hungry",
+  "de": "hungrig",
+  "es": "hambriento",
+  "fr": "affamé",
+  "level": "A1"
+ },
+ {
+  "tr": "olmak",
+  "en": "to be",
+  "de": "sein",
+  "es": "ser",
+  "fr": "être",
+  "level": "A1"
+ },
+ {
+  "tr": "sahip olmak",
+  "en": "to have",
+  "de": "haben",
+  "es": "tener",
+  "fr": "avoir",
+  "level": "A1"
+ },
+ {
+  "tr": "yapmak",
+  "en": "to do",
+  "de": "machen",
+  "es": "hacer",
+  "fr": "faire",
+  "level": "A1"
+ },
+ {
+  "tr": "gitmek",
+  "en": "to go",
+  "de": "gehen",
+  "es": "ir",
+  "fr": "aller",
+  "level": "A1"
+ },
+ {
+  "tr": "gelmek",
+  "en": "to come",
+  "de": "kommen",
+  "es": "venir",
+  "fr": "venir",
+  "level": "A1"
+ },
+ {
+  "tr": "görmek",
+  "en": "to see",
+  "de": "sehen",
+  "es": "ver",
+  "fr": "voir",
+  "level": "A1"
+ },
+ {
+  "tr": "yemek yemek",
+  "en": "to eat",
+  "de": "essen",
+  "es": "comer",
+  "fr": "manger",
+  "level": "A1"
+ },
+ {
+  "tr": "içmek",
+  "en": "to drink",
+  "de": "trinken",
+  "es": "beber",
+  "fr": "boire",
+  "level": "A1"
+ },
+ {
+  "tr": "uyumak",
+  "en": "to sleep",
+  "de": "schlafen",
+  "es": "dormir",
+  "fr": "dormir",
+  "level": "A1"
+ },
+ {
+  "tr": "okumak",
+  "en": "to read",
+  "de": "lesen",
+  "es": "leer",
+  "fr": "lire",
+  "level": "A1"
+ },
+ {
+  "tr": "yazmak",
+  "en": "to write",
+  "de": "schreiben",
+  "es": "escribir",
+  "fr": "écrire",
+  "level": "A1"
+ },
+ {
+  "tr": "konuşmak",
+  "en": "to speak",
+  "de": "sprechen",
+  "es": "hablar",
+  "fr": "parler",
+  "level": "A1"
+ },
+ {
+  "tr": "sevmek",
+  "en": "to love",
+  "de": "lieben",
+  "es": "amar",
+  "fr": "aimer",
+  "level": "A1"
+ },
+ {
+  "tr": "istemek",
+  "en": "to want",
+  "de": "wollen",
+  "es": "querer",
+  "fr": "vouloir",
+  "level": "A1"
+ },
+ {
+  "tr": "bilmek",
+  "en": "to know",
+  "de": "wissen",
+  "es": "saber",
+  "fr": "savoir",
+  "level": "A1"
+ },
+ {
+  "tr": "öğrenmek",
+  "en": "to learn",
+  "de": "lernen",
+  "es": "aprender",
+  "fr": "apprendre",
+  "level": "A1"
+ },
+ {
+  "tr": "çalışmak",
+  "en": "to work",
+  "de": "arbeiten",
+  "es": "trabajar",
+  "fr": "travailler",
+  "level": "A1"
+ },
+ {
+  "tr": "yardım",
+  "en": "help",
+  "de": "Hilfe",
+  "es": "ayuda",
+  "fr": "aide",
+  "level": "A1"
+ },
+ {
+  "tr": "sevgi",
+  "en": "love",
+  "de": "Liebe",
+  "es": "amor",
+  "fr": "amour",
+  "level": "A1"
+ },
+ {
+  "tr": "hayat",
+  "en": "life",
+  "de": "Leben",
+  "es": "vida",
+  "fr": "vie",
+  "level": "A1"
+ },
+ {
+  "tr": "dünya",
+  "en": "world",
+  "de": "Welt",
+  "es": "mundo",
+  "fr": "monde",
+  "level": "A1"
+ },
+ {
+  "tr": "uyuklamak",
+  "en": "to doze off",
+  "de": "einnicken",
+  "es": "quedarse dormido",
+  "fr": "s'assoupir",
+  "level": "B1"
+ },
+ {
+  "tr": "üstesinden gelmek",
+  "en": "to overcome",
+  "de": "überwinden",
+  "es": "superar",
+  "fr": "surmonter",
+  "level": "B1"
+ },
+ {
+  "tr": "çaba",
+  "en": "effort",
+  "de": "Anstrengung",
+  "es": "esfuerzo",
+  "fr": "effort",
+  "level": "B1"
+ },
+ {
+  "tr": "başarı",
+  "en": "success",
+  "de": "Erfolg",
+  "es": "éxito",
+  "fr": "succès",
+  "level": "B1"
+ },
+ {
+  "tr": "karar",
+  "en": "decision",
+  "de": "Entscheidung",
+  "es": "decisión",
+  "fr": "décision",
+  "level": "B1"
+ },
+ {
+  "tr": "ilişki",
+  "en": "relationship",
+  "de": "Beziehung",
+  "es": "relación",
+  "fr": "relation",
+  "level": "B1"
+ },
+ {
+  "tr": "gelişmek",
+  "en": "to improve",
+  "de": "sich verbessern",
+  "es": "mejorar",
+  "fr": "s'améliorer",
+  "level": "B1"
+ },
+ {
+  "tr": "özgürlük",
+  "en": "freedom",
+  "de": "Freiheit",
+  "es": "libertad",
+  "fr": "liberté",
+  "level": "B1"
+ },
+ {
+  "tr": "deneyim",
+  "en": "experience",
+  "de": "Erfahrung",
+  "es": "experiencia",
+  "fr": "expérience",
+  "level": "B1"
+ },
+ {
+  "tr": "sorumluluk",
+  "en": "responsibility",
+  "de": "Verantwortung",
+  "es": "responsabilidad",
+  "fr": "responsabilité",
+  "level": "B1"
+ },
+ {
+  "tr": "alışkanlık",
+  "en": "habit",
+  "de": "Gewohnheit",
+  "es": "hábito",
+  "fr": "habitude",
+  "level": "B1"
+ },
+ {
+  "tr": "endişe",
+  "en": "worry",
+  "de": "Sorge",
+  "es": "preocupación",
+  "fr": "souci",
+  "level": "B1"
+ },
+ {
+  "tr": "fırsat",
+  "en": "opportunity",
+  "de": "Gelegenheit",
+  "es": "oportunidad",
+  "fr": "occasion",
+  "level": "B1"
+ },
+ {
+  "tr": "sürdürmek",
+  "en": "to maintain",
+  "de": "aufrechterhalten",
+  "es": "mantener",
+  "fr": "maintenir",
+  "level": "B1"
+ },
+ {
+  "tr": "hatırlamak",
+  "en": "to remember",
+  "de": "sich erinnern",
+  "es": "recordar",
+  "fr": "se souvenir",
+  "level": "B1"
+ },
+ {
+  "tr": "unutmak",
+  "en": "to forget",
+  "de": "vergessen",
+  "es": "olvidar",
+  "fr": "oublier",
+  "level": "B1"
+ },
+ {
+  "tr": "anlamak",
+  "en": "to understand",
+  "de": "verstehen",
+  "es": "entender",
+  "fr": "comprendre",
+  "level": "B1"
+ },
+ {
+  "tr": "düşünmek",
+  "en": "to think",
+  "de": "denken",
+  "es": "pensar",
+  "fr": "penser",
+  "level": "B1"
+ },
+ {
+  "tr": "umut",
+  "en": "hope",
+  "de": "Hoffnung",
+  "es": "esperanza",
+  "fr": "espoir",
+  "level": "B1"
+ },
+ {
+  "tr": "güven",
+  "en": "trust",
+  "de": "Vertrauen",
+  "es": "confianza",
+  "fr": "confiance",
+  "level": "B1"
+ }
+]

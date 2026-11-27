@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
-import { LANGS, Lang } from './src/words';
+import { LANGS, LEVELS, Lang, Level } from './src/words';
 import { DEFAULTS, Settings, loadSettings, saveSettings } from './src/storage';
 import { ensurePermission, rescheduleAll } from './src/scheduler';
 
@@ -42,6 +42,12 @@ export default function App() {
     update({ langs: has ? s.langs.filter((l) => l !== code) : [...s.langs, code] });
   };
 
+  const toggleLevel = (lv: Level) => {
+    const has = s.levels.includes(lv);
+    if (has && s.levels.length === 1) return;
+    update({ levels: has ? s.levels.filter((x) => x !== lv) : [...s.levels, lv] });
+  };
+
   if (!ready) return null;
 
   return (
@@ -66,6 +72,16 @@ export default function App() {
             </Pressable>
           );
         })}
+      </View>
+
+      <Text style={styles.section}>Seviye</Text>
+      <View style={styles.chips}>
+        {LEVELS.map((lv) => (
+          <Pressable key={lv} onPress={() => toggleLevel(lv)}
+            style={[styles.chip, s.levels.includes(lv) && styles.chipOn]}>
+            <Text style={styles.chipText}>{lv === 'A1' ? 'Başlangıç (A1)' : 'Orta (B1)'}</Text>
+          </Pressable>
+        ))}
       </View>
 
       <Text style={styles.section}>Sıklık</Text>

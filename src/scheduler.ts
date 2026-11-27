@@ -49,10 +49,13 @@ export async function rescheduleAll(s: Settings) {
 
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const times = nextTimes(s, MAX);
-  const start = Math.floor(Math.random() * WORDS.length);
+  const pool = WORDS.filter((w) => s.levels.includes(w.level));
+  if (pool.length === 0) return;
+  // Karıştır ki her seferinde aynı sıra gelmesin
+  const shuffled = [...pool].sort(() => Math.random() - 0.5);
 
   for (let i = 0; i < times.length; i++) {
-    const w = WORDS[(start + i) % WORDS.length];
+    const w = shuffled[i % shuffled.length];
     const [main, ...rest] = s.langs;
     await Notifications.scheduleNotificationAsync({
       content: {

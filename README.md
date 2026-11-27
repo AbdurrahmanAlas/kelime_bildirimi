@@ -9,3 +9,13 @@ Kilit ekranına çok dilli kelime bildirimi gönderen Expo (React Native) uygula
 Çalıştırma: `npm install && npx expo start`
 
 Yapılacaklar: ana ekran/kilit ekranı widget'ı, büyük kelime listesi, EAS Build ve mağaza yayını.
+
+## Derleme (EAS Build)
+
+1. expo.dev'de ücretsiz hesap aç → Account settings → Access tokens → token oluştur.
+2. GitHub repo → Settings → Secrets and variables → Actions → `EXPO_TOKEN` adıyla ekle.
+3. Actions → "EAS Build" → Run workflow (android + preview = telefona kurulabilen APK).
+4. Build bitince expo.dev'deki build sayfasından APK'yı indir.
+
+iOS için Apple Developer hesabı gerekir (EAS kimlik bilgilerini ilk build'de ister).
+Paket adı: `app.json` içindeki `com.example.kelimeapp` değerini kendi adınla değiştir.

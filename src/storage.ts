@@ -1,11 +1,12 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Lang } from './words';
+import { Lang, Level } from './words';
 
 export type Settings = {
   langs: Lang[];          // seçilen diller (2-5)
   intervalMin: number;    // bildirim aralığı (dakika)
   startHour: number;      // günlük başlangıç saati
   endHour: number;        // günlük bitiş saati
+  levels: Level[];        // kelime seviyeleri
   enabled: boolean;
 };
 
@@ -14,6 +15,7 @@ export const DEFAULTS: Settings = {
   intervalMin: 60,
   startHour: 9,
   endHour: 23,
+  levels: ['A1'],
   enabled: false,
 };
 
