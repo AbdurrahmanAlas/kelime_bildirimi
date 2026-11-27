@@ -2,7 +2,7 @@ import React from 'react';
 import { Alert, Platform, Pressable, Switch, Text, View } from 'react-native';
 import { requestPinWidget } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
-import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level } from '../words';
+import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level, tx } from '../words';
 import { LANG_COLORS, C } from '../theme';
 import { formatWord } from '../scheduler';
 import { wordAt } from '../wordPicker';
@@ -59,7 +59,7 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
         <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
         <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{fmt?.title ?? '—'}</Text>
         {st.langs.slice(1).map((l) => (
-          <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w?.[l] ?? ''}</Text>
+          <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
         ))}
       </LinearGradient>
 
@@ -96,7 +96,7 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
         </Row>
       </Card>
 
-      <Card title="Seviye" hint="Bir ya da birkaç seviye seç">
+      <Card title="Seviye" hint={st.langs.some((l) => l === 'es' || l === 'fr') ? "Bir ya da birkaç seviye seç. Not: 'Sık kullanılan 1000' kelimelerinin İspanyolca ve Fransızcası henüz yok, o dillerle sadece A1-B2 kelimeleri gelir." : "Bir ya da birkaç seviye seç"}>
         <Row>
           {LEVELS.map((lv) => (
             <Chip key={lv} accent={t.accent} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />

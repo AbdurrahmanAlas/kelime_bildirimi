@@ -1,7 +1,7 @@
 import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
-import { Word } from '../words';
+import { Word, tx } from '../words';
 import { MAIN_SIZE, REST_SIZE, bgSpec, langColor } from '../appearance';
 
 type Hex = `#${string}`;
@@ -51,7 +51,7 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
               }}
             >
               <TextWidget
-                text={word[main]}
+                text={tx(word, main)}
                 maxLines={newest ? 2 : 1}
                 style={{
                   fontSize: Math.round(MAIN_SIZE * k * scale),
@@ -64,7 +64,7 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
               {rest.map((l) => (
                 <TextWidget
                   key={l}
-                  text={word[l]}
+                  text={tx(word, l)}
                   maxLines={1}
                   style={{
                     fontSize: Math.round(REST_SIZE * k * scale),

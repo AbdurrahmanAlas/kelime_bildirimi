@@ -21,6 +21,7 @@ export type Settings = {
   langColors: Partial<Record<Lang, string>>; // dil renkleri (boşsa varsayılan)
   shadow: boolean;        // yazı gölgesi
   align: 'left' | 'center';
+  dataVersion?: number;   // veri/ayar geçişleri için
 };
 
 export const DEFAULTS: Settings = {
@@ -28,7 +29,7 @@ export const DEFAULTS: Settings = {
   intervalMin: 60,
   startHour: 9,
   endHour: 23,
-  levels: ['A1', 'A2'],
+  levels: ['A1', 'A2', 'TOP'],
   theme: 'sunset',
   enabled: false,
   visibleCount: 3,
@@ -39,13 +40,21 @@ export const DEFAULTS: Settings = {
   langColors: {},
   shadow: true,
   align: 'center',
+  dataVersion: 2,
 };
 
 const KEY = 'settings.v1';
 
 export async function loadSettings(): Promise<Settings> {
   const raw = await AsyncStorage.getItem(KEY);
-  return raw ? { ...DEFAULTS, ...JSON.parse(raw) } : DEFAULTS;
+  if (!raw) return DEFAULTS;
+  const saved = { ...DEFAULTS, ...JSON.parse(raw) } as Settings;
+  // v2: yeni "Sık kullanılan 1000" kelimeleri mevcut kullanıcıların döngüsüne de eklenir
+  if ((JSON.parse(raw).dataVersion ?? 1) < 2) {
+    if (!saved.levels.includes('TOP')) saved.levels = [...saved.levels, 'TOP'];
+    saved.dataVersion = 2;
+  }
+  return saved;
 }
 
 export async function saveSettings(s: Settings) {

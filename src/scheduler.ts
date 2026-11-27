@@ -1,7 +1,7 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import { Settings } from './storage';
-import { Word } from './words';
+import { Word, tx } from './words';
 import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
 
@@ -53,8 +53,8 @@ export async function permissionGranted(): Promise<boolean> {
 export function formatWord(w: Word, s: Settings) {
   const [main, ...rest] = s.langs;
   return {
-    title: w[main],
-    body: rest.map((l) => w[l]).join('\n'),
+    title: tx(w, main),
+    body: rest.map((l) => tx(w, l)).join('\n'),
   };
 }
 

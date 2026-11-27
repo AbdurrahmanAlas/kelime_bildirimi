@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
-import { LANGS, LEVEL_LABEL, WORDS } from '../words';
+import { LANGS, LEVEL_LABEL, WORDS, hasAll, tx } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
 import { Card } from '../ui';
@@ -8,11 +8,11 @@ import { ScreenProps } from './types';
 
 export function Library({ st }: ScreenProps) {
   const [q, setQ] = useState('');
-  const pool = useMemo(() => WORDS.filter((w) => st.levels.includes(w.level)), [st.levels]);
+  const pool = useMemo(() => WORDS.filter((w) => st.levels.includes(w.level) && hasAll(w, st.langs)), [st.levels]);
   const shown = useMemo(() => {
     const needle = q.trim().toLowerCase();
     const list = needle
-      ? pool.filter((w) => LANGS.some((lg) => w[lg.code].toLowerCase().includes(needle)))
+      ? pool.filter((w) => LANGS.some((lg) => tx(w, lg.code).toLowerCase().includes(needle)))
       : pool;
     return list.slice(0, 150);
   }, [pool, q]);
@@ -20,7 +20,7 @@ export function Library({ st }: ScreenProps) {
   return (
     <>
       <Text style={s.title}>Kelimeler</Text>
-      <Text style={s.sub}>{pool.length} kelime · seçili seviyeler: {st.levels.map((x) => LEVEL_LABEL[x].split(' · ')[1]).join(', ')}</Text>
+      <Text style={s.sub}>{pool.length} kelime · seçili seviyeler: {st.levels.map((x) => (LEVEL_LABEL[x].split(' · ')[1] ?? 'TOP')).join(', ')}</Text>
       <TextInput
         value={q}
         onChangeText={setQ}
@@ -31,7 +31,7 @@ export function Library({ st }: ScreenProps) {
       {shown.map((w, i) => (
         <Card key={w.en + i}>
           {st.langs.map((l, idx) => (
-            <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{w[l]}</Text>
+            <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{tx(w, l)}</Text>
           ))}
           <Text style={s.level}>{w.level}</Text>
         </Card>

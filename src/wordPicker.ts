@@ -1,8 +1,8 @@
 import { Settings } from './storage';
-import { WORDS, Word } from './words';
+import { WORDS, Word, hasAll } from './words';
 
 export function poolFor(s: Settings): Word[] {
-  return WORDS.filter((w) => s.levels.includes(w.level));
+  return WORDS.filter((w) => s.levels.includes(w.level) && hasAll(w, s.langs));
 }
 
 function gcd(a: number, b: number): number {

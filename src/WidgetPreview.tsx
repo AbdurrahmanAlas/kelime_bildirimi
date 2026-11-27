@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
-import { Word } from './words';
+import { Word, tx } from './words';
 import { MAIN_SIZE, REST_SIZE, bgSpec, langColor } from './appearance';
 
 /** Widget'ın telefonda nasıl görüneceğini, sahte bir duvar kâğıdı üstünde gösterir. */
@@ -21,11 +21,11 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     return (
       <View key={word.en} style={{ alignItems, marginTop: i === 0 ? 0 : 8 }}>
         <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale, color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
-          {word[main]}
+          {tx(word, main)}
         </Text>
         {rest.map((l) => (
           <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k * scale, color: `${langColor(st, l)}${fade}`, textAlign: st.align }]}>
-            {word[l]}
+            {tx(word, l)}
           </Text>
         ))}
       </View>

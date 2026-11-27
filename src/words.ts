@@ -10,15 +10,23 @@ export const LANGS: { code: Lang; name: string }[] = [
 
 import data from '../data/words.json';
 
-export type Level = 'A1' | 'A2' | 'B1' | 'B2';
-export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2'];
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'TOP';
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'TOP'];
 export const LEVEL_LABEL: Record<Level, string> = {
   A1: 'Başlangıç · A1',
   A2: 'Temel · A2',
   B1: 'Orta · B1',
   B2: 'İleri · B2',
+  TOP: 'Sık kullanılan 1000',
 };
 
-export type Word = Record<Lang, string> & { level: Level };
+// es ve fr bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.
+export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; level: Level };
+
+/** Kelimenin seçili dildeki karşılığı (yoksa boş). */
+export const tx = (w: Word, l: Lang): string => w[l] ?? '';
+
+/** Seçili dillerin hepsinde çevirisi olan kelime mi? */
+export const hasAll = (w: Word, langs: Lang[]): boolean => langs.every((l) => !!w[l]);
 
 export const WORDS = data as Word[];

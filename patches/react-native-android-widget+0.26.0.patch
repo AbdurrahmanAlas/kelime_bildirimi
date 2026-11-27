@@ -1,5 +1,5 @@
 diff --git a/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java b/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java
-index f1e16e7..afa87ed 100644
+index f1e16e7..2fa86aa 100644
 --- a/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java
 +++ b/node_modules/react-native-android-widget/android/src/main/java/com/reactnativeandroidwidget/RNWidgetProvider.java
 @@ -1,10 +1,13 @@
@@ -16,7 +16,7 @@ index f1e16e7..afa87ed 100644
  import android.os.Bundle;
  
  import androidx.work.Data;
-@@ -35,6 +38,30 @@ public class RNWidgetProvider extends AppWidgetProvider {
+@@ -35,6 +38,32 @@ public class RNWidgetProvider extends AppWidgetProvider {
              Data data = RNWidgetJsCommunication.buildData(context, getClass().getSimpleName(), widgetId, widgetAction);
              RNWidgetJsCommunication.startBackgroundTask(context, data);
          }
@@ -35,7 +35,9 @@ index f1e16e7..afa87ed 100644
 +            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
 +            if (Build.VERSION.SDK_INT >= 23) flags |= PendingIntent.FLAG_IMMUTABLE;
 +            PendingIntent pending = PendingIntent.getBroadcast(context, 7311, tick, flags);
-+            long triggerAt = System.currentTimeMillis() + 5L * 60L * 1000L;
++            // Saat ızgarasına hizalı: :00, :05, :10 ... (kelime dilimleriyle aynı anda yenilenir)
++            long step = 5L * 60L * 1000L;
++            long triggerAt = ((System.currentTimeMillis() / step) + 1L) * step + 3000L;
 +            if (Build.VERSION.SDK_INT >= 23) {
 +                alarmManager.setAndAllowWhileIdle(AlarmManager.RTC, triggerAt, pending);
 +            } else {
