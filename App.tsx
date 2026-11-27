@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, AppState, Linking, Pressable, ScrollView, StatusBar as RNStatusBar, StyleSheet, Text, View } from 'react-native';
+import { Alert, AppState, Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
+import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { DEFAULTS, Settings, loadSettings, saveSettings } from './src/storage';
 import {
   ensurePermission, permissionGranted, rescheduleAll, scheduledCount, sendTest,
@@ -23,6 +24,15 @@ const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] =
 ];
 
 export default function App() {
+  return (
+    <SafeAreaProvider>
+      <Main />
+    </SafeAreaProvider>
+  );
+}
+
+function Main() {
+  const insets = useSafeAreaInsets();
   const [st, setSt] = useState<Settings>(DEFAULTS);
   const [ready, setReady] = useState(false);
   const [tab, setTab] = useState<Tab>('home');
@@ -72,7 +82,7 @@ export default function App() {
   const props = { st, t, update };
 
   return (
-    <LinearGradient colors={[t.bg1, t.bg2]} style={s.root}>
+    <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
       <StatusBar style="light" />
       <ScrollView contentContainerStyle={s.content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
         {tab === 'home' && <Home {...props} count={count} />}
@@ -81,7 +91,7 @@ export default function App() {
         {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} />}
       </ScrollView>
 
-      <View style={s.tabBar}>
+      <View style={[s.tabBar, { paddingBottom: Math.max(insets.bottom, 12) }]}>
         {TABS.map((x) => {
           const on = tab === x.id;
           return (
@@ -97,9 +107,9 @@ export default function App() {
 }
 
 const s = StyleSheet.create({
-  root: { flex: 1, paddingTop: RNStatusBar.currentHeight ?? 44 },
+  root: { flex: 1 },
   content: { padding: 20, paddingBottom: 24 },
-  tabBar: { flexDirection: 'row', backgroundColor: 'rgba(0,0,0,0.35)', borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.1)', paddingTop: 8, paddingBottom: 14 },
+  tabBar: { flexDirection: 'row', backgroundColor: 'rgba(0,0,0,0.35)', borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.1)', paddingTop: 10 },
   tab: { flex: 1, alignItems: 'center', gap: 2 },
   tabText: { color: 'rgba(255,255,255,0.55)', fontSize: 11, fontWeight: '600' },
 });

@@ -92,6 +92,12 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
         </Row>
       </Card>
 
+      <Card title="Yazı boyutu" hint="Widget ve bildirimdeki kelimeleri büyütüp küçültür. Daha fazla ayar için Görünüm sekmesi.">
+        <Stepper valueText={`%${Math.round(st.fontScale * 100)}`}
+          onMinus={() => update({ fontScale: Math.round(Math.max(0.6, st.fontScale - 0.1) * 10) / 10 })}
+          onPlus={() => update({ fontScale: Math.round(Math.min(2.0, st.fontScale + 0.1) * 10) / 10 })} />
+      </Card>
+
       <Card title="Ekranda kalacak kelime" hint={st.visibleCount > 0
         ? `Aynı anda en fazla ${st.visibleCount} kelime görünür, eskiler kendiliğinden silinir (döngü)`
         : 'Sınırsız: bildirimler sen silene kadar birikir'}>
