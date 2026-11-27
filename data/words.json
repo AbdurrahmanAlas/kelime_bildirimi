@@ -1110,5 +1110,2941 @@
   "es": "confianza",
   "fr": "confiance",
   "level": "B1"
+ },
+ {
+  "tr": "alışveriş",
+  "en": "shopping",
+  "de": "Einkaufen",
+  "es": "compras",
+  "fr": "achats",
+  "level": "A2"
+ },
+ {
+  "tr": "mağaza",
+  "en": "shop",
+  "de": "Geschäft",
+  "es": "tienda",
+  "fr": "magasin",
+  "level": "A2"
+ },
+ {
+  "tr": "pazar",
+  "en": "market",
+  "de": "Markt",
+  "es": "mercado",
+  "fr": "marché",
+  "level": "A2"
+ },
+ {
+  "tr": "fiyat",
+  "en": "price",
+  "de": "Preis",
+  "es": "precio",
+  "fr": "prix",
+  "level": "A2"
+ },
+ {
+  "tr": "pahalı",
+  "en": "expensive",
+  "de": "teuer",
+  "es": "caro",
+  "fr": "cher",
+  "level": "A2"
+ },
+ {
+  "tr": "ucuz",
+  "en": "cheap",
+  "de": "billig",
+  "es": "barato",
+  "fr": "bon marché",
+  "level": "A2"
+ },
+ {
+  "tr": "hastane",
+  "en": "hospital",
+  "de": "Krankenhaus",
+  "es": "hospital",
+  "fr": "hôpital",
+  "level": "A2"
+ },
+ {
+  "tr": "doktor",
+  "en": "doctor",
+  "de": "Arzt",
+  "es": "médico",
+  "fr": "médecin",
+  "level": "A2"
+ },
+ {
+  "tr": "ilaç",
+  "en": "medicine",
+  "de": "Medikament",
+  "es": "medicina",
+  "fr": "médicament",
+  "level": "A2"
+ },
+ {
+  "tr": "ağrı",
+  "en": "pain",
+  "de": "Schmerz",
+  "es": "dolor",
+  "fr": "douleur",
+  "level": "A2"
+ },
+ {
+  "tr": "baş",
+  "en": "head",
+  "de": "Kopf",
+  "es": "cabeza",
+  "fr": "tête",
+  "level": "A2"
+ },
+ {
+  "tr": "el",
+  "en": "hand",
+  "de": "Hand",
+  "es": "mano",
+  "fr": "main",
+  "level": "A2"
+ },
+ {
+  "tr": "ayak",
+  "en": "foot",
+  "de": "Fuß",
+  "es": "pie",
+  "fr": "pied",
+  "level": "A2"
+ },
+ {
+  "tr": "göz",
+  "en": "eye",
+  "de": "Auge",
+  "es": "ojo",
+  "fr": "œil",
+  "level": "A2"
+ },
+ {
+  "tr": "kulak",
+  "en": "ear",
+  "de": "Ohr",
+  "es": "oreja",
+  "fr": "oreille",
+  "level": "A2"
+ },
+ {
+  "tr": "burun",
+  "en": "nose",
+  "de": "Nase",
+  "es": "nariz",
+  "fr": "nez",
+  "level": "A2"
+ },
+ {
+  "tr": "ağız",
+  "en": "mouth",
+  "de": "Mund",
+  "es": "boca",
+  "fr": "bouche",
+  "level": "A2"
+ },
+ {
+  "tr": "diş",
+  "en": "tooth",
+  "de": "Zahn",
+  "es": "diente",
+  "fr": "dent",
+  "level": "A2"
+ },
+ {
+  "tr": "kalp",
+  "en": "heart",
+  "de": "Herz",
+  "es": "corazón",
+  "fr": "cœur",
+  "level": "A2"
+ },
+ {
+  "tr": "sağlık",
+  "en": "health",
+  "de": "Gesundheit",
+  "es": "salud",
+  "fr": "santé",
+  "level": "A2"
+ },
+ {
+  "tr": "hasta",
+  "en": "sick",
+  "de": "krank",
+  "es": "enfermo",
+  "fr": "malade",
+  "level": "A2"
+ },
+ {
+  "tr": "havaalanı",
+  "en": "airport",
+  "de": "Flughafen",
+  "es": "aeropuerto",
+  "fr": "aéroport",
+  "level": "A2"
+ },
+ {
+  "tr": "istasyon",
+  "en": "station",
+  "de": "Bahnhof",
+  "es": "estación",
+  "fr": "gare",
+  "level": "A2"
+ },
+ {
+  "tr": "bilet",
+  "en": "ticket",
+  "de": "Fahrkarte",
+  "es": "billete",
+  "fr": "billet",
+  "level": "A2"
+ },
+ {
+  "tr": "valiz",
+  "en": "suitcase",
+  "de": "Koffer",
+  "es": "maleta",
+  "fr": "valise",
+  "level": "A2"
+ },
+ {
+  "tr": "otel",
+  "en": "hotel",
+  "de": "Hotel",
+  "es": "hotel",
+  "fr": "hôtel",
+  "level": "A2"
+ },
+ {
+  "tr": "rezervasyon",
+  "en": "reservation",
+  "de": "Reservierung",
+  "es": "reserva",
+  "fr": "réservation",
+  "level": "A2"
+ },
+ {
+  "tr": "harita",
+  "en": "map",
+  "de": "Karte",
+  "es": "mapa",
+  "fr": "carte",
+  "level": "A2"
+ },
+ {
+  "tr": "yolculuk",
+  "en": "journey",
+  "de": "Reise",
+  "es": "viaje",
+  "fr": "voyage",
+  "level": "A2"
+ },
+ {
+  "tr": "tatil",
+  "en": "holiday",
+  "de": "Urlaub",
+  "es": "vacaciones",
+  "fr": "vacances",
+  "level": "A2"
+ },
+ {
+  "tr": "plaj",
+  "en": "beach",
+  "de": "Strand",
+  "es": "playa",
+  "fr": "plage",
+  "level": "A2"
+ },
+ {
+  "tr": "göl",
+  "en": "lake",
+  "de": "See",
+  "es": "lago",
+  "fr": "lac",
+  "level": "A2"
+ },
+ {
+  "tr": "orman",
+  "en": "forest",
+  "de": "Wald",
+  "es": "bosque",
+  "fr": "forêt",
+  "level": "A2"
+ },
+ {
+  "tr": "bahçe",
+  "en": "garden",
+  "de": "Garten",
+  "es": "jardín",
+  "fr": "jardin",
+  "level": "A2"
+ },
+ {
+  "tr": "köprü",
+  "en": "bridge",
+  "de": "Brücke",
+  "es": "puente",
+  "fr": "pont",
+  "level": "A2"
+ },
+ {
+  "tr": "müze",
+  "en": "museum",
+  "de": "Museum",
+  "es": "museo",
+  "fr": "musée",
+  "level": "A2"
+ },
+ {
+  "tr": "kütüphane",
+  "en": "library",
+  "de": "Bibliothek",
+  "es": "biblioteca",
+  "fr": "bibliothèque",
+  "level": "A2"
+ },
+ {
+  "tr": "restoran",
+  "en": "restaurant",
+  "de": "Restaurant",
+  "es": "restaurante",
+  "fr": "restaurant",
+  "level": "A2"
+ },
+ {
+  "tr": "hesap",
+  "en": "bill",
+  "de": "Rechnung",
+  "es": "cuenta",
+  "fr": "addition",
+  "level": "A2"
+ },
+ {
+  "tr": "kahvaltı",
+  "en": "breakfast",
+  "de": "Frühstück",
+  "es": "desayuno",
+  "fr": "petit-déjeuner",
+  "level": "A2"
+ },
+ {
+  "tr": "öğle yemeği",
+  "en": "lunch",
+  "de": "Mittagessen",
+  "es": "almuerzo",
+  "fr": "déjeuner",
+  "level": "A2"
+ },
+ {
+  "tr": "akşam yemeği",
+  "en": "dinner",
+  "de": "Abendessen",
+  "es": "cena",
+  "fr": "dîner",
+  "level": "A2"
+ },
+ {
+  "tr": "tatlı",
+  "en": "dessert",
+  "de": "Nachtisch",
+  "es": "postre",
+  "fr": "dessert",
+  "level": "A2"
+ },
+ {
+  "tr": "meyve",
+  "en": "fruit",
+  "de": "Obst",
+  "es": "fruta",
+  "fr": "fruit",
+  "level": "A2"
+ },
+ {
+  "tr": "sebze",
+  "en": "vegetable",
+  "de": "Gemüse",
+  "es": "verdura",
+  "fr": "légume",
+  "level": "A2"
+ },
+ {
+  "tr": "patates",
+  "en": "potato",
+  "de": "Kartoffel",
+  "es": "patata",
+  "fr": "pomme de terre",
+  "level": "A2"
+ },
+ {
+  "tr": "domates",
+  "en": "tomato",
+  "de": "Tomate",
+  "es": "tomate",
+  "fr": "tomate",
+  "level": "A2"
+ },
+ {
+  "tr": "şeker",
+  "en": "sugar",
+  "de": "Zucker",
+  "es": "azúcar",
+  "fr": "sucre",
+  "level": "A2"
+ },
+ {
+  "tr": "tuz",
+  "en": "salt",
+  "de": "Salz",
+  "es": "sal",
+  "fr": "sel",
+  "level": "A2"
+ },
+ {
+  "tr": "yağ",
+  "en": "oil",
+  "de": "Öl",
+  "es": "aceite",
+  "fr": "huile",
+  "level": "A2"
+ },
+ {
+  "tr": "pirinç",
+  "en": "rice",
+  "de": "Reis",
+  "es": "arroz",
+  "fr": "riz",
+  "level": "A2"
+ },
+ {
+  "tr": "çorba",
+  "en": "soup",
+  "de": "Suppe",
+  "es": "sopa",
+  "fr": "soupe",
+  "level": "A2"
+ },
+ {
+  "tr": "bıçak",
+  "en": "knife",
+  "de": "Messer",
+  "es": "cuchillo",
+  "fr": "couteau",
+  "level": "A2"
+ },
+ {
+  "tr": "kaşık",
+  "en": "spoon",
+  "de": "Löffel",
+  "es": "cuchara",
+  "fr": "cuillère",
+  "level": "A2"
+ },
+ {
+  "tr": "çatal",
+  "en": "fork",
+  "de": "Gabel",
+  "es": "tenedor",
+  "fr": "fourchette",
+  "level": "A2"
+ },
+ {
+  "tr": "tabak",
+  "en": "plate",
+  "de": "Teller",
+  "es": "plato",
+  "fr": "assiette",
+  "level": "A2"
+ },
+ {
+  "tr": "bardak",
+  "en": "glass",
+  "de": "Glas",
+  "es": "vaso",
+  "fr": "verre",
+  "level": "A2"
+ },
+ {
+  "tr": "şişe",
+  "en": "bottle",
+  "de": "Flasche",
+  "es": "botella",
+  "fr": "bouteille",
+  "level": "A2"
+ },
+ {
+  "tr": "gömlek",
+  "en": "shirt",
+  "de": "Hemd",
+  "es": "camisa",
+  "fr": "chemise",
+  "level": "A2"
+ },
+ {
+  "tr": "pantolon",
+  "en": "trousers",
+  "de": "Hose",
+  "es": "pantalón",
+  "fr": "pantalon",
+  "level": "A2"
+ },
+ {
+  "tr": "ayakkabı",
+  "en": "shoe",
+  "de": "Schuh",
+  "es": "zapato",
+  "fr": "chaussure",
+  "level": "A2"
+ },
+ {
+  "tr": "şapka",
+  "en": "hat",
+  "de": "Hut",
+  "es": "sombrero",
+  "fr": "chapeau",
+  "level": "A2"
+ },
+ {
+  "tr": "ceket",
+  "en": "jacket",
+  "de": "Jacke",
+  "es": "chaqueta",
+  "fr": "veste",
+  "level": "A2"
+ },
+ {
+  "tr": "çanta",
+  "en": "bag",
+  "de": "Tasche",
+  "es": "bolso",
+  "fr": "sac",
+  "level": "A2"
+ },
+ {
+  "tr": "anahtar",
+  "en": "key",
+  "de": "Schlüssel",
+  "es": "llave",
+  "fr": "clé",
+  "level": "A2"
+ },
+ {
+  "tr": "telefon",
+  "en": "telephone",
+  "de": "Telefon",
+  "es": "teléfono",
+  "fr": "téléphone",
+  "level": "A2"
+ },
+ {
+  "tr": "bilgisayar",
+  "en": "computer",
+  "de": "Computer",
+  "es": "ordenador",
+  "fr": "ordinateur",
+  "level": "A2"
+ },
+ {
+  "tr": "televizyon",
+  "en": "television",
+  "de": "Fernseher",
+  "es": "televisión",
+  "fr": "télévision",
+  "level": "A2"
+ },
+ {
+  "tr": "müzik",
+  "en": "music",
+  "de": "Musik",
+  "es": "música",
+  "fr": "musique",
+  "level": "A2"
+ },
+ {
+  "tr": "film",
+  "en": "film",
+  "de": "Film",
+  "es": "película",
+  "fr": "film",
+  "level": "A2"
+ },
+ {
+  "tr": "oyun",
+  "en": "game",
+  "de": "Spiel",
+  "es": "juego",
+  "fr": "jeu",
+  "level": "A2"
+ },
+ {
+  "tr": "spor",
+  "en": "sport",
+  "de": "Sport",
+  "es": "deporte",
+  "fr": "sport",
+  "level": "A2"
+ },
+ {
+  "tr": "futbol",
+  "en": "football",
+  "de": "Fußball",
+  "es": "fútbol",
+  "fr": "football",
+  "level": "A2"
+ },
+ {
+  "tr": "takım",
+  "en": "team",
+  "de": "Mannschaft",
+  "es": "equipo",
+  "fr": "équipe",
+  "level": "A2"
+ },
+ {
+  "tr": "şarkı",
+  "en": "song",
+  "de": "Lied",
+  "es": "canción",
+  "fr": "chanson",
+  "level": "A2"
+ },
+ {
+  "tr": "resim",
+  "en": "picture",
+  "de": "Bild",
+  "es": "imagen",
+  "fr": "image",
+  "level": "A2"
+ },
+ {
+  "tr": "fotoğraf",
+  "en": "photo",
+  "de": "Foto",
+  "es": "foto",
+  "fr": "photo",
+  "level": "A2"
+ },
+ {
+  "tr": "mektup",
+  "en": "letter",
+  "de": "Brief",
+  "es": "carta",
+  "fr": "lettre",
+  "level": "A2"
+ },
+ {
+  "tr": "haber",
+  "en": "news",
+  "de": "Nachricht",
+  "es": "noticia",
+  "fr": "nouvelle",
+  "level": "A2"
+ },
+ {
+  "tr": "soru",
+  "en": "question",
+  "de": "Frage",
+  "es": "pregunta",
+  "fr": "question",
+  "level": "A2"
+ },
+ {
+  "tr": "cevap",
+  "en": "answer",
+  "de": "Antwort",
+  "es": "respuesta",
+  "fr": "réponse",
+  "level": "A2"
+ },
+ {
+  "tr": "sorun",
+  "en": "problem",
+  "de": "Problem",
+  "es": "problema",
+  "fr": "problème",
+  "level": "A2"
+ },
+ {
+  "tr": "fikir",
+  "en": "idea",
+  "de": "Idee",
+  "es": "idea",
+  "fr": "idée",
+  "level": "A2"
+ },
+ {
+  "tr": "neden",
+  "en": "reason",
+  "de": "Grund",
+  "es": "razón",
+  "fr": "raison",
+  "level": "A2"
+ },
+ {
+  "tr": "örnek",
+  "en": "example",
+  "de": "Beispiel",
+  "es": "ejemplo",
+  "fr": "exemple",
+  "level": "A2"
+ },
+ {
+  "tr": "kelime",
+  "en": "word",
+  "de": "Wort",
+  "es": "palabra",
+  "fr": "mot",
+  "level": "A2"
+ },
+ {
+  "tr": "cümle",
+  "en": "sentence",
+  "de": "Satz",
+  "es": "frase",
+  "fr": "phrase",
+  "level": "A2"
+ },
+ {
+  "tr": "dil",
+  "en": "language",
+  "de": "Sprache",
+  "es": "idioma",
+  "fr": "langue",
+  "level": "A2"
+ },
+ {
+  "tr": "ülke",
+  "en": "country",
+  "de": "Land",
+  "es": "país",
+  "fr": "pays",
+  "level": "A2"
+ },
+ {
+  "tr": "köy",
+  "en": "village",
+  "de": "Dorf",
+  "es": "pueblo",
+  "fr": "village",
+  "level": "A2"
+ },
+ {
+  "tr": "komşu",
+  "en": "neighbour",
+  "de": "Nachbar",
+  "es": "vecino",
+  "fr": "voisin",
+  "level": "A2"
+ },
+ {
+  "tr": "misafir",
+  "en": "guest",
+  "de": "Gast",
+  "es": "invitado",
+  "fr": "invité",
+  "level": "A2"
+ },
+ {
+  "tr": "doğum günü",
+  "en": "birthday",
+  "de": "Geburtstag",
+  "es": "cumpleaños",
+  "fr": "anniversaire",
+  "level": "A2"
+ },
+ {
+  "tr": "hediye",
+  "en": "gift",
+  "de": "Geschenk",
+  "es": "regalo",
+  "fr": "cadeau",
+  "level": "A2"
+ },
+ {
+  "tr": "düğün",
+  "en": "wedding",
+  "de": "Hochzeit",
+  "es": "boda",
+  "fr": "mariage",
+  "level": "A2"
+ },
+ {
+  "tr": "bayram",
+  "en": "festival",
+  "de": "Fest",
+  "es": "fiesta",
+  "fr": "fête",
+  "level": "A2"
+ },
+ {
+  "tr": "hava",
+  "en": "weather",
+  "de": "Wetter",
+  "es": "tiempo",
+  "fr": "météo",
+  "level": "A2"
+ },
+ {
+  "tr": "bulut",
+  "en": "cloud",
+  "de": "Wolke",
+  "es": "nube",
+  "fr": "nuage",
+  "level": "A2"
+ },
+ {
+  "tr": "fırtına",
+  "en": "storm",
+  "de": "Sturm",
+  "es": "tormenta",
+  "fr": "tempête",
+  "level": "A2"
+ },
+ {
+  "tr": "sıcaklık",
+  "en": "temperature",
+  "de": "Temperatur",
+  "es": "temperatura",
+  "fr": "température",
+  "level": "A2"
+ },
+ {
+  "tr": "ilkbahar",
+  "en": "spring",
+  "de": "Frühling",
+  "es": "primavera",
+  "fr": "printemps",
+  "level": "A2"
+ },
+ {
+  "tr": "yaz",
+  "en": "summer",
+  "de": "Sommer",
+  "es": "verano",
+  "fr": "été",
+  "level": "A2"
+ },
+ {
+  "tr": "sonbahar",
+  "en": "autumn",
+  "de": "Herbst",
+  "es": "otoño",
+  "fr": "automne",
+  "level": "A2"
+ },
+ {
+  "tr": "kış",
+  "en": "winter",
+  "de": "Winter",
+  "es": "invierno",
+  "fr": "hiver",
+  "level": "A2"
+ },
+ {
+  "tr": "pazartesi",
+  "en": "Monday",
+  "de": "Montag",
+  "es": "lunes",
+  "fr": "lundi",
+  "level": "A2"
+ },
+ {
+  "tr": "cuma",
+  "en": "Friday",
+  "de": "Freitag",
+  "es": "viernes",
+  "fr": "vendredi",
+  "level": "A2"
+ },
+ {
+  "tr": "hafta sonu",
+  "en": "weekend",
+  "de": "Wochenende",
+  "es": "fin de semana",
+  "fr": "week-end",
+  "level": "A2"
+ },
+ {
+  "tr": "dakika",
+  "en": "minute",
+  "de": "Minute",
+  "es": "minuto",
+  "fr": "minute",
+  "level": "A2"
+ },
+ {
+  "tr": "saniye",
+  "en": "second",
+  "de": "Sekunde",
+  "es": "segundo",
+  "fr": "seconde",
+  "level": "A2"
+ },
+ {
+  "tr": "her zaman",
+  "en": "always",
+  "de": "immer",
+  "es": "siempre",
+  "fr": "toujours",
+  "level": "A2"
+ },
+ {
+  "tr": "bazen",
+  "en": "sometimes",
+  "de": "manchmal",
+  "es": "a veces",
+  "fr": "parfois",
+  "level": "A2"
+ },
+ {
+  "tr": "asla",
+  "en": "never",
+  "de": "nie",
+  "es": "nunca",
+  "fr": "jamais",
+  "level": "A2"
+ },
+ {
+  "tr": "çok",
+  "en": "very",
+  "de": "sehr",
+  "es": "muy",
+  "fr": "très",
+  "level": "A2"
+ },
+ {
+  "tr": "biraz",
+  "en": "a little",
+  "de": "ein bisschen",
+  "es": "un poco",
+  "fr": "un peu",
+  "level": "A2"
+ },
+ {
+  "tr": "belki",
+  "en": "maybe",
+  "de": "vielleicht",
+  "es": "quizás",
+  "fr": "peut-être",
+  "level": "A2"
+ },
+ {
+  "tr": "şimdi",
+  "en": "now",
+  "de": "jetzt",
+  "es": "ahora",
+  "fr": "maintenant",
+  "level": "A2"
+ },
+ {
+  "tr": "sonra",
+  "en": "later",
+  "de": "später",
+  "es": "luego",
+  "fr": "plus tard",
+  "level": "A2"
+ },
+ {
+  "tr": "önce",
+  "en": "before",
+  "de": "vorher",
+  "es": "antes",
+  "fr": "avant",
+  "level": "A2"
+ },
+ {
+  "tr": "burada",
+  "en": "here",
+  "de": "hier",
+  "es": "aquí",
+  "fr": "ici",
+  "level": "A2"
+ },
+ {
+  "tr": "orada",
+  "en": "there",
+  "de": "dort",
+  "es": "allí",
+  "fr": "là",
+  "level": "A2"
+ },
+ {
+  "tr": "yakın",
+  "en": "near",
+  "de": "nah",
+  "es": "cerca",
+  "fr": "près",
+  "level": "A2"
+ },
+ {
+  "tr": "uzak",
+  "en": "far",
+  "de": "weit",
+  "es": "lejos",
+  "fr": "loin",
+  "level": "A2"
+ },
+ {
+  "tr": "sağ",
+  "en": "right",
+  "de": "rechts",
+  "es": "derecha",
+  "fr": "droite",
+  "level": "A2"
+ },
+ {
+  "tr": "sol",
+  "en": "left",
+  "de": "links",
+  "es": "izquierda",
+  "fr": "gauche",
+  "level": "A2"
+ },
+ {
+  "tr": "yukarı",
+  "en": "up",
+  "de": "oben",
+  "es": "arriba",
+  "fr": "en haut",
+  "level": "A2"
+ },
+ {
+  "tr": "aşağı",
+  "en": "down",
+  "de": "unten",
+  "es": "abajo",
+  "fr": "en bas",
+  "level": "A2"
+ },
+ {
+  "tr": "açmak",
+  "en": "to open",
+  "de": "öffnen",
+  "es": "abrir",
+  "fr": "ouvrir",
+  "level": "A2"
+ },
+ {
+  "tr": "kapatmak",
+  "en": "to close",
+  "de": "schließen",
+  "es": "cerrar",
+  "fr": "fermer",
+  "level": "A2"
+ },
+ {
+  "tr": "satın almak",
+  "en": "to buy",
+  "de": "kaufen",
+  "es": "comprar",
+  "fr": "acheter",
+  "level": "A2"
+ },
+ {
+  "tr": "satmak",
+  "en": "to sell",
+  "de": "verkaufen",
+  "es": "vender",
+  "fr": "vendre",
+  "level": "A2"
+ },
+ {
+  "tr": "ödemek",
+  "en": "to pay",
+  "de": "bezahlen",
+  "es": "pagar",
+  "fr": "payer",
+  "level": "A2"
+ },
+ {
+  "tr": "beklemek",
+  "en": "to wait",
+  "de": "warten",
+  "es": "esperar",
+  "fr": "attendre",
+  "level": "A2"
+ },
+ {
+  "tr": "aramak",
+  "en": "to look for",
+  "de": "suchen",
+  "es": "buscar",
+  "fr": "chercher",
+  "level": "A2"
+ },
+ {
+  "tr": "bulmak",
+  "en": "to find",
+  "de": "finden",
+  "es": "encontrar",
+  "fr": "trouver",
+  "level": "A2"
+ },
+ {
+  "tr": "vermek",
+  "en": "to give",
+  "de": "geben",
+  "es": "dar",
+  "fr": "donner",
+  "level": "A2"
+ },
+ {
+  "tr": "almak",
+  "en": "to take",
+  "de": "nehmen",
+  "es": "tomar",
+  "fr": "prendre",
+  "level": "A2"
+ },
+ {
+  "tr": "başlamak",
+  "en": "to start",
+  "de": "anfangen",
+  "es": "empezar",
+  "fr": "commencer",
+  "level": "A2"
+ },
+ {
+  "tr": "bitirmek",
+  "en": "to finish",
+  "de": "beenden",
+  "es": "terminar",
+  "fr": "finir",
+  "level": "A2"
+ },
+ {
+  "tr": "yürümek",
+  "en": "to walk",
+  "de": "laufen",
+  "es": "caminar",
+  "fr": "marcher",
+  "level": "A2"
+ },
+ {
+  "tr": "koşmak",
+  "en": "to run",
+  "de": "rennen",
+  "es": "correr",
+  "fr": "courir",
+  "level": "A2"
+ },
+ {
+  "tr": "oynamak",
+  "en": "to play",
+  "de": "spielen",
+  "es": "jugar",
+  "fr": "jouer",
+  "level": "A2"
+ },
+ {
+  "tr": "şarkı söylemek",
+  "en": "to sing",
+  "de": "singen",
+  "es": "cantar",
+  "fr": "chanter",
+  "level": "A2"
+ },
+ {
+  "tr": "dans etmek",
+  "en": "to dance",
+  "de": "tanzen",
+  "es": "bailar",
+  "fr": "danser",
+  "level": "A2"
+ },
+ {
+  "tr": "yüzmek",
+  "en": "to swim",
+  "de": "schwimmen",
+  "es": "nadar",
+  "fr": "nager",
+  "level": "A2"
+ },
+ {
+  "tr": "pişirmek",
+  "en": "to cook",
+  "de": "kochen",
+  "es": "cocinar",
+  "fr": "cuisiner",
+  "level": "A2"
+ },
+ {
+  "tr": "temizlemek",
+  "en": "to clean",
+  "de": "putzen",
+  "es": "limpiar",
+  "fr": "nettoyer",
+  "level": "A2"
+ },
+ {
+  "tr": "yıkamak",
+  "en": "to wash",
+  "de": "waschen",
+  "es": "lavar",
+  "fr": "laver",
+  "level": "A2"
+ },
+ {
+  "tr": "dinlemek",
+  "en": "to listen",
+  "de": "hören",
+  "es": "escuchar",
+  "fr": "écouter",
+  "level": "A2"
+ },
+ {
+  "tr": "bakmak",
+  "en": "to look",
+  "de": "schauen",
+  "es": "mirar",
+  "fr": "regarder",
+  "level": "A2"
+ },
+ {
+  "tr": "düşmek",
+  "en": "to fall",
+  "de": "fallen",
+  "es": "caer",
+  "fr": "tomber",
+  "level": "A2"
+ },
+ {
+  "tr": "gülmek",
+  "en": "to laugh",
+  "de": "lachen",
+  "es": "reír",
+  "fr": "rire",
+  "level": "A2"
+ },
+ {
+  "tr": "ağlamak",
+  "en": "to cry",
+  "de": "weinen",
+  "es": "llorar",
+  "fr": "pleurer",
+  "level": "A2"
+ },
+ {
+  "tr": "sormak",
+  "en": "to ask",
+  "de": "fragen",
+  "es": "preguntar",
+  "fr": "demander",
+  "level": "A2"
+ },
+ {
+  "tr": "cevaplamak",
+  "en": "to answer",
+  "de": "antworten",
+  "es": "responder",
+  "fr": "répondre",
+  "level": "A2"
+ },
+ {
+  "tr": "kullanmak",
+  "en": "to use",
+  "de": "benutzen",
+  "es": "usar",
+  "fr": "utiliser",
+  "level": "A2"
+ },
+ {
+  "tr": "göndermek",
+  "en": "to send",
+  "de": "schicken",
+  "es": "enviar",
+  "fr": "envoyer",
+  "level": "A2"
+ },
+ {
+  "tr": "getirmek",
+  "en": "to bring",
+  "de": "bringen",
+  "es": "traer",
+  "fr": "apporter",
+  "level": "A2"
+ },
+ {
+  "tr": "kalmak",
+  "en": "to stay",
+  "de": "bleiben",
+  "es": "quedarse",
+  "fr": "rester",
+  "level": "A2"
+ },
+ {
+  "tr": "yaşamak",
+  "en": "to live",
+  "de": "leben",
+  "es": "vivir",
+  "fr": "vivre",
+  "level": "A2"
+ },
+ {
+  "tr": "ölmek",
+  "en": "to die",
+  "de": "sterben",
+  "es": "morir",
+  "fr": "mourir",
+  "level": "A2"
+ },
+ {
+  "tr": "doğmak",
+  "en": "to be born",
+  "de": "geboren werden",
+  "es": "nacer",
+  "fr": "naître",
+  "level": "A2"
+ },
+ {
+  "tr": "sevinç",
+  "en": "joy",
+  "de": "Freude",
+  "es": "alegría",
+  "fr": "joie",
+  "level": "A2"
+ },
+ {
+  "tr": "korku",
+  "en": "fear",
+  "de": "Angst",
+  "es": "miedo",
+  "fr": "peur",
+  "level": "A2"
+ },
+ {
+  "tr": "öfke",
+  "en": "anger",
+  "de": "Wut",
+  "es": "ira",
+  "fr": "colère",
+  "level": "A2"
+ },
+ {
+  "tr": "sürpriz",
+  "en": "surprise",
+  "de": "Überraschung",
+  "es": "sorpresa",
+  "fr": "surprise",
+  "level": "A2"
+ },
+ {
+  "tr": "ilerleme",
+  "en": "progress",
+  "de": "Fortschritt",
+  "es": "progreso",
+  "fr": "progrès",
+  "level": "B1"
+ },
+ {
+  "tr": "gelecek",
+  "en": "future",
+  "de": "Zukunft",
+  "es": "futuro",
+  "fr": "avenir",
+  "level": "B1"
+ },
+ {
+  "tr": "geçmiş",
+  "en": "past",
+  "de": "Vergangenheit",
+  "es": "pasado",
+  "fr": "passé",
+  "level": "B1"
+ },
+ {
+  "tr": "toplum",
+  "en": "society",
+  "de": "Gesellschaft",
+  "es": "sociedad",
+  "fr": "société",
+  "level": "B1"
+ },
+ {
+  "tr": "hükümet",
+  "en": "government",
+  "de": "Regierung",
+  "es": "gobierno",
+  "fr": "gouvernement",
+  "level": "B1"
+ },
+ {
+  "tr": "ekonomi",
+  "en": "economy",
+  "de": "Wirtschaft",
+  "es": "economía",
+  "fr": "économie",
+  "level": "B1"
+ },
+ {
+  "tr": "eğitim",
+  "en": "education",
+  "de": "Bildung",
+  "es": "educación",
+  "fr": "éducation",
+  "level": "B1"
+ },
+ {
+  "tr": "bilim",
+  "en": "science",
+  "de": "Wissenschaft",
+  "es": "ciencia",
+  "fr": "science",
+  "level": "B1"
+ },
+ {
+  "tr": "teknoloji",
+  "en": "technology",
+  "de": "Technologie",
+  "es": "tecnología",
+  "fr": "technologie",
+  "level": "B1"
+ },
+ {
+  "tr": "çevre",
+  "en": "environment",
+  "de": "Umwelt",
+  "es": "medio ambiente",
+  "fr": "environnement",
+  "level": "B1"
+ },
+ {
+  "tr": "doğa",
+  "en": "nature",
+  "de": "Natur",
+  "es": "naturaleza",
+  "fr": "nature",
+  "level": "B1"
+ },
+ {
+  "tr": "enerji",
+  "en": "energy",
+  "de": "Energie",
+  "es": "energía",
+  "fr": "énergie",
+  "level": "B1"
+ },
+ {
+  "tr": "güvenlik",
+  "en": "safety",
+  "de": "Sicherheit",
+  "es": "seguridad",
+  "fr": "sécurité",
+  "level": "B1"
+ },
+ {
+  "tr": "sağlıklı",
+  "en": "healthy",
+  "de": "gesund",
+  "es": "sano",
+  "fr": "sain",
+  "level": "B1"
+ },
+ {
+  "tr": "tehlikeli",
+  "en": "dangerous",
+  "de": "gefährlich",
+  "es": "peligroso",
+  "fr": "dangereux",
+  "level": "B1"
+ },
+ {
+  "tr": "önemli",
+  "en": "important",
+  "de": "wichtig",
+  "es": "importante",
+  "fr": "important",
+  "level": "B1"
+ },
+ {
+  "tr": "gerekli",
+  "en": "necessary",
+  "de": "notwendig",
+  "es": "necesario",
+  "fr": "nécessaire",
+  "level": "B1"
+ },
+ {
+  "tr": "mümkün",
+  "en": "possible",
+  "de": "möglich",
+  "es": "posible",
+  "fr": "possible",
+  "level": "B1"
+ },
+ {
+  "tr": "imkansız",
+  "en": "impossible",
+  "de": "unmöglich",
+  "es": "imposible",
+  "fr": "impossible",
+  "level": "B1"
+ },
+ {
+  "tr": "zor",
+  "en": "difficult",
+  "de": "schwierig",
+  "es": "difícil",
+  "fr": "difficile",
+  "level": "B1"
+ },
+ {
+  "tr": "kolay",
+  "en": "easy",
+  "de": "einfach",
+  "es": "fácil",
+  "fr": "facile",
+  "level": "B1"
+ },
+ {
+  "tr": "ilginç",
+  "en": "interesting",
+  "de": "interessant",
+  "es": "interesante",
+  "fr": "intéressant",
+  "level": "B1"
+ },
+ {
+  "tr": "sıkıcı",
+  "en": "boring",
+  "de": "langweilig",
+  "es": "aburrido",
+  "fr": "ennuyeux",
+  "level": "B1"
+ },
+ {
+  "tr": "komik",
+  "en": "funny",
+  "de": "lustig",
+  "es": "gracioso",
+  "fr": "drôle",
+  "level": "B1"
+ },
+ {
+  "tr": "garip",
+  "en": "strange",
+  "de": "seltsam",
+  "es": "extraño",
+  "fr": "étrange",
+  "level": "B1"
+ },
+ {
+  "tr": "meşgul",
+  "en": "busy",
+  "de": "beschäftigt",
+  "es": "ocupado",
+  "fr": "occupé",
+  "level": "B1"
+ },
+ {
+  "tr": "endişeli",
+  "en": "worried",
+  "de": "besorgt",
+  "es": "preocupado",
+  "fr": "inquiet",
+  "level": "B1"
+ },
+ {
+  "tr": "gururlu",
+  "en": "proud",
+  "de": "stolz",
+  "es": "orgulloso",
+  "fr": "fier",
+  "level": "B1"
+ },
+ {
+  "tr": "utangaç",
+  "en": "shy",
+  "de": "schüchtern",
+  "es": "tímido",
+  "fr": "timide",
+  "level": "B1"
+ },
+ {
+  "tr": "cömert",
+  "en": "generous",
+  "de": "großzügig",
+  "es": "generoso",
+  "fr": "généreux",
+  "level": "B1"
+ },
+ {
+  "tr": "sabırlı",
+  "en": "patient",
+  "de": "geduldig",
+  "es": "paciente",
+  "fr": "patient",
+  "level": "B1"
+ },
+ {
+  "tr": "dürüst",
+  "en": "honest",
+  "de": "ehrlich",
+  "es": "honesto",
+  "fr": "honnête",
+  "level": "B1"
+ },
+ {
+  "tr": "nazik",
+  "en": "polite",
+  "de": "höflich",
+  "es": "educado",
+  "fr": "poli",
+  "level": "B1"
+ },
+ {
+  "tr": "yalnız",
+  "en": "lonely",
+  "de": "einsam",
+  "es": "solo",
+  "fr": "seul",
+  "level": "B1"
+ },
+ {
+  "tr": "özlemek",
+  "en": "to miss",
+  "de": "vermissen",
+  "es": "extrañar",
+  "fr": "manquer",
+  "level": "B1"
+ },
+ {
+  "tr": "kıskanmak",
+  "en": "to envy",
+  "de": "beneiden",
+  "es": "envidiar",
+  "fr": "envier",
+  "level": "B1"
+ },
+ {
+  "tr": "affetmek",
+  "en": "to forgive",
+  "de": "vergeben",
+  "es": "perdonar",
+  "fr": "pardonner",
+  "level": "B1"
+ },
+ {
+  "tr": "özür dilemek",
+  "en": "to apologize",
+  "de": "sich entschuldigen",
+  "es": "disculparse",
+  "fr": "s'excuser",
+  "level": "B1"
+ },
+ {
+  "tr": "kabul etmek",
+  "en": "to accept",
+  "de": "akzeptieren",
+  "es": "aceptar",
+  "fr": "accepter",
+  "level": "B1"
+ },
+ {
+  "tr": "reddetmek",
+  "en": "to refuse",
+  "de": "ablehnen",
+  "es": "rechazar",
+  "fr": "refuser",
+  "level": "B1"
+ },
+ {
+  "tr": "katılmak",
+  "en": "to join",
+  "de": "teilnehmen",
+  "es": "unirse",
+  "fr": "rejoindre",
+  "level": "B1"
+ },
+ {
+  "tr": "paylaşmak",
+  "en": "to share",
+  "de": "teilen",
+  "es": "compartir",
+  "fr": "partager",
+  "level": "B1"
+ },
+ {
+  "tr": "önermek",
+  "en": "to suggest",
+  "de": "vorschlagen",
+  "es": "sugerir",
+  "fr": "suggérer",
+  "level": "B1"
+ },
+ {
+  "tr": "tartışmak",
+  "en": "to discuss",
+  "de": "diskutieren",
+  "es": "discutir",
+  "fr": "discuter",
+  "level": "B1"
+ },
+ {
+  "tr": "açıklamak",
+  "en": "to explain",
+  "de": "erklären",
+  "es": "explicar",
+  "fr": "expliquer",
+  "level": "B1"
+ },
+ {
+  "tr": "tanımak",
+  "en": "to recognize",
+  "de": "erkennen",
+  "es": "reconocer",
+  "fr": "reconnaître",
+  "level": "B1"
+ },
+ {
+  "tr": "karşılaştırmak",
+  "en": "to compare",
+  "de": "vergleichen",
+  "es": "comparar",
+  "fr": "comparer",
+  "level": "B1"
+ },
+ {
+  "tr": "seçmek",
+  "en": "to choose",
+  "de": "wählen",
+  "es": "elegir",
+  "fr": "choisir",
+  "level": "B1"
+ },
+ {
+  "tr": "planlamak",
+  "en": "to plan",
+  "de": "planen",
+  "es": "planear",
+  "fr": "planifier",
+  "level": "B1"
+ },
+ {
+  "tr": "hazırlamak",
+  "en": "to prepare",
+  "de": "vorbereiten",
+  "es": "preparar",
+  "fr": "préparer",
+  "level": "B1"
+ },
+ {
+  "tr": "denemek",
+  "en": "to try",
+  "de": "versuchen",
+  "es": "intentar",
+  "fr": "essayer",
+  "level": "B1"
+ },
+ {
+  "tr": "başarmak",
+  "en": "to achieve",
+  "de": "erreichen",
+  "es": "lograr",
+  "fr": "réussir",
+  "level": "B1"
+ },
+ {
+  "tr": "kazanmak",
+  "en": "to win",
+  "de": "gewinnen",
+  "es": "ganar",
+  "fr": "gagner",
+  "level": "B1"
+ },
+ {
+  "tr": "kaybetmek",
+  "en": "to lose",
+  "de": "verlieren",
+  "es": "perder",
+  "fr": "perdre",
+  "level": "B1"
+ },
+ {
+  "tr": "korumak",
+  "en": "to protect",
+  "de": "schützen",
+  "es": "proteger",
+  "fr": "protéger",
+  "level": "B1"
+ },
+ {
+  "tr": "değiştirmek",
+  "en": "to change",
+  "de": "ändern",
+  "es": "cambiar",
+  "fr": "changer",
+  "level": "B1"
+ },
+ {
+  "tr": "büyümek",
+  "en": "to grow",
+  "de": "wachsen",
+  "es": "crecer",
+  "fr": "grandir",
+  "level": "B1"
+ },
+ {
+  "tr": "geliştirmek",
+  "en": "to develop",
+  "de": "entwickeln",
+  "es": "desarrollar",
+  "fr": "développer",
+  "level": "B1"
+ },
+ {
+  "tr": "yaratmak",
+  "en": "to create",
+  "de": "schaffen",
+  "es": "crear",
+  "fr": "créer",
+  "level": "B1"
+ },
+ {
+  "tr": "inşa etmek",
+  "en": "to build",
+  "de": "bauen",
+  "es": "construir",
+  "fr": "construire",
+  "level": "B1"
+ },
+ {
+  "tr": "tasarlamak",
+  "en": "to design",
+  "de": "entwerfen",
+  "es": "diseñar",
+  "fr": "concevoir",
+  "level": "B1"
+ },
+ {
+  "tr": "ziyaret etmek",
+  "en": "to visit",
+  "de": "besuchen",
+  "es": "visitar",
+  "fr": "visiter",
+  "level": "B1"
+ },
+ {
+  "tr": "dönmek",
+  "en": "to return",
+  "de": "zurückkehren",
+  "es": "volver",
+  "fr": "revenir",
+  "level": "B1"
+ },
+ {
+  "tr": "taşınmak",
+  "en": "to move house",
+  "de": "umziehen",
+  "es": "mudarse",
+  "fr": "déménager",
+  "level": "B1"
+ },
+ {
+  "tr": "kayıt olmak",
+  "en": "to register",
+  "de": "sich anmelden",
+  "es": "registrarse",
+  "fr": "s'inscrire",
+  "level": "B1"
+ },
+ {
+  "tr": "sınav",
+  "en": "exam",
+  "de": "Prüfung",
+  "es": "examen",
+  "fr": "examen",
+  "level": "B1"
+ },
+ {
+  "tr": "ders",
+  "en": "lesson",
+  "de": "Unterricht",
+  "es": "lección",
+  "fr": "leçon",
+  "level": "B1"
+ },
+ {
+  "tr": "öğrenci",
+  "en": "student",
+  "de": "Student",
+  "es": "estudiante",
+  "fr": "étudiant",
+  "level": "B1"
+ },
+ {
+  "tr": "üniversite",
+  "en": "university",
+  "de": "Universität",
+  "es": "universidad",
+  "fr": "université",
+  "level": "B1"
+ },
+ {
+  "tr": "toplantı",
+  "en": "meeting",
+  "de": "Besprechung",
+  "es": "reunión",
+  "fr": "réunion",
+  "level": "B1"
+ },
+ {
+  "tr": "şirket",
+  "en": "company",
+  "de": "Firma",
+  "es": "empresa",
+  "fr": "entreprise",
+  "level": "B1"
+ },
+ {
+  "tr": "maaş",
+  "en": "salary",
+  "de": "Gehalt",
+  "es": "salario",
+  "fr": "salaire",
+  "level": "B1"
+ },
+ {
+  "tr": "müşteri",
+  "en": "customer",
+  "de": "Kunde",
+  "es": "cliente",
+  "fr": "client",
+  "level": "B1"
+ },
+ {
+  "tr": "proje",
+  "en": "project",
+  "de": "Projekt",
+  "es": "proyecto",
+  "fr": "projet",
+  "level": "B1"
+ },
+ {
+  "tr": "başvuru",
+  "en": "application",
+  "de": "Bewerbung",
+  "es": "solicitud",
+  "fr": "candidature",
+  "level": "B1"
+ },
+ {
+  "tr": "yetenek",
+  "en": "skill",
+  "de": "Fähigkeit",
+  "es": "habilidad",
+  "fr": "compétence",
+  "level": "B1"
+ },
+ {
+  "tr": "hedef",
+  "en": "goal",
+  "de": "Ziel",
+  "es": "objetivo",
+  "fr": "objectif",
+  "level": "B1"
+ },
+ {
+  "tr": "amaç",
+  "en": "purpose",
+  "de": "Zweck",
+  "es": "propósito",
+  "fr": "but",
+  "level": "B1"
+ },
+ {
+  "tr": "sonuç",
+  "en": "result",
+  "de": "Ergebnis",
+  "es": "resultado",
+  "fr": "résultat",
+  "level": "B1"
+ },
+ {
+  "tr": "fark",
+  "en": "difference",
+  "de": "Unterschied",
+  "es": "diferencia",
+  "fr": "différence",
+  "level": "B1"
+ },
+ {
+  "tr": "benzerlik",
+  "en": "similarity",
+  "de": "Ähnlichkeit",
+  "es": "similitud",
+  "fr": "similarité",
+  "level": "B1"
+ },
+ {
+  "tr": "miktar",
+  "en": "amount",
+  "de": "Menge",
+  "es": "cantidad",
+  "fr": "quantité",
+  "level": "B1"
+ },
+ {
+  "tr": "sayı",
+  "en": "number",
+  "de": "Zahl",
+  "es": "número",
+  "fr": "nombre",
+  "level": "B1"
+ },
+ {
+  "tr": "yüzde",
+  "en": "percent",
+  "de": "Prozent",
+  "es": "por ciento",
+  "fr": "pour cent",
+  "level": "B1"
+ },
+ {
+  "tr": "bütün",
+  "en": "whole",
+  "de": "ganz",
+  "es": "entero",
+  "fr": "entier",
+  "level": "B1"
+ },
+ {
+  "tr": "parça",
+  "en": "piece",
+  "de": "Stück",
+  "es": "pieza",
+  "fr": "morceau",
+  "level": "B1"
+ },
+ {
+  "tr": "çeşit",
+  "en": "kind",
+  "de": "Art",
+  "es": "tipo",
+  "fr": "sorte",
+  "level": "B1"
+ },
+ {
+  "tr": "yer",
+  "en": "place",
+  "de": "Ort",
+  "es": "lugar",
+  "fr": "lieu",
+  "level": "B1"
+ },
+ {
+  "tr": "sınır",
+  "en": "border",
+  "de": "Grenze",
+  "es": "frontera",
+  "fr": "frontière",
+  "level": "B1"
+ },
+ {
+  "tr": "tarih",
+  "en": "history",
+  "de": "Geschichte",
+  "es": "historia",
+  "fr": "histoire",
+  "level": "B1"
+ },
+ {
+  "tr": "kültür",
+  "en": "culture",
+  "de": "Kultur",
+  "es": "cultura",
+  "fr": "culture",
+  "level": "B1"
+ },
+ {
+  "tr": "gelenek",
+  "en": "tradition",
+  "de": "Tradition",
+  "es": "tradición",
+  "fr": "tradition",
+  "level": "B1"
+ },
+ {
+  "tr": "din",
+  "en": "religion",
+  "de": "Religion",
+  "es": "religión",
+  "fr": "religion",
+  "level": "B1"
+ },
+ {
+  "tr": "sanat",
+  "en": "art",
+  "de": "Kunst",
+  "es": "arte",
+  "fr": "art",
+  "level": "B1"
+ },
+ {
+  "tr": "yazar",
+  "en": "writer",
+  "de": "Schriftsteller",
+  "es": "escritor",
+  "fr": "écrivain",
+  "level": "B1"
+ },
+ {
+  "tr": "roman",
+  "en": "novel",
+  "de": "Roman",
+  "es": "novela",
+  "fr": "roman",
+  "level": "B1"
+ },
+ {
+  "tr": "şiir",
+  "en": "poem",
+  "de": "Gedicht",
+  "es": "poema",
+  "fr": "poème",
+  "level": "B1"
+ },
+ {
+  "tr": "gazete",
+  "en": "newspaper",
+  "de": "Zeitung",
+  "es": "periódico",
+  "fr": "journal",
+  "level": "B1"
+ },
+ {
+  "tr": "internet",
+  "en": "internet",
+  "de": "Internet",
+  "es": "internet",
+  "fr": "internet",
+  "level": "B1"
+ },
+ {
+  "tr": "mesaj",
+  "en": "message",
+  "de": "Mitteilung",
+  "es": "mensaje",
+  "fr": "message",
+  "level": "B1"
+ },
+ {
+  "tr": "şifre",
+  "en": "password",
+  "de": "Passwort",
+  "es": "contraseña",
+  "fr": "mot de passe",
+  "level": "B1"
+ },
+ {
+  "tr": "kamera",
+  "en": "camera",
+  "de": "Kamera",
+  "es": "cámara",
+  "fr": "caméra",
+  "level": "B1"
+ },
+ {
+  "tr": "mükemmel",
+  "en": "excellent",
+  "de": "ausgezeichnet",
+  "es": "excelente",
+  "fr": "excellent",
+  "level": "B2"
+ },
+ {
+  "tr": "olağanüstü",
+  "en": "extraordinary",
+  "de": "außergewöhnlich",
+  "es": "extraordinario",
+  "fr": "extraordinaire",
+  "level": "B2"
+ },
+ {
+  "tr": "kaçınılmaz",
+  "en": "inevitable",
+  "de": "unvermeidlich",
+  "es": "inevitable",
+  "fr": "inévitable",
+  "level": "B2"
+ },
+ {
+  "tr": "yeterli",
+  "en": "sufficient",
+  "de": "ausreichend",
+  "es": "suficiente",
+  "fr": "suffisant",
+  "level": "B2"
+ },
+ {
+  "tr": "yetersiz",
+  "en": "insufficient",
+  "de": "unzureichend",
+  "es": "insuficiente",
+  "fr": "insuffisant",
+  "level": "B2"
+ },
+ {
+  "tr": "belirsiz",
+  "en": "uncertain",
+  "de": "ungewiss",
+  "es": "incierto",
+  "fr": "incertain",
+  "level": "B2"
+ },
+ {
+  "tr": "kesin",
+  "en": "certain",
+  "de": "sicher",
+  "es": "seguro",
+  "fr": "certain",
+  "level": "B2"
+ },
+ {
+  "tr": "sürdürülebilir",
+  "en": "sustainable",
+  "de": "nachhaltig",
+  "es": "sostenible",
+  "fr": "durable",
+  "level": "B2"
+ },
+ {
+  "tr": "etkili",
+  "en": "effective",
+  "de": "wirksam",
+  "es": "eficaz",
+  "fr": "efficace",
+  "level": "B2"
+ },
+ {
+  "tr": "kârlı",
+  "en": "profitable",
+  "de": "rentabel",
+  "es": "rentable",
+  "fr": "rentable",
+  "level": "B2"
+ },
+ {
+  "tr": "bağımsız",
+  "en": "independent",
+  "de": "unabhängig",
+  "es": "independiente",
+  "fr": "indépendant",
+  "level": "B2"
+ },
+ {
+  "tr": "çağdaş",
+  "en": "contemporary",
+  "de": "zeitgenössisch",
+  "es": "contemporáneo",
+  "fr": "contemporain",
+  "level": "B2"
+ },
+ {
+  "tr": "geleneksel",
+  "en": "traditional",
+  "de": "traditionell",
+  "es": "tradicional",
+  "fr": "traditionnel",
+  "level": "B2"
+ },
+ {
+  "tr": "eşit",
+  "en": "equal",
+  "de": "gleich",
+  "es": "igual",
+  "fr": "égal",
+  "level": "B2"
+ },
+ {
+  "tr": "adil",
+  "en": "fair",
+  "de": "gerecht",
+  "es": "justo",
+  "fr": "juste",
+  "level": "B2"
+ },
+ {
+  "tr": "sorumlu",
+  "en": "responsible",
+  "de": "verantwortlich",
+  "es": "responsable",
+  "fr": "responsable",
+  "level": "B2"
+ },
+ {
+  "tr": "karmaşık",
+  "en": "complex",
+  "de": "komplex",
+  "es": "complejo",
+  "fr": "complexe",
+  "level": "B2"
+ },
+ {
+  "tr": "basit",
+  "en": "simple",
+  "de": "schlicht",
+  "es": "sencillo",
+  "fr": "simple",
+  "level": "B2"
+ },
+ {
+  "tr": "ayrıntı",
+  "en": "detail",
+  "de": "Einzelheit",
+  "es": "detalle",
+  "fr": "détail",
+  "level": "B2"
+ },
+ {
+  "tr": "bakış açısı",
+  "en": "point of view",
+  "de": "Standpunkt",
+  "es": "punto de vista",
+  "fr": "point de vue",
+  "level": "B2"
+ },
+ {
+  "tr": "görüş",
+  "en": "opinion",
+  "de": "Meinung",
+  "es": "opinión",
+  "fr": "opinion",
+  "level": "B2"
+ },
+ {
+  "tr": "iddia etmek",
+  "en": "to claim",
+  "de": "behaupten",
+  "es": "afirmar",
+  "fr": "prétendre",
+  "level": "B2"
+ },
+ {
+  "tr": "kanıtlamak",
+  "en": "to prove",
+  "de": "beweisen",
+  "es": "demostrar",
+  "fr": "prouver",
+  "level": "B2"
+ },
+ {
+  "tr": "varsaymak",
+  "en": "to assume",
+  "de": "annehmen",
+  "es": "suponer",
+  "fr": "supposer",
+  "level": "B2"
+ },
+ {
+  "tr": "sonuca varmak",
+  "en": "to conclude",
+  "de": "schlussfolgern",
+  "es": "concluir",
+  "fr": "conclure",
+  "level": "B2"
+ },
+ {
+  "tr": "etkilemek",
+  "en": "to influence",
+  "de": "beeinflussen",
+  "es": "influir",
+  "fr": "influencer",
+  "level": "B2"
+ },
+ {
+  "tr": "sağlamak",
+  "en": "to provide",
+  "de": "bereitstellen",
+  "es": "proporcionar",
+  "fr": "fournir",
+  "level": "B2"
+ },
+ {
+  "tr": "gerektirmek",
+  "en": "to require",
+  "de": "erfordern",
+  "es": "requerir",
+  "fr": "exiger",
+  "level": "B2"
+ },
+ {
+  "tr": "engellemek",
+  "en": "to prevent",
+  "de": "verhindern",
+  "es": "impedir",
+  "fr": "empêcher",
+  "level": "B2"
+ },
+ {
+  "tr": "katkıda bulunmak",
+  "en": "to contribute",
+  "de": "beitragen",
+  "es": "contribuir",
+  "fr": "contribuer",
+  "level": "B2"
+ },
+ {
+  "tr": "dikkate almak",
+  "en": "to consider",
+  "de": "berücksichtigen",
+  "es": "considerar",
+  "fr": "considérer",
+  "level": "B2"
+ },
+ {
+  "tr": "vazgeçmek",
+  "en": "to give up",
+  "de": "aufgeben",
+  "es": "rendirse",
+  "fr": "abandonner",
+  "level": "B2"
+ },
+ {
+  "tr": "ertelemek",
+  "en": "to postpone",
+  "de": "verschieben",
+  "es": "aplazar",
+  "fr": "reporter",
+  "level": "B2"
+ },
+ {
+  "tr": "iptal etmek",
+  "en": "to cancel",
+  "de": "absagen",
+  "es": "cancelar",
+  "fr": "annuler",
+  "level": "B2"
+ },
+ {
+  "tr": "şikayet etmek",
+  "en": "to complain",
+  "de": "sich beschweren",
+  "es": "quejarse",
+  "fr": "se plaindre",
+  "level": "B2"
+ },
+ {
+  "tr": "eleştirmek",
+  "en": "to criticize",
+  "de": "kritisieren",
+  "es": "criticar",
+  "fr": "critiquer",
+  "level": "B2"
+ },
+ {
+  "tr": "övmek",
+  "en": "to praise",
+  "de": "loben",
+  "es": "elogiar",
+  "fr": "louer",
+  "level": "B2"
+ },
+ {
+  "tr": "uyarmak",
+  "en": "to warn",
+  "de": "warnen",
+  "es": "advertir",
+  "fr": "avertir",
+  "level": "B2"
+ },
+ {
+  "tr": "cesaretlendirmek",
+  "en": "to encourage",
+  "de": "ermutigen",
+  "es": "animar",
+  "fr": "encourager",
+  "level": "B2"
+ },
+ {
+  "tr": "ilham vermek",
+  "en": "to inspire",
+  "de": "inspirieren",
+  "es": "inspirar",
+  "fr": "inspirer",
+  "level": "B2"
+ },
+ {
+  "tr": "hayal etmek",
+  "en": "to imagine",
+  "de": "sich vorstellen",
+  "es": "imaginar",
+  "fr": "imaginer",
+  "level": "B2"
+ },
+ {
+  "tr": "tahmin etmek",
+  "en": "to guess",
+  "de": "raten",
+  "es": "adivinar",
+  "fr": "deviner",
+  "level": "B2"
+ },
+ {
+  "tr": "fark etmek",
+  "en": "to notice",
+  "de": "bemerken",
+  "es": "notar",
+  "fr": "remarquer",
+  "level": "B2"
+ },
+ {
+  "tr": "hatırlatmak",
+  "en": "to remind",
+  "de": "erinnern",
+  "es": "recordar",
+  "fr": "rappeler",
+  "level": "B2"
+ },
+ {
+  "tr": "benimsemek",
+  "en": "to adopt",
+  "de": "übernehmen",
+  "es": "adoptar",
+  "fr": "adopter",
+  "level": "B2"
+ },
+ {
+  "tr": "yönetmek",
+  "en": "to manage",
+  "de": "leiten",
+  "es": "dirigir",
+  "fr": "diriger",
+  "level": "B2"
+ },
+ {
+  "tr": "yatırım",
+  "en": "investment",
+  "de": "Investition",
+  "es": "inversión",
+  "fr": "investissement",
+  "level": "B2"
+ },
+ {
+  "tr": "bütçe",
+  "en": "budget",
+  "de": "Haushalt",
+  "es": "presupuesto",
+  "fr": "budget",
+  "level": "B2"
+ },
+ {
+  "tr": "borç",
+  "en": "debt",
+  "de": "Schulden",
+  "es": "deuda",
+  "fr": "dette",
+  "level": "B2"
+ },
+ {
+  "tr": "vergi",
+  "en": "tax",
+  "de": "Steuer",
+  "es": "impuesto",
+  "fr": "impôt",
+  "level": "B2"
+ },
+ {
+  "tr": "kâr",
+  "en": "profit",
+  "de": "Gewinn",
+  "es": "beneficio",
+  "fr": "bénéfice",
+  "level": "B2"
+ },
+ {
+  "tr": "zarar",
+  "en": "damage",
+  "de": "Schaden",
+  "es": "daño",
+  "fr": "dommage",
+  "level": "B2"
+ },
+ {
+  "tr": "risk",
+  "en": "risk",
+  "de": "Risiko",
+  "es": "riesgo",
+  "fr": "risque",
+  "level": "B2"
+ },
+ {
+  "tr": "tehdit",
+  "en": "threat",
+  "de": "Bedrohung",
+  "es": "amenaza",
+  "fr": "menace",
+  "level": "B2"
+ },
+ {
+  "tr": "çözüm",
+  "en": "solution",
+  "de": "Lösung",
+  "es": "solución",
+  "fr": "solution",
+  "level": "B2"
+ },
+ {
+  "tr": "strateji",
+  "en": "strategy",
+  "de": "Strategie",
+  "es": "estrategia",
+  "fr": "stratégie",
+  "level": "B2"
+ },
+ {
+  "tr": "rekabet",
+  "en": "competition",
+  "de": "Wettbewerb",
+  "es": "competencia",
+  "fr": "concurrence",
+  "level": "B2"
+ },
+ {
+  "tr": "başarısızlık",
+  "en": "failure",
+  "de": "Misserfolg",
+  "es": "fracaso",
+  "fr": "échec",
+  "level": "B2"
+ },
+ {
+  "tr": "zafer",
+  "en": "victory",
+  "de": "Sieg",
+  "es": "victoria",
+  "fr": "victoire",
+  "level": "B2"
+ },
+ {
+  "tr": "barış",
+  "en": "peace",
+  "de": "Frieden",
+  "es": "paz",
+  "fr": "paix",
+  "level": "B2"
+ },
+ {
+  "tr": "savaş",
+  "en": "war",
+  "de": "Krieg",
+  "es": "guerra",
+  "fr": "guerre",
+  "level": "B2"
+ },
+ {
+  "tr": "yasa",
+  "en": "law",
+  "de": "Gesetz",
+  "es": "ley",
+  "fr": "loi",
+  "level": "B2"
+ },
+ {
+  "tr": "mahkeme",
+  "en": "court",
+  "de": "Gericht",
+  "es": "tribunal",
+  "fr": "tribunal",
+  "level": "B2"
+ },
+ {
+  "tr": "seçim",
+  "en": "election",
+  "de": "Wahl",
+  "es": "elección",
+  "fr": "élection",
+  "level": "B2"
+ },
+ {
+  "tr": "vatandaş",
+  "en": "citizen",
+  "de": "Bürger",
+  "es": "ciudadano",
+  "fr": "citoyen",
+  "level": "B2"
+ },
+ {
+  "tr": "göç",
+  "en": "migration",
+  "de": "Migration",
+  "es": "migración",
+  "fr": "migration",
+  "level": "B2"
+ },
+ {
+  "tr": "nüfus",
+  "en": "population",
+  "de": "Bevölkerung",
+  "es": "población",
+  "fr": "population",
+  "level": "B2"
+ },
+ {
+  "tr": "iklim",
+  "en": "climate",
+  "de": "Klima",
+  "es": "clima",
+  "fr": "climat",
+  "level": "B2"
+ },
+ {
+  "tr": "kirlilik",
+  "en": "pollution",
+  "de": "Verschmutzung",
+  "es": "contaminación",
+  "fr": "pollution",
+  "level": "B2"
+ },
+ {
+  "tr": "kaynak",
+  "en": "resource",
+  "de": "Ressource",
+  "es": "recurso",
+  "fr": "ressource",
+  "level": "B2"
+ },
+ {
+  "tr": "yenilenebilir",
+  "en": "renewable",
+  "de": "erneuerbar",
+  "es": "renovable",
+  "fr": "renouvelable",
+  "level": "B2"
+ },
+ {
+  "tr": "araştırma",
+  "en": "research",
+  "de": "Forschung",
+  "es": "investigación",
+  "fr": "recherche",
+  "level": "B2"
+ },
+ {
+  "tr": "keşif",
+  "en": "discovery",
+  "de": "Entdeckung",
+  "es": "descubrimiento",
+  "fr": "découverte",
+  "level": "B2"
+ },
+ {
+  "tr": "icat",
+  "en": "invention",
+  "de": "Erfindung",
+  "es": "invento",
+  "fr": "invention",
+  "level": "B2"
+ },
+ {
+  "tr": "deney",
+  "en": "experiment",
+  "de": "Experiment",
+  "es": "experimento",
+  "fr": "expérience",
+  "level": "B2"
+ },
+ {
+  "tr": "kuram",
+  "en": "theory",
+  "de": "Theorie",
+  "es": "teoría",
+  "fr": "théorie",
+  "level": "B2"
+ },
+ {
+  "tr": "kanıt",
+  "en": "evidence",
+  "de": "Beweis",
+  "es": "prueba",
+  "fr": "preuve",
+  "level": "B2"
+ },
+ {
+  "tr": "sınırlı",
+  "en": "limited",
+  "de": "begrenzt",
+  "es": "limitado",
+  "fr": "limité",
+  "level": "B2"
+ },
+ {
+  "tr": "gizli",
+  "en": "secret",
+  "de": "geheim",
+  "es": "secreto",
+  "fr": "secret",
+  "level": "B2"
+ },
+ {
+  "tr": "ortak",
+  "en": "common",
+  "de": "gemeinsam",
+  "es": "común",
+  "fr": "commun",
+  "level": "B2"
+ },
+ {
+  "tr": "özel",
+  "en": "private",
+  "de": "privat",
+  "es": "privado",
+  "fr": "privé",
+  "level": "B2"
+ },
+ {
+  "tr": "bilinç",
+  "en": "consciousness",
+  "de": "Bewusstsein",
+  "es": "conciencia",
+  "fr": "conscience",
+  "level": "B2"
+ },
+ {
+  "tr": "mutluluk",
+  "en": "happiness",
+  "de": "Glück",
+  "es": "felicidad",
+  "fr": "bonheur",
+  "level": "B2"
+ },
+ {
+  "tr": "özgüven",
+  "en": "self-confidence",
+  "de": "Selbstvertrauen",
+  "es": "autoconfianza",
+  "fr": "confiance en soi",
+  "level": "B2"
+ },
+ {
+  "tr": "merak",
+  "en": "curiosity",
+  "de": "Neugier",
+  "es": "curiosidad",
+  "fr": "curiosité",
+  "level": "B2"
+ },
+ {
+  "tr": "sabır",
+  "en": "patience",
+  "de": "Geduld",
+  "es": "paciencia",
+  "fr": "patience",
+  "level": "B2"
+ },
+ {
+  "tr": "cesaret",
+  "en": "courage",
+  "de": "Mut",
+  "es": "valentía",
+  "fr": "courage",
+  "level": "B2"
+ },
+ {
+  "tr": "nezaket",
+  "en": "kindness",
+  "de": "Freundlichkeit",
+  "es": "amabilidad",
+  "fr": "gentillesse",
+  "level": "B2"
+ },
+ {
+  "tr": "saygı",
+  "en": "respect",
+  "de": "Respekt",
+  "es": "respeto",
+  "fr": "respect",
+  "level": "B2"
+ },
+ {
+  "tr": "gurur",
+  "en": "pride",
+  "de": "Stolz",
+  "es": "orgullo",
+  "fr": "fierté",
+  "level": "B2"
+ },
+ {
+  "tr": "pişmanlık",
+  "en": "regret",
+  "de": "Reue",
+  "es": "arrepentimiento",
+  "fr": "regret",
+  "level": "B2"
+ },
+ {
+  "tr": "hayal",
+  "en": "dream",
+  "de": "Traum",
+  "es": "sueño",
+  "fr": "rêve",
+  "level": "B2"
+ },
+ {
+  "tr": "kader",
+  "en": "fate",
+  "de": "Schicksal",
+  "es": "destino",
+  "fr": "destin",
+  "level": "B2"
+ },
+ {
+  "tr": "anı",
+  "en": "memory",
+  "de": "Erinnerung",
+  "es": "recuerdo",
+  "fr": "souvenir",
+  "level": "B2"
+ },
+ {
+  "tr": "yalnızlık",
+  "en": "loneliness",
+  "de": "Einsamkeit",
+  "es": "soledad",
+  "fr": "solitude",
+  "level": "B2"
+ },
+ {
+  "tr": "dostluk",
+  "en": "friendship",
+  "de": "Freundschaft",
+  "es": "amistad",
+  "fr": "amitié",
+  "level": "B2"
+ },
+ {
+  "tr": "aile",
+  "en": "family",
+  "de": "Familie",
+  "es": "familia",
+  "fr": "famille",
+  "level": "B2"
+ },
+ {
+  "tr": "nesil",
+  "en": "generation",
+  "de": "Generation",
+  "es": "generación",
+  "fr": "génération",
+  "level": "B2"
+ },
+ {
+  "tr": "yaşlı",
+  "en": "elderly",
+  "de": "älter",
+  "es": "anciano",
+  "fr": "âgé",
+  "level": "B2"
+ },
+ {
+  "tr": "genç",
+  "en": "young",
+  "de": "jung",
+  "es": "joven",
+  "fr": "jeune",
+  "level": "B2"
  }
 ]

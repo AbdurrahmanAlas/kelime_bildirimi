@@ -10,8 +10,14 @@ export const LANGS: { code: Lang; name: string }[] = [
 
 import data from '../data/words.json';
 
-export type Level = 'A1' | 'B1';
-export const LEVELS: Level[] = ['A1', 'B1'];
+export type Level = 'A1' | 'A2' | 'B1' | 'B2';
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2'];
+export const LEVEL_LABEL: Record<Level, string> = {
+  A1: 'Başlangıç · A1',
+  A2: 'Temel · A2',
+  B1: 'Orta · B1',
+  B2: 'İleri · B2',
+};
 
 export type Word = Record<Lang, string> & { level: Level };
 

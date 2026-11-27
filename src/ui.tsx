@@ -1,0 +1,68 @@
+import React from 'react';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { C } from './theme';
+
+export function Card({ title, hint, children }: { title?: string; hint?: string; children?: React.ReactNode }) {
+  return (
+    <View style={u.card}>
+      {title ? <Text style={u.cardTitle}>{title}</Text> : null}
+      {hint ? <Text style={u.cardHint}>{hint}</Text> : null}
+      {children ? <View style={{ marginTop: title || hint ? 12 : 0 }}>{children}</View> : null}
+    </View>
+  );
+}
+
+export function Chip({ label, on, onPress, accent }: { label: string; on: boolean; onPress: () => void; accent: string }) {
+  return (
+    <Pressable onPress={onPress} style={[u.chip, on && { backgroundColor: accent, borderColor: accent }]}>
+      <Text style={[u.chipText, on && { color: '#fff' }]}>{label}</Text>
+    </Pressable>
+  );
+}
+
+export function Stepper({ label, valueText, onMinus, onPlus }: {
+  label?: string; valueText: string; onMinus: () => void; onPlus: () => void;
+}) {
+  return (
+    <View style={{ flex: 1 }}>
+      {label ? <Text style={u.stepLabel}>{label}</Text> : null}
+      <View style={u.stepRow}>
+        <Pressable style={u.stepBtn} onPress={onMinus}><Text style={u.stepBtnText}>−</Text></Pressable>
+        <Text style={u.stepValue}>{valueText}</Text>
+        <Pressable style={u.stepBtn} onPress={onPlus}><Text style={u.stepBtnText}>+</Text></Pressable>
+      </View>
+    </View>
+  );
+}
+
+export function Swatches({ colors, value, onPick }: { colors: string[]; value?: string; onPick: (c: string) => void }) {
+  return (
+    <View style={u.swatches}>
+      {colors.map((c) => (
+        <Pressable key={c} onPress={() => onPick(c)}
+          style={[u.swatch, { backgroundColor: c }, value?.toUpperCase() === c.toUpperCase() && u.swatchOn]} />
+      ))}
+    </View>
+  );
+}
+
+export function Row({ children }: { children: React.ReactNode }) {
+  return <View style={u.chips}>{children}</View>;
+}
+
+export const u = StyleSheet.create({
+  card: { backgroundColor: C.card, borderRadius: 22, padding: 18, borderWidth: 1, borderColor: C.cardBorder, marginBottom: 14 },
+  cardTitle: { color: C.text, fontSize: 17, fontWeight: '700' },
+  cardHint: { color: C.muted, fontSize: 13, marginTop: 4, lineHeight: 18 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  chip: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 16, backgroundColor: C.chip, borderWidth: 1, borderColor: C.cardBorder },
+  chipText: { color: 'rgba(255,255,255,0.8)', fontWeight: '600' },
+  stepLabel: { color: C.muted, fontSize: 13, marginBottom: 8 },
+  stepRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: C.chip, borderRadius: 16, borderWidth: 1, borderColor: C.cardBorder, padding: 6 },
+  stepBtn: { width: 40, height: 40, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' },
+  stepBtnText: { color: C.text, fontSize: 22, fontWeight: '700' },
+  stepValue: { color: C.text, fontSize: 17, fontWeight: '700' },
+  swatches: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
+  swatch: { width: 36, height: 36, borderRadius: 18, borderWidth: 2, borderColor: 'rgba(255,255,255,0.25)' },
+  swatchOn: { borderColor: '#fff', transform: [{ scale: 1.12 }] },
+});

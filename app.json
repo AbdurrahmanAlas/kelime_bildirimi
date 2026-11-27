@@ -32,7 +32,7 @@
             {
               "name": "WordWidget",
               "label": "Kelime Bildirimi",
-              "description": "G\u00fcn\u00fcn kelimesini ana ekranda ve kilit ekran\u0131nda g\u00f6ster",
+              "description": "Günün kelimesini ana ekranda ve kilit ekranında göster",
               "minWidth": "250dp",
               "minHeight": "110dp",
               "targetCellWidth": 4,
@@ -49,6 +49,8 @@
       "eas": {
         "projectId": "02c983c2-2f9e-4f61-a4ac-9e0cc4124b02"
       }
-    }
+    },
+    "description": "Kilit ekranına ve widget'a her gün yeni kelimeler. 5 dilde, internetsiz.",
+    "backgroundColor": "#0B1220"
   }
 }

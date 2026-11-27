@@ -1,0 +1,55 @@
+import React, { useMemo, useState } from 'react';
+import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { LANGS, LEVEL_LABEL, WORDS } from '../words';
+import { C } from '../theme';
+import { langColor } from '../appearance';
+import { Card } from '../ui';
+import { ScreenProps } from './types';
+
+export function Library({ st }: ScreenProps) {
+  const [q, setQ] = useState('');
+  const pool = useMemo(() => WORDS.filter((w) => st.levels.includes(w.level)), [st.levels]);
+  const shown = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    const list = needle
+      ? pool.filter((w) => LANGS.some((lg) => w[lg.code].toLowerCase().includes(needle)))
+      : pool;
+    return list.slice(0, 150);
+  }, [pool, q]);
+
+  return (
+    <>
+      <Text style={s.title}>Kelimeler</Text>
+      <Text style={s.sub}>{pool.length} kelime · seçili seviyeler: {st.levels.map((x) => LEVEL_LABEL[x].split(' · ')[1]).join(', ')}</Text>
+      <TextInput
+        value={q}
+        onChangeText={setQ}
+        placeholder="Kelime ara (herhangi bir dilde)"
+        placeholderTextColor="rgba(255,255,255,0.4)"
+        style={s.input}
+      />
+      {shown.map((w, i) => (
+        <Card key={w.en + i}>
+          {st.langs.map((l, idx) => (
+            <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{w[l]}</Text>
+          ))}
+          <Text style={s.level}>{w.level}</Text>
+        </Card>
+      ))}
+      {shown.length === 0 && <Text style={s.empty}>Sonuç bulunamadı.</Text>}
+      {pool.length > shown.length && !q && (
+        <Text style={s.empty}>İlk 150 kelime gösteriliyor. Aramak için yukarıdaki kutuyu kullan.</Text>
+      )}
+    </>
+  );
+}
+
+const s = StyleSheet.create({
+  title: { color: C.text, fontSize: 30, fontWeight: '800', marginTop: 12 },
+  sub: { color: C.muted, fontSize: 14, marginTop: 6, marginBottom: 14 },
+  input: { backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, borderRadius: 16, color: '#fff', paddingHorizontal: 16, paddingVertical: 12, fontSize: 16, marginBottom: 14 },
+  main: { fontSize: 22, fontWeight: '800' },
+  rest: { fontSize: 17, fontWeight: '700', marginTop: 2 },
+  level: { color: C.muted, fontSize: 11, marginTop: 8, letterSpacing: 1 },
+  empty: { color: C.muted, textAlign: 'center', marginVertical: 16 },
+});

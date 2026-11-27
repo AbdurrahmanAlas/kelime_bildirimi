@@ -1,0 +1,76 @@
+import React, { useState } from 'react';
+import { Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { C } from '../theme';
+import { WORDS } from '../words';
+import { Card } from '../ui';
+import { ScreenProps } from './types';
+import appJson from '../../app.json';
+
+const PRIVACY = `Gizlilik Politikası
+
+Kelime Bildirimi, kişisel verilerinizi toplamaz, saklamaz veya üçüncü kişilerle paylaşmaz.
+
+• Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
+• Uygulama hesap oluşturmanızı veya giriş yapmanızı istemez.
+• Kelime listesi uygulamanın içindedir, internet bağlantısı gerekmez.
+• Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
+
+Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
+
+export function More({ st, t, granted, count, onTest }: ScreenProps & { granted: boolean | null; count: number; onTest: () => void }) {
+  const [showPrivacy, setShowPrivacy] = useState(false);
+  return (
+    <>
+      <Text style={s.title}>Ayarlar</Text>
+
+      <Card title="Bildirim durumu">
+        <View style={s.statusRow}>
+          <View style={[s.dot, { backgroundColor: granted ? C.success : C.danger }]} />
+          <Text style={s.statusText}>{granted ? 'Bildirim izni verildi' : 'Bildirim izni yok'}</Text>
+        </View>
+        <Text style={s.small}>{st.enabled ? `${count} bildirim planlandı` : 'Bildirimler kapalı (Bugün sekmesinden aç)'}</Text>
+        <View style={s.btnRow}>
+          <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onTest}>
+            <Text style={s.btnPrimaryText}>Test bildirimi gönder</Text>
+          </Pressable>
+          <Pressable style={s.btnGhost} onPress={() => Linking.openSettings()}>
+            <Text style={s.btnGhostText}>Telefon ayarları</Text>
+          </Pressable>
+        </View>
+        {Platform.OS === 'android' && (
+          <Text style={s.tip}>
+            Bildirim gelmiyorsa: Telefon ayarları → Pil → bu uygulama için "Kısıtlama yok" seç ve "Otomatik başlatma"ya izin ver (Xiaomi, Oppo, Huawei vb.).
+          </Text>
+        )}
+      </Card>
+
+      <Card title="Hakkında">
+        <Text style={s.small}>Kelime Bildirimi · Sürüm {appJson.expo.version}</Text>
+        <Text style={s.small}>{WORDS.length} kelime · 5 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca)</Text>
+        <Text style={s.small}>Kelimeler bildirim ve widget ile gün içinde sana gelir. İnternet gerekmez, hesap gerekmez.</Text>
+      </Card>
+
+      <Card title="Gizlilik politikası">
+        <Pressable onPress={() => setShowPrivacy(!showPrivacy)}>
+          <Text style={[s.link, { color: t.accent }]}>{showPrivacy ? 'Gizle' : 'Göster'}</Text>
+        </Pressable>
+        {showPrivacy && <Text style={[s.small, { marginTop: 10, lineHeight: 20 }]}>{PRIVACY}</Text>}
+      </Card>
+    </>
+  );
+}
+
+const s = StyleSheet.create({
+  title: { color: C.text, fontSize: 30, fontWeight: '800', marginTop: 12, marginBottom: 18 },
+  statusRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  dot: { width: 10, height: 10, borderRadius: 5 },
+  statusText: { color: C.text, fontSize: 15 },
+  small: { color: C.muted, fontSize: 14, marginTop: 6, lineHeight: 20 },
+  btnRow: { flexDirection: 'row', gap: 10, marginTop: 14, flexWrap: 'wrap' },
+  btnPrimary: { paddingHorizontal: 16, paddingVertical: 12, borderRadius: 16 },
+  btnPrimaryText: { color: '#fff', fontWeight: '700' },
+  btnGhost: { borderWidth: 1, borderColor: C.cardBorder, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 16 },
+  btnGhostText: { color: C.text, fontWeight: '600' },
+  tip: { color: C.warn, fontSize: 13, marginTop: 14, lineHeight: 19 },
+  link: { fontWeight: '700', fontSize: 15 },
+});
