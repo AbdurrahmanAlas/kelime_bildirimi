@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Kelime Bildirimi",
-    "slug": "kelime-app",
+    "slug": "kelimebildirimi1",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -25,6 +25,11 @@
     },
     "plugins": [
       "expo-notifications"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "02c983c2-2f9e-4f61-a4ac-9e0cc4124b02"
+      }
+    }
   }
 }
