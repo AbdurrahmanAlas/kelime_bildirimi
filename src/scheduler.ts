@@ -6,8 +6,9 @@ import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
 
 // iOS en fazla 64 bekleyen yerel bildirime izin verir; 60 tanesini planlıyoruz.
+// Android'de daha fazlası mümkün (5 dk sıklıkta gün boyu yetsin diye 150).
 // Uygulama her açıldığında ve ayar değiştiğinde liste yenilenir.
-const MAX = 60;
+const MAX = Platform.OS === 'android' ? 150 : 60;
 const CHANNEL = 'words';
 
 Notifications.setNotificationHandler({
@@ -62,7 +63,7 @@ export async function rescheduleAll(s: Settings) {
     if (!w) return;
     const { title, body } = formatWord(w, s);
     await Notifications.scheduleNotificationAsync({
-      content: { title, body, color: themeOf(s.theme).accent },
+      content: { title, body, color: themeOf(s.theme).accent, autoDismiss: false, priority: Notifications.AndroidNotificationPriority.HIGH },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
         date,

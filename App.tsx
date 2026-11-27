@@ -15,7 +15,9 @@ import { refreshWidgets } from './src/widget/refresh';
 import { C, THEMES, ThemeId, themeOf } from './src/theme';
 
 const INTERVALS = [
+  { label: '5 dk', min: 5 },
   { label: '10 dk', min: 10 },
+  { label: '15 dk', min: 15 },
   { label: '30 dk', min: 30 },
   { label: '1 saat', min: 60 },
   { label: '2 saat', min: 120 },
