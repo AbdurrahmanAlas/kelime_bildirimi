@@ -10,6 +10,7 @@ import { recentWords } from '../wordPicker';
 import { WidgetPreview } from '../WidgetPreview';
 import { WidgetBg } from '../storage';
 import { ScreenProps } from './types';
+import { AdBanner } from '../ads';
 
 const BGS: { id: WidgetBg; label: string }[] = [
   { id: 'clear', label: 'Şeffaf' },
@@ -18,7 +19,7 @@ const BGS: { id: WidgetBg; label: string }[] = [
   { id: 'solid', label: 'Düz renk' },
 ];
 
-export function Look({ st, t, update }: ScreenProps) {
+export function Look({ st, t, update, pro }: ScreenProps) {
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const words = recentWords(st);
   const pct = Math.round(st.fontScale * 100);
@@ -108,6 +109,8 @@ export function Look({ st, t, update }: ScreenProps) {
 
       <Card title="Widget nasıl eklenir?"
         hint="Ana ekranda boş bir yere uzun bas → Widget'lar → Kelime Bildirimi. Android 16 ve üstünde kilit ekranına da eklenebilir." />
+
+      <AdBanner pro={pro} />
     </>
   );
 }

@@ -5,6 +5,7 @@ import { WORDS } from '../words';
 import { Card } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
+import { AdBanner } from '../ads';
 import appJson from '../../app.json';
 
 const PRIVACY = `Gizlilik Politikası
@@ -12,17 +13,32 @@ const PRIVACY = `Gizlilik Politikası
 Kelime Bildirimi, kişisel verilerinizi toplamaz, saklamaz veya üçüncü kişilerle paylaşmaz.
 
 • Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
+• Uygulama içinde Google AdMob reklamları gösterilebilir. AdMob, reklam göstermek için cihazınızın reklam kimliğini ve sınırlı cihaz bilgisini kullanabilir. Tek seferlik satın alma ile reklamlar kapatılabilir. Satın alma işlemi Google Play üzerinden yapılır.
 • Uygulama hesap oluşturmanızı veya giriş yapmanızı istemez.
 • Kelime listesi uygulamanın içindedir, internet bağlantısı gerekmez.
 • Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
-export function More({ st, t, granted, count, onTest }: ScreenProps & { granted: boolean | null; count: number; onTest: () => void }) {
+export function More({ st, t, pro, granted, count, onTest, price, onBuy, onRestore }: ScreenProps & { granted: boolean | null; count: number; onTest: () => void; price: string | null; onBuy: () => void; onRestore: () => void }) {
   const [showPrivacy, setShowPrivacy] = useState(false);
   return (
     <>
       <Text style={s.title}>Ayarlar</Text>
+
+      <Card title={pro ? 'Pro · Reklamlar kapalı' : 'Reklamları kaldır'}
+        hint={pro ? 'Desteğin için teşekkürler! Uygulamada reklam gösterilmiyor.' : 'Tek seferlik satın alma ile uygulama içindeki reklamlar kalıcı olarak kapanır.'}>
+        {!pro && (
+          <View style={s.btnRow}>
+            <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onBuy}>
+              <Text style={s.btnPrimaryText}>{price ? `Reklamları kaldır · ${price}` : 'Reklamları kaldır'}</Text>
+            </Pressable>
+            <Pressable style={s.btnGhost} onPress={onRestore}>
+              <Text style={s.btnGhostText}>Satın alımı geri yükle</Text>
+            </Pressable>
+          </View>
+        )}
+      </Card>
 
       <Card title="Bildirim durumu">
         <View style={s.statusRow}>
@@ -60,6 +76,8 @@ export function More({ st, t, granted, count, onTest }: ScreenProps & { granted:
         </Pressable>
         {showPrivacy && <Text style={[s.small, { marginTop: 10, lineHeight: 20 }]}>{PRIVACY}</Text>}
       </Card>
+
+      <AdBanner pro={pro} />
     </>
   );
 }

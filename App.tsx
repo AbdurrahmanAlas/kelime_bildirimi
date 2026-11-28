@@ -10,6 +10,7 @@ import {
 } from './src/scheduler';
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
+import { buyPro, initBilling, loadPro, restorePro } from './src/pro';
 import { Home } from './src/screens/Home';
 import { Look } from './src/screens/Look';
 import { Library } from './src/screens/Library';
@@ -38,6 +39,8 @@ function Main() {
   const [tab, setTab] = useState<Tab>('home');
   const [granted, setGranted] = useState<boolean | null>(null);
   const [count, setCount] = useState(0);
+  const [pro, setPro] = useState(false);
+  const [price, setPrice] = useState<string | null>(null);
 
   const refreshStatus = useCallback(async () => {
     setGranted(await permissionGranted());
@@ -53,7 +56,10 @@ function Main() {
       await refreshStatus();
     });
     const sub = AppState.addEventListener('change', (a) => a === 'active' && refreshStatus());
-    return () => sub.remove();
+    loadPro().then(setPro);
+    let cleanup = () => {};
+    initBilling(setPro).then((b) => { setPrice(b.price); cleanup = b.cleanup; });
+    return () => { sub.remove(); cleanup(); };
   }, [refreshStatus]);
 
   const update = useCallback(async (patch: Partial<Settings>) => {
@@ -79,7 +85,15 @@ function Main() {
 
   if (!ready) return null;
   const t = themeOf(st.theme);
-  const props = { st, t, update };
+  const props = { st, t, update, pro };
+  const onBuy = async () => {
+    try { await buyPro(); } catch { Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.'); }
+  };
+  const onRestore = async () => {
+    const ok = await restorePro();
+    if (ok) setPro(true);
+    Alert.alert(ok ? 'Satın alımın geri yüklendi' : 'Geri yüklenecek satın alım bulunamadı');
+  };
 
   return (
     <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
@@ -88,7 +102,7 @@ function Main() {
         {tab === 'home' && <Home {...props} count={count} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} />}
+        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} price={price} onBuy={onBuy} onRestore={onRestore} />}
       </ScrollView>
 
       <View style={[s.tabBar, { paddingBottom: Math.max(insets.bottom, 12) }]}>

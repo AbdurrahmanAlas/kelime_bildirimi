@@ -5,8 +5,9 @@ import { C } from '../theme';
 import { langColor } from '../appearance';
 import { Card } from '../ui';
 import { ScreenProps } from './types';
+import { AdBanner } from '../ads';
 
-export function Library({ st }: ScreenProps) {
+export function Library({ st, pro }: ScreenProps) {
   const [q, setQ] = useState('');
   const pool = useMemo(() => WORDS.filter((w) => st.levels.includes(w.level) && hasAll(w, st.langs)), [st.levels]);
   const shown = useMemo(() => {
@@ -28,6 +29,7 @@ export function Library({ st }: ScreenProps) {
         placeholderTextColor="rgba(255,255,255,0.4)"
         style={s.input}
       />
+      <AdBanner pro={pro} />
       {shown.map((w, i) => (
         <Card key={w.en + i}>
           {st.langs.map((l, idx) => (

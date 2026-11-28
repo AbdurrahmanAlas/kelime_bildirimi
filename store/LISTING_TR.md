@@ -32,4 +32,6 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Bildirimi, seçtiği
 - Gizlilik politikası URL'si: `store/PRIVACY_POLICY.md` dosyasını GitHub Pages'te yayınla.
 - İçerik derecelendirme anketi: tüm sorulara "Hayır" (şiddet, kumar vb. yok).
 - Hedef kitle: 13 yaş ve üzeri.
-- Veri güvenliği formu: "Veri toplanmıyor" seç.
+- Veri güvenliği formu: "Reklam kimliği" (cihaz veya diğer kimlikler) toplanıyor ve reklam amacıyla paylaşılıyor olarak işaretle. Başka veri toplanmıyor.
+- Uygulama içeriği → "Reklamlar içeriyor": Evet.
+- Uygulama içi ürünler: "Reklamları kaldır" (tek seferlik).
