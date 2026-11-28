@@ -49,18 +49,18 @@ export async function permissionGranted(): Promise<boolean> {
   return (await Notifications.getPermissionsAsync()).granted;
 }
 
-// Dil adı yazmadan: başlıkta ana dildeki kelime, altta diğer dillerdeki karşılıkları ve (açıksa) örnek cümleler.
+// Dil adı yazmadan, hepsi yan yana:
+//   başlık: safe  |  güvenli
+//   altı:   The city is very safe.  |  Şehir çok güvenli.   (açıksa, genişletince tamamı görünür)
+const SEP = '  |  ';
 export function formatWord(w: Word, s: Settings) {
-  const [main, ...rest] = s.langs;
-  let body = rest.map((l) => tx(w, l)).join('\n');
+  const title = s.langs.map((l) => tx(w, l)).join(SEP);
+  let body = '';
   if (s.showExamples) {
     const ex = exampleFor(w);
-    if (ex) {
-      const lines = exampleLangs(s.langs).map((l) => ex[l]);
-      if (lines.length) body += (body ? '\n\n' : '') + lines.join('\n');
-    }
+    if (ex) body = exampleLangs(s.langs).map((l) => ex[l]).join(SEP);
   }
-  return { title: tx(w, main), body };
+  return { title, body };
 }
 
 async function doReschedule(s: Settings) {

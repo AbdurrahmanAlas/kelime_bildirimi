@@ -6,7 +6,6 @@ import { addWidgetToHome } from '../widget/pin';
 import { AdBanner } from '../ads';
 import { LANGS, LEVEL_LABEL, exampleFor, exampleLangs, tx } from '../words';
 import { C } from '../theme';
-import { formatWord } from '../scheduler';
 import { wordAt } from '../wordPicker';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { langColor } from '../appearance';
@@ -17,7 +16,6 @@ export type Tab = 'home' | 'content' | 'look' | 'words' | 'more';
 /** "Bugün" ekranı: şu anki kelime + bildirim/widget anahtarları. Ayarlar İçerik ve Görünüm sekmelerinde. */
 export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count: number; goTo: (tab: Tab) => void }) {
   const w = wordAt(new Date(), st);
-  const fmt = w ? formatWord(w, st) : null;
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
 
   const [widgetCount, setWidgetCount] = useState(0);
@@ -49,7 +47,7 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
 
       <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
         <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
-        <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{fmt?.title ?? '—'}</Text>
+        <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{w ? tx(w, st.langs[0]) : '—'}</Text>
         {st.langs.slice(1).map((l) => (
           <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
         ))}
