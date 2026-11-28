@@ -1,6 +1,6 @@
 import React from 'react';
 import type { WidgetTaskHandlerProps } from 'react-native-android-widget';
-import { bumpOffset, getOffset, loadSettings } from '../storage';
+import { bumpOffset, getOffset, loadSettings, setWidgetStamp } from '../storage';
 import { recentWords } from '../wordPicker';
 import { WordWidget } from './WordWidget';
 
@@ -18,4 +18,5 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
   const settings = await loadSettings();
   const offset = await getOffset();
   props.renderWidget(<WordWidget words={recentWords(settings, new Date(), offset)} settings={settings} widthDp={props.widgetInfo.width} />);
+  await setWidgetStamp();
 }

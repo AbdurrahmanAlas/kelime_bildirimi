@@ -20,7 +20,7 @@ Kelime Bildirimi, kişisel verilerinizi toplamaz, saklamaz veya üçüncü kişi
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
-export function More({ st, t, pro, granted, count, onTest, price, onBuy, onRestore }: ScreenProps & { granted: boolean | null; count: number; onTest: () => void; price: string | null; onBuy: () => void; onRestore: () => void }) {
+export function More({ st, t, pro, granted, count, onTest, price, onBuy, onRestore, widgetStamp, onRefreshWidget }: ScreenProps & { granted: boolean | null; count: number; onTest: () => void; price: string | null; onBuy: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const [showPrivacy, setShowPrivacy] = useState(false);
   return (
     <>
@@ -46,9 +46,15 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
           <Text style={s.statusText}>{granted ? 'Bildirim izni verildi' : 'Bildirim izni yok'}</Text>
         </View>
         <Text style={s.small}>{st.enabled ? `${count} bildirim planlandı` : 'Bildirimler kapalı (Bugün sekmesinden aç)'}</Text>
+        <Text style={s.small}>
+          Widget son yenileme: {widgetStamp ? new Date(widgetStamp).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : 'henüz yok'}
+        </Text>
         <View style={s.btnRow}>
           <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onTest}>
             <Text style={s.btnPrimaryText}>Test bildirimi gönder</Text>
+          </Pressable>
+          <Pressable style={s.btnGhost} onPress={onRefreshWidget}>
+            <Text style={s.btnGhostText}>Widget'ı yenile</Text>
           </Pressable>
           <Pressable style={s.btnGhost} onPress={() => clearShown()}>
             <Text style={s.btnGhostText}>Bildirimleri temizle</Text>

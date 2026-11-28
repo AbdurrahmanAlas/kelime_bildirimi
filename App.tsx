@@ -1,12 +1,12 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Alert, AppState, Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
-import { DEFAULTS, Settings, loadSettings, saveSettings } from './src/storage';
+import { DEFAULTS, Settings, getWidgetStamp, loadSettings, saveSettings } from './src/storage';
 import {
-  ensurePermission, permissionGranted, rescheduleAll, scheduledCount, sendTest,
+  ensurePermission, needsReschedule, permissionGranted, rescheduleAll, scheduledCount, sendTest,
 } from './src/scheduler';
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
@@ -42,18 +42,23 @@ function Main() {
   const [count, setCount] = useState(0);
   const [pro, setPro] = useState(false);
   const [price, setPrice] = useState<string | null>(null);
+  const [widgetStamp, setStamp] = useState(0);
+  // Her zaman en güncel ayar (hızlı art arda dokunuşlarda eski kopyayla ezilmesin)
+  const stRef = useRef<Settings>(DEFAULTS);
 
   const refreshStatus = useCallback(async () => {
     setGranted(await permissionGranted());
     setCount(await scheduledCount());
+    setStamp(await getWidgetStamp());
   }, []);
 
   useEffect(() => {
     loadSettings().then(async (v) => {
+      stRef.current = v;
       setSt(v);
       setReady(true);
-      await rescheduleAll(v);
       await refreshWidgets(v);
+      await rescheduleAll(v);
       await refreshStatus();
     });
     const sub = AppState.addEventListener('change', (a) => a === 'active' && refreshStatus());
@@ -64,19 +69,23 @@ function Main() {
   }, [refreshStatus]);
 
   const update = useCallback(async (patch: Partial<Settings>) => {
-    const next = { ...st, ...patch };
+    let denied = false;
     if (patch.enabled && !(await ensurePermission())) {
+      denied = true;
       Alert.alert('İzin gerekli', 'Bildirimleri telefon ayarlarından açmalısın.', [
         { text: 'Vazgeç' }, { text: 'Ayarları aç', onPress: () => Linking.openSettings() },
       ]);
-      next.enabled = false;
     }
+    const before = stRef.current;
+    const next: Settings = { ...before, ...patch, ...(denied ? { enabled: false } : {}) };
+    stRef.current = next;
     setSt(next);
     await saveSettings(next);
-    await rescheduleAll(next);
+    // Widget hemen güncellenir; yavaş olan bildirim planlaması arkasından, hata verse bile widget etkilenmez.
     await refreshWidgets(next);
+    if (needsReschedule(before, next)) await rescheduleAll(next);
     await refreshStatus();
-  }, [st, refreshStatus]);
+  }, [refreshStatus]);
 
   const onTest = async () => {
     if (!(await ensurePermission())) return Alert.alert('Bildirim izni verilmedi');
@@ -111,7 +120,7 @@ function Main() {
         {tab === 'home' && <Home {...props} count={count} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} price={price} onBuy={onBuy} onRestore={onRestore} />}
+        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} price={price} onBuy={onBuy} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
       </ScrollView>
 
       <View style={[s.tabBar, { paddingBottom: Math.max(insets.bottom, 12) }]}>

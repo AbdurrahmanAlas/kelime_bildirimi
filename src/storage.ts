@@ -52,6 +52,16 @@ export const DEFAULTS: Settings = {
 
 const KEY = 'settings.v1';
 const OFFSET_KEY = 'widget.offset';
+const STAMP_KEY = 'widget.stamp';
+
+/** Widget'ın en son ne zaman çizildiğini kaydeder (tanı için Ayarlar'da gösterilir). */
+export async function setWidgetStamp(): Promise<void> {
+  await AsyncStorage.setItem(STAMP_KEY, String(Date.now()));
+}
+
+export async function getWidgetStamp(): Promise<number> {
+  return parseInt((await AsyncStorage.getItem(STAMP_KEY)) ?? '0', 10) || 0;
+}
 
 /** Widget'ta oklarla ileri/geri gidilen kelime sayısı (sadece widget'ı etkiler). */
 export async function getOffset(): Promise<number> {

@@ -58,27 +58,62 @@ export function formatWord(w: Word, s: Settings) {
   };
 }
 
-export async function rescheduleAll(s: Settings) {
+async function doReschedule(s: Settings) {
   await Notifications.cancelAllScheduledNotificationsAsync();
   if (!s.enabled || s.langs.length < 2) return;
   await ensureChannel();
 
+  const reqs: Notifications.NotificationRequestInput[] = [];
   for (const date of nextSlots(s, MAX)) {
     const w = wordAt(date, s);
-    if (!w) return;
+    if (!w) break;
     const { title, body } = formatWord(w, s);
     // Android: bildirim, (kelime sayısı × sıklık) süre sonra kendiliğinden silinir.
     // Böylece ekranda hep son N kelime kalır, eskiler döngü halinde kaybolur.
     const data = s.visibleCount > 0 ? { timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 } : {};
-    await Notifications.scheduleNotificationAsync({
+    reqs.push({
       content: { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT },
-      trigger: {
-        type: Notifications.SchedulableTriggerInputTypes.DATE,
-        date,
-        channelId: CHANNEL,
-      },
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: CHANNEL },
     });
   }
+  // 10'arlı gruplar halinde planla (150 bildirimi tek tek eklemek saniyeler sürüyordu)
+  for (let i = 0; i < reqs.length; i += 10) {
+    await Promise.all(reqs.slice(i, i + 10).map((r) => Notifications.scheduleNotificationAsync(r)));
+  }
+}
+
+// Aynı anda yalnızca bir planlama çalışır. Çalışırken yeni istek gelirse, bitince en güncel
+// ayarla bir kez daha çalışır. Böylece üst üste binen / yarım kalan planlamalar olmaz.
+let running = false;
+let queued: Settings | null = null;
+
+export async function rescheduleAll(s: Settings) {
+  if (running) {
+    queued = s;
+    return;
+  }
+  running = true;
+  try {
+    let cur: Settings | null = s;
+    while (cur) {
+      queued = null;
+      try {
+        await doReschedule(cur);
+      } catch {
+        // planlama başarısız olsa da uygulama ve widget çalışmaya devam eder
+      }
+      cur = queued;
+    }
+  } finally {
+    running = false;
+  }
+}
+
+/** Bildirimleri etkileyen ayarlar değişti mi? (Yazı boyutu, yerleşim gibi ayarlar bildirimi etkilemez.) */
+export function needsReschedule(a: Settings, b: Settings): boolean {
+  const key = (x: Settings) =>
+    JSON.stringify([x.enabled, x.langs, x.intervalMin, x.startHour, x.endHour, x.levels, x.theme, x.visibleCount, x.seed]);
+  return key(a) !== key(b);
 }
 
 export async function scheduledCount(): Promise<number> {
