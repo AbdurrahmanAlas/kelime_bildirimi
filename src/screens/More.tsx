@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { C } from '../theme';
 import { WORDS } from '../words';
-import { Card } from '../ui';
+import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
 import { AdBanner } from '../ads';
@@ -24,7 +24,7 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
   const [showPrivacy, setShowPrivacy] = useState(false);
   return (
     <>
-      <Text style={s.title}>Ayarlar</Text>
+      <ScreenHeader title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
 
       <Card icon="diamond" title={pro ? 'Pro · Reklamlar kapalı' : 'Reklamları kaldır'}
         hint={pro ? 'Desteğin için teşekkürler! Uygulamada reklam gösterilmiyor.' : 'Tek seferlik satın alma ile uygulama içindeki reklamlar kalıcı olarak kapanır.'}>

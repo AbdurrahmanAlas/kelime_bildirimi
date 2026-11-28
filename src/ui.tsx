@@ -58,11 +58,44 @@ export function Swatches({ colors, value, onPick }: { colors: string[]; value?: 
   );
 }
 
+/** Her sayfanın üstündeki tutarlı başlık. */
+export function ScreenHeader({ title, subtitle }: { title: string; subtitle?: string }) {
+  return (
+    <View style={{ marginTop: 8, marginBottom: 18 }}>
+      <Text style={u.h1}>{title}</Text>
+      {subtitle ? <Text style={u.h1sub}>{subtitle}</Text> : null}
+    </View>
+  );
+}
+
+/** İki ya da üç seçenekli, tek seçimlik anahtar (örn. Sadece kelime | Kelime + cümle). */
+export function Segmented<T extends string>({ options, value, onChange, accent }: {
+  options: { id: T; label: string }[]; value: T; onChange: (v: T) => void; accent: string;
+}) {
+  return (
+    <View style={u.seg}>
+      {options.map((o) => {
+        const on = o.id === value;
+        return (
+          <Pressable key={o.id} onPress={() => onChange(o.id)} style={[u.segItem, on && { backgroundColor: accent }]}>
+            <Text style={[u.segText, on && { color: '#fff' }]}>{o.label}</Text>
+          </Pressable>
+        );
+      })}
+    </View>
+  );
+}
+
 export function Row({ children }: { children: React.ReactNode }) {
   return <View style={u.chips}>{children}</View>;
 }
 
 export const u = StyleSheet.create({
+  h1: { color: C.text, fontSize: 28, fontWeight: '800' },
+  h1sub: { color: C.muted, fontSize: 14, marginTop: 4, lineHeight: 20 },
+  seg: { flexDirection: 'row', backgroundColor: C.chip, borderRadius: 16, padding: 4, borderWidth: 1, borderColor: C.cardBorder },
+  segItem: { flex: 1, paddingVertical: 12, borderRadius: 12, alignItems: 'center' },
+  segText: { color: 'rgba(255,255,255,0.75)', fontWeight: '700', fontSize: 14 },
   card: { backgroundColor: C.card, borderRadius: 22, padding: 18, borderWidth: 1, borderColor: C.cardBorder, marginBottom: 14 },
   head: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   iconBox: { width: 38, height: 38, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.12)', alignItems: 'center', justifyContent: 'center' },

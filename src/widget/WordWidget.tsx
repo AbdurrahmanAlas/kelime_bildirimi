@@ -3,7 +3,7 @@ import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
 import { Word, exampleLangs, tx } from '../words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
-import { EX_SIZE, exampleScale, planLayout } from '../layoutPlan';
+import { exampleSize, planLayout } from '../layoutPlan';
 
 type Hex = `#${string}`;
 const LINE_COLOR = '#FFFFFF55' as Hex;
@@ -49,7 +49,7 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
   const justify = align === 'center' ? 'center' : 'flex-start';
   const room = textRoom(widthDp, settings.showArrows);
   const lines = settings.showLines;
-  const plan = planLayout(words, settings, room, heightDp);
+  const items = planLayout(words, settings, room, heightDp);
 
   const renderWord = (word: Word, i: number) => {
     const newest = i === 0;
@@ -117,39 +117,36 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
 
   const exLangs = exampleLangs(langs);
 
-  // Not: Widget ağacı oluşturucu React Fragment (<>) desteklemez; dizi kullanılır.
-  const children = [
-    plan.words.length > 0 ? renderWord(plan.words[0], 0) : null,
-    plan.example ? (
-      <FlexWidget
-        key="example"
-        style={{
-          width: 'match_parent',
-          flexDirection: 'column',
-          alignItems: align === 'center' ? 'center' : 'flex-start',
-          marginTop: 6,
-        }}
-      >
-        {lines ? <FlexWidget style={{ width: 'match_parent', height: 1, backgroundColor: LINE_COLOR, marginBottom: 6 }} /> : null}
-        {exLangs.map((l) => (
-          <TextWidget
-            key={l}
-            text={plan.example![l]}
-            maxLines={2}
-            truncate="END"
-            style={{
-              fontSize: Math.round(EX_SIZE * k * exampleScale(plan.example![l], k, room)),
-              fontStyle: 'italic',
-              textAlign: align,
-              color: langColor(settings, l) as Hex,
-              ...shadow,
-            }}
-          />
-        ))}
-      </FlexWidget>
-    ) : null,
-    ...plan.words.slice(1).map((w, i) => renderWord(w, i + 1)),
-  ];
+  // Not: Widget ağacı oluşturucu React Fragment (<>) desteklemez; düz dizi kullanılır.
+  const renderExample = (ex: { en: string; tr: string }, i: number) => (
+    <FlexWidget
+      key={`example-${i}`}
+      style={{
+        width: 'match_parent',
+        flexDirection: 'column',
+        alignItems: align === 'center' ? 'center' : 'flex-start',
+        marginTop: 6,
+      }}
+    >
+      {lines ? <FlexWidget style={{ width: 'match_parent', height: 1, backgroundColor: LINE_COLOR, marginBottom: 6 }} /> : null}
+      {exLangs.map((l) => (
+        <TextWidget
+          key={l}
+          text={ex[l]}
+          maxLines={2}
+          truncate="END"
+          style={{
+            fontSize: Math.round(exampleSize(ex[l], k, room, i)),
+            fontStyle: 'italic',
+            textAlign: align,
+            color: `${langColor(settings, l)}${i === 0 ? '' : i === 1 ? 'CC' : '99'}` as Hex,
+            ...shadow,
+          }}
+        />
+      ))}
+    </FlexWidget>
+  );
+  const children = items.flatMap((it, i) => [renderWord(it.word, i), it.example ? renderExample(it.example, i) : null]);
 
   return (
     <FlexWidget
@@ -175,7 +172,7 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
           alignItems: align === 'center' ? 'center' : 'flex-start',
         }}
       >
-        {plan.words.length > 0 ? children : (
+        {items.length > 0 ? children : (
           <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
         )}
       </FlexWidget>

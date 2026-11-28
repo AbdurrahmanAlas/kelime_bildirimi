@@ -11,15 +11,16 @@ import {
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
 import { buyPro, initBilling, loadPro, restorePro } from './src/pro';
-import { Home } from './src/screens/Home';
+import { Home, Tab } from './src/screens/Home';
+import { Content } from './src/screens/Content';
 import { Look } from './src/screens/Look';
 import { Library } from './src/screens/Library';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
 
-type Tab = 'home' | 'look' | 'words' | 'more';
 const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [
   { id: 'home', label: 'Bugün', icon: 'sunny' },
+  { id: 'content', label: 'İçerik', icon: 'options' },
   { id: 'look', label: 'Görünüm', icon: 'color-palette' },
   { id: 'words', label: 'Kelimeler', icon: 'library' },
   { id: 'more', label: 'Ayarlar', icon: 'settings' },
@@ -117,7 +118,8 @@ function Main() {
     <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
       <StatusBar style="light" />
       <ScrollView contentContainerStyle={s.content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
-        {tab === 'home' && <Home {...props} count={count} />}
+        {tab === 'home' && <Home {...props} count={count} goTo={setTab} />}
+        {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
         {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} price={price} onBuy={onBuy} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}

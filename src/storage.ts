@@ -22,7 +22,8 @@ export type Settings = {
   shadow: boolean;        // yazı gölgesi
   layout: 'row' | 'column'; // diller yan yana mı alt alta mı
   showArrows: boolean;    // widget'ta ileri/geri okları
-  showExamples: boolean;  // örnek cümleler
+  showExamples: boolean;  // örnek cümleler (kapalıysa sadece kelime)
+  exampleCount: number;   // kaç kelimenin altında cümle görünsün (1 - kelime sayısı)
   showLines: boolean;     // tablo çizgileri
   align: 'left' | 'center';
   dataVersion?: number;   // veri/ayar geçişleri için
@@ -48,6 +49,7 @@ export const DEFAULTS: Settings = {
   layout: 'row',
   showArrows: true,
   showExamples: true,
+  exampleCount: 1,
   showLines: true,
   align: 'center',
   dataVersion: 2,

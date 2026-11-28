@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level } from '../words';
 import { C } from '../theme';
-import { Chip, Row } from '../ui';
+import { Chip, Row, Segmented } from '../ui';
 import { addWidgetToHome } from '../widget/pin';
 import { ScreenProps } from './types';
 
@@ -80,13 +80,20 @@ export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: ()
         {step === 2 && (
           <>
             <Text style={s.step}>Adım 2 / 3</Text>
-            <Text style={s.title}>Seviye ve sıklık</Text>
+            <Text style={s.title}>İçeriğini seç</Text>
             <Text style={s.sub}>Hangi seviyedeki kelimeler gelsin?</Text>
             <Row>
               {LEVELS.map((lv) => (
                 <Chip key={lv} accent={t.accent} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />
               ))}
             </Row>
+            <Text style={[s.sub, { marginTop: 24 }]}>Ne gösterilsin?</Text>
+            <Segmented
+              accent={t.accent}
+              value={st.showExamples ? 'both' : 'word'}
+              onChange={(v) => update({ showExamples: v === 'both' })}
+              options={[{ id: 'word', label: 'Sadece kelime' }, { id: 'both', label: 'Kelime + cümle' }]}
+            />
             <Text style={[s.sub, { marginTop: 24 }]}>Ne sıklıkla yeni kelime gelsin?</Text>
             <Row>
               {INTERVALS.map((i) => (

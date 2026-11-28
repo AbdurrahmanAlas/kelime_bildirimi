@@ -3,7 +3,7 @@ import { StyleSheet, Text, TextInput, View } from 'react-native';
 import { LANGS, LEVEL_LABEL, WORDS, exampleFor, exampleLangs, hasAll, tx } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
-import { Card } from '../ui';
+import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
 
@@ -20,8 +20,7 @@ export function Library({ st, pro }: ScreenProps) {
 
   return (
     <>
-      <Text style={s.title}>Kelimeler</Text>
-      <Text style={s.sub}>{pool.length} kelime · seçili seviyeler: {st.levels.map((x) => (LEVEL_LABEL[x].split(' · ')[1] ?? 'TOP')).join(', ')}</Text>
+      <ScreenHeader title="Kelimeler" subtitle={`${pool.length} kelime · seçili seviyeler: ${st.levels.map((x) => (LEVEL_LABEL[x].split(' · ')[1] ?? 'Sık 1000')).join(', ')}`} />
       <TextInput
         value={q}
         onChangeText={setQ}

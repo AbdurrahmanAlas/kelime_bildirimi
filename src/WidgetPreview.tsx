@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
 import { Word, exampleLangs, tx } from './words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from './appearance';
-import { EX_SIZE, exampleScale, planLayout } from './layoutPlan';
+import { exampleSize, planLayout } from './layoutPlan';
 
 const LINE = 'rgba(255,255,255,0.33)';
 
@@ -21,7 +21,7 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
   const justify = st.align === 'center' ? 'center' : 'flex-start';
   // Önizleme kutusunun yaklaşık genişliği ve tipik 3 hücrelik widget yüksekliği
   const room = textRoom(Dimensions.get('window').width - 40 - 32, st.showArrows);
-  const plan = planLayout(words, st, room, 230);
+  const items = planLayout(words, st, room, 230);
   const exLangs = exampleLangs(st.langs);
 
   const renderWord = (word: Word, i: number) => {
@@ -61,22 +61,22 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     );
   };
 
-  const content = (
-    <>
-      {plan.words[0] ? renderWord(plan.words[0], 0) : null}
-      {plan.example ? (
-        <View style={{ alignSelf: 'stretch', alignItems, marginTop: 6 }}>
-          {st.showLines ? <View style={{ height: 1, backgroundColor: LINE, marginBottom: 6, alignSelf: 'stretch' }} /> : null}
-          {exLangs.map((l) => (
-            <Text key={l} numberOfLines={2} style={[shadow, { fontStyle: 'italic', fontWeight: '600', fontSize: EX_SIZE * k * exampleScale(plan.example![l], k, room), color: langColor(st, l), textAlign: st.align }]}>
-              {plan.example![l]}
-            </Text>
-          ))}
-        </View>
-      ) : null}
-      {plan.words.slice(1).map((w, i) => renderWord(w, i + 1))}
-    </>
+  const renderExample = (ex: { en: string; tr: string }, i: number) => (
+    <View key={`ex-${i}`} style={{ alignSelf: 'stretch', alignItems, marginTop: 6 }}>
+      {st.showLines ? <View style={{ height: 1, backgroundColor: LINE, marginBottom: 6, alignSelf: 'stretch' }} /> : null}
+      {exLangs.map((l) => (
+        <Text key={l} numberOfLines={2} style={[shadow, { fontStyle: 'italic', fontWeight: '600', fontSize: exampleSize(ex[l], k, room, i), color: `${langColor(st, l)}${i === 0 ? '' : i === 1 ? 'CC' : '99'}`, textAlign: st.align }]}>
+          {ex[l]}
+        </Text>
+      ))}
+    </View>
   );
+  const content = items.map((it, i) => (
+    <React.Fragment key={it.word.en}>
+      {renderWord(it.word, i)}
+      {it.example ? renderExample(it.example, i) : null}
+    </React.Fragment>
+  ));
 
   const arrows = (label: string) => (
     <View style={p.arrow}><Text style={p.arrowText}>{label}</Text></View>

@@ -4,7 +4,7 @@ import { LANGS } from '../words';
 import { THEMES, ThemeId, C } from '../theme';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Pressable, StyleSheet } from 'react-native';
-import { Card, Chip, Row, Stepper, Swatches } from '../ui';
+import { Card, Chip, Row, ScreenHeader, Stepper, Swatches } from '../ui';
 import { PALETTE, langColor } from '../appearance';
 import { recentWords } from '../wordPicker';
 import { WidgetPreview } from '../WidgetPreview';
@@ -28,8 +28,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
 
   return (
     <>
-      <Text style={l.title}>Görünüm</Text>
-      <Text style={l.sub}>Değişiklikler anında widget'a ve bildirime yansır. Yeni sürüm indirmene gerek yok.</Text>
+      <ScreenHeader title="Görünüm" subtitle="Değişiklikler anında widget'a ve bildirime yansır." />
 
       <WidgetPreview st={st} words={words} />
 
@@ -82,15 +81,10 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         </Row>
         <View style={{ height: 12 }} />
         <Row>
-          <Chip accent={t.accent} label="Örnek cümle açık" on={st.showExamples} onPress={() => update({ showExamples: true })} />
-          <Chip accent={t.accent} label="Örnek cümle kapalı" on={!st.showExamples} onPress={() => update({ showExamples: false })} />
-        </Row>
-        <View style={{ height: 12 }} />
-        <Row>
           <Chip accent={t.accent} label="Çizgiler açık" on={st.showLines} onPress={() => update({ showLines: true })} />
           <Chip accent={t.accent} label="Çizgiler kapalı" on={!st.showLines} onPress={() => update({ showLines: false })} />
         </Row>
-        <Text style={[l.label, { marginTop: 10 }]}>‹ › oklarına dokununca önceki / sıradaki kelime gelir. Örnek cümle yalnızca widget yeterince yüksekse görünür: widget'ı uzun basıp büyüt.</Text>
+        <Text style={[l.label, { marginTop: 10 }]}>‹ › oklarına dokununca önceki / sıradaki kelime gelir. Cümleler yalnızca widget yeterince yüksekse görünür: widget'ı uzun basıp yukarı doğru büyüt. Cümle ve kelime sayısı İçerik sekmesinde.</Text>
       </Card>
 
       <Card icon="brush" title="Yazı stili">

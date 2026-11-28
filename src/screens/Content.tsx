@@ -1,0 +1,139 @@
+import React from 'react';
+import { Alert, Text, View } from 'react-native';
+import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level } from '../words';
+import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
+import { C } from '../theme';
+import { StyleSheet } from 'react-native';
+import { ScreenProps } from './types';
+
+const INTERVALS = [
+  { label: '5 dk', min: 5 }, { label: '10 dk', min: 10 }, { label: '15 dk', min: 15 },
+  { label: '30 dk', min: 30 }, { label: '1 saat', min: 60 }, { label: '2 saat', min: 120 },
+];
+
+/** "İçerik" ekranı: hangi diller, hangi seviye, ne gösterilsin, kaç tane, ne sıklıkla. */
+export function Content({ st, t, update }: ScreenProps) {
+  const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
+
+  const toggleLang = (code: Lang) => {
+    const has = st.langs.includes(code);
+    if (has && st.langs.length <= 2) return Alert.alert('En az 2 dil seçmelisin');
+    if (!has && st.langs.length >= 5) return Alert.alert('En fazla 5 dil seçebilirsin');
+    update({ langs: has ? st.langs.filter((l) => l !== code) : [...st.langs, code] });
+  };
+  const setPrimary = (code: Lang) => update({ langs: [code, ...st.langs.filter((l) => l !== code)] });
+  const toggleLevel = (lv: Level) => {
+    const has = st.levels.includes(lv);
+    if (has && st.levels.length === 1) return;
+    update({ levels: has ? st.levels.filter((x) => x !== lv) : [...st.levels, lv] });
+  };
+
+  const count = st.visibleCount; // 0 = sınırsız
+  const maxEx = Math.max(1, count || 10);
+  const exCount = Math.min(Math.max(1, st.exampleCount), maxEx);
+  const noEnglishOrTurkish = !st.langs.includes('en') && !st.langs.includes('tr');
+
+  return (
+    <>
+      <ScreenHeader title="İçerik" subtitle="Hangi kelimeler, ne kadar ve ne zaman gelsin?" />
+
+      <Card icon="language" title="Diller" hint="2 ile 5 dil seç">
+        <Row>
+          {LANGS.map((l) => (
+            <Chip key={l.code} accent={t.accent} label={l.name} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
+          ))}
+        </Row>
+        <Text style={s.sub}>Ana dil (en büyük yazılır)</Text>
+        <Row>
+          {st.langs.map((code, i) => (
+            <Chip key={code} accent={t.accent} label={`${i === 0 ? '★ ' : ''}${names[code]}`} on={i === 0} onPress={() => setPrimary(code)} />
+          ))}
+        </Row>
+      </Card>
+
+      <Card icon="stats-chart" title="Seviye"
+        hint={st.langs.some((l) => l === 'es' || l === 'fr')
+          ? "İspanyolca ve Fransızca seçiliyken 'Sık kullanılan 1000' kelimeleri gelmez (çevirileri henüz yok)."
+          : 'Bir ya da birkaç seviye seç'}>
+        <Row>
+          {LEVELS.map((lv) => (
+            <Chip key={lv} accent={t.accent} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />
+          ))}
+        </Row>
+      </Card>
+
+      <Card icon="albums" title="Ne gösterilsin?">
+        <Segmented
+          accent={t.accent}
+          value={st.showExamples ? 'both' : 'word'}
+          onChange={(v) => update({ showExamples: v === 'both' })}
+          options={[{ id: 'word', label: 'Sadece kelime' }, { id: 'both', label: 'Kelime + cümle' }]}
+        />
+        <Text style={s.hint}>
+          {st.showExamples
+            ? 'Kelimenin altında İngilizce örnek cümle ve Türkçesi görünür.'
+            : 'Yalnızca kelimeler ve karşılıkları görünür.'}
+        </Text>
+
+        <View style={s.block}>
+          <Text style={s.label}>Ekranda aynı anda kaç kelime?</Text>
+          <Stepper
+            valueText={count > 0 ? String(count) : 'Sınırsız'}
+            onMinus={() => update({ visibleCount: Math.max(0, count - 1) })}
+            onPlus={() => update({ visibleCount: Math.min(10, count + 1) })}
+          />
+          <Text style={s.hint}>
+            {count > 0
+              ? `En yeni ${count} kelime görünür, eskiler kendiliğinden kaybolur.`
+              : 'Bildirimler sen silene kadar birikir.'}
+          </Text>
+        </View>
+
+        {st.showExamples && (
+          <View style={s.block}>
+            <Text style={s.label}>Kaç kelimenin altında cümle olsun?</Text>
+            <Stepper
+              valueText={String(exCount)}
+              onMinus={() => update({ exampleCount: Math.max(1, exCount - 1) })}
+              onPlus={() => update({ exampleCount: Math.min(maxEx, exCount + 1) })}
+            />
+            <Text style={s.hint}>
+              {`Örnek: ${Math.max(count, exCount)} kelime görünür, ilk ${exCount} tanesinin altında cümlesi olur. Widget yeterince yüksek değilse sığmayanlar gizlenir.`}
+            </Text>
+            {noEnglishOrTurkish && (
+              <Text style={[s.hint, { color: C.warn }]}>Cümleler İngilizce ve Türkçe içindir. Bu dillerden en az birini seçmelisin.</Text>
+            )}
+          </View>
+        )}
+      </Card>
+
+      <Card icon="timer" title="Zamanlama">
+        <Text style={s.label}>Ne sıklıkla yeni kelime gelsin?</Text>
+        <Row>
+          {INTERVALS.map((i) => (
+            <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
+          ))}
+        </Row>
+        <View style={s.block}>
+          <Text style={s.label}>Hangi saatler arasında?</Text>
+          <View style={{ flexDirection: 'row', gap: 12 }}>
+            <Stepper label="Başlangıç" valueText={`${String(st.startHour).padStart(2, '0')}:00`}
+              onMinus={() => update({ startHour: Math.max(0, st.startHour - 1) })}
+              onPlus={() => update({ startHour: Math.min(st.endHour - 1, st.startHour + 1) })} />
+            <Stepper label="Bitiş" valueText={`${String(st.endHour).padStart(2, '0')}:00`}
+              onMinus={() => update({ endHour: Math.max(st.startHour + 1, st.endHour - 1) })}
+              onPlus={() => update({ endHour: Math.min(24, st.endHour + 1) })} />
+          </View>
+          <Text style={s.hint}>Bildirimler sadece bu saatler arasında gelir.</Text>
+        </View>
+      </Card>
+    </>
+  );
+}
+
+const s = StyleSheet.create({
+  sub: { color: C.muted, fontSize: 13, marginTop: 16, marginBottom: 8 },
+  label: { color: C.text, fontSize: 14, fontWeight: '700', marginBottom: 10 },
+  hint: { color: C.muted, fontSize: 13, lineHeight: 18, marginTop: 10 },
+  block: { marginTop: 18 },
+});
