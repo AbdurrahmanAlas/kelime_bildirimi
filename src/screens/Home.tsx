@@ -1,6 +1,6 @@
-import React from 'react';
-import { Alert, Platform, Pressable, Switch, Text, View } from 'react-native';
-import { requestPinWidget } from 'react-native-android-widget';
+import React, { useCallback, useEffect, useState } from 'react';
+import { Alert, AppState, Platform, Pressable, Switch, Text, View } from 'react-native';
+import { getWidgetInfo, requestPinWidget } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level, tx } from '../words';
 import { LANG_COLORS, C } from '../theme';
@@ -38,9 +38,21 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
     update({ levels: has ? st.levels.filter((x) => x !== lv) : [...st.levels, lv] });
   };
 
+  const [widgetCount, setWidgetCount] = useState(0);
+  const loadWidgets = useCallback(async () => {
+    if (Platform.OS !== 'android') return;
+    try { setWidgetCount((await getWidgetInfo('WordWidget')).length); } catch { setWidgetCount(0); }
+  }, []);
+  useEffect(() => {
+    loadWidgets();
+    const sub = AppState.addEventListener('change', (a) => a === 'active' && loadWidgets());
+    return () => sub.remove();
+  }, [loadWidgets]);
+
   const addWidget = async () => {
     let ok = false;
     try { ok = await requestPinWidget({ widgetName: 'WordWidget' }); } catch { ok = false; }
+    setTimeout(loadWidgets, 1500);
     if (!ok) {
       Alert.alert(
         'Widget ekle',
@@ -63,23 +75,39 @@ export function Home({ st, t, update, count }: ScreenProps & { count: number }) 
         ))}
       </LinearGradient>
 
-      {Platform.OS === 'android' && (
-        <Card title="Ana ekranda göster" hint="Kelimeler bildirim gibi değil, duvar kâğıdının bir parçası gibi ana ekranda durur. Boyut, renk ve arka planı Görünüm sekmesinden ayarla.">
-          <Pressable style={[h.addBtn, { backgroundColor: t.accent }]} onPress={addWidget}>
-            <Text style={h.addBtnText}>Widget'ı ana ekrana ekle</Text>
-          </Pressable>
-        </Card>
-      )}
-
-      <Card>
+      <Card title="Nasıl görünsün?" hint="İkisi aynı anda açık olabilir. İstersen yalnızca birini kullan.">
         <View style={h.rowBetween}>
-          <View style={{ flex: 1 }}>
-            <Text style={h.rowTitle}>Kelime bildirimleri</Text>
-            <Text style={h.rowHint}>{st.enabled ? `Açık · ${count} bildirim planlandı` : 'Kapalı · sadece widget kullanabilirsin'}</Text>
+          <View style={{ flex: 1, paddingRight: 12 }}>
+            <Text style={h.rowTitle}>Bildirim</Text>
+            <Text style={h.rowHint}>
+              {st.enabled ? `Açık · ${count} bildirim planlandı` : 'Kapalı · kilit ekranında ve bildirim panelinde'}
+            </Text>
           </View>
           <Switch value={st.enabled} onValueChange={(enabled) => update({ enabled })}
             trackColor={{ true: t.accent, false: 'rgba(255,255,255,0.2)' }} thumbColor="#fff" />
         </View>
+
+        {Platform.OS === 'android' && (
+          <>
+            <View style={h.divider} />
+            <View style={h.rowBetween}>
+              <View style={{ flex: 1, paddingRight: 12 }}>
+                <Text style={h.rowTitle}>Widget</Text>
+                <Text style={h.rowHint}>
+                  {widgetCount > 0
+                    ? `Açık · ana ekranda ${widgetCount} widget`
+                    : 'Kapalı · ana ekranda widget yok'}
+                </Text>
+              </View>
+              <Pressable style={[h.smallBtn, { backgroundColor: widgetCount > 0 ? 'rgba(255,255,255,0.14)' : t.accent }]} onPress={addWidget}>
+                <Text style={h.smallBtnText}>{widgetCount > 0 ? 'Bir tane daha' : 'Ekle'}</Text>
+              </Pressable>
+            </View>
+            <Text style={h.rowHint}>
+              Widget'ı kaldırmak için ana ekranda widget'a uzun basıp "Kaldır"ı seç.
+            </Text>
+          </>
+        )}
       </Card>
 
       <Card title="Diller" hint="2 ile 5 dil arasında seç">
@@ -148,8 +176,9 @@ const h = StyleSheet.create({
   heroLabel: { color: 'rgba(255,255,255,0.85)', fontSize: 11, letterSpacing: 2, fontWeight: '700' },
   heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 42, fontWeight: '800', marginTop: 8 },
   heroLine: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 24, fontWeight: '700', marginTop: 4 },
-  addBtn: { paddingVertical: 14, borderRadius: 16, alignItems: 'center' },
-  addBtnText: { color: '#fff', fontWeight: '800', fontSize: 16 },
+  divider: { height: 1, backgroundColor: 'rgba(255,255,255,0.12)', marginVertical: 14 },
+  smallBtn: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 14 },
+  smallBtnText: { color: '#fff', fontWeight: '800' },
   rowBetween: { flexDirection: 'row', alignItems: 'center' },
   rowTitle: { color: C.text, fontSize: 17, fontWeight: '700' },
   rowHint: { color: C.muted, fontSize: 13, marginTop: 4 },
