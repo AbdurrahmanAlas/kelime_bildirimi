@@ -1,0 +1,5190 @@
+{
+ "hello": {
+  "en": "Hello, how are you?",
+  "tr": "Merhaba, nasılsın?"
+ },
+ "goodbye": {
+  "en": "Goodbye, see you tomorrow.",
+  "tr": "Hoşça kal, yarın görüşürüz."
+ },
+ "please": {
+  "en": "Please sit down.",
+  "tr": "Lütfen otur."
+ },
+ "thank you": {
+  "en": "Thank you for your help.",
+  "tr": "Yardımın için teşekkür ederim."
+ },
+ "yes": {
+  "en": "Yes, I understand.",
+  "tr": "Evet, anlıyorum."
+ },
+ "no": {
+  "en": "No, I don't like it.",
+  "tr": "Hayır, beğenmiyorum."
+ },
+ "water": {
+  "en": "I drink water every day.",
+  "tr": "Her gün su içerim."
+ },
+ "bread": {
+  "en": "She buys fresh bread.",
+  "tr": "O taze ekmek alır."
+ },
+ "milk": {
+  "en": "The baby drinks milk.",
+  "tr": "Bebek süt içer."
+ },
+ "coffee": {
+  "en": "I like coffee in the morning.",
+  "tr": "Sabahları kahveyi severim."
+ },
+ "tea": {
+  "en": "Would you like some tea?",
+  "tr": "Biraz çay ister misin?"
+ },
+ "food": {
+  "en": "The food is delicious.",
+  "tr": "Yemek çok lezzetli."
+ },
+ "apple": {
+  "en": "He eats an apple.",
+  "tr": "O bir elma yiyor."
+ },
+ "cheese": {
+  "en": "I want cheese on my bread.",
+  "tr": "Ekmeğime peynir istiyorum."
+ },
+ "meat": {
+  "en": "We don't eat meat.",
+  "tr": "Biz et yemeyiz."
+ },
+ "fish": {
+  "en": "The fish is in the water.",
+  "tr": "Balık suyun içinde."
+ },
+ "egg": {
+  "en": "I have an egg for breakfast.",
+  "tr": "Kahvaltıda bir yumurta yerim."
+ },
+ "house": {
+  "en": "Our house is big.",
+  "tr": "Bizim evimiz büyük."
+ },
+ "room": {
+  "en": "My room is small.",
+  "tr": "Odam küçük."
+ },
+ "door": {
+  "en": "Please close the door.",
+  "tr": "Lütfen kapıyı kapat."
+ },
+ "window": {
+  "en": "Open the window, please.",
+  "tr": "Pencereyi aç, lütfen."
+ },
+ "table": {
+  "en": "The book is on the table.",
+  "tr": "Kitap masanın üstünde."
+ },
+ "chair": {
+  "en": "Sit on the chair.",
+  "tr": "Sandalyeye otur."
+ },
+ "bed": {
+  "en": "I go to bed early.",
+  "tr": "Erken yatarım."
+ },
+ "mother": {
+  "en": "My mother cooks well.",
+  "tr": "Annem iyi yemek yapar."
+ },
+ "father": {
+  "en": "My father works here.",
+  "tr": "Babam burada çalışır."
+ },
+ "sibling": {
+  "en": "I have one sibling.",
+  "tr": "Bir kardeşim var."
+ },
+ "child": {
+  "en": "The child is playing.",
+  "tr": "Çocuk oynuyor."
+ },
+ "friend": {
+  "en": "He is my best friend.",
+  "tr": "O benim en iyi arkadaşım."
+ },
+ "man": {
+  "en": "The man is tall.",
+  "tr": "Adam uzun boylu."
+ },
+ "woman": {
+  "en": "The woman is a doctor.",
+  "tr": "Kadın bir doktor."
+ },
+ "school": {
+  "en": "I go to school by bus.",
+  "tr": "Okula otobüsle giderim."
+ },
+ "book": {
+  "en": "I read a book every week.",
+  "tr": "Her hafta bir kitap okurum."
+ },
+ "pen": {
+  "en": "Do you have a pen?",
+  "tr": "Kalemin var mı?"
+ },
+ "teacher": {
+  "en": "The teacher is kind.",
+  "tr": "Öğretmen nazik."
+ },
+ "work": {
+  "en": "I work from home.",
+  "tr": "Evden çalışıyorum."
+ },
+ "money": {
+  "en": "I need some money.",
+  "tr": "Biraz paraya ihtiyacım var."
+ },
+ "city": {
+  "en": "Istanbul is a big city.",
+  "tr": "İstanbul büyük bir şehir."
+ },
+ "street": {
+  "en": "The street is quiet.",
+  "tr": "Sokak sessiz."
+ },
+ "car": {
+  "en": "He drives a red car.",
+  "tr": "O kırmızı bir araba sürüyor."
+ },
+ "bus": {
+  "en": "The bus is late.",
+  "tr": "Otobüs geç kaldı."
+ },
+ "train": {
+  "en": "The train leaves at nine.",
+  "tr": "Tren dokuzda kalkıyor."
+ },
+ "airplane": {
+  "en": "The airplane is very fast.",
+  "tr": "Uçak çok hızlı."
+ },
+ "bicycle": {
+  "en": "She rides a bicycle.",
+  "tr": "O bisiklet sürüyor."
+ },
+ "dog": {
+  "en": "The dog is barking.",
+  "tr": "Köpek havlıyor."
+ },
+ "cat": {
+  "en": "The cat sleeps on the sofa.",
+  "tr": "Kedi kanepede uyuyor."
+ },
+ "bird": {
+  "en": "A bird is singing.",
+  "tr": "Bir kuş ötüyor."
+ },
+ "horse": {
+  "en": "The horse runs fast.",
+  "tr": "At hızlı koşar."
+ },
+ "tree": {
+  "en": "There is a tree in the garden.",
+  "tr": "Bahçede bir ağaç var."
+ },
+ "flower": {
+  "en": "She gave me a flower.",
+  "tr": "Bana bir çiçek verdi."
+ },
+ "sun": {
+  "en": "The sun is shining.",
+  "tr": "Güneş parlıyor."
+ },
+ "moon": {
+  "en": "The moon is bright tonight.",
+  "tr": "Ay bu gece parlak."
+ },
+ "star": {
+  "en": "I can see a star.",
+  "tr": "Bir yıldız görebiliyorum."
+ },
+ "rain": {
+  "en": "It is raining today.",
+  "tr": "Bugün yağmur yağıyor."
+ },
+ "snow": {
+  "en": "It snows in winter.",
+  "tr": "Kışın kar yağar."
+ },
+ "wind": {
+  "en": "The wind is strong.",
+  "tr": "Rüzgar güçlü."
+ },
+ "sea": {
+  "en": "We swim in the sea.",
+  "tr": "Denizde yüzeriz."
+ },
+ "mountain": {
+  "en": "The mountain is very high.",
+  "tr": "Dağ çok yüksek."
+ },
+ "river": {
+  "en": "The river is long.",
+  "tr": "Nehir uzun."
+ },
+ "day": {
+  "en": "Have a nice day!",
+  "tr": "İyi günler!"
+ },
+ "night": {
+  "en": "Good night!",
+  "tr": "İyi geceler!"
+ },
+ "morning": {
+  "en": "I wake up early in the morning.",
+  "tr": "Sabah erken kalkarım."
+ },
+ "evening": {
+  "en": "We watch TV in the evening.",
+  "tr": "Akşamları televizyon izleriz."
+ },
+ "today": {
+  "en": "Today is a beautiful day.",
+  "tr": "Bugün güzel bir gün."
+ },
+ "tomorrow": {
+  "en": "See you tomorrow.",
+  "tr": "Yarın görüşürüz."
+ },
+ "yesterday": {
+  "en": "I was at home yesterday.",
+  "tr": "Dün evdeydim."
+ },
+ "week": {
+  "en": "I work five days a week.",
+  "tr": "Haftada beş gün çalışırım."
+ },
+ "month": {
+  "en": "This month is very busy.",
+  "tr": "Bu ay çok yoğun."
+ },
+ "year": {
+  "en": "This year I will learn German.",
+  "tr": "Bu yıl Almanca öğreneceğim."
+ },
+ "hour": {
+  "en": "The film lasts two hours.",
+  "tr": "Film iki saat sürüyor."
+ },
+ "time": {
+  "en": "What time is it?",
+  "tr": "Saat kaç?"
+ },
+ "one": {
+  "en": "I have one brother.",
+  "tr": "Bir erkek kardeşim var."
+ },
+ "two": {
+  "en": "She has two cats.",
+  "tr": "Onun iki kedisi var."
+ },
+ "three": {
+  "en": "There are three books.",
+  "tr": "Üç kitap var."
+ },
+ "four": {
+  "en": "We are four people.",
+  "tr": "Biz dört kişiyiz."
+ },
+ "five": {
+  "en": "It is five o'clock.",
+  "tr": "Saat beş."
+ },
+ "ten": {
+  "en": "I count to ten.",
+  "tr": "Ona kadar sayarım."
+ },
+ "red": {
+  "en": "The apple is red.",
+  "tr": "Elma kırmızı."
+ },
+ "blue": {
+  "en": "The sky is blue.",
+  "tr": "Gökyüzü mavi."
+ },
+ "green": {
+  "en": "The grass is green.",
+  "tr": "Çimen yeşil."
+ },
+ "yellow": {
+  "en": "The sun is yellow.",
+  "tr": "Güneş sarı."
+ },
+ "black": {
+  "en": "I have a black cat.",
+  "tr": "Siyah bir kedim var."
+ },
+ "white": {
+  "en": "She wears a white dress.",
+  "tr": "O beyaz bir elbise giyiyor."
+ },
+ "big": {
+  "en": "It is a big house.",
+  "tr": "Bu büyük bir ev."
+ },
+ "small": {
+  "en": "I live in a small town.",
+  "tr": "Küçük bir kasabada yaşıyorum."
+ },
+ "beautiful": {
+  "en": "The garden is beautiful.",
+  "tr": "Bahçe çok güzel."
+ },
+ "good": {
+  "en": "This is a good book.",
+  "tr": "Bu iyi bir kitap."
+ },
+ "bad": {
+  "en": "The weather is bad today.",
+  "tr": "Bugün hava kötü."
+ },
+ "new": {
+  "en": "I have a new phone.",
+  "tr": "Yeni bir telefonum var."
+ },
+ "old": {
+  "en": "My car is old.",
+  "tr": "Arabam eski."
+ },
+ "hot": {
+  "en": "The tea is hot.",
+  "tr": "Çay sıcak."
+ },
+ "cold": {
+  "en": "It is cold outside.",
+  "tr": "Dışarısı soğuk."
+ },
+ "fast": {
+  "en": "He runs very fast.",
+  "tr": "O çok hızlı koşuyor."
+ },
+ "slow": {
+  "en": "The bus is slow.",
+  "tr": "Otobüs yavaş."
+ },
+ "happy": {
+  "en": "I am happy today.",
+  "tr": "Bugün mutluyum."
+ },
+ "sad": {
+  "en": "She looks sad.",
+  "tr": "O üzgün görünüyor."
+ },
+ "tired": {
+  "en": "I am very tired.",
+  "tr": "Çok yorgunum."
+ },
+ "hungry": {
+  "en": "Are you hungry?",
+  "tr": "Aç mısın?"
+ },
+ "to be": {
+  "en": "I want to be a doctor.",
+  "tr": "Doktor olmak istiyorum."
+ },
+ "to have": {
+  "en": "I have a big family.",
+  "tr": "Büyük bir ailem var."
+ },
+ "to do": {
+  "en": "What do you do?",
+  "tr": "Ne yapıyorsun?"
+ },
+ "to go": {
+  "en": "I go to work by car.",
+  "tr": "İşe arabayla giderim."
+ },
+ "to come": {
+  "en": "Please come here.",
+  "tr": "Lütfen buraya gel."
+ },
+ "to see": {
+  "en": "I can see the sea.",
+  "tr": "Denizi görebiliyorum."
+ },
+ "to eat": {
+  "en": "We eat dinner at seven.",
+  "tr": "Akşam yemeğini yedide yeriz."
+ },
+ "to drink": {
+  "en": "I drink tea every morning.",
+  "tr": "Her sabah çay içerim."
+ },
+ "to sleep": {
+  "en": "I sleep eight hours.",
+  "tr": "Sekiz saat uyurum."
+ },
+ "to read": {
+  "en": "I like to read books.",
+  "tr": "Kitap okumayı severim."
+ },
+ "to write": {
+  "en": "She writes a letter.",
+  "tr": "O bir mektup yazıyor."
+ },
+ "to speak": {
+  "en": "Do you speak English?",
+  "tr": "İngilizce konuşuyor musun?"
+ },
+ "to love": {
+  "en": "I love my family.",
+  "tr": "Ailemi seviyorum."
+ },
+ "to want": {
+  "en": "I want some water.",
+  "tr": "Biraz su istiyorum."
+ },
+ "to know": {
+  "en": "I know the answer.",
+  "tr": "Cevabı biliyorum."
+ },
+ "to learn": {
+  "en": "I learn new words every day.",
+  "tr": "Her gün yeni kelimeler öğreniyorum."
+ },
+ "to work": {
+  "en": "I work in an office.",
+  "tr": "Bir ofiste çalışıyorum."
+ },
+ "help": {
+  "en": "Can you help me?",
+  "tr": "Bana yardım edebilir misin?"
+ },
+ "love": {
+  "en": "Love is important.",
+  "tr": "Sevgi önemlidir."
+ },
+ "life": {
+  "en": "Life is beautiful.",
+  "tr": "Hayat güzeldir."
+ },
+ "world": {
+  "en": "The world is big.",
+  "tr": "Dünya büyük."
+ },
+ "shopping": {
+  "en": "I love shopping on weekends.",
+  "tr": "Hafta sonları alışveriş yapmayı severim."
+ },
+ "shop": {
+  "en": "The shop closes at nine.",
+  "tr": "Dükkan dokuzda kapanıyor."
+ },
+ "market": {
+  "en": "We buy vegetables at the market.",
+  "tr": "Sebzeleri pazardan alırız."
+ },
+ "price": {
+  "en": "The price is very high.",
+  "tr": "Fiyat çok yüksek."
+ },
+ "expensive": {
+  "en": "This coat is too expensive.",
+  "tr": "Bu palto çok pahalı."
+ },
+ "cheap": {
+  "en": "The tickets are cheap.",
+  "tr": "Biletler ucuz."
+ },
+ "hospital": {
+  "en": "He works at the hospital.",
+  "tr": "O hastanede çalışıyor."
+ },
+ "doctor": {
+  "en": "I need to see a doctor.",
+  "tr": "Bir doktora görünmem gerek."
+ },
+ "medicine": {
+  "en": "Take this medicine twice a day.",
+  "tr": "Bu ilacı günde iki kez al."
+ },
+ "pain": {
+  "en": "I have a pain in my back.",
+  "tr": "Sırtımda ağrı var."
+ },
+ "head": {
+  "en": "My head hurts.",
+  "tr": "Başım ağrıyor."
+ },
+ "hand": {
+  "en": "Wash your hands.",
+  "tr": "Ellerini yıka."
+ },
+ "foot": {
+  "en": "My foot is cold.",
+  "tr": "Ayağım üşüyor."
+ },
+ "eye": {
+  "en": "She has blue eyes.",
+  "tr": "Onun mavi gözleri var."
+ },
+ "ear": {
+  "en": "The dog has big ears.",
+  "tr": "Köpeğin büyük kulakları var."
+ },
+ "nose": {
+  "en": "My nose is red.",
+  "tr": "Burnum kırmızı."
+ },
+ "mouth": {
+  "en": "Open your mouth.",
+  "tr": "Ağzını aç."
+ },
+ "tooth": {
+  "en": "I brush my teeth every day.",
+  "tr": "Her gün dişlerimi fırçalarım."
+ },
+ "heart": {
+  "en": "He has a kind heart.",
+  "tr": "Onun iyi bir kalbi var."
+ },
+ "health": {
+  "en": "Health is more important than money.",
+  "tr": "Sağlık paradan daha önemlidir."
+ },
+ "sick": {
+  "en": "I feel sick today.",
+  "tr": "Bugün kendimi hasta hissediyorum."
+ },
+ "airport": {
+  "en": "The airport is far from here.",
+  "tr": "Havaalanı buradan uzak."
+ },
+ "station": {
+  "en": "The train station is near.",
+  "tr": "Tren istasyonu yakın."
+ },
+ "ticket": {
+  "en": "I bought two tickets.",
+  "tr": "İki bilet aldım."
+ },
+ "suitcase": {
+  "en": "My suitcase is heavy.",
+  "tr": "Valizim ağır."
+ },
+ "hotel": {
+  "en": "We stay at a hotel.",
+  "tr": "Bir otelde kalıyoruz."
+ },
+ "reservation": {
+  "en": "I have a reservation for two.",
+  "tr": "İki kişilik rezervasyonum var."
+ },
+ "map": {
+  "en": "I need a map of the city.",
+  "tr": "Şehrin haritasına ihtiyacım var."
+ },
+ "journey": {
+  "en": "The journey takes three hours.",
+  "tr": "Yolculuk üç saat sürüyor."
+ },
+ "holiday": {
+  "en": "We go on holiday in July.",
+  "tr": "Temmuzda tatile çıkıyoruz."
+ },
+ "beach": {
+  "en": "The children play on the beach.",
+  "tr": "Çocuklar plajda oynuyor."
+ },
+ "lake": {
+  "en": "The lake is very calm.",
+  "tr": "Göl çok sakin."
+ },
+ "forest": {
+  "en": "We walk in the forest.",
+  "tr": "Ormanda yürüyoruz."
+ },
+ "garden": {
+  "en": "She works in the garden.",
+  "tr": "O bahçede çalışıyor."
+ },
+ "bridge": {
+  "en": "The bridge is very old.",
+  "tr": "Köprü çok eski."
+ },
+ "museum": {
+  "en": "We visit the museum today.",
+  "tr": "Bugün müzeyi geziyoruz."
+ },
+ "library": {
+  "en": "I study at the library.",
+  "tr": "Kütüphanede ders çalışıyorum."
+ },
+ "restaurant": {
+  "en": "This restaurant is famous.",
+  "tr": "Bu restoran ünlü."
+ },
+ "bill": {
+  "en": "Can we have the bill, please?",
+  "tr": "Hesabı alabilir miyiz lütfen?"
+ },
+ "breakfast": {
+  "en": "I eat breakfast at eight.",
+  "tr": "Sekizde kahvaltı yaparım."
+ },
+ "lunch": {
+  "en": "We have lunch at noon.",
+  "tr": "Öğle vakti öğle yemeği yeriz."
+ },
+ "dinner": {
+  "en": "Dinner is ready.",
+  "tr": "Akşam yemeği hazır."
+ },
+ "dessert": {
+  "en": "I want a dessert.",
+  "tr": "Bir tatlı istiyorum."
+ },
+ "fruit": {
+  "en": "I eat fruit every day.",
+  "tr": "Her gün meyve yerim."
+ },
+ "vegetable": {
+  "en": "Eat more vegetables.",
+  "tr": "Daha çok sebze ye."
+ },
+ "potato": {
+  "en": "I like fried potatoes.",
+  "tr": "Patates kızartmasını severim."
+ },
+ "tomato": {
+  "en": "The tomato is red.",
+  "tr": "Domates kırmızı."
+ },
+ "sugar": {
+  "en": "No sugar in my tea, please.",
+  "tr": "Çayıma şeker koyma, lütfen."
+ },
+ "salt": {
+  "en": "Add a little salt.",
+  "tr": "Biraz tuz ekle."
+ },
+ "oil": {
+  "en": "Use olive oil for the salad.",
+  "tr": "Salata için zeytinyağı kullan."
+ },
+ "rice": {
+  "en": "We eat rice with chicken.",
+  "tr": "Tavukla pilav yeriz."
+ },
+ "soup": {
+  "en": "The soup is hot.",
+  "tr": "Çorba sıcak."
+ },
+ "knife": {
+  "en": "Be careful with the knife.",
+  "tr": "Bıçakla dikkatli ol."
+ },
+ "spoon": {
+  "en": "I need a spoon.",
+  "tr": "Bir kaşığa ihtiyacım var."
+ },
+ "fork": {
+  "en": "Where is my fork?",
+  "tr": "Çatalım nerede?"
+ },
+ "plate": {
+  "en": "Put the food on the plate.",
+  "tr": "Yemeği tabağa koy."
+ },
+ "glass": {
+  "en": "Give me a glass of water.",
+  "tr": "Bana bir bardak su ver."
+ },
+ "bottle": {
+  "en": "I bought a bottle of water.",
+  "tr": "Bir şişe su aldım."
+ },
+ "shirt": {
+  "en": "He wears a white shirt.",
+  "tr": "O beyaz bir gömlek giyiyor."
+ },
+ "trousers": {
+  "en": "These trousers are too long.",
+  "tr": "Bu pantolon çok uzun."
+ },
+ "shoe": {
+  "en": "I need new shoes.",
+  "tr": "Yeni ayakkabılara ihtiyacım var."
+ },
+ "hat": {
+  "en": "She wears a red hat.",
+  "tr": "O kırmızı bir şapka takıyor."
+ },
+ "jacket": {
+  "en": "Take your jacket with you.",
+  "tr": "Ceketini yanına al."
+ },
+ "bag": {
+  "en": "My bag is on the chair.",
+  "tr": "Çantam sandalyenin üstünde."
+ },
+ "key": {
+  "en": "I lost my key.",
+  "tr": "Anahtarımı kaybettim."
+ },
+ "telephone": {
+  "en": "The telephone is ringing.",
+  "tr": "Telefon çalıyor."
+ },
+ "computer": {
+  "en": "I work on my computer.",
+  "tr": "Bilgisayarımda çalışıyorum."
+ },
+ "television": {
+  "en": "We watch television at night.",
+  "tr": "Geceleri televizyon izleriz."
+ },
+ "music": {
+  "en": "I listen to music every day.",
+  "tr": "Her gün müzik dinlerim."
+ },
+ "film": {
+  "en": "We saw a good film.",
+  "tr": "İyi bir film izledik."
+ },
+ "game": {
+  "en": "Do you like this game?",
+  "tr": "Bu oyunu beğeniyor musun?"
+ },
+ "sport": {
+  "en": "Football is my favorite sport.",
+  "tr": "Futbol en sevdiğim spordur."
+ },
+ "football": {
+  "en": "They play football on Sunday.",
+  "tr": "Pazar günü futbol oynuyorlar."
+ },
+ "team": {
+  "en": "Our team won the match.",
+  "tr": "Takımımız maçı kazandı."
+ },
+ "song": {
+  "en": "I love this song.",
+  "tr": "Bu şarkıyı seviyorum."
+ },
+ "picture": {
+  "en": "She draws a picture.",
+  "tr": "O bir resim çiziyor."
+ },
+ "photo": {
+  "en": "Take a photo of us.",
+  "tr": "Bizim fotoğrafımızı çek."
+ },
+ "letter": {
+  "en": "I wrote a letter to my friend.",
+  "tr": "Arkadaşıma bir mektup yazdım."
+ },
+ "news": {
+  "en": "Did you hear the news?",
+  "tr": "Haberi duydun mu?"
+ },
+ "question": {
+  "en": "I have a question.",
+  "tr": "Bir sorum var."
+ },
+ "answer": {
+  "en": "Please write your answer here.",
+  "tr": "Lütfen cevabını buraya yaz."
+ },
+ "problem": {
+  "en": "We have a small problem.",
+  "tr": "Küçük bir sorunumuz var."
+ },
+ "idea": {
+  "en": "That is a good idea.",
+  "tr": "Bu iyi bir fikir."
+ },
+ "reason": {
+  "en": "What is the reason?",
+  "tr": "Sebep nedir?"
+ },
+ "example": {
+  "en": "Give me an example.",
+  "tr": "Bana bir örnek ver."
+ },
+ "word": {
+  "en": "I don't know this word.",
+  "tr": "Bu kelimeyi bilmiyorum."
+ },
+ "sentence": {
+  "en": "Read the sentence again.",
+  "tr": "Cümleyi tekrar oku."
+ },
+ "language": {
+  "en": "English is a global language.",
+  "tr": "İngilizce küresel bir dildir."
+ },
+ "country": {
+  "en": "Turkey is a beautiful country.",
+  "tr": "Türkiye güzel bir ülke."
+ },
+ "village": {
+  "en": "He lives in a small village.",
+  "tr": "O küçük bir köyde yaşıyor."
+ },
+ "neighbour": {
+  "en": "My neighbour is very kind.",
+  "tr": "Komşum çok nazik."
+ },
+ "guest": {
+  "en": "We have a guest tonight.",
+  "tr": "Bu gece bir misafirimiz var."
+ },
+ "birthday": {
+  "en": "Today is my birthday.",
+  "tr": "Bugün benim doğum günüm."
+ },
+ "gift": {
+  "en": "This gift is for you.",
+  "tr": "Bu hediye senin için."
+ },
+ "wedding": {
+  "en": "We go to a wedding on Saturday.",
+  "tr": "Cumartesi bir düğüne gidiyoruz."
+ },
+ "festival": {
+  "en": "The festival starts tomorrow.",
+  "tr": "Festival yarın başlıyor."
+ },
+ "weather": {
+  "en": "The weather is nice today.",
+  "tr": "Bugün hava güzel."
+ },
+ "cloud": {
+  "en": "There is a dark cloud in the sky.",
+  "tr": "Gökyüzünde karanlık bir bulut var."
+ },
+ "storm": {
+  "en": "A storm is coming.",
+  "tr": "Bir fırtına geliyor."
+ },
+ "temperature": {
+  "en": "The temperature is ten degrees.",
+  "tr": "Sıcaklık on derece."
+ },
+ "spring": {
+  "en": "Flowers bloom in spring.",
+  "tr": "İlkbaharda çiçekler açar."
+ },
+ "summer": {
+  "en": "We swim in summer.",
+  "tr": "Yazın yüzeriz."
+ },
+ "autumn": {
+  "en": "Leaves fall in autumn.",
+  "tr": "Sonbaharda yapraklar dökülür."
+ },
+ "winter": {
+  "en": "Winter is very cold here.",
+  "tr": "Kış burada çok soğuktur."
+ },
+ "monday": {
+  "en": "I start work on Monday.",
+  "tr": "Pazartesi günü işe başlıyorum."
+ },
+ "friday": {
+  "en": "We go out on Friday.",
+  "tr": "Cuma günü dışarı çıkıyoruz."
+ },
+ "weekend": {
+  "en": "Have a nice weekend!",
+  "tr": "İyi hafta sonları!"
+ },
+ "minute": {
+  "en": "Wait a minute, please.",
+  "tr": "Bir dakika bekle, lütfen."
+ },
+ "second": {
+  "en": "Just a second!",
+  "tr": "Bir saniye!"
+ },
+ "always": {
+  "en": "I always drink tea in the morning.",
+  "tr": "Sabahları her zaman çay içerim."
+ },
+ "sometimes": {
+  "en": "Sometimes we walk to school.",
+  "tr": "Bazen okula yürüyoruz."
+ },
+ "never": {
+  "en": "I never eat meat.",
+  "tr": "Asla et yemem."
+ },
+ "very": {
+  "en": "The soup is very hot.",
+  "tr": "Çorba çok sıcak."
+ },
+ "a little": {
+  "en": "I speak a little German.",
+  "tr": "Biraz Almanca konuşurum."
+ },
+ "maybe": {
+  "en": "Maybe we can go tomorrow.",
+  "tr": "Belki yarın gidebiliriz."
+ },
+ "now": {
+  "en": "I am busy now.",
+  "tr": "Şimdi meşgulüm."
+ },
+ "later": {
+  "en": "I will call you later.",
+  "tr": "Seni sonra arayacağım."
+ },
+ "before": {
+  "en": "Wash your hands before eating.",
+  "tr": "Yemekten önce ellerini yıka."
+ },
+ "here": {
+  "en": "I live here.",
+  "tr": "Ben burada yaşıyorum."
+ },
+ "there": {
+  "en": "The keys are over there.",
+  "tr": "Anahtarlar orada."
+ },
+ "near": {
+  "en": "The shop is near my house.",
+  "tr": "Dükkan evime yakın."
+ },
+ "far": {
+  "en": "My school is far from here.",
+  "tr": "Okulum buradan uzak."
+ },
+ "right": {
+  "en": "Turn right at the corner.",
+  "tr": "Köşeden sağa dön."
+ },
+ "left": {
+  "en": "Turn left here.",
+  "tr": "Burada sola dön."
+ },
+ "up": {
+  "en": "Look up at the sky.",
+  "tr": "Gökyüzüne yukarı bak."
+ },
+ "down": {
+  "en": "Put the bag down.",
+  "tr": "Çantayı aşağı bırak."
+ },
+ "to open": {
+  "en": "Open the door, please.",
+  "tr": "Kapıyı aç, lütfen."
+ },
+ "to close": {
+  "en": "Close the window.",
+  "tr": "Pencereyi kapat."
+ },
+ "to buy": {
+  "en": "I want to buy a new phone.",
+  "tr": "Yeni bir telefon almak istiyorum."
+ },
+ "to sell": {
+  "en": "They sell fresh fruit.",
+  "tr": "Taze meyve satıyorlar."
+ },
+ "to pay": {
+  "en": "I will pay by card.",
+  "tr": "Kartla ödeyeceğim."
+ },
+ "to wait": {
+  "en": "Please wait here.",
+  "tr": "Lütfen burada bekle."
+ },
+ "to look for": {
+  "en": "I am looking for my keys.",
+  "tr": "Anahtarlarımı arıyorum."
+ },
+ "to find": {
+  "en": "I can't find my phone.",
+  "tr": "Telefonumu bulamıyorum."
+ },
+ "to give": {
+  "en": "Give me the book.",
+  "tr": "Bana kitabı ver."
+ },
+ "to take": {
+  "en": "Take your umbrella.",
+  "tr": "Şemsiyeni al."
+ },
+ "to start": {
+  "en": "The film starts at eight.",
+  "tr": "Film sekizde başlıyor."
+ },
+ "to finish": {
+  "en": "I finish work at six.",
+  "tr": "Altıda işi bitiririm."
+ },
+ "to walk": {
+  "en": "I walk to school.",
+  "tr": "Okula yürüyerek giderim."
+ },
+ "to run": {
+  "en": "I run in the park.",
+  "tr": "Parkta koşarım."
+ },
+ "to play": {
+  "en": "The children play outside.",
+  "tr": "Çocuklar dışarıda oynuyor."
+ },
+ "to sing": {
+  "en": "She sings very well.",
+  "tr": "O çok güzel şarkı söylüyor."
+ },
+ "to dance": {
+  "en": "They dance at the wedding.",
+  "tr": "Düğünde dans ediyorlar."
+ },
+ "to swim": {
+  "en": "I can swim.",
+  "tr": "Yüzebilirim."
+ },
+ "to cook": {
+  "en": "My father cooks dinner.",
+  "tr": "Babam akşam yemeği pişirir."
+ },
+ "to clean": {
+  "en": "I clean my room every week.",
+  "tr": "Her hafta odamı temizlerim."
+ },
+ "to wash": {
+  "en": "Wash your face.",
+  "tr": "Yüzünü yıka."
+ },
+ "to listen": {
+  "en": "Listen to the teacher.",
+  "tr": "Öğretmeni dinle."
+ },
+ "to look": {
+  "en": "Look at the picture.",
+  "tr": "Resme bak."
+ },
+ "to fall": {
+  "en": "Be careful, you may fall.",
+  "tr": "Dikkat et, düşebilirsin."
+ },
+ "to laugh": {
+  "en": "We laugh a lot together.",
+  "tr": "Birlikte çok gülüyoruz."
+ },
+ "to cry": {
+  "en": "The baby is crying.",
+  "tr": "Bebek ağlıyor."
+ },
+ "to ask": {
+  "en": "Ask your teacher.",
+  "tr": "Öğretmenine sor."
+ },
+ "to answer": {
+  "en": "Please answer the phone.",
+  "tr": "Lütfen telefona cevap ver."
+ },
+ "to use": {
+  "en": "Can I use your pen?",
+  "tr": "Kalemini kullanabilir miyim?"
+ },
+ "to send": {
+  "en": "I send a message to my mother.",
+  "tr": "Anneme bir mesaj gönderiyorum."
+ },
+ "to bring": {
+  "en": "Bring your book tomorrow.",
+  "tr": "Yarın kitabını getir."
+ },
+ "to stay": {
+  "en": "We stay at home today.",
+  "tr": "Bugün evde kalıyoruz."
+ },
+ "to live": {
+  "en": "I live in Ankara.",
+  "tr": "Ankara'da yaşıyorum."
+ },
+ "to die": {
+  "en": "Flowers die without water.",
+  "tr": "Çiçekler susuz ölür."
+ },
+ "to be born": {
+  "en": "I was born in 1995.",
+  "tr": "1995'te doğdum."
+ },
+ "joy": {
+  "en": "She jumps with joy.",
+  "tr": "O sevinçten zıplıyor."
+ },
+ "fear": {
+  "en": "He has a fear of dogs.",
+  "tr": "Köpeklerden korkusu var."
+ },
+ "anger": {
+  "en": "He shouts in anger.",
+  "tr": "O öfkeyle bağırıyor."
+ },
+ "surprise": {
+  "en": "What a nice surprise!",
+  "tr": "Ne güzel bir sürpriz!"
+ },
+ "to doze off": {
+  "en": "I often doze off on the sofa.",
+  "tr": "Sık sık kanepede uyuklarım."
+ },
+ "to overcome": {
+  "en": "She overcame her fear of flying.",
+  "tr": "O, uçma korkusunun üstesinden geldi."
+ },
+ "effort": {
+  "en": "It takes a lot of effort to learn a language.",
+  "tr": "Dil öğrenmek çok çaba gerektirir."
+ },
+ "success": {
+  "en": "Hard work leads to success.",
+  "tr": "Sıkı çalışma başarıya götürür."
+ },
+ "decision": {
+  "en": "It was a difficult decision.",
+  "tr": "Zor bir karardı."
+ },
+ "relationship": {
+  "en": "They have a good relationship.",
+  "tr": "Aralarında iyi bir ilişki var."
+ },
+ "to improve": {
+  "en": "I want to improve my English.",
+  "tr": "İngilizcemi geliştirmek istiyorum."
+ },
+ "freedom": {
+  "en": "Freedom is very important to me.",
+  "tr": "Özgürlük benim için çok önemli."
+ },
+ "experience": {
+  "en": "She has ten years of experience.",
+  "tr": "Onun on yıllık deneyimi var."
+ },
+ "responsibility": {
+  "en": "It is your responsibility.",
+  "tr": "Bu senin sorumluluğun."
+ },
+ "habit": {
+  "en": "Reading is a good habit.",
+  "tr": "Kitap okumak iyi bir alışkanlıktır."
+ },
+ "worry": {
+  "en": "Don't worry about it.",
+  "tr": "Bunun için endişelenme."
+ },
+ "opportunity": {
+  "en": "This is a great opportunity.",
+  "tr": "Bu harika bir fırsat."
+ },
+ "to maintain": {
+  "en": "It is hard to maintain a healthy life.",
+  "tr": "Sağlıklı bir hayatı sürdürmek zordur."
+ },
+ "to remember": {
+  "en": "I can't remember his name.",
+  "tr": "Onun adını hatırlayamıyorum."
+ },
+ "to forget": {
+  "en": "Don't forget your keys.",
+  "tr": "Anahtarlarını unutma."
+ },
+ "to understand": {
+  "en": "I don't understand this word.",
+  "tr": "Bu kelimeyi anlamıyorum."
+ },
+ "to think": {
+  "en": "I think it is a good idea.",
+  "tr": "Bence bu iyi bir fikir."
+ },
+ "hope": {
+  "en": "I have hope for the future.",
+  "tr": "Gelecek için umudum var."
+ },
+ "trust": {
+  "en": "Trust is important in friendship.",
+  "tr": "Arkadaşlıkta güven önemlidir."
+ },
+ "progress": {
+  "en": "You are making good progress.",
+  "tr": "İyi ilerleme kaydediyorsun."
+ },
+ "future": {
+  "en": "The future looks bright.",
+  "tr": "Gelecek parlak görünüyor."
+ },
+ "past": {
+  "en": "I don't think about the past.",
+  "tr": "Geçmişi düşünmüyorum."
+ },
+ "society": {
+  "en": "Education is important for society.",
+  "tr": "Eğitim toplum için önemlidir."
+ },
+ "government": {
+  "en": "The government announced a new plan.",
+  "tr": "Hükümet yeni bir plan açıkladı."
+ },
+ "economy": {
+  "en": "The economy is growing.",
+  "tr": "Ekonomi büyüyor."
+ },
+ "education": {
+  "en": "Education is free in this country.",
+  "tr": "Bu ülkede eğitim ücretsiz."
+ },
+ "science": {
+  "en": "I love science and history.",
+  "tr": "Bilimi ve tarihi seviyorum."
+ },
+ "technology": {
+  "en": "Technology changes our lives.",
+  "tr": "Teknoloji hayatımızı değiştiriyor."
+ },
+ "environment": {
+  "en": "We must protect the environment.",
+  "tr": "Çevreyi korumalıyız."
+ },
+ "nature": {
+  "en": "I love walking in nature.",
+  "tr": "Doğada yürümeyi seviyorum."
+ },
+ "energy": {
+  "en": "The sun gives us energy.",
+  "tr": "Güneş bize enerji verir."
+ },
+ "safety": {
+  "en": "Safety comes first.",
+  "tr": "Önce güvenlik gelir."
+ },
+ "healthy": {
+  "en": "Fruit is healthy.",
+  "tr": "Meyve sağlıklıdır."
+ },
+ "dangerous": {
+  "en": "This road is dangerous.",
+  "tr": "Bu yol tehlikeli."
+ },
+ "important": {
+  "en": "This meeting is very important.",
+  "tr": "Bu toplantı çok önemli."
+ },
+ "necessary": {
+  "en": "It is necessary to wear a helmet.",
+  "tr": "Kask takmak gereklidir."
+ },
+ "possible": {
+  "en": "Is it possible to change the date?",
+  "tr": "Tarihi değiştirmek mümkün mü?"
+ },
+ "impossible": {
+  "en": "It is impossible to finish today.",
+  "tr": "Bugün bitirmek imkansız."
+ },
+ "difficult": {
+  "en": "The exam was difficult.",
+  "tr": "Sınav zordu."
+ },
+ "easy": {
+  "en": "This exercise is easy.",
+  "tr": "Bu alıştırma kolay."
+ },
+ "interesting": {
+  "en": "That is an interesting story.",
+  "tr": "Bu ilginç bir hikaye."
+ },
+ "boring": {
+  "en": "The film was boring.",
+  "tr": "Film sıkıcıydı."
+ },
+ "funny": {
+  "en": "He tells funny stories.",
+  "tr": "O komik hikayeler anlatır."
+ },
+ "strange": {
+  "en": "I heard a strange noise.",
+  "tr": "Garip bir ses duydum."
+ },
+ "busy": {
+  "en": "I am busy this week.",
+  "tr": "Bu hafta meşgulüm."
+ },
+ "worried": {
+  "en": "She is worried about her exam.",
+  "tr": "O, sınavı için endişeli."
+ },
+ "proud": {
+  "en": "I am proud of you.",
+  "tr": "Seninle gurur duyuyorum."
+ },
+ "shy": {
+  "en": "He is shy with strangers.",
+  "tr": "O, yabancılara karşı utangaçtır."
+ },
+ "generous": {
+  "en": "She is a generous person.",
+  "tr": "O cömert bir insandır."
+ },
+ "patient": {
+  "en": "Be patient, please.",
+  "tr": "Lütfen sabırlı ol."
+ },
+ "honest": {
+  "en": "He is an honest man.",
+  "tr": "O dürüst bir adamdır."
+ },
+ "polite": {
+  "en": "The waiter was very polite.",
+  "tr": "Garson çok kibardı."
+ },
+ "lonely": {
+  "en": "He feels lonely in the city.",
+  "tr": "O şehirde yalnız hissediyor."
+ },
+ "to miss": {
+  "en": "I miss my family.",
+  "tr": "Ailemi özlüyorum."
+ },
+ "to envy": {
+  "en": "I envy your free time.",
+  "tr": "Boş zamanını kıskanıyorum."
+ },
+ "to forgive": {
+  "en": "Please forgive me.",
+  "tr": "Lütfen beni affet."
+ },
+ "to apologize": {
+  "en": "I apologize for being late.",
+  "tr": "Geciktiğim için özür dilerim."
+ },
+ "to accept": {
+  "en": "He accepted the job.",
+  "tr": "O işi kabul etti."
+ },
+ "to refuse": {
+  "en": "She refused the offer.",
+  "tr": "O teklifi reddetti."
+ },
+ "to join": {
+  "en": "Would you like to join us?",
+  "tr": "Bize katılmak ister misin?"
+ },
+ "to share": {
+  "en": "I share a room with my sister.",
+  "tr": "Odamı kız kardeşimle paylaşıyorum."
+ },
+ "to suggest": {
+  "en": "I suggest we go early.",
+  "tr": "Erken gitmemizi öneririm."
+ },
+ "to discuss": {
+  "en": "We need to discuss this problem.",
+  "tr": "Bu sorunu tartışmamız gerekiyor."
+ },
+ "to explain": {
+  "en": "Can you explain this rule?",
+  "tr": "Bu kuralı açıklayabilir misin?"
+ },
+ "to recognize": {
+  "en": "I didn't recognize him.",
+  "tr": "Onu tanıyamadım."
+ },
+ "to compare": {
+  "en": "Compare the two prices.",
+  "tr": "İki fiyatı karşılaştır."
+ },
+ "to choose": {
+  "en": "You can choose any color.",
+  "tr": "İstediğin rengi seçebilirsin."
+ },
+ "to plan": {
+  "en": "We plan to travel in summer.",
+  "tr": "Yazın seyahat etmeyi planlıyoruz."
+ },
+ "to prepare": {
+  "en": "I prepare dinner at six.",
+  "tr": "Altıda akşam yemeğini hazırlıyorum."
+ },
+ "to try": {
+  "en": "Try this cake.",
+  "tr": "Bu pastayı dene."
+ },
+ "to achieve": {
+  "en": "He achieved his goal.",
+  "tr": "O hedefine ulaştı."
+ },
+ "to win": {
+  "en": "Our team will win.",
+  "tr": "Takımımız kazanacak."
+ },
+ "to lose": {
+  "en": "I don't want to lose.",
+  "tr": "Kaybetmek istemiyorum."
+ },
+ "to protect": {
+  "en": "Protect your eyes from the sun.",
+  "tr": "Gözlerini güneşten koru."
+ },
+ "to change": {
+  "en": "People change over time.",
+  "tr": "İnsanlar zamanla değişir."
+ },
+ "to grow": {
+  "en": "Plants grow in spring.",
+  "tr": "Bitkiler ilkbaharda büyür."
+ },
+ "to develop": {
+  "en": "They develop new software.",
+  "tr": "Yeni yazılımlar geliştiriyorlar."
+ },
+ "to create": {
+  "en": "Artists create beautiful things.",
+  "tr": "Sanatçılar güzel şeyler yaratır."
+ },
+ "to build": {
+  "en": "They build a new bridge.",
+  "tr": "Yeni bir köprü inşa ediyorlar."
+ },
+ "to design": {
+  "en": "She designs clothes.",
+  "tr": "O kıyafet tasarlıyor."
+ },
+ "to visit": {
+  "en": "I visit my grandmother on Sundays.",
+  "tr": "Pazar günleri büyükannemi ziyaret ederim."
+ },
+ "to return": {
+  "en": "I return home at six.",
+  "tr": "Altıda eve dönerim."
+ },
+ "to move house": {
+  "en": "We are moving house next month.",
+  "tr": "Gelecek ay taşınıyoruz."
+ },
+ "to register": {
+  "en": "You must register online.",
+  "tr": "İnternetten kayıt olmalısın."
+ },
+ "exam": {
+  "en": "I have an exam tomorrow.",
+  "tr": "Yarın bir sınavım var."
+ },
+ "lesson": {
+  "en": "The lesson starts at nine.",
+  "tr": "Ders dokuzda başlıyor."
+ },
+ "student": {
+  "en": "He is a university student.",
+  "tr": "O bir üniversite öğrencisi."
+ },
+ "university": {
+  "en": "She studies at a university in Ankara.",
+  "tr": "O, Ankara'da bir üniversitede okuyor."
+ },
+ "meeting": {
+  "en": "We have a meeting at ten.",
+  "tr": "Saat onda bir toplantımız var."
+ },
+ "company": {
+  "en": "He works for a big company.",
+  "tr": "O büyük bir şirkette çalışıyor."
+ },
+ "salary": {
+  "en": "The salary is good.",
+  "tr": "Maaş iyi."
+ },
+ "customer": {
+  "en": "The customer is always right.",
+  "tr": "Müşteri her zaman haklıdır."
+ },
+ "project": {
+  "en": "We are working on a new project.",
+  "tr": "Yeni bir proje üzerinde çalışıyoruz."
+ },
+ "application": {
+  "en": "I sent my job application.",
+  "tr": "İş başvurumu gönderdim."
+ },
+ "skill": {
+  "en": "Speaking is an important skill.",
+  "tr": "Konuşmak önemli bir beceridir."
+ },
+ "goal": {
+  "en": "My goal is to learn German.",
+  "tr": "Hedefim Almanca öğrenmek."
+ },
+ "purpose": {
+  "en": "What is the purpose of this trip?",
+  "tr": "Bu gezinin amacı nedir?"
+ },
+ "result": {
+  "en": "The result was surprising.",
+  "tr": "Sonuç şaşırtıcıydı."
+ },
+ "difference": {
+  "en": "What is the difference?",
+  "tr": "Fark nedir?"
+ },
+ "similarity": {
+  "en": "There is a similarity between them.",
+  "tr": "Aralarında bir benzerlik var."
+ },
+ "amount": {
+  "en": "The amount is too high.",
+  "tr": "Tutar çok yüksek."
+ },
+ "number": {
+  "en": "What is your phone number?",
+  "tr": "Telefon numaran nedir?"
+ },
+ "percent": {
+  "en": "Fifty percent of the students passed.",
+  "tr": "Öğrencilerin yüzde ellisi geçti."
+ },
+ "whole": {
+  "en": "I ate the whole cake.",
+  "tr": "Pastanın hepsini yedim."
+ },
+ "piece": {
+  "en": "Would you like a piece of cake?",
+  "tr": "Bir parça pasta ister misin?"
+ },
+ "kind": {
+  "en": "What kind of music do you like?",
+  "tr": "Ne tür müzik seversin?"
+ },
+ "place": {
+  "en": "This is a quiet place.",
+  "tr": "Burası sakin bir yer."
+ },
+ "border": {
+  "en": "The border is closed at night.",
+  "tr": "Sınır geceleri kapalı."
+ },
+ "history": {
+  "en": "I love reading about history.",
+  "tr": "Tarih hakkında okumayı seviyorum."
+ },
+ "culture": {
+  "en": "Every country has its own culture.",
+  "tr": "Her ülkenin kendi kültürü vardır."
+ },
+ "tradition": {
+  "en": "This is an old tradition.",
+  "tr": "Bu eski bir gelenektir."
+ },
+ "religion": {
+  "en": "Religion is important for many people.",
+  "tr": "Din birçok insan için önemlidir."
+ },
+ "art": {
+  "en": "She studies art.",
+  "tr": "O sanat okuyor."
+ },
+ "writer": {
+  "en": "He is a famous writer.",
+  "tr": "O ünlü bir yazar."
+ },
+ "novel": {
+  "en": "I am reading a new novel.",
+  "tr": "Yeni bir roman okuyorum."
+ },
+ "poem": {
+  "en": "She wrote a beautiful poem.",
+  "tr": "O güzel bir şiir yazdı."
+ },
+ "newspaper": {
+  "en": "My father reads the newspaper.",
+  "tr": "Babam gazete okur."
+ },
+ "internet": {
+  "en": "I use the internet every day.",
+  "tr": "Her gün interneti kullanırım."
+ },
+ "message": {
+  "en": "I got a message from him.",
+  "tr": "Ondan bir mesaj aldım."
+ },
+ "password": {
+  "en": "I forgot my password.",
+  "tr": "Şifremi unuttum."
+ },
+ "camera": {
+  "en": "My phone has a good camera.",
+  "tr": "Telefonumun iyi bir kamerası var."
+ },
+ "excellent": {
+  "en": "Your work is excellent.",
+  "tr": "Çalışman mükemmel."
+ },
+ "extraordinary": {
+  "en": "It was an extraordinary day.",
+  "tr": "Olağanüstü bir gündü."
+ },
+ "inevitable": {
+  "en": "Change is inevitable.",
+  "tr": "Değişim kaçınılmazdır."
+ },
+ "sufficient": {
+  "en": "This amount is sufficient.",
+  "tr": "Bu miktar yeterli."
+ },
+ "insufficient": {
+  "en": "The evidence is insufficient.",
+  "tr": "Kanıt yetersiz."
+ },
+ "uncertain": {
+  "en": "The future is uncertain.",
+  "tr": "Gelecek belirsiz."
+ },
+ "certain": {
+  "en": "I am certain about it.",
+  "tr": "Bundan eminim."
+ },
+ "sustainable": {
+  "en": "We need sustainable energy.",
+  "tr": "Sürdürülebilir enerjiye ihtiyacımız var."
+ },
+ "effective": {
+  "en": "This medicine is very effective.",
+  "tr": "Bu ilaç çok etkili."
+ },
+ "profitable": {
+  "en": "The business is profitable.",
+  "tr": "İş kârlı."
+ },
+ "independent": {
+  "en": "She is a very independent woman.",
+  "tr": "O çok bağımsız bir kadın."
+ },
+ "contemporary": {
+  "en": "I like contemporary art.",
+  "tr": "Çağdaş sanatı severim."
+ },
+ "traditional": {
+  "en": "We cook traditional food.",
+  "tr": "Geleneksel yemekler pişiriyoruz."
+ },
+ "equal": {
+  "en": "All people are equal.",
+  "tr": "Bütün insanlar eşittir."
+ },
+ "fair": {
+  "en": "That is not fair.",
+  "tr": "Bu adil değil."
+ },
+ "responsible": {
+  "en": "He is responsible for the project.",
+  "tr": "O, projeden sorumlu."
+ },
+ "complex": {
+  "en": "This is a complex problem.",
+  "tr": "Bu karmaşık bir sorun."
+ },
+ "simple": {
+  "en": "The rule is simple.",
+  "tr": "Kural basit."
+ },
+ "detail": {
+  "en": "Please tell me every detail.",
+  "tr": "Lütfen bana her ayrıntıyı anlat."
+ },
+ "point of view": {
+  "en": "From my point of view, it is a mistake.",
+  "tr": "Bana göre bu bir hata."
+ },
+ "opinion": {
+  "en": "What is your opinion?",
+  "tr": "Senin görüşün nedir?"
+ },
+ "to claim": {
+  "en": "He claims that he is innocent.",
+  "tr": "O masum olduğunu iddia ediyor."
+ },
+ "to prove": {
+  "en": "You must prove it.",
+  "tr": "Bunu kanıtlamalısın."
+ },
+ "to assume": {
+  "en": "I assume you are right.",
+  "tr": "Haklı olduğunu varsayıyorum."
+ },
+ "to conclude": {
+  "en": "We conclude that it works.",
+  "tr": "İşe yaradığı sonucuna varıyoruz."
+ },
+ "to influence": {
+  "en": "Music can influence our mood.",
+  "tr": "Müzik ruh halimizi etkileyebilir."
+ },
+ "to provide": {
+  "en": "The hotel provides free breakfast.",
+  "tr": "Otel ücretsiz kahvaltı sağlıyor."
+ },
+ "to require": {
+  "en": "This job requires experience.",
+  "tr": "Bu iş deneyim gerektiriyor."
+ },
+ "to prevent": {
+  "en": "Exercise can prevent illness.",
+  "tr": "Egzersiz hastalığı önleyebilir."
+ },
+ "to contribute": {
+  "en": "Everyone can contribute to the project.",
+  "tr": "Herkes projeye katkıda bulunabilir."
+ },
+ "to consider": {
+  "en": "Please consider my offer.",
+  "tr": "Lütfen teklifimi dikkate al."
+ },
+ "to give up": {
+  "en": "Never give up.",
+  "tr": "Asla pes etme."
+ },
+ "to postpone": {
+  "en": "We postponed the meeting.",
+  "tr": "Toplantıyı erteledik."
+ },
+ "to cancel": {
+  "en": "I have to cancel my reservation.",
+  "tr": "Rezervasyonumu iptal etmem gerekiyor."
+ },
+ "to complain": {
+  "en": "Don't complain all the time.",
+  "tr": "Sürekli şikayet etme."
+ },
+ "to criticize": {
+  "en": "It is easy to criticize others.",
+  "tr": "Başkalarını eleştirmek kolaydır."
+ },
+ "to praise": {
+  "en": "Teachers should praise good work.",
+  "tr": "Öğretmenler iyi işi övmelidir."
+ },
+ "to warn": {
+  "en": "I warn you, it is dangerous.",
+  "tr": "Seni uyarıyorum, bu tehlikeli."
+ },
+ "to encourage": {
+  "en": "Parents encourage their children.",
+  "tr": "Ebeveynler çocuklarını cesaretlendirir."
+ },
+ "to inspire": {
+  "en": "Her story inspires me.",
+  "tr": "Onun hikayesi bana ilham veriyor."
+ },
+ "to imagine": {
+  "en": "Imagine a world without war.",
+  "tr": "Savaşsız bir dünya hayal et."
+ },
+ "to guess": {
+  "en": "Can you guess my age?",
+  "tr": "Yaşımı tahmin edebilir misin?"
+ },
+ "to notice": {
+  "en": "I didn't notice the mistake.",
+  "tr": "Hatayı fark etmedim."
+ },
+ "to remind": {
+  "en": "Please remind me tomorrow.",
+  "tr": "Lütfen yarın bana hatırlat."
+ },
+ "to adopt": {
+  "en": "They adopted a dog.",
+  "tr": "Bir köpek sahiplendiler."
+ },
+ "to manage": {
+  "en": "She manages a small team.",
+  "tr": "O küçük bir ekibi yönetiyor."
+ },
+ "investment": {
+  "en": "Education is a good investment.",
+  "tr": "Eğitim iyi bir yatırımdır."
+ },
+ "budget": {
+  "en": "We have a small budget.",
+  "tr": "Küçük bir bütçemiz var."
+ },
+ "debt": {
+  "en": "He has a lot of debt.",
+  "tr": "Onun çok borcu var."
+ },
+ "tax": {
+  "en": "We pay tax every year.",
+  "tr": "Her yıl vergi öderiz."
+ },
+ "profit": {
+  "en": "The company made a big profit.",
+  "tr": "Şirket büyük bir kâr etti."
+ },
+ "damage": {
+  "en": "The storm caused a lot of damage.",
+  "tr": "Fırtına çok zarar verdi."
+ },
+ "risk": {
+  "en": "There is a risk of rain.",
+  "tr": "Yağmur riski var."
+ },
+ "threat": {
+  "en": "Pollution is a threat to nature.",
+  "tr": "Kirlilik doğa için bir tehdittir."
+ },
+ "solution": {
+  "en": "We need a solution.",
+  "tr": "Bir çözüme ihtiyacımız var."
+ },
+ "strategy": {
+  "en": "We need a new strategy.",
+  "tr": "Yeni bir stratejiye ihtiyacımız var."
+ },
+ "competition": {
+  "en": "There is a lot of competition.",
+  "tr": "Çok fazla rekabet var."
+ },
+ "failure": {
+  "en": "Failure teaches us a lot.",
+  "tr": "Başarısızlık bize çok şey öğretir."
+ },
+ "victory": {
+  "en": "The victory made everyone happy.",
+  "tr": "Zafer herkesi mutlu etti."
+ },
+ "peace": {
+  "en": "Everyone wants peace.",
+  "tr": "Herkes barış ister."
+ },
+ "war": {
+  "en": "War is terrible.",
+  "tr": "Savaş korkunçtur."
+ },
+ "law": {
+  "en": "You must follow the law.",
+  "tr": "Yasaya uymalısın."
+ },
+ "court": {
+  "en": "The case is in court.",
+  "tr": "Dava mahkemede."
+ },
+ "election": {
+  "en": "The election is next month.",
+  "tr": "Seçim gelecek ay."
+ },
+ "citizen": {
+  "en": "Every citizen can vote.",
+  "tr": "Her vatandaş oy kullanabilir."
+ },
+ "migration": {
+  "en": "Migration is increasing.",
+  "tr": "Göç artıyor."
+ },
+ "population": {
+  "en": "The population of the city is growing.",
+  "tr": "Şehrin nüfusu artıyor."
+ },
+ "climate": {
+  "en": "The climate is changing.",
+  "tr": "İklim değişiyor."
+ },
+ "pollution": {
+  "en": "Air pollution is a big problem.",
+  "tr": "Hava kirliliği büyük bir sorun."
+ },
+ "resource": {
+  "en": "Water is a precious resource.",
+  "tr": "Su değerli bir kaynaktır."
+ },
+ "renewable": {
+  "en": "Solar power is renewable energy.",
+  "tr": "Güneş enerjisi yenilenebilir enerjidir."
+ },
+ "research": {
+  "en": "Scientists do research every day.",
+  "tr": "Bilim insanları her gün araştırma yapar."
+ },
+ "discovery": {
+  "en": "It was an important discovery.",
+  "tr": "Bu önemli bir keşifti."
+ },
+ "invention": {
+  "en": "The telephone is a great invention.",
+  "tr": "Telefon harika bir icattır."
+ },
+ "experiment": {
+  "en": "The experiment was successful.",
+  "tr": "Deney başarılıydı."
+ },
+ "theory": {
+  "en": "This is just a theory.",
+  "tr": "Bu sadece bir teori."
+ },
+ "evidence": {
+  "en": "There is no evidence.",
+  "tr": "Kanıt yok."
+ },
+ "limited": {
+  "en": "The offer is limited.",
+  "tr": "Teklif sınırlı."
+ },
+ "secret": {
+  "en": "It is a secret.",
+  "tr": "Bu bir sır."
+ },
+ "common": {
+  "en": "This is a common mistake.",
+  "tr": "Bu yaygın bir hatadır."
+ },
+ "private": {
+  "en": "This is a private party.",
+  "tr": "Bu özel bir parti."
+ },
+ "consciousness": {
+  "en": "He lost consciousness.",
+  "tr": "O bilincini kaybetti."
+ },
+ "happiness": {
+  "en": "Money cannot buy happiness.",
+  "tr": "Para mutluluğu satın alamaz."
+ },
+ "self-confidence": {
+  "en": "Success gives you self-confidence.",
+  "tr": "Başarı sana özgüven verir."
+ },
+ "curiosity": {
+  "en": "Curiosity is the key to learning.",
+  "tr": "Merak öğrenmenin anahtarıdır."
+ },
+ "patience": {
+  "en": "Learning needs patience.",
+  "tr": "Öğrenmek sabır ister."
+ },
+ "courage": {
+  "en": "It takes courage to speak up.",
+  "tr": "Fikrini söylemek cesaret ister."
+ },
+ "kindness": {
+  "en": "Kindness is free.",
+  "tr": "Nezaket bedavadır."
+ },
+ "respect": {
+  "en": "Show respect to everyone.",
+  "tr": "Herkese saygı göster."
+ },
+ "pride": {
+  "en": "He felt great pride.",
+  "tr": "O büyük bir gurur hissetti."
+ },
+ "regret": {
+  "en": "I have no regrets.",
+  "tr": "Hiç pişmanlığım yok."
+ },
+ "dream": {
+  "en": "I have a big dream.",
+  "tr": "Büyük bir hayalim var."
+ },
+ "fate": {
+  "en": "Some people believe in fate.",
+  "tr": "Bazı insanlar kadere inanır."
+ },
+ "memory": {
+  "en": "I have a good memory.",
+  "tr": "İyi bir hafızam var."
+ },
+ "loneliness": {
+  "en": "Loneliness can be hard.",
+  "tr": "Yalnızlık zor olabilir."
+ },
+ "friendship": {
+  "en": "Friendship is very important.",
+  "tr": "Dostluk çok önemlidir."
+ },
+ "family": {
+  "en": "My family is very big.",
+  "tr": "Ailem çok büyük."
+ },
+ "generation": {
+  "en": "The young generation uses technology.",
+  "tr": "Genç nesil teknolojiyi kullanıyor."
+ },
+ "elderly": {
+  "en": "We must respect the elderly.",
+  "tr": "Yaşlılara saygı göstermeliyiz."
+ },
+ "young": {
+  "en": "My brother is young.",
+  "tr": "Erkek kardeşim genç."
+ },
+ "clearly": {
+  "en": "He speaks very clearly.",
+  "tr": "O çok açık konuşuyor."
+ },
+ "explain": {
+  "en": "Can you explain this to me?",
+  "tr": "Bunu bana açıklayabilir misin?"
+ },
+ "guy": {
+  "en": "He is a nice guy.",
+  "tr": "O iyi bir adam."
+ },
+ "candidate": {
+  "en": "She is a good candidate for the job.",
+  "tr": "O, iş için iyi bir aday."
+ },
+ "address": {
+  "en": "What is your address?",
+  "tr": "Adresin nedir?"
+ },
+ "heavy": {
+  "en": "This bag is very heavy.",
+  "tr": "Bu çanta çok ağır."
+ },
+ "agent": {
+  "en": "He works as a travel agent.",
+  "tr": "O, seyahat acentesi çalışanı olarak çalışıyor."
+ },
+ "agency": {
+  "en": "The agency helps tourists.",
+  "tr": "Acenta turistlere yardım ediyor."
+ },
+ "area": {
+  "en": "This area is very quiet.",
+  "tr": "Bu bölge çok sessiz."
+ },
+ "get": {
+  "en": "I get a letter every week.",
+  "tr": "Her hafta bir mektup alıyorum."
+ },
+ "american": {
+  "en": "He is an American singer.",
+  "tr": "O, Amerikalı bir şarkıcı."
+ },
+ "main": {
+  "en": "The main road is closed.",
+  "tr": "Ana yol kapalı."
+ },
+ "analysis": {
+  "en": "The analysis shows a clear result.",
+  "tr": "Analiz açık bir sonuç gösteriyor."
+ },
+ "however": {
+  "en": "I like it. However, it is expensive.",
+  "tr": "Beğendim. Ancak pahalı."
+ },
+ "agreement": {
+  "en": "They signed the agreement yesterday.",
+  "tr": "Anlaşmayı dün imzaladılar."
+ },
+ "deal": {
+  "en": "We made a good deal.",
+  "tr": "İyi bir anlaşma yaptık."
+ },
+ "call": {
+  "en": "Please call me tonight.",
+  "tr": "Lütfen beni bu gece ara."
+ },
+ "between": {
+  "en": "The shop is between the bank and the school.",
+  "tr": "Dükkan banka ile okulun arasında."
+ },
+ "among": {
+  "en": "She is among the best students.",
+  "tr": "O, en iyi öğrenciler arasında."
+ },
+ "land": {
+  "en": "The farmer owns a lot of land.",
+  "tr": "Çiftçinin çok toprağı var."
+ },
+ "behind": {
+  "en": "The dog is behind the door.",
+  "tr": "Köpek kapının arkasında."
+ },
+ "increase": {
+  "en": "Prices increase every year.",
+  "tr": "Fiyatlar her yıl artıyor."
+ },
+ "indeed": {
+  "en": "It is indeed a great idea.",
+  "tr": "Bu gerçekten harika bir fikir."
+ },
+ "actually": {
+  "en": "Actually, I don't like coffee.",
+  "tr": "Aslında kahveyi sevmiyorum."
+ },
+ "hang": {
+  "en": "Hang your coat on the hook.",
+  "tr": "Montunu askıya as."
+ },
+ "fire": {
+  "en": "The fire is very hot.",
+  "tr": "Ateş çok sıcak."
+ },
+ "lawyer": {
+  "en": "My uncle is a lawyer.",
+  "tr": "Amcam bir avukat."
+ },
+ "attorney": {
+  "en": "The attorney spoke to the judge.",
+  "tr": "Vekil yargıçla konuştu."
+ },
+ "also": {
+  "en": "I also speak German.",
+  "tr": "Ben de Almanca konuşuyorum."
+ },
+ "leave": {
+  "en": "We leave at seven.",
+  "tr": "Yedide yola çıkıyoruz."
+ },
+ "few": {
+  "en": "I have a few friends here.",
+  "tr": "Burada birkaç arkadaşım var."
+ },
+ "less": {
+  "en": "I drink less coffee now.",
+  "tr": "Artık daha az kahve içiyorum."
+ },
+ "leg": {
+  "en": "My leg hurts.",
+  "tr": "Bacağım ağrıyor."
+ },
+ "care": {
+  "en": "She takes care of her mother.",
+  "tr": "O, annesinin bakımını yapıyor."
+ },
+ "look": {
+  "en": "Look at this picture.",
+  "tr": "Şu resme bak."
+ },
+ "bank": {
+  "en": "I go to the bank on Monday.",
+  "tr": "Pazartesi bankaya giderim."
+ },
+ "bar": {
+  "en": "We met at a bar.",
+  "tr": "Bir barda buluştuk."
+ },
+ "fail": {
+  "en": "Don't fail the exam.",
+  "tr": "Sınavda başarısız olma."
+ },
+ "else": {
+  "en": "Do you want anything else?",
+  "tr": "Başka bir şey ister misin?"
+ },
+ "capital": {
+  "en": "Ankara is the capital of Turkey.",
+  "tr": "Ankara, Türkiye'nin başkentidir."
+ },
+ "begin": {
+  "en": "The lesson begins at nine.",
+  "tr": "Ders dokuzda başlıyor."
+ },
+ "baby": {
+  "en": "The baby is sleeping.",
+  "tr": "Bebek uyuyor."
+ },
+ "determine": {
+  "en": "We must determine the cause.",
+  "tr": "Sebebi belirlememiz gerekiyor."
+ },
+ "identify": {
+  "en": "Can you identify this plant?",
+  "tr": "Bu bitkiyi tanımlayabilir misin?"
+ },
+ "indicate": {
+  "en": "The sign indicates the exit.",
+  "tr": "Tabela çıkışı gösteriyor."
+ },
+ "information": {
+  "en": "I need more information.",
+  "tr": "Daha fazla bilgiye ihtiyacım var."
+ },
+ "knowledge": {
+  "en": "Knowledge is power.",
+  "tr": "Bilgi güçtür."
+ },
+ "know": {
+  "en": "I know your brother.",
+  "tr": "Kardeşini tanıyorum."
+ },
+ "building": {
+  "en": "That building is very tall.",
+  "tr": "O bina çok yüksek."
+ },
+ "anything": {
+  "en": "Do you need anything?",
+  "tr": "Bir şeye ihtiyacın var mı?"
+ },
+ "individual": {
+  "en": "Each individual is different.",
+  "tr": "Her birey farklıdır."
+ },
+ "finish": {
+  "en": "I will finish the work today.",
+  "tr": "İşi bugün bitireceğim."
+ },
+ "along": {
+  "en": "We walked along the river.",
+  "tr": "Nehir boyunca yürüdük."
+ },
+ "find": {
+  "en": "I find this book very useful.",
+  "tr": "Bu kitabı çok faydalı buluyorum."
+ },
+ "growth": {
+  "en": "The growth of the city is fast.",
+  "tr": "Şehrin büyümesi hızlı."
+ },
+ "grow": {
+  "en": "Children grow fast.",
+  "tr": "Çocuklar hızlı büyür."
+ },
+ "live": {
+  "en": "They live in a small house.",
+  "tr": "Küçük bir evde yaşıyorlar."
+ },
+ "employee": {
+  "en": "He is a new employee.",
+  "tr": "O yeni bir çalışan."
+ },
+ "hit": {
+  "en": "The ball hit the window.",
+  "tr": "Top pencereye çarptı."
+ },
+ "environmental": {
+  "en": "Environmental problems are increasing.",
+  "tr": "Çevre sorunları artıyor."
+ },
+ "couple": {
+  "en": "The couple is very happy.",
+  "tr": "Çift çok mutlu."
+ },
+ "line": {
+  "en": "Please stand in line.",
+  "tr": "Lütfen sıraya gir."
+ },
+ "draw": {
+  "en": "Can you draw a cat?",
+  "tr": "Bir kedi çizebilir misin?"
+ },
+ "kid": {
+  "en": "The kid is playing in the garden.",
+  "tr": "Çocuk bahçede oynuyor."
+ },
+ "majority": {
+  "en": "The majority of people agree.",
+  "tr": "İnsanların çoğunluğu katılıyor."
+ },
+ "lot": {
+  "en": "I have a lot of work.",
+  "tr": "Çok işim var."
+ },
+ "many": {
+  "en": "Many people live here.",
+  "tr": "Burada çok insan yaşıyor."
+ },
+ "because": {
+  "en": "I stay home because it is raining.",
+  "tr": "Yağmur yağdığı için evde kalıyorum."
+ },
+ "better": {
+  "en": "This one is better.",
+  "tr": "Bu daha iyi."
+ },
+ "include": {
+  "en": "The price includes breakfast.",
+  "tr": "Fiyata kahvaltı dahil."
+ },
+ "including": {
+  "en": "Everyone came, including my uncle.",
+  "tr": "Amcam dahil herkes geldi."
+ },
+ "case": {
+  "en": "This is a difficult case.",
+  "tr": "Bu zor bir dava."
+ },
+ "behavior": {
+  "en": "His behavior is strange.",
+  "tr": "Onun davranışı garip."
+ },
+ "change": {
+  "en": "I want to change my life.",
+  "tr": "Hayatımı değiştirmek istiyorum."
+ },
+ "democrat": {
+  "en": "He is a democrat.",
+  "tr": "O bir demokrat."
+ },
+ "democratic": {
+  "en": "It is a democratic country.",
+  "tr": "Burası demokratik bir ülke."
+ },
+ "degree": {
+  "en": "It is thirty degrees outside.",
+  "tr": "Dışarıda otuz derece var."
+ },
+ "magazine": {
+  "en": "I read a magazine every month.",
+  "tr": "Her ay bir dergi okurum."
+ },
+ "deep": {
+  "en": "The lake is very deep.",
+  "tr": "Göl çok derin."
+ },
+ "course": {
+  "en": "I take an English course.",
+  "tr": "İngilizce kursuna gidiyorum."
+ },
+ "continue": {
+  "en": "Please continue your story.",
+  "tr": "Lütfen hikayene devam et."
+ },
+ "another": {
+  "en": "Can I have another cup of tea?",
+  "tr": "Bir fincan çay daha alabilir miyim?"
+ },
+ "attention": {
+  "en": "Please pay attention.",
+  "tr": "Lütfen dikkat et."
+ },
+ "consider": {
+  "en": "Consider this idea carefully.",
+  "tr": "Bu fikri dikkatlice düşün."
+ },
+ "listen": {
+  "en": "Listen to the music.",
+  "tr": "Müziği dinle."
+ },
+ "born": {
+  "en": "I was born in Istanbul.",
+  "tr": "İstanbul'da doğdum."
+ },
+ "east": {
+  "en": "The sun rises in the east.",
+  "tr": "Güneş doğudan doğar."
+ },
+ "fill": {
+  "en": "Fill the glass with water.",
+  "tr": "Bardağı suyla doldur."
+ },
+ "beat": {
+  "en": "Our team beat them.",
+  "tr": "Takımımız onları yendi."
+ },
+ "feeling": {
+  "en": "I have a good feeling about this.",
+  "tr": "Bu konuda iyi bir his var içimde."
+ },
+ "hear": {
+  "en": "I can't hear you.",
+  "tr": "Seni duyamıyorum."
+ },
+ "fall": {
+  "en": "Don't fall from the chair.",
+  "tr": "Sandalyeden düşme."
+ },
+ "low": {
+  "en": "The price is low.",
+  "tr": "Fiyat düşük."
+ },
+ "drop": {
+  "en": "Don't drop the glass.",
+  "tr": "Bardağı düşürme."
+ },
+ "effect": {
+  "en": "The medicine has a quick effect.",
+  "tr": "İlacın hızlı bir etkisi var."
+ },
+ "if": {
+  "en": "If it rains, we stay home.",
+  "tr": "Yağmur yağarsa evde kalırız."
+ },
+ "add": {
+  "en": "Add some sugar to the tea.",
+  "tr": "Çaya biraz şeker ekle."
+ },
+ "economic": {
+  "en": "We have an economic problem.",
+  "tr": "Ekonomik bir sorunumuz var."
+ },
+ "least": {
+  "en": "At least call me.",
+  "tr": "En azından beni ara."
+ },
+ "best": {
+  "en": "He is the best player.",
+  "tr": "O, en iyi oyuncu."
+ },
+ "finally": {
+  "en": "Finally, we arrived home.",
+  "tr": "Sonunda eve vardık."
+ },
+ "industry": {
+  "en": "The car industry is big.",
+  "tr": "Otomotiv endüstrisi büyük."
+ },
+ "boy": {
+  "en": "The boy is nine years old.",
+  "tr": "Erkek çocuk dokuz yaşında."
+ },
+ "brother": {
+  "en": "My brother lives in Germany.",
+  "tr": "Kardeşim Almanya'da yaşıyor."
+ },
+ "early": {
+  "en": "I wake up early.",
+  "tr": "Erken kalkarım."
+ },
+ "impact": {
+  "en": "The film had a big impact on me.",
+  "tr": "Film üzerimde büyük bir etki bıraktı."
+ },
+ "affect": {
+  "en": "The weather affects my mood.",
+  "tr": "Hava ruh halimi etkiliyor."
+ },
+ "around": {
+  "en": "They sit around the table.",
+  "tr": "Masanın etrafında oturuyorlar."
+ },
+ "home": {
+  "en": "I am at home now.",
+  "tr": "Şu an evdeyim."
+ },
+ "marriage": {
+  "en": "Their marriage is happy.",
+  "tr": "Onların evliliği mutlu."
+ },
+ "act": {
+  "en": "Think before you act.",
+  "tr": "Hareket etmeden önce düşün."
+ },
+ "action": {
+  "en": "We need action now.",
+  "tr": "Şimdi eyleme ihtiyacımız var."
+ },
+ "activity": {
+  "en": "Swimming is my favorite activity.",
+  "tr": "Yüzmek en sevdiğim etkinlik."
+ },
+ "interest": {
+  "en": "The bank pays interest.",
+  "tr": "Banka faiz öder."
+ },
+ "but": {
+  "en": "I am tired, but happy.",
+  "tr": "Yorgunum ama mutluyum."
+ },
+ "factor": {
+  "en": "Price is an important factor.",
+  "tr": "Fiyat önemli bir faktör."
+ },
+ "different": {
+  "en": "We have different ideas.",
+  "tr": "Farklı fikirlerimiz var."
+ },
+ "federal": {
+  "en": "It is a federal law.",
+  "tr": "Bu federal bir yasa."
+ },
+ "final": {
+  "en": "The final exam is tomorrow.",
+  "tr": "Final sınavı yarın."
+ },
+ "cup": {
+  "en": "I drink a cup of coffee.",
+  "tr": "Bir fincan kahve içerim."
+ },
+ "firm": {
+  "en": "He works for a law firm.",
+  "tr": "O bir hukuk firmasında çalışıyor."
+ },
+ "fund": {
+  "en": "They raised a fund for the school.",
+  "tr": "Okul için bir fon topladılar."
+ },
+ "form": {
+  "en": "Please fill out this form.",
+  "tr": "Lütfen bu formu doldurun."
+ },
+ "gas": {
+  "en": "The gas is expensive.",
+  "tr": "Gaz pahalı."
+ },
+ "late": {
+  "en": "I am late for school.",
+  "tr": "Okula geç kaldım."
+ },
+ "development": {
+  "en": "The development of the town is fast.",
+  "tr": "Kasabanın gelişimi hızlı."
+ },
+ "develop": {
+  "en": "They develop new technology.",
+  "tr": "Yeni teknoloji geliştiriyorlar."
+ },
+ "come": {
+  "en": "Come to my house tonight.",
+  "tr": "Bu gece evime gel."
+ },
+ "general": {
+  "en": "He is a general manager.",
+  "tr": "O genel müdür."
+ },
+ "large": {
+  "en": "It is a large room.",
+  "tr": "Bu geniş bir oda."
+ },
+ "fact": {
+  "en": "That is a fact.",
+  "tr": "Bu bir gerçek."
+ },
+ "back": {
+  "en": "I will be back soon.",
+  "tr": "Yakında geri döneceğim."
+ },
+ "bring": {
+  "en": "Bring your friend to the party.",
+  "tr": "Arkadaşını partiye getir."
+ },
+ "as": {
+  "en": "He works as a teacher.",
+  "tr": "O öğretmen olarak çalışıyor."
+ },
+ "enter": {
+  "en": "Please enter the room.",
+  "tr": "Lütfen odaya girin."
+ },
+ "go": {
+  "en": "Let's go home.",
+  "tr": "Haydi eve gidelim."
+ },
+ "according": {
+  "en": "According to him, it is true.",
+  "tr": "Ona göre bu doğru."
+ },
+ "appear": {
+  "en": "The sun appears from behind the clouds.",
+  "tr": "Güneş bulutların arkasından görünüyor."
+ },
+ "image": {
+  "en": "The image is very clear.",
+  "tr": "Görüntü çok net."
+ },
+ "group": {
+  "en": "We study in a group.",
+  "tr": "Bir grup halinde çalışıyoruz."
+ },
+ "laugh": {
+  "en": "They laugh at his jokes.",
+  "tr": "Onun fıkralarına gülüyorlar."
+ },
+ "about": {
+  "en": "This book is about animals.",
+  "tr": "Bu kitap hayvanlar hakkında."
+ },
+ "great": {
+  "en": "That is a great idea.",
+  "tr": "Bu harika bir fikir."
+ },
+ "disease": {
+  "en": "This disease is dangerous.",
+  "tr": "Bu hastalık tehlikeli."
+ },
+ "air": {
+  "en": "The air is fresh here.",
+  "tr": "Burada hava temiz."
+ },
+ "imagine": {
+  "en": "Imagine you are on a beach.",
+  "tr": "Bir plajda olduğunu hayal et."
+ },
+ "animal": {
+  "en": "The cat is a small animal.",
+  "tr": "Kedi küçük bir hayvandır."
+ },
+ "every": {
+  "en": "I call my mother every day.",
+  "tr": "Annemi her gün ararım."
+ },
+ "each": {
+  "en": "Each student has a book.",
+  "tr": "Her öğrencinin bir kitabı var."
+ },
+ "anyway": {
+  "en": "Anyway, let's continue.",
+  "tr": "Her neyse, devam edelim."
+ },
+ "both": {
+  "en": "Both of them are doctors.",
+  "tr": "İkisi de doktor."
+ },
+ "everything": {
+  "en": "Everything is ready.",
+  "tr": "Her şey hazır."
+ },
+ "all": {
+  "en": "All the students are here.",
+  "tr": "Bütün öğrenciler burada."
+ },
+ "anywhere": {
+  "en": "You can sit anywhere.",
+  "tr": "Herhangi bir yere oturabilirsin."
+ },
+ "any": {
+  "en": "Do you have any questions?",
+  "tr": "Herhangi bir sorunuz var mı?"
+ },
+ "everybody": {
+  "en": "Everybody likes music.",
+  "tr": "Herkes müziği sever."
+ },
+ "everyone": {
+  "en": "Everyone is here.",
+  "tr": "Herkes burada."
+ },
+ "account": {
+  "en": "I opened a bank account.",
+  "tr": "Bir banka hesabı açtım."
+ },
+ "ever": {
+  "en": "Have you ever been to Paris?",
+  "tr": "Hiç Paris'e gittin mi?"
+ },
+ "feel": {
+  "en": "I feel very happy.",
+  "tr": "Çok mutlu hissediyorum."
+ },
+ "cell": {
+  "en": "The cell is very small.",
+  "tr": "Hücre çok küçük."
+ },
+ "inside": {
+  "en": "The cat is inside the house.",
+  "tr": "Kedi evin içinde."
+ },
+ "into": {
+  "en": "He walked into the room.",
+  "tr": "Odaya yürüdü."
+ },
+ "forward": {
+  "en": "Please move forward.",
+  "tr": "Lütfen ileri git."
+ },
+ "light": {
+  "en": "Turn on the light.",
+  "tr": "Işığı aç."
+ },
+ "let": {
+  "en": "Let me help you.",
+  "tr": "Sana yardım etmeme izin ver."
+ },
+ "contain": {
+  "en": "This box contains books.",
+  "tr": "Bu kutu kitap içeriyor."
+ },
+ "involve": {
+  "en": "The job involves a lot of travel.",
+  "tr": "İş çok seyahat içeriyor."
+ },
+ "for": {
+  "en": "This gift is for you.",
+  "tr": "Bu hediye senin için."
+ },
+ "in": {
+  "en": "The book is in the bag.",
+  "tr": "Kitap çantanın içinde."
+ },
+ "claim": {
+  "en": "He claims he is right.",
+  "tr": "O haklı olduğunu iddia ediyor."
+ },
+ "concern": {
+  "en": "Safety is our main concern.",
+  "tr": "Güvenlik asıl endişemiz."
+ },
+ "first": {
+  "en": "This is my first visit.",
+  "tr": "Bu benim ilk ziyaretim."
+ },
+ "believe": {
+  "en": "I believe you.",
+  "tr": "Sana inanıyorum."
+ },
+ "human": {
+  "en": "Every human needs water.",
+  "tr": "Her insanın suya ihtiyacı var."
+ },
+ "build": {
+  "en": "They build houses.",
+  "tr": "Evler inşa ediyorlar."
+ },
+ "business": {
+  "en": "He has a small business.",
+  "tr": "Onun küçük bir işi var."
+ },
+ "fine": {
+  "en": "The weather is fine today.",
+  "tr": "Bugün hava güzel."
+ },
+ "improve": {
+  "en": "I want to improve my English.",
+  "tr": "İngilizcemi geliştirmek istiyorum."
+ },
+ "allow": {
+  "en": "They don't allow dogs here.",
+  "tr": "Burada köpeklere izin vermiyorlar."
+ },
+ "ability": {
+  "en": "She has the ability to learn fast.",
+  "tr": "Onun hızlı öğrenme yeteneği var."
+ },
+ "accept": {
+  "en": "Please accept my gift.",
+  "tr": "Lütfen hediyemi kabul et."
+ },
+ "admit": {
+  "en": "He admitted his mistake.",
+  "tr": "O hatasını kabul etti."
+ },
+ "campaign": {
+  "en": "They started a new campaign.",
+  "tr": "Yeni bir kampanya başlattılar."
+ },
+ "blood": {
+  "en": "Blood is red.",
+  "tr": "Kan kırmızıdır."
+ },
+ "cancer": {
+  "en": "Cancer research is important.",
+  "tr": "Kanser araştırması önemlidir."
+ },
+ "close": {
+  "en": "Please close the door.",
+  "tr": "Lütfen kapıyı kapat."
+ },
+ "character": {
+  "en": "He is a strong character.",
+  "tr": "O güçlü bir karakter."
+ },
+ "dark": {
+  "en": "It is dark outside.",
+  "tr": "Dışarısı karanlık."
+ },
+ "decide": {
+  "en": "I can't decide.",
+  "tr": "Karar veremiyorum."
+ },
+ "career": {
+  "en": "She has a successful career.",
+  "tr": "Onun başarılı bir kariyeri var."
+ },
+ "against": {
+  "en": "We played against them.",
+  "tr": "Onlara karşı oynadık."
+ },
+ "compare": {
+  "en": "Compare these two books.",
+  "tr": "Bu iki kitabı karşılaştır."
+ },
+ "across": {
+  "en": "He lives across the street.",
+  "tr": "O, sokağın karşısında yaşıyor."
+ },
+ "card": {
+  "en": "I paid by card.",
+  "tr": "Kartla ödedim."
+ },
+ "join": {
+  "en": "Join us for dinner.",
+  "tr": "Akşam yemeğine bize katıl."
+ },
+ "agree": {
+  "en": "I agree with you.",
+  "tr": "Seninle aynı fikirdeyim."
+ },
+ "fight": {
+  "en": "They fight all the time.",
+  "tr": "Her zaman kavga ediyorlar."
+ },
+ "lose": {
+  "en": "Don't lose your keys.",
+  "tr": "Anahtarlarını kaybetme."
+ },
+ "loss": {
+  "en": "The company reported a big loss.",
+  "tr": "Şirket büyük bir kayıp bildirdi."
+ },
+ "edge": {
+  "en": "Stand at the edge of the lake.",
+  "tr": "Gölün kenarında dur."
+ },
+ "herself": {
+  "en": "She made it herself.",
+  "tr": "Onu kendisi yaptı."
+ },
+ "himself": {
+  "en": "He taught himself English.",
+  "tr": "O kendi kendine İngilizce öğretti."
+ },
+ "itself": {
+  "en": "The cat cleans itself.",
+  "tr": "Kedi kendini temizler."
+ },
+ "certainly": {
+  "en": "I will certainly come.",
+  "tr": "Kesinlikle geleceğim."
+ },
+ "exactly": {
+  "en": "That is exactly right.",
+  "tr": "Bu tam olarak doğru."
+ },
+ "cut": {
+  "en": "Cut the bread, please.",
+  "tr": "Ekmeği kes, lütfen."
+ },
+ "discover": {
+  "en": "Scientists discover new things.",
+  "tr": "Bilim insanları yeni şeyler keşfeder."
+ },
+ "enjoy": {
+  "en": "I enjoy my work.",
+  "tr": "İşimden keyif alıyorum."
+ },
+ "break": {
+  "en": "Don't break the glass.",
+  "tr": "Bardağı kırma."
+ },
+ "girl": {
+  "en": "The girl is reading a book.",
+  "tr": "Kız kitap okuyor."
+ },
+ "daughter": {
+  "en": "Their daughter is five years old.",
+  "tr": "Kızları beş yaşında."
+ },
+ "church": {
+  "en": "The church is very old.",
+  "tr": "Kilise çok eski."
+ },
+ "anyone": {
+  "en": "Does anyone know the answer?",
+  "tr": "Kimse cevabı biliyor mu?"
+ },
+ "husband": {
+  "en": "Her husband is a doctor.",
+  "tr": "Onun kocası bir doktor."
+ },
+ "huge": {
+  "en": "It is a huge house.",
+  "tr": "Bu kocaman bir ev."
+ },
+ "coach": {
+  "en": "The coach is very strict.",
+  "tr": "Antrenör çok sert."
+ },
+ "arm": {
+  "en": "My arm is broken.",
+  "tr": "Kolum kırık."
+ },
+ "college": {
+  "en": "She goes to college.",
+  "tr": "O koleje gidiyor."
+ },
+ "conference": {
+  "en": "The conference starts at nine.",
+  "tr": "Konferans dokuzda başlıyor."
+ },
+ "congress": {
+  "en": "Congress meets next week.",
+  "tr": "Kongre gelecek hafta toplanıyor."
+ },
+ "control": {
+  "en": "He lost control of the car.",
+  "tr": "Arabanın kontrolünü kaybetti."
+ },
+ "check": {
+  "en": "Please check your email.",
+  "tr": "Lütfen e-postanı kontrol et."
+ },
+ "matter": {
+  "en": "It does not matter.",
+  "tr": "Önemi yok."
+ },
+ "establish": {
+  "en": "They established a new school.",
+  "tr": "Yeni bir okul kurdular."
+ },
+ "institution": {
+  "en": "The bank is a financial institution.",
+  "tr": "Banka mali bir kurumdur."
+ },
+ "box": {
+  "en": "The box is empty.",
+  "tr": "Kutu boş."
+ },
+ "force": {
+  "en": "The wind has a strong force.",
+  "tr": "Rüzgarın güçlü bir kuvveti var."
+ },
+ "little": {
+  "en": "I have a little time.",
+  "tr": "Biraz zamanım var."
+ },
+ "cultural": {
+  "en": "It is a cultural event.",
+  "tr": "Bu kültürel bir etkinlik."
+ },
+ "leader": {
+  "en": "He is a strong leader.",
+  "tr": "O güçlü bir lider."
+ },
+ "list": {
+  "en": "Make a shopping list.",
+  "tr": "Bir alışveriş listesi yap."
+ },
+ "article": {
+  "en": "I read an interesting article.",
+  "tr": "İlginç bir makale okudum."
+ },
+ "machine": {
+  "en": "The machine is broken.",
+  "tr": "Makine bozuk."
+ },
+ "financial": {
+  "en": "He has financial problems.",
+  "tr": "Onun mali sorunları var."
+ },
+ "cost": {
+  "en": "The trip costs a lot.",
+  "tr": "Gezi çok pahalıya mal oluyor."
+ },
+ "material": {
+  "en": "This material is soft.",
+  "tr": "Bu malzeme yumuşak."
+ },
+ "may": {
+  "en": "It may rain tomorrow.",
+  "tr": "Yarın yağmur yağabilir."
+ },
+ "center": {
+  "en": "The center of the city is crowded.",
+  "tr": "Şehir merkezi kalabalık."
+ },
+ "central": {
+  "en": "The central station is near.",
+  "tr": "Merkez istasyon yakın."
+ },
+ "job": {
+  "en": "I am looking for a job.",
+  "tr": "İş arıyorum."
+ },
+ "challenge": {
+  "en": "It is a big challenge.",
+  "tr": "Bu büyük bir meydan okuma."
+ },
+ "billion": {
+  "en": "The company is worth a billion dollars.",
+  "tr": "Şirket bir milyar dolar değerinde."
+ },
+ "likely": {
+  "en": "It is likely to rain today.",
+  "tr": "Bugün yağmur yağması muhtemel."
+ },
+ "kitchen": {
+  "en": "She is in the kitchen.",
+  "tr": "O mutfakta."
+ },
+ "manager": {
+  "en": "The manager is in a meeting.",
+  "tr": "Müdür toplantıda."
+ },
+ "available": {
+  "en": "The room is available tonight.",
+  "tr": "Oda bu gece müsait."
+ },
+ "debate": {
+  "en": "They have a debate every week.",
+  "tr": "Her hafta bir tartışma yapıyorlar."
+ },
+ "how": {
+  "en": "How are you today?",
+  "tr": "Bugün nasılsın?"
+ },
+ "almost": {
+  "en": "I am almost ready.",
+  "tr": "Neredeyse hazırım."
+ },
+ "april": {
+  "en": "My birthday is in April.",
+  "tr": "Doğum günüm nisanda."
+ },
+ "it": {
+  "en": "It is a beautiful day.",
+  "tr": "Bugün güzel bir gün."
+ },
+ "he": {
+  "en": "He is my teacher.",
+  "tr": "O benim öğretmenim."
+ },
+ "focus": {
+  "en": "I can't focus today.",
+  "tr": "Bugün odaklanamıyorum."
+ },
+ "event": {
+  "en": "The event starts at eight.",
+  "tr": "Etkinlik sekizde başlıyor."
+ },
+ "happen": {
+  "en": "What will happen next?",
+  "tr": "Sonra ne olacak?"
+ },
+ "become": {
+  "en": "I want to become a doctor.",
+  "tr": "Doktor olmak istiyorum."
+ },
+ "be": {
+  "en": "I want to be happy.",
+  "tr": "Mutlu olmak istiyorum."
+ },
+ "decade": {
+  "en": "He lived here for a decade.",
+  "tr": "O burada on yıl yaşadı."
+ },
+ "her": {
+  "en": "I gave her a book.",
+  "tr": "Ona bir kitap verdim."
+ },
+ "afterwards": {
+  "en": "We ate, and afterwards we walked.",
+  "tr": "Yemek yedik, ondan sonra yürüdük."
+ },
+ "him": {
+  "en": "I called him yesterday.",
+  "tr": "Onu dün aradım."
+ },
+ "its": {
+  "en": "The dog wagged its tail.",
+  "tr": "Köpek kuyruğunu salladı."
+ },
+ "his": {
+  "en": "This is his car.",
+  "tr": "Bu onun arabası."
+ },
+ "item": {
+  "en": "Every item is on sale.",
+  "tr": "Her ürün indirimde."
+ },
+ "afternoon": {
+  "en": "I rest in the afternoon.",
+  "tr": "Öğleden sonra dinlenirim."
+ },
+ "learn": {
+  "en": "I want to learn German.",
+  "tr": "Almanca öğrenmek istiyorum."
+ },
+ "kill": {
+  "en": "Don't kill the spider.",
+  "tr": "Örümceği öldürme."
+ },
+ "die": {
+  "en": "Plants die without water.",
+  "tr": "Bitkiler susuz ölür."
+ },
+ "dead": {
+  "en": "The battery is dead.",
+  "tr": "Pil bitti."
+ },
+ "death": {
+  "en": "Death is a part of life.",
+  "tr": "Ölüm hayatın bir parçasıdır."
+ },
+ "front": {
+  "en": "He sits in the front row.",
+  "tr": "O ön sırada oturuyor."
+ },
+ "ago": {
+  "en": "I saw him two days ago.",
+  "tr": "Onu iki gün önce gördüm."
+ },
+ "former": {
+  "en": "He is a former teacher.",
+  "tr": "O eski bir öğretmen."
+ },
+ "lead": {
+  "en": "He will lead the team.",
+  "tr": "O, takıma öncülük edecek."
+ },
+ "ahead": {
+  "en": "The shop is just ahead.",
+  "tr": "Dükkan hemen ileride."
+ },
+ "avoid": {
+  "en": "Avoid the busy road.",
+  "tr": "Kalabalık yoldan kaçın."
+ },
+ "cover": {
+  "en": "Cover the food, please.",
+  "tr": "Yemeği örtün, lütfen."
+ },
+ "beyond": {
+  "en": "The village is beyond the mountain.",
+  "tr": "Köy dağın ötesinde."
+ },
+ "especially": {
+  "en": "I love fruit, especially apples.",
+  "tr": "Meyveyi severim, özellikle elmayı."
+ },
+ "finger": {
+  "en": "I cut my finger.",
+  "tr": "Parmağımı kestim."
+ },
+ "all right": {
+  "en": "Is it all right if I sit here?",
+  "tr": "Burada oturmam sorun olur mu?"
+ },
+ "despite": {
+  "en": "Despite the rain, we went out.",
+  "tr": "Yağmura rağmen dışarı çıktık."
+ },
+ "although": {
+  "en": "Although it was cold, we walked.",
+  "tr": "Hava soğuk olmasına rağmen yürüdük."
+ },
+ "color": {
+  "en": "What color is your car?",
+  "tr": "Arabanın rengi ne?"
+ },
+ "interview": {
+  "en": "I have a job interview tomorrow.",
+  "tr": "Yarın bir iş görüşmem var."
+ },
+ "hair": {
+  "en": "She has long hair.",
+  "tr": "Onun uzun saçı var."
+ },
+ "just": {
+  "en": "I just arrived.",
+  "tr": "Daha yeni geldim."
+ },
+ "have": {
+  "en": "I have two brothers.",
+  "tr": "İki erkek kardeşim var."
+ },
+ "attack": {
+  "en": "The dog attacked the cat.",
+  "tr": "Köpek kediye saldırdı."
+ },
+ "artist": {
+  "en": "He is a famous artist.",
+  "tr": "O ünlü bir sanatçı."
+ },
+ "buy": {
+  "en": "I want to buy a new bag.",
+  "tr": "Yeni bir çanta almak istiyorum."
+ },
+ "defense": {
+  "en": "The defense of our team is strong.",
+  "tr": "Takımımızın savunması güçlü."
+ },
+ "cause": {
+  "en": "What is the cause of the problem?",
+  "tr": "Sorunun sebebi nedir?"
+ },
+ "choice": {
+  "en": "You have a choice.",
+  "tr": "Bir seçeneğin var."
+ },
+ "choose": {
+  "en": "Choose a color.",
+  "tr": "Bir renk seç."
+ },
+ "eight": {
+  "en": "The class starts at eight.",
+  "tr": "Ders sekizde başlıyor."
+ },
+ "level": {
+  "en": "My English level is good.",
+  "tr": "İngilizce seviyem iyi."
+ },
+ "like": {
+  "en": "I like this song.",
+  "tr": "Bu şarkıyı beğeniyorum."
+ },
+ "audience": {
+  "en": "The audience loved the show.",
+  "tr": "Seyirci gösteriyi çok sevdi."
+ },
+ "heat": {
+  "en": "The heat is terrible today.",
+  "tr": "Bugün sıcak çok bunaltıcı."
+ },
+ "class": {
+  "en": "Our class has twenty students.",
+  "tr": "Sınıfımızda yirmi öğrenci var."
+ },
+ "during": {
+  "en": "I sleep during the flight.",
+  "tr": "Uçuş sırasında uyurum."
+ },
+ "gun": {
+  "en": "The police have a gun.",
+  "tr": "Polisin bir silahı var."
+ },
+ "civil": {
+  "en": "He is a civil engineer.",
+  "tr": "O bir inşaat mühendisi."
+ },
+ "end": {
+  "en": "The end of the film was sad.",
+  "tr": "Filmin sonu üzücüydü."
+ },
+ "last": {
+  "en": "This is my last day here.",
+  "tr": "Bu benim burada son günüm."
+ },
+ "after": {
+  "en": "Call me after dinner.",
+  "tr": "Akşam yemeğinden sonra beni ara."
+ },
+ "ask": {
+  "en": "Ask the teacher.",
+  "tr": "Öğretmene sor."
+ },
+ "issue": {
+  "en": "This is an important issue.",
+  "tr": "Bu önemli bir mesele."
+ },
+ "crime": {
+  "en": "The police stopped the crime.",
+  "tr": "Polis suçu önledi."
+ },
+ "maintain": {
+  "en": "We maintain the garden every week.",
+  "tr": "Bahçeyi her hafta bakımda tutuyoruz."
+ },
+ "drive": {
+  "en": "I drive to work.",
+  "tr": "İşe araba sürerek giderim."
+ },
+ "chance": {
+  "en": "This is your last chance.",
+  "tr": "Bu senin son şansın."
+ },
+ "charge": {
+  "en": "Charge your phone tonight.",
+  "tr": "Telefonunu bu gece şarj et."
+ },
+ "condition": {
+  "en": "The car is in good condition.",
+  "tr": "Araba iyi durumda."
+ },
+ "figure": {
+  "en": "I can't see the figure clearly.",
+  "tr": "Şekli net göremiyorum."
+ },
+ "current": {
+  "en": "The current price is high.",
+  "tr": "Şu anki fiyat yüksek."
+ },
+ "guess": {
+  "en": "Guess what happened!",
+  "tr": "Tahmin et ne oldu!"
+ },
+ "follow": {
+  "en": "Follow me, please.",
+  "tr": "Beni takip et, lütfen."
+ },
+ "full": {
+  "en": "The bus is full.",
+  "tr": "Otobüs dolu."
+ },
+ "entire": {
+  "en": "I read the entire book.",
+  "tr": "Kitabın tamamını okudum."
+ },
+ "describe": {
+  "en": "Describe your house.",
+  "tr": "Evini anlat."
+ },
+ "by": {
+  "en": "The book was written by him.",
+  "tr": "Kitap onun tarafından yazıldı."
+ },
+ "field": {
+  "en": "The children play in the field.",
+  "tr": "Çocuklar tarlada oynuyor."
+ },
+ "discussion": {
+  "en": "We had a long discussion.",
+  "tr": "Uzun bir tartışma yaptık."
+ },
+ "argue": {
+  "en": "Don't argue with me.",
+  "tr": "Benimle tartışma."
+ },
+ "discuss": {
+  "en": "Let's discuss the plan.",
+  "tr": "Planı tartışalım."
+ },
+ "design": {
+  "en": "I like the design of this chair.",
+  "tr": "Bu sandalyenin tasarımını beğeniyorum."
+ },
+ "carry": {
+  "en": "Can you carry this bag?",
+  "tr": "Bu çantayı taşıyabilir misin?"
+ },
+ "again": {
+  "en": "Please say it again.",
+  "tr": "Lütfen tekrar söyle."
+ },
+ "clear": {
+  "en": "The sky is clear today.",
+  "tr": "Bugün gökyüzü açık."
+ },
+ "commercial": {
+  "en": "It is a commercial building.",
+  "tr": "Bu ticari bir bina."
+ },
+ "ball": {
+  "en": "The child kicks the ball.",
+  "tr": "Çocuk topa vuruyor."
+ },
+ "collection": {
+  "en": "She has a large book collection.",
+  "tr": "Onun büyük bir kitap koleksiyonu var."
+ },
+ "community": {
+  "en": "Our community is small.",
+  "tr": "Topluluğumuz küçük."
+ },
+ "hold": {
+  "en": "Hold my bag, please.",
+  "tr": "Çantamı tut, lütfen."
+ },
+ "keep": {
+  "en": "Keep the change.",
+  "tr": "Para üstü sende kalsın."
+ },
+ "consumer": {
+  "en": "Consumers want lower prices.",
+  "tr": "Tüketiciler daha düşük fiyat istiyor."
+ },
+ "fly": {
+  "en": "Birds fly in the sky.",
+  "tr": "Kuşlar gökyüzünde uçar."
+ },
+ "international": {
+  "en": "It is an international airport.",
+  "tr": "Burası uluslararası bir havaalanı."
+ },
+ "expect": {
+  "en": "I expect you at nine.",
+  "tr": "Seni dokuzda bekliyorum."
+ },
+ "forget": {
+  "en": "Don't forget your keys.",
+  "tr": "Anahtarlarını unutma."
+ },
+ "apply": {
+  "en": "You can apply online.",
+  "tr": "İnternetten başvurabilirsin."
+ },
+ "drug": {
+  "en": "This drug is very strong.",
+  "tr": "Bu ilaç çok güçlü."
+ },
+ "away": {
+  "en": "He is away on a trip.",
+  "tr": "O, seyahatte."
+ },
+ "expert": {
+  "en": "She is an expert on history.",
+  "tr": "O, tarih konusunda bir uzman."
+ },
+ "long": {
+  "en": "It is a long road.",
+  "tr": "Bu uzun bir yol."
+ },
+ "free": {
+  "en": "The entrance is free.",
+  "tr": "Giriş ücretsiz."
+ },
+ "base": {
+  "en": "The base of the mountain is wide.",
+  "tr": "Dağın tabanı geniş."
+ },
+ "exist": {
+  "en": "Dragons don't exist.",
+  "tr": "Ejderhalar var değildir."
+ },
+ "arrive": {
+  "en": "The train arrives at five.",
+  "tr": "Tren beşte varıyor."
+ },
+ "assume": {
+  "en": "I assume you are tired.",
+  "tr": "Yorgun olduğunu varsayıyorum."
+ },
+ "and": {
+  "en": "I like tea and coffee.",
+  "tr": "Çay ve kahveyi severim."
+ },
+ "data": {
+  "en": "We need more data.",
+  "tr": "Daha fazla veriye ihtiyacımız var."
+ },
+ "give": {
+  "en": "Give me a glass of water.",
+  "tr": "Bana bir bardak su ver."
+ },
+ "body": {
+  "en": "Exercise is good for the body.",
+  "tr": "Egzersiz vücut için iyidir."
+ },
+ "either": {
+  "en": "You can take either one.",
+  "tr": "İkisinden birini alabilirsin."
+ },
+ "foreign": {
+  "en": "She speaks a foreign language.",
+  "tr": "O bir yabancı dil konuşuyor."
+ },
+ "catch": {
+  "en": "Catch the ball!",
+  "tr": "Topu yakala!"
+ },
+ "approach": {
+  "en": "We need a new approach.",
+  "tr": "Yeni bir yaklaşıma ihtiyacımız var."
+ },
+ "lie": {
+  "en": "Don't tell a lie.",
+  "tr": "Yalan söyleme."
+ },
+ "alone": {
+  "en": "I live alone.",
+  "tr": "Yalnız yaşıyorum."
+ },
+ "can": {
+  "en": "I can swim.",
+  "tr": "Yüzebilirim."
+ },
+ "able": {
+  "en": "He is able to speak three languages.",
+  "tr": "O, üç dil konuşabiliyor."
+ },
+ "do": {
+  "en": "What do you do?",
+  "tr": "Ne iş yapıyorsun?"
+ },
+ "make": {
+  "en": "I make tea every morning.",
+  "tr": "Her sabah çay yaparım."
+ },
+ "benefit": {
+  "en": "Exercise has many benefits.",
+  "tr": "Egzersizin birçok faydası var."
+ },
+ "create": {
+  "en": "Artists create beautiful things.",
+  "tr": "Sanatçılar güzel şeyler yaratır."
+ },
+ "half": {
+  "en": "Half of the cake is gone.",
+  "tr": "Pastanın yarısı bitti."
+ },
+ "legal": {
+  "en": "Is it legal to park here?",
+  "tr": "Burada park etmek yasal mı?"
+ },
+ "age": {
+  "en": "What is your age?",
+  "tr": "Yaşın kaç?"
+ },
+ "lay": {
+  "en": "Lay the baby in the bed.",
+  "tr": "Bebeği yatağa yatır."
+ },
+ "author": {
+  "en": "The author wrote ten books.",
+  "tr": "Yazar on kitap yazdı."
+ },
+ "board": {
+  "en": "Write it on the board.",
+  "tr": "Bunu tahtaya yaz."
+ },
+ "eat": {
+  "en": "We eat dinner at seven.",
+  "tr": "Akşam yemeğini yedide yeriz."
+ },
+ "local": {
+  "en": "I buy local food.",
+  "tr": "Yerel yiyecekler alırım."
+ },
+ "instead": {
+  "en": "Drink water instead of juice.",
+  "tr": "Meyve suyu yerine su iç."
+ },
+ "enough": {
+  "en": "I have enough money.",
+  "tr": "Yeterli param var."
+ },
+ "adult": {
+  "en": "Adults must pay for the ticket.",
+  "tr": "Yetişkinler bilet için ödeme yapmalı."
+ },
+ "authority": {
+  "en": "The police have authority.",
+  "tr": "Polisin yetkisi var."
+ },
+ "direction": {
+  "en": "Which direction is the station?",
+  "tr": "İstasyon hangi yönde?"
+ },
+ "executive": {
+  "en": "He is a company executive.",
+  "tr": "O bir şirket yöneticisi."
+ },
+ "management": {
+  "en": "The management made a decision.",
+  "tr": "Yönetim bir karar verdi."
+ },
+ "administration": {
+  "en": "The school administration is helpful.",
+  "tr": "Okul idaresi yardımsever."
+ },
+ "manage": {
+  "en": "I can manage on my own.",
+  "tr": "Kendi başıma idare edebilirim."
+ },
+ "director": {
+  "en": "The director of the film is famous.",
+  "tr": "Filmin yönetmeni ünlü."
+ },
+ "above": {
+  "en": "The picture is above the sofa.",
+  "tr": "Resim kanepenin yukarısında."
+ },
+ "high": {
+  "en": "The wall is very high.",
+  "tr": "Duvar çok yüksek."
+ },
+ "face": {
+  "en": "Wash your face.",
+  "tr": "Yüzünü yıka."
+ },
+ "hundred": {
+  "en": "There are a hundred people here.",
+  "tr": "Burada yüz kişi var."
+ },
+ "century": {
+  "en": "This house is a century old.",
+  "tr": "Bu ev bir yüzyıllık."
+ },
+ "already": {
+  "en": "I already ate.",
+  "tr": "Ben zaten yedim."
+ },
+ "floor": {
+  "en": "The floor is clean.",
+  "tr": "Zemin temiz."
+ },
+ "ground": {
+  "en": "The ball is on the ground.",
+  "tr": "Top yerde."
+ },
+ "hard": {
+  "en": "This exercise is hard.",
+  "tr": "Bu alıştırma zor."
+ },
+ "unit": {
+  "en": "This unit has ten lessons.",
+  "tr": "Bu ünitede on ders var."
+ },
+ "must": {
+  "en": "You must wear a helmet.",
+  "tr": "Kask takmak zorundasın."
+ },
+ "pattern": {
+  "en": "The dress has a pretty pattern.",
+  "tr": "Elbisenin güzel bir deseni var."
+ },
+ "shot": {
+  "en": "He took a great shot.",
+  "tr": "O harika bir atış yaptı."
+ },
+ "single": {
+  "en": "I am a single child.",
+  "tr": "Ben tek çocuğum."
+ },
+ "sing": {
+  "en": "I like to sing in the shower.",
+  "tr": "Duşta şarkı söylemeyi severim."
+ },
+ "moment": {
+  "en": "Wait a moment, please.",
+  "tr": "Bir an bekle, lütfen."
+ },
+ "yarn": {
+  "en": "She knits with red yarn.",
+  "tr": "O, kırmızı iplikle örgü örüyor."
+ },
+ "own": {
+  "en": "I have my own room.",
+  "tr": "Kendi odam var."
+ },
+ "somebody": {
+  "en": "Somebody is at the door.",
+  "tr": "Kapıda biri var."
+ },
+ "score": {
+  "en": "What is the score?",
+  "tr": "Skor kaç?"
+ },
+ "realize": {
+  "en": "I didn't realize it was late.",
+  "tr": "Geç olduğunu fark etmedim."
+ },
+ "present": {
+  "en": "The present situation is difficult.",
+  "tr": "Mevcut durum zor."
+ },
+ "site": {
+  "en": "The building site is very big.",
+  "tr": "İnşaat alanı çok büyük."
+ },
+ "why": {
+  "en": "Why are you late?",
+  "tr": "Neden geç kaldın?"
+ },
+ "throughout": {
+  "en": "It rained throughout the day.",
+  "tr": "Gün boyunca yağmur yağdı."
+ },
+ "those": {
+  "en": "Those books are mine.",
+  "tr": "O kitaplar benim."
+ },
+ "someone": {
+  "en": "Someone called you.",
+  "tr": "Biri seni aradı."
+ },
+ "record": {
+  "en": "I record my voice.",
+  "tr": "Sesimi kaydediyorum."
+ },
+ "option": {
+  "en": "You have two options.",
+  "tr": "İki seçeneğin var."
+ },
+ "system": {
+  "en": "The system is very simple.",
+  "tr": "Sistem çok basit."
+ },
+ "property": {
+  "en": "He owns a lot of property.",
+  "tr": "Onun çok mülkü var."
+ },
+ "shoot": {
+  "en": "The photographer shoots a film.",
+  "tr": "Fotoğrafçı bir film çekiyor."
+ },
+ "per": {
+  "en": "The ticket costs ten euros per person.",
+  "tr": "Bilet kişi başı on euro."
+ },
+ "youth": {
+  "en": "Youth is a beautiful time.",
+  "tr": "Gençlik güzel bir zamandır."
+ },
+ "scene": {
+  "en": "The scene was very funny.",
+  "tr": "Sahne çok komikti."
+ },
+ "remain": {
+  "en": "Please remain seated.",
+  "tr": "Lütfen oturmaya devam edin."
+ },
+ "still": {
+  "en": "I am still waiting.",
+  "tr": "Hala bekliyorum."
+ },
+ "okay": {
+  "en": "Is it okay if I open the window?",
+  "tr": "Pencereyi açsam olur mu?"
+ },
+ "require": {
+  "en": "This job requires patience.",
+  "tr": "Bu iş sabır gerektirir."
+ },
+ "worker": {
+  "en": "The worker is very tired.",
+  "tr": "İşçi çok yorgun."
+ },
+ "response": {
+  "en": "I am waiting for your response.",
+  "tr": "Cevabını bekliyorum."
+ },
+ "our": {
+  "en": "This is our house.",
+  "tr": "Bu bizim evimiz."
+ },
+ "thus": {
+  "en": "He was late, thus he missed the bus.",
+  "tr": "Geç kaldı, böylece otobüsü kaçırdı."
+ },
+ "safe": {
+  "en": "The city is very safe.",
+  "tr": "Şehir çok güvenli."
+ },
+ "off": {
+  "en": "Turn off the light.",
+  "tr": "Işığı kapat."
+ },
+ "style": {
+  "en": "I like your style.",
+  "tr": "Tarzını beğeniyorum."
+ },
+ "subject": {
+  "en": "My favorite subject is history.",
+  "tr": "En sevdiğim konu tarihtir."
+ },
+ "national": {
+  "en": "It is a national holiday.",
+  "tr": "Bu ulusal bir tatil."
+ },
+ "through": {
+  "en": "We walked through the park.",
+  "tr": "Parkın içinden yürüdük."
+ },
+ "sure": {
+  "en": "I am sure about it.",
+  "tr": "Bundan eminim."
+ },
+ "strong": {
+  "en": "He is very strong.",
+  "tr": "O çok güçlü."
+ },
+ "toward": {
+  "en": "She walks toward the door.",
+  "tr": "O, kapıya doğru yürüyor."
+ },
+ "protect": {
+  "en": "Protect your eyes from the sun.",
+  "tr": "Gözlerini güneşten koru."
+ },
+ "offer": {
+  "en": "They offer free breakfast.",
+  "tr": "Ücretsiz kahvaltı sunuyorlar."
+ },
+ "public": {
+  "en": "The park is open to the public.",
+  "tr": "Park halka açık."
+ },
+ "recognize": {
+  "en": "I didn't recognize her.",
+  "tr": "Onu tanıyamadım."
+ },
+ "visit": {
+  "en": "I will visit my aunt.",
+  "tr": "Teyzemi ziyaret edeceğim."
+ },
+ "recently": {
+  "en": "I recently moved here.",
+  "tr": "Geçenlerde buraya taşındım."
+ },
+ "they": {
+  "en": "They are my neighbours.",
+  "tr": "Onlar benim komşularım."
+ },
+ "south": {
+  "en": "The weather is warm in the south.",
+  "tr": "Güneyde hava ılıktır."
+ },
+ "prove": {
+  "en": "You must prove it.",
+  "tr": "Bunu kanıtlamalısın."
+ },
+ "notice": {
+  "en": "Did you notice the sign?",
+  "tr": "Tabelayı fark ettin mi?"
+ },
+ "so": {
+  "en": "It was cold, so we stayed home.",
+  "tr": "Hava soğuktu, bu yüzden evde kaldık."
+ },
+ "not": {
+  "en": "I do not like fish.",
+  "tr": "Balığı sevmem."
+ },
+ "plant": {
+  "en": "Water the plant every day.",
+  "tr": "Bitkiyi her gün sula."
+ },
+ "pass": {
+  "en": "Did you pass the exam?",
+  "tr": "Sınavı geçtin mi?"
+ },
+ "party": {
+  "en": "We have a party on Saturday.",
+  "tr": "Cumartesi bir partimiz var."
+ },
+ "sort": {
+  "en": "What sort of music do you like?",
+  "tr": "Ne tür müzik seversin?"
+ },
+ "method": {
+  "en": "This method works well.",
+  "tr": "Bu yöntem iyi çalışıyor."
+ },
+ "politics": {
+  "en": "He is interested in politics.",
+  "tr": "O, siyasetle ilgileniyor."
+ },
+ "miss": {
+  "en": "I miss my friends.",
+  "tr": "Arkadaşlarımı özlüyorum."
+ },
+ "mission": {
+  "en": "The mission was successful.",
+  "tr": "Misyon başarılıydı."
+ },
+ "weapon": {
+  "en": "A knife can be a weapon.",
+  "tr": "Bir bıçak silah olabilir."
+ },
+ "zebra": {
+  "en": "The zebra has black and white stripes.",
+  "tr": "Zebranın siyah beyaz çizgileri var."
+ },
+ "trial": {
+  "en": "The trial starts tomorrow.",
+  "tr": "Deneme yarın başlıyor."
+ },
+ "really": {
+  "en": "I really like this song.",
+  "tr": "Bu şarkıyı gerçekten seviyorum."
+ },
+ "season": {
+  "en": "Summer is my favorite season.",
+  "tr": "Yaz en sevdiğim mevsim."
+ },
+ "say": {
+  "en": "What did you say?",
+  "tr": "Ne dedin?"
+ },
+ "seek": {
+  "en": "They seek help.",
+  "tr": "Yardım arıyorlar."
+ },
+ "suffer": {
+  "en": "Many people suffer from pain.",
+  "tr": "Birçok insan ağrıdan acı çekiyor."
+ },
+ "task": {
+  "en": "This is an easy task.",
+  "tr": "Bu kolay bir görev."
+ },
+ "professor": {
+  "en": "The professor teaches history.",
+  "tr": "Profesör tarih öğretiyor."
+ },
+ "program": {
+  "en": "I watch a program on television.",
+  "tr": "Televizyonda bir program izliyorum."
+ },
+ "surface": {
+  "en": "The surface of the table is clean.",
+  "tr": "Masanın yüzeyi temiz."
+ },
+ "travel": {
+  "en": "I love to travel.",
+  "tr": "Seyahat etmeyi severim."
+ },
+ "without": {
+  "en": "I drink tea without sugar.",
+  "tr": "Çayı şekersiz içerim."
+ },
+ "much": {
+  "en": "I don't have much time.",
+  "tr": "Fazla zamanım yok."
+ },
+ "within": {
+  "en": "I will call you within an hour.",
+  "tr": "Seni bir saat içinde arayacağım."
+ },
+ "scientist": {
+  "en": "The scientist works in a lab.",
+  "tr": "Bilim insanı laboratuvarda çalışıyor."
+ },
+ "wish": {
+  "en": "I wish you good luck.",
+  "tr": "Sana bol şans diliyorum."
+ },
+ "wear": {
+  "en": "I wear a coat in winter.",
+  "tr": "Kışın mont giyerim."
+ },
+ "watch": {
+  "en": "I watch television at night.",
+  "tr": "Geceleri televizyon izlerim."
+ },
+ "soon": {
+  "en": "I will be home soon.",
+  "tr": "Yakında evde olacağım."
+ },
+ "step": {
+  "en": "Take one step forward.",
+  "tr": "Bir adım ileri at."
+ },
+ "wall": {
+  "en": "There is a picture on the wall.",
+  "tr": "Duvarda bir resim var."
+ },
+ "rock": {
+  "en": "The rock is very heavy.",
+  "tr": "Kaya çok ağır."
+ },
+ "thank": {
+  "en": "I thank you for your help.",
+  "tr": "Yardımın için sana teşekkür ederim."
+ },
+ "true": {
+  "en": "That is true.",
+  "tr": "Bu doğru."
+ },
+ "operation": {
+  "en": "The operation was successful.",
+  "tr": "Ameliyat başarılıydı."
+ },
+ "such": {
+  "en": "It was such a nice day.",
+  "tr": "Çok güzel bir gündü."
+ },
+ "physical": {
+  "en": "Physical exercise is healthy.",
+  "tr": "Fiziksel egzersiz sağlıklıdır."
+ },
+ "natural": {
+  "en": "It is a natural process.",
+  "tr": "Bu doğal bir süreç."
+ },
+ "zodiac": {
+  "en": "My zodiac sign is Leo.",
+  "tr": "Burcum Aslan."
+ },
+ "meet": {
+  "en": "Nice to meet you.",
+  "tr": "Tanıştığıma memnun oldum."
+ },
+ "probably": {
+  "en": "He is probably at home.",
+  "tr": "O muhtemelen evde."
+ },
+ "medical": {
+  "en": "She needs medical help.",
+  "tr": "Onun tıbbi yardıma ihtiyacı var."
+ },
+ "short": {
+  "en": "The film is very short.",
+  "tr": "Film çok kısa."
+ },
+ "measure": {
+  "en": "Measure the table, please.",
+  "tr": "Masayı ölç, lütfen."
+ },
+ "mean": {
+  "en": "What does this word mean?",
+  "tr": "Bu kelime ne anlama geliyor?"
+ },
+ "people": {
+  "en": "Many people live here.",
+  "tr": "Burada çok insan yaşıyor."
+ },
+ "special": {
+  "en": "Today is a special day.",
+  "tr": "Bugün özel bir gün."
+ },
+ "republican": {
+  "en": "He is a republican.",
+  "tr": "O bir cumhuriyetçi."
+ },
+ "talk": {
+  "en": "We talk every day.",
+  "tr": "Her gün konuşuyoruz."
+ },
+ "nor": {
+  "en": "He neither smokes nor drinks.",
+  "tr": "O ne sigara içer ne de içki."
+ },
+ "provide": {
+  "en": "The hotel provides breakfast.",
+  "tr": "Otel kahvaltı sağlıyor."
+ },
+ "might": {
+  "en": "It might rain tomorrow.",
+  "tr": "Yarın yağmur yağabilir."
+ },
+ "them": {
+  "en": "I called them yesterday.",
+  "tr": "Onları dün aradım."
+ },
+ "zoom": {
+  "en": "Please zoom in on the map.",
+  "tr": "Lütfen haritaya yakınlaş."
+ },
+ "produce": {
+  "en": "The farm produces milk.",
+  "tr": "Çiftlik süt üretiyor."
+ },
+ "side": {
+  "en": "He sits on my left side.",
+  "tr": "O, benim sol tarafımda oturuyor."
+ },
+ "stage": {
+  "en": "The singer is on the stage.",
+  "tr": "Şarkıcı sahnede."
+ },
+ "popular": {
+  "en": "This song is very popular.",
+  "tr": "Bu şarkı çok popüler."
+ },
+ "practice": {
+  "en": "I practice English every day.",
+  "tr": "Her gün İngilizce pratik yaparım."
+ },
+ "sell": {
+  "en": "They sell fresh bread.",
+  "tr": "Taze ekmek satıyorlar."
+ },
+ "shake": {
+  "en": "Shake the bottle first.",
+  "tr": "Önce şişeyi salla."
+ },
+ "share": {
+  "en": "Let's share the cake.",
+  "tr": "Pastayı paylaşalım."
+ },
+ "she": {
+  "en": "She is a doctor.",
+  "tr": "O bir doktor."
+ },
+ "put": {
+  "en": "Put the book on the table.",
+  "tr": "Kitabı masanın üstüne koy."
+ },
+ "think": {
+  "en": "I think it is a good idea.",
+  "tr": "Bence bu iyi bir fikir."
+ },
+ "nation": {
+  "en": "The whole nation is happy.",
+  "tr": "Bütün ulus mutlu."
+ },
+ "wrong": {
+  "en": "That answer is wrong.",
+  "tr": "O cevap yanlış."
+ },
+ "network": {
+  "en": "The network is very slow.",
+  "tr": "Ağ çok yavaş."
+ },
+ "none": {
+  "en": "None of them came.",
+  "tr": "Hiçbiri gelmedi."
+ },
+ "whatever": {
+  "en": "You can eat whatever you want.",
+  "tr": "Ne istersen yiyebilirsin."
+ },
+ "organization": {
+  "en": "She works for an organization.",
+  "tr": "O bir organizasyonda çalışıyor."
+ },
+ "only": {
+  "en": "I have only one brother.",
+  "tr": "Sadece bir erkek kardeşim var."
+ },
+ "out": {
+  "en": "He went out.",
+  "tr": "O dışarı çıktı."
+ },
+ "region": {
+  "en": "This region is very beautiful.",
+  "tr": "Bu bölge çok güzel."
+ },
+ "other": {
+  "en": "I have no other plans.",
+  "tr": "Başka planım yok."
+ },
+ "would": {
+  "en": "I would like some tea.",
+  "tr": "Biraz çay isterim."
+ },
+ "value": {
+  "en": "The value of the house is high.",
+  "tr": "Evin değeri yüksek."
+ },
+ "outside": {
+  "en": "The children play outside.",
+  "tr": "Çocuklar dışarıda oynuyor."
+ },
+ "reduce": {
+  "en": "We must reduce the cost.",
+  "tr": "Maliyeti azaltmalıyız."
+ },
+ "name": {
+  "en": "What is your name?",
+  "tr": "Adın ne?"
+ },
+ "structure": {
+  "en": "The structure of the bridge is strong.",
+  "tr": "Köprünün yapısı sağlam."
+ },
+ "then": {
+  "en": "First read, then write.",
+  "tr": "Önce oku, sonra yaz."
+ },
+ "state": {
+  "en": "The state of the road is bad.",
+  "tr": "Yolun durumu kötü."
+ },
+ "mind": {
+  "en": "Do you mind if I sit here?",
+  "tr": "Burada oturmamın sakıncası var mı?"
+ },
+ "painting": {
+  "en": "The painting is beautiful.",
+  "tr": "Resim çok güzel."
+ },
+ "set": {
+  "en": "Set the table, please.",
+  "tr": "Masayı kur, lütfen."
+ },
+ "speak": {
+  "en": "Do you speak English?",
+  "tr": "İngilizce konuşuyor musun?"
+ },
+ "my": {
+  "en": "This is my bag.",
+  "tr": "Bu benim çantam."
+ },
+ "partner": {
+  "en": "He is my business partner.",
+  "tr": "O benim iş ortağım."
+ },
+ "whom": {
+  "en": "Whom did you call?",
+  "tr": "Kimi aradın?"
+ },
+ "suddenly": {
+  "en": "Suddenly, it started to rain.",
+  "tr": "Aniden yağmur başladı."
+ },
+ "serious": {
+  "en": "This is a serious problem.",
+  "tr": "Bu ciddi bir sorun."
+ },
+ "participant": {
+  "en": "Each participant gets a gift.",
+  "tr": "Her katılımcı bir hediye alır."
+ },
+ "yet": {
+  "en": "I haven't finished yet.",
+  "tr": "Henüz bitirmedim."
+ },
+ "position": {
+  "en": "What is your position at work?",
+  "tr": "İşteki pozisyonun nedir?"
+ },
+ "six": {
+  "en": "I wake up at six.",
+  "tr": "Altıda uyanırım."
+ },
+ "process": {
+  "en": "Learning is a slow process.",
+  "tr": "Öğrenmek yavaş bir süreçtir."
+ },
+ "reveal": {
+  "en": "He revealed the secret.",
+  "tr": "O sırrı ortaya çıkardı."
+ },
+ "paper": {
+  "en": "I need a sheet of paper.",
+  "tr": "Bir kağıda ihtiyacım var."
+ },
+ "more": {
+  "en": "I want more water.",
+  "tr": "Daha fazla su istiyorum."
+ },
+ "zoology": {
+  "en": "She studies zoology.",
+  "tr": "O hayvan bilimi okuyor."
+ },
+ "southern": {
+  "en": "He lives in southern Turkey.",
+  "tr": "O, güney Türkiye'de yaşıyor."
+ },
+ "that": {
+  "en": "That is my house.",
+  "tr": "O benim evim."
+ },
+ "size": {
+  "en": "What size are your shoes?",
+  "tr": "Ayakkabı numaran kaç?"
+ },
+ "some": {
+  "en": "I need some water.",
+  "tr": "Biraz suya ihtiyacım var."
+ },
+ "space": {
+  "en": "There is no space in the car.",
+  "tr": "Arabada yer yok."
+ },
+ "sound": {
+  "en": "I heard a strange sound.",
+  "tr": "Garip bir ses duydum."
+ },
+ "most": {
+  "en": "Most people like music.",
+  "tr": "Çoğu insan müziği sever."
+ },
+ "seven": {
+  "en": "I have seven cousins.",
+  "tr": "Yedi kuzenim var."
+ },
+ "nearly": {
+  "en": "It is nearly midnight.",
+  "tr": "Neredeyse gece yarısı."
+ },
+ "religious": {
+  "en": "They are a religious family.",
+  "tr": "Onlar dindar bir aile."
+ },
+ "too": {
+  "en": "The coffee is too hot.",
+  "tr": "Kahve çok sıcak."
+ },
+ "part": {
+  "en": "This is the best part of the film.",
+  "tr": "Bu filmin en iyi kısmı."
+ },
+ "pull": {
+  "en": "Pull the door, don't push.",
+  "tr": "Kapıyı çek, itme."
+ },
+ "quite": {
+  "en": "It is quite cold today.",
+  "tr": "Bugün oldukça soğuk."
+ },
+ "open": {
+  "en": "The shop is open.",
+  "tr": "Dükkan açık."
+ },
+ "rich": {
+  "en": "He is a rich man.",
+  "tr": "O zengin bir adam."
+ },
+ "radio": {
+  "en": "I listen to the radio in the car.",
+  "tr": "Arabada radyo dinlerim."
+ },
+ "professional": {
+  "en": "She is a professional singer.",
+  "tr": "O profesyonel bir şarkıcı."
+ },
+ "type": {
+  "en": "What type of music do you like?",
+  "tr": "Ne tür müzik seversin?"
+ },
+ "quality": {
+  "en": "The quality of this shirt is good.",
+  "tr": "Bu gömleğin kalitesi iyi."
+ },
+ "voice": {
+  "en": "She has a beautiful voice.",
+  "tr": "Onun güzel bir sesi var."
+ },
+ "occur": {
+  "en": "Accidents occur every day.",
+  "tr": "Kazalar her gün meydana gelir."
+ },
+ "pressure": {
+  "en": "I feel pressure at work.",
+  "tr": "İşte baskı hissediyorum."
+ },
+ "these": {
+  "en": "These apples are fresh.",
+  "tr": "Bu elmalar taze."
+ },
+ "thing": {
+  "en": "What is that thing?",
+  "tr": "O şey nedir?"
+ },
+ "parent": {
+  "en": "Every parent loves their child.",
+  "tr": "Her ebeveyn çocuğunu sever."
+ },
+ "note": {
+  "en": "Take a note, please.",
+  "tr": "Bir not al, lütfen."
+ },
+ "production": {
+  "en": "The production of cars is growing.",
+  "tr": "Araba üretimi artıyor."
+ },
+ "skin": {
+  "en": "She has soft skin.",
+  "tr": "Onun yumuşak bir cildi var."
+ },
+ "sense": {
+  "en": "I have no sense of direction.",
+  "tr": "Yön duygum yok."
+ },
+ "service": {
+  "en": "The service in this restaurant is great.",
+  "tr": "Bu restoranın servisi harika."
+ },
+ "shoulder": {
+  "en": "My shoulder hurts.",
+  "tr": "Omzum ağrıyor."
+ },
+ "personal": {
+  "en": "This is a personal matter.",
+  "tr": "Bu kişisel bir mesele."
+ },
+ "pick": {
+  "en": "Pick a card.",
+  "tr": "Bir kart seç."
+ },
+ "though": {
+  "en": "Though it was late, we kept talking.",
+  "tr": "Geç olmasına rağmen konuşmaya devam ettik."
+ },
+ "thought": {
+  "en": "That is a nice thought.",
+  "tr": "Bu güzel bir düşünce."
+ },
+ "tell": {
+  "en": "Tell me a story.",
+  "tr": "Bana bir hikaye anlat."
+ },
+ "until": {
+  "en": "Wait until five.",
+  "tr": "Beşe kadar bekle."
+ },
+ "yourself": {
+  "en": "Believe in yourself.",
+  "tr": "Kendine inan."
+ },
+ "treat": {
+  "en": "Doctors treat patients.",
+  "tr": "Doktorlar hastaları tedavi eder."
+ },
+ "while": {
+  "en": "I read while I wait.",
+  "tr": "Beklerken okurum."
+ },
+ "simply": {
+  "en": "Simply add water.",
+  "tr": "Sadece su ekle."
+ },
+ "violence": {
+  "en": "Violence is never the answer.",
+  "tr": "Şiddet asla cevap değildir."
+ },
+ "several": {
+  "en": "I have several friends here.",
+  "tr": "Burada birkaç arkadaşım var."
+ },
+ "throw": {
+  "en": "Throw the ball to me.",
+  "tr": "Topu bana at."
+ },
+ "ready": {
+  "en": "Are you ready?",
+  "tr": "Hazır mısın?"
+ },
+ "sit": {
+  "en": "Please sit down.",
+  "tr": "Lütfen otur."
+ },
+ "next": {
+  "en": "See you next week.",
+  "tr": "Gelecek hafta görüşürüz."
+ },
+ "same": {
+  "en": "We have the same bag.",
+  "tr": "Aynı çantamız var."
+ },
+ "save": {
+  "en": "Save your work.",
+  "tr": "Çalışmanı kaydet."
+ },
+ "media": {
+  "en": "The media reports the news.",
+  "tr": "Medya haberleri duyurur."
+ },
+ "play": {
+  "en": "The children play in the garden.",
+  "tr": "Çocuklar bahçede oynuyor."
+ },
+ "police": {
+  "en": "Call the police.",
+  "tr": "Polisi ara."
+ },
+ "reach": {
+  "en": "I can't reach the shelf.",
+  "tr": "Rafa ulaşamıyorum."
+ },
+ "town": {
+  "en": "He lives in a small town.",
+  "tr": "O küçük bir kasabada yaşıyor."
+ },
+ "move": {
+  "en": "Don't move.",
+  "tr": "Hareket etme."
+ },
+ "which": {
+  "en": "Which color do you like?",
+  "tr": "Hangi rengi seviyorsun?"
+ },
+ "yelling": {
+  "en": "Stop yelling at me.",
+  "tr": "Bana bağırmayı bırak."
+ },
+ "military": {
+  "en": "He is in the military.",
+  "tr": "O askeriyede."
+ },
+ "themselves": {
+  "en": "They did it themselves.",
+  "tr": "Bunu kendileri yaptı."
+ },
+ "owner": {
+  "en": "The owner of the shop is kind.",
+  "tr": "Dükkanın sahibi nazik."
+ },
+ "who": {
+  "en": "Who is that man?",
+  "tr": "O adam kim?"
+ },
+ "truth": {
+  "en": "Tell me the truth.",
+  "tr": "Bana doğruyu söyle."
+ },
+ "source": {
+  "en": "The river is a source of water.",
+  "tr": "Nehir bir su kaynağıdır."
+ },
+ "test": {
+  "en": "We have a test tomorrow.",
+  "tr": "Yarın bir testimiz var."
+ },
+ "prevent": {
+  "en": "Exercise can prevent illness.",
+  "tr": "Egzersiz hastalığı önleyebilir."
+ },
+ "president": {
+  "en": "The president gave a speech.",
+  "tr": "Devlet başkanı bir konuşma yaptı."
+ },
+ "staff": {
+  "en": "The hotel staff is friendly.",
+  "tr": "Otelin personeli samimi."
+ },
+ "use": {
+  "en": "Can I use your phone?",
+  "tr": "Telefonunu kullanabilir miyim?"
+ },
+ "wait": {
+  "en": "Wait for me here.",
+  "tr": "Beni burada bekle."
+ },
+ "walk": {
+  "en": "I walk to school.",
+  "tr": "Okula yürürüm."
+ },
+ "senior": {
+  "en": "He is a senior manager.",
+  "tr": "O kıdemli bir müdür."
+ },
+ "need": {
+  "en": "I need your help.",
+  "tr": "Yardımına ihtiyacım var."
+ },
+ "your": {
+  "en": "Is this your bag?",
+  "tr": "Bu senin çantan mı?"
+ },
+ "modern": {
+  "en": "It is a modern building.",
+  "tr": "Bu modern bir bina."
+ },
+ "push": {
+  "en": "Push the door.",
+  "tr": "Kapıyı it."
+ },
+ "their": {
+  "en": "This is their house.",
+  "tr": "Bu onların evi."
+ },
+ "on": {
+  "en": "The book is on the table.",
+  "tr": "Kitap masanın üstünde."
+ },
+ "role": {
+  "en": "He plays an important role.",
+  "tr": "O önemli bir rol oynuyor."
+ },
+ "what": {
+  "en": "What is your name?",
+  "tr": "Adın ne?"
+ },
+ "western": {
+  "en": "He likes western music.",
+  "tr": "O batı müziğini seviyor."
+ },
+ "report": {
+  "en": "I wrote a report.",
+  "tr": "Bir rapor yazdım."
+ },
+ "road": {
+  "en": "The road is very long.",
+  "tr": "Yol çok uzun."
+ },
+ "north": {
+  "en": "It is cold in the north.",
+  "tr": "Kuzeyde hava soğuktur."
+ },
+ "way": {
+  "en": "Which way is the station?",
+  "tr": "İstasyon hangi yönde?"
+ },
+ "send": {
+  "en": "Send me a message.",
+  "tr": "Bana bir mesaj gönder."
+ },
+ "rest": {
+  "en": "You need to rest.",
+  "tr": "Dinlenmen gerekiyor."
+ },
+ "top": {
+  "en": "The cat is on the top of the car.",
+  "tr": "Kedi arabanın üstünde."
+ },
+ "total": {
+  "en": "The total price is fifty euros.",
+  "tr": "Toplam fiyat elli euro."
+ },
+ "read": {
+  "en": "I read the newspaper every morning.",
+  "tr": "Her sabah gazete okurum."
+ },
+ "something": {
+  "en": "I want to eat something.",
+  "tr": "Bir şey yemek istiyorum."
+ },
+ "rise": {
+  "en": "The sun rises in the east.",
+  "tr": "Güneş doğudan doğar."
+ },
+ "recent": {
+  "en": "Her recent film is great.",
+  "tr": "Onun son filmi harika."
+ },
+ "performance": {
+  "en": "The performance was wonderful.",
+  "tr": "Gösteri harikaydı."
+ },
+ "see": {
+  "en": "I can see the mountain.",
+  "tr": "Dağı görebiliyorum."
+ },
+ "story": {
+  "en": "She told a funny story.",
+  "tr": "O komik bir hikaye anlattı."
+ },
+ "where": {
+  "en": "Where do you live?",
+  "tr": "Nerede yaşıyorsun?"
+ },
+ "wife": {
+  "en": "His wife is a teacher.",
+  "tr": "Onun karısı bir öğretmen."
+ },
+ "prepare": {
+  "en": "I prepare dinner at six.",
+  "tr": "Altıda akşam yemeğini hazırlarım."
+ },
+ "over": {
+  "en": "The game is over.",
+  "tr": "Oyun bitti."
+ },
+ "spend": {
+  "en": "I spend a lot of time here.",
+  "tr": "Burada çok zaman harcıyorum."
+ },
+ "range": {
+  "en": "The shop has a wide range of products.",
+  "tr": "Dükkanın geniş bir ürün yelpazesi var."
+ },
+ "person": {
+  "en": "She is a very kind person.",
+  "tr": "O çok nazik bir insan."
+ },
+ "official": {
+  "en": "It is an official document.",
+  "tr": "Bu resmi bir belge."
+ },
+ "perform": {
+  "en": "They perform at the theater.",
+  "tr": "Tiyatroda sahne alıyorlar."
+ },
+ "suggest": {
+  "en": "I suggest we go early.",
+  "tr": "Erken gitmemizi öneririm."
+ },
+ "successful": {
+  "en": "He is a successful man.",
+  "tr": "O başarılı bir adam."
+ },
+ "win": {
+  "en": "Our team wants to win.",
+  "tr": "Takımımız kazanmak istiyor."
+ },
+ "plan": {
+  "en": "We have a plan for the weekend.",
+  "tr": "Hafta sonu için bir planımız var."
+ },
+ "similar": {
+  "en": "Our ideas are similar.",
+  "tr": "Fikirlerimiz benzer."
+ },
+ "point": {
+  "en": "That is a good point.",
+  "tr": "Bu iyi bir nokta."
+ },
+ "rather": {
+  "en": "I would rather stay at home.",
+  "tr": "Evde kalmayı tercih ederim."
+ },
+ "policy": {
+  "en": "The company has a new policy.",
+  "tr": "Şirketin yeni bir politikası var."
+ },
+ "others": {
+  "en": "Help others when you can.",
+  "tr": "Yapabildiğinde başkalarına yardım et."
+ },
+ "rate": {
+  "en": "The rate of growth is high.",
+  "tr": "Büyüme oranı yüksek."
+ },
+ "significant": {
+  "en": "There is a significant difference.",
+  "tr": "Önemli bir fark var."
+ },
+ "represent": {
+  "en": "The flag represents our country.",
+  "tr": "Bayrak ülkemizi temsil eder."
+ },
+ "write": {
+  "en": "I write a letter every month.",
+  "tr": "Her ay bir mektup yazarım."
+ },
+ "whose": {
+  "en": "Whose bag is this?",
+  "tr": "Bu kimin çantası?"
+ },
+ "wide": {
+  "en": "The river is very wide.",
+  "tr": "Nehir çok geniş."
+ },
+ "or": {
+  "en": "Do you want tea or coffee?",
+  "tr": "Çay mı kahve mi istersin?"
+ },
+ "support": {
+  "en": "Thank you for your support.",
+  "tr": "Desteğin için teşekkürler."
+ },
+ "sister": {
+  "en": "My sister is a nurse.",
+  "tr": "Kız kardeşim hemşire."
+ },
+ "onto": {
+  "en": "The cat jumped onto the table.",
+  "tr": "Kedi masanın üstüne atladı."
+ },
+ "remove": {
+  "en": "Remove your shoes, please.",
+  "tr": "Ayakkabılarını çıkar, lütfen."
+ },
+ "situation": {
+  "en": "The situation is difficult.",
+  "tr": "Durum zor."
+ },
+ "product": {
+  "en": "This product is very popular.",
+  "tr": "Bu ürün çok popüler."
+ },
+ "movement": {
+  "en": "The movement of the train is slow.",
+  "tr": "Trenin hareketi yavaş."
+ },
+ "weight": {
+  "en": "What is your weight?",
+  "tr": "Kilon kaç?"
+ },
+ "teach": {
+  "en": "She teaches English.",
+  "tr": "O İngilizce öğretiyor."
+ },
+ "model": {
+  "en": "He is a fashion model.",
+  "tr": "O bir moda modeli."
+ },
+ "nothing": {
+  "en": "There is nothing in the box.",
+  "tr": "Kutuda hiçbir şey yok."
+ },
+ "seem": {
+  "en": "You seem tired.",
+  "tr": "Yorgun görünüyorsun."
+ },
+ "soldier": {
+  "en": "The soldier is very brave.",
+  "tr": "Asker çok cesur."
+ },
+ "usually": {
+  "en": "I usually wake up at seven.",
+  "tr": "Genellikle yedide uyanırım."
+ },
+ "quickly": {
+  "en": "Please come quickly.",
+  "tr": "Lütfen çabuk gel."
+ },
+ "zeppelin": {
+  "en": "The zeppelin flew over the city.",
+  "tr": "Zeplin şehrin üzerinden uçtu."
+ },
+ "power": {
+  "en": "The power is out.",
+  "tr": "Elektrik gitti."
+ },
+ "pay": {
+  "en": "I pay by card.",
+  "tr": "Kartla öderim."
+ },
+ "real": {
+  "en": "Is this real gold?",
+  "tr": "Bu gerçek altın mı?"
+ },
+ "phone": {
+  "en": "My phone is on the table.",
+  "tr": "Telefonum masanın üstünde."
+ },
+ "period": {
+  "en": "The period of the course is three months.",
+  "tr": "Kursun süresi üç ay."
+ },
+ "stay": {
+  "en": "We stay at a hotel.",
+  "tr": "Bir otelde kalıyoruz."
+ },
+ "standard": {
+  "en": "This is the standard price.",
+  "tr": "Bu standart fiyat."
+ },
+ "start": {
+  "en": "The lesson starts at nine.",
+  "tr": "Ders dokuzda başlıyor."
+ },
+ "trade": {
+  "en": "The country has strong trade.",
+  "tr": "Ülkenin güçlü bir ticareti var."
+ },
+ "third": {
+  "en": "This is my third visit.",
+  "tr": "Bu benim üçüncü ziyaretim."
+ },
+ "with": {
+  "en": "I live with my family.",
+  "tr": "Ailemle yaşıyorum."
+ },
+ "tonight": {
+  "en": "What are you doing tonight?",
+  "tr": "Bu gece ne yapıyorsun?"
+ },
+ "mention": {
+  "en": "Don't mention it.",
+  "tr": "Lafı bile olmaz."
+ },
+ "trip": {
+  "en": "We went on a trip.",
+  "tr": "Bir geziye çıktık."
+ },
+ "trouble": {
+  "en": "I am in trouble.",
+  "tr": "Başım dertte."
+ },
+ "member": {
+  "en": "He is a member of the club.",
+  "tr": "O kulübün bir üyesi."
+ },
+ "stock": {
+  "en": "The shop has a lot of stock.",
+  "tr": "Dükkanın çok stoğu var."
+ },
+ "positive": {
+  "en": "Be positive!",
+  "tr": "Pozitif ol!"
+ },
+ "under": {
+  "en": "The cat is under the table.",
+  "tr": "Kedi masanın altında."
+ },
+ "zoo": {
+  "en": "We visited the zoo.",
+  "tr": "Hayvanat bahçesini gezdik."
+ },
+ "study": {
+  "en": "I study at the library.",
+  "tr": "Kütüphanede ders çalışıyorum."
+ },
+ "upon": {
+  "en": "Once upon a time, there was a king.",
+  "tr": "Bir zamanlar bir kral vardı."
+ },
+ "middle": {
+  "en": "He is in the middle of the room.",
+  "tr": "O odanın ortasında."
+ },
+ "reflect": {
+  "en": "The mirror reflects the light.",
+  "tr": "Ayna ışığı yansıtır."
+ },
+ "relate": {
+  "en": "The two things relate to each other.",
+  "tr": "Bu iki şey birbiriyle ilişkilidir."
+ },
+ "sign": {
+  "en": "Please sign here.",
+  "tr": "Lütfen buraya imzala."
+ },
+ "statement": {
+  "en": "He made a short statement.",
+  "tr": "O kısa bir açıklama yaptı."
+ },
+ "raise": {
+  "en": "Raise your hand.",
+  "tr": "Elini kaldır."
+ },
+ "west": {
+  "en": "The sun sets in the west.",
+  "tr": "Güneş batıda batar."
+ },
+ "zipper": {
+  "en": "The zipper on my bag is broken.",
+  "tr": "Çantamın fermuarı bozuk."
+ },
+ "training": {
+  "en": "The training lasts two weeks.",
+  "tr": "Eğitim iki hafta sürüyor."
+ },
+ "treatment": {
+  "en": "The treatment is working well.",
+  "tr": "Tedavi iyi çalışıyor."
+ },
+ "vote": {
+  "en": "Every citizen can vote.",
+  "tr": "Her vatandaş oy kullanabilir."
+ },
+ "turn": {
+  "en": "Turn left at the corner.",
+  "tr": "Köşeden sola dön."
+ },
+ "nice": {
+  "en": "She is a nice person.",
+  "tr": "O iyi bir insan."
+ },
+ "view": {
+  "en": "The view from the hotel is great.",
+  "tr": "Otelden manzara harika."
+ },
+ "when": {
+  "en": "When do you arrive?",
+  "tr": "Ne zaman varıyorsun?"
+ },
+ "often": {
+  "en": "I often visit my grandmother.",
+  "tr": "Büyükannemi sık sık ziyaret ederim."
+ },
+ "order": {
+  "en": "I would like to order a coffee.",
+  "tr": "Bir kahve sipariş etmek istiyorum."
+ },
+ "wonder": {
+  "en": "I wonder where he is.",
+  "tr": "Nerede olduğunu merak ediyorum."
+ },
+ "this": {
+  "en": "This is my phone.",
+  "tr": "Bu benim telefonum."
+ },
+ "political": {
+  "en": "He has political ideas.",
+  "tr": "Onun siyasi fikirleri var."
+ },
+ "to": {
+  "en": "I go to school.",
+  "tr": "Okula gidiyorum."
+ },
+ "understand": {
+  "en": "I understand you.",
+  "tr": "Seni anlıyorum."
+ },
+ "various": {
+  "en": "There are various colors.",
+  "tr": "Çeşitli renkler var."
+ },
+ "stuff": {
+  "en": "I have a lot of stuff in my room.",
+  "tr": "Odamda çok eşya var."
+ },
+ "us": {
+  "en": "Come with us.",
+  "tr": "Bizimle gel."
+ },
+ "victim": {
+  "en": "The victim is in the hospital.",
+  "tr": "Kurban hastanede."
+ },
+ "poor": {
+  "en": "He is a poor man.",
+  "tr": "O fakir bir adam."
+ },
+ "reality": {
+  "en": "Reality is different.",
+  "tr": "Gerçeklik farklıdır."
+ },
+ "want": {
+  "en": "I want a glass of water.",
+  "tr": "Bir bardak su istiyorum."
+ },
+ "receive": {
+  "en": "I received a letter today.",
+  "tr": "Bugün bir mektup aldım."
+ },
+ "officer": {
+  "en": "The officer asked for my ID.",
+  "tr": "Memur kimliğimi istedi."
+ },
+ "mrs": {
+  "en": "Mrs Smith is my teacher.",
+  "tr": "Bayan Smith benim öğretmenim."
+ },
+ "specific": {
+  "en": "I need a specific answer.",
+  "tr": "Belirli bir cevaba ihtiyacım var."
+ },
+ "zombie": {
+  "en": "The film is about zombies.",
+  "tr": "Film zombiler hakkında."
+ },
+ "run": {
+  "en": "I run every morning.",
+  "tr": "Her sabah koşarım."
+ },
+ "we": {
+  "en": "We are friends.",
+  "tr": "Biz arkadaşız."
+ },
+ "mr": {
+  "en": "Mr Brown is our neighbour.",
+  "tr": "Bay Brown bizim komşumuz."
+ },
+ "stand": {
+  "en": "Please stand up.",
+  "tr": "Lütfen ayağa kalk."
+ },
+ "try": {
+  "en": "Try this cake.",
+  "tr": "Bu pastayı dene."
+ },
+ "son": {
+  "en": "Their son is ten years old.",
+  "tr": "Onların oğlu on yaşında."
+ },
+ "page": {
+  "en": "Open the book on page ten.",
+  "tr": "Kitabı onuncu sayfada aç."
+ },
+ "term": {
+  "en": "This is a difficult term.",
+  "tr": "Bu zor bir terim."
+ },
+ "once": {
+  "en": "I visit them once a month.",
+  "tr": "Onları ayda bir ziyaret ederim."
+ },
+ "together": {
+  "en": "We work together.",
+  "tr": "Birlikte çalışıyoruz."
+ },
+ "speech": {
+  "en": "His speech was very short.",
+  "tr": "Konuşması çok kısaydı."
+ },
+ "return": {
+  "en": "I return home at six.",
+  "tr": "Altıda eve dönerim."
+ },
+ "smile": {
+  "en": "She has a beautiful smile.",
+  "tr": "Onun güzel bir gülümsemesi var."
+ },
+ "thousand": {
+  "en": "The city has a thousand years of history.",
+  "tr": "Şehrin bin yıllık tarihi var."
+ },
+ "series": {
+  "en": "I watch a series every night.",
+  "tr": "Her gece bir dizi izlerim."
+ },
+ "you": {
+  "en": "You are my friend.",
+  "tr": "Sen benim arkadaşımsın."
+ },
+ "seat": {
+  "en": "Is this seat free?",
+  "tr": "Bu koltuk boş mu?"
+ },
+ "take": {
+  "en": "Take your umbrella.",
+  "tr": "Şemsiyeni al."
+ },
+ "well": {
+  "en": "She speaks English well.",
+  "tr": "O iyi İngilizce konuşuyor."
+ },
+ "respond": {
+  "en": "Please respond to my email.",
+  "tr": "Lütfen e-postama cevap ver."
+ },
+ "since": {
+  "en": "I have lived here since 2010.",
+  "tr": "2010'dan beri burada yaşıyorum."
+ },
+ "race": {
+  "en": "He won the race.",
+  "tr": "O yarışı kazandı."
+ },
+ "remember": {
+  "en": "I remember my first day at school.",
+  "tr": "Okuldaki ilk günümü hatırlıyorum."
+ },
+ "stop": {
+  "en": "Stop the car, please.",
+  "tr": "Arabayı durdur, lütfen."
+ },
+ "tend": {
+  "en": "I tend to wake up early.",
+  "tr": "Erken uyanmaya meyilliyim."
+ },
+ "me": {
+  "en": "Call me tomorrow.",
+  "tr": "Beni yarın ara."
+ },
+ "rule": {
+  "en": "This is an important rule.",
+  "tr": "Bu önemli bir kural."
+ },
+ "particular": {
+  "en": "Is there a particular reason?",
+  "tr": "Belirli bir sebep var mı?"
+ },
+ "million": {
+  "en": "The city has a million people.",
+  "tr": "Şehirde bir milyon insan var."
+ },
+ "show": {
+  "en": "The show starts at eight.",
+  "tr": "Gösteri sekizde başlıyor."
+ },
+ "store": {
+  "en": "There is a store near my house.",
+  "tr": "Evimin yakınında bir mağaza var."
+ },
+ "movie": {
+  "en": "We watched a good movie.",
+  "tr": "İyi bir film izledik."
+ },
+ "security": {
+  "en": "Security is very important.",
+  "tr": "Güvenlik çok önemlidir."
+ },
+ "should": {
+  "en": "You should drink more water.",
+  "tr": "Daha çok su içmelisin."
+ },
+ "section": {
+  "en": "Read the first section.",
+  "tr": "İlk bölümü oku."
+ },
+ "yearly": {
+  "en": "It is a yearly event.",
+  "tr": "Bu yıllık bir etkinlik."
+ },
+ "serve": {
+  "en": "They serve breakfast until ten.",
+  "tr": "Ona kadar kahvaltı servis ediyorlar."
+ },
+ "player": {
+  "en": "He is a good football player.",
+  "tr": "O iyi bir futbolcu."
+ },
+ "myself": {
+  "en": "I made it myself.",
+  "tr": "Bunu kendim yaptım."
+ },
+ "pretty": {
+  "en": "She is a pretty girl.",
+  "tr": "O güzel bir kız."
+ },
+ "tough": {
+  "en": "It was a tough day.",
+  "tr": "Zor bir gündü."
+ },
+ "social": {
+  "en": "He has a good social life.",
+  "tr": "Onun iyi bir sosyal hayatı var."
+ },
+ "office": {
+  "en": "My office is on the second floor.",
+  "tr": "Ofisim ikinci katta."
+ },
+ "particularly": {
+  "en": "I like fruit, particularly oranges.",
+  "tr": "Meyveyi severim, özellikle portakalı."
+ },
+ "yard": {
+  "en": "The children play in the yard.",
+  "tr": "Çocuklar avluda oynuyor."
+ },
+ "perhaps": {
+  "en": "Perhaps we can go tomorrow.",
+  "tr": "Belki yarın gidebiliriz."
+ }
+}

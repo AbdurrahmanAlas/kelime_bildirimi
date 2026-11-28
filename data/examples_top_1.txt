@@ -1,0 +1,264 @@
+clearly|He speaks very clearly.|O çok açık konuşuyor.
+explain|Can you explain this to me?|Bunu bana açıklayabilir misin?
+guy|He is a nice guy.|O iyi bir adam.
+candidate|She is a good candidate for the job.|O, iş için iyi bir aday.
+address|What is your address?|Adresin nedir?
+heavy|This bag is very heavy.|Bu çanta çok ağır.
+agent|He works as a travel agent.|O, seyahat acentesi çalışanı olarak çalışıyor.
+agency|The agency helps tourists.|Acenta turistlere yardım ediyor.
+area|This area is very quiet.|Bu bölge çok sessiz.
+get|I get a letter every week.|Her hafta bir mektup alıyorum.
+american|He is an American singer.|O, Amerikalı bir şarkıcı.
+main|The main road is closed.|Ana yol kapalı.
+analysis|The analysis shows a clear result.|Analiz açık bir sonuç gösteriyor.
+however|I like it. However, it is expensive.|Beğendim. Ancak pahalı.
+agreement|They signed the agreement yesterday.|Anlaşmayı dün imzaladılar.
+deal|We made a good deal.|İyi bir anlaşma yaptık.
+call|Please call me tonight.|Lütfen beni bu gece ara.
+between|The shop is between the bank and the school.|Dükkan banka ile okulun arasında.
+among|She is among the best students.|O, en iyi öğrenciler arasında.
+land|The farmer owns a lot of land.|Çiftçinin çok toprağı var.
+behind|The dog is behind the door.|Köpek kapının arkasında.
+increase|Prices increase every year.|Fiyatlar her yıl artıyor.
+indeed|It is indeed a great idea.|Bu gerçekten harika bir fikir.
+actually|Actually, I don't like coffee.|Aslında kahveyi sevmiyorum.
+hang|Hang your coat on the hook.|Montunu askıya as.
+fire|The fire is very hot.|Ateş çok sıcak.
+lawyer|My uncle is a lawyer.|Amcam bir avukat.
+attorney|The attorney spoke to the judge.|Vekil yargıçla konuştu.
+also|I also speak German.|Ben de Almanca konuşuyorum.
+leave|We leave at seven.|Yedide yola çıkıyoruz.
+few|I have a few friends here.|Burada birkaç arkadaşım var.
+less|I drink less coffee now.|Artık daha az kahve içiyorum.
+leg|My leg hurts.|Bacağım ağrıyor.
+care|She takes care of her mother.|O, annesinin bakımını yapıyor.
+look|Look at this picture.|Şu resme bak.
+bank|I go to the bank on Monday.|Pazartesi bankaya giderim.
+bar|We met at a bar.|Bir barda buluştuk.
+fail|Don't fail the exam.|Sınavda başarısız olma.
+else|Do you want anything else?|Başka bir şey ister misin?
+capital|Ankara is the capital of Turkey.|Ankara, Türkiye'nin başkentidir.
+begin|The lesson begins at nine.|Ders dokuzda başlıyor.
+baby|The baby is sleeping.|Bebek uyuyor.
+determine|We must determine the cause.|Sebebi belirlememiz gerekiyor.
+identify|Can you identify this plant?|Bu bitkiyi tanımlayabilir misin?
+indicate|The sign indicates the exit.|Tabela çıkışı gösteriyor.
+information|I need more information.|Daha fazla bilgiye ihtiyacım var.
+knowledge|Knowledge is power.|Bilgi güçtür.
+know|I know your brother.|Kardeşini tanıyorum.
+building|That building is very tall.|O bina çok yüksek.
+anything|Do you need anything?|Bir şeye ihtiyacın var mı?
+individual|Each individual is different.|Her birey farklıdır.
+finish|I will finish the work today.|İşi bugün bitireceğim.
+along|We walked along the river.|Nehir boyunca yürüdük.
+find|I find this book very useful.|Bu kitabı çok faydalı buluyorum.
+growth|The growth of the city is fast.|Şehrin büyümesi hızlı.
+grow|Children grow fast.|Çocuklar hızlı büyür.
+live|They live in a small house.|Küçük bir evde yaşıyorlar.
+employee|He is a new employee.|O yeni bir çalışan.
+hit|The ball hit the window.|Top pencereye çarptı.
+environmental|Environmental problems are increasing.|Çevre sorunları artıyor.
+couple|The couple is very happy.|Çift çok mutlu.
+line|Please stand in line.|Lütfen sıraya gir.
+draw|Can you draw a cat?|Bir kedi çizebilir misin?
+kid|The kid is playing in the garden.|Çocuk bahçede oynuyor.
+majority|The majority of people agree.|İnsanların çoğunluğu katılıyor.
+lot|I have a lot of work.|Çok işim var.
+many|Many people live here.|Burada çok insan yaşıyor.
+because|I stay home because it is raining.|Yağmur yağdığı için evde kalıyorum.
+better|This one is better.|Bu daha iyi.
+include|The price includes breakfast.|Fiyata kahvaltı dahil.
+including|Everyone came, including my uncle.|Amcam dahil herkes geldi.
+case|This is a difficult case.|Bu zor bir dava.
+behavior|His behavior is strange.|Onun davranışı garip.
+change|I want to change my life.|Hayatımı değiştirmek istiyorum.
+democrat|He is a democrat.|O bir demokrat.
+democratic|It is a democratic country.|Burası demokratik bir ülke.
+degree|It is thirty degrees outside.|Dışarıda otuz derece var.
+magazine|I read a magazine every month.|Her ay bir dergi okurum.
+deep|The lake is very deep.|Göl çok derin.
+course|I take an English course.|İngilizce kursuna gidiyorum.
+continue|Please continue your story.|Lütfen hikayene devam et.
+another|Can I have another cup of tea?|Bir fincan çay daha alabilir miyim?
+attention|Please pay attention.|Lütfen dikkat et.
+consider|Consider this idea carefully.|Bu fikri dikkatlice düşün.
+listen|Listen to the music.|Müziği dinle.
+born|I was born in Istanbul.|İstanbul'da doğdum.
+east|The sun rises in the east.|Güneş doğudan doğar.
+fill|Fill the glass with water.|Bardağı suyla doldur.
+beat|Our team beat them.|Takımımız onları yendi.
+feeling|I have a good feeling about this.|Bu konuda iyi bir his var içimde.
+hear|I can't hear you.|Seni duyamıyorum.
+fall|Don't fall from the chair.|Sandalyeden düşme.
+low|The price is low.|Fiyat düşük.
+drop|Don't drop the glass.|Bardağı düşürme.
+effect|The medicine has a quick effect.|İlacın hızlı bir etkisi var.
+if|If it rains, we stay home.|Yağmur yağarsa evde kalırız.
+education|Education is very important.|Eğitim çok önemlidir.
+add|Add some sugar to the tea.|Çaya biraz şeker ekle.
+economy|The economy is growing slowly.|Ekonomi yavaş büyüyor.
+economic|We have an economic problem.|Ekonomik bir sorunumuz var.
+hand|Give me your hand.|Elini ver bana.
+apple|An apple a day keeps the doctor away.|Günde bir elma doktoru uzak tutar.
+least|At least call me.|En azından beni ara.
+best|He is the best player.|O, en iyi oyuncu.
+finally|Finally, we arrived home.|Sonunda eve vardık.
+industry|The car industry is big.|Otomotiv endüstrisi büyük.
+energy|We need clean energy.|Temiz enerjiye ihtiyacımız var.
+boy|The boy is nine years old.|Erkek çocuk dokuz yaşında.
+brother|My brother lives in Germany.|Kardeşim Almanya'da yaşıyor.
+early|I wake up early.|Erken kalkarım.
+impact|The film had a big impact on me.|Film üzerimde büyük bir etki bıraktı.
+affect|The weather affects my mood.|Hava ruh halimi etkiliyor.
+around|They sit around the table.|Masanın etrafında oturuyorlar.
+home|I am at home now.|Şu an evdeyim.
+house|We bought a new house.|Yeni bir ev aldık.
+marriage|Their marriage is happy.|Onların evliliği mutlu.
+act|Think before you act.|Hareket etmeden önce düşün.
+action|We need action now.|Şimdi eyleme ihtiyacımız var.
+activity|Swimming is my favorite activity.|Yüzmek en sevdiğim etkinlik.
+interest|The bank pays interest.|Banka faiz öder.
+but|I am tired, but happy.|Yorgunum ama mutluyum.
+factor|Price is an important factor.|Fiyat önemli bir faktör.
+difference|There is a big difference.|Büyük bir fark var.
+different|We have different ideas.|Farklı fikirlerimiz var.
+bill|I paid the electricity bill.|Elektrik faturasını ödedim.
+federal|It is a federal law.|Bu federal bir yasa.
+idea|I have a great idea.|Harika bir fikrim var.
+film|The film starts at eight.|Film sekizde başlıyor.
+final|The final exam is tomorrow.|Final sınavı yarın.
+cup|I drink a cup of coffee.|Bir fincan kahve içerim.
+firm|He works for a law firm.|O bir hukuk firmasında çalışıyor.
+fund|They raised a fund for the school.|Okul için bir fon topladılar.
+form|Please fill out this form.|Lütfen bu formu doldurun.
+gas|The gas is expensive.|Gaz pahalı.
+late|I am late for school.|Okula geç kaldım.
+future|The future is bright.|Gelecek parlak.
+development|The development of the town is fast.|Kasabanın gelişimi hızlı.
+develop|They develop new technology.|Yeni teknoloji geliştiriyorlar.
+come|Come to my house tonight.|Bu gece evime gel.
+general|He is a general manager.|O genel müdür.
+large|It is a large room.|Bu geniş bir oda.
+fact|That is a fact.|Bu bir gerçek.
+back|I will be back soon.|Yakında geri döneceğim.
+bring|Bring your friend to the party.|Arkadaşını partiye getir.
+as|He works as a teacher.|O öğretmen olarak çalışıyor.
+enter|Please enter the room.|Lütfen odaya girin.
+go|Let's go home.|Haydi eve gidelim.
+according|According to him, it is true.|Ona göre bu doğru.
+appear|The sun appears from behind the clouds.|Güneş bulutların arkasından görünüyor.
+image|The image is very clear.|Görüntü çok net.
+group|We study in a group.|Bir grup halinde çalışıyoruz.
+laugh|They laugh at his jokes.|Onun fıkralarına gülüyorlar.
+about|This book is about animals.|Bu kitap hayvanlar hakkında.
+great|That is a great idea.|Bu harika bir fikir.
+disease|This disease is dangerous.|Bu hastalık tehlikeli.
+hospital|He is in the hospital.|O hastanede.
+air|The air is fresh here.|Burada hava temiz.
+imagine|Imagine you are on a beach.|Bir plajda olduğunu hayal et.
+life|Life is short.|Hayat kısadır.
+animal|The cat is a small animal.|Kedi küçük bir hayvandır.
+goal|My goal is clear.|Hedefim açık.
+every|I call my mother every day.|Annemi her gün ararım.
+each|Each student has a book.|Her öğrencinin bir kitabı var.
+anyway|Anyway, let's continue.|Her neyse, devam edelim.
+both|Both of them are doctors.|İkisi de doktor.
+everything|Everything is ready.|Her şey hazır.
+all|All the students are here.|Bütün öğrenciler burada.
+always|He is always late.|O her zaman geç kalıyor.
+anywhere|You can sit anywhere.|Herhangi bir yere oturabilirsin.
+any|Do you have any questions?|Herhangi bir sorunuz var mı?
+everybody|Everybody likes music.|Herkes müziği sever.
+everyone|Everyone is here.|Herkes burada.
+account|I opened a bank account.|Bir banka hesabı açtım.
+ever|Have you ever been to Paris?|Hiç Paris'e gittin mi?
+feel|I feel very happy.|Çok mutlu hissediyorum.
+cell|The cell is very small.|Hücre çok küçük.
+inside|The cat is inside the house.|Kedi evin içinde.
+into|He walked into the room.|Odaya yürüdü.
+forward|Please move forward.|Lütfen ileri git.
+light|Turn on the light.|Işığı aç.
+let|Let me help you.|Sana yardım etmeme izin ver.
+contain|This box contains books.|Bu kutu kitap içeriyor.
+involve|The job involves a lot of travel.|İş çok seyahat içeriyor.
+for|This gift is for you.|Bu hediye senin için.
+in|The book is in the bag.|Kitap çantanın içinde.
+claim|He claims he is right.|O haklı olduğunu iddia ediyor.
+concern|Safety is our main concern.|Güvenlik asıl endişemiz.
+first|This is my first visit.|Bu benim ilk ziyaretim.
+believe|I believe you.|Sana inanıyorum.
+human|Every human needs water.|Her insanın suya ihtiyacı var.
+build|They build houses.|Evler inşa ediyorlar.
+business|He has a small business.|Onun küçük bir işi var.
+good|That is a good idea.|Bu iyi bir fikir.
+fine|The weather is fine today.|Bugün hava güzel.
+improve|I want to improve my English.|İngilizcemi geliştirmek istiyorum.
+allow|They don't allow dogs here.|Burada köpeklere izin vermiyorlar.
+ability|She has the ability to learn fast.|Onun hızlı öğrenme yeteneği var.
+accept|Please accept my gift.|Lütfen hediyemi kabul et.
+admit|He admitted his mistake.|O hatasını kabul etti.
+head|My head hurts.|Başım ağrıyor.
+heart|She has a big heart.|Onun büyük bir kalbi var.
+camera|I bought a new camera.|Yeni bir kamera aldım.
+campaign|They started a new campaign.|Yeni bir kampanya başlattılar.
+blood|Blood is red.|Kan kırmızıdır.
+cancer|Cancer research is important.|Kanser araştırması önemlidir.
+close|Please close the door.|Lütfen kapıyı kapat.
+door|The door is open.|Kapı açık.
+character|He is a strong character.|O güçlü bir karakter.
+dark|It is dark outside.|Dışarısı karanlık.
+decision|We need to make a decision.|Bir karar vermemiz gerekiyor.
+decide|I can't decide.|Karar veremiyorum.
+career|She has a successful career.|Onun başarılı bir kariyeri var.
+against|We played against them.|Onlara karşı oynadık.
+compare|Compare these two books.|Bu iki kitabı karşılaştır.
+across|He lives across the street.|O, sokağın karşısında yaşıyor.
+card|I paid by card.|Kartla ödedim.
+join|Join us for dinner.|Akşam yemeğine bize katıl.
+agree|I agree with you.|Seninle aynı fikirdeyim.
+fight|They fight all the time.|Her zaman kavga ediyorlar.
+lose|Don't lose your keys.|Anahtarlarını kaybetme.
+loss|The company reported a big loss.|Şirket büyük bir kayıp bildirdi.
+edge|Stand at the edge of the lake.|Gölün kenarında dur.
+herself|She made it herself.|Onu kendisi yaptı.
+himself|He taught himself English.|O kendi kendine İngilizce öğretti.
+itself|The cat cleans itself.|Kedi kendini temizler.
+certainly|I will certainly come.|Kesinlikle geleceğim.
+exactly|That is exactly right.|Bu tam olarak doğru.
+cut|Cut the bread, please.|Ekmeği kes, lütfen.
+discover|Scientists discover new things.|Bilim insanları yeni şeyler keşfeder.
+enjoy|I enjoy my work.|İşimden keyif alıyorum.
+break|Don't break the glass.|Bardağı kırma.
+girl|The girl is reading a book.|Kız kitap okuyor.
+daughter|Their daughter is five years old.|Kızları beş yaşında.
+church|The church is very old.|Kilise çok eski.
+anyone|Does anyone know the answer?|Kimse cevabı biliyor mu?
+husband|Her husband is a doctor.|Onun kocası bir doktor.
+huge|It is a huge house.|Bu kocaman bir ev.
+coach|The coach is very strict.|Antrenör çok sert.
+arm|My arm is broken.|Kolum kırık.
+college|She goes to college.|O koleje gidiyor.
+conference|The conference starts at nine.|Konferans dokuzda başlıyor.
+congress|Congress meets next week.|Kongre gelecek hafta toplanıyor.
+control|He lost control of the car.|Arabanın kontrolünü kaybetti.
+check|Please check your email.|Lütfen e-postanı kontrol et.
+matter|It does not matter.|Önemi yok.
+establish|They established a new school.|Yeni bir okul kurdular.
+institution|The bank is a financial institution.|Banka mali bir kurumdur.
+box|The box is empty.|Kutu boş.
+force|The wind has a strong force.|Rüzgarın güçlü bir kuvveti var.
+little|I have a little time.|Biraz zamanım var.
+culture|Every country has its own culture.|Her ülkenin kendi kültürü vardır.
+cultural|It is a cultural event.|Bu kültürel bir etkinlik.
+leader|He is a strong leader.|O güçlü bir lider.
+list|Make a shopping list.|Bir alışveriş listesi yap.
+article|I read an interesting article.|İlginç bir makale okudum.
+machine|The machine is broken.|Makine bozuk.
+financial|He has financial problems.|Onun mali sorunları var.
+cost|The trip costs a lot.|Gezi çok pahalıya mal oluyor.
+material|This material is soft.|Bu malzeme yumuşak.
+may|It may rain tomorrow.|Yarın yağmur yağabilir.
+center|The center of the city is crowded.|Şehir merkezi kalabalık.
+central|The central station is near.|Merkez istasyon yakın.
+job|I am looking for a job.|İş arıyorum.
+challenge|It is a big challenge.|Bu büyük bir meydan okuma.

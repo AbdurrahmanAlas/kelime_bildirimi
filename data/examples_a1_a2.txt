@@ -1,0 +1,284 @@
+hello|Hello, how are you?|Merhaba, nasılsın?
+goodbye|Goodbye, see you tomorrow.|Hoşça kal, yarın görüşürüz.
+please|Please sit down.|Lütfen otur.
+thank you|Thank you for your help.|Yardımın için teşekkür ederim.
+yes|Yes, I understand.|Evet, anlıyorum.
+no|No, I don't like it.|Hayır, beğenmiyorum.
+water|I drink water every day.|Her gün su içerim.
+bread|She buys fresh bread.|O taze ekmek alır.
+milk|The baby drinks milk.|Bebek süt içer.
+coffee|I like coffee in the morning.|Sabahları kahveyi severim.
+tea|Would you like some tea?|Biraz çay ister misin?
+food|The food is delicious.|Yemek çok lezzetli.
+apple|He eats an apple.|O bir elma yiyor.
+cheese|I want cheese on my bread.|Ekmeğime peynir istiyorum.
+meat|We don't eat meat.|Biz et yemeyiz.
+fish|The fish is in the water.|Balık suyun içinde.
+egg|I have an egg for breakfast.|Kahvaltıda bir yumurta yerim.
+house|Our house is big.|Bizim evimiz büyük.
+room|My room is small.|Odam küçük.
+door|Please close the door.|Lütfen kapıyı kapat.
+window|Open the window, please.|Pencereyi aç, lütfen.
+table|The book is on the table.|Kitap masanın üstünde.
+chair|Sit on the chair.|Sandalyeye otur.
+bed|I go to bed early.|Erken yatarım.
+mother|My mother cooks well.|Annem iyi yemek yapar.
+father|My father works here.|Babam burada çalışır.
+sibling|I have one sibling.|Bir kardeşim var.
+child|The child is playing.|Çocuk oynuyor.
+friend|He is my best friend.|O benim en iyi arkadaşım.
+man|The man is tall.|Adam uzun boylu.
+woman|The woman is a doctor.|Kadın bir doktor.
+school|I go to school by bus.|Okula otobüsle giderim.
+book|I read a book every week.|Her hafta bir kitap okurum.
+pen|Do you have a pen?|Kalemin var mı?
+teacher|The teacher is kind.|Öğretmen nazik.
+work|I work from home.|Evden çalışıyorum.
+money|I need some money.|Biraz paraya ihtiyacım var.
+city|Istanbul is a big city.|İstanbul büyük bir şehir.
+street|The street is quiet.|Sokak sessiz.
+car|He drives a red car.|O kırmızı bir araba sürüyor.
+bus|The bus is late.|Otobüs geç kaldı.
+train|The train leaves at nine.|Tren dokuzda kalkıyor.
+airplane|The airplane is very fast.|Uçak çok hızlı.
+bicycle|She rides a bicycle.|O bisiklet sürüyor.
+dog|The dog is barking.|Köpek havlıyor.
+cat|The cat sleeps on the sofa.|Kedi kanepede uyuyor.
+bird|A bird is singing.|Bir kuş ötüyor.
+horse|The horse runs fast.|At hızlı koşar.
+tree|There is a tree in the garden.|Bahçede bir ağaç var.
+flower|She gave me a flower.|Bana bir çiçek verdi.
+sun|The sun is shining.|Güneş parlıyor.
+moon|The moon is bright tonight.|Ay bu gece parlak.
+star|I can see a star.|Bir yıldız görebiliyorum.
+rain|It is raining today.|Bugün yağmur yağıyor.
+snow|It snows in winter.|Kışın kar yağar.
+wind|The wind is strong.|Rüzgar güçlü.
+sea|We swim in the sea.|Denizde yüzeriz.
+mountain|The mountain is very high.|Dağ çok yüksek.
+river|The river is long.|Nehir uzun.
+day|Have a nice day!|İyi günler!
+night|Good night!|İyi geceler!
+morning|I wake up early in the morning.|Sabah erken kalkarım.
+evening|We watch TV in the evening.|Akşamları televizyon izleriz.
+today|Today is a beautiful day.|Bugün güzel bir gün.
+tomorrow|See you tomorrow.|Yarın görüşürüz.
+yesterday|I was at home yesterday.|Dün evdeydim.
+week|I work five days a week.|Haftada beş gün çalışırım.
+month|This month is very busy.|Bu ay çok yoğun.
+year|This year I will learn German.|Bu yıl Almanca öğreneceğim.
+hour|The film lasts two hours.|Film iki saat sürüyor.
+time|What time is it?|Saat kaç?
+one|I have one brother.|Bir erkek kardeşim var.
+two|She has two cats.|Onun iki kedisi var.
+three|There are three books.|Üç kitap var.
+four|We are four people.|Biz dört kişiyiz.
+five|It is five o'clock.|Saat beş.
+ten|I count to ten.|Ona kadar sayarım.
+red|The apple is red.|Elma kırmızı.
+blue|The sky is blue.|Gökyüzü mavi.
+green|The grass is green.|Çimen yeşil.
+yellow|The sun is yellow.|Güneş sarı.
+black|I have a black cat.|Siyah bir kedim var.
+white|She wears a white dress.|O beyaz bir elbise giyiyor.
+big|It is a big house.|Bu büyük bir ev.
+small|I live in a small town.|Küçük bir kasabada yaşıyorum.
+beautiful|The garden is beautiful.|Bahçe çok güzel.
+good|This is a good book.|Bu iyi bir kitap.
+bad|The weather is bad today.|Bugün hava kötü.
+new|I have a new phone.|Yeni bir telefonum var.
+old|My car is old.|Arabam eski.
+hot|The tea is hot.|Çay sıcak.
+cold|It is cold outside.|Dışarısı soğuk.
+fast|He runs very fast.|O çok hızlı koşuyor.
+slow|The bus is slow.|Otobüs yavaş.
+happy|I am happy today.|Bugün mutluyum.
+sad|She looks sad.|O üzgün görünüyor.
+tired|I am very tired.|Çok yorgunum.
+hungry|Are you hungry?|Aç mısın?
+to be|I want to be a doctor.|Doktor olmak istiyorum.
+to have|I have a big family.|Büyük bir ailem var.
+to do|What do you do?|Ne yapıyorsun?
+to go|I go to work by car.|İşe arabayla giderim.
+to come|Please come here.|Lütfen buraya gel.
+to see|I can see the sea.|Denizi görebiliyorum.
+to eat|We eat dinner at seven.|Akşam yemeğini yedide yeriz.
+to drink|I drink tea every morning.|Her sabah çay içerim.
+to sleep|I sleep eight hours.|Sekiz saat uyurum.
+to read|I like to read books.|Kitap okumayı severim.
+to write|She writes a letter.|O bir mektup yazıyor.
+to speak|Do you speak English?|İngilizce konuşuyor musun?
+to love|I love my family.|Ailemi seviyorum.
+to want|I want some water.|Biraz su istiyorum.
+to know|I know the answer.|Cevabı biliyorum.
+to learn|I learn new words every day.|Her gün yeni kelimeler öğreniyorum.
+to work|I work in an office.|Bir ofiste çalışıyorum.
+help|Can you help me?|Bana yardım edebilir misin?
+love|Love is important.|Sevgi önemlidir.
+life|Life is beautiful.|Hayat güzeldir.
+world|The world is big.|Dünya büyük.
+shopping|I love shopping on weekends.|Hafta sonları alışveriş yapmayı severim.
+shop|The shop closes at nine.|Dükkan dokuzda kapanıyor.
+market|We buy vegetables at the market.|Sebzeleri pazardan alırız.
+price|The price is very high.|Fiyat çok yüksek.
+expensive|This coat is too expensive.|Bu palto çok pahalı.
+cheap|The tickets are cheap.|Biletler ucuz.
+hospital|He works at the hospital.|O hastanede çalışıyor.
+doctor|I need to see a doctor.|Bir doktora görünmem gerek.
+medicine|Take this medicine twice a day.|Bu ilacı günde iki kez al.
+pain|I have a pain in my back.|Sırtımda ağrı var.
+head|My head hurts.|Başım ağrıyor.
+hand|Wash your hands.|Ellerini yıka.
+foot|My foot is cold.|Ayağım üşüyor.
+eye|She has blue eyes.|Onun mavi gözleri var.
+ear|The dog has big ears.|Köpeğin büyük kulakları var.
+nose|My nose is red.|Burnum kırmızı.
+mouth|Open your mouth.|Ağzını aç.
+tooth|I brush my teeth every day.|Her gün dişlerimi fırçalarım.
+heart|He has a kind heart.|Onun iyi bir kalbi var.
+health|Health is more important than money.|Sağlık paradan daha önemlidir.
+sick|I feel sick today.|Bugün kendimi hasta hissediyorum.
+airport|The airport is far from here.|Havaalanı buradan uzak.
+station|The train station is near.|Tren istasyonu yakın.
+ticket|I bought two tickets.|İki bilet aldım.
+suitcase|My suitcase is heavy.|Valizim ağır.
+hotel|We stay at a hotel.|Bir otelde kalıyoruz.
+reservation|I have a reservation for two.|İki kişilik rezervasyonum var.
+map|I need a map of the city.|Şehrin haritasına ihtiyacım var.
+journey|The journey takes three hours.|Yolculuk üç saat sürüyor.
+holiday|We go on holiday in July.|Temmuzda tatile çıkıyoruz.
+beach|The children play on the beach.|Çocuklar plajda oynuyor.
+lake|The lake is very calm.|Göl çok sakin.
+forest|We walk in the forest.|Ormanda yürüyoruz.
+garden|She works in the garden.|O bahçede çalışıyor.
+bridge|The bridge is very old.|Köprü çok eski.
+museum|We visit the museum today.|Bugün müzeyi geziyoruz.
+library|I study at the library.|Kütüphanede ders çalışıyorum.
+restaurant|This restaurant is famous.|Bu restoran ünlü.
+bill|Can we have the bill, please?|Hesabı alabilir miyiz lütfen?
+breakfast|I eat breakfast at eight.|Sekizde kahvaltı yaparım.
+lunch|We have lunch at noon.|Öğle vakti öğle yemeği yeriz.
+dinner|Dinner is ready.|Akşam yemeği hazır.
+dessert|I want a dessert.|Bir tatlı istiyorum.
+fruit|I eat fruit every day.|Her gün meyve yerim.
+vegetable|Eat more vegetables.|Daha çok sebze ye.
+potato|I like fried potatoes.|Patates kızartmasını severim.
+tomato|The tomato is red.|Domates kırmızı.
+sugar|No sugar in my tea, please.|Çayıma şeker koyma, lütfen.
+salt|Add a little salt.|Biraz tuz ekle.
+oil|Use olive oil for the salad.|Salata için zeytinyağı kullan.
+rice|We eat rice with chicken.|Tavukla pilav yeriz.
+soup|The soup is hot.|Çorba sıcak.
+knife|Be careful with the knife.|Bıçakla dikkatli ol.
+spoon|I need a spoon.|Bir kaşığa ihtiyacım var.
+fork|Where is my fork?|Çatalım nerede?
+plate|Put the food on the plate.|Yemeği tabağa koy.
+glass|Give me a glass of water.|Bana bir bardak su ver.
+bottle|I bought a bottle of water.|Bir şişe su aldım.
+shirt|He wears a white shirt.|O beyaz bir gömlek giyiyor.
+trousers|These trousers are too long.|Bu pantolon çok uzun.
+shoe|I need new shoes.|Yeni ayakkabılara ihtiyacım var.
+hat|She wears a red hat.|O kırmızı bir şapka takıyor.
+jacket|Take your jacket with you.|Ceketini yanına al.
+bag|My bag is on the chair.|Çantam sandalyenin üstünde.
+key|I lost my key.|Anahtarımı kaybettim.
+telephone|The telephone is ringing.|Telefon çalıyor.
+computer|I work on my computer.|Bilgisayarımda çalışıyorum.
+television|We watch television at night.|Geceleri televizyon izleriz.
+music|I listen to music every day.|Her gün müzik dinlerim.
+film|We saw a good film.|İyi bir film izledik.
+game|Do you like this game?|Bu oyunu beğeniyor musun?
+sport|Football is my favorite sport.|Futbol en sevdiğim spordur.
+football|They play football on Sunday.|Pazar günü futbol oynuyorlar.
+team|Our team won the match.|Takımımız maçı kazandı.
+song|I love this song.|Bu şarkıyı seviyorum.
+picture|She draws a picture.|O bir resim çiziyor.
+photo|Take a photo of us.|Bizim fotoğrafımızı çek.
+letter|I wrote a letter to my friend.|Arkadaşıma bir mektup yazdım.
+news|Did you hear the news?|Haberi duydun mu?
+question|I have a question.|Bir sorum var.
+answer|Please write your answer here.|Lütfen cevabını buraya yaz.
+problem|We have a small problem.|Küçük bir sorunumuz var.
+idea|That is a good idea.|Bu iyi bir fikir.
+reason|What is the reason?|Sebep nedir?
+example|Give me an example.|Bana bir örnek ver.
+word|I don't know this word.|Bu kelimeyi bilmiyorum.
+sentence|Read the sentence again.|Cümleyi tekrar oku.
+language|English is a global language.|İngilizce küresel bir dildir.
+country|Turkey is a beautiful country.|Türkiye güzel bir ülke.
+village|He lives in a small village.|O küçük bir köyde yaşıyor.
+neighbour|My neighbour is very kind.|Komşum çok nazik.
+guest|We have a guest tonight.|Bu gece bir misafirimiz var.
+birthday|Today is my birthday.|Bugün benim doğum günüm.
+gift|This gift is for you.|Bu hediye senin için.
+wedding|We go to a wedding on Saturday.|Cumartesi bir düğüne gidiyoruz.
+festival|The festival starts tomorrow.|Festival yarın başlıyor.
+weather|The weather is nice today.|Bugün hava güzel.
+cloud|There is a dark cloud in the sky.|Gökyüzünde karanlık bir bulut var.
+storm|A storm is coming.|Bir fırtına geliyor.
+temperature|The temperature is ten degrees.|Sıcaklık on derece.
+spring|Flowers bloom in spring.|İlkbaharda çiçekler açar.
+summer|We swim in summer.|Yazın yüzeriz.
+autumn|Leaves fall in autumn.|Sonbaharda yapraklar dökülür.
+winter|Winter is very cold here.|Kış burada çok soğuktur.
+Monday|I start work on Monday.|Pazartesi günü işe başlıyorum.
+Friday|We go out on Friday.|Cuma günü dışarı çıkıyoruz.
+weekend|Have a nice weekend!|İyi hafta sonları!
+minute|Wait a minute, please.|Bir dakika bekle, lütfen.
+second|Just a second!|Bir saniye!
+always|I always drink tea in the morning.|Sabahları her zaman çay içerim.
+sometimes|Sometimes we walk to school.|Bazen okula yürüyoruz.
+never|I never eat meat.|Asla et yemem.
+very|The soup is very hot.|Çorba çok sıcak.
+a little|I speak a little German.|Biraz Almanca konuşurum.
+maybe|Maybe we can go tomorrow.|Belki yarın gidebiliriz.
+now|I am busy now.|Şimdi meşgulüm.
+later|I will call you later.|Seni sonra arayacağım.
+before|Wash your hands before eating.|Yemekten önce ellerini yıka.
+here|I live here.|Ben burada yaşıyorum.
+there|The keys are over there.|Anahtarlar orada.
+near|The shop is near my house.|Dükkan evime yakın.
+far|My school is far from here.|Okulum buradan uzak.
+right|Turn right at the corner.|Köşeden sağa dön.
+left|Turn left here.|Burada sola dön.
+up|Look up at the sky.|Gökyüzüne yukarı bak.
+down|Put the bag down.|Çantayı aşağı bırak.
+to open|Open the door, please.|Kapıyı aç, lütfen.
+to close|Close the window.|Pencereyi kapat.
+to buy|I want to buy a new phone.|Yeni bir telefon almak istiyorum.
+to sell|They sell fresh fruit.|Taze meyve satıyorlar.
+to pay|I will pay by card.|Kartla ödeyeceğim.
+to wait|Please wait here.|Lütfen burada bekle.
+to look for|I am looking for my keys.|Anahtarlarımı arıyorum.
+to find|I can't find my phone.|Telefonumu bulamıyorum.
+to give|Give me the book.|Bana kitabı ver.
+to take|Take your umbrella.|Şemsiyeni al.
+to start|The film starts at eight.|Film sekizde başlıyor.
+to finish|I finish work at six.|Altıda işi bitiririm.
+to walk|I walk to school.|Okula yürüyerek giderim.
+to run|I run in the park.|Parkta koşarım.
+to play|The children play outside.|Çocuklar dışarıda oynuyor.
+to sing|She sings very well.|O çok güzel şarkı söylüyor.
+to dance|They dance at the wedding.|Düğünde dans ediyorlar.
+to swim|I can swim.|Yüzebilirim.
+to cook|My father cooks dinner.|Babam akşam yemeği pişirir.
+to clean|I clean my room every week.|Her hafta odamı temizlerim.
+to wash|Wash your face.|Yüzünü yıka.
+to listen|Listen to the teacher.|Öğretmeni dinle.
+to look|Look at the picture.|Resme bak.
+to fall|Be careful, you may fall.|Dikkat et, düşebilirsin.
+to laugh|We laugh a lot together.|Birlikte çok gülüyoruz.
+to cry|The baby is crying.|Bebek ağlıyor.
+to ask|Ask your teacher.|Öğretmenine sor.
+to answer|Please answer the phone.|Lütfen telefona cevap ver.
+to use|Can I use your pen?|Kalemini kullanabilir miyim?
+to send|I send a message to my mother.|Anneme bir mesaj gönderiyorum.
+to bring|Bring your book tomorrow.|Yarın kitabını getir.
+to stay|We stay at home today.|Bugün evde kalıyoruz.
+to live|I live in Ankara.|Ankara'da yaşıyorum.
+to die|Flowers die without water.|Çiçekler susuz ölür.
+to be born|I was born in 1995.|1995'te doğdum.
+joy|She jumps with joy.|O sevinçten zıplıyor.
+fear|He has a fear of dogs.|Köpeklerden korkusu var.
+anger|He shouts in anger.|O öfkeyle bağırıyor.
+surprise|What a nice surprise!|Ne güzel bir sürpriz!

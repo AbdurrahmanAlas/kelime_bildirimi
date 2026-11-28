@@ -22,6 +22,8 @@ export type Settings = {
   shadow: boolean;        // yazı gölgesi
   layout: 'row' | 'column'; // diller yan yana mı alt alta mı
   showArrows: boolean;    // widget'ta ileri/geri okları
+  showExamples: boolean;  // örnek cümleler
+  showLines: boolean;     // tablo çizgileri
   align: 'left' | 'center';
   dataVersion?: number;   // veri/ayar geçişleri için
   seed?: number;          // cihaza özel karıştırma tohumu
@@ -45,6 +47,8 @@ export const DEFAULTS: Settings = {
   shadow: true,
   layout: 'row',
   showArrows: true,
+  showExamples: true,
+  showLines: true,
   align: 'center',
   dataVersion: 2,
   onboarded: false,

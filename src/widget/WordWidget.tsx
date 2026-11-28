@@ -1,10 +1,12 @@
 import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
-import { Word, tx } from '../words';
+import { Word, exampleLangs, tx } from '../words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
+import { EX_SIZE, exampleScale, planLayout } from '../layoutPlan';
 
 type Hex = `#${string}`;
+const LINE_COLOR = '#FFFFFF55' as Hex;
 
 function Arrow({ label, action }: { label: string; action: 'PREV' | 'NEXT' }) {
   return (
@@ -24,9 +26,11 @@ function Arrow({ label, action }: { label: string; action: 'PREV' | 'NEXT' }) {
   );
 }
 
-// Son N kelime: en yenisi büyük ve parlak, eskileri küçük ve soluk. Okla ileri/geri gidilir.
-// Tüm görünüm (boyut, renk, arka plan, yerleşim) uygulamadaki ayarlardan gelir.
-export function WordWidget({ words, settings, widthDp = 300 }: { words: Word[]; settings: Settings; widthDp?: number }) {
+// Üstte: kelimeler yan yana (dikey çizgiyle ayrılmış). Altında: yatay çizgi ve örnek cümleler (alt alta).
+// Eski kelimeler küçük ve soluk görünür; yer kalmazsa gizlenir. Okla ileri/geri gidilir.
+export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
+  words: Word[]; settings: Settings; widthDp?: number; heightDp?: number;
+}) {
   const langs = settings.langs;
   const [main, ...rest] = langs;
   const bg = bgSpec(settings);
@@ -44,6 +48,8 @@ export function WordWidget({ words, settings, widthDp = 300 }: { words: Word[]; 
   const row = settings.layout === 'row';
   const justify = align === 'center' ? 'center' : 'flex-start';
   const room = textRoom(widthDp, settings.showArrows);
+  const lines = settings.showLines;
+  const plan = planLayout(words, settings, room, heightDp);
 
   const renderWord = (word: Word, i: number) => {
     const newest = i === 0;
@@ -52,30 +58,37 @@ export function WordWidget({ words, settings, widthDp = 300 }: { words: Word[]; 
     const color = (l: string) => `${langColor(settings, l as any)}${fade}` as Hex;
 
     if (row) {
-      const gap = 14 * Math.max(0, langs.length - 1);
+      const sep = lines ? 1 : 0;
+      const gap = (14 + sep) * Math.max(0, langs.length - 1);
       const fit = fitScale(
         langs.map((l, idx) => ({ text: tx(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
         k, room, gap,
       );
+      const h = Math.round(ROW_MAIN_SIZE * k * scale * fit * 1.1);
       return (
         <FlexWidget
           key={word.en}
           style={{ flexDirection: 'row', alignItems: 'center', justifyContent: justify, flexGap: 14, marginTop: newest ? 0 : 6 }}
         >
-          {langs.map((l, idx) => (
-            <TextWidget
-              key={l}
-              text={tx(word, l)}
-              maxLines={1}
-              truncate="END"
-              style={{
-                fontSize: Math.round((idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit),
-                fontWeight: 'bold',
-                color: color(l),
-                ...shadow,
-              }}
-            />
-          ))}
+          {langs.flatMap((l, idx) => {
+            const text = (
+              <TextWidget
+                key={l}
+                text={tx(word, l)}
+                maxLines={1}
+                truncate="END"
+                style={{
+                  fontSize: Math.round((idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit),
+                  fontWeight: 'bold',
+                  color: color(l),
+                  ...shadow,
+                }}
+              />
+            );
+            return lines && idx > 0
+              ? [<FlexWidget key={`${l}-line`} style={{ width: 1, height: h, backgroundColor: LINE_COLOR }} />, text]
+              : [text];
+          })}
         </FlexWidget>
       );
     }
@@ -102,6 +115,42 @@ export function WordWidget({ words, settings, widthDp = 300 }: { words: Word[]; 
     );
   };
 
+  const exLangs = exampleLangs(langs);
+
+  // Not: Widget ağacı oluşturucu React Fragment (<>) desteklemez; dizi kullanılır.
+  const children = [
+    plan.words.length > 0 ? renderWord(plan.words[0], 0) : null,
+    plan.example ? (
+      <FlexWidget
+        key="example"
+        style={{
+          width: 'match_parent',
+          flexDirection: 'column',
+          alignItems: align === 'center' ? 'center' : 'flex-start',
+          marginTop: 6,
+        }}
+      >
+        {lines ? <FlexWidget style={{ width: 'match_parent', height: 1, backgroundColor: LINE_COLOR, marginBottom: 6 }} /> : null}
+        {exLangs.map((l) => (
+          <TextWidget
+            key={l}
+            text={plan.example![l]}
+            maxLines={2}
+            truncate="END"
+            style={{
+              fontSize: Math.round(EX_SIZE * k * exampleScale(plan.example![l], k, room)),
+              fontStyle: 'italic',
+              textAlign: align,
+              color: langColor(settings, l) as Hex,
+              ...shadow,
+            }}
+          />
+        ))}
+      </FlexWidget>
+    ) : null,
+    ...plan.words.slice(1).map((w, i) => renderWord(w, i + 1)),
+  ];
+
   return (
     <FlexWidget
       style={{
@@ -126,9 +175,7 @@ export function WordWidget({ words, settings, widthDp = 300 }: { words: Word[]; 
           alignItems: align === 'center' ? 'center' : 'flex-start',
         }}
       >
-        {words.length > 0 ? (
-          words.map(renderWord)
-        ) : (
+        {plan.words.length > 0 ? children : (
           <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
         )}
       </FlexWidget>

@@ -1,7 +1,7 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import { Settings } from './storage';
-import { Word, tx } from './words';
+import { Word, exampleFor, exampleLangs, tx } from './words';
 import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
 
@@ -49,13 +49,18 @@ export async function permissionGranted(): Promise<boolean> {
   return (await Notifications.getPermissionsAsync()).granted;
 }
 
-// Dil adı yazmadan: başlıkta ana dildeki kelime, altta diğer dillerdeki karşılıkları.
+// Dil adı yazmadan: başlıkta ana dildeki kelime, altta diğer dillerdeki karşılıkları ve (açıksa) örnek cümleler.
 export function formatWord(w: Word, s: Settings) {
   const [main, ...rest] = s.langs;
-  return {
-    title: tx(w, main),
-    body: rest.map((l) => tx(w, l)).join('\n'),
-  };
+  let body = rest.map((l) => tx(w, l)).join('\n');
+  if (s.showExamples) {
+    const ex = exampleFor(w);
+    if (ex) {
+      const lines = exampleLangs(s.langs).map((l) => ex[l]);
+      if (lines.length) body += (body ? '\n\n' : '') + lines.join('\n');
+    }
+  }
+  return { title: tx(w, main), body };
 }
 
 async function doReschedule(s: Settings) {

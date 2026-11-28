@@ -1,12 +1,14 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Dimensions, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
-import { Word, tx } from './words';
-import { Dimensions } from 'react-native';
+import { Word, exampleLangs, tx } from './words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from './appearance';
+import { EX_SIZE, exampleScale, planLayout } from './layoutPlan';
 
-/** Widget'ın telefonda nasıl görüneceğini, sahte bir duvar kâğıdı üstünde gösterir. */
+const LINE = 'rgba(255,255,255,0.33)';
+
+/** Widget'ın telefonda nasıl görüneceğini, sahte bir duvar kâğıdı üstünde gösterir (widget ile aynı hesap). */
 export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
   const [main, ...rest] = st.langs;
   const bg = bgSpec(st);
@@ -17,41 +19,64 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     : {};
   const alignItems = st.align === 'center' ? 'center' : 'flex-start';
   const justify = st.align === 'center' ? 'center' : 'flex-start';
-  // Önizleme kutusunun yaklaşık genişliği (ekran - sayfa kenarları - duvar kâğıdı boşluğu)
+  // Önizleme kutusunun yaklaşık genişliği ve tipik 3 hücrelik widget yüksekliği
   const room = textRoom(Dimensions.get('window').width - 40 - 32, st.showArrows);
+  const plan = planLayout(words, st, room, 230);
+  const exLangs = exampleLangs(st.langs);
 
-  const content = words.map((word, i) => {
+  const renderWord = (word: Word, i: number) => {
     const scale = i === 0 ? 1 : 0.6;
     const fade = i === 0 ? '' : i === 1 ? 'CC' : '99';
     if (row) {
-      const gap = 14 * Math.max(0, st.langs.length - 1);
+      const gap = (14 + (st.showLines ? 1 : 0)) * Math.max(0, st.langs.length - 1);
       const fit = fitScale(
         st.langs.map((l, idx) => ({ text: tx(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
         k, room, gap,
       );
+      const h = ROW_MAIN_SIZE * k * scale * fit * 1.1;
       return (
         <View key={word.en} style={{ flexDirection: 'row', justifyContent: justify, alignItems: 'center', gap: 14, marginTop: i === 0 ? 0 : 6 }}>
           {st.langs.map((l, idx) => (
-            <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit, color: `${langColor(st, l)}${fade}` }]}>
-              {tx(word, l)}
-            </Text>
+            <React.Fragment key={l}>
+              {st.showLines && idx > 0 ? <View style={{ width: 1, height: h, backgroundColor: LINE }} /> : null}
+              <Text numberOfLines={1} style={[p.text, shadow, { fontSize: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit, color: `${langColor(st, l)}${fade}` }]}>
+                {tx(word, l)}
+              </Text>
+            </React.Fragment>
           ))}
         </View>
       );
     }
     return (
       <View key={word.en} style={{ alignItems, marginTop: i === 0 ? 0 : 8 }}>
-        <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale, color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
+        <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale * fitScale([{ text: tx(word, main), size: MAIN_SIZE * scale }], k, room), color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
           {tx(word, main)}
         </Text>
         {rest.map((l) => (
-          <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k * scale, color: `${langColor(st, l)}${fade}`, textAlign: st.align }]}>
+          <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k * scale * fitScale([{ text: tx(word, l), size: REST_SIZE * scale }], k, room), color: `${langColor(st, l)}${fade}`, textAlign: st.align }]}>
             {tx(word, l)}
           </Text>
         ))}
       </View>
     );
-  });
+  };
+
+  const content = (
+    <>
+      {plan.words[0] ? renderWord(plan.words[0], 0) : null}
+      {plan.example ? (
+        <View style={{ alignSelf: 'stretch', alignItems, marginTop: 6 }}>
+          {st.showLines ? <View style={{ height: 1, backgroundColor: LINE, marginBottom: 6, alignSelf: 'stretch' }} /> : null}
+          {exLangs.map((l) => (
+            <Text key={l} numberOfLines={2} style={[shadow, { fontStyle: 'italic', fontWeight: '600', fontSize: EX_SIZE * k * exampleScale(plan.example![l], k, room), color: langColor(st, l), textAlign: st.align }]}>
+              {plan.example![l]}
+            </Text>
+          ))}
+        </View>
+      ) : null}
+      {plan.words.slice(1).map((w, i) => renderWord(w, i + 1))}
+    </>
+  );
 
   const arrows = (label: string) => (
     <View style={p.arrow}><Text style={p.arrowText}>{label}</Text></View>
@@ -78,7 +103,7 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
 }
 
 const p = StyleSheet.create({
-  wall: { borderRadius: 24, padding: 16, minHeight: 190, justifyContent: 'center', marginBottom: 14 },
+  wall: { borderRadius: 24, padding: 16, minHeight: 230, justifyContent: 'center', marginBottom: 14 },
   box: { borderRadius: 28, padding: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   center: { flex: 1, paddingHorizontal: 6, justifyContent: 'center' },
   text: { fontWeight: '800' },

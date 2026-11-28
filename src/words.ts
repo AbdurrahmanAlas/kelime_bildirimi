@@ -9,6 +9,7 @@ export const LANGS: { code: Lang; name: string }[] = [
 ];
 
 import data from '../data/words.json';
+import examplesData from '../data/examples.json';
 
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'TOP';
 export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'TOP'];
@@ -30,3 +31,13 @@ export const tx = (w: Word, l: Lang): string => w[l] ?? '';
 export const hasAll = (w: Word, langs: Lang[]): boolean => langs.every((l) => !!w[l]);
 
 export const WORDS = data as Word[];
+
+export type Example = { en: string; tr: string };
+const EXAMPLES = examplesData as Record<string, Example>;
+
+/** Kelimenin örnek cümlesi (İngilizce + Türkçe). Yoksa null. */
+export const exampleFor = (w: Word): Example | null => EXAMPLES[w.en.toLowerCase()] ?? null;
+
+/** Seçili diller arasındaki cümle dilleri (en, tr), seçim sırasına göre. */
+export const exampleLangs = (langs: Lang[]): ('en' | 'tr')[] =>
+  langs.filter((l): l is 'en' | 'tr' => l === 'en' || l === 'tr');

@@ -70,7 +70,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         ))}
       </Card>
 
-      <Card icon="grid" title="Yerleşim" hint="Diller yan yana (Örn. thousand  bin) ya da alt alta">
+      <Card icon="grid" title="Yerleşim" hint="Kelimeler yan yana (thousand | bin), altında çizgi ve örnek cümleler alt alta">
         <Row>
           <Chip accent={t.accent} label="Yan yana" on={st.layout === 'row'} onPress={() => update({ layout: 'row' })} />
           <Chip accent={t.accent} label="Alt alta" on={st.layout === 'column'} onPress={() => update({ layout: 'column' })} />
@@ -80,7 +80,17 @@ export function Look({ st, t, update, pro }: ScreenProps) {
           <Chip accent={t.accent} label="Oklar açık" on={st.showArrows} onPress={() => update({ showArrows: true })} />
           <Chip accent={t.accent} label="Oklar kapalı" on={!st.showArrows} onPress={() => update({ showArrows: false })} />
         </Row>
-        <Text style={[l.label, { marginTop: 10 }]}>Widget'taki ‹ › oklarına dokununca önceki / sıradaki kelime gelir.</Text>
+        <View style={{ height: 12 }} />
+        <Row>
+          <Chip accent={t.accent} label="Örnek cümle açık" on={st.showExamples} onPress={() => update({ showExamples: true })} />
+          <Chip accent={t.accent} label="Örnek cümle kapalı" on={!st.showExamples} onPress={() => update({ showExamples: false })} />
+        </Row>
+        <View style={{ height: 12 }} />
+        <Row>
+          <Chip accent={t.accent} label="Çizgiler açık" on={st.showLines} onPress={() => update({ showLines: true })} />
+          <Chip accent={t.accent} label="Çizgiler kapalı" on={!st.showLines} onPress={() => update({ showLines: false })} />
+        </Row>
+        <Text style={[l.label, { marginTop: 10 }]}>‹ › oklarına dokununca önceki / sıradaki kelime gelir. Örnek cümle yalnızca widget yeterince yüksekse görünür: widget'ı uzun basıp büyüt.</Text>
       </Card>
 
       <Card icon="brush" title="Yazı stili">

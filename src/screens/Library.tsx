@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
-import { LANGS, LEVEL_LABEL, WORDS, hasAll, tx } from '../words';
+import { LANGS, LEVEL_LABEL, WORDS, exampleFor, exampleLangs, hasAll, tx } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
 import { Card } from '../ui';
@@ -36,6 +36,13 @@ export function Library({ st, pro }: ScreenProps) {
             {st.langs.map((l, idx) => (
               <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{tx(w, l)}</Text>
             ))}
+            {st.showExamples && exampleFor(w) ? (
+              <View style={s.examples}>
+                {exampleLangs(st.langs).map((l) => (
+                  <Text key={l} style={[s.example, { color: langColor(st, l) }]}>{exampleFor(w)![l]}</Text>
+                ))}
+              </View>
+            ) : null}
             <Text style={s.level}>{w.level}</Text>
           </Card>
           {(i + 1) % 25 === 0 && <AdBanner pro={pro} />}
@@ -55,6 +62,8 @@ const s = StyleSheet.create({
   input: { backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, borderRadius: 16, color: '#fff', paddingHorizontal: 16, paddingVertical: 12, fontSize: 16, marginBottom: 14 },
   main: { fontSize: 22, fontWeight: '800' },
   rest: { fontSize: 17, fontWeight: '700', marginTop: 2 },
+  examples: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.14)', marginTop: 10, paddingTop: 8, gap: 2 },
+  example: { fontStyle: 'italic', fontSize: 14, lineHeight: 20 },
   level: { color: C.muted, fontSize: 11, marginTop: 8, letterSpacing: 1 },
   empty: { color: C.muted, textAlign: 'center', marginVertical: 16 },
 });

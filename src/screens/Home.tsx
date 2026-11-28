@@ -4,7 +4,7 @@ import { getWidgetInfo } from 'react-native-android-widget';
 import { addWidgetToHome } from '../widget/pin';
 import { AdBanner } from '../ads';
 import { LinearGradient } from 'expo-linear-gradient';
-import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level, tx } from '../words';
+import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level, exampleFor, exampleLangs, tx } from '../words';
 import { LANG_COLORS, C } from '../theme';
 import { formatWord } from '../scheduler';
 import { wordAt } from '../wordPicker';
@@ -68,6 +68,13 @@ export function Home({ st, t, update, pro, count }: ScreenProps & { count: numbe
         {st.langs.slice(1).map((l) => (
           <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
         ))}
+        {st.showExamples && w && exampleFor(w) ? (
+          <View style={h.heroExamples}>
+            {exampleLangs(st.langs).map((l) => (
+              <Text key={l} style={[h.heroExample, { color: langColor(st, l) }]}>{exampleFor(w)![l]}</Text>
+            ))}
+          </View>
+        ) : null}
       </LinearGradient>
 
       <Card icon="eye" title="Nasıl görünsün?" hint="İkisi aynı anda açık olabilir. İstersen yalnızca birini kullan.">
@@ -190,6 +197,8 @@ const h = StyleSheet.create({
   divider: { height: 1, backgroundColor: 'rgba(255,255,255,0.12)', marginVertical: 14 },
   smallBtn: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 14 },
   smallBtnText: { color: '#fff', fontWeight: '800' },
+  heroExamples: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.3)', marginTop: 12, paddingTop: 10, gap: 4 },
+  heroExample: { fontStyle: 'italic', fontWeight: '600', fontSize: 15, lineHeight: 21, textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 4 },
   rowBetween: { flexDirection: 'row', alignItems: 'center' },
   rowTitle: { color: C.text, fontSize: 17, fontWeight: '700' },
   rowHint: { color: C.muted, fontSize: 13, marginTop: 4 },

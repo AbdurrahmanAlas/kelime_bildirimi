@@ -34,9 +34,9 @@
               "label": "Kelime Bildirimi",
               "description": "Günün kelimesini ana ekranda ve kilit ekranında göster",
               "minWidth": "250dp",
-              "minHeight": "110dp",
+              "minHeight": "140dp",
               "targetCellWidth": 4,
-              "targetCellHeight": 2,
+              "targetCellHeight": 3,
               "resizeMode": "horizontal|vertical",
               "widgetCategory": "home_screen|keyguard",
               "updatePeriodMillis": 1800000

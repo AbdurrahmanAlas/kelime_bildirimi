@@ -1,0 +1,391 @@
+single|I am a single child.|Ben tek çocuğum.
+sing|I like to sing in the shower.|Duşta şarkı söylemeyi severim.
+moment|Wait a moment, please.|Bir an bekle, lütfen.
+yarn|She knits with red yarn.|O, kırmızı iplikle örgü örüyor.
+own|I have my own room.|Kendi odam var.
+somebody|Somebody is at the door.|Kapıda biri var.
+score|What is the score?|Skor kaç?
+realize|I didn't realize it was late.|Geç olduğunu fark etmedim.
+present|The present situation is difficult.|Mevcut durum zor.
+site|The building site is very big.|İnşaat alanı çok büyük.
+why|Why are you late?|Neden geç kaldın?
+throughout|It rained throughout the day.|Gün boyunca yağmur yağdı.
+those|Those books are mine.|O kitaplar benim.
+someone|Someone called you.|Biri seni aradı.
+record|I record my voice.|Sesimi kaydediyorum.
+option|You have two options.|İki seçeneğin var.
+system|The system is very simple.|Sistem çok basit.
+property|He owns a lot of property.|Onun çok mülkü var.
+shoot|The photographer shoots a film.|Fotoğrafçı bir film çekiyor.
+per|The ticket costs ten euros per person.|Bilet kişi başı on euro.
+youth|Youth is a beautiful time.|Gençlik güzel bir zamandır.
+scene|The scene was very funny.|Sahne çok komikti.
+remain|Please remain seated.|Lütfen oturmaya devam edin.
+still|I am still waiting.|Hala bekliyorum.
+okay|Is it okay if I open the window?|Pencereyi açsam olur mu?
+require|This job requires patience.|Bu iş sabır gerektirir.
+worker|The worker is very tired.|İşçi çok yorgun.
+response|I am waiting for your response.|Cevabını bekliyorum.
+our|This is our house.|Bu bizim evimiz.
+thus|He was late, thus he missed the bus.|Geç kaldı, böylece otobüsü kaçırdı.
+safe|The city is very safe.|Şehir çok güvenli.
+off|Turn off the light.|Işığı kapat.
+style|I like your style.|Tarzını beğeniyorum.
+subject|My favorite subject is history.|En sevdiğim konu tarihtir.
+national|It is a national holiday.|Bu ulusal bir tatil.
+through|We walked through the park.|Parkın içinden yürüdük.
+sure|I am sure about it.|Bundan eminim.
+strong|He is very strong.|O çok güçlü.
+toward|She walks toward the door.|O, kapıya doğru yürüyor.
+protect|Protect your eyes from the sun.|Gözlerini güneşten koru.
+offer|They offer free breakfast.|Ücretsiz kahvaltı sunuyorlar.
+public|The park is open to the public.|Park halka açık.
+recognize|I didn't recognize her.|Onu tanıyamadım.
+visit|I will visit my aunt.|Teyzemi ziyaret edeceğim.
+recently|I recently moved here.|Geçenlerde buraya taşındım.
+they|They are my neighbours.|Onlar benim komşularım.
+south|The weather is warm in the south.|Güneyde hava ılıktır.
+prove|You must prove it.|Bunu kanıtlamalısın.
+notice|Did you notice the sign?|Tabelayı fark ettin mi?
+so|It was cold, so we stayed home.|Hava soğuktu, bu yüzden evde kaldık.
+not|I do not like fish.|Balığı sevmem.
+plant|Water the plant every day.|Bitkiyi her gün sula.
+pass|Did you pass the exam?|Sınavı geçtin mi?
+party|We have a party on Saturday.|Cumartesi bir partimiz var.
+sort|What sort of music do you like?|Ne tür müzik seversin?
+method|This method works well.|Bu yöntem iyi çalışıyor.
+politics|He is interested in politics.|O, siyasetle ilgileniyor.
+miss|I miss my friends.|Arkadaşlarımı özlüyorum.
+mission|The mission was successful.|Misyon başarılıydı.
+weapon|A knife can be a weapon.|Bir bıçak silah olabilir.
+zebra|The zebra has black and white stripes.|Zebranın siyah beyaz çizgileri var.
+trial|The trial starts tomorrow.|Deneme yarın başlıyor.
+really|I really like this song.|Bu şarkıyı gerçekten seviyorum.
+season|Summer is my favorite season.|Yaz en sevdiğim mevsim.
+say|What did you say?|Ne dedin?
+seek|They seek help.|Yardım arıyorlar.
+suffer|Many people suffer from pain.|Birçok insan ağrıdan acı çekiyor.
+task|This is an easy task.|Bu kolay bir görev.
+professor|The professor teaches history.|Profesör tarih öğretiyor.
+program|I watch a program on television.|Televizyonda bir program izliyorum.
+surface|The surface of the table is clean.|Masanın yüzeyi temiz.
+travel|I love to travel.|Seyahat etmeyi severim.
+without|I drink tea without sugar.|Çayı şekersiz içerim.
+much|I don't have much time.|Fazla zamanım yok.
+within|I will call you within an hour.|Seni bir saat içinde arayacağım.
+scientist|The scientist works in a lab.|Bilim insanı laboratuvarda çalışıyor.
+wish|I wish you good luck.|Sana bol şans diliyorum.
+wear|I wear a coat in winter.|Kışın mont giyerim.
+watch|I watch television at night.|Geceleri televizyon izlerim.
+soon|I will be home soon.|Yakında evde olacağım.
+step|Take one step forward.|Bir adım ileri at.
+wall|There is a picture on the wall.|Duvarda bir resim var.
+rock|The rock is very heavy.|Kaya çok ağır.
+thank|I thank you for your help.|Yardımın için sana teşekkür ederim.
+true|That is true.|Bu doğru.
+operation|The operation was successful.|Ameliyat başarılıydı.
+such|It was such a nice day.|Çok güzel bir gündü.
+physical|Physical exercise is healthy.|Fiziksel egzersiz sağlıklıdır.
+natural|It is a natural process.|Bu doğal bir süreç.
+zodiac|My zodiac sign is Leo.|Burcum Aslan.
+meet|Nice to meet you.|Tanıştığıma memnun oldum.
+probably|He is probably at home.|O muhtemelen evde.
+medical|She needs medical help.|Onun tıbbi yardıma ihtiyacı var.
+short|The film is very short.|Film çok kısa.
+measure|Measure the table, please.|Masayı ölç, lütfen.
+mean|What does this word mean?|Bu kelime ne anlama geliyor?
+people|Many people live here.|Burada çok insan yaşıyor.
+special|Today is a special day.|Bugün özel bir gün.
+republican|He is a republican.|O bir cumhuriyetçi.
+talk|We talk every day.|Her gün konuşuyoruz.
+nor|He neither smokes nor drinks.|O ne sigara içer ne de içki.
+provide|The hotel provides breakfast.|Otel kahvaltı sağlıyor.
+might|It might rain tomorrow.|Yarın yağmur yağabilir.
+them|I called them yesterday.|Onları dün aradım.
+zoom|Please zoom in on the map.|Lütfen haritaya yakınlaş.
+produce|The farm produces milk.|Çiftlik süt üretiyor.
+side|He sits on my left side.|O, benim sol tarafımda oturuyor.
+stage|The singer is on the stage.|Şarkıcı sahnede.
+popular|This song is very popular.|Bu şarkı çok popüler.
+practice|I practice English every day.|Her gün İngilizce pratik yaparım.
+sell|They sell fresh bread.|Taze ekmek satıyorlar.
+shake|Shake the bottle first.|Önce şişeyi salla.
+share|Let's share the cake.|Pastayı paylaşalım.
+she|She is a doctor.|O bir doktor.
+put|Put the book on the table.|Kitabı masanın üstüne koy.
+think|I think it is a good idea.|Bence bu iyi bir fikir.
+nation|The whole nation is happy.|Bütün ulus mutlu.
+wrong|That answer is wrong.|O cevap yanlış.
+network|The network is very slow.|Ağ çok yavaş.
+none|None of them came.|Hiçbiri gelmedi.
+whatever|You can eat whatever you want.|Ne istersen yiyebilirsin.
+organization|She works for an organization.|O bir organizasyonda çalışıyor.
+only|I have only one brother.|Sadece bir erkek kardeşim var.
+out|He went out.|O dışarı çıktı.
+region|This region is very beautiful.|Bu bölge çok güzel.
+other|I have no other plans.|Başka planım yok.
+would|I would like some tea.|Biraz çay isterim.
+value|The value of the house is high.|Evin değeri yüksek.
+outside|The children play outside.|Çocuklar dışarıda oynuyor.
+reduce|We must reduce the cost.|Maliyeti azaltmalıyız.
+name|What is your name?|Adın ne?
+structure|The structure of the bridge is strong.|Köprünün yapısı sağlam.
+then|First read, then write.|Önce oku, sonra yaz.
+state|The state of the road is bad.|Yolun durumu kötü.
+mind|Do you mind if I sit here?|Burada oturmamın sakıncası var mı?
+painting|The painting is beautiful.|Resim çok güzel.
+set|Set the table, please.|Masayı kur, lütfen.
+speak|Do you speak English?|İngilizce konuşuyor musun?
+my|This is my bag.|Bu benim çantam.
+partner|He is my business partner.|O benim iş ortağım.
+whom|Whom did you call?|Kimi aradın?
+suddenly|Suddenly, it started to rain.|Aniden yağmur başladı.
+serious|This is a serious problem.|Bu ciddi bir sorun.
+participant|Each participant gets a gift.|Her katılımcı bir hediye alır.
+yet|I haven't finished yet.|Henüz bitirmedim.
+position|What is your position at work?|İşteki pozisyonun nedir?
+six|I wake up at six.|Altıda uyanırım.
+process|Learning is a slow process.|Öğrenmek yavaş bir süreçtir.
+reveal|He revealed the secret.|O sırrı ortaya çıkardı.
+paper|I need a sheet of paper.|Bir kağıda ihtiyacım var.
+more|I want more water.|Daha fazla su istiyorum.
+zoology|She studies zoology.|O hayvan bilimi okuyor.
+southern|He lives in southern Turkey.|O, güney Türkiye'de yaşıyor.
+that|That is my house.|O benim evim.
+size|What size are your shoes?|Ayakkabı numaran kaç?
+some|I need some water.|Biraz suya ihtiyacım var.
+space|There is no space in the car.|Arabada yer yok.
+sound|I heard a strange sound.|Garip bir ses duydum.
+most|Most people like music.|Çoğu insan müziği sever.
+seven|I have seven cousins.|Yedi kuzenim var.
+nearly|It is nearly midnight.|Neredeyse gece yarısı.
+religious|They are a religious family.|Onlar dindar bir aile.
+too|The coffee is too hot.|Kahve çok sıcak.
+part|This is the best part of the film.|Bu filmin en iyi kısmı.
+pull|Pull the door, don't push.|Kapıyı çek, itme.
+quite|It is quite cold today.|Bugün oldukça soğuk.
+open|The shop is open.|Dükkan açık.
+rich|He is a rich man.|O zengin bir adam.
+radio|I listen to the radio in the car.|Arabada radyo dinlerim.
+professional|She is a professional singer.|O profesyonel bir şarkıcı.
+type|What type of music do you like?|Ne tür müzik seversin?
+quality|The quality of this shirt is good.|Bu gömleğin kalitesi iyi.
+voice|She has a beautiful voice.|Onun güzel bir sesi var.
+occur|Accidents occur every day.|Kazalar her gün meydana gelir.
+pressure|I feel pressure at work.|İşte baskı hissediyorum.
+these|These apples are fresh.|Bu elmalar taze.
+thing|What is that thing?|O şey nedir?
+parent|Every parent loves their child.|Her ebeveyn çocuğunu sever.
+note|Take a note, please.|Bir not al, lütfen.
+production|The production of cars is growing.|Araba üretimi artıyor.
+skin|She has soft skin.|Onun yumuşak bir cildi var.
+sense|I have no sense of direction.|Yön duygum yok.
+service|The service in this restaurant is great.|Bu restoranın servisi harika.
+shoulder|My shoulder hurts.|Omzum ağrıyor.
+personal|This is a personal matter.|Bu kişisel bir mesele.
+pick|Pick a card.|Bir kart seç.
+though|Though it was late, we kept talking.|Geç olmasına rağmen konuşmaya devam ettik.
+thought|That is a nice thought.|Bu güzel bir düşünce.
+tell|Tell me a story.|Bana bir hikaye anlat.
+until|Wait until five.|Beşe kadar bekle.
+yourself|Believe in yourself.|Kendine inan.
+treat|Doctors treat patients.|Doktorlar hastaları tedavi eder.
+while|I read while I wait.|Beklerken okurum.
+simply|Simply add water.|Sadece su ekle.
+violence|Violence is never the answer.|Şiddet asla cevap değildir.
+several|I have several friends here.|Burada birkaç arkadaşım var.
+throw|Throw the ball to me.|Topu bana at.
+ready|Are you ready?|Hazır mısın?
+sit|Please sit down.|Lütfen otur.
+next|See you next week.|Gelecek hafta görüşürüz.
+same|We have the same bag.|Aynı çantamız var.
+save|Save your work.|Çalışmanı kaydet.
+media|The media reports the news.|Medya haberleri duyurur.
+play|The children play in the garden.|Çocuklar bahçede oynuyor.
+police|Call the police.|Polisi ara.
+reach|I can't reach the shelf.|Rafa ulaşamıyorum.
+town|He lives in a small town.|O küçük bir kasabada yaşıyor.
+move|Don't move.|Hareket etme.
+which|Which color do you like?|Hangi rengi seviyorsun?
+yelling|Stop yelling at me.|Bana bağırmayı bırak.
+military|He is in the military.|O askeriyede.
+themselves|They did it themselves.|Bunu kendileri yaptı.
+owner|The owner of the shop is kind.|Dükkanın sahibi nazik.
+who|Who is that man?|O adam kim?
+truth|Tell me the truth.|Bana doğruyu söyle.
+source|The river is a source of water.|Nehir bir su kaynağıdır.
+test|We have a test tomorrow.|Yarın bir testimiz var.
+prevent|Exercise can prevent illness.|Egzersiz hastalığı önleyebilir.
+president|The president gave a speech.|Devlet başkanı bir konuşma yaptı.
+staff|The hotel staff is friendly.|Otelin personeli samimi.
+use|Can I use your phone?|Telefonunu kullanabilir miyim?
+wait|Wait for me here.|Beni burada bekle.
+walk|I walk to school.|Okula yürürüm.
+senior|He is a senior manager.|O kıdemli bir müdür.
+need|I need your help.|Yardımına ihtiyacım var.
+your|Is this your bag?|Bu senin çantan mı?
+modern|It is a modern building.|Bu modern bir bina.
+push|Push the door.|Kapıyı it.
+their|This is their house.|Bu onların evi.
+on|The book is on the table.|Kitap masanın üstünde.
+role|He plays an important role.|O önemli bir rol oynuyor.
+what|What is your name?|Adın ne?
+western|He likes western music.|O batı müziğini seviyor.
+report|I wrote a report.|Bir rapor yazdım.
+road|The road is very long.|Yol çok uzun.
+north|It is cold in the north.|Kuzeyde hava soğuktur.
+way|Which way is the station?|İstasyon hangi yönde?
+send|Send me a message.|Bana bir mesaj gönder.
+rest|You need to rest.|Dinlenmen gerekiyor.
+top|The cat is on the top of the car.|Kedi arabanın üstünde.
+total|The total price is fifty euros.|Toplam fiyat elli euro.
+read|I read the newspaper every morning.|Her sabah gazete okurum.
+something|I want to eat something.|Bir şey yemek istiyorum.
+rise|The sun rises in the east.|Güneş doğudan doğar.
+recent|Her recent film is great.|Onun son filmi harika.
+performance|The performance was wonderful.|Gösteri harikaydı.
+see|I can see the mountain.|Dağı görebiliyorum.
+story|She told a funny story.|O komik bir hikaye anlattı.
+where|Where do you live?|Nerede yaşıyorsun?
+wife|His wife is a teacher.|Onun karısı bir öğretmen.
+prepare|I prepare dinner at six.|Altıda akşam yemeğini hazırlarım.
+over|The game is over.|Oyun bitti.
+spend|I spend a lot of time here.|Burada çok zaman harcıyorum.
+range|The shop has a wide range of products.|Dükkanın geniş bir ürün yelpazesi var.
+person|She is a very kind person.|O çok nazik bir insan.
+official|It is an official document.|Bu resmi bir belge.
+perform|They perform at the theater.|Tiyatroda sahne alıyorlar.
+suggest|I suggest we go early.|Erken gitmemizi öneririm.
+successful|He is a successful man.|O başarılı bir adam.
+win|Our team wants to win.|Takımımız kazanmak istiyor.
+plan|We have a plan for the weekend.|Hafta sonu için bir planımız var.
+similar|Our ideas are similar.|Fikirlerimiz benzer.
+point|That is a good point.|Bu iyi bir nokta.
+rather|I would rather stay at home.|Evde kalmayı tercih ederim.
+policy|The company has a new policy.|Şirketin yeni bir politikası var.
+others|Help others when you can.|Yapabildiğinde başkalarına yardım et.
+rate|The rate of growth is high.|Büyüme oranı yüksek.
+significant|There is a significant difference.|Önemli bir fark var.
+represent|The flag represents our country.|Bayrak ülkemizi temsil eder.
+write|I write a letter every month.|Her ay bir mektup yazarım.
+whose|Whose bag is this?|Bu kimin çantası?
+wide|The river is very wide.|Nehir çok geniş.
+or|Do you want tea or coffee?|Çay mı kahve mi istersin?
+support|Thank you for your support.|Desteğin için teşekkürler.
+sister|My sister is a nurse.|Kız kardeşim hemşire.
+onto|The cat jumped onto the table.|Kedi masanın üstüne atladı.
+remove|Remove your shoes, please.|Ayakkabılarını çıkar, lütfen.
+situation|The situation is difficult.|Durum zor.
+product|This product is very popular.|Bu ürün çok popüler.
+movement|The movement of the train is slow.|Trenin hareketi yavaş.
+weight|What is your weight?|Kilon kaç?
+teach|She teaches English.|O İngilizce öğretiyor.
+model|He is a fashion model.|O bir moda modeli.
+nothing|There is nothing in the box.|Kutuda hiçbir şey yok.
+seem|You seem tired.|Yorgun görünüyorsun.
+soldier|The soldier is very brave.|Asker çok cesur.
+usually|I usually wake up at seven.|Genellikle yedide uyanırım.
+quickly|Please come quickly.|Lütfen çabuk gel.
+zeppelin|The zeppelin flew over the city.|Zeplin şehrin üzerinden uçtu.
+power|The power is out.|Elektrik gitti.
+pay|I pay by card.|Kartla öderim.
+real|Is this real gold?|Bu gerçek altın mı?
+phone|My phone is on the table.|Telefonum masanın üstünde.
+period|The period of the course is three months.|Kursun süresi üç ay.
+stay|We stay at a hotel.|Bir otelde kalıyoruz.
+standard|This is the standard price.|Bu standart fiyat.
+start|The lesson starts at nine.|Ders dokuzda başlıyor.
+trade|The country has strong trade.|Ülkenin güçlü bir ticareti var.
+third|This is my third visit.|Bu benim üçüncü ziyaretim.
+with|I live with my family.|Ailemle yaşıyorum.
+tonight|What are you doing tonight?|Bu gece ne yapıyorsun?
+mention|Don't mention it.|Lafı bile olmaz.
+trip|We went on a trip.|Bir geziye çıktık.
+trouble|I am in trouble.|Başım dertte.
+member|He is a member of the club.|O kulübün bir üyesi.
+stock|The shop has a lot of stock.|Dükkanın çok stoğu var.
+positive|Be positive!|Pozitif ol!
+under|The cat is under the table.|Kedi masanın altında.
+zoo|We visited the zoo.|Hayvanat bahçesini gezdik.
+study|I study at the library.|Kütüphanede ders çalışıyorum.
+upon|Once upon a time, there was a king.|Bir zamanlar bir kral vardı.
+middle|He is in the middle of the room.|O odanın ortasında.
+reflect|The mirror reflects the light.|Ayna ışığı yansıtır.
+relate|The two things relate to each other.|Bu iki şey birbiriyle ilişkilidir.
+sign|Please sign here.|Lütfen buraya imzala.
+statement|He made a short statement.|O kısa bir açıklama yaptı.
+raise|Raise your hand.|Elini kaldır.
+west|The sun sets in the west.|Güneş batıda batar.
+zipper|The zipper on my bag is broken.|Çantamın fermuarı bozuk.
+training|The training lasts two weeks.|Eğitim iki hafta sürüyor.
+treatment|The treatment is working well.|Tedavi iyi çalışıyor.
+vote|Every citizen can vote.|Her vatandaş oy kullanabilir.
+turn|Turn left at the corner.|Köşeden sola dön.
+nice|She is a nice person.|O iyi bir insan.
+view|The view from the hotel is great.|Otelden manzara harika.
+when|When do you arrive?|Ne zaman varıyorsun?
+often|I often visit my grandmother.|Büyükannemi sık sık ziyaret ederim.
+order|I would like to order a coffee.|Bir kahve sipariş etmek istiyorum.
+wonder|I wonder where he is.|Nerede olduğunu merak ediyorum.
+this|This is my phone.|Bu benim telefonum.
+political|He has political ideas.|Onun siyasi fikirleri var.
+to|I go to school.|Okula gidiyorum.
+understand|I understand you.|Seni anlıyorum.
+various|There are various colors.|Çeşitli renkler var.
+stuff|I have a lot of stuff in my room.|Odamda çok eşya var.
+us|Come with us.|Bizimle gel.
+victim|The victim is in the hospital.|Kurban hastanede.
+poor|He is a poor man.|O fakir bir adam.
+reality|Reality is different.|Gerçeklik farklıdır.
+want|I want a glass of water.|Bir bardak su istiyorum.
+receive|I received a letter today.|Bugün bir mektup aldım.
+officer|The officer asked for my ID.|Memur kimliğimi istedi.
+mrs|Mrs Smith is my teacher.|Bayan Smith benim öğretmenim.
+specific|I need a specific answer.|Belirli bir cevaba ihtiyacım var.
+zombie|The film is about zombies.|Film zombiler hakkında.
+run|I run every morning.|Her sabah koşarım.
+we|We are friends.|Biz arkadaşız.
+mr|Mr Brown is our neighbour.|Bay Brown bizim komşumuz.
+stand|Please stand up.|Lütfen ayağa kalk.
+try|Try this cake.|Bu pastayı dene.
+son|Their son is ten years old.|Onların oğlu on yaşında.
+page|Open the book on page ten.|Kitabı onuncu sayfada aç.
+term|This is a difficult term.|Bu zor bir terim.
+once|I visit them once a month.|Onları ayda bir ziyaret ederim.
+together|We work together.|Birlikte çalışıyoruz.
+speech|His speech was very short.|Konuşması çok kısaydı.
+return|I return home at six.|Altıda eve dönerim.
+smile|She has a beautiful smile.|Onun güzel bir gülümsemesi var.
+thousand|The city has a thousand years of history.|Şehrin bin yıllık tarihi var.
+series|I watch a series every night.|Her gece bir dizi izlerim.
+you|You are my friend.|Sen benim arkadaşımsın.
+seat|Is this seat free?|Bu koltuk boş mu?
+take|Take your umbrella.|Şemsiyeni al.
+well|She speaks English well.|O iyi İngilizce konuşuyor.
+respond|Please respond to my email.|Lütfen e-postama cevap ver.
+since|I have lived here since 2010.|2010'dan beri burada yaşıyorum.
+race|He won the race.|O yarışı kazandı.
+remember|I remember my first day at school.|Okuldaki ilk günümü hatırlıyorum.
+stop|Stop the car, please.|Arabayı durdur, lütfen.
+tend|I tend to wake up early.|Erken uyanmaya meyilliyim.
+me|Call me tomorrow.|Beni yarın ara.
+rule|This is an important rule.|Bu önemli bir kural.
+particular|Is there a particular reason?|Belirli bir sebep var mı?
+million|The city has a million people.|Şehirde bir milyon insan var.
+show|The show starts at eight.|Gösteri sekizde başlıyor.
+store|There is a store near my house.|Evimin yakınında bir mağaza var.
+movie|We watched a good movie.|İyi bir film izledik.
+security|Security is very important.|Güvenlik çok önemlidir.
+should|You should drink more water.|Daha çok su içmelisin.
+section|Read the first section.|İlk bölümü oku.
+yearly|It is a yearly event.|Bu yıllık bir etkinlik.
+serve|They serve breakfast until ten.|Ona kadar kahvaltı servis ediyorlar.
+player|He is a good football player.|O iyi bir futbolcu.
+myself|I made it myself.|Bunu kendim yaptım.
+pretty|She is a pretty girl.|O güzel bir kız.
+tough|It was a tough day.|Zor bir gündü.
+social|He has a good social life.|Onun iyi bir sosyal hayatı var.
+office|My office is on the second floor.|Ofisim ikinci katta.
+particularly|I like fruit, particularly oranges.|Meyveyi severim, özellikle portakalı.
+yard|The children play in the yard.|Çocuklar avluda oynuyor.
+perhaps|Perhaps we can go tomorrow.|Belki yarın gidebiliriz.
