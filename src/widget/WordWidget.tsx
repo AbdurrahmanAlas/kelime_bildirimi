@@ -2,7 +2,7 @@ import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
 import { Word, tx } from '../words';
-import { MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, langColor } from '../appearance';
+import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
 
 type Hex = `#${string}`;
 
@@ -11,9 +11,9 @@ function Arrow({ label, action }: { label: string; action: 'PREV' | 'NEXT' }) {
     <FlexWidget
       clickAction={action}
       style={{
-        width: 36,
-        height: 36,
-        borderRadius: 18,
+        width: ARROW_DP,
+        height: ARROW_DP,
+        borderRadius: ARROW_DP / 2,
         backgroundColor: '#FFFFFF2E',
         alignItems: 'center',
         justifyContent: 'center',
@@ -26,7 +26,7 @@ function Arrow({ label, action }: { label: string; action: 'PREV' | 'NEXT' }) {
 
 // Son N kelime: en yenisi büyük ve parlak, eskileri küçük ve soluk. Okla ileri/geri gidilir.
 // Tüm görünüm (boyut, renk, arka plan, yerleşim) uygulamadaki ayarlardan gelir.
-export function WordWidget({ words, settings }: { words: Word[]; settings: Settings }) {
+export function WordWidget({ words, settings, widthDp = 300 }: { words: Word[]; settings: Settings; widthDp?: number }) {
   const langs = settings.langs;
   const [main, ...rest] = langs;
   const bg = bgSpec(settings);
@@ -43,6 +43,7 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
   const k = settings.fontScale;
   const row = settings.layout === 'row';
   const justify = align === 'center' ? 'center' : 'flex-start';
+  const room = textRoom(widthDp, settings.showArrows);
 
   const renderWord = (word: Word, i: number) => {
     const newest = i === 0;
@@ -51,6 +52,11 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
     const color = (l: string) => `${langColor(settings, l as any)}${fade}` as Hex;
 
     if (row) {
+      const gap = 14 * Math.max(0, langs.length - 1);
+      const fit = fitScale(
+        langs.map((l, idx) => ({ text: tx(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
+        k, room, gap,
+      );
       return (
         <FlexWidget
           key={word.en}
@@ -61,8 +67,9 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
               key={l}
               text={tx(word, l)}
               maxLines={1}
+              truncate="END"
               style={{
-                fontSize: Math.round((idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale),
+                fontSize: Math.round((idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit),
                 fontWeight: 'bold',
                 color: color(l),
                 ...shadow,
@@ -72,6 +79,7 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
         </FlexWidget>
       );
     }
+    const colFit = (l: string, size: number) => fitScale([{ text: tx(word, l as any), size: size * scale }], k, room);
     return (
       <FlexWidget
         key={word.en}
@@ -80,14 +88,14 @@ export function WordWidget({ words, settings }: { words: Word[]; settings: Setti
         <TextWidget
           text={tx(word, main)}
           maxLines={newest ? 2 : 1}
-          style={{ fontSize: Math.round(MAIN_SIZE * k * scale), fontWeight: 'bold', textAlign: align, color: color(main), ...shadow }}
+          style={{ fontSize: Math.round(MAIN_SIZE * k * scale * colFit(main, MAIN_SIZE)), fontWeight: 'bold', textAlign: align, color: color(main), ...shadow }}
         />
         {rest.map((l) => (
           <TextWidget
             key={l}
             text={tx(word, l)}
             maxLines={1}
-            style={{ fontSize: Math.round(REST_SIZE * k * scale), fontWeight: 'bold', textAlign: align, color: color(l), ...shadow }}
+            style={{ fontSize: Math.round(REST_SIZE * k * scale * colFit(l, REST_SIZE)), fontWeight: 'bold', textAlign: align, color: color(l), ...shadow }}
           />
         ))}
       </FlexWidget>

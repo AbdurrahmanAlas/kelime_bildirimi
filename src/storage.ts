@@ -25,6 +25,7 @@ export type Settings = {
   align: 'left' | 'center';
   dataVersion?: number;   // veri/ayar geçişleri için
   seed?: number;          // cihaza özel karıştırma tohumu
+  onboarded?: boolean;    // ilk açılış sihirbazı tamamlandı mı
 };
 
 export const DEFAULTS: Settings = {
@@ -46,6 +47,7 @@ export const DEFAULTS: Settings = {
   showArrows: true,
   align: 'center',
   dataVersion: 2,
+  onboarded: false,
 };
 
 const KEY = 'settings.v1';
@@ -70,6 +72,8 @@ export async function loadSettings(): Promise<Settings> {
     return fresh;
   }
   const saved = { ...DEFAULTS, ...JSON.parse(raw) } as Settings;
+  // Sihirbaz eklenmeden önce kurulum yapmış kullanıcılara gösterilmez
+  if (JSON.parse(raw).onboarded === undefined) saved.onboarded = true;
   if (!saved.seed) {
     saved.seed = Math.floor(Math.random() * 2147483647);
     await AsyncStorage.setItem(KEY, JSON.stringify(saved));

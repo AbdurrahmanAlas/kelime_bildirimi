@@ -33,11 +33,11 @@ export function Look({ st, t, update, pro }: ScreenProps) {
 
       <WidgetPreview st={st} words={words} />
 
-      <Card title="Yazı boyutu" hint="Widget ve önizlemedeki yazıları büyütüp küçültür">
+      <Card icon="text" title="Yazı boyutu" hint="Widget ve önizlemedeki yazıları büyütüp küçültür">
         <Stepper valueText={`%${pct}`} onMinus={() => setScale(st.fontScale - 0.1)} onPlus={() => setScale(st.fontScale + 0.1)} />
       </Card>
 
-      <Card title="Widget arka planı">
+      <Card icon="color-fill" title="Widget arka planı">
         <Row>
           {BGS.map((b) => (
             <Chip key={b.id} accent={t.accent} label={b.label} on={st.widgetBg === b.id} onPress={() => update({ widgetBg: b.id })} />
@@ -60,7 +60,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         )}
       </Card>
 
-      <Card title="Dil renkleri" hint="Her dil için ayrı renk seç">
+      <Card icon="color-palette" title="Dil renkleri" hint="Her dil için ayrı renk seç">
         {st.langs.map((code) => (
           <View key={code} style={{ marginBottom: 14 }}>
             <Text style={[l.langName, { color: langColor(st, code) }]}>{names[code]}</Text>
@@ -70,7 +70,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         ))}
       </Card>
 
-      <Card title="Yerleşim" hint="Diller yan yana (Örn. thousand  bin) ya da alt alta">
+      <Card icon="grid" title="Yerleşim" hint="Diller yan yana (Örn. thousand  bin) ya da alt alta">
         <Row>
           <Chip accent={t.accent} label="Yan yana" on={st.layout === 'row'} onPress={() => update({ layout: 'row' })} />
           <Chip accent={t.accent} label="Alt alta" on={st.layout === 'column'} onPress={() => update({ layout: 'column' })} />
@@ -83,7 +83,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         <Text style={[l.label, { marginTop: 10 }]}>Widget'taki ‹ › oklarına dokununca önceki / sıradaki kelime gelir.</Text>
       </Card>
 
-      <Card title="Yazı stili">
+      <Card icon="brush" title="Yazı stili">
         <Row>
           <Chip accent={t.accent} label="Gölge açık" on={st.shadow} onPress={() => update({ shadow: true })} />
           <Chip accent={t.accent} label="Gölge kapalı" on={!st.shadow} onPress={() => update({ shadow: false })} />
@@ -95,7 +95,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         </Row>
       </Card>
 
-      <Card title="Tema" hint="Uygulama, renkli widget ve bildirim vurgu rengi">
+      <Card icon="sparkles" title="Tema" hint="Uygulama, renkli widget ve bildirim vurgu rengi">
         <View style={l.themes}>
           {THEMES.map((th) => (
             <Pressable key={th.id} onPress={() => update({ theme: th.id as ThemeId })} style={l.themeItem}>
@@ -107,7 +107,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         </View>
       </Card>
 
-      <Card title="Widget nasıl eklenir?"
+      <Card icon="help-circle" title="Widget nasıl eklenir?"
         hint="Ana ekranda boş bir yere uzun bas → Widget'lar → Kelime Bildirimi. Android 16 ve üstünde kilit ekranına da eklenebilir." />
 
       <AdBanner pro={pro} />

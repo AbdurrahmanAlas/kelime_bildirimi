@@ -31,12 +31,15 @@ export function Library({ st, pro }: ScreenProps) {
       />
       <AdBanner pro={pro} />
       {shown.map((w, i) => (
-        <Card key={w.en + i}>
-          {st.langs.map((l, idx) => (
-            <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{tx(w, l)}</Text>
-          ))}
-          <Text style={s.level}>{w.level}</Text>
-        </Card>
+        <React.Fragment key={w.en + i}>
+          <Card>
+            {st.langs.map((l, idx) => (
+              <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{tx(w, l)}</Text>
+            ))}
+            <Text style={s.level}>{w.level}</Text>
+          </Card>
+          {(i + 1) % 25 === 0 && <AdBanner pro={pro} />}
+        </React.Fragment>
       ))}
       {shown.length === 0 && <Text style={s.empty}>Sonuç bulunamadı.</Text>}
       {pool.length > shown.length && !q && (

@@ -15,6 +15,7 @@ import { Home } from './src/screens/Home';
 import { Look } from './src/screens/Look';
 import { Library } from './src/screens/Library';
 import { More } from './src/screens/More';
+import { Onboarding } from './src/screens/Onboarding';
 
 type Tab = 'home' | 'look' | 'words' | 'more';
 const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [
@@ -86,6 +87,14 @@ function Main() {
   if (!ready) return null;
   const t = themeOf(st.theme);
   const props = { st, t, update, pro };
+  if (!st.onboarded) {
+    return (
+      <>
+        <StatusBar style="light" />
+        <Onboarding {...props} onDone={refreshStatus} />
+      </>
+    );
+  }
   const onBuy = async () => {
     try { await buyPro(); } catch { Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.'); }
   };

@@ -26,7 +26,7 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
     <>
       <Text style={s.title}>Ayarlar</Text>
 
-      <Card title={pro ? 'Pro · Reklamlar kapalı' : 'Reklamları kaldır'}
+      <Card icon="diamond" title={pro ? 'Pro · Reklamlar kapalı' : 'Reklamları kaldır'}
         hint={pro ? 'Desteğin için teşekkürler! Uygulamada reklam gösterilmiyor.' : 'Tek seferlik satın alma ile uygulama içindeki reklamlar kalıcı olarak kapanır.'}>
         {!pro && (
           <View style={s.btnRow}>
@@ -40,7 +40,7 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
         )}
       </Card>
 
-      <Card title="Bildirim durumu">
+      <Card icon="notifications" title="Bildirim durumu">
         <View style={s.statusRow}>
           <View style={[s.dot, { backgroundColor: granted ? C.success : C.danger }]} />
           <Text style={s.statusText}>{granted ? 'Bildirim izni verildi' : 'Bildirim izni yok'}</Text>
@@ -64,13 +64,13 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
         )}
       </Card>
 
-      <Card title="Hakkında">
+      <Card icon="information-circle" title="Hakkında">
         <Text style={s.small}>Kelime Bildirimi · Sürüm {appJson.expo.version}</Text>
         <Text style={s.small}>{WORDS.length} kelime · 5 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca)</Text>
         <Text style={s.small}>Kelimeler bildirim ve widget ile gün içinde sana gelir. İnternet gerekmez, hesap gerekmez.</Text>
       </Card>
 
-      <Card title="Gizlilik politikası">
+      <Card icon="shield-checkmark" title="Gizlilik politikası">
         <Pressable onPress={() => setShowPrivacy(!showPrivacy)}>
           <Text style={[s.link, { color: t.accent }]}>{showPrivacy ? 'Gizle' : 'Göster'}</Text>
         </Pressable>

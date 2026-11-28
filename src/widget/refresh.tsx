@@ -11,7 +11,7 @@ export async function refreshWidgets(settings: Settings) {
     const offset = await getOffset();
     await requestWidgetUpdate({
       widgetName: 'WordWidget',
-      renderWidget: () => <WordWidget words={recentWords(settings, new Date(), offset)} settings={settings} />,
+      renderWidget: (info) => <WordWidget words={recentWords(settings, new Date(), offset)} settings={settings} widthDp={info.width} />,
     });
   } catch {
     // widget eklenmemişse sessizce geç

@@ -39,3 +39,19 @@ export function bgSpec(s: Settings):
       return { kind: 'none' };
   }
 }
+
+// ── Taşmayı önleme: uzun kelimeler widget genişliğine sığacak şekilde küçültülür ──
+const CHAR_W = 0.6; // kalın yazıda ortalama karakter genişliği (yazı boyutuna oranı)
+export const ARROW_DP = 36;
+
+/** Widget içinde yazıya ayrılabilen genişlik (dp). */
+export function textRoom(widthDp: number, showArrows: boolean): number {
+  return Math.max(60, widthDp - 20 - 12 - (showArrows ? ARROW_DP * 2 : 0));
+}
+
+/** Satırdaki yazıların toplam tahmini genişliği, mevcut alana göre en fazla 1, en az 0.45 çarpan döner. */
+export function fitScale(parts: { text: string; size: number }[], k: number, room: number, gap = 0): number {
+  const need = parts.reduce((a, x) => a + CHAR_W * x.size * k * x.text.length, 0);
+  const avail = Math.max(30, room - gap);
+  return Math.max(0.45, Math.min(1, avail / Math.max(need, 1)));
+}

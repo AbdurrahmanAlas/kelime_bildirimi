@@ -17,5 +17,5 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
 
   const settings = await loadSettings();
   const offset = await getOffset();
-  props.renderWidget(<WordWidget words={recentWords(settings, new Date(), offset)} settings={settings} />);
+  props.renderWidget(<WordWidget words={recentWords(settings, new Date(), offset)} settings={settings} widthDp={props.widgetInfo.width} />);
 }

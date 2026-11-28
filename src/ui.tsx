@@ -1,13 +1,25 @@
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import { C } from './theme';
 
-export function Card({ title, hint, children }: { title?: string; hint?: string; children?: React.ReactNode }) {
+export function Card({ title, hint, icon, children }: {
+  title?: string; hint?: string; icon?: keyof typeof Ionicons.glyphMap; children?: React.ReactNode;
+}) {
   return (
     <View style={u.card}>
-      {title ? <Text style={u.cardTitle}>{title}</Text> : null}
-      {hint ? <Text style={u.cardHint}>{hint}</Text> : null}
-      {children ? <View style={{ marginTop: title || hint ? 12 : 0 }}>{children}</View> : null}
+      {title || hint ? (
+        <View style={u.head}>
+          {icon ? (
+            <View style={u.iconBox}><Ionicons name={icon} size={20} color="#fff" /></View>
+          ) : null}
+          <View style={{ flex: 1 }}>
+            {title ? <Text style={u.cardTitle}>{title}</Text> : null}
+            {hint ? <Text style={u.cardHint}>{hint}</Text> : null}
+          </View>
+        </View>
+      ) : null}
+      {children ? <View style={{ marginTop: title || hint ? 14 : 0 }}>{children}</View> : null}
     </View>
   );
 }
@@ -52,6 +64,8 @@ export function Row({ children }: { children: React.ReactNode }) {
 
 export const u = StyleSheet.create({
   card: { backgroundColor: C.card, borderRadius: 22, padding: 18, borderWidth: 1, borderColor: C.cardBorder, marginBottom: 14 },
+  head: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
+  iconBox: { width: 38, height: 38, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.12)', alignItems: 'center', justifyContent: 'center' },
   cardTitle: { color: C.text, fontSize: 17, fontWeight: '700' },
   cardHint: { color: C.muted, fontSize: 13, marginTop: 4, lineHeight: 18 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },

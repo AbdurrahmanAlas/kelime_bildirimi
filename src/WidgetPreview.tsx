@@ -3,7 +3,8 @@ import { StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
 import { Word, tx } from './words';
-import { MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, langColor } from './appearance';
+import { Dimensions } from 'react-native';
+import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from './appearance';
 
 /** Widget'ın telefonda nasıl görüneceğini, sahte bir duvar kâğıdı üstünde gösterir. */
 export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
@@ -16,15 +17,22 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     : {};
   const alignItems = st.align === 'center' ? 'center' : 'flex-start';
   const justify = st.align === 'center' ? 'center' : 'flex-start';
+  // Önizleme kutusunun yaklaşık genişliği (ekran - sayfa kenarları - duvar kâğıdı boşluğu)
+  const room = textRoom(Dimensions.get('window').width - 40 - 32, st.showArrows);
 
   const content = words.map((word, i) => {
     const scale = i === 0 ? 1 : 0.6;
     const fade = i === 0 ? '' : i === 1 ? 'CC' : '99';
     if (row) {
+      const gap = 14 * Math.max(0, st.langs.length - 1);
+      const fit = fitScale(
+        st.langs.map((l, idx) => ({ text: tx(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
+        k, room, gap,
+      );
       return (
         <View key={word.en} style={{ flexDirection: 'row', justifyContent: justify, alignItems: 'center', gap: 14, marginTop: i === 0 ? 0 : 6 }}>
           {st.langs.map((l, idx) => (
-            <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale, color: `${langColor(st, l)}${fade}` }]}>
+            <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit, color: `${langColor(st, l)}${fade}` }]}>
               {tx(word, l)}
             </Text>
           ))}
@@ -74,6 +82,6 @@ const p = StyleSheet.create({
   box: { borderRadius: 28, padding: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   center: { flex: 1, paddingHorizontal: 6, justifyContent: 'center' },
   text: { fontWeight: '800' },
-  arrow: { width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(255,255,255,0.18)', alignItems: 'center', justifyContent: 'center' },
+  arrow: { width: ARROW_DP, height: ARROW_DP, borderRadius: ARROW_DP / 2, backgroundColor: 'rgba(255,255,255,0.18)', alignItems: 'center', justifyContent: 'center' },
   arrowText: { color: '#fff', fontSize: 22, fontWeight: '800', marginTop: -2 },
 });
