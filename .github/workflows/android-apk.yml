@@ -1,0 +1,60 @@
+name: Android APK (ücretsiz)
+
+# Expo build hakkı gerekmez. GitHub'ın kendi sunucusunda APK üretir ve "Releases" sayfasına koyar.
+# Çalıştırma: Actions → "Android APK (ücretsiz)" → Run workflow
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Bağımlılıkları kur
+        run: npm ci
+
+      - name: Android projesini üret (expo prebuild)
+        run: npx expo prebuild --platform android --no-install
+
+      - name: Gradle bellek ayarı
+        run: |
+          sed -i 's/^org.gradle.jvmargs=.*/org.gradle.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=1024m/' android/gradle.properties
+          grep -n "jvmargs" android/gradle.properties
+
+      - name: APK derle (sadece arm64, hızlı)
+        working-directory: android
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a
+
+      - name: APK dosyasını bul
+        id: apk
+        run: |
+          APK=$(find android/app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          echo "path=$APK" >> "$GITHUB_OUTPUT"
+          ls -lh "$APK"
+
+      - name: Release olarak yayınla (telefondan doğrudan indirilir)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: APK #${{ github.run_number }}
+          prerelease: true
+          body: |
+            Test APK (derleme #${{ github.run_number }}, ${{ github.sha }}).
+            Telefonda "Assets" altındaki .apk dosyasına dokunup indir ve kur.
+            Not: Expo/EAS APK'sından farklı imzayla imzalıdır; eski uygulamayı silmen gerekir.
+          files: ${{ steps.apk.outputs.path }}
