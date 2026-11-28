@@ -5,16 +5,43 @@ export function poolFor(s: Settings): Word[] {
   return WORDS.filter((w) => s.levels.includes(w.level) && hasAll(w, s.langs));
 }
 
-function gcd(a: number, b: number): number {
-  return b === 0 ? a : gcd(b, a % b);
+// Tohumlu rastgele sayı üreteci: aynı tohum her zaman aynı sırayı verir.
+function mulberry32(seed: number) {
+  let a = seed | 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 }
 
-// Havuzu sabit bir adımla gezer: aynı zaman dilimi her zaman aynı kelimeyi verir,
-// ardışık dilimler farklı kelimelerdir. Bildirim ve widget aynı kelimeyi gösterir.
-function stepFor(len: number): number {
-  let step = Math.max(1, Math.round(len * 0.618));
-  while (gcd(step, len) !== 1) step++;
-  return step;
+function rawShuffle(n: number, cycle: number, seed: number): number[] {
+  const rnd = mulberry32((seed ^ Math.imul(cycle + 1, 0x9e3779b1) ^ n) >>> 0);
+  const arr = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+const cache = new Map<string, number[]>();
+
+// Her "tur" havuzdaki tüm kelimelerin karışık bir sırasıdır. Tur bitince yeni bir karışım başlar.
+// Turlar arasında aynı kelime art arda gelmesin diye gerekirse ilk iki kelime yer değiştirir.
+function order(n: number, cycle: number, seed: number): number[] {
+  const key = `${seed}|${n}|${cycle}`;
+  const hit = cache.get(key);
+  if (hit) return hit;
+  const arr = rawShuffle(n, cycle, seed);
+  if (cycle > 0 && n > 1) {
+    const prevLast = rawShuffle(n, cycle - 1, seed)[n - 1];
+    if (arr[0] === prevLast) [arr[0], arr[1]] = [arr[1], arr[0]];
+  }
+  if (cache.size > 6) cache.delete(cache.keys().next().value as string);
+  cache.set(key, arr);
+  return arr;
 }
 
 function slotOf(date: Date, intervalMin: number): number {
@@ -25,8 +52,11 @@ function slotOf(date: Date, intervalMin: number): number {
 export function wordAt(date: Date, s: Settings): Word | null {
   const pool = poolFor(s);
   if (pool.length === 0) return null;
+  const n = pool.length;
   const slot = slotOf(date, s.intervalMin);
-  return pool[(slot * stepFor(pool.length)) % pool.length];
+  const cycle = Math.floor(slot / n);
+  const pos = slot - cycle * n;
+  return pool[order(n, cycle, s.seed ?? 20261128)[pos]];
 }
 
 // Yerel saat ızgarasına hizalı sonraki zamanlar (örn. 10 dk: :00, :10, :20 ...)

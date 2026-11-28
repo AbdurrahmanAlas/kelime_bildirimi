@@ -24,6 +24,7 @@ export type Settings = {
   showArrows: boolean;    // widget'ta ileri/geri okları
   align: 'left' | 'center';
   dataVersion?: number;   // veri/ayar geçişleri için
+  seed?: number;          // cihaza özel karıştırma tohumu
 };
 
 export const DEFAULTS: Settings = {
@@ -63,8 +64,16 @@ export async function bumpOffset(delta: number): Promise<number> {
 
 export async function loadSettings(): Promise<Settings> {
   const raw = await AsyncStorage.getItem(KEY);
-  if (!raw) return DEFAULTS;
+  if (!raw) {
+    const fresh = { ...DEFAULTS, seed: Math.floor(Math.random() * 2147483647) };
+    await AsyncStorage.setItem(KEY, JSON.stringify(fresh));
+    return fresh;
+  }
   const saved = { ...DEFAULTS, ...JSON.parse(raw) } as Settings;
+  if (!saved.seed) {
+    saved.seed = Math.floor(Math.random() * 2147483647);
+    await AsyncStorage.setItem(KEY, JSON.stringify(saved));
+  }
   // v2: yeni "Sık kullanılan 1000" kelimeleri mevcut kullanıcıların döngüsüne de eklenir
   if ((JSON.parse(raw).dataVersion ?? 1) < 2) {
     if (!saved.levels.includes('TOP')) saved.levels = [...saved.levels, 'TOP'];
