@@ -9,6 +9,9 @@ export const PALETTE = [
 
 export const MAIN_SIZE = 40;
 export const REST_SIZE = 26;
+// Yan yana yerleşimde yazılar daha küçük (yatayda sığsın diye)
+export const ROW_MAIN_SIZE = 30;
+export const ROW_REST_SIZE = 26;
 
 export const langColor = (s: Settings, l: Lang): string => s.langColors[l] ?? LANG_COLORS[l];
 

@@ -3,21 +3,34 @@ import { StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
 import { Word, tx } from './words';
-import { MAIN_SIZE, REST_SIZE, bgSpec, langColor } from './appearance';
+import { MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, langColor } from './appearance';
 
 /** Widget'ın telefonda nasıl görüneceğini, sahte bir duvar kâğıdı üstünde gösterir. */
 export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
   const [main, ...rest] = st.langs;
   const bg = bgSpec(st);
   const k = st.fontScale;
+  const row = st.layout === 'row';
   const shadow = st.shadow
     ? { textShadowColor: 'rgba(0,0,0,0.65)', textShadowRadius: 8, textShadowOffset: { width: 0, height: 2 } }
     : {};
   const alignItems = st.align === 'center' ? 'center' : 'flex-start';
+  const justify = st.align === 'center' ? 'center' : 'flex-start';
 
   const content = words.map((word, i) => {
-    const scale = i === 0 ? 1 : 0.55;
+    const scale = i === 0 ? 1 : 0.6;
     const fade = i === 0 ? '' : i === 1 ? 'CC' : '99';
+    if (row) {
+      return (
+        <View key={word.en} style={{ flexDirection: 'row', justifyContent: justify, alignItems: 'center', gap: 14, marginTop: i === 0 ? 0 : 6 }}>
+          {st.langs.map((l, idx) => (
+            <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale, color: `${langColor(st, l)}${fade}` }]}>
+              {tx(word, l)}
+            </Text>
+          ))}
+        </View>
+      );
+    }
     return (
       <View key={word.en} style={{ alignItems, marginTop: i === 0 ? 0 : 8 }}>
         <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale, color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
@@ -32,16 +45,25 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     );
   });
 
-  const boxStyle = [p.box, { alignItems } as const];
+  const arrows = (label: string) => (
+    <View style={p.arrow}><Text style={p.arrowText}>{label}</Text></View>
+  );
+  const inner = (
+    <>
+      {st.showArrows && arrows('‹')}
+      <View style={[p.center, { alignItems }]}>{content}</View>
+      {st.showArrows && arrows('›')}
+    </>
+  );
 
   return (
     <LinearGradient colors={['#4B5B8C', '#2B2F55', '#7A4A66']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={p.wall}>
       {bg.kind === 'gradient' ? (
-        <LinearGradient colors={[bg.from, bg.to]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={boxStyle}>
-          {content}
+        <LinearGradient colors={[bg.from, bg.to]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={p.box}>
+          {inner}
         </LinearGradient>
       ) : (
-        <View style={[boxStyle, bg.kind === 'flat' && { backgroundColor: bg.color }]}>{content}</View>
+        <View style={[p.box, bg.kind === 'flat' && { backgroundColor: bg.color }]}>{inner}</View>
       )}
     </LinearGradient>
   );
@@ -49,6 +71,9 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
 
 const p = StyleSheet.create({
   wall: { borderRadius: 24, padding: 16, minHeight: 190, justifyContent: 'center', marginBottom: 14 },
-  box: { borderRadius: 28, padding: 14, justifyContent: 'center' },
+  box: { borderRadius: 28, padding: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  center: { flex: 1, paddingHorizontal: 6, justifyContent: 'center' },
   text: { fontWeight: '800' },
+  arrow: { width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(255,255,255,0.18)', alignItems: 'center', justifyContent: 'center' },
+  arrowText: { color: '#fff', fontSize: 22, fontWeight: '800', marginTop: -2 },
 });

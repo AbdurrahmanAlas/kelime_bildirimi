@@ -20,6 +20,8 @@ export type Settings = {
   widgetSolid: string;    // düz arka plan rengi
   langColors: Partial<Record<Lang, string>>; // dil renkleri (boşsa varsayılan)
   shadow: boolean;        // yazı gölgesi
+  layout: 'row' | 'column'; // diller yan yana mı alt alta mı
+  showArrows: boolean;    // widget'ta ileri/geri okları
   align: 'left' | 'center';
   dataVersion?: number;   // veri/ayar geçişleri için
 };
@@ -34,16 +36,30 @@ export const DEFAULTS: Settings = {
   enabled: false,
   visibleCount: 3,
   fontScale: 1,
-  widgetBg: 'clear',
-  widgetOpacity: 60,
+  widgetBg: 'color',
+  widgetOpacity: 90,
   widgetSolid: '#111827',
   langColors: {},
   shadow: true,
+  layout: 'row',
+  showArrows: true,
   align: 'center',
   dataVersion: 2,
 };
 
 const KEY = 'settings.v1';
+const OFFSET_KEY = 'widget.offset';
+
+/** Widget'ta oklarla ileri/geri gidilen kelime sayısı (sadece widget'ı etkiler). */
+export async function getOffset(): Promise<number> {
+  return parseInt((await AsyncStorage.getItem(OFFSET_KEY)) ?? '0', 10) || 0;
+}
+
+export async function bumpOffset(delta: number): Promise<number> {
+  const v = (await getOffset()) + delta;
+  await AsyncStorage.setItem(OFFSET_KEY, String(v));
+  return v;
+}
 
 export async function loadSettings(): Promise<Settings> {
   const raw = await AsyncStorage.getItem(KEY);

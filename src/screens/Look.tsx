@@ -69,6 +69,19 @@ export function Look({ st, t, update }: ScreenProps) {
         ))}
       </Card>
 
+      <Card title="Yerleşim" hint="Diller yan yana (Örn. thousand  bin) ya da alt alta">
+        <Row>
+          <Chip accent={t.accent} label="Yan yana" on={st.layout === 'row'} onPress={() => update({ layout: 'row' })} />
+          <Chip accent={t.accent} label="Alt alta" on={st.layout === 'column'} onPress={() => update({ layout: 'column' })} />
+        </Row>
+        <View style={{ height: 12 }} />
+        <Row>
+          <Chip accent={t.accent} label="Oklar açık" on={st.showArrows} onPress={() => update({ showArrows: true })} />
+          <Chip accent={t.accent} label="Oklar kapalı" on={!st.showArrows} onPress={() => update({ showArrows: false })} />
+        </Row>
+        <Text style={[l.label, { marginTop: 10 }]}>Widget'taki ‹ › oklarına dokununca önceki / sıradaki kelime gelir.</Text>
+      </Card>
+
       <Card title="Yazı stili">
         <Row>
           <Chip accent={t.accent} label="Gölge açık" on={st.shadow} onPress={() => update({ shadow: true })} />
