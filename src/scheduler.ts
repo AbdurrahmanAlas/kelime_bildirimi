@@ -75,7 +75,9 @@ async function doReschedule(s: Settings) {
     const { title, body } = formatWord(w, s);
     // Android: bildirim, (kelime sayısı × sıklık) süre sonra kendiliğinden silinir.
     // Böylece ekranda hep son N kelime kalır, eskiler döngü halinde kaybolur.
-    const data = s.visibleCount > 0 ? { timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 } : {};
+    const data = s.visibleCount > 0
+      ? { maxVisible: s.visibleCount, timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 }
+      : {};
     reqs.push({
       content: { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT },
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: CHANNEL },

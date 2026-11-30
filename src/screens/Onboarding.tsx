@@ -97,7 +97,7 @@ export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: ()
             <Text style={[s.sub, { marginTop: 24 }]}>Ne sıklıkla yeni kelime gelsin?</Text>
             <Row>
               {INTERVALS.map((i) => (
-                <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
+                <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min, widgetIntervalMin: i.min })} />
               ))}
             </Row>
           </>

@@ -75,12 +75,17 @@ export function nextSlots(s: Settings, count: number, from = new Date()): Date[]
   return out;
 }
 
-/** Ekranda kalacak son N kelime (en yeni başta). Her kelime N zaman dilimi boyunca görünür. */
+/**
+ * Widget için son N kelime (en yeni başta). Widget kendi süresiyle (widgetIntervalMin) değişir.
+ * Her kelime N zaman dilimi boyunca görünür.
+ */
 export function recentWords(s: Settings, now = new Date(), offset = 0): Word[] {
+  const iv = s.widgetIntervalMin ?? s.intervalMin;
+  const sw: Settings = { ...s, intervalMin: iv };
   const n = Math.max(1, s.visibleCount);
   const out: Word[] = [];
   for (let k = 0; k < n; k++) {
-    const w = wordAt(new Date(now.getTime() + (offset - k) * s.intervalMin * 60000), s);
+    const w = wordAt(new Date(now.getTime() + (offset - k) * iv * 60000), sw);
     if (w && !out.includes(w)) out.push(w);
   }
   return out;

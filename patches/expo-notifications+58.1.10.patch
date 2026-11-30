@@ -15,3 +15,32 @@ index 769b552..d675ee4 100644
      // Save the notification request in extras for later usage
      // eg. in ExpoPresentationDelegate when we fetch active notifications.
      // Otherwise we'd have to create expo.Notification from android.Notification
+diff --git a/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt b/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt
+index e365e8a..64f0e6d 100644
+--- a/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt
++++ b/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt
+@@ -147,6 +147,24 @@ open class ExpoPresentationDelegate(
+ 
+       notificationManager.notify(tag, id, androidNotification)
+ 
++      // [kelime-app patch] data.maxVisible varsa, aynı kanaldaki en eski bildirimler silinir; en fazla maxVisible kalır.
++      // (Bazı telefonlar timeoutAfter'ı yok saydığı için sınır burada, bildirim gösterilirken uygulanır.)
++      runCatching {
++        val maxVisible = request.content.body?.optInt("maxVisible", 0) ?: 0
++        if (maxVisible > 0 && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
++          val channel = androidNotification.channelId
++          val others = notificationManager.activeNotifications
++            .filter { it.notification.channelId == channel && !(it.tag == tag && it.id == id) }
++            .sortedBy { it.postTime }
++          var extra = others.size - (maxVisible - 1)
++          for (sbn in others) {
++            if (extra <= 0) break
++            notificationManager.cancel(sbn.tag, sbn.id)
++            extra--
++          }
++        }
++      }.onFailure { Log.e("expo-notifications", "Failed to enforce the visible notification limit.", it) }
++
+       request.content.group?.let { group ->
+         runCatching { postGroupSummary(group, tag, androidNotification) }
+           .onFailure { Log.e("expo-notifications", "Failed to post a group summary notification.", it) }

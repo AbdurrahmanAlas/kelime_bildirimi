@@ -1,5 +1,5 @@
-import React, { useCallback, useEffect, useState } from 'react';
-import { AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome } from '../widget/pin';
@@ -17,6 +17,15 @@ export type Tab = 'home' | 'content' | 'look' | 'words' | 'more';
 export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count: number; goTo: (tab: Tab) => void }) {
   const w = wordAt(new Date(), st);
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
+  const hour = new Date().getHours();
+  const greeting = hour < 5 ? 'İyi geceler' : hour < 12 ? 'Günaydın' : hour < 18 ? 'İyi günler' : 'İyi akşamlar';
+
+  // Kelime değişince kart yumuşakça belirir
+  const anim = useRef(new Animated.Value(1)).current;
+  useEffect(() => {
+    anim.setValue(0);
+    Animated.spring(anim, { toValue: 1, friction: 7, tension: 60, useNativeDriver: true }).start();
+  }, [w?.en, anim]);
 
   const [widgetCount, setWidgetCount] = useState(0);
   const loadWidgets = useCallback(async () => {
@@ -43,10 +52,16 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
 
   return (
     <>
-      <ScreenHeader title="Bugün" subtitle="Şu anda ekranında olan kelime" />
+      <ScreenHeader title={greeting} subtitle="Bugünün kelimeleri hazır" />
 
+      <Animated.View style={{ opacity: anim, transform: [{ scale: anim.interpolate({ inputRange: [0, 1], outputRange: [0.95, 1] }) }] }}>
       <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
-        <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
+        <View style={h.heroOrb} />
+        <View style={h.heroOrb2} />
+        <View style={h.heroChip}>
+          <View style={h.heroDot} />
+          <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
+        </View>
         <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{w ? tx(w, st.langs[0]) : '—'}</Text>
         {st.langs.slice(1).map((l) => (
           <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
@@ -59,6 +74,7 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
           </View>
         ) : null}
       </LinearGradient>
+      </Animated.View>
 
       <Card icon="eye" title="Nasıl görünsün?">
         <View style={h.rowBetween}>
@@ -120,9 +136,13 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
 }
 
 const h = StyleSheet.create({
-  hero: { borderRadius: 28, padding: 24, marginBottom: 14, minHeight: 150 },
-  heroLabel: { color: 'rgba(255,255,255,0.85)', fontSize: 11, letterSpacing: 2, fontWeight: '700' },
-  heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 42, fontWeight: '800', marginTop: 8 },
+  hero: { borderRadius: 32, padding: 26, marginBottom: 16, minHeight: 190, overflow: 'hidden', elevation: 10, shadowColor: '#000', shadowOpacity: 0.3, shadowRadius: 20, shadowOffset: { width: 0, height: 10 } },
+  heroOrb: { position: 'absolute', width: 220, height: 220, borderRadius: 110, backgroundColor: 'rgba(255,255,255,0.14)', top: -70, right: -60 },
+  heroOrb2: { position: 'absolute', width: 140, height: 140, borderRadius: 70, backgroundColor: 'rgba(255,255,255,0.08)', bottom: -50, left: -30 },
+  heroChip: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', backgroundColor: 'rgba(0,0,0,0.22)', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, gap: 6 },
+  heroDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: '#fff' },
+  heroLabel: { color: 'rgba(255,255,255,0.95)', fontSize: 11, letterSpacing: 1.5, fontWeight: '800' },
+  heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 46, fontWeight: '900', marginTop: 14, letterSpacing: -0.5 },
   heroLine: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 24, fontWeight: '700', marginTop: 4 },
   heroExamples: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.3)', marginTop: 12, paddingTop: 10, gap: 4 },
   heroExample: { fontStyle: 'italic', fontWeight: '600', fontSize: 15, lineHeight: 21, textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 4 },

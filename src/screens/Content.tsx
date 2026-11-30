@@ -10,6 +10,10 @@ const INTERVALS = [
   { label: '5 dk', min: 5 }, { label: '10 dk', min: 10 }, { label: '15 dk', min: 15 },
   { label: '30 dk', min: 30 }, { label: '1 saat', min: 60 }, { label: '2 saat', min: 120 },
 ];
+const COUNTS = [
+  { label: '1', n: 1 }, { label: '2', n: 2 }, { label: '3', n: 3 }, { label: '5', n: 5 },
+  { label: '10', n: 10 }, { label: 'Sınırsız', n: 0 },
+];
 
 /** "İçerik" ekranı: hangi diller, hangi seviye, ne gösterilsin, kaç tane, ne sıklıkla. */
 export function Content({ st, t, update }: ScreenProps) {
@@ -76,16 +80,16 @@ export function Content({ st, t, update }: ScreenProps) {
         </Text>
 
         <View style={s.block}>
-          <Text style={s.label}>Ekranda aynı anda kaç kelime?</Text>
-          <Stepper
-            valueText={count > 0 ? String(count) : 'Sınırsız'}
-            onMinus={() => update({ visibleCount: Math.max(0, count - 1) })}
-            onPlus={() => update({ visibleCount: Math.min(10, count + 1) })}
-          />
+          <Text style={s.label}>Ekranda aynı anda kaç kelime kalsın?</Text>
+          <Row>
+            {COUNTS.map((c) => (
+              <Chip key={c.n} accent={t.accent} label={c.label} on={count === c.n} onPress={() => update({ visibleCount: c.n })} />
+            ))}
+          </Row>
           <Text style={s.hint}>
             {count > 0
-              ? `En yeni ${count} kelime görünür, eskiler kendiliğinden kaybolur.`
-              : 'Bildirimler sen silene kadar birikir.'}
+              ? `Bildirim panelinde ve widget'ta en yeni ${count} kelime kalır. Yenisi gelince en eskisi silinir.`
+              : 'Sınırsız: bildirimler sen silene kadar birikir.'}
           </Text>
         </View>
 
@@ -108,14 +112,23 @@ export function Content({ st, t, update }: ScreenProps) {
       </Card>
 
       <Card icon="timer" title="Zamanlama">
-        <Text style={s.label}>Ne sıklıkla yeni kelime gelsin?</Text>
+        <Text style={s.label}>Bildirim: ne sıklıkla yeni kelime gelsin?</Text>
         <Row>
           {INTERVALS.map((i) => (
             <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
           ))}
         </Row>
         <View style={s.block}>
-          <Text style={s.label}>Hangi saatler arasında?</Text>
+          <Text style={s.label}>Widget: kelime ne sıklıkla değişsin?</Text>
+          <Row>
+            {INTERVALS.map((i) => (
+              <Chip key={i.min} accent={t.accent} label={i.label} on={st.widgetIntervalMin === i.min} onPress={() => update({ widgetIntervalMin: i.min })} />
+            ))}
+          </Row>
+          <Text style={s.hint}>Widget en sık 5 dakikada bir yenilenir. Telefonun pil ayarları gecikmeye neden olabilir.</Text>
+        </View>
+        <View style={s.block}>
+          <Text style={s.label}>Bildirim hangi saatler arasında gelsin?</Text>
           <View style={{ flexDirection: 'row', gap: 12 }}>
             <Stepper label="Başlangıç" valueText={`${String(st.startHour).padStart(2, '0')}:00`}
               onMinus={() => update({ startHour: Math.max(0, st.startHour - 1) })}
@@ -124,7 +137,6 @@ export function Content({ st, t, update }: ScreenProps) {
               onMinus={() => update({ endHour: Math.max(st.startHour + 1, st.endHour - 1) })}
               onPlus={() => update({ endHour: Math.min(24, st.endHour + 1) })} />
           </View>
-          <Text style={s.hint}>Bildirimler sadece bu saatler arasında gelir.</Text>
         </View>
       </Card>
     </>

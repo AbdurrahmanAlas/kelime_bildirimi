@@ -10,6 +10,7 @@ import {
 } from './src/scheduler';
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
+import { Backdrop } from './src/Backdrop';
 import { buyPro, initBilling, loadPro, restorePro } from './src/pro';
 import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
@@ -117,7 +118,8 @@ function Main() {
   return (
     <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
       <StatusBar style="light" />
-      <ScrollView contentContainerStyle={s.content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+      <Backdrop t={t} />
+      <ScrollView contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
         {tab === 'home' && <Home {...props} count={count} goTo={setTab} />}
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
@@ -125,16 +127,20 @@ function Main() {
         {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} price={price} onBuy={onBuy} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
       </ScrollView>
 
-      <View style={[s.tabBar, { paddingBottom: Math.max(insets.bottom, 12) }]}>
-        {TABS.map((x) => {
-          const on = tab === x.id;
-          return (
-            <Pressable key={x.id} style={s.tab} onPress={() => setTab(x.id)}>
-              <Ionicons name={on ? x.icon : (`${x.icon}-outline` as any)} size={24} color={on ? t.accent : 'rgba(255,255,255,0.55)'} />
-              <Text style={[s.tabText, on && { color: t.accent }]}>{x.label}</Text>
-            </Pressable>
-          );
-        })}
+      <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
+        <View style={s.tabBar}>
+          {TABS.map((x) => {
+            const on = tab === x.id;
+            return (
+              <Pressable key={x.id} style={s.tab} onPress={() => setTab(x.id)}>
+                <View style={[s.tabPill, on && { backgroundColor: `${t.accent}33` }]}>
+                  <Ionicons name={on ? x.icon : (`${x.icon}-outline` as any)} size={22} color={on ? t.accent : 'rgba(255,255,255,0.6)'} />
+                </View>
+                <Text style={[s.tabText, on && { color: t.accent }]}>{x.label}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
       </View>
     </LinearGradient>
   );
@@ -142,8 +148,23 @@ function Main() {
 
 const s = StyleSheet.create({
   root: { flex: 1 },
-  content: { padding: 20, paddingBottom: 24 },
-  tabBar: { flexDirection: 'row', backgroundColor: 'rgba(0,0,0,0.35)', borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.1)', paddingTop: 10 },
+  content: { padding: 20 },
+  tabWrap: { position: 'absolute', left: 14, right: 14 },
+  tabBar: {
+    flexDirection: 'row',
+    backgroundColor: 'rgba(16,16,30,0.94)',
+    borderRadius: 30,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.12)',
+    paddingVertical: 8,
+    paddingHorizontal: 4,
+    elevation: 12,
+    shadowColor: '#000',
+    shadowOpacity: 0.35,
+    shadowRadius: 18,
+    shadowOffset: { width: 0, height: 8 },
+  },
   tab: { flex: 1, alignItems: 'center', gap: 2 },
-  tabText: { color: 'rgba(255,255,255,0.55)', fontSize: 11, fontWeight: '600' },
+  tabPill: { width: 48, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
+  tabText: { color: 'rgba(255,255,255,0.55)', fontSize: 10.5, fontWeight: '700' },
 });

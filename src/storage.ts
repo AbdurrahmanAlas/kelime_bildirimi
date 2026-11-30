@@ -7,6 +7,7 @@ export type WidgetBg = 'clear' | 'dark' | 'color' | 'solid';
 export type Settings = {
   langs: Lang[];          // seçilen diller (2-5), ilki ana dil
   intervalMin: number;    // bildirim aralığı (dakika)
+  widgetIntervalMin: number; // widget'ta kelimenin değişme aralığı (dakika)
   startHour: number;      // günlük başlangıç saati
   endHour: number;        // günlük bitiş saati
   levels: Level[];        // kelime seviyeleri
@@ -34,6 +35,7 @@ export type Settings = {
 export const DEFAULTS: Settings = {
   langs: ['en', 'tr'],
   intervalMin: 60,
+  widgetIntervalMin: 10,
   startHour: 9,
   endHour: 23,
   levels: ['A1', 'A2', 'TOP'],
@@ -88,6 +90,8 @@ export async function loadSettings(): Promise<Settings> {
     return fresh;
   }
   const saved = { ...DEFAULTS, ...JSON.parse(raw) } as Settings;
+  // Widget süresi sonradan eklendi: mevcut kullanıcıda bildirim süresiyle aynı başlar
+  if (JSON.parse(raw).widgetIntervalMin === undefined) saved.widgetIntervalMin = saved.intervalMin;
   // Sihirbaz eklenmeden önce kurulum yapmış kullanıcılara gösterilmez
   if (JSON.parse(raw).onboarded === undefined) saved.onboarded = true;
   if (!saved.seed) {
