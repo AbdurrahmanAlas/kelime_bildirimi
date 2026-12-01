@@ -1,17 +1,19 @@
 # Google Play mağaza metinleri (Türkçe)
 
 **Uygulama adı (en fazla 30 karakter):**
-Kelime Bildirimi: Dil Öğren
+Kelime Widget: Dil Öğren
 
 **Kısa açıklama (en fazla 80 karakter):**
-Kilit ekranına ve widget'a her gün yeni kelimeler. 5 dilde, internetsiz.
+Ana ekranına ve bildirimlerine her gün yeni kelime. 5 dil, örnek cümleli.
 
 **Tam açıklama:**
-Yabancı dil kelimelerini farkında olmadan öğren. Kelime Bildirimi, seçtiğin sıklıkta telefonuna yeni bir kelime gönderir ve ana ekranda büyük, okunaklı bir widget olarak gösterir.
+Yabancı dil kelimelerini farkında olmadan öğren. Kelime Widget, seçtiğin sıklıkta telefonuna yeni bir kelime gönderir ve ana ekranda büyük, okunaklı bir widget olarak gösterir. İngilizce kelime, Almanca kelime ve daha fazlasını örnek cümlelerle öğren.
 
 ✔ 5 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca
 ✔ İstediğin dil çiftini seç, ana dili belirle
-✔ 500'den fazla kelime, A1'den B2'ye seviyeler
+✔ 1300'den fazla kelime, her birinin İngilizce ve Türkçe örnek cümlesiyle
+✔ Sadece kelime ya da kelime + cümle: sen seç
+✔ Seviyeler: A1'den B2'ye ve en sık kullanılan 1000 kelime
 ✔ 5 dakikadan 2 saate kadar sıklık seçimi
 ✔ Saat aralığı: sadece uyanık olduğun saatlerde bildirim
 ✔ Sessiz bildirimler: ses ve titreşim yok
@@ -21,7 +23,7 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Bildirimi, seçtiği
 ✔ İnternet gerekmez, hesap gerekmez, kişisel veri toplanmaz
 
 **Kategori:** Eğitim
-**Etiketler:** dil öğrenme, kelime, widget, İngilizce, Almanca
+**Etiketler:** dil öğrenme, kelime, widget, İngilizce kelime, Almanca kelime, bildirim
 
 ## Görseller
 - Uygulama simgesi: `store/play-icon-512.png` (512x512)

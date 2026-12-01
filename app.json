@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Kelime Bildirimi",
+    "name": "Kelime Widget",
     "slug": "kelimebildirimi1",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -31,7 +31,7 @@
           "widgets": [
             {
               "name": "WordWidget",
-              "label": "Kelime Bildirimi",
+              "label": "Kelime Widget",
               "description": "Günün kelimesini ana ekranda ve kilit ekranında göster",
               "minWidth": "250dp",
               "minHeight": "140dp",
@@ -58,7 +58,7 @@
         "projectId": "02c983c2-2f9e-4f61-a4ac-9e0cc4124b02"
       }
     },
-    "description": "Kilit ekranına ve widget'a her gün yeni kelimeler. 5 dilde, internetsiz.",
+    "description": "Ana ekranına ve bildirimlerine her gün yeni kelime. 5 dil, örnek cümleli, internetsiz.",
     "backgroundColor": "#0B1220"
   }
 }

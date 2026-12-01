@@ -10,10 +10,11 @@ import appJson from '../../app.json';
 
 const PRIVACY = `Gizlilik Politikası
 
-Kelime Bildirimi, kişisel verilerinizi toplamaz, saklamaz veya üçüncü kişilerle paylaşmaz.
+Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 • Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
 • Uygulama içinde Google AdMob reklamları gösterilebilir. AdMob, reklam göstermek için cihazınızın reklam kimliğini ve sınırlı cihaz bilgisini kullanabilir. Tek seferlik satın alma ile reklamlar kapatılabilir. Satın alma işlemi Google Play üzerinden yapılır.
+• Avrupa Ekonomik Alanı'ndaki kullanıcılara reklam izni penceresi gösterilir.
 • Uygulama hesap oluşturmanızı veya giriş yapmanızı istemez.
 • Kelime listesi uygulamanın içindedir, internet bağlantısı gerekmez.
 • Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
@@ -71,7 +72,7 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
       </Card>
 
       <Card icon="information-circle" title="Hakkında">
-        <Text style={s.small}>Kelime Bildirimi · Sürüm {appJson.expo.version}</Text>
+        <Text style={s.small}>Kelime Widget · Sürüm {appJson.expo.version}</Text>
         <Text style={s.small}>{WORDS.length} kelime · 5 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca)</Text>
         <Text style={s.small}>Kelimeler bildirim ve widget ile gün içinde sana gelir. İnternet gerekmez, hesap gerekmez.</Text>
       </Card>

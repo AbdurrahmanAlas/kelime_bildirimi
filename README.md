@@ -1,4 +1,4 @@
-# Kelime Bildirimi
+# Kelime Widget
 
 Kilit ekranına çok dilli kelime bildirimi gönderen Expo (React Native) uygulaması.
 

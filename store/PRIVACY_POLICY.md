@@ -1,8 +1,8 @@
-# Gizlilik Politikası — Kelime Bildirimi
+# Gizlilik Politikası — Kelime Widget
 
 Son güncelleme: 27 Kasım 2026
 
-Kelime Bildirimi, kişisel verilerinizi kendisi toplamaz veya saklamaz.
+Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 - Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
 - Uygulama hesap oluşturmanızı veya giriş yapmanızı istemez.
