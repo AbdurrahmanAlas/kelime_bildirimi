@@ -52,7 +52,7 @@ export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
 
       <Card icon="stats-chart" title="Seviye"
         hint={st.langs.some((l) => l === 'es' || l === 'fr')
-          ? 'İspanyolca ve Fransızca seçiliyken yalnızca A1-B2 kelimeleri gelir (diğer seviyelerde çevirileri henüz yok).'
+          ? 'İspanyolca ve Fransızca seçiliyken yalnızca A1-B2 kelimeleri gelir (diğer seviyelerin İspanyolca ve Fransızca çevirileri henüz yok).'
           : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : 'Ücretsiz pakette A1 ve A2 açık. 🔒 işaretli seviyeler Pro ile açılır.'}>
         <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => update({ levels })} onBuy={onBuy} />
       </Card>

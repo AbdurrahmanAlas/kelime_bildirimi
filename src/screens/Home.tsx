@@ -1,11 +1,11 @@
-import { allowedLevels } from '../entitlement';
+import { allowedLevels, isFreeLevel } from '../entitlement';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome } from '../widget/pin';
 import { AdBanner } from '../ads';
-import { LANGS, LEVEL_SHORT, exampleFor, exampleLangs, tx } from '../words';
+import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx } from '../words';
 import { C } from '../theme';
 import { wordAt } from '../wordPicker';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
@@ -15,7 +15,7 @@ import { ScreenProps } from './types';
 export type Tab = 'home' | 'content' | 'look' | 'words' | 'more';
 
 /** "Bugün" ekranı: şu anki kelime + bildirim/widget anahtarları. Ayarlar İçerik ve Görünüm sekmelerinde. */
-export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count: number; goTo: (tab: Tab) => void }) {
+export function Home({ st, t, update, pro, onBuy, count, goTo }: ScreenProps & { count: number; goTo: (tab: Tab) => void }) {
   const w = wordAt(new Date(), st);
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const hour = new Date().getHours();
@@ -131,12 +131,24 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
         </View>
       </Card>
 
+      {!pro && (
+        <Pressable onPress={onBuy}>
+          <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.proCard}>
+            <Text style={h.proTitle}>💎 Kelime Pro</Text>
+            <Text style={h.proText}>{WORDS.length - WORDS.filter((w) => isFreeLevel(w.level)).length} kelime daha: B1'den C2'ye, YDS, IELTS ve En sık 1000. Reklamsız. Tek seferlik ödeme.</Text>
+          </LinearGradient>
+        </Pressable>
+      )}
+
       <AdBanner pro={pro} />
     </>
   );
 }
 
 const h = StyleSheet.create({
+  proCard: { borderRadius: 22, padding: 18, marginBottom: 14 },
+  proTitle: { color: '#fff', fontSize: 17, fontWeight: '800' },
+  proText: { color: 'rgba(255,255,255,0.92)', fontSize: 13, marginTop: 4, lineHeight: 19 },
   hero: { borderRadius: 32, padding: 26, marginBottom: 16, minHeight: 190, overflow: 'hidden', elevation: 10, shadowColor: '#000', shadowOpacity: 0.3, shadowRadius: 20, shadowOffset: { width: 0, height: 10 } },
   heroOrb: { position: 'absolute', width: 220, height: 220, borderRadius: 110, backgroundColor: 'rgba(255,255,255,0.14)', top: -70, right: -60 },
   heroOrb2: { position: 'absolute', width: 140, height: 140, borderRadius: 70, backgroundColor: 'rgba(255,255,255,0.08)', bottom: -50, left: -30 },

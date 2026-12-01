@@ -5134,737 +5134,1031 @@
  "chicken": {
   "en": "The chicken is very tasty.",
   "tr": "Tavuk çok lezzetli.",
-  "de": "Das Hähnchen ist sehr lecker."
+  "de": "Das Hähnchen ist sehr lecker.",
+  "es": "El pollo está muy rico.",
+  "fr": "Le poulet est très bon."
  },
  "salad": {
   "en": "She makes a fresh salad.",
   "tr": "O taze bir salata yapar.",
-  "de": "Sie macht einen frischen Salat."
+  "de": "Sie macht einen frischen Salat.",
+  "es": "Ella prepara una ensalada fresca.",
+  "fr": "Elle prépare une salade fraîche."
  },
  "juice": {
   "en": "He drinks orange juice.",
   "tr": "O portakal suyu içer.",
-  "de": "Er trinkt Orangensaft."
+  "de": "Er trinkt Orangensaft.",
+  "es": "Él bebe zumo de naranja.",
+  "fr": "Il boit du jus d'orange."
  },
  "banana": {
   "en": "The banana is yellow.",
   "tr": "Muz sarıdır.",
-  "de": "Die Banane ist gelb."
+  "de": "Die Banane ist gelb.",
+  "es": "El plátano es amarillo.",
+  "fr": "La banane est jaune."
  },
  "orange": {
   "en": "I eat an orange every day.",
   "tr": "Her gün bir portakal yerim.",
-  "de": "Ich esse jeden Tag eine Orange."
+  "de": "Ich esse jeden Tag eine Orange.",
+  "es": "Como una naranja cada día.",
+  "fr": "Je mange une orange chaque jour."
  },
  "kitchen": {
   "en": "My mother is in the kitchen.",
   "tr": "Annem mutfakta.",
-  "de": "Sie ist in der Küche."
+  "de": "Sie ist in der Küche.",
+  "es": "Mi madre está en la cocina.",
+  "fr": "Ma mère est dans la cuisine."
  },
  "bathroom": {
   "en": "The bathroom is small.",
   "tr": "Banyo küçük.",
-  "de": "Das Badezimmer ist klein."
+  "de": "Das Badezimmer ist klein.",
+  "es": "El baño es pequeño.",
+  "fr": "La salle de bains est petite."
  },
  "phone": {
   "en": "My phone is on the table.",
   "tr": "Telefonum masanın üstünde.",
-  "de": "Mein Telefon liegt auf dem Tisch."
+  "de": "Mein Telefon liegt auf dem Tisch.",
+  "es": "Mi teléfono está sobre la mesa.",
+  "fr": "Mon téléphone est sur la table."
  },
  "brother": {
   "en": "My brother is tall.",
   "tr": "Erkek kardeşim uzun boylu.",
-  "de": "Mein Bruder wohnt in Deutschland."
+  "de": "Mein Bruder wohnt in Deutschland.",
+  "es": "Mi hermano es alto.",
+  "fr": "Mon frère est grand."
  },
  "sister": {
   "en": "My sister likes music.",
   "tr": "Kız kardeşim müziği sever.",
-  "de": "Meine Schwester ist Krankenschwester."
+  "de": "Meine Schwester ist Krankenschwester.",
+  "es": "A mi hermana le gusta la música.",
+  "fr": "Ma sœur aime la musique."
  },
  "son": {
   "en": "Their son is five years old.",
   "tr": "Oğulları beş yaşında.",
-  "de": "Ihr Sohn ist zehn Jahre alt."
+  "de": "Ihr Sohn ist zehn Jahre alt.",
+  "es": "Su hijo tiene cinco años.",
+  "fr": "Leur fils a cinq ans."
  },
  "daughter": {
   "en": "Her daughter goes to school.",
   "tr": "Kızı okula gidiyor.",
-  "de": "Ihre Tochter ist fünf Jahre alt."
+  "de": "Ihre Tochter ist fünf Jahre alt.",
+  "es": "Su hija va a la escuela.",
+  "fr": "Sa fille va à l'école."
  },
  "grandmother": {
   "en": "My grandmother tells nice stories.",
   "tr": "Büyükannem güzel hikâyeler anlatır.",
-  "de": "Meine Großmutter erzählt schöne Geschichten."
+  "de": "Meine Großmutter erzählt schöne Geschichten.",
+  "es": "Mi abuela cuenta historias bonitas.",
+  "fr": "Ma grand-mère raconte de belles histoires."
  },
  "neighbor": {
   "en": "Our neighbor is very kind.",
   "tr": "Komşumuz çok nazik.",
-  "de": "Unser Nachbar ist sehr freundlich."
+  "de": "Unser Nachbar ist sehr freundlich.",
+  "es": "Nuestro vecino es muy amable.",
+  "fr": "Notre voisin est très gentil."
  },
  "to like": {
   "en": "I like this song.",
   "tr": "Bu şarkıyı seviyorum.",
-  "de": "Ich mag dieses Lied."
+  "de": "Ich mag dieses Lied.",
+  "es": "Me gusta esta canción.",
+  "fr": "J'aime cette chanson."
  },
  "to sit": {
   "en": "Sit here, please.",
   "tr": "Lütfen buraya otur.",
-  "de": "Setz dich bitte hierher."
+  "de": "Setz dich bitte hierher.",
+  "es": "Siéntate aquí, por favor.",
+  "fr": "Assieds-toi ici, s'il te plaît."
  },
  "to stand": {
   "en": "He stands near the door.",
   "tr": "O kapının yanında durur.",
-  "de": "Er steht neben der Tür."
+  "de": "Er steht neben der Tür.",
+  "es": "Él está de pie cerca de la puerta.",
+  "fr": "Il se tient près de la porte."
  },
  "tall": {
   "en": "My father is tall.",
   "tr": "Babam uzun boyludur.",
-  "de": "Mein Vater ist groß."
+  "de": "Mein Vater ist groß.",
+  "es": "Mi padre es alto.",
+  "fr": "Mon père est grand."
  },
  "short": {
   "en": "The film is short.",
   "tr": "Film kısa.",
-  "de": "Der Film ist sehr kurz."
+  "de": "Der Film ist sehr kurz.",
+  "es": "La película es corta.",
+  "fr": "Le film est court."
  },
  "clean": {
   "en": "The room is clean.",
   "tr": "Oda temiz.",
-  "de": "Das Zimmer ist sauber."
+  "de": "Das Zimmer ist sauber.",
+  "es": "La habitación está limpia.",
+  "fr": "La chambre est propre."
  },
  "dirty": {
   "en": "My shoes are dirty.",
   "tr": "Ayakkabılarım kirli.",
-  "de": "Meine Schuhe sind schmutzig."
+  "de": "Meine Schuhe sind schmutzig.",
+  "es": "Mis zapatos están sucios.",
+  "fr": "Mes chaussures sont sales."
  },
  "full": {
   "en": "The glass is full.",
   "tr": "Bardak dolu.",
-  "de": "Der Bus ist voll."
+  "de": "Der Bus ist voll.",
+  "es": "El vaso está lleno.",
+  "fr": "Le verre est plein."
  },
  "empty": {
   "en": "The box is empty.",
   "tr": "Kutu boş.",
-  "de": "Die Schachtel ist leer."
+  "de": "Die Schachtel ist leer.",
+  "es": "La caja está vacía.",
+  "fr": "La boîte est vide."
  },
  "uncle": {
   "en": "My uncle lives in Ankara.",
   "tr": "Amcam Ankara'da yaşıyor.",
-  "de": "Mein Onkel wohnt in Ankara."
+  "de": "Mein Onkel wohnt in Ankara.",
+  "es": "Mi tío vive en Ankara.",
+  "fr": "Mon oncle habite à Ankara."
  },
  "aunt": {
   "en": "My aunt cooks very well.",
   "tr": "Teyzem çok güzel yemek yapar.",
-  "de": "Meine Tante kocht sehr gut."
+  "de": "Meine Tante kocht sehr gut.",
+  "es": "Mi tía cocina muy bien.",
+  "fr": "Ma tante cuisine très bien."
  },
  "baby": {
   "en": "The baby is sleeping.",
   "tr": "Bebek uyuyor.",
-  "de": "Das Baby schläft."
+  "de": "Das Baby schläft.",
+  "es": "El bebé está durmiendo.",
+  "fr": "Le bébé dort."
  },
  "boy": {
   "en": "The boy plays with a ball.",
   "tr": "Erkek çocuk topla oynuyor.",
-  "de": "Der Junge ist neun Jahre alt."
+  "de": "Der Junge ist neun Jahre alt.",
+  "es": "El niño juega con una pelota.",
+  "fr": "Le garçon joue avec un ballon."
  },
  "girl": {
   "en": "The girl reads a book.",
   "tr": "Kız çocuğu kitap okuyor.",
-  "de": "Das Mädchen liest ein Buch."
+  "de": "Das Mädchen liest ein Buch.",
+  "es": "La niña lee un libro.",
+  "fr": "La fille lit un livre."
  },
  "name": {
   "en": "My name is Ali.",
   "tr": "Benim adım Ali.",
-  "de": "Wie lautet dein Name?"
+  "de": "Wie lautet dein Name?",
+  "es": "Mi nombre es Ali.",
+  "fr": "Je m'appelle Ali."
  },
  "age": {
   "en": "What is your age?",
   "tr": "Yaşın kaç?",
-  "de": "Wie ist dein Alter?"
+  "de": "Wie ist dein Alter?",
+  "es": "¿Cuál es tu edad?",
+  "fr": "Quel âge as-tu ?"
  },
  "breakfast table": {
   "en": "The breakfast table is ready.",
   "tr": "Kahvaltı sofrası hazır.",
-  "de": "Der Frühstückstisch ist fertig."
+  "de": "Der Frühstückstisch ist fertig.",
+  "es": "La mesa del desayuno está lista.",
+  "fr": "La table du petit-déjeuner est prête."
  },
  "umbrella": {
   "en": "Take an umbrella; it is raining.",
   "tr": "Şemsiye al; yağmur yağıyor.",
-  "de": "Nimm einen Regenschirm; es regnet."
+  "de": "Nimm einen Regenschirm; es regnet.",
+  "es": "Lleva un paraguas; está lloviendo.",
+  "fr": "Prends un parapluie ; il pleut."
  },
  "clock": {
   "en": "The clock is on the wall.",
   "tr": "Saat duvarda.",
-  "de": "Die Uhr hängt an der Wand."
+  "de": "Die Uhr hängt an der Wand.",
+  "es": "El reloj está en la pared.",
+  "fr": "L'horloge est au mur."
  },
  "watch": {
   "en": "He has a new watch.",
   "tr": "Onun yeni bir kol saati var.",
-  "de": "Abends schaue ich mir einen Film an."
+  "de": "Abends schaue ich mir einen Film an.",
+  "es": "Él tiene un reloj nuevo.",
+  "fr": "Il a une nouvelle montre."
  },
  "cup": {
   "en": "She drinks tea from a cup.",
   "tr": "O fincanla çay içer.",
-  "de": "Ich trinke eine Tasse Kaffee."
+  "de": "Ich trinke eine Tasse Kaffee.",
+  "es": "Ella bebe té en una taza.",
+  "fr": "Elle boit du thé dans une tasse."
  },
  "box": {
   "en": "The box is on the shelf.",
   "tr": "Kutu rafta.",
-  "de": "Die Kiste ist leer."
+  "de": "Die Kiste ist leer.",
+  "es": "La caja está en el estante.",
+  "fr": "La boîte est sur l'étagère."
  },
  "paper": {
   "en": "I need a sheet of paper.",
   "tr": "Bir kâğıda ihtiyacım var.",
-  "de": "Ich brauche ein Blatt Papier."
+  "de": "Ich brauche ein Blatt Papier.",
+  "es": "Necesito una hoja de papel.",
+  "fr": "J'ai besoin d'une feuille de papier."
  },
  "ball": {
   "en": "He kicks the ball.",
   "tr": "O topa vurur.",
-  "de": "Das Kind tritt den Ball."
+  "de": "Das Kind tritt den Ball.",
+  "es": "Él patea la pelota.",
+  "fr": "Il frappe le ballon."
  },
  "sunday": {
   "en": "We rest on Sunday.",
   "tr": "Pazar günü dinleniriz.",
-  "de": "Am Sonntag ruhen wir uns aus."
+  "de": "Am Sonntag ruhen wir uns aus.",
+  "es": "Descansamos el domingo.",
+  "fr": "Nous nous reposons le dimanche."
  },
  "advice": {
   "en": "She gave me good advice.",
   "tr": "Bana iyi bir tavsiye verdi.",
-  "de": "Sie gab mir einen guten Rat."
+  "de": "Sie gab mir einen guten Rat.",
+  "es": "Ella me dio un buen consejo.",
+  "fr": "Elle m'a donné un bon conseil."
  },
  "attitude": {
   "en": "His attitude has changed.",
   "tr": "Tutumu değişti.",
-  "de": "Seine Einstellung hat sich geändert."
+  "de": "Seine Einstellung hat sich geändert.",
+  "es": "Su actitud ha cambiado.",
+  "fr": "Son attitude a changé."
  },
  "career": {
   "en": "She wants a career in medicine.",
   "tr": "Tıpta kariyer yapmak istiyor.",
-  "de": "Sie hat eine erfolgreiche Karriere."
+  "de": "Sie hat eine erfolgreiche Karriere.",
+  "es": "Ella quiere una carrera en medicina.",
+  "fr": "Elle veut faire carrière dans la médecine."
  },
  "challenge": {
   "en": "Learning German is a challenge.",
   "tr": "Almanca öğrenmek bir meydan okumadır.",
-  "de": "Das ist eine große Herausforderung."
+  "de": "Das ist eine große Herausforderung.",
+  "es": "Aprender alemán es un desafío.",
+  "fr": "Apprendre l'allemand est un défi."
  },
  "chance": {
   "en": "Give him a second chance.",
   "tr": "Ona ikinci bir şans ver.",
-  "de": "Das ist deine letzte Chance."
+  "de": "Das ist deine letzte Chance.",
+  "es": "Dale una segunda oportunidad.",
+  "fr": "Donne-lui une deuxième chance."
  },
  "comfortable": {
   "en": "This chair is very comfortable.",
   "tr": "Bu sandalye çok rahat.",
-  "de": "Dieser Stuhl ist sehr bequem."
+  "de": "Dieser Stuhl ist sehr bequem.",
+  "es": "Esta silla es muy cómoda.",
+  "fr": "Cette chaise est très confortable."
  },
  "confidence": {
   "en": "He speaks with confidence.",
   "tr": "Özgüvenle konuşuyor.",
-  "de": "Er spricht mit Selbstvertrauen."
+  "de": "Er spricht mit Selbstvertrauen.",
+  "es": "Habla con confianza.",
+  "fr": "Il parle avec assurance."
  },
  "connection": {
   "en": "The internet connection is slow.",
   "tr": "İnternet bağlantısı yavaş.",
-  "de": "Die Internetverbindung ist langsam."
+  "de": "Die Internetverbindung ist langsam.",
+  "es": "La conexión a internet es lenta.",
+  "fr": "La connexion internet est lente."
  },
  "disappointed": {
   "en": "I was disappointed with the result.",
   "tr": "Sonuçtan hayal kırıklığına uğradım.",
-  "de": "Ich war vom Ergebnis enttäuscht."
+  "de": "Ich war vom Ergebnis enttäuscht.",
+  "es": "Quedé decepcionado con el resultado.",
+  "fr": "J'ai été déçu par le résultat."
  },
  "employee": {
   "en": "The company has fifty employees.",
   "tr": "Şirketin elli çalışanı var.",
-  "de": "Er ist ein neuer Mitarbeiter."
+  "de": "Er ist ein neuer Mitarbeiter.",
+  "es": "La empresa tiene cincuenta empleados.",
+  "fr": "L'entreprise a cinquante employés."
  },
  "event": {
   "en": "The event starts at seven.",
   "tr": "Etkinlik yedide başlıyor.",
-  "de": "Die Veranstaltung beginnt um acht Uhr."
+  "de": "Die Veranstaltung beginnt um acht Uhr.",
+  "es": "El evento empieza a las siete.",
+  "fr": "L'événement commence à sept heures."
  },
  "foreign": {
   "en": "She speaks three foreign languages.",
   "tr": "O üç yabancı dil konuşuyor.",
-  "de": "Sie spricht eine ausländische Sprache."
+  "de": "Sie spricht eine ausländische Sprache.",
+  "es": "Ella habla tres idiomas extranjeros.",
+  "fr": "Elle parle trois langues étrangères."
  },
  "lifestyle": {
   "en": "He has a healthy lifestyle.",
   "tr": "Sağlıklı bir yaşam tarzı var.",
-  "de": "Er hat einen gesunden Lebensstil."
+  "de": "Er hat einen gesunden Lebensstil.",
+  "es": "Él tiene un estilo de vida saludable.",
+  "fr": "Il a un mode de vie sain."
  },
  "mood": {
   "en": "I am in a good mood today.",
   "tr": "Bugün keyfim yerinde.",
-  "de": "Ich bin heute gut gelaunt."
+  "de": "Ich bin heute gut gelaunt.",
+  "es": "Hoy estoy de buen humor.",
+  "fr": "Aujourd'hui, je suis de bonne humeur."
  },
  "neighborhood": {
   "en": "It is a quiet neighborhood.",
   "tr": "Burası sakin bir mahalle.",
-  "de": "Es ist eine ruhige Nachbarschaft."
+  "de": "Es ist eine ruhige Nachbarschaft.",
+  "es": "Es un barrio tranquilo.",
+  "fr": "C'est un quartier calme."
  },
  "refund": {
   "en": "I want a refund.",
   "tr": "Para iadesi istiyorum.",
-  "de": "Ich möchte eine Rückerstattung."
+  "de": "Ich möchte eine Rückerstattung.",
+  "es": "Quiero un reembolso.",
+  "fr": "Je veux un remboursement."
  },
  "review": {
   "en": "The film got good reviews.",
   "tr": "Film iyi eleştiriler aldı.",
-  "de": "Der Film bekam gute Bewertungen."
+  "de": "Der Film bekam gute Bewertungen.",
+  "es": "La película recibió buenas reseñas.",
+  "fr": "Le film a reçu de bonnes critiques."
  },
  "schedule": {
   "en": "My schedule is full today.",
   "tr": "Bugün programım dolu.",
-  "de": "Mein Zeitplan ist heute voll."
+  "de": "Mein Zeitplan ist heute voll.",
+  "es": "Hoy mi horario está lleno.",
+  "fr": "Mon emploi du temps est chargé aujourd'hui."
  },
  "stress": {
   "en": "Exams cause a lot of stress.",
   "tr": "Sınavlar çok stres yaratır.",
-  "de": "Prüfungen verursachen viel Stress."
+  "de": "Prüfungen verursachen viel Stress.",
+  "es": "Los exámenes causan mucho estrés.",
+  "fr": "Les examens causent beaucoup de stress."
  },
  "tourist": {
   "en": "Many tourists visit the old town.",
   "tr": "Birçok turist eski şehri ziyaret eder.",
-  "de": "Viele Touristen besuchen die Altstadt."
+  "de": "Viele Touristen besuchen die Altstadt.",
+  "es": "Muchos turistas visitan el casco antiguo.",
+  "fr": "Beaucoup de touristes visitent la vieille ville."
  },
  "traffic": {
   "en": "There is a lot of traffic.",
   "tr": "Çok trafik var.",
-  "de": "Es gibt viel Verkehr."
+  "de": "Es gibt viel Verkehr.",
+  "es": "Hay mucho tráfico.",
+  "fr": "Il y a beaucoup de circulation."
  },
  "trip": {
   "en": "We took a trip to the coast.",
   "tr": "Sahile bir gezi yaptık.",
-  "de": "Wir haben eine Reise gemacht."
+  "de": "Wir haben eine Reise gemacht.",
+  "es": "Hicimos un viaje a la costa.",
+  "fr": "Nous avons fait une excursion à la côte."
  },
  "view": {
   "en": "The view from the hotel is great.",
   "tr": "Otelden manzara harika.",
-  "de": "Die Aussicht vom Hotel ist toll."
+  "de": "Die Aussicht vom Hotel ist toll.",
+  "es": "La vista desde el hotel es genial.",
+  "fr": "La vue depuis l'hôtel est superbe."
  },
  "weather forecast": {
   "en": "The weather forecast says rain.",
   "tr": "Hava durumu yağmur diyor.",
-  "de": "Der Wetterbericht sagt Regen."
+  "de": "Der Wetterbericht sagt Regen.",
+  "es": "El pronóstico del tiempo dice que lloverá.",
+  "fr": "Les prévisions météo annoncent de la pluie."
  },
  "to afford": {
   "en": "I can't afford a new car.",
   "tr": "Yeni bir arabaya gücüm yetmez.",
-  "de": "Ich kann mir kein neues Auto leisten."
+  "de": "Ich kann mir kein neues Auto leisten.",
+  "es": "No puedo permitirme un coche nuevo.",
+  "fr": "Je ne peux pas me permettre une voiture neuve."
  },
  "to appear": {
   "en": "A message appeared on the screen.",
   "tr": "Ekranda bir mesaj göründü.",
-  "de": "Eine Nachricht erschien auf dem Bildschirm."
+  "de": "Eine Nachricht erschien auf dem Bildschirm.",
+  "es": "Apareció un mensaje en la pantalla.",
+  "fr": "Un message est apparu à l'écran."
  },
  "to arrange": {
   "en": "She arranged a meeting.",
   "tr": "O bir toplantı ayarladı.",
-  "de": "Sie hat ein Treffen organisiert."
+  "de": "Sie hat ein Treffen organisiert.",
+  "es": "Ella organizó una reunión.",
+  "fr": "Elle a organisé une réunion."
  },
  "to attend": {
   "en": "I attend English classes.",
   "tr": "İngilizce derslerine devam ediyorum.",
-  "de": "Ich besuche Englischkurse."
+  "de": "Ich besuche Englischkurse.",
+  "es": "Asisto a clases de inglés.",
+  "fr": "Je suis des cours d'anglais."
  },
  "to borrow": {
   "en": "Can I borrow your pen?",
   "tr": "Kalemini ödünç alabilir miyim?",
-  "de": "Kann ich deinen Stift ausleihen?"
+  "de": "Kann ich deinen Stift ausleihen?",
+  "es": "¿Puedo pedirte prestado el bolígrafo?",
+  "fr": "Puis-je t'emprunter ton stylo ?"
  },
  "to depend": {
   "en": "It depends on the weather.",
   "tr": "Hava durumuna bağlı.",
-  "de": "Es hängt vom Wetter ab."
+  "de": "Es hängt vom Wetter ab.",
+  "es": "Depende del tiempo.",
+  "fr": "Cela dépend de la météo."
  },
  "to disagree": {
   "en": "I disagree with you.",
   "tr": "Seninle aynı fikirde değilim.",
-  "de": "Ich widerspreche dir."
+  "de": "Ich widerspreche dir.",
+  "es": "No estoy de acuerdo contigo.",
+  "fr": "Je ne suis pas d'accord avec toi."
  },
  "to earn": {
   "en": "She earns a good salary.",
   "tr": "İyi bir maaş kazanıyor.",
-  "de": "Sie verdient ein gutes Gehalt."
+  "de": "Sie verdient ein gutes Gehalt.",
+  "es": "Ella gana un buen sueldo.",
+  "fr": "Elle gagne un bon salaire."
  },
  "to enjoy": {
   "en": "We enjoyed the concert.",
   "tr": "Konserden keyif aldık.",
-  "de": "Wir haben das Konzert genossen."
+  "de": "Wir haben das Konzert genossen.",
+  "es": "Disfrutamos del concierto.",
+  "fr": "Nous avons apprécié le concert."
  },
  "to fix": {
   "en": "He fixed my bike.",
   "tr": "O bisikletimi tamir etti.",
-  "de": "Er hat mein Fahrrad repariert."
+  "de": "Er hat mein Fahrrad repariert.",
+  "es": "Él arregló mi bicicleta.",
+  "fr": "Il a réparé mon vélo."
  },
  "to follow": {
   "en": "Follow the signs to the station.",
   "tr": "İstasyona kadar tabelaları takip et.",
-  "de": "Folge den Schildern zum Bahnhof."
+  "de": "Folge den Schildern zum Bahnhof.",
+  "es": "Sigue las señales hasta la estación.",
+  "fr": "Suis les panneaux jusqu'à la gare."
  },
  "to hurry": {
   "en": "Hurry up, we are late.",
   "tr": "Acele et, geç kaldık.",
-  "de": "Beeil dich, wir sind spät dran."
+  "de": "Beeil dich, wir sind spät dran.",
+  "es": "Date prisa, llegamos tarde.",
+  "fr": "Dépêche-toi, nous sommes en retard."
  },
  "to invite": {
   "en": "I invited her to dinner.",
   "tr": "Onu yemeğe davet ettim.",
-  "de": "Ich habe sie zum Abendessen eingeladen."
+  "de": "Ich habe sie zum Abendessen eingeladen.",
+  "es": "La invité a cenar.",
+  "fr": "Je l'ai invitée à dîner."
  },
  "to lend": {
   "en": "Could you lend me ten euros?",
   "tr": "Bana on euro ödünç verebilir misin?",
-  "de": "Könntest du mir zehn Euro leihen?"
+  "de": "Könntest du mir zehn Euro leihen?",
+  "es": "¿Podrías prestarme diez euros?",
+  "fr": "Pourrais-tu me prêter dix euros ?"
  },
  "to mention": {
   "en": "He didn't mention the price.",
   "tr": "Fiyattan söz etmedi.",
-  "de": "Er hat den Preis nicht erwähnt."
+  "de": "Er hat den Preis nicht erwähnt.",
+  "es": "No mencionó el precio.",
+  "fr": "Il n'a pas mentionné le prix."
  },
  "to realize": {
   "en": "I realized my mistake.",
   "tr": "Hatamı fark ettim.",
-  "de": "Ich habe meinen Fehler erkannt."
+  "de": "Ich habe meinen Fehler erkannt.",
+  "es": "Me di cuenta de mi error.",
+  "fr": "Je me suis rendu compte de mon erreur."
  },
  "to reduce": {
   "en": "We must reduce the costs.",
   "tr": "Maliyetleri azaltmalıyız.",
-  "de": "Wir müssen die Kosten verringern."
+  "de": "Wir müssen die Kosten verringern.",
+  "es": "Debemos reducir los costes.",
+  "fr": "Nous devons réduire les coûts."
  },
  "to rely": {
   "en": "You can rely on me.",
   "tr": "Bana güvenebilirsin.",
-  "de": "Du kannst dich auf mich verlassen."
+  "de": "Du kannst dich auf mich verlassen.",
+  "es": "Puedes confiar en mí.",
+  "fr": "Tu peux compter sur moi."
  },
  "to repair": {
   "en": "They repair old watches.",
   "tr": "Eski saatleri onarırlar.",
-  "de": "Sie reparieren alte Uhren."
+  "de": "Sie reparieren alte Uhren.",
+  "es": "Reparan relojes antiguos.",
+  "fr": "Ils réparent de vieilles montres."
  },
  "to search": {
   "en": "I search for a job online.",
   "tr": "İnternette iş arıyorum.",
-  "de": "Ich suche online nach einer Stelle."
+  "de": "Ich suche online nach einer Stelle.",
+  "es": "Busco trabajo por internet.",
+  "fr": "Je cherche un emploi en ligne."
  },
  "to solve": {
   "en": "She solved the problem quickly.",
   "tr": "Sorunu hızla çözdü.",
-  "de": "Sie hat das Problem schnell gelöst."
+  "de": "Sie hat das Problem schnell gelöst.",
+  "es": "Ella resolvió el problema rápidamente.",
+  "fr": "Elle a résolu le problème rapidement."
  },
  "to waste": {
   "en": "Don't waste your time.",
   "tr": "Zamanını boşa harcama.",
-  "de": "Verschwende deine Zeit nicht."
+  "de": "Verschwende deine Zeit nicht.",
+  "es": "No pierdas el tiempo.",
+  "fr": "Ne perds pas ton temps."
  },
  "achievement": {
   "en": "Winning the prize was a great achievement.",
   "tr": "Ödülü kazanmak büyük bir başarıydı.",
-  "de": "Den Preis zu gewinnen war eine große Leistung."
+  "de": "Den Preis zu gewinnen war eine große Leistung.",
+  "es": "Ganar el premio fue un gran logro.",
+  "fr": "Remporter le prix a été une grande réussite."
  },
  "ambition": {
   "en": "Her ambition is to become a doctor.",
   "tr": "Hedefi doktor olmak.",
-  "de": "Ihr Ehrgeiz ist es, Ärztin zu werden."
+  "de": "Ihr Ehrgeiz ist es, Ärztin zu werden.",
+  "es": "Su ambición es ser médica.",
+  "fr": "Son ambition est de devenir médecin."
  },
  "analysis": {
   "en": "The analysis shows a clear trend.",
   "tr": "Analiz net bir eğilim gösteriyor.",
-  "de": "Die Analyse zeigt ein klares Ergebnis."
+  "de": "Die Analyse zeigt ein klares Ergebnis.",
+  "es": "El análisis muestra una tendencia clara.",
+  "fr": "L'analyse montre une tendance claire."
  },
  "approach": {
   "en": "We need a new approach.",
   "tr": "Yeni bir yaklaşıma ihtiyacımız var.",
-  "de": "Wir brauchen einen neuen Ansatz."
+  "de": "Wir brauchen einen neuen Ansatz.",
+  "es": "Necesitamos un nuevo enfoque.",
+  "fr": "Nous avons besoin d'une nouvelle approche."
  },
  "assumption": {
   "en": "That is a false assumption.",
   "tr": "Bu yanlış bir varsayım.",
-  "de": "Das ist eine falsche Annahme."
+  "de": "Das ist eine falsche Annahme.",
+  "es": "Esa es una suposición falsa.",
+  "fr": "C'est une fausse hypothèse."
  },
  "awareness": {
   "en": "Awareness of the problem is growing.",
   "tr": "Sorunla ilgili farkındalık artıyor.",
-  "de": "Das Bewusstsein für das Problem wächst."
+  "de": "Das Bewusstsein für das Problem wächst.",
+  "es": "La conciencia del problema está creciendo.",
+  "fr": "La prise de conscience du problème grandit."
  },
  "benefit": {
   "en": "Exercise has many benefits.",
   "tr": "Egzersizin birçok faydası var.",
-  "de": "Der Nutzen von Sport ist groß."
+  "de": "Der Nutzen von Sport ist groß.",
+  "es": "El ejercicio tiene muchos beneficios.",
+  "fr": "L'exercice a de nombreux avantages."
  },
  "campaign": {
   "en": "They started a campaign against waste.",
   "tr": "İsrafa karşı bir kampanya başlattılar.",
-  "de": "Sie haben eine neue Kampagne gestartet."
+  "de": "Sie haben eine neue Kampagne gestartet.",
+  "es": "Lanzaron una campaña contra el desperdicio.",
+  "fr": "Ils ont lancé une campagne contre le gaspillage."
  },
  "capacity": {
   "en": "The hall has a capacity of 500.",
   "tr": "Salonun kapasitesi 500 kişi.",
-  "de": "Die Halle hat eine Kapazität von 500 Personen."
+  "de": "Die Halle hat eine Kapazität von 500 Personen.",
+  "es": "La sala tiene una capacidad de 500 personas.",
+  "fr": "La salle a une capacité de 500 personnes."
  },
  "concern": {
   "en": "There is growing concern about prices.",
   "tr": "Fiyatlar konusunda artan bir endişe var.",
-  "de": "Sicherheit ist unser wichtigstes Anliegen."
+  "de": "Sicherheit ist unser wichtigstes Anliegen.",
+  "es": "Hay una preocupación creciente por los precios.",
+  "fr": "Il y a une inquiétude croissante au sujet des prix."
  },
  "consumer": {
   "en": "Consumers want lower prices.",
   "tr": "Tüketiciler daha düşük fiyatlar istiyor.",
-  "de": "Verbraucher wollen niedrigere Preise."
+  "de": "Verbraucher wollen niedrigere Preise.",
+  "es": "Los consumidores quieren precios más bajos.",
+  "fr": "Les consommateurs veulent des prix plus bas."
  },
  "contrast": {
   "en": "There is a sharp contrast between them.",
   "tr": "Aralarında keskin bir zıtlık var.",
-  "de": "Zwischen ihnen gibt es einen scharfen Kontrast."
+  "de": "Zwischen ihnen gibt es einen scharfen Kontrast.",
+  "es": "Hay un fuerte contraste entre ellos.",
+  "fr": "Il y a un fort contraste entre eux."
  },
  "debate": {
   "en": "The debate lasted two hours.",
   "tr": "Tartışma iki saat sürdü.",
-  "de": "Sie führen jede Woche eine Debatte."
+  "de": "Sie führen jede Woche eine Debatte.",
+  "es": "El debate duró dos horas.",
+  "fr": "Le débat a duré deux heures."
  },
  "demand": {
   "en": "The demand for electric cars is rising.",
   "tr": "Elektrikli araçlara talep artıyor.",
-  "de": "Die Nachfrage nach Elektroautos steigt."
+  "de": "Die Nachfrage nach Elektroautos steigt.",
+  "es": "La demanda de coches eléctricos está aumentando.",
+  "fr": "La demande de voitures électriques augmente."
  },
  "diversity": {
   "en": "The city values cultural diversity.",
   "tr": "Şehir kültürel çeşitliliğe değer verir.",
-  "de": "Die Stadt schätzt kulturelle Vielfalt."
+  "de": "Die Stadt schätzt kulturelle Vielfalt.",
+  "es": "La ciudad valora la diversidad cultural.",
+  "fr": "La ville valorise la diversité culturelle."
  },
  "efficiency": {
   "en": "We must improve efficiency.",
   "tr": "Verimliliği artırmalıyız.",
-  "de": "Wir müssen die Effizienz verbessern."
+  "de": "Wir müssen die Effizienz verbessern.",
+  "es": "Debemos mejorar la eficiencia.",
+  "fr": "Nous devons améliorer l'efficacité."
  },
  "emphasis": {
   "en": "The teacher put emphasis on grammar.",
   "tr": "Öğretmen dilbilgisine vurgu yaptı.",
-  "de": "Der Lehrer legte die Betonung auf Grammatik."
+  "de": "Der Lehrer legte die Betonung auf Grammatik.",
+  "es": "El profesor puso énfasis en la gramática.",
+  "fr": "Le professeur a mis l'accent sur la grammaire."
  },
  "evaluation": {
   "en": "The evaluation takes two weeks.",
   "tr": "Değerlendirme iki hafta sürer.",
-  "de": "Die Bewertung dauert zwei Wochen."
+  "de": "Die Bewertung dauert zwei Wochen.",
+  "es": "La evaluación dura dos semanas.",
+  "fr": "L'évaluation dure deux semaines."
  },
  "expense": {
   "en": "Travel is our biggest expense.",
   "tr": "Seyahat en büyük giderimiz.",
-  "de": "Reisen ist unsere größte Ausgabe."
+  "de": "Reisen ist unsere größte Ausgabe.",
+  "es": "Los viajes son nuestro mayor gasto.",
+  "fr": "Les voyages sont notre plus grosse dépense."
  },
  "factor": {
   "en": "Price is an important factor.",
   "tr": "Fiyat önemli bir etken.",
-  "de": "Der Preis ist ein wichtiger Faktor."
+  "de": "Der Preis ist ein wichtiger Faktor.",
+  "es": "El precio es un factor importante.",
+  "fr": "Le prix est un facteur important."
  },
  "feature": {
   "en": "The phone has many new features.",
   "tr": "Telefonun birçok yeni özelliği var.",
-  "de": "Das Handy hat viele neue Merkmale."
+  "de": "Das Handy hat viele neue Merkmale.",
+  "es": "El teléfono tiene muchas características nuevas.",
+  "fr": "Le téléphone a beaucoup de nouvelles fonctionnalités."
  },
  "framework": {
   "en": "The law sets a framework for trade.",
   "tr": "Yasa ticaret için bir çerçeve çizer.",
-  "de": "Das Gesetz setzt einen Rahmen für den Handel."
+  "de": "Das Gesetz setzt einen Rahmen für den Handel.",
+  "es": "La ley establece un marco para el comercio.",
+  "fr": "La loi fixe un cadre pour le commerce."
  },
  "impact": {
   "en": "The impact on prices was huge.",
   "tr": "Fiyatlar üzerindeki etki çok büyüktü.",
-  "de": "Der Film hatte große Auswirkungen auf mich."
+  "de": "Der Film hatte große Auswirkungen auf mich.",
+  "es": "El impacto en los precios fue enorme.",
+  "fr": "L'impact sur les prix a été énorme."
  },
  "improvement": {
   "en": "There is a big improvement in his English.",
   "tr": "İngilizcesinde büyük bir gelişme var.",
-  "de": "Sein Englisch hat sich stark verbessert."
+  "de": "Sein Englisch hat sich stark verbessert.",
+  "es": "Hay una gran mejora en su inglés.",
+  "fr": "Il y a une grande amélioration dans son anglais."
  },
  "independence": {
   "en": "Teenagers want independence.",
   "tr": "Gençler bağımsızlık ister.",
-  "de": "Jugendliche wollen Unabhängigkeit."
+  "de": "Jugendliche wollen Unabhängigkeit.",
+  "es": "Los adolescentes quieren independencia.",
+  "fr": "Les adolescents veulent de l'indépendance."
  },
  "industry": {
   "en": "The car industry employs many people.",
   "tr": "Otomobil sanayisi birçok kişiyi çalıştırır.",
-  "de": "Die Autoindustrie ist groß."
+  "de": "Die Autoindustrie ist groß.",
+  "es": "La industria del automóvil emplea a mucha gente.",
+  "fr": "L'industrie automobile emploie beaucoup de gens."
  },
  "interview": {
   "en": "I have a job interview tomorrow.",
   "tr": "Yarın bir iş mülakatım var.",
-  "de": "Morgen habe ich ein Interview für einen Job."
+  "de": "Morgen habe ich ein Interview für einen Job.",
+  "es": "Mañana tengo una entrevista de trabajo.",
+  "fr": "J'ai un entretien d'embauche demain."
  },
  "issue": {
   "en": "Climate change is a global issue.",
   "tr": "İklim değişikliği küresel bir sorundur.",
-  "de": "Das ist ein wichtiges Anliegen."
+  "de": "Das ist ein wichtiges Anliegen.",
+  "es": "El cambio climático es un problema global.",
+  "fr": "Le changement climatique est un problème mondial."
  },
  "lack": {
   "en": "There is a lack of clean water.",
   "tr": "Temiz su eksikliği var.",
-  "de": "Es gibt einen Mangel an sauberem Wasser."
+  "de": "Es gibt einen Mangel an sauberem Wasser.",
+  "es": "Hay falta de agua limpia.",
+  "fr": "Il y a un manque d'eau potable."
  },
  "majority": {
   "en": "The majority voted in favor.",
   "tr": "Çoğunluk lehte oy kullandı.",
-  "de": "Die Menschen stimmen mehrheitlich zu."
+  "de": "Die Menschen stimmen mehrheitlich zu.",
+  "es": "La mayoría votó a favor.",
+  "fr": "La majorité a voté pour."
  },
  "method": {
   "en": "This method saves a lot of time.",
   "tr": "Bu yöntem çok zaman kazandırır.",
-  "de": "Diese Methode funktioniert gut."
+  "de": "Diese Methode funktioniert gut.",
+  "es": "Este método ahorra mucho tiempo.",
+  "fr": "Cette méthode fait gagner beaucoup de temps."
  },
  "minority": {
   "en": "A small minority disagreed.",
   "tr": "Küçük bir azınlık aynı fikirde değildi.",
-  "de": "Eine kleine Minderheit war anderer Meinung."
+  "de": "Eine kleine Minderheit war anderer Meinung.",
+  "es": "Una pequeña minoría no estuvo de acuerdo.",
+  "fr": "Une petite minorité n'était pas d'accord."
  },
  "motivation": {
   "en": "Motivation is the key to success.",
   "tr": "Motivasyon başarının anahtarıdır.",
-  "de": "Motivation ist der Schlüssel zum Erfolg."
+  "de": "Motivation ist der Schlüssel zum Erfolg.",
+  "es": "La motivación es la clave del éxito.",
+  "fr": "La motivation est la clé du succès."
  },
  "policy": {
   "en": "The company has a strict policy.",
   "tr": "Şirketin katı bir politikası var.",
-  "de": "Die Firma hat eine neue Richtlinie."
+  "de": "Die Firma hat eine neue Richtlinie.",
+  "es": "La empresa tiene una política estricta.",
+  "fr": "L'entreprise a une politique stricte."
  },
  "priority": {
   "en": "Safety is our first priority.",
   "tr": "Güvenlik birinci önceliğimizdir.",
-  "de": "Sicherheit hat für uns oberste Priorität."
+  "de": "Sicherheit hat für uns oberste Priorität.",
+  "es": "La seguridad es nuestra primera prioridad.",
+  "fr": "La sécurité est notre première priorité."
  },
  "process": {
   "en": "Learning is a slow process.",
   "tr": "Öğrenmek yavaş bir süreçtir.",
-  "de": "Lernen ist ein langsamer Prozess."
+  "de": "Lernen ist ein langsamer Prozess.",
+  "es": "Aprender es un proceso lento.",
+  "fr": "Apprendre est un processus lent."
  },
  "proposal": {
   "en": "They accepted my proposal.",
   "tr": "Önerimi kabul ettiler.",
-  "de": "Sie haben meinen Vorschlag angenommen."
+  "de": "Sie haben meinen Vorschlag angenommen.",
+  "es": "Aceptaron mi propuesta.",
+  "fr": "Ils ont accepté ma proposition."
  },
  "reputation": {
   "en": "The hotel has a good reputation.",
   "tr": "Otelin iyi bir itibarı var.",
-  "de": "Das Hotel hat einen guten Ruf."
+  "de": "Das Hotel hat einen guten Ruf.",
+  "es": "El hotel tiene buena reputación.",
+  "fr": "L'hôtel a une bonne réputation."
  },
  "requirement": {
   "en": "A degree is a requirement for the job.",
   "tr": "Diploma işin bir şartı.",
-  "de": "Ein Abschluss ist eine Anforderung für die Stelle."
+  "de": "Ein Abschluss ist eine Anforderung für die Stelle.",
+  "es": "Un título es un requisito para el puesto.",
+  "fr": "Un diplôme est une exigence pour le poste."
  },
  "source": {
   "en": "Always check your sources.",
   "tr": "Kaynaklarını her zaman kontrol et.",
-  "de": "Der Fluss ist eine Wasserquelle."
+  "de": "Der Fluss ist eine Wasserquelle.",
+  "es": "Comprueba siempre tus fuentes.",
+  "fr": "Vérifie toujours tes sources."
  },
  "standard": {
   "en": "The standard of service is high.",
   "tr": "Hizmet standardı yüksek.",
-  "de": "Das ist der Standardpreis."
+  "de": "Das ist der Standardpreis.",
+  "es": "El nivel del servicio es alto.",
+  "fr": "Le niveau de service est élevé."
  },
  "tendency": {
   "en": "There is a tendency to eat out more.",
   "tr": "Daha sık dışarıda yeme eğilimi var.",
-  "de": "Es gibt eine Tendenz, öfter auswärts zu essen."
+  "de": "Es gibt eine Tendenz, öfter auswärts zu essen.",
+  "es": "Hay una tendencia a comer fuera más a menudo.",
+  "fr": "Il y a une tendance à manger plus souvent dehors."
  },
  "tension": {
   "en": "There was tension in the room.",
   "tr": "Odada bir gerilim vardı.",
-  "de": "Im Raum herrschte Spannung."
+  "de": "Im Raum herrschte Spannung.",
+  "es": "Había tensión en la sala.",
+  "fr": "Il y avait de la tension dans la pièce."
  },
  "trend": {
   "en": "Remote work is a growing trend.",
   "tr": "Uzaktan çalışma yükselen bir trend.",
-  "de": "Homeoffice ist ein wachsender Trend."
+  "de": "Homeoffice ist ein wachsender Trend.",
+  "es": "El teletrabajo es una tendencia creciente.",
+  "fr": "Le télétravail est une tendance croissante."
  },
  "value": {
   "en": "Honesty is an important value.",
   "tr": "Dürüstlük önemli bir değerdir.",
-  "de": "Der Wert des Hauses ist hoch."
+  "de": "Der Wert des Hauses ist hoch.",
+  "es": "La honestidad es un valor importante.",
+  "fr": "L'honnêteté est une valeur importante."
  },
  "to accomplish": {
   "en": "She accomplished all her goals.",
   "tr": "Tüm hedeflerine ulaştı.",
-  "de": "Sie hat alle ihre Ziele erreicht."
+  "de": "Sie hat alle ihre Ziele erreicht.",
+  "es": "Ella logró todos sus objetivos.",
+  "fr": "Elle a accompli tous ses objectifs."
  },
  "to approve": {
   "en": "The board approved the plan.",
   "tr": "Yönetim kurulu planı onayladı.",
-  "de": "Der Vorstand genehmigte den Plan."
+  "de": "Der Vorstand genehmigte den Plan.",
+  "es": "La junta aprobó el plan.",
+  "fr": "Le conseil a approuvé le plan."
  },
  "to attract": {
   "en": "The festival attracts many visitors.",
   "tr": "Festival birçok ziyaretçi çeker.",
-  "de": "Das Festival zieht viele Besucher an."
+  "de": "Das Festival zieht viele Besucher an.",
+  "es": "El festival atrae a muchos visitantes.",
+  "fr": "Le festival attire de nombreux visiteurs."
  },
  "to concentrate": {
   "en": "I can't concentrate with this noise.",
   "tr": "Bu gürültüde odaklanamıyorum.",
-  "de": "Bei diesem Lärm kann ich mich nicht konzentrieren."
+  "de": "Bei diesem Lärm kann ich mich nicht konzentrieren.",
+  "es": "No puedo concentrarme con este ruido.",
+  "fr": "Je ne peux pas me concentrer avec ce bruit."
  },
  "to demonstrate": {
   "en": "The study demonstrates a clear link.",
   "tr": "Çalışma net bir bağlantı gösteriyor.",
-  "de": "Die Studie zeigt einen klaren Zusammenhang."
+  "de": "Die Studie zeigt einen klaren Zusammenhang.",
+  "es": "El estudio demuestra un vínculo claro.",
+  "fr": "L'étude démontre un lien clair."
  },
  "to determine": {
   "en": "Test results determine your level.",
   "tr": "Test sonuçları seviyeni belirler.",
-  "de": "Die Testergebnisse bestimmen dein Niveau."
+  "de": "Die Testergebnisse bestimmen dein Niveau.",
+  "es": "Los resultados del examen determinan tu nivel.",
+  "fr": "Les résultats du test déterminent ton niveau."
  },
  "to emphasize": {
   "en": "He emphasized the need for change.",
   "tr": "Değişim ihtiyacını vurguladı.",
-  "de": "Er betonte die Notwendigkeit der Veränderung."
+  "de": "Er betonte die Notwendigkeit der Veränderung.",
+  "es": "Destacó la necesidad de un cambio.",
+  "fr": "Il a souligné la nécessité d'un changement."
  },
  "to establish": {
   "en": "They established the company in 1990.",
   "tr": "Şirketi 1990'da kurdular.",
-  "de": "Sie gründeten die Firma 1990."
+  "de": "Sie gründeten die Firma 1990.",
+  "es": "Fundaron la empresa en 1990.",
+  "fr": "Ils ont fondé l'entreprise en 1990."
  },
  "to estimate": {
   "en": "We estimate the cost at ten thousand.",
   "tr": "Maliyeti on bin olarak tahmin ediyoruz.",
-  "de": "Wir schätzen die Kosten auf zehntausend."
+  "de": "Wir schätzen die Kosten auf zehntausend.",
+  "es": "Estimamos el coste en diez mil.",
+  "fr": "Nous estimons le coût à dix mille."
  },
  "to launch": {
   "en": "They will launch a new product.",
   "tr": "Yeni bir ürün piyasaya sürecekler.",
-  "de": "Sie werden ein neues Produkt einführen."
+  "de": "Sie werden ein neues Produkt einführen.",
+  "es": "Van a lanzar un producto nuevo.",
+  "fr": "Ils vont lancer un nouveau produit."
  },
  "to participate": {
   "en": "Everyone can participate in the game.",
   "tr": "Herkes oyuna katılabilir.",
-  "de": "Jeder kann am Spiel teilnehmen."
+  "de": "Jeder kann am Spiel teilnehmen.",
+  "es": "Todos pueden participar en el juego.",
+  "fr": "Tout le monde peut participer au jeu."
  },
  "to regulate": {
   "en": "The law regulates working hours.",
   "tr": "Yasa çalışma saatlerini düzenler.",
-  "de": "Das Gesetz regelt die Arbeitszeiten."
+  "de": "Das Gesetz regelt die Arbeitszeiten.",
+  "es": "La ley regula las horas de trabajo.",
+  "fr": "La loi réglemente les horaires de travail."
  },
  "to replace": {
   "en": "We need to replace the old computer.",
   "tr": "Eski bilgisayarı değiştirmeliyiz.",
-  "de": "Wir müssen den alten Computer ersetzen."
+  "de": "Wir müssen den alten Computer ersetzen.",
+  "es": "Tenemos que reemplazar el ordenador viejo.",
+  "fr": "Nous devons remplacer le vieil ordinateur."
  },
  "to resolve": {
   "en": "They resolved the dispute quickly.",
   "tr": "Anlaşmazlığı çabucak çözdüler.",
-  "de": "Sie legten den Streit schnell bei."
+  "de": "Sie legten den Streit schnell bei.",
+  "es": "Resolvieron la disputa rápidamente.",
+  "fr": "Ils ont rapidement résolu le différend."
  },
  "to reveal": {
   "en": "The report revealed serious problems.",
   "tr": "Rapor ciddi sorunları ortaya çıkardı.",
-  "de": "Der Bericht enthüllte ernste Probleme."
+  "de": "Der Bericht enthüllte ernste Probleme.",
+  "es": "El informe reveló problemas graves.",
+  "fr": "Le rapport a révélé de graves problèmes."
  },
  "to survive": {
   "en": "Few plants survive in the desert.",
   "tr": "Çölde çok az bitki hayatta kalır.",
-  "de": "In der Wüste überleben nur wenige Pflanzen."
+  "de": "In der Wüste überleben nur wenige Pflanzen.",
+  "es": "Pocas plantas sobreviven en el desierto.",
+  "fr": "Peu de plantes survivent dans le désert."
  },
  "to tackle": {
   "en": "We must tackle this problem now.",
   "tr": "Bu sorunu şimdi ele almalıyız.",
-  "de": "Wir müssen dieses Problem jetzt angehen."
+  "de": "Wir müssen dieses Problem jetzt angehen.",
+  "es": "Debemos abordar este problema ahora.",
+  "fr": "Nous devons nous attaquer à ce problème maintenant."
  },
  "accountable": {
   "en": "Leaders must be accountable for their actions.",
