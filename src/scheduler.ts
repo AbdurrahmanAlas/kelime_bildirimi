@@ -54,6 +54,10 @@ export async function permissionGranted(): Promise<boolean> {
 //   altı:   The city is very safe.  |  Şehir çok güvenli.   (açıksa, genişletince tamamı görünür)
 const SEP = '  |  ';
 export function formatWord(w: Word, s: Settings) {
+  // Günlük konuşma: başlıkta ilk dildeki cümle, altında diğer diller alt alta
+  if (w.level === 'DAILY') {
+    return { title: txs(w, s.langs[0], 80), body: s.langs.slice(1).map((l) => txs(w, l, 80)).join('\n') };
+  }
   const title = s.langs.map((l) => txs(w, l, 28)).join(SEP);
   let body = '';
   if (s.showExamples) {

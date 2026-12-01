@@ -3,7 +3,7 @@ import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
 import { Example, Word, exampleLangs, tx, txs } from '../words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
-import { exampleSize, planLayout } from '../layoutPlan';
+import { exampleSize, isPhrase, phraseLines, planLayout } from '../layoutPlan';
 
 type Hex = `#${string}`;
 const LINE_COLOR = '#FFFFFF55' as Hex;
@@ -145,7 +145,21 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
       ))}
     </FlexWidget>
   );
-  const children = items.flatMap((it, i) => [renderWord(it.word, i), it.example ? renderExample(it.example, i) : null]);
+  // Günlük konuşma: tek cümle, seçili diller alt alta (cümle yukarıda, çevirisi aşağıda)
+  const phrase = words.length > 0 && isPhrase(words[0]);
+  const phraseChildren = phrase
+    ? phraseLines(words[0], settings, room, heightDp).flatMap((pl, i) => [
+        lines && i > 0 ? <FlexWidget key={`pl-${i}`} style={{ width: 'match_parent', height: 1, backgroundColor: LINE_COLOR, marginVertical: 5 }} /> : null,
+        <TextWidget
+          key={pl.lang}
+          text={pl.text}
+          maxLines={2}
+          truncate="END"
+          style={{ fontSize: pl.size, fontWeight: i === 0 ? 'bold' : 'normal', textAlign: align, color: langColor(settings, pl.lang) as Hex, marginTop: i === 0 ? 0 : 4, ...shadow }}
+        />,
+      ])
+    : [];
+  const children = phrase ? phraseChildren : items.flatMap((it, i) => [renderWord(it.word, i), it.example ? renderExample(it.example, i) : null]);
 
   return (
     <FlexWidget
@@ -171,7 +185,7 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
           alignItems: align === 'center' ? 'center' : 'flex-start',
         }}
       >
-        {items.length > 0 ? children : (
+        {(phrase || items.length > 0) ? children : (
           <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
         )}
       </FlexWidget>

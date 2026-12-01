@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
 import { Example, Word, exampleLangs, tx, txs } from './words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from './appearance';
-import { exampleSize, planLayout } from './layoutPlan';
+import { exampleSize, isPhrase, phraseLines, planLayout } from './layoutPlan';
 
 const LINE = 'rgba(255,255,255,0.33)';
 
@@ -70,7 +70,16 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
       ))}
     </View>
   );
-  const content = items.map((it, i) => (
+  const phrase = words.length > 0 && isPhrase(words[0]);
+  const phraseContent = phrase
+    ? phraseLines(words[0], st, room, 230).map((pl, i) => (
+        <View key={pl.lang} style={{ alignSelf: 'stretch', marginTop: i === 0 ? 0 : 4 }}>
+          {st.showLines && i > 0 ? <View style={{ height: 1, backgroundColor: LINE, marginBottom: 5 }} /> : null}
+          <Text style={[shadow, { fontSize: pl.size, fontWeight: i === 0 ? '800' : '500', color: langColor(st, pl.lang), textAlign: st.align }]}>{pl.text}</Text>
+        </View>
+      ))
+    : null;
+  const content = phrase ? phraseContent : items.map((it, i) => (
     <React.Fragment key={it.word.en}>
       {renderWord(it.word, i)}
       {it.example ? renderExample(it.example, i) : null}

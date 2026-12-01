@@ -10,7 +10,7 @@ const { DEFAULTS, loadSettings } = load(ROOT + '/src/storage.ts');
 const { formatWord, needsReschedule } = load(ROOT + '/src/scheduler.ts');
 const ent = load(ROOT + '/src/entitlement.ts');
 const adm = load(ROOT + '/src/admin.ts');
-const { planLayout } = load(ROOT + '/src/layoutPlan.ts');
+const { planLayout, phraseLines, isPhrase } = load(ROOT + '/src/layoutPlan.ts');
 const { buildWidgetTree } = load(ROOT + '/node_modules/react-native-android-widget/src/api/build-widget-tree.ts');
 const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
 
@@ -50,6 +50,14 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
   ent.setProFlag(false);
   ok(poolFor(sd).every((w) => w.level !== 'DAILY'), 'ücretsizde günlük konuşma kilitli (A1/A2 gelir)');
   ent.setProFlag(true);
+  const ph = d.find((w) => w.en === 'Do you have a smaller size?');
+  ok(ph && isPhrase(ph), 'günlük konuşma cümlesi tanınır');
+  const pl = phraseLines(ph, { ...DEFAULTS, langs: ['en', 'tr'], fontScale: 1 }, 220, 140);
+  ok(pl.length === 2 && pl[0].lang === 'en' && pl[1].lang === 'tr' && pl.every((x) => x.size >= 10), 'widget: tek cümle, ingilizce üstte türkçe altta');
+  const pl3 = phraseLines(ph, { ...DEFAULTS, langs: ['de', 'tr', 'en'], fontScale: 1.5 }, 120, 90);
+  ok(pl3.length === 3 && pl3.every((x) => x.size >= 8), 'dar ve alçak widget\'ta da 3 dil sığar');
+  const nf = load(ROOT + '/src/scheduler.ts').formatWord(ph, { ...DEFAULTS, langs: ['en', 'tr'] });
+  ok(nf.title === ph.en && nf.body === ph.tr, 'bildirim: ilk dil başlıkta, çeviri altta');
   const r = lc.levelsPatch(['DAILY'], ['en', 'es', 'fr']);
   ok(r.droppedLangs && r.patch.langs.join() === 'en,tr', 'günlük konuşmada es/fr çıkarılır, en az 2 dil kalır');
   ok(!lc.levelsPatch(['A1'], ['en', 'es']).droppedLangs, 'seviye seçimi dilleri bozmaz');

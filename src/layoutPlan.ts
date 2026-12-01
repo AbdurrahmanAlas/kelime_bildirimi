@@ -1,5 +1,5 @@
 import { Settings } from './storage';
-import { Example, Word, exampleFor, exampleLangs, tx } from './words';
+import { Example, Lang, Word, exampleFor, exampleLangs, tx } from './words';
 import { MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE } from './appearance';
 
 export const EX_SIZE = 15;      // örnek cümle yazı boyutu
@@ -61,6 +61,33 @@ export function planLayout(words: Word[], s: Settings, room: number, heightDp: n
     used += wh + exH;
   }
   return items;
+}
+
+/** Günlük konuşma cümlesi mi (widget'ta ayrı, sade bir düzen kullanılır). */
+export const isPhrase = (w: Word | undefined): boolean => w?.level === 'DAILY';
+
+const PHRASE_MAIN = 26;
+const PHRASE_REST = 22;
+const PHRASE_CHAR_W = 0.56;
+const PHRASE_LINE_H = 1.25;
+export type PhraseLine = { lang: Lang; text: string; size: number };
+
+/**
+ * Günlük konuşma düzeni: tek cümle, seçili dillerde alt alta (ör. İngilizce üstte, Türkçe altta).
+ * Her cümle en fazla 2 satıra sığacak şekilde küçülür; toplam yükseklik de sığdırılır.
+ */
+export function phraseLines(w: Word, s: Settings, room: number, heightDp: number): PhraseLine[] {
+  const k = s.fontScale;
+  const raw = s.langs.map((l, i) => {
+    const text = tx(w, l);
+    const base = (i === 0 ? PHRASE_MAIN : PHRASE_REST) * k;
+    const fitW = Math.max(0.55, Math.min(1, (2 * room) / (PHRASE_CHAR_W * base * Math.max(text.length, 1))));
+    return { lang: l, text, size: base * fitW };
+  });
+  const hRoom = Math.max(40, heightDp - 24);
+  const need = raw.reduce((a, x) => a + Math.max(1, Math.min(2, Math.ceil((PHRASE_CHAR_W * x.size * x.text.length) / room))) * x.size * PHRASE_LINE_H + 6, 0);
+  const fitH = need > hRoom ? Math.max(0.5, hRoom / need) : 1;
+  return raw.map((x) => ({ ...x, size: Math.round(x.size * fitH) }));
 }
 
 export { tx };
