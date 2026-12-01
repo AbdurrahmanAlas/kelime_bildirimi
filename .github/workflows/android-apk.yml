@@ -36,9 +36,14 @@ jobs:
           sed -i 's/^org.gradle.jvmargs=.*/org.gradle.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=1024m/' android/gradle.properties
           grep -n "jvmargs" android/gradle.properties
 
-      - name: APK derle (sadece arm64, hızlı)
+      - name: Eski telefonlarla uyum için v1 imzasını da aç
+        run: |
+          sed -i "0,/storePassword 'android'/s//storePassword 'android'\n            v1SigningEnabled true\n            v2SigningEnabled true/" android/app/build.gradle
+          sed -n 96,112p android/app/build.gradle
+
+      - name: APK derle (arm64 + armeabi-v7a)
         working-directory: android
-        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
 
       - name: APK dosyasını bul
         id: apk
