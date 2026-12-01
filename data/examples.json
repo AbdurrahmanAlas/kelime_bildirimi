@@ -8538,1557 +8538,2179 @@
  "good morning!": {
   "en": "Good morning! Did you sleep well?",
   "tr": "Günaydın! İyi uyudun mu?",
-  "de": "Guten Morgen! Hast du gut geschlafen?"
+  "de": "Guten Morgen! Hast du gut geschlafen?",
+  "es": "¡Buenos días! ¿Dormiste bien?",
+  "fr": "Bonjour ! Tu as bien dormi ?"
  },
  "good evening!": {
   "en": "Good evening! Nice to see you.",
   "tr": "İyi akşamlar! Seni görmek güzel.",
-  "de": "Guten Abend! Schön, dich zu sehen."
+  "de": "Guten Abend! Schön, dich zu sehen.",
+  "es": "¡Buenas tardes! Me alegra verte.",
+  "fr": "Bonsoir ! Content de te voir."
  },
  "good night!": {
   "en": "Good night! See you tomorrow.",
   "tr": "İyi geceler! Yarın görüşürüz.",
-  "de": "Gute Nacht! Bis morgen."
+  "de": "Gute Nacht! Bis morgen.",
+  "es": "¡Buenas noches! Hasta mañana.",
+  "fr": "Bonne nuit ! À demain."
  },
  "how are you?": {
   "en": "I'm fine, thanks. And you?",
   "tr": "İyiyim, teşekkürler. Sen nasılsın?",
-  "de": "Mir geht es gut, danke. Und dir?"
+  "de": "Mir geht es gut, danke. Und dir?",
+  "es": "Bien, gracias. ¿Y tú?",
+  "fr": "Bien, merci. Et toi ?"
  },
  "i'm fine, thank you.": {
   "en": "Great! I'm glad to hear that.",
   "tr": "Harika! Bunu duyduğuma sevindim.",
-  "de": "Toll! Das freut mich zu hören."
+  "de": "Toll! Das freut mich zu hören.",
+  "es": "¡Qué bien! Me alegra oírlo.",
+  "fr": "Super ! Je suis content de l'entendre."
  },
  "nice to meet you.": {
   "en": "Nice to meet you too.",
   "tr": "Ben de memnun oldum.",
-  "de": "Mich auch."
+  "de": "Mich auch.",
+  "es": "Mucho gusto también.",
+  "fr": "Enchanté aussi."
  },
  "what's your name?": {
   "en": "My name is Ali. What's yours?",
   "tr": "Benim adım Ali. Seninki ne?",
-  "de": "Ich heiße Ali. Und du?"
+  "de": "Ich heiße Ali. Und du?",
+  "es": "Me llamo Ali. ¿Y tú?",
+  "fr": "Je m'appelle Ali. Et toi ?"
  },
  "where are you from?": {
   "en": "I'm from Turkey.",
   "tr": "Türkiye'denim.",
-  "de": "Ich komme aus der Türkei."
+  "de": "Ich komme aus der Türkei.",
+  "es": "Soy de Turquía.",
+  "fr": "Je viens de Turquie."
  },
  "see you later!": {
   "en": "See you! Take care.",
   "tr": "Görüşürüz! Kendine iyi bak.",
-  "de": "Bis dann! Pass auf dich auf."
+  "de": "Bis dann! Pass auf dich auf.",
+  "es": "¡Hasta luego! Cuídate.",
+  "fr": "À bientôt ! Prends soin de toi."
  },
  "see you tomorrow.": {
   "en": "Yes, see you tomorrow.",
   "tr": "Evet, yarın görüşürüz.",
-  "de": "Ja, bis morgen."
+  "de": "Ja, bis morgen.",
+  "es": "Sí, hasta mañana.",
+  "fr": "Oui, à demain."
  },
  "have a nice day!": {
   "en": "Thanks, you too!",
   "tr": "Teşekkürler, sana da!",
-  "de": "Danke, dir auch!"
+  "de": "Danke, dir auch!",
+  "es": "¡Gracias, igualmente!",
+  "fr": "Merci, à toi aussi !"
  },
  "take care!": {
   "en": "You too. Bye!",
   "tr": "Sen de. Hoşça kal!",
-  "de": "Du auch. Tschüss!"
+  "de": "Du auch. Tschüss!",
+  "es": "Tú también. ¡Adiós!",
+  "fr": "Toi aussi. Au revoir !"
  },
  "welcome!": {
   "en": "Thank you. It's good to be here.",
   "tr": "Teşekkürler. Burada olmak güzel.",
-  "de": "Danke. Es ist schön, hier zu sein."
+  "de": "Danke. Es ist schön, hier zu sein.",
+  "es": "Gracias. Es un placer estar aquí.",
+  "fr": "Merci. C'est un plaisir d'être ici."
  },
  "long time no see!": {
   "en": "I know! How have you been?",
   "tr": "Biliyorum! Nasıl gidiyor?",
-  "de": "Ich weiß! Wie ist es dir ergangen?"
+  "de": "Ich weiß! Wie ist es dir ergangen?",
+  "es": "¡Lo sé! ¿Cómo has estado?",
+  "fr": "Je sais ! Comment vas-tu ?"
  },
  "how was your day?": {
   "en": "It was busy, but good.",
   "tr": "Yoğundu ama iyiydi.",
-  "de": "Er war stressig, aber gut."
+  "de": "Er war stressig, aber gut.",
+  "es": "Fue ajetreado, pero bueno.",
+  "fr": "Chargée, mais bonne."
  },
  "what's up?": {
   "en": "Not much. You?",
   "tr": "Pek bir şey yok. Sen?",
-  "de": "Nicht viel. Und bei dir?"
+  "de": "Nicht viel. Und bei dir?",
+  "es": "No mucho. ¿Y tú?",
+  "fr": "Pas grand-chose. Et toi ?"
  },
  "thank you very much.": {
   "en": "You're welcome.",
   "tr": "Rica ederim.",
-  "de": "Gern geschehen."
+  "de": "Gern geschehen.",
+  "es": "De nada.",
+  "fr": "De rien."
  },
  "you're welcome.": {
   "en": "Thanks again for your help.",
   "tr": "Yardımın için tekrar teşekkürler.",
-  "de": "Nochmals danke für deine Hilfe."
+  "de": "Nochmals danke für deine Hilfe.",
+  "es": "Gracias de nuevo por tu ayuda.",
+  "fr": "Merci encore pour ton aide."
  },
  "thanks a lot.": {
   "en": "No problem at all.",
   "tr": "Hiç sorun değil.",
-  "de": "Gar kein Problem."
+  "de": "Gar kein Problem.",
+  "es": "No hay problema.",
+  "fr": "Aucun problème."
  },
  "please.": {
   "en": "Please come in.",
   "tr": "Lütfen içeri gel.",
-  "de": "Bitte komm herein."
+  "de": "Bitte komm herein.",
+  "es": "Por favor, pasa.",
+  "fr": "Entrez, s'il vous plaît."
  },
  "excuse me.": {
   "en": "Yes, can I help you?",
   "tr": "Evet, size yardımcı olabilir miyim?",
-  "de": "Ja, kann ich Ihnen helfen?"
+  "de": "Ja, kann ich Ihnen helfen?",
+  "es": "Sí, ¿puedo ayudarle?",
+  "fr": "Oui, puis-je vous aider ?"
  },
  "i'm sorry.": {
   "en": "That's okay. Don't worry.",
   "tr": "Sorun değil. Merak etme.",
-  "de": "Schon gut. Mach dir keine Sorgen."
+  "de": "Schon gut. Mach dir keine Sorgen.",
+  "es": "No pasa nada. No te preocupes.",
+  "fr": "Ce n'est pas grave. Ne t'inquiète pas."
  },
  "that's okay.": {
   "en": "Thank you for understanding.",
   "tr": "Anlayışın için teşekkürler.",
-  "de": "Danke für dein Verständnis."
+  "de": "Danke für dein Verständnis.",
+  "es": "Gracias por entenderlo.",
+  "fr": "Merci de ta compréhension."
  },
  "no problem.": {
   "en": "Thanks, I really appreciate it.",
   "tr": "Teşekkürler, gerçekten minnettarım.",
-  "de": "Danke, ich weiß das sehr zu schätzen."
+  "de": "Danke, ich weiß das sehr zu schätzen.",
+  "es": "Gracias, te lo agradezco mucho.",
+  "fr": "Merci, je t'en suis très reconnaissant."
  },
  "i don't understand.": {
   "en": "Let me explain it again.",
   "tr": "Tekrar açıklayayım.",
-  "de": "Lass es mich noch einmal erklären."
+  "de": "Lass es mich noch einmal erklären.",
+  "es": "Te lo explico otra vez.",
+  "fr": "Je vais te l'expliquer encore une fois."
  },
  "could you repeat that, please?": {
   "en": "Of course. I said it's ten o'clock.",
   "tr": "Tabii. Saatin on olduğunu söyledim.",
-  "de": "Natürlich. Ich sagte, es ist zehn Uhr."
+  "de": "Natürlich. Ich sagte, es ist zehn Uhr.",
+  "es": "Claro. Dije que son las diez.",
+  "fr": "Bien sûr. J'ai dit qu'il est dix heures."
  },
  "can you speak more slowly?": {
   "en": "Sure, no problem.",
   "tr": "Tabii, sorun değil.",
-  "de": "Klar, kein Problem."
+  "de": "Klar, kein Problem.",
+  "es": "Claro, no hay problema.",
+  "fr": "Bien sûr, pas de problème."
  },
  "do you speak english?": {
   "en": "Yes, a little.",
   "tr": "Evet, biraz.",
-  "de": "Ja, ein bisschen."
+  "de": "Ja, ein bisschen.",
+  "es": "Sí, un poco.",
+  "fr": "Oui, un peu."
  },
  "i speak a little german.": {
   "en": "That's great! Let's practice.",
   "tr": "Bu harika! Hadi pratik yapalım.",
-  "de": "Das ist toll! Lass uns üben."
+  "de": "Das ist toll! Lass uns üben.",
+  "es": "¡Qué bien! Vamos a practicar.",
+  "fr": "C'est super ! Pratiquons ensemble."
  },
  "what does this mean?": {
   "en": "It means \"thank you\".",
   "tr": "\"Teşekkür ederim\" demek.",
-  "de": "Es bedeutet „danke“."
+  "de": "Es bedeutet „danke“.",
+  "es": "Significa \"gracias\".",
+  "fr": "Ça veut dire « merci »."
  },
  "how do you say this in english?": {
   "en": "You say \"good morning\".",
   "tr": "\"Good morning\" dersin.",
-  "de": "Man sagt „good morning“."
+  "de": "Man sagt „good morning“.",
+  "es": "Se dice \"good morning\".",
+  "fr": "On dit « good morning »."
  },
  "i don't know.": {
   "en": "That's fine. We can find out.",
   "tr": "Sorun değil. Öğrenebiliriz.",
-  "de": "Das ist in Ordnung. Wir können es herausfinden."
+  "de": "Das ist in Ordnung. Wir können es herausfinden.",
+  "es": "No pasa nada. Podemos averiguarlo.",
+  "fr": "Ce n'est pas grave. On peut le découvrir."
  },
  "i think so.": {
   "en": "Me too.",
   "tr": "Ben de.",
-  "de": "Ich auch."
+  "de": "Ich auch.",
+  "es": "Yo también.",
+  "fr": "Moi aussi."
  },
  "i agree.": {
   "en": "I'm glad we agree.",
   "tr": "Hemfikir olmamıza sevindim.",
-  "de": "Ich freue mich, dass wir uns einig sind."
+  "de": "Ich freue mich, dass wir uns einig sind.",
+  "es": "Me alegra que estemos de acuerdo.",
+  "fr": "Je suis content qu'on soit d'accord."
  },
  "i don't think so.": {
   "en": "Why not?",
   "tr": "Neden?",
-  "de": "Warum nicht?"
+  "de": "Warum nicht?",
+  "es": "¿Por qué no?",
+  "fr": "Pourquoi pas ?"
  },
  "maybe.": {
   "en": "Let's decide later.",
   "tr": "Sonra karar verelim.",
-  "de": "Lass uns später entscheiden."
+  "de": "Lass uns später entscheiden.",
+  "es": "Decidámoslo más tarde.",
+  "fr": "Décidons-le plus tard."
  },
  "of course!": {
   "en": "Great, thank you!",
   "tr": "Harika, teşekkürler!",
-  "de": "Super, danke!"
+  "de": "Super, danke!",
+  "es": "¡Genial, gracias!",
+  "fr": "Super, merci !"
  },
  "sure.": {
   "en": "Thanks!",
   "tr": "Teşekkürler!",
-  "de": "Danke!"
+  "de": "Danke!",
+  "es": "¡Gracias!",
+  "fr": "Merci !"
  },
  "really?": {
   "en": "Yes, really.",
   "tr": "Evet, gerçekten.",
-  "de": "Ja, wirklich."
+  "de": "Ja, wirklich.",
+  "es": "Sí, de verdad.",
+  "fr": "Oui, vraiment."
  },
  "that's great!": {
   "en": "I'm happy for you.",
   "tr": "Senin adına sevindim.",
-  "de": "Ich freue mich für dich."
+  "de": "Ich freue mich für dich.",
+  "es": "Me alegro por ti.",
+  "fr": "Je suis content pour toi."
  },
  "that's too bad.": {
   "en": "Yes, but it's okay.",
   "tr": "Evet ama sorun değil.",
-  "de": "Ja, aber es ist okay."
+  "de": "Ja, aber es ist okay.",
+  "es": "Sí, pero no pasa nada.",
+  "fr": "Oui, mais ce n'est pas grave."
  },
  "congratulations!": {
   "en": "Thank you so much!",
   "tr": "Çok teşekkürler!",
-  "de": "Vielen Dank!"
+  "de": "Vielen Dank!",
+  "es": "¡Muchas gracias!",
+  "fr": "Merci beaucoup !"
  },
  "good luck!": {
   "en": "Thanks, I need it.",
   "tr": "Sağ ol, buna ihtiyacım var.",
-  "de": "Danke, das brauche ich."
+  "de": "Danke, das brauche ich.",
+  "es": "Gracias, la necesito.",
+  "fr": "Merci, j'en ai besoin."
  },
  "happy birthday!": {
   "en": "Thank you! That's very kind.",
   "tr": "Teşekkürler! Çok naziksin.",
-  "de": "Danke! Das ist sehr nett."
+  "de": "Danke! Das ist sehr nett.",
+  "es": "¡Gracias! Eres muy amable.",
+  "fr": "Merci ! C'est très gentil."
  },
  "bless you!": {
   "en": "Thank you.",
   "tr": "Teşekkürler.",
-  "de": "Danke."
+  "de": "Danke.",
+  "es": "Gracias.",
+  "fr": "Merci."
  },
  "cheers!": {
   "en": "Cheers! To your health.",
   "tr": "Şerefe! Sağlığına.",
-  "de": "Prost! Auf deine Gesundheit."
+  "de": "Prost! Auf deine Gesundheit.",
+  "es": "¡Salud! Por tu salud.",
+  "fr": "Santé ! À ta santé."
  },
  "enjoy your meal!": {
   "en": "Thank you, same to you.",
   "tr": "Teşekkürler, sana da.",
-  "de": "Danke, dir auch."
+  "de": "Danke, dir auch.",
+  "es": "Gracias, igualmente.",
+  "fr": "Merci, à toi aussi."
  },
  "where is the bathroom?": {
   "en": "It's down the hall on the left.",
   "tr": "Koridorun sonunda solda.",
-  "de": "Den Flur entlang links."
+  "de": "Den Flur entlang links.",
+  "es": "Al final del pasillo, a la izquierda.",
+  "fr": "Au bout du couloir, à gauche."
  },
  "can i help you?": {
   "en": "Yes, I'm looking for the station.",
   "tr": "Evet, istasyonu arıyorum.",
-  "de": "Ja, ich suche den Bahnhof."
+  "de": "Ja, ich suche den Bahnhof.",
+  "es": "Sí, busco la estación.",
+  "fr": "Oui, je cherche la gare."
  },
  "i need help.": {
   "en": "What can I do for you?",
   "tr": "Senin için ne yapabilirim?",
-  "de": "Was kann ich für dich tun?"
+  "de": "Was kann ich für dich tun?",
+  "es": "¿Qué puedo hacer por ti?",
+  "fr": "Que puis-je faire pour toi ?"
  },
  "just a moment, please.": {
   "en": "Sure, take your time.",
   "tr": "Tabii, acele etmeyin.",
-  "de": "Klar, lassen Sie sich Zeit."
+  "de": "Klar, lassen Sie sich Zeit.",
+  "es": "Claro, con calma.",
+  "fr": "Bien sûr, prenez votre temps."
  },
  "wait for me.": {
   "en": "Okay, I'll wait here.",
   "tr": "Tamam, burada bekleyeceğim.",
-  "de": "Okay, ich warte hier."
+  "de": "Okay, ich warte hier.",
+  "es": "Vale, te espero aquí.",
+  "fr": "D'accord, je t'attends ici."
  },
  "hurry up!": {
   "en": "I'm coming!",
   "tr": "Geliyorum!",
-  "de": "Ich komme!"
+  "de": "Ich komme!",
+  "es": "¡Ya voy!",
+  "fr": "J'arrive !"
  },
  "come with me.": {
   "en": "Where are we going?",
   "tr": "Nereye gidiyoruz?",
-  "de": "Wohin gehen wir?"
+  "de": "Wohin gehen wir?",
+  "es": "¿Adónde vamos?",
+  "fr": "Où allons-nous ?"
  },
  "let's go!": {
   "en": "Okay, I'm ready.",
   "tr": "Tamam, hazırım.",
-  "de": "Okay, ich bin bereit."
+  "de": "Okay, ich bin bereit.",
+  "es": "Vale, estoy listo.",
+  "fr": "D'accord, je suis prêt."
  },
  "follow me.": {
   "en": "Okay, lead the way.",
   "tr": "Tamam, sen önden git.",
-  "de": "Okay, geh voran."
+  "de": "Okay, geh voran.",
+  "es": "Vale, guía tú.",
+  "fr": "D'accord, ouvre la marche."
  },
  "look at this!": {
   "en": "Wow, that's amazing!",
   "tr": "Vay, bu harika!",
-  "de": "Wow, das ist toll!"
+  "de": "Wow, das ist toll!",
+  "es": "¡Guau, es increíble!",
+  "fr": "Wow, c'est incroyable !"
  },
  "be careful!": {
   "en": "Thanks for the warning.",
   "tr": "Uyarın için teşekkürler.",
-  "de": "Danke für die Warnung."
+  "de": "Danke für die Warnung.",
+  "es": "Gracias por avisar.",
+  "fr": "Merci de m'avoir prévenu."
  },
  "don't worry.": {
   "en": "Thanks, that helps.",
   "tr": "Sağ ol, iyi geldi.",
-  "de": "Danke, das hilft."
+  "de": "Danke, das hilft.",
+  "es": "Gracias, eso ayuda.",
+  "fr": "Merci, ça m'aide."
  },
  "calm down.": {
   "en": "You're right. I'm sorry.",
   "tr": "Haklısın. Özür dilerim.",
-  "de": "Du hast recht. Es tut mir leid."
+  "de": "Du hast recht. Es tut mir leid.",
+  "es": "Tienes razón. Lo siento.",
+  "fr": "Tu as raison. Je suis désolé."
  },
  "i'm tired.": {
   "en": "Get some rest.",
   "tr": "Biraz dinlen.",
-  "de": "Ruh dich etwas aus."
+  "de": "Ruh dich etwas aus.",
+  "es": "Descansa un poco.",
+  "fr": "Repose-toi un peu."
  },
  "i'm hungry.": {
   "en": "Let's get something to eat.",
   "tr": "Hadi bir şeyler yiyelim.",
-  "de": "Lass uns etwas essen."
+  "de": "Lass uns etwas essen.",
+  "es": "Vamos a comer algo.",
+  "fr": "Allons manger quelque chose."
  },
  "i'm thirsty.": {
   "en": "Here, have some water.",
   "tr": "Al, biraz su iç.",
-  "de": "Hier, trink etwas Wasser."
+  "de": "Hier, trink etwas Wasser.",
+  "es": "Toma, bebe un poco de agua.",
+  "fr": "Tiens, bois un peu d'eau."
  },
  "i'm bored.": {
   "en": "Let's watch a movie.",
   "tr": "Hadi bir film izleyelim.",
-  "de": "Lass uns einen Film ansehen."
+  "de": "Lass uns einen Film ansehen.",
+  "es": "Veamos una película.",
+  "fr": "Regardons un film."
  },
  "i'm happy.": {
   "en": "I'm happy for you too.",
   "tr": "Senin adına da mutluyum.",
-  "de": "Ich freue mich auch für dich."
+  "de": "Ich freue mich auch für dich.",
+  "es": "Yo también me alegro por ti.",
+  "fr": "Moi aussi, je suis content pour toi."
  },
  "i'm sad.": {
   "en": "What's wrong?",
   "tr": "Ne oldu?",
-  "de": "Was ist los?"
+  "de": "Was ist los?",
+  "es": "¿Qué pasa?",
+  "fr": "Qu'est-ce qui ne va pas ?"
  },
  "i'm angry.": {
   "en": "Tell me what happened.",
   "tr": "Ne olduğunu anlat.",
-  "de": "Erzähl mir, was passiert ist."
+  "de": "Erzähl mir, was passiert ist.",
+  "es": "Cuéntame qué pasó.",
+  "fr": "Raconte-moi ce qui s'est passé."
  },
  "i'm nervous.": {
   "en": "Take a deep breath.",
   "tr": "Derin bir nefes al.",
-  "de": "Atme tief durch."
+  "de": "Atme tief durch.",
+  "es": "Respira hondo.",
+  "fr": "Respire profondément."
  },
  "i'm worried.": {
   "en": "It will be fine.",
   "tr": "Her şey yoluna girecek.",
-  "de": "Es wird alles gut."
+  "de": "Es wird alles gut.",
+  "es": "Todo saldrá bien.",
+  "fr": "Tout ira bien."
  },
  "i'm in a hurry.": {
   "en": "Then let's be quick.",
   "tr": "O zaman çabuk olalım.",
-  "de": "Dann beeilen wir uns."
+  "de": "Dann beeilen wir uns.",
+  "es": "Entonces seamos rápidos.",
+  "fr": "Alors dépêchons-nous."
  },
  "i'm late.": {
   "en": "That's okay, we just started.",
   "tr": "Sorun değil, yeni başladık.",
-  "de": "Das ist okay, wir haben gerade erst angefangen."
+  "de": "Das ist okay, wir haben gerade erst angefangen.",
+  "es": "No pasa nada, acabamos de empezar.",
+  "fr": "Ce n'est pas grave, on vient de commencer."
  },
  "i'm lost.": {
   "en": "Where do you want to go?",
   "tr": "Nereye gitmek istiyorsun?",
-  "de": "Wohin möchtest du?"
+  "de": "Wohin möchtest du?",
+  "es": "¿Adónde quieres ir?",
+  "fr": "Où veux-tu aller ?"
  },
  "i'm ready.": {
   "en": "Great, let's start.",
   "tr": "Harika, başlayalım.",
-  "de": "Super, fangen wir an."
+  "de": "Super, fangen wir an.",
+  "es": "Genial, empecemos.",
+  "fr": "Super, commençons."
  },
  "i'm busy right now.": {
   "en": "No problem, I'll call later.",
   "tr": "Sorun değil, sonra ararım.",
-  "de": "Kein Problem, ich rufe später an."
+  "de": "Kein Problem, ich rufe später an.",
+  "es": "No hay problema, llamo más tarde.",
+  "fr": "Pas de problème, j'appellerai plus tard."
  },
  "i'm free tomorrow.": {
   "en": "Then let's meet tomorrow.",
   "tr": "O zaman yarın buluşalım.",
-  "de": "Dann treffen wir uns morgen."
+  "de": "Dann treffen wir uns morgen.",
+  "es": "Entonces quedemos mañana.",
+  "fr": "Alors retrouvons-nous demain."
  },
  "i miss you.": {
   "en": "I miss you too.",
   "tr": "Ben de seni özledim.",
-  "de": "Ich vermisse dich auch."
+  "de": "Ich vermisse dich auch.",
+  "es": "Yo también te echo de menos.",
+  "fr": "Tu me manques aussi."
  },
  "i love you.": {
   "en": "I love you too.",
   "tr": "Ben de seni seviyorum.",
-  "de": "Ich liebe dich auch."
+  "de": "Ich liebe dich auch.",
+  "es": "Yo también te quiero.",
+  "fr": "Moi aussi, je t'aime."
  },
  "i like it.": {
   "en": "I'm glad you like it.",
   "tr": "Beğenmene sevindim.",
-  "de": "Ich freue mich, dass es dir gefällt."
+  "de": "Ich freue mich, dass es dir gefällt.",
+  "es": "Me alegra que te guste.",
+  "fr": "Je suis content que ça te plaise."
  },
  "i don't like it.": {
   "en": "What don't you like about it?",
   "tr": "Nesini beğenmedin?",
-  "de": "Was gefällt dir daran nicht?"
+  "de": "Was gefällt dir daran nicht?",
+  "es": "¿Qué es lo que no te gusta?",
+  "fr": "Qu'est-ce qui ne te plaît pas ?"
  },
  "i want this one.": {
   "en": "Okay, I'll get it for you.",
   "tr": "Tamam, sana getireyim.",
-  "de": "Okay, ich hole es dir."
+  "de": "Okay, ich hole es dir.",
+  "es": "Vale, te lo traigo.",
+  "fr": "D'accord, je te l'apporte."
  },
  "i need some time.": {
   "en": "Of course, take your time.",
   "tr": "Tabii, acele etme.",
-  "de": "Natürlich, lass dir Zeit."
+  "de": "Natürlich, lass dir Zeit.",
+  "es": "Claro, tómate tu tiempo.",
+  "fr": "Bien sûr, prends ton temps."
  },
  "i forgot.": {
   "en": "It's okay, I'll remind you.",
   "tr": "Sorun değil, sana hatırlatırım.",
-  "de": "Das ist okay, ich erinnere dich."
+  "de": "Das ist okay, ich erinnere dich.",
+  "es": "No pasa nada, yo te lo recuerdo.",
+  "fr": "Ce n'est pas grave, je te le rappellerai."
  },
  "i remember.": {
   "en": "Good, then tell me.",
   "tr": "İyi, o zaman anlat.",
-  "de": "Gut, dann erzähl."
+  "de": "Gut, dann erzähl.",
+  "es": "Bien, entonces cuéntalo.",
+  "fr": "Bien, alors raconte."
  },
  "i made a mistake.": {
   "en": "Don't worry, we all do.",
   "tr": "Merak etme, hepimiz yaparız.",
-  "de": "Keine Sorge, das passiert uns allen."
+  "de": "Keine Sorge, das passiert uns allen.",
+  "es": "No te preocupes, a todos nos pasa.",
+  "fr": "Ne t'inquiète pas, ça nous arrive à tous."
  },
  "it's my fault.": {
   "en": "Don't blame yourself.",
   "tr": "Kendini suçlama.",
-  "de": "Mach dir keine Vorwürfe."
+  "de": "Mach dir keine Vorwürfe.",
+  "es": "No te culpes.",
+  "fr": "Ne t'en veux pas."
  },
  "it's not your fault.": {
   "en": "Thank you for saying that.",
   "tr": "Bunu söylediğin için sağ ol.",
-  "de": "Danke, dass du das sagst."
+  "de": "Danke, dass du das sagst.",
+  "es": "Gracias por decirlo.",
+  "fr": "Merci de le dire."
  },
  "it's up to you.": {
   "en": "Then let's go with the first one.",
   "tr": "O zaman ilkini seçelim.",
-  "de": "Dann nehmen wir das erste."
+  "de": "Dann nehmen wir das erste.",
+  "es": "Entonces elijamos el primero.",
+  "fr": "Alors prenons le premier."
  },
  "it doesn't matter.": {
   "en": "Are you sure?",
   "tr": "Emin misin?",
-  "de": "Bist du sicher?"
+  "de": "Bist du sicher?",
+  "es": "¿Estás seguro?",
+  "fr": "Tu es sûr ?"
  },
  "it's very important.": {
   "en": "I understand.",
   "tr": "Anlıyorum.",
-  "de": "Ich verstehe."
+  "de": "Ich verstehe.",
+  "es": "Lo entiendo.",
+  "fr": "Je comprends."
  },
  "it's a good idea.": {
   "en": "Thanks, let's try it.",
   "tr": "Teşekkürler, deneyelim.",
-  "de": "Danke, probieren wir es aus."
+  "de": "Danke, probieren wir es aus.",
+  "es": "Gracias, probémoslo.",
+  "fr": "Merci, essayons."
  },
  "it's a secret.": {
   "en": "I won't tell anyone.",
   "tr": "Kimseye söylemem.",
-  "de": "Ich sage es niemandem."
+  "de": "Ich sage es niemandem.",
+  "es": "No se lo diré a nadie.",
+  "fr": "Je ne le dirai à personne."
  },
  "it's raining.": {
   "en": "Take an umbrella.",
   "tr": "Şemsiye al.",
-  "de": "Nimm einen Regenschirm mit."
+  "de": "Nimm einen Regenschirm mit.",
+  "es": "Lleva un paraguas.",
+  "fr": "Prends un parapluie."
  },
  "it's cold today.": {
   "en": "Yes, wear a warm coat.",
   "tr": "Evet, kalın bir mont giy.",
-  "de": "Ja, zieh einen warmen Mantel an."
+  "de": "Ja, zieh einen warmen Mantel an.",
+  "es": "Sí, ponte un abrigo.",
+  "fr": "Oui, mets un manteau chaud."
  },
  "it's hot today.": {
   "en": "Let's drink something cold.",
   "tr": "Hadi soğuk bir şey içelim.",
-  "de": "Lass uns etwas Kaltes trinken."
+  "de": "Lass uns etwas Kaltes trinken.",
+  "es": "Bebamos algo frío.",
+  "fr": "Buvons quelque chose de frais."
  },
  "it's a beautiful day.": {
   "en": "Let's go for a walk.",
   "tr": "Hadi yürüyüşe çıkalım.",
-  "de": "Lass uns spazieren gehen."
+  "de": "Lass uns spazieren gehen.",
+  "es": "Vamos a dar un paseo.",
+  "fr": "Allons nous promener."
  },
  "what time is it?": {
   "en": "It's half past three.",
   "tr": "Saat üç buçuk.",
-  "de": "Es ist halb vier."
+  "de": "Es ist halb vier.",
+  "es": "Son las tres y media.",
+  "fr": "Il est trois heures et demie."
  },
  "what day is it today?": {
   "en": "Today is Friday.",
   "tr": "Bugün cuma.",
-  "de": "Heute ist Freitag."
+  "de": "Heute ist Freitag.",
+  "es": "Hoy es viernes.",
+  "fr": "Aujourd'hui, c'est vendredi."
  },
  "what's the date today?": {
   "en": "It's the fifth of May.",
   "tr": "Mayısın beşi.",
-  "de": "Es ist der fünfte Mai."
+  "de": "Es ist der fünfte Mai.",
+  "es": "Es cinco de mayo.",
+  "fr": "Nous sommes le cinq mai."
  },
  "how old are you?": {
   "en": "I'm twenty-five.",
   "tr": "Yirmi beş yaşındayım.",
-  "de": "Ich bin fünfundzwanzig."
+  "de": "Ich bin fünfundzwanzig.",
+  "es": "Tengo veinticinco años.",
+  "fr": "J'ai vingt-cinq ans."
  },
  "do you have any brothers or sisters?": {
   "en": "Yes, I have one sister.",
   "tr": "Evet, bir kız kardeşim var.",
-  "de": "Ja, ich habe eine Schwester."
+  "de": "Ja, ich habe eine Schwester.",
+  "es": "Sí, tengo una hermana.",
+  "fr": "Oui, j'ai une sœur."
  },
  "where do you live?": {
   "en": "I live in Istanbul.",
   "tr": "İstanbul'da yaşıyorum.",
-  "de": "Ich wohne in Istanbul."
+  "de": "Ich wohne in Istanbul.",
+  "es": "Vivo en Estambul.",
+  "fr": "J'habite à Istanbul."
  },
  "what do you do?": {
   "en": "I'm a teacher.",
   "tr": "Öğretmenim.",
-  "de": "Ich bin Lehrer."
+  "de": "Ich bin Lehrer.",
+  "es": "Soy profesor.",
+  "fr": "Je suis professeur."
  },
  "do you like your job?": {
   "en": "Yes, I enjoy it a lot.",
   "tr": "Evet, çok keyif alıyorum.",
-  "de": "Ja, er gefällt mir sehr."
+  "de": "Ja, er gefällt mir sehr.",
+  "es": "Sí, lo disfruto mucho.",
+  "fr": "Oui, je l'apprécie beaucoup."
  },
  "what do you like to do?": {
   "en": "I like reading and swimming.",
   "tr": "Kitap okumayı ve yüzmeyi severim.",
-  "de": "Ich lese gern und schwimme gern."
+  "de": "Ich lese gern und schwimme gern.",
+  "es": "Me gusta leer y nadar.",
+  "fr": "J'aime lire et nager."
  },
  "do you have any plans for the weekend?": {
   "en": "Yes, we're going to the beach.",
   "tr": "Evet, plaja gidiyoruz.",
-  "de": "Ja, wir fahren an den Strand."
+  "de": "Ja, wir fahren an den Strand.",
+  "es": "Sí, vamos a la playa.",
+  "fr": "Oui, nous allons à la plage."
  },
  "would you like some tea?": {
   "en": "Yes, please.",
   "tr": "Evet, lütfen.",
-  "de": "Ja, bitte."
+  "de": "Ja, bitte.",
+  "es": "Sí, por favor.",
+  "fr": "Oui, s'il te plaît."
  },
  "would you like to come with us?": {
   "en": "I'd love to!",
   "tr": "Çok isterim!",
-  "de": "Sehr gerne!"
+  "de": "Sehr gerne!",
+  "es": "¡Me encantaría!",
+  "fr": "Avec plaisir !"
  },
  "can i sit here?": {
   "en": "Of course, go ahead.",
   "tr": "Tabii, buyur.",
-  "de": "Natürlich, setz dich."
+  "de": "Natürlich, setz dich.",
+  "es": "Claro, adelante.",
+  "fr": "Bien sûr, je t'en prie."
  },
  "can i borrow your pen?": {
   "en": "Sure, here you go.",
   "tr": "Tabii, buyur.",
-  "de": "Klar, hier bitte."
+  "de": "Klar, hier bitte.",
+  "es": "Claro, toma.",
+  "fr": "Bien sûr, tiens."
  },
  "can i ask you something?": {
   "en": "Sure, go ahead.",
   "tr": "Tabii, sor.",
-  "de": "Klar, frag nur."
+  "de": "Klar, frag nur.",
+  "es": "Claro, pregunta.",
+  "fr": "Bien sûr, vas-y."
  },
  "can you help me?": {
   "en": "Of course. What do you need?",
   "tr": "Tabii. Neye ihtiyacın var?",
-  "de": "Natürlich. Was brauchst du?"
+  "de": "Natürlich. Was brauchst du?",
+  "es": "Por supuesto. ¿Qué necesitas?",
+  "fr": "Bien sûr. De quoi as-tu besoin ?"
  },
  "can you do me a favor?": {
   "en": "Sure, what is it?",
   "tr": "Tabii, nedir?",
-  "de": "Klar, worum geht es?"
+  "de": "Klar, worum geht es?",
+  "es": "Claro, ¿qué es?",
+  "fr": "Bien sûr, de quoi s'agit-il ?"
  },
  "how much is this?": {
   "en": "It's twenty euros.",
   "tr": "Yirmi euro.",
-  "de": "Das kostet zwanzig Euro."
+  "de": "Das kostet zwanzig Euro.",
+  "es": "Son veinte euros.",
+  "fr": "Ça fait vingt euros."
  },
  "it's too expensive.": {
   "en": "I can give you a discount.",
   "tr": "Size indirim yapabilirim.",
-  "de": "Ich kann Ihnen einen Rabatt geben."
+  "de": "Ich kann Ihnen einen Rabatt geben.",
+  "es": "Puedo hacerle un descuento.",
+  "fr": "Je peux vous faire une réduction."
  },
  "do you have a smaller size?": {
   "en": "Let me check for you.",
   "tr": "Sizin için bakayım.",
-  "de": "Ich schaue für Sie nach."
+  "de": "Ich schaue für Sie nach.",
+  "es": "Déjeme comprobarlo.",
+  "fr": "Je vais vérifier pour vous."
  },
  "can i try it on?": {
   "en": "Yes, the fitting room is over there.",
   "tr": "Evet, deneme kabini şurada.",
-  "de": "Ja, die Umkleidekabine ist dort drüben."
+  "de": "Ja, die Umkleidekabine ist dort drüben.",
+  "es": "Sí, el probador está allí.",
+  "fr": "Oui, la cabine d'essayage est là-bas."
  },
  "i'm just looking, thanks.": {
   "en": "Let me know if you need help.",
   "tr": "Yardım isterseniz söyleyin.",
-  "de": "Sagen Sie Bescheid, wenn Sie Hilfe brauchen."
+  "de": "Sagen Sie Bescheid, wenn Sie Hilfe brauchen.",
+  "es": "Avíseme si necesita ayuda.",
+  "fr": "Dites-moi si vous avez besoin d'aide."
  },
  "i'll take it.": {
   "en": "Would you like a bag?",
   "tr": "Poşet ister misiniz?",
-  "de": "Möchten Sie eine Tüte?"
+  "de": "Möchten Sie eine Tüte?",
+  "es": "¿Quiere una bolsa?",
+  "fr": "Voulez-vous un sac ?"
  },
  "can i pay by card?": {
   "en": "Yes, of course.",
   "tr": "Evet, tabii.",
-  "de": "Ja, natürlich."
+  "de": "Ja, natürlich.",
+  "es": "Sí, por supuesto.",
+  "fr": "Oui, bien sûr."
  },
  "do you accept cash?": {
   "en": "Yes, we accept both.",
   "tr": "Evet, ikisini de kabul ediyoruz.",
-  "de": "Ja, wir nehmen beides an."
+  "de": "Ja, wir nehmen beides an.",
+  "es": "Sí, aceptamos las dos cosas.",
+  "fr": "Oui, nous acceptons les deux."
  },
  "can i have a receipt, please?": {
   "en": "Here you go.",
   "tr": "Buyurun.",
-  "de": "Bitte schön."
+  "de": "Bitte schön.",
+  "es": "Aquí tiene.",
+  "fr": "Voilà."
  },
  "where can i buy a ticket?": {
   "en": "At the machine over there.",
   "tr": "Şuradaki makineden.",
-  "de": "Am Automaten dort drüben."
+  "de": "Am Automaten dort drüben.",
+  "es": "En la máquina de allí.",
+  "fr": "Au distributeur là-bas."
  },
  "is there a discount for students?": {
   "en": "Yes, with a student card.",
   "tr": "Evet, öğrenci kartıyla.",
-  "de": "Ja, mit einem Studentenausweis."
+  "de": "Ja, mit einem Studentenausweis.",
+  "es": "Sí, con el carné de estudiante.",
+  "fr": "Oui, avec la carte d'étudiant."
  },
  "i'd like a table for two.": {
   "en": "Right this way, please.",
   "tr": "Buyurun, bu tarafa.",
-  "de": "Hier entlang, bitte."
+  "de": "Hier entlang, bitte.",
+  "es": "Por aquí, por favor.",
+  "fr": "Par ici, s'il vous plaît."
  },
  "can i see the menu, please?": {
   "en": "Of course, here it is.",
   "tr": "Tabii, buyurun.",
-  "de": "Natürlich, hier bitte."
+  "de": "Natürlich, hier bitte.",
+  "es": "Por supuesto, aquí la tiene.",
+  "fr": "Bien sûr, la voici."
  },
  "what do you recommend?": {
   "en": "The fish is very good today.",
   "tr": "Bugün balık çok güzel.",
-  "de": "Der Fisch ist heute sehr gut."
+  "de": "Der Fisch ist heute sehr gut.",
+  "es": "El pescado está muy bueno hoy.",
+  "fr": "Le poisson est très bon aujourd'hui."
  },
  "i'd like to order.": {
   "en": "Yes, what would you like?",
   "tr": "Evet, ne istersiniz?",
-  "de": "Ja, was möchten Sie?"
+  "de": "Ja, was möchten Sie?",
+  "es": "Sí, ¿qué desea?",
+  "fr": "Oui, que désirez-vous ?"
  },
  "i'll have the soup, please.": {
   "en": "Anything to drink?",
   "tr": "İçecek bir şey?",
-  "de": "Etwas zu trinken?"
+  "de": "Etwas zu trinken?",
+  "es": "¿Algo de beber?",
+  "fr": "Quelque chose à boire ?"
  },
  "water, please.": {
   "en": "Still or sparkling?",
   "tr": "Sade mi gazlı mı?",
-  "de": "Still oder mit Kohlensäure?"
+  "de": "Still oder mit Kohlensäure?",
+  "es": "¿Con gas o sin gas?",
+  "fr": "Plate ou gazeuse ?"
  },
  "could we have the bill, please?": {
   "en": "Certainly. Cash or card?",
   "tr": "Tabii. Nakit mi kart mı?",
-  "de": "Gerne. Bar oder mit Karte?"
+  "de": "Gerne. Bar oder mit Karte?",
+  "es": "Por supuesto. ¿Efectivo o tarjeta?",
+  "fr": "Bien sûr. Espèces ou carte ?"
  },
  "keep the change.": {
   "en": "Thank you very much!",
   "tr": "Çok teşekkür ederim!",
-  "de": "Vielen Dank!"
+  "de": "Vielen Dank!",
+  "es": "¡Muchas gracias!",
+  "fr": "Merci beaucoup !"
  },
  "the food is delicious.": {
   "en": "I'm glad you like it.",
   "tr": "Beğenmenize sevindim.",
-  "de": "Es freut mich, dass es Ihnen schmeckt."
+  "de": "Es freut mich, dass es Ihnen schmeckt.",
+  "es": "Me alegra que le guste.",
+  "fr": "Je suis ravi que cela vous plaise."
  },
  "i'm allergic to nuts.": {
   "en": "We'll make sure it has no nuts.",
   "tr": "Fındık içermediğinden emin olacağız.",
-  "de": "Wir sorgen dafür, dass keine Nüsse enthalten sind."
+  "de": "Wir sorgen dafür, dass keine Nüsse enthalten sind.",
+  "es": "Nos aseguraremos de que no lleve.",
+  "fr": "Nous veillerons à ce qu'il n'y en ait pas."
  },
  "i'm a vegetarian.": {
   "en": "We have several vegetarian dishes.",
   "tr": "Birkaç vejetaryen yemeğimiz var.",
-  "de": "Wir haben mehrere vegetarische Gerichte."
+  "de": "Wir haben mehrere vegetarische Gerichte.",
+  "es": "Tenemos varios platos vegetarianos.",
+  "fr": "Nous avons plusieurs plats végétariens."
  },
  "another coffee, please.": {
   "en": "Coming right up.",
   "tr": "Hemen geliyor.",
-  "de": "Kommt sofort."
+  "de": "Kommt sofort.",
+  "es": "Enseguida.",
+  "fr": "Tout de suite."
  },
  "where is the train station?": {
   "en": "Go straight and turn left.",
   "tr": "Düz gidip sola dönün.",
-  "de": "Gehen Sie geradeaus und biegen Sie links ab."
+  "de": "Gehen Sie geradeaus und biegen Sie links ab.",
+  "es": "Siga recto y gire a la izquierda.",
+  "fr": "Allez tout droit puis tournez à gauche."
  },
  "how do i get to the airport?": {
   "en": "Take bus number five.",
   "tr": "Beş numaralı otobüse binin.",
-  "de": "Nehmen Sie den Bus Nummer fünf."
+  "de": "Nehmen Sie den Bus Nummer fünf.",
+  "es": "Tome el autobús número cinco.",
+  "fr": "Prenez le bus numéro cinq."
  },
  "is it far from here?": {
   "en": "No, it's five minutes on foot.",
   "tr": "Hayır, yürüyerek beş dakika.",
-  "de": "Nein, es sind fünf Minuten zu Fuß."
+  "de": "Nein, es sind fünf Minuten zu Fuß.",
+  "es": "No, está a cinco minutos a pie.",
+  "fr": "Non, c'est à cinq minutes à pied."
  },
  "turn right at the traffic light.": {
   "en": "Thank you, I understand.",
   "tr": "Teşekkürler, anladım.",
-  "de": "Danke, ich habe verstanden."
+  "de": "Danke, ich habe verstanden.",
+  "es": "Gracias, lo entiendo.",
+  "fr": "Merci, j'ai compris."
  },
  "go straight ahead.": {
   "en": "And then?",
   "tr": "Sonra?",
-  "de": "Und dann?"
+  "de": "Und dann?",
+  "es": "¿Y luego?",
+  "fr": "Et ensuite ?"
  },
  "it's next to the bank.": {
   "en": "Great, I see it.",
   "tr": "Harika, görüyorum.",
-  "de": "Super, ich sehe es."
+  "de": "Super, ich sehe es.",
+  "es": "Genial, ya lo veo.",
+  "fr": "Super, je le vois."
  },
  "it's on the corner.": {
   "en": "Thanks a lot.",
   "tr": "Çok sağ olun.",
-  "de": "Vielen Dank."
+  "de": "Vielen Dank.",
+  "es": "Muchas gracias.",
+  "fr": "Merci beaucoup."
  },
  "where can i find a taxi?": {
   "en": "There's a taxi stand over there.",
   "tr": "Şurada bir taksi durağı var.",
-  "de": "Dort drüben ist ein Taxistand."
+  "de": "Dort drüben ist ein Taxistand.",
+  "es": "Hay una parada de taxis allí.",
+  "fr": "Il y a une station de taxis là-bas."
  },
  "to the airport, please.": {
   "en": "Sure. Do you have any luggage?",
   "tr": "Tabii. Bagajınız var mı?",
-  "de": "Klar. Haben Sie Gepäck?"
+  "de": "Klar. Haben Sie Gepäck?",
+  "es": "Claro. ¿Tiene equipaje?",
+  "fr": "Bien sûr. Avez-vous des bagages ?"
  },
  "stop here, please.": {
   "en": "That's ten euros.",
   "tr": "On euro.",
-  "de": "Das macht zehn Euro."
+  "de": "Das macht zehn Euro.",
+  "es": "Son diez euros.",
+  "fr": "Ça fait dix euros."
  },
  "when does the next train leave?": {
   "en": "In fifteen minutes.",
   "tr": "On beş dakika sonra.",
-  "de": "In fünfzehn Minuten."
+  "de": "In fünfzehn Minuten.",
+  "es": "En quince minutos.",
+  "fr": "Dans quinze minutes."
  },
  "which platform?": {
   "en": "Platform three.",
   "tr": "Üçüncü peron.",
-  "de": "Gleis drei."
+  "de": "Gleis drei.",
+  "es": "Andén tres.",
+  "fr": "Quai trois."
  },
  "a one-way ticket, please.": {
   "en": "That will be eight euros.",
   "tr": "Sekiz euro tutuyor.",
-  "de": "Das macht acht Euro."
+  "de": "Das macht acht Euro.",
+  "es": "Son ocho euros.",
+  "fr": "Ça fait huit euros."
  },
  "a return ticket, please.": {
   "en": "Here you are.",
   "tr": "Buyurun.",
-  "de": "Bitte sehr."
+  "de": "Bitte sehr.",
+  "es": "Aquí tiene.",
+  "fr": "Voilà."
  },
  "is this seat taken?": {
   "en": "No, please sit down.",
   "tr": "Hayır, lütfen oturun.",
-  "de": "Nein, setzen Sie sich bitte."
+  "de": "Nein, setzen Sie sich bitte.",
+  "es": "No, siéntese, por favor.",
+  "fr": "Non, asseyez-vous, je vous en prie."
  },
  "the train is delayed.": {
   "en": "How long is the delay?",
   "tr": "Rötar ne kadar?",
-  "de": "Wie lange ist die Verspätung?"
+  "de": "Wie lange ist die Verspätung?",
+  "es": "¿Cuánto retraso lleva?",
+  "fr": "Combien de retard a-t-il ?"
  },
  "i missed my flight.": {
   "en": "Let me check the next flight.",
   "tr": "Bir sonraki uçuşa bakayım.",
-  "de": "Ich prüfe den nächsten Flug."
+  "de": "Ich prüfe den nächsten Flug.",
+  "es": "Déjeme comprobar el próximo vuelo.",
+  "fr": "Je vais vérifier le prochain vol."
  },
  "where is the gate?": {
   "en": "Gate twelve, on your left.",
   "tr": "On iki numaralı kapı, solunuzda.",
-  "de": "Gate zwölf, links von Ihnen."
+  "de": "Gate zwölf, links von Ihnen.",
+  "es": "Puerta doce, a su izquierda.",
+  "fr": "Porte douze, sur votre gauche."
  },
  "here is my passport.": {
   "en": "Thank you. How long are you staying?",
   "tr": "Teşekkürler. Ne kadar kalacaksınız?",
-  "de": "Danke. Wie lange bleiben Sie?"
+  "de": "Danke. Wie lange bleiben Sie?",
+  "es": "Gracias. ¿Cuánto tiempo se queda?",
+  "fr": "Merci. Combien de temps restez-vous ?"
  },
  "i have a reservation.": {
   "en": "What name is it under?",
   "tr": "Hangi isimle?",
-  "de": "Auf welchen Namen?"
+  "de": "Auf welchen Namen?",
+  "es": "¿A nombre de quién?",
+  "fr": "À quel nom ?"
  },
  "i'd like to book a room.": {
   "en": "For how many nights?",
   "tr": "Kaç gece için?",
-  "de": "Für wie viele Nächte?"
+  "de": "Für wie viele Nächte?",
+  "es": "¿Para cuántas noches?",
+  "fr": "Pour combien de nuits ?"
  },
  "what time is check-out?": {
   "en": "At eleven o'clock.",
   "tr": "Saat on birde.",
-  "de": "Um elf Uhr."
+  "de": "Um elf Uhr.",
+  "es": "A las once.",
+  "fr": "À onze heures."
  },
  "is breakfast included?": {
   "en": "Yes, from seven to ten.",
   "tr": "Evet, yediden ona kadar.",
-  "de": "Ja, von sieben bis zehn Uhr."
+  "de": "Ja, von sieben bis zehn Uhr.",
+  "es": "Sí, de siete a diez.",
+  "fr": "Oui, de sept heures à dix heures."
  },
  "the room is very noisy.": {
   "en": "I'll move you to another room.",
   "tr": "Sizi başka bir odaya geçireyim.",
-  "de": "Ich bringe Sie in ein anderes Zimmer."
+  "de": "Ich bringe Sie in ein anderes Zimmer.",
+  "es": "Le cambio a otra habitación.",
+  "fr": "Je vous change de chambre."
  },
  "the air conditioning doesn't work.": {
   "en": "I'll send someone right away.",
   "tr": "Hemen birini gönderiyorum.",
-  "de": "Ich schicke sofort jemanden."
+  "de": "Ich schicke sofort jemanden.",
+  "es": "Envío a alguien ahora mismo.",
+  "fr": "J'envoie quelqu'un tout de suite."
  },
  "can i have the wi-fi password?": {
   "en": "Yes, it's on this card.",
   "tr": "Evet, bu kartta yazıyor.",
-  "de": "Ja, es steht auf dieser Karte."
+  "de": "Ja, es steht auf dieser Karte.",
+  "es": "Sí, está en esta tarjeta.",
+  "fr": "Oui, il est sur cette carte."
  },
  "can you recommend a good restaurant?": {
   "en": "There's a nice one around the corner.",
   "tr": "Köşede güzel bir tane var.",
-  "de": "Um die Ecke gibt es ein schönes."
+  "de": "Um die Ecke gibt es ein schönes.",
+  "es": "Hay uno muy bonito a la vuelta de la esquina.",
+  "fr": "Il y en a un très bien juste au coin."
  },
  "where is the nearest pharmacy?": {
   "en": "It's two streets from here.",
   "tr": "Buradan iki sokak ötede.",
-  "de": "Sie ist zwei Straßen von hier entfernt."
+  "de": "Sie ist zwei Straßen von hier entfernt.",
+  "es": "Está a dos calles de aquí.",
+  "fr": "Elle est à deux rues d'ici."
  },
  "i don't feel well.": {
   "en": "Do you want to sit down?",
   "tr": "Oturmak ister misin?",
-  "de": "Möchtest du dich hinsetzen?"
+  "de": "Möchtest du dich hinsetzen?",
+  "es": "¿Quieres sentarte?",
+  "fr": "Veux-tu t'asseoir ?"
  },
  "i have a headache.": {
   "en": "Take some medicine and rest.",
   "tr": "İlaç al ve dinlen.",
-  "de": "Nimm eine Tablette und ruh dich aus."
+  "de": "Nimm eine Tablette und ruh dich aus.",
+  "es": "Toma una pastilla y descansa.",
+  "fr": "Prends un comprimé et repose-toi."
  },
  "i have a stomachache.": {
   "en": "Maybe you ate something bad.",
   "tr": "Belki kötü bir şey yedin.",
-  "de": "Vielleicht hast du etwas Schlechtes gegessen."
+  "de": "Vielleicht hast du etwas Schlechtes gegessen.",
+  "es": "Quizá comiste algo malo.",
+  "fr": "Tu as peut-être mangé quelque chose de mauvais."
  },
  "i have a fever.": {
   "en": "You should see a doctor.",
   "tr": "Doktora görünmelisin.",
-  "de": "Du solltest zum Arzt gehen."
+  "de": "Du solltest zum Arzt gehen.",
+  "es": "Deberías ir al médico.",
+  "fr": "Tu devrais aller chez le médecin."
  },
  "i have a cold.": {
   "en": "Drink plenty of tea.",
   "tr": "Bol çay iç.",
-  "de": "Trink viel Tee."
+  "de": "Trink viel Tee.",
+  "es": "Bebe mucho té.",
+  "fr": "Bois beaucoup de thé."
  },
  "i have a sore throat.": {
   "en": "Try some warm water with honey.",
   "tr": "Ballı ılık su dene.",
-  "de": "Probiere warmes Wasser mit Honig."
+  "de": "Probiere warmes Wasser mit Honig.",
+  "es": "Prueba agua tibia con miel.",
+  "fr": "Essaie de l'eau tiède avec du miel."
  },
  "i need to see a doctor.": {
   "en": "Let me call one for you.",
   "tr": "Sizin için arayayım.",
-  "de": "Ich rufe einen für Sie an."
+  "de": "Ich rufe einen für Sie an.",
+  "es": "Le llamo a uno ahora mismo.",
+  "fr": "J'en appelle un tout de suite."
  },
  "call an ambulance!": {
   "en": "I'm calling right now.",
   "tr": "Hemen arıyorum.",
-  "de": "Ich rufe sofort an."
+  "de": "Ich rufe sofort an.",
+  "es": "Estoy llamando ahora mismo.",
+  "fr": "J'appelle tout de suite."
  },
  "call the police!": {
   "en": "They're on their way.",
   "tr": "Yoldalar.",
-  "de": "Sie sind unterwegs."
+  "de": "Sie sind unterwegs.",
+  "es": "Están en camino.",
+  "fr": "Ils sont en route."
  },
  "it's an emergency.": {
   "en": "What's your location?",
   "tr": "Neredesiniz?",
-  "de": "Wo befinden Sie sich?"
+  "de": "Wo befinden Sie sich?",
+  "es": "¿Dónde se encuentra?",
+  "fr": "Où vous trouvez-vous ?"
  },
  "i lost my wallet.": {
   "en": "Where did you last see it?",
   "tr": "En son nerede gördün?",
-  "de": "Wo hast du sie zuletzt gesehen?"
+  "de": "Wo hast du sie zuletzt gesehen?",
+  "es": "¿Dónde la viste por última vez?",
+  "fr": "Où l'as-tu vu pour la dernière fois ?"
  },
  "my phone was stolen.": {
   "en": "You should report it to the police.",
   "tr": "Polise bildirmelisin.",
-  "de": "Du solltest es der Polizei melden."
+  "de": "Du solltest es der Polizei melden.",
+  "es": "Deberías denunciarlo a la policía.",
+  "fr": "Tu devrais le signaler à la police."
  },
  "i need a charger.": {
   "en": "You can use mine.",
   "tr": "Benimkini kullanabilirsin.",
-  "de": "Du kannst meins benutzen."
+  "de": "Du kannst meins benutzen.",
+  "es": "Puedes usar el mío.",
+  "fr": "Tu peux utiliser le mien."
  },
  "my battery is dead.": {
   "en": "Here, plug it in.",
   "tr": "Al, tak şunu.",
-  "de": "Hier, steck es an."
+  "de": "Hier, steck es an.",
+  "es": "Toma, enchúfalo.",
+  "fr": "Tiens, branche-le."
  },
  "hello, this is ali speaking.": {
   "en": "Hi Ali, how can I help?",
   "tr": "Merhaba Ali, nasıl yardımcı olabilirim?",
-  "de": "Hallo Ali, wie kann ich helfen?"
+  "de": "Hallo Ali, wie kann ich helfen?",
+  "es": "Hola, Ali, ¿en qué puedo ayudarte?",
+  "fr": "Bonjour Ali, comment puis-je t'aider ?"
  },
  "can i speak to mr. smith?": {
   "en": "One moment, please.",
   "tr": "Bir dakika lütfen.",
-  "de": "Einen Moment bitte."
+  "de": "Einen Moment bitte.",
+  "es": "Un momento, por favor.",
+  "fr": "Un instant, s'il vous plaît."
  },
  "he is not available right now.": {
   "en": "Can I leave a message?",
   "tr": "Mesaj bırakabilir miyim?",
-  "de": "Kann ich eine Nachricht hinterlassen?"
+  "de": "Kann ich eine Nachricht hinterlassen?",
+  "es": "¿Puedo dejarle un mensaje?",
+  "fr": "Puis-je laisser un message ?"
  },
  "i'll call you back.": {
   "en": "Okay, talk to you later.",
   "tr": "Tamam, sonra konuşuruz.",
-  "de": "Okay, bis später."
+  "de": "Okay, bis später.",
+  "es": "Vale, hablamos luego.",
+  "fr": "D'accord, à plus tard."
  },
  "sorry, wrong number.": {
   "en": "No problem.",
   "tr": "Sorun değil.",
-  "de": "Kein Problem."
+  "de": "Kein Problem.",
+  "es": "No hay problema.",
+  "fr": "Pas de problème."
  },
  "the line is busy.": {
   "en": "I'll try again later.",
   "tr": "Daha sonra tekrar deneyeceğim.",
-  "de": "Ich versuche es später noch einmal."
+  "de": "Ich versuche es später noch einmal.",
+  "es": "Lo intentaré más tarde.",
+  "fr": "Je réessaierai plus tard."
  },
  "please send me an email.": {
   "en": "Sure, what's your address?",
   "tr": "Tabii, adresin nedir?",
-  "de": "Klar, wie lautet deine Adresse?"
+  "de": "Klar, wie lautet deine Adresse?",
+  "es": "Claro, ¿cuál es tu dirección?",
+  "fr": "Bien sûr, quelle est ton adresse ?"
  },
  "i'll text you.": {
   "en": "Okay, I'll wait.",
   "tr": "Tamam, bekleyeceğim.",
-  "de": "Okay, ich warte."
+  "de": "Okay, ich warte.",
+  "es": "Vale, esperaré.",
+  "fr": "D'accord, j'attendrai."
  },
  "let's meet at six.": {
   "en": "Sounds good to me.",
   "tr": "Bana uyar.",
-  "de": "Passt mir gut."
+  "de": "Passt mir gut.",
+  "es": "Me parece bien.",
+  "fr": "Ça me va."
  },
  "where shall we meet?": {
   "en": "In front of the cinema.",
   "tr": "Sinemanın önünde.",
-  "de": "Vor dem Kino."
+  "de": "Vor dem Kino.",
+  "es": "Delante del cine.",
+  "fr": "Devant le cinéma."
  },
  "i'll be there in ten minutes.": {
   "en": "Great, I'll wait for you.",
   "tr": "Harika, seni bekliyorum.",
-  "de": "Super, ich warte auf dich."
+  "de": "Super, ich warte auf dich.",
+  "es": "Genial, te espero.",
+  "fr": "Super, je t'attends."
  },
  "sorry i'm late.": {
   "en": "No worries, I just got here.",
   "tr": "Sorun değil, ben de yeni geldim.",
-  "de": "Keine Sorge, ich bin auch gerade erst gekommen."
+  "de": "Keine Sorge, ich bin auch gerade erst gekommen.",
+  "es": "Tranquilo, acabo de llegar.",
+  "fr": "Pas de souci, je viens d'arriver."
  },
  "can we reschedule?": {
   "en": "Yes, how about Thursday?",
   "tr": "Evet, perşembe nasıl?",
-  "de": "Ja, wie wäre es mit Donnerstag?"
+  "de": "Ja, wie wäre es mit Donnerstag?",
+  "es": "Sí, ¿qué tal el jueves?",
+  "fr": "Oui, que dirais-tu de jeudi ?"
  },
  "i have an appointment at three.": {
   "en": "Then you should leave soon.",
   "tr": "O zaman yakında çıkmalısın.",
-  "de": "Dann solltest du bald gehen."
+  "de": "Dann solltest du bald gehen.",
+  "es": "Entonces deberías salir pronto.",
+  "fr": "Alors tu devrais partir bientôt."
  },
  "i'm working from home today.": {
   "en": "That's convenient.",
   "tr": "Bu rahat bir şey.",
-  "de": "Das ist praktisch."
+  "de": "Das ist praktisch.",
+  "es": "Qué cómodo.",
+  "fr": "C'est pratique."
  },
  "i have a meeting at ten.": {
   "en": "Good luck with it.",
   "tr": "Bol şans.",
-  "de": "Viel Erfolg dabei."
+  "de": "Viel Erfolg dabei.",
+  "es": "Mucha suerte.",
+  "fr": "Bonne chance."
  },
  "let me think about it.": {
   "en": "Take your time.",
   "tr": "Acele etme.",
-  "de": "Lass dir Zeit."
+  "de": "Lass dir Zeit.",
+  "es": "Tómate tu tiempo.",
+  "fr": "Prends ton temps."
  },
  "i'll get back to you.": {
   "en": "Thank you, I'll wait.",
   "tr": "Teşekkürler, bekleyeceğim.",
-  "de": "Danke, ich warte."
+  "de": "Danke, ich warte.",
+  "es": "Gracias, esperaré.",
+  "fr": "Merci, j'attendrai."
  },
  "let me know.": {
   "en": "I will, don't worry.",
   "tr": "Veririm, merak etme.",
-  "de": "Mach ich, keine Sorge."
+  "de": "Mach ich, keine Sorge.",
+  "es": "Lo haré, no te preocupes.",
+  "fr": "Je le ferai, ne t'inquiète pas."
  },
  "keep in touch.": {
   "en": "Of course, I'll write to you.",
   "tr": "Tabii, sana yazarım.",
-  "de": "Natürlich, ich schreibe dir."
+  "de": "Natürlich, ich schreibe dir.",
+  "es": "Claro, te escribiré.",
+  "fr": "Bien sûr, je t'écrirai."
  },
  "make yourself at home.": {
   "en": "Thank you, you're very kind.",
   "tr": "Teşekkürler, çok naziksiniz.",
-  "de": "Danke, du bist sehr nett."
+  "de": "Danke, du bist sehr nett.",
+  "es": "Gracias, eres muy amable.",
+  "fr": "Merci, tu es très gentil."
  },
  "thank you for having me.": {
   "en": "It was a pleasure.",
   "tr": "Zevkti.",
-  "de": "Es war mir ein Vergnügen."
+  "de": "Es war mir ein Vergnügen.",
+  "es": "Fue un placer.",
+  "fr": "Ce fut un plaisir."
  },
  "please help yourself.": {
   "en": "Thank you, it looks delicious.",
   "tr": "Teşekkürler, çok lezzetli görünüyor.",
-  "de": "Danke, es sieht köstlich aus."
+  "de": "Danke, es sieht köstlich aus.",
+  "es": "Gracias, tiene muy buena pinta.",
+  "fr": "Merci, ça a l'air délicieux."
  },
  "i'd like some more, please.": {
   "en": "Of course, here you go.",
   "tr": "Tabii, buyurun.",
-  "de": "Natürlich, bitte sehr."
+  "de": "Natürlich, bitte sehr.",
+  "es": "Claro, aquí tienes.",
+  "fr": "Bien sûr, tiens."
  },
  "i'm full.": {
   "en": "Would you like some tea?",
   "tr": "Çay ister misin?",
-  "de": "Möchtest du einen Tee?"
+  "de": "Möchtest du einen Tee?",
+  "es": "¿Quieres un té?",
+  "fr": "Veux-tu un thé ?"
  },
  "this is my friend.": {
   "en": "Nice to meet you.",
   "tr": "Tanıştığımıza memnun oldum.",
-  "de": "Freut mich."
+  "de": "Freut mich.",
+  "es": "Mucho gusto.",
+  "fr": "Enchanté."
  },
  "this is my family.": {
   "en": "You have a lovely family.",
   "tr": "Çok güzel bir ailen var.",
-  "de": "Du hast eine schöne Familie."
+  "de": "Du hast eine schöne Familie.",
+  "es": "Tienes una familia preciosa.",
+  "fr": "Tu as une famille adorable."
  },
  "let me introduce myself.": {
   "en": "Please do.",
   "tr": "Lütfen.",
-  "de": "Bitte gern."
+  "de": "Bitte gern.",
+  "es": "Por favor, adelante.",
+  "fr": "Je vous en prie."
  },
  "i'm learning english.": {
   "en": "That's great! Keep going.",
   "tr": "Bu harika! Devam et.",
-  "de": "Das ist toll! Mach weiter so."
+  "de": "Das ist toll! Mach weiter so.",
+  "es": "¡Qué bien! Sigue así.",
+  "fr": "C'est super ! Continue comme ça."
  },
  "your english is very good.": {
   "en": "Thank you, I practice every day.",
   "tr": "Teşekkürler, her gün pratik yapıyorum.",
-  "de": "Danke, ich übe jeden Tag."
+  "de": "Danke, ich übe jeden Tag.",
+  "es": "Gracias, practico todos los días.",
+  "fr": "Merci, je m'entraîne tous les jours."
  },
  "i'm still learning.": {
   "en": "You're doing well.",
   "tr": "İyi gidiyorsun.",
-  "de": "Du machst das gut."
+  "de": "Du machst das gut.",
+  "es": "Lo estás haciendo bien.",
+  "fr": "Tu t'en sors bien."
  },
  "practice makes perfect.": {
   "en": "That's true.",
   "tr": "Doğru.",
-  "de": "Das stimmt."
+  "de": "Das stimmt.",
+  "es": "Es verdad.",
+  "fr": "C'est vrai."
  },
  "better late than never.": {
   "en": "Exactly!",
   "tr": "Kesinlikle!",
-  "de": "Genau!"
+  "de": "Genau!",
+  "es": "¡Exacto!",
+  "fr": "Exactement !"
  },
  "it's a piece of cake.": {
   "en": "Really? For me it's hard.",
   "tr": "Gerçekten mi? Bana zor geliyor.",
-  "de": "Wirklich? Für mich ist es schwer."
+  "de": "Wirklich? Für mich ist es schwer.",
+  "es": "¿En serio? Para mí es difícil.",
+  "fr": "Vraiment ? Pour moi, c'est difficile."
  },
  "never mind.": {
   "en": "Are you sure?",
   "tr": "Emin misin?",
-  "de": "Bist du sicher?"
+  "de": "Bist du sicher?",
+  "es": "¿Seguro?",
+  "fr": "Tu es sûr ?"
  },
  "good for you!": {
   "en": "Thanks, I worked hard.",
   "tr": "Teşekkürler, çok çalıştım.",
-  "de": "Danke, ich habe hart gearbeitet."
+  "de": "Danke, ich habe hart gearbeitet.",
+  "es": "Gracias, trabajé mucho.",
+  "fr": "Merci, j'ai beaucoup travaillé."
  },
  "just kidding!": {
   "en": "Very funny.",
   "tr": "Çok komik.",
-  "de": "Sehr witzig."
+  "de": "Sehr witzig.",
+  "es": "Muy gracioso.",
+  "fr": "Très drôle."
  },
  "me too.": {
   "en": "What a coincidence!",
   "tr": "Ne tesadüf!",
-  "de": "Was für ein Zufall!"
+  "de": "Was für ein Zufall!",
+  "es": "¡Qué casualidad!",
+  "fr": "Quelle coïncidence !"
  },
  "me neither.": {
   "en": "Then we're the same.",
   "tr": "O zaman aynıyız.",
-  "de": "Dann sind wir gleich."
+  "de": "Dann sind wir gleich.",
+  "es": "Entonces somos iguales.",
+  "fr": "Alors on est pareils."
  },
  "mind your own business.": {
   "en": "Sorry, I was only asking.",
   "tr": "Pardon, sadece soruyordum.",
-  "de": "Entschuldige, ich habe nur gefragt."
+  "de": "Entschuldige, ich habe nur gefragt.",
+  "es": "Perdona, solo preguntaba.",
+  "fr": "Désolé, je ne faisais que demander."
  },
  "what a pity!": {
   "en": "Maybe next time.",
   "tr": "Belki bir dahaki sefere.",
-  "de": "Vielleicht beim nächsten Mal."
+  "de": "Vielleicht beim nächsten Mal.",
+  "es": "Quizá la próxima vez.",
+  "fr": "Peut-être la prochaine fois."
  },
  "never give up.": {
   "en": "Thanks, that means a lot.",
   "tr": "Teşekkürler, bu çok önemli.",
-  "de": "Danke, das bedeutet mir viel."
+  "de": "Danke, das bedeutet mir viel.",
+  "es": "Gracias, significa mucho.",
+  "fr": "Merci, ça compte beaucoup."
  },
  "what do you think?": {
   "en": "I think it's a good plan.",
   "tr": "Bence iyi bir plan.",
-  "de": "Ich finde, es ist ein guter Plan."
+  "de": "Ich finde, es ist ein guter Plan.",
+  "es": "Creo que es un buen plan.",
+  "fr": "Je pense que c'est un bon plan."
  },
  "in my opinion, it's too early.": {
   "en": "I see what you mean.",
   "tr": "Ne demek istediğini anlıyorum.",
-  "de": "Ich verstehe, was du meinst."
+  "de": "Ich verstehe, was du meinst.",
+  "es": "Entiendo lo que quieres decir.",
+  "fr": "Je vois ce que tu veux dire."
  },
  "i'm not sure.": {
   "en": "Let's ask someone.",
   "tr": "Hadi birine soralım.",
-  "de": "Lass uns jemanden fragen."
+  "de": "Lass uns jemanden fragen.",
+  "es": "Preguntemos a alguien.",
+  "fr": "Demandons à quelqu'un."
  },
  "that makes sense.": {
   "en": "I'm glad you think so.",
   "tr": "Öyle düşünmene sevindim.",
-  "de": "Schön, dass du das auch so siehst."
+  "de": "Schön, dass du das auch so siehst.",
+  "es": "Me alegra que lo pienses.",
+  "fr": "Je suis content que tu le penses."
  },
  "you're right.": {
   "en": "Thanks for saying so.",
   "tr": "Bunu söylediğin için sağ ol.",
-  "de": "Danke, dass du das sagst."
+  "de": "Danke, dass du das sagst.",
+  "es": "Gracias por decirlo.",
+  "fr": "Merci de le dire."
  },
  "you're wrong.": {
   "en": "Are you sure?",
   "tr": "Emin misin?",
-  "de": "Bist du sicher?"
+  "de": "Bist du sicher?",
+  "es": "¿Estás seguro?",
+  "fr": "Tu es sûr ?"
  },
  "let's try again.": {
   "en": "Okay, one more time.",
   "tr": "Tamam, bir kez daha.",
-  "de": "Okay, noch einmal."
+  "de": "Okay, noch einmal.",
+  "es": "Vale, una vez más.",
+  "fr": "D'accord, encore une fois."
  },
  "what happened?": {
   "en": "I missed the bus.",
   "tr": "Otobüsü kaçırdım.",
-  "de": "Ich habe den Bus verpasst."
+  "de": "Ich habe den Bus verpasst.",
+  "es": "Perdí el autobús.",
+  "fr": "J'ai raté le bus."
  },
  "what's the matter?": {
   "en": "Nothing, I'm just tired.",
   "tr": "Hiçbir şey, sadece yorgunum.",
-  "de": "Nichts, ich bin nur müde."
+  "de": "Nichts, ich bin nur müde.",
+  "es": "Nada, solo estoy cansado.",
+  "fr": "Rien, je suis juste fatigué."
  },
  "what are you doing?": {
   "en": "I'm cooking dinner.",
   "tr": "Akşam yemeği pişiriyorum.",
-  "de": "Ich koche das Abendessen."
+  "de": "Ich koche das Abendessen.",
+  "es": "Estoy preparando la cena.",
+  "fr": "Je prépare le dîner."
  },
  "where are you going?": {
   "en": "I'm going to the market.",
   "tr": "Pazara gidiyorum.",
-  "de": "Ich gehe zum Markt."
+  "de": "Ich gehe zum Markt.",
+  "es": "Voy al mercado.",
+  "fr": "Je vais au marché."
  },
  "who is it?": {
   "en": "It's me, open the door.",
   "tr": "Benim, kapıyı aç.",
-  "de": "Ich bin's, mach die Tür auf."
+  "de": "Ich bin's, mach die Tür auf.",
+  "es": "Soy yo, abre la puerta.",
+  "fr": "C'est moi, ouvre la porte."
  },
  "why not?": {
   "en": "Because I'm busy.",
   "tr": "Çünkü meşgulüm.",
-  "de": "Weil ich beschäftigt bin."
+  "de": "Weil ich beschäftigt bin.",
+  "es": "Porque estoy ocupado.",
+  "fr": "Parce que je suis occupé."
  },
  "how long does it take?": {
   "en": "About twenty minutes.",
   "tr": "Yaklaşık yirmi dakika.",
-  "de": "Ungefähr zwanzig Minuten."
+  "de": "Ungefähr zwanzig Minuten.",
+  "es": "Unos veinte minutos.",
+  "fr": "Environ vingt minutes."
  },
  "how far is it?": {
   "en": "About two kilometers.",
   "tr": "Yaklaşık iki kilometre.",
-  "de": "Etwa zwei Kilometer."
+  "de": "Etwa zwei Kilometer.",
+  "es": "A unos dos kilómetros.",
+  "fr": "À environ deux kilomètres."
  },
  "how many people are coming?": {
   "en": "Around ten.",
   "tr": "On kadar.",
-  "de": "Ungefähr zehn."
+  "de": "Ungefähr zehn.",
+  "es": "Unas diez.",
+  "fr": "Une dizaine."
  },
  "how often do you go to the gym?": {
   "en": "Three times a week.",
   "tr": "Haftada üç kez.",
-  "de": "Dreimal pro Woche."
+  "de": "Dreimal pro Woche.",
+  "es": "Tres veces por semana.",
+  "fr": "Trois fois par semaine."
  },
  "what time does it start?": {
   "en": "At eight o'clock.",
   "tr": "Saat sekizde.",
-  "de": "Um acht Uhr."
+  "de": "Um acht Uhr.",
+  "es": "A las ocho.",
+  "fr": "À huit heures."
  },
  "what time does the shop open?": {
   "en": "At nine in the morning.",
   "tr": "Sabah dokuzda.",
-  "de": "Um neun Uhr morgens."
+  "de": "Um neun Uhr morgens.",
+  "es": "A las nueve de la mañana.",
+  "fr": "À neuf heures du matin."
  },
  "is it open on sundays?": {
   "en": "No, it's closed on Sundays.",
   "tr": "Hayır, pazar günleri kapalı.",
-  "de": "Nein, sonntags ist es geschlossen."
+  "de": "Nein, sonntags ist es geschlossen.",
+  "es": "No, los domingos está cerrado.",
+  "fr": "Non, c'est fermé le dimanche."
  },
  "is there a supermarket nearby?": {
   "en": "Yes, just around the corner.",
   "tr": "Evet, hemen köşede.",
-  "de": "Ja, gleich um die Ecke."
+  "de": "Ja, gleich um die Ecke.",
+  "es": "Sí, justo a la vuelta de la esquina.",
+  "fr": "Oui, juste au coin de la rue."
  },
  "where can i charge my phone?": {
   "en": "There's a socket over there.",
   "tr": "Şurada bir priz var.",
-  "de": "Dort drüben ist eine Steckdose."
+  "de": "Dort drüben ist eine Steckdose.",
+  "es": "Allí hay un enchufe.",
+  "fr": "Il y a une prise là-bas."
  },
  "do you have free wi-fi?": {
   "en": "Yes, ask at the counter.",
   "tr": "Evet, tezgâhtan sorun.",
-  "de": "Ja, fragen Sie an der Theke."
+  "de": "Ja, fragen Sie an der Theke.",
+  "es": "Sí, pregunte en el mostrador.",
+  "fr": "Oui, demandez au comptoir."
  },
  "could you take a picture of us?": {
   "en": "Sure, say cheese!",
   "tr": "Tabii, gülümseyin!",
-  "de": "Klar, sagt Cheese!"
+  "de": "Klar, sagt Cheese!",
+  "es": "Claro, ¡digan patata!",
+  "fr": "Bien sûr, dites ouistiti !"
  },
  "can you turn the volume down?": {
   "en": "Sorry, is it too loud?",
   "tr": "Pardon, çok mu yüksek?",
-  "de": "Entschuldige, ist es zu laut?"
+  "de": "Entschuldige, ist es zu laut?",
+  "es": "Perdona, ¿está muy alto?",
+  "fr": "Désolé, c'est trop fort ?"
  },
  "please turn off the light.": {
   "en": "Okay, good night.",
   "tr": "Tamam, iyi geceler.",
-  "de": "Okay, gute Nacht."
+  "de": "Okay, gute Nacht.",
+  "es": "Vale, buenas noches.",
+  "fr": "D'accord, bonne nuit."
  },
  "please close the window.": {
   "en": "Sure, it's cold in here.",
   "tr": "Tabii, burası soğuk.",
-  "de": "Klar, hier drin ist es kalt."
+  "de": "Klar, hier drin ist es kalt.",
+  "es": "Claro, aquí hace frío.",
+  "fr": "Bien sûr, il fait froid ici."
  },
  "could you open the door?": {
   "en": "Of course.",
   "tr": "Tabii.",
-  "de": "Natürlich."
+  "de": "Natürlich.",
+  "es": "Por supuesto.",
+  "fr": "Bien sûr."
  },
  "can i use your phone?": {
   "en": "Sure, go ahead.",
   "tr": "Tabii, kullan.",
-  "de": "Klar, nimm es."
+  "de": "Klar, nimm es.",
+  "es": "Claro, adelante.",
+  "fr": "Bien sûr, vas-y."
  },
  "i'll be right back.": {
   "en": "Okay, I'll wait here.",
   "tr": "Tamam, burada beklerim.",
-  "de": "Okay, ich warte hier."
+  "de": "Okay, ich warte hier.",
+  "es": "Vale, te espero aquí.",
+  "fr": "D'accord, je t'attends ici."
  },
  "i've got to go.": {
   "en": "Okay, see you soon.",
   "tr": "Tamam, yakında görüşürüz.",
-  "de": "Okay, bis bald."
+  "de": "Okay, bis bald.",
+  "es": "Vale, hasta pronto.",
+  "fr": "D'accord, à bientôt."
  },
  "i'm on my way.": {
   "en": "Great, see you soon.",
   "tr": "Harika, görüşürüz.",
-  "de": "Super, bis gleich."
+  "de": "Super, bis gleich.",
+  "es": "Genial, hasta ahora.",
+  "fr": "Super, à tout de suite."
  },
  "i'm at home.": {
   "en": "Can I come over?",
   "tr": "Gelebilir miyim?",
-  "de": "Kann ich vorbeikommen?"
+  "de": "Kann ich vorbeikommen?",
+  "es": "¿Puedo pasar?",
+  "fr": "Puis-je passer ?"
  },
  "i'm at work.": {
   "en": "Call me when you finish.",
   "tr": "İşin bitince ara.",
-  "de": "Ruf mich an, wenn du fertig bist."
+  "de": "Ruf mich an, wenn du fertig bist.",
+  "es": "Llámame cuando termines.",
+  "fr": "Appelle-moi quand tu auras fini."
  },
  "i'm going to bed.": {
   "en": "Sleep well.",
   "tr": "İyi uykular.",
-  "de": "Schlaf gut."
+  "de": "Schlaf gut.",
+  "es": "Que duermas bien.",
+  "fr": "Dors bien."
  },
  "i woke up late.": {
   "en": "That's why you look tired.",
   "tr": "O yüzden yorgun görünüyorsun.",
-  "de": "Deshalb siehst du müde aus."
+  "de": "Deshalb siehst du müde aus.",
+  "es": "Por eso tienes cara de cansado.",
+  "fr": "C'est pour ça que tu as l'air fatigué."
  },
  "i take the bus to work.": {
   "en": "How long does it take?",
   "tr": "Ne kadar sürüyor?",
-  "de": "Wie lange dauert das?"
+  "de": "Wie lange dauert das?",
+  "es": "¿Cuánto tarda?",
+  "fr": "Combien de temps ça prend ?"
  },
  "i walk to school.": {
   "en": "That's healthy.",
   "tr": "Bu sağlıklı.",
-  "de": "Das ist gesund."
+  "de": "Das ist gesund.",
+  "es": "Eso es saludable.",
+  "fr": "C'est bon pour la santé."
  },
  "i usually get up at seven.": {
   "en": "That's early.",
   "tr": "Bu erken.",
-  "de": "Das ist früh."
+  "de": "Das ist früh.",
+  "es": "Es temprano.",
+  "fr": "C'est tôt."
  },
  "i have lunch at noon.": {
   "en": "What do you usually eat?",
   "tr": "Genelde ne yersin?",
-  "de": "Was isst du normalerweise?"
+  "de": "Was isst du normalerweise?",
+  "es": "¿Qué sueles comer?",
+  "fr": "Que manges-tu d'habitude ?"
  },
  "i'm learning to cook.": {
   "en": "Can you cook something for me?",
   "tr": "Bana bir şey pişirir misin?",
-  "de": "Kannst du etwas für mich kochen?"
+  "de": "Kannst du etwas für mich kochen?",
+  "es": "¿Puedes cocinarme algo?",
+  "fr": "Peux-tu me cuisiner quelque chose ?"
  },
  "i enjoy listening to music.": {
   "en": "What kind of music?",
   "tr": "Ne tür müzik?",
-  "de": "Welche Art von Musik?"
+  "de": "Welche Art von Musik?",
+  "es": "¿Qué tipo de música?",
+  "fr": "Quel genre de musique ?"
  },
  "i play football on weekends.": {
   "en": "Can I join you?",
   "tr": "Katılabilir miyim?",
-  "de": "Kann ich mitmachen?"
+  "de": "Kann ich mitmachen?",
+  "es": "¿Puedo unirme?",
+  "fr": "Puis-je me joindre à vous ?"
  },
  "i read before going to sleep.": {
   "en": "What are you reading now?",
   "tr": "Şimdi ne okuyorsun?",
-  "de": "Was liest du gerade?"
+  "de": "Was liest du gerade?",
+  "es": "¿Qué lees ahora?",
+  "fr": "Que lis-tu en ce moment ?"
  },
  "i'm saving money for a trip.": {
   "en": "Where do you want to go?",
   "tr": "Nereye gitmek istiyorsun?",
-  "de": "Wohin willst du reisen?"
+  "de": "Wohin willst du reisen?",
+  "es": "¿Adónde quieres ir?",
+  "fr": "Où veux-tu aller ?"
  },
  "i'm looking for a job.": {
   "en": "I'll let you know if I hear something.",
   "tr": "Bir şey duyarsam sana haber veririm.",
-  "de": "Ich sage dir Bescheid, wenn ich etwas höre."
+  "de": "Ich sage dir Bescheid, wenn ich etwas höre.",
+  "es": "Te aviso si me entero de algo.",
+  "fr": "Je te préviens si j'entends parler de quelque chose."
  },
  "i got a new job.": {
   "en": "Congratulations!",
   "tr": "Tebrikler!",
-  "de": "Glückwunsch!"
+  "de": "Glückwunsch!",
+  "es": "¡Felicidades!",
+  "fr": "Félicitations !"
  },
  "i'm studying for an exam.": {
   "en": "Good luck!",
   "tr": "Bol şans!",
-  "de": "Viel Glück!"
+  "de": "Viel Glück!",
+  "es": "¡Buena suerte!",
+  "fr": "Bonne chance !"
  },
  "i passed the exam.": {
   "en": "That's wonderful news!",
   "tr": "Bu harika bir haber!",
-  "de": "Das sind wunderbare Neuigkeiten!"
+  "de": "Das sind wunderbare Neuigkeiten!",
+  "es": "¡Qué noticia tan buena!",
+  "fr": "Quelle excellente nouvelle !"
  },
  "i need a break.": {
   "en": "Let's get a coffee.",
   "tr": "Hadi bir kahve içelim.",
-  "de": "Lass uns einen Kaffee trinken."
+  "de": "Lass uns einen Kaffee trinken.",
+  "es": "Tomemos un café.",
+  "fr": "Prenons un café."
  },
  "i have to work late tonight.": {
   "en": "That's too bad.",
   "tr": "Çok yazık.",
-  "de": "Das ist schade."
+  "de": "Das ist schade.",
+  "es": "Qué lástima.",
+  "fr": "C'est dommage."
  },
  "i have the day off.": {
   "en": "Lucky you!",
   "tr": "Şanslısın!",
-  "de": "Du Glückspilz!"
+  "de": "Du Glückspilz!",
+  "es": "¡Qué suerte!",
+  "fr": "Tu as de la chance !"
  },
  "i'm on vacation.": {
   "en": "Enjoy it!",
   "tr": "Tadını çıkar!",
-  "de": "Genieß es!"
+  "de": "Genieß es!",
+  "es": "¡Disfrútalas!",
+  "fr": "Profites-en !"
  },
  "i'm moving next month.": {
   "en": "Do you need any help?",
   "tr": "Yardıma ihtiyacın var mı?",
-  "de": "Brauchst du Hilfe?"
+  "de": "Brauchst du Hilfe?",
+  "es": "¿Necesitas ayuda?",
+  "fr": "As-tu besoin d'aide ?"
  },
  "i'm getting married.": {
   "en": "Congratulations! When?",
   "tr": "Tebrikler! Ne zaman?",
-  "de": "Glückwunsch! Wann?"
+  "de": "Glückwunsch! Wann?",
+  "es": "¡Felicidades! ¿Cuándo?",
+  "fr": "Félicitations ! Quand ça ?"
  },
  "we're expecting a baby.": {
   "en": "That's wonderful news!",
   "tr": "Bu harika bir haber!",
-  "de": "Das sind wunderbare Neuigkeiten!"
+  "de": "Das sind wunderbare Neuigkeiten!",
+  "es": "¡Qué noticia tan buena!",
+  "fr": "Quelle excellente nouvelle !"
  },
  "i have no idea.": {
   "en": "Let's look it up.",
   "tr": "Hadi araştıralım.",
-  "de": "Lass uns nachschauen."
+  "de": "Lass uns nachschauen.",
+  "es": "Busquémoslo.",
+  "fr": "Cherchons."
  },
  "i can't find my keys.": {
   "en": "Check your bag.",
   "tr": "Çantana bak.",
-  "de": "Schau in deiner Tasche nach."
+  "de": "Schau in deiner Tasche nach.",
+  "es": "Mira en tu bolso.",
+  "fr": "Regarde dans ton sac."
  },
  "i can't hear you.": {
   "en": "Is this better?",
   "tr": "Böyle daha iyi mi?",
-  "de": "Ist es so besser?"
+  "de": "Ist es so besser?",
+  "es": "¿Así se oye mejor?",
+  "fr": "C'est mieux comme ça ?"
  },
  "i can't see anything.": {
   "en": "Turn on the light.",
   "tr": "Işığı aç.",
-  "de": "Mach das Licht an."
+  "de": "Mach das Licht an.",
+  "es": "Enciende la luz.",
+  "fr": "Allume la lumière."
  },
  "i can't believe it!": {
   "en": "It's true!",
   "tr": "Doğru!",
-  "de": "Es ist wahr!"
+  "de": "Es ist wahr!",
+  "es": "¡Es verdad!",
+  "fr": "C'est vrai !"
  },
  "i'd like a glass of water.": {
   "en": "Here you are.",
   "tr": "Buyurun.",
-  "de": "Bitte sehr."
+  "de": "Bitte sehr.",
+  "es": "Aquí tiene.",
+  "fr": "Voilà."
  },
  "i'd like to make a reservation.": {
   "en": "For when?",
   "tr": "Ne zaman için?",
-  "de": "Für wann?"
+  "de": "Für wann?",
+  "es": "¿Para cuándo?",
+  "fr": "Pour quand ?"
  },
  "i'd like to pay.": {
   "en": "That's fifteen euros.",
   "tr": "On beş euro.",
-  "de": "Das macht fünfzehn Euro."
+  "de": "Das macht fünfzehn Euro.",
+  "es": "Son quince euros.",
+  "fr": "Ça fait quinze euros."
  },
  "i'd like to return this.": {
   "en": "Do you have the receipt?",
   "tr": "Fişiniz var mı?",
-  "de": "Haben Sie die Quittung?"
+  "de": "Haben Sie die Quittung?",
+  "es": "¿Tiene el recibo?",
+  "fr": "Avez-vous le reçu ?"
  },
  "i'd like to change my seat.": {
   "en": "Let me see what's available.",
   "tr": "Neler müsait bakayım.",
-  "de": "Ich schaue, was frei ist."
+  "de": "Ich schaue, was frei ist.",
+  "es": "Veré qué hay libre.",
+  "fr": "Je regarde ce qui est libre."
  },
  "i'd like a window seat.": {
   "en": "Certainly.",
   "tr": "Tabii.",
-  "de": "Gerne."
+  "de": "Gerne.",
+  "es": "Por supuesto.",
+  "fr": "Certainement."
  },
  "what's the wi-fi password?": {
   "en": "It's on the wall.",
   "tr": "Duvarda yazıyor.",
-  "de": "Es steht an der Wand."
+  "de": "Es steht an der Wand.",
+  "es": "Está en la pared.",
+  "fr": "Il est écrit sur le mur."
  },
  "what's the weather like today?": {
   "en": "It's sunny and warm.",
   "tr": "Güneşli ve ılık.",
-  "de": "Es ist sonnig und warm."
+  "de": "Es ist sonnig und warm.",
+  "es": "Hace sol y calor.",
+  "fr": "Il fait beau et chaud."
  },
  "what's the weather forecast for tomorrow?": {
   "en": "It's going to rain.",
   "tr": "Yağmur yağacak.",
-  "de": "Es wird regnen."
+  "de": "Es wird regnen.",
+  "es": "Va a llover.",
+  "fr": "Il va pleuvoir."
  },
  "what's your phone number?": {
   "en": "It's zero five three...",
   "tr": "Sıfır beş üç...",
-  "de": "Sie lautet null fünf drei..."
+  "de": "Sie lautet null fünf drei...",
+  "es": "Es el cero cinco tres...",
+  "fr": "C'est le zéro cinq trois..."
  },
  "what's your address?": {
   "en": "I live on Main Street.",
   "tr": "Ana Cadde'de oturuyorum.",
-  "de": "Ich wohne in der Hauptstraße."
+  "de": "Ich wohne in der Hauptstraße.",
+  "es": "Vivo en la Calle Mayor.",
+  "fr": "J'habite rue Principale."
  },
  "what's your favorite food?": {
   "en": "I love pizza.",
   "tr": "Pizzayı çok severim.",
-  "de": "Ich liebe Pizza."
+  "de": "Ich liebe Pizza.",
+  "es": "Me encanta la pizza.",
+  "fr": "J'adore la pizza."
  },
  "what's your favorite color?": {
   "en": "Blue, I think.",
   "tr": "Mavi, sanırım.",
-  "de": "Blau, glaube ich."
+  "de": "Blau, glaube ich.",
+  "es": "El azul, creo.",
+  "fr": "Le bleu, je crois."
  },
  "what would you like to drink?": {
   "en": "Just water, please.",
   "tr": "Sadece su, lütfen.",
-  "de": "Nur Wasser, bitte."
+  "de": "Nur Wasser, bitte.",
+  "es": "Solo agua, por favor.",
+  "fr": "Juste de l'eau, s'il te plaît."
  },
  "what would you like to eat?": {
   "en": "Something light.",
   "tr": "Hafif bir şey.",
-  "de": "Etwas Leichtes."
+  "de": "Etwas Leichtes.",
+  "es": "Algo ligero.",
+  "fr": "Quelque chose de léger."
  },
  "what do you mean?": {
   "en": "I mean we should leave now.",
   "tr": "Şimdi çıkmalıyız demek istiyorum.",
-  "de": "Ich meine, wir sollten jetzt gehen."
+  "de": "Ich meine, wir sollten jetzt gehen.",
+  "es": "Quiero decir que deberíamos irnos ya.",
+  "fr": "Je veux dire qu'on devrait partir maintenant."
  },
  "what a surprise!": {
   "en": "I wanted to see you.",
   "tr": "Seni görmek istedim.",
-  "de": "Ich wollte dich sehen."
+  "de": "Ich wollte dich sehen.",
+  "es": "Quería verte.",
+  "fr": "Je voulais te voir."
  },
  "what a lovely house!": {
   "en": "Thank you, come in.",
   "tr": "Teşekkürler, içeri gel.",
-  "de": "Danke, komm herein."
+  "de": "Danke, komm herein.",
+  "es": "Gracias, pasa.",
+  "fr": "Merci, entre."
  },
  "welcome back!": {
   "en": "Thanks, it's good to be back.",
   "tr": "Sağ ol, dönmek güzel.",
-  "de": "Danke, es ist schön, wieder da zu sein."
+  "de": "Danke, es ist schön, wieder da zu sein.",
+  "es": "Gracias, es bueno estar de vuelta.",
+  "fr": "Merci, c'est bon d'être de retour."
  },
  "safe travels!": {
   "en": "Thank you, see you soon.",
   "tr": "Teşekkürler, yakında görüşürüz.",
-  "de": "Danke, bis bald."
+  "de": "Danke, bis bald.",
+  "es": "Gracias, hasta pronto.",
+  "fr": "Merci, à bientôt."
  },
  "get well soon!": {
   "en": "Thank you, I feel better already.",
   "tr": "Teşekkürler, şimdiden daha iyiyim.",
-  "de": "Danke, mir geht es schon besser."
+  "de": "Danke, mir geht es schon besser.",
+  "es": "Gracias, ya me siento mejor.",
+  "fr": "Merci, je me sens déjà mieux."
  },
  "sweet dreams!": {
   "en": "You too.",
   "tr": "Sana da.",
-  "de": "Dir auch."
+  "de": "Dir auch.",
+  "es": "Tú también.",
+  "fr": "Toi aussi."
  },
  "happy new year!": {
   "en": "Happy New Year to you too!",
   "tr": "Sana da yeni yılın kutlu olsun!",
-  "de": "Ein frohes neues Jahr auch dir!"
+  "de": "Ein frohes neues Jahr auch dir!",
+  "es": "¡Feliz Año Nuevo también!",
+  "fr": "Bonne année à toi aussi !"
  },
  "merry christmas!": {
   "en": "The same to you!",
   "tr": "Sana da!",
-  "de": "Dir auch!"
+  "de": "Dir auch!",
+  "es": "¡Igualmente!",
+  "fr": "À toi aussi !"
  },
  "have a safe trip.": {
   "en": "Thanks, I'll text you when I arrive.",
   "tr": "Sağ ol, vardığımda mesaj atarım.",
-  "de": "Danke, ich schreibe dir, wenn ich ankomme."
+  "de": "Danke, ich schreibe dir, wenn ich ankomme.",
+  "es": "Gracias, te escribo cuando llegue.",
+  "fr": "Merci, je t'écris quand j'arrive."
  },
  "have fun!": {
   "en": "Thanks, we will.",
   "tr": "Sağ ol, eğleneceğiz.",
-  "de": "Danke, den werden wir haben."
+  "de": "Danke, den werden wir haben.",
+  "es": "Gracias, lo haremos.",
+  "fr": "Merci, on va s'amuser."
  },
  "thank you for your time.": {
   "en": "My pleasure.",
   "tr": "Rica ederim.",
-  "de": "Gern geschehen."
+  "de": "Gern geschehen.",
+  "es": "Un placer.",
+  "fr": "Avec plaisir."
  },
  "thank you for everything.": {
   "en": "Anytime.",
   "tr": "Her zaman.",
-  "de": "Jederzeit."
+  "de": "Jederzeit.",
+  "es": "Cuando quieras.",
+  "fr": "Quand tu veux."
  },
  "i appreciate your help.": {
   "en": "Glad I could help.",
   "tr": "Yardımcı olabildiğime sevindim.",
-  "de": "Schön, dass ich helfen konnte."
+  "de": "Schön, dass ich helfen konnte.",
+  "es": "Me alegra haber podido ayudar.",
+  "fr": "Je suis content d'avoir pu aider."
  },
  "it was nice talking to you.": {
   "en": "Likewise.",
   "tr": "Ben de aynı şekilde.",
-  "de": "Gleichfalls."
+  "de": "Gleichfalls.",
+  "es": "Igualmente.",
+  "fr": "Pareillement."
  },
  "let's stay in touch.": {
   "en": "Definitely.",
   "tr": "Kesinlikle.",
-  "de": "Auf jeden Fall."
+  "de": "Auf jeden Fall.",
+  "es": "Por supuesto.",
+  "fr": "Absolument."
  },
  "abroad": {
   "en": "She studied abroad for two years.",

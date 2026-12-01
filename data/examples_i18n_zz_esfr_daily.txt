@@ -1,0 +1,311 @@
+Good morning!||¡Buenos días! ¿Dormiste bien?|Bonjour ! Tu as bien dormi ?
+Good evening!||¡Buenas tardes! Me alegra verte.|Bonsoir ! Content de te voir.
+Good night!||¡Buenas noches! Hasta mañana.|Bonne nuit ! À demain.
+How are you?||Bien, gracias. ¿Y tú?|Bien, merci. Et toi ?
+I'm fine, thank you.||¡Qué bien! Me alegra oírlo.|Super ! Je suis content de l'entendre.
+Nice to meet you.||Mucho gusto también.|Enchanté aussi.
+What's your name?||Me llamo Ali. ¿Y tú?|Je m'appelle Ali. Et toi ?
+Where are you from?||Soy de Turquía.|Je viens de Turquie.
+See you later!||¡Hasta luego! Cuídate.|À bientôt ! Prends soin de toi.
+See you tomorrow.||Sí, hasta mañana.|Oui, à demain.
+Have a nice day!||¡Gracias, igualmente!|Merci, à toi aussi !
+Take care!||Tú también. ¡Adiós!|Toi aussi. Au revoir !
+Welcome!||Gracias. Es un placer estar aquí.|Merci. C'est un plaisir d'être ici.
+Long time no see!||¡Lo sé! ¿Cómo has estado?|Je sais ! Comment vas-tu ?
+How was your day?||Fue ajetreado, pero bueno.|Chargée, mais bonne.
+What's up?||No mucho. ¿Y tú?|Pas grand-chose. Et toi ?
+Thank you very much.||De nada.|De rien.
+You're welcome.||Gracias de nuevo por tu ayuda.|Merci encore pour ton aide.
+Thanks a lot.||No hay problema.|Aucun problème.
+Please.||Por favor, pasa.|Entrez, s'il vous plaît.
+Excuse me.||Sí, ¿puedo ayudarle?|Oui, puis-je vous aider ?
+I'm sorry.||No pasa nada. No te preocupes.|Ce n'est pas grave. Ne t'inquiète pas.
+That's okay.||Gracias por entenderlo.|Merci de ta compréhension.
+No problem.||Gracias, te lo agradezco mucho.|Merci, je t'en suis très reconnaissant.
+I don't understand.||Te lo explico otra vez.|Je vais te l'expliquer encore une fois.
+Could you repeat that, please?||Claro. Dije que son las diez.|Bien sûr. J'ai dit qu'il est dix heures.
+Can you speak more slowly?||Claro, no hay problema.|Bien sûr, pas de problème.
+Do you speak English?||Sí, un poco.|Oui, un peu.
+I speak a little German.||¡Qué bien! Vamos a practicar.|C'est super ! Pratiquons ensemble.
+What does this mean?||Significa "gracias".|Ça veut dire « merci ».
+How do you say this in English?||Se dice "good morning".|On dit « good morning ».
+I don't know.||No pasa nada. Podemos averiguarlo.|Ce n'est pas grave. On peut le découvrir.
+I think so.||Yo también.|Moi aussi.
+I agree.||Me alegra que estemos de acuerdo.|Je suis content qu'on soit d'accord.
+I don't think so.||¿Por qué no?|Pourquoi pas ?
+Maybe.||Decidámoslo más tarde.|Décidons-le plus tard.
+Of course!||¡Genial, gracias!|Super, merci !
+Sure.||¡Gracias!|Merci !
+Really?||Sí, de verdad.|Oui, vraiment.
+That's great!||Me alegro por ti.|Je suis content pour toi.
+That's too bad.||Sí, pero no pasa nada.|Oui, mais ce n'est pas grave.
+Congratulations!||¡Muchas gracias!|Merci beaucoup !
+Good luck!||Gracias, la necesito.|Merci, j'en ai besoin.
+Happy birthday!||¡Gracias! Eres muy amable.|Merci ! C'est très gentil.
+Bless you!||Gracias.|Merci.
+Cheers!||¡Salud! Por tu salud.|Santé ! À ta santé.
+Enjoy your meal!||Gracias, igualmente.|Merci, à toi aussi.
+Where is the bathroom?||Al final del pasillo, a la izquierda.|Au bout du couloir, à gauche.
+Can I help you?||Sí, busco la estación.|Oui, je cherche la gare.
+I need help.||¿Qué puedo hacer por ti?|Que puis-je faire pour toi ?
+Just a moment, please.||Claro, con calma.|Bien sûr, prenez votre temps.
+Wait for me.||Vale, te espero aquí.|D'accord, je t'attends ici.
+Hurry up!||¡Ya voy!|J'arrive !
+Come with me.||¿Adónde vamos?|Où allons-nous ?
+Let's go!||Vale, estoy listo.|D'accord, je suis prêt.
+Follow me.||Vale, guía tú.|D'accord, ouvre la marche.
+Look at this!||¡Guau, es increíble!|Wow, c'est incroyable !
+Be careful!||Gracias por avisar.|Merci de m'avoir prévenu.
+Don't worry.||Gracias, eso ayuda.|Merci, ça m'aide.
+Calm down.||Tienes razón. Lo siento.|Tu as raison. Je suis désolé.
+I'm tired.||Descansa un poco.|Repose-toi un peu.
+I'm hungry.||Vamos a comer algo.|Allons manger quelque chose.
+I'm thirsty.||Toma, bebe un poco de agua.|Tiens, bois un peu d'eau.
+I'm bored.||Veamos una película.|Regardons un film.
+I'm happy.||Yo también me alegro por ti.|Moi aussi, je suis content pour toi.
+I'm sad.||¿Qué pasa?|Qu'est-ce qui ne va pas ?
+I'm angry.||Cuéntame qué pasó.|Raconte-moi ce qui s'est passé.
+I'm nervous.||Respira hondo.|Respire profondément.
+I'm worried.||Todo saldrá bien.|Tout ira bien.
+I'm in a hurry.||Entonces seamos rápidos.|Alors dépêchons-nous.
+I'm late.||No pasa nada, acabamos de empezar.|Ce n'est pas grave, on vient de commencer.
+I'm lost.||¿Adónde quieres ir?|Où veux-tu aller ?
+I'm ready.||Genial, empecemos.|Super, commençons.
+I'm busy right now.||No hay problema, llamo más tarde.|Pas de problème, j'appellerai plus tard.
+I'm free tomorrow.||Entonces quedemos mañana.|Alors retrouvons-nous demain.
+I miss you.||Yo también te echo de menos.|Tu me manques aussi.
+I love you.||Yo también te quiero.|Moi aussi, je t'aime.
+I like it.||Me alegra que te guste.|Je suis content que ça te plaise.
+I don't like it.||¿Qué es lo que no te gusta?|Qu'est-ce qui ne te plaît pas ?
+I want this one.||Vale, te lo traigo.|D'accord, je te l'apporte.
+I need some time.||Claro, tómate tu tiempo.|Bien sûr, prends ton temps.
+I forgot.||No pasa nada, yo te lo recuerdo.|Ce n'est pas grave, je te le rappellerai.
+I remember.||Bien, entonces cuéntalo.|Bien, alors raconte.
+I made a mistake.||No te preocupes, a todos nos pasa.|Ne t'inquiète pas, ça nous arrive à tous.
+It's my fault.||No te culpes.|Ne t'en veux pas.
+It's not your fault.||Gracias por decirlo.|Merci de le dire.
+It's up to you.||Entonces elijamos el primero.|Alors prenons le premier.
+It doesn't matter.||¿Estás seguro?|Tu es sûr ?
+It's very important.||Lo entiendo.|Je comprends.
+It's a good idea.||Gracias, probémoslo.|Merci, essayons.
+It's a secret.||No se lo diré a nadie.|Je ne le dirai à personne.
+It's raining.||Lleva un paraguas.|Prends un parapluie.
+It's cold today.||Sí, ponte un abrigo.|Oui, mets un manteau chaud.
+It's hot today.||Bebamos algo frío.|Buvons quelque chose de frais.
+It's a beautiful day.||Vamos a dar un paseo.|Allons nous promener.
+What time is it?||Son las tres y media.|Il est trois heures et demie.
+What day is it today?||Hoy es viernes.|Aujourd'hui, c'est vendredi.
+What's the date today?||Es cinco de mayo.|Nous sommes le cinq mai.
+How old are you?||Tengo veinticinco años.|J'ai vingt-cinq ans.
+Do you have any brothers or sisters?||Sí, tengo una hermana.|Oui, j'ai une sœur.
+Where do you live?||Vivo en Estambul.|J'habite à Istanbul.
+What do you do?||Soy profesor.|Je suis professeur.
+Do you like your job?||Sí, lo disfruto mucho.|Oui, je l'apprécie beaucoup.
+What do you like to do?||Me gusta leer y nadar.|J'aime lire et nager.
+Do you have any plans for the weekend?||Sí, vamos a la playa.|Oui, nous allons à la plage.
+Would you like some tea?||Sí, por favor.|Oui, s'il te plaît.
+Would you like to come with us?||¡Me encantaría!|Avec plaisir !
+Can I sit here?||Claro, adelante.|Bien sûr, je t'en prie.
+Can I borrow your pen?||Claro, toma.|Bien sûr, tiens.
+Can I ask you something?||Claro, pregunta.|Bien sûr, vas-y.
+Can you help me?||Por supuesto. ¿Qué necesitas?|Bien sûr. De quoi as-tu besoin ?
+Can you do me a favor?||Claro, ¿qué es?|Bien sûr, de quoi s'agit-il ?
+How much is this?||Son veinte euros.|Ça fait vingt euros.
+It's too expensive.||Puedo hacerle un descuento.|Je peux vous faire une réduction.
+Do you have a smaller size?||Déjeme comprobarlo.|Je vais vérifier pour vous.
+Can I try it on?||Sí, el probador está allí.|Oui, la cabine d'essayage est là-bas.
+I'm just looking, thanks.||Avíseme si necesita ayuda.|Dites-moi si vous avez besoin d'aide.
+I'll take it.||¿Quiere una bolsa?|Voulez-vous un sac ?
+Can I pay by card?||Sí, por supuesto.|Oui, bien sûr.
+Do you accept cash?||Sí, aceptamos las dos cosas.|Oui, nous acceptons les deux.
+Can I have a receipt, please?||Aquí tiene.|Voilà.
+Where can I buy a ticket?||En la máquina de allí.|Au distributeur là-bas.
+Is there a discount for students?||Sí, con el carné de estudiante.|Oui, avec la carte d'étudiant.
+I'd like a table for two.||Por aquí, por favor.|Par ici, s'il vous plaît.
+Can I see the menu, please?||Por supuesto, aquí la tiene.|Bien sûr, la voici.
+What do you recommend?||El pescado está muy bueno hoy.|Le poisson est très bon aujourd'hui.
+I'd like to order.||Sí, ¿qué desea?|Oui, que désirez-vous ?
+I'll have the soup, please.||¿Algo de beber?|Quelque chose à boire ?
+Water, please.||¿Con gas o sin gas?|Plate ou gazeuse ?
+Could we have the bill, please?||Por supuesto. ¿Efectivo o tarjeta?|Bien sûr. Espèces ou carte ?
+Keep the change.||¡Muchas gracias!|Merci beaucoup !
+The food is delicious.||Me alegra que le guste.|Je suis ravi que cela vous plaise.
+I'm allergic to nuts.||Nos aseguraremos de que no lleve.|Nous veillerons à ce qu'il n'y en ait pas.
+I'm a vegetarian.||Tenemos varios platos vegetarianos.|Nous avons plusieurs plats végétariens.
+Another coffee, please.||Enseguida.|Tout de suite.
+Where is the train station?||Siga recto y gire a la izquierda.|Allez tout droit puis tournez à gauche.
+How do I get to the airport?||Tome el autobús número cinco.|Prenez le bus numéro cinq.
+Is it far from here?||No, está a cinco minutos a pie.|Non, c'est à cinq minutes à pied.
+Turn right at the traffic light.||Gracias, lo entiendo.|Merci, j'ai compris.
+Go straight ahead.||¿Y luego?|Et ensuite ?
+It's next to the bank.||Genial, ya lo veo.|Super, je le vois.
+It's on the corner.||Muchas gracias.|Merci beaucoup.
+Where can I find a taxi?||Hay una parada de taxis allí.|Il y a une station de taxis là-bas.
+To the airport, please.||Claro. ¿Tiene equipaje?|Bien sûr. Avez-vous des bagages ?
+Stop here, please.||Son diez euros.|Ça fait dix euros.
+When does the next train leave?||En quince minutos.|Dans quinze minutes.
+Which platform?||Andén tres.|Quai trois.
+A one-way ticket, please.||Son ocho euros.|Ça fait huit euros.
+A return ticket, please.||Aquí tiene.|Voilà.
+Is this seat taken?||No, siéntese, por favor.|Non, asseyez-vous, je vous en prie.
+The train is delayed.||¿Cuánto retraso lleva?|Combien de retard a-t-il ?
+I missed my flight.||Déjeme comprobar el próximo vuelo.|Je vais vérifier le prochain vol.
+Where is the gate?||Puerta doce, a su izquierda.|Porte douze, sur votre gauche.
+Here is my passport.||Gracias. ¿Cuánto tiempo se queda?|Merci. Combien de temps restez-vous ?
+I have a reservation.||¿A nombre de quién?|À quel nom ?
+I'd like to book a room.||¿Para cuántas noches?|Pour combien de nuits ?
+What time is check-out?||A las once.|À onze heures.
+Is breakfast included?||Sí, de siete a diez.|Oui, de sept heures à dix heures.
+The room is very noisy.||Le cambio a otra habitación.|Je vous change de chambre.
+The air conditioning doesn't work.||Envío a alguien ahora mismo.|J'envoie quelqu'un tout de suite.
+Can I have the Wi-Fi password?||Sí, está en esta tarjeta.|Oui, il est sur cette carte.
+Can you recommend a good restaurant?||Hay uno muy bonito a la vuelta de la esquina.|Il y en a un très bien juste au coin.
+Where is the nearest pharmacy?||Está a dos calles de aquí.|Elle est à deux rues d'ici.
+I don't feel well.||¿Quieres sentarte?|Veux-tu t'asseoir ?
+I have a headache.||Toma una pastilla y descansa.|Prends un comprimé et repose-toi.
+I have a stomachache.||Quizá comiste algo malo.|Tu as peut-être mangé quelque chose de mauvais.
+I have a fever.||Deberías ir al médico.|Tu devrais aller chez le médecin.
+I have a cold.||Bebe mucho té.|Bois beaucoup de thé.
+I have a sore throat.||Prueba agua tibia con miel.|Essaie de l'eau tiède avec du miel.
+I need to see a doctor.||Le llamo a uno ahora mismo.|J'en appelle un tout de suite.
+Call an ambulance!||Estoy llamando ahora mismo.|J'appelle tout de suite.
+Call the police!||Están en camino.|Ils sont en route.
+It's an emergency.||¿Dónde se encuentra?|Où vous trouvez-vous ?
+I lost my wallet.||¿Dónde la viste por última vez?|Où l'as-tu vu pour la dernière fois ?
+My phone was stolen.||Deberías denunciarlo a la policía.|Tu devrais le signaler à la police.
+I need a charger.||Puedes usar el mío.|Tu peux utiliser le mien.
+My battery is dead.||Toma, enchúfalo.|Tiens, branche-le.
+Hello, this is Ali speaking.||Hola, Ali, ¿en qué puedo ayudarte?|Bonjour Ali, comment puis-je t'aider ?
+Can I speak to Mr. Smith?||Un momento, por favor.|Un instant, s'il vous plaît.
+He is not available right now.||¿Puedo dejarle un mensaje?|Puis-je laisser un message ?
+I'll call you back.||Vale, hablamos luego.|D'accord, à plus tard.
+Sorry, wrong number.||No hay problema.|Pas de problème.
+The line is busy.||Lo intentaré más tarde.|Je réessaierai plus tard.
+Please send me an email.||Claro, ¿cuál es tu dirección?|Bien sûr, quelle est ton adresse ?
+I'll text you.||Vale, esperaré.|D'accord, j'attendrai.
+Let's meet at six.||Me parece bien.|Ça me va.
+Where shall we meet?||Delante del cine.|Devant le cinéma.
+I'll be there in ten minutes.||Genial, te espero.|Super, je t'attends.
+Sorry I'm late.||Tranquilo, acabo de llegar.|Pas de souci, je viens d'arriver.
+Can we reschedule?||Sí, ¿qué tal el jueves?|Oui, que dirais-tu de jeudi ?
+I have an appointment at three.||Entonces deberías salir pronto.|Alors tu devrais partir bientôt.
+I'm working from home today.||Qué cómodo.|C'est pratique.
+I have a meeting at ten.||Mucha suerte.|Bonne chance.
+Let me think about it.||Tómate tu tiempo.|Prends ton temps.
+I'll get back to you.||Gracias, esperaré.|Merci, j'attendrai.
+Let me know.||Lo haré, no te preocupes.|Je le ferai, ne t'inquiète pas.
+Keep in touch.||Claro, te escribiré.|Bien sûr, je t'écrirai.
+Make yourself at home.||Gracias, eres muy amable.|Merci, tu es très gentil.
+Thank you for having me.||Fue un placer.|Ce fut un plaisir.
+Please help yourself.||Gracias, tiene muy buena pinta.|Merci, ça a l'air délicieux.
+I'd like some more, please.||Claro, aquí tienes.|Bien sûr, tiens.
+I'm full.||¿Quieres un té?|Veux-tu un thé ?
+This is my friend.||Mucho gusto.|Enchanté.
+This is my family.||Tienes una familia preciosa.|Tu as une famille adorable.
+Let me introduce myself.||Por favor, adelante.|Je vous en prie.
+I'm learning English.||¡Qué bien! Sigue así.|C'est super ! Continue comme ça.
+Your English is very good.||Gracias, practico todos los días.|Merci, je m'entraîne tous les jours.
+I'm still learning.||Lo estás haciendo bien.|Tu t'en sors bien.
+Practice makes perfect.||Es verdad.|C'est vrai.
+Better late than never.||¡Exacto!|Exactement !
+It's a piece of cake.||¿En serio? Para mí es difícil.|Vraiment ? Pour moi, c'est difficile.
+Never mind.||¿Seguro?|Tu es sûr ?
+Good for you!||Gracias, trabajé mucho.|Merci, j'ai beaucoup travaillé.
+Just kidding!||Muy gracioso.|Très drôle.
+Me too.||¡Qué casualidad!|Quelle coïncidence !
+Me neither.||Entonces somos iguales.|Alors on est pareils.
+Mind your own business.||Perdona, solo preguntaba.|Désolé, je ne faisais que demander.
+What a pity!||Quizá la próxima vez.|Peut-être la prochaine fois.
+Never give up.||Gracias, significa mucho.|Merci, ça compte beaucoup.
+What do you think?||Creo que es un buen plan.|Je pense que c'est un bon plan.
+In my opinion, it's too early.||Entiendo lo que quieres decir.|Je vois ce que tu veux dire.
+I'm not sure.||Preguntemos a alguien.|Demandons à quelqu'un.
+That makes sense.||Me alegra que lo pienses.|Je suis content que tu le penses.
+You're right.||Gracias por decirlo.|Merci de le dire.
+You're wrong.||¿Estás seguro?|Tu es sûr ?
+Let's try again.||Vale, una vez más.|D'accord, encore une fois.
+What happened?||Perdí el autobús.|J'ai raté le bus.
+What's the matter?||Nada, solo estoy cansado.|Rien, je suis juste fatigué.
+What are you doing?||Estoy preparando la cena.|Je prépare le dîner.
+Where are you going?||Voy al mercado.|Je vais au marché.
+Who is it?||Soy yo, abre la puerta.|C'est moi, ouvre la porte.
+Why not?||Porque estoy ocupado.|Parce que je suis occupé.
+How long does it take?||Unos veinte minutos.|Environ vingt minutes.
+How far is it?||A unos dos kilómetros.|À environ deux kilomètres.
+How many people are coming?||Unas diez.|Une dizaine.
+How often do you go to the gym?||Tres veces por semana.|Trois fois par semaine.
+What time does it start?||A las ocho.|À huit heures.
+What time does the shop open?||A las nueve de la mañana.|À neuf heures du matin.
+Is it open on Sundays?||No, los domingos está cerrado.|Non, c'est fermé le dimanche.
+Is there a supermarket nearby?||Sí, justo a la vuelta de la esquina.|Oui, juste au coin de la rue.
+Where can I charge my phone?||Allí hay un enchufe.|Il y a une prise là-bas.
+Do you have free Wi-Fi?||Sí, pregunte en el mostrador.|Oui, demandez au comptoir.
+Could you take a picture of us?||Claro, ¡digan patata!|Bien sûr, dites ouistiti !
+Can you turn the volume down?||Perdona, ¿está muy alto?|Désolé, c'est trop fort ?
+Please turn off the light.||Vale, buenas noches.|D'accord, bonne nuit.
+Please close the window.||Claro, aquí hace frío.|Bien sûr, il fait froid ici.
+Could you open the door?||Por supuesto.|Bien sûr.
+Can I use your phone?||Claro, adelante.|Bien sûr, vas-y.
+I'll be right back.||Vale, te espero aquí.|D'accord, je t'attends ici.
+I've got to go.||Vale, hasta pronto.|D'accord, à bientôt.
+I'm on my way.||Genial, hasta ahora.|Super, à tout de suite.
+I'm at home.||¿Puedo pasar?|Puis-je passer ?
+I'm at work.||Llámame cuando termines.|Appelle-moi quand tu auras fini.
+I'm going to bed.||Que duermas bien.|Dors bien.
+I woke up late.||Por eso tienes cara de cansado.|C'est pour ça que tu as l'air fatigué.
+I take the bus to work.||¿Cuánto tarda?|Combien de temps ça prend ?
+I walk to school.||Eso es saludable.|C'est bon pour la santé.
+I usually get up at seven.||Es temprano.|C'est tôt.
+I have lunch at noon.||¿Qué sueles comer?|Que manges-tu d'habitude ?
+I'm learning to cook.||¿Puedes cocinarme algo?|Peux-tu me cuisiner quelque chose ?
+I enjoy listening to music.||¿Qué tipo de música?|Quel genre de musique ?
+I play football on weekends.||¿Puedo unirme?|Puis-je me joindre à vous ?
+I read before going to sleep.||¿Qué lees ahora?|Que lis-tu en ce moment ?
+I'm saving money for a trip.||¿Adónde quieres ir?|Où veux-tu aller ?
+I'm looking for a job.||Te aviso si me entero de algo.|Je te préviens si j'entends parler de quelque chose.
+I got a new job.||¡Felicidades!|Félicitations !
+I'm studying for an exam.||¡Buena suerte!|Bonne chance !
+I passed the exam.||¡Qué noticia tan buena!|Quelle excellente nouvelle !
+I need a break.||Tomemos un café.|Prenons un café.
+I have to work late tonight.||Qué lástima.|C'est dommage.
+I have the day off.||¡Qué suerte!|Tu as de la chance !
+I'm on vacation.||¡Disfrútalas!|Profites-en !
+I'm moving next month.||¿Necesitas ayuda?|As-tu besoin d'aide ?
+I'm getting married.||¡Felicidades! ¿Cuándo?|Félicitations ! Quand ça ?
+We're expecting a baby.||¡Qué noticia tan buena!|Quelle excellente nouvelle !
+I have no idea.||Busquémoslo.|Cherchons.
+I can't find my keys.||Mira en tu bolso.|Regarde dans ton sac.
+I can't hear you.||¿Así se oye mejor?|C'est mieux comme ça ?
+I can't see anything.||Enciende la luz.|Allume la lumière.
+I can't believe it!||¡Es verdad!|C'est vrai !
+I'd like a glass of water.||Aquí tiene.|Voilà.
+I'd like to make a reservation.||¿Para cuándo?|Pour quand ?
+I'd like to pay.||Son quince euros.|Ça fait quinze euros.
+I'd like to return this.||¿Tiene el recibo?|Avez-vous le reçu ?
+I'd like to change my seat.||Veré qué hay libre.|Je regarde ce qui est libre.
+I'd like a window seat.||Por supuesto.|Certainement.
+What's the Wi-Fi password?||Está en la pared.|Il est écrit sur le mur.
+What's the weather like today?||Hace sol y calor.|Il fait beau et chaud.
+What's the weather forecast for tomorrow?||Va a llover.|Il va pleuvoir.
+What's your phone number?||Es el cero cinco tres...|C'est le zéro cinq trois...
+What's your address?||Vivo en la Calle Mayor.|J'habite rue Principale.
+What's your favorite food?||Me encanta la pizza.|J'adore la pizza.
+What's your favorite color?||El azul, creo.|Le bleu, je crois.
+What would you like to drink?||Solo agua, por favor.|Juste de l'eau, s'il te plaît.
+What would you like to eat?||Algo ligero.|Quelque chose de léger.
+What do you mean?||Quiero decir que deberíamos irnos ya.|Je veux dire qu'on devrait partir maintenant.
+What a surprise!||Quería verte.|Je voulais te voir.
+What a lovely house!||Gracias, pasa.|Merci, entre.
+Welcome back!||Gracias, es bueno estar de vuelta.|Merci, c'est bon d'être de retour.
+Safe travels!||Gracias, hasta pronto.|Merci, à bientôt.
+Get well soon!||Gracias, ya me siento mejor.|Merci, je me sens déjà mieux.
+Sweet dreams!||Tú también.|Toi aussi.
+Happy New Year!||¡Feliz Año Nuevo también!|Bonne année à toi aussi !
+Merry Christmas!||¡Igualmente!|À toi aussi !
+Have a safe trip.||Gracias, te escribo cuando llegue.|Merci, je t'écris quand j'arrive.
+Have fun!||Gracias, lo haremos.|Merci, on va s'amuser.
+Thank you for your time.||Un placer.|Avec plaisir.
+Thank you for everything.||Cuando quieras.|Quand tu veux.
+I appreciate your help.||Me alegra haber podido ayudar.|Je suis content d'avoir pu aider.
+It was nice talking to you.||Igualmente.|Pareillement.
+Let's stay in touch.||Por supuesto.|Absolument.

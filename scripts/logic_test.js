@@ -59,7 +59,14 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
   const nf = load(ROOT + '/src/scheduler.ts').formatWord(ph, { ...DEFAULTS, langs: ['en', 'tr'] });
   ok(nf.title === ph.en && nf.body === ph.tr, 'bildirim: ilk dil başlıkta, çeviri altta');
   const r = lc.levelsPatch(['DAILY'], ['en', 'es', 'fr']);
-  ok(r.droppedLangs && r.patch.langs.join() === 'en,tr', 'günlük konuşmada es/fr çıkarılır, en az 2 dil kalır');
+  ok(!r.droppedLangs && !r.patch.langs, 'günlük konuşmada diller değiştirilmez (es/fr de desteklenir)');
+  ok(d.every((w) => w.es && w.fr), 'günlük konuşmada es/fr çevirisi tam');
+  const sf = { ...DEFAULTS, levels: ['DAILY'], langs: ['fr', 'tr'], intervalMin: 10, seed: 3 };
+  ok(poolFor(sf).length === d.length, 'fransızca + türkçe seçiliyken tüm günlük konuşma cümleleri gelir');
+  const nfr = phraseLines(ph, { ...DEFAULTS, langs: ['fr', 'tr'], fontScale: 1 }, 220, 140);
+  ok(nfr[0].lang === 'fr' && nfr[1].lang === 'tr' && nfr[0].text.length > 0 && nfr[1].text.length > 0, 'widget: fransızca üstte türkçe altta');
+  const nes = phraseLines(ph, { ...DEFAULTS, langs: ['es', 'tr'], fontScale: 1 }, 220, 140);
+  ok(nes[0].lang === 'es' && nes[0].text.length > 0, 'widget: ispanyolca üstte türkçe altta');
   ok(!lc.levelsPatch(['A1'], ['en', 'es']).droppedLangs, 'seviye seçimi dilleri bozmaz');
 }
 
