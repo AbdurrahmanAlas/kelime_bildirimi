@@ -15,6 +15,6 @@ Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 - Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
 - Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.
 
-İletişim: <E-POSTA ADRESİNİZİ BURAYA YAZIN>
+İletişim: yazilimci.alas@gmail.com
 
 
