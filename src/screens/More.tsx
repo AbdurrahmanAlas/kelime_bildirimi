@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Alert, Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { checkAdminCode } from '../admin';
 import { C } from '../theme';
 import { WORDS } from '../words';
 import { isFreeLevel } from '../entitlement';
@@ -23,8 +24,14 @@ Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
-export function More({ st, t, pro, granted, count, onTest, price, onBuy, onRestore, widgetStamp, onRefreshWidget }: ScreenProps & { granted: boolean | null; count: number; onTest: () => void; price: string | null; onBuy: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
+export function More({ st, t, pro, granted, count, onTest, price, onBuy, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin }: ScreenProps & { admin: boolean; onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; price: string | null; onBuy: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const [showPrivacy, setShowPrivacy] = useState(false);
+  const [taps, setTaps] = useState(0);
+  const [code, setCode] = useState('');
+  const submitCode = () => {
+    if (checkAdminCode(code)) { setCode(''); setTaps(0); onAdmin(true); Alert.alert('Yönetici modu açıldı', 'Tüm seviyeler bu telefonda açık.'); }
+    else Alert.alert('Kod yanlış');
+  };
   return (
     <>
       <ScreenHeader title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
@@ -82,7 +89,26 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
       </Card>
 
       <Card icon="information-circle" title="Hakkında">
-        <Text style={s.small}>Kelime Widget · Sürüm {appJson.expo.version}</Text>
+        <Pressable onPress={() => setTaps((n) => n + 1)}>
+          <Text style={s.small}>Kelime Widget · Sürüm {appJson.expo.version}</Text>
+        </Pressable>
+        {admin && (
+          <View style={{ marginTop: 10 }}>
+            <Text style={s.small}>Yönetici modu açık (tüm seviyeler).</Text>
+            <Pressable style={[s.btnGhost, { marginTop: 8, alignSelf: 'flex-start' }]} onPress={() => onAdmin(false)}>
+              <Text style={s.btnGhostText}>Yönetici modunu kapat</Text>
+            </Pressable>
+          </View>
+        )}
+        {!admin && taps >= 7 && (
+          <View style={{ marginTop: 10, gap: 8 }}>
+            <TextInput value={code} onChangeText={setCode} placeholder="Yönetici kodu" placeholderTextColor="rgba(255,255,255,0.4)"
+              autoCapitalize="characters" autoCorrect={false} style={{ backgroundColor: 'rgba(255,255,255,0.1)', color: '#fff', borderRadius: 12, paddingHorizontal: 14, paddingVertical: 10 }} />
+            <Pressable style={[s.btnPrimary, { backgroundColor: t.accent, alignSelf: 'flex-start' }]} onPress={submitCode}>
+              <Text style={s.btnPrimaryText}>Aç</Text>
+            </Pressable>
+          </View>
+        )}
         <Text style={s.small}>{WORDS.length} kelime · 5 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca)</Text>
         <Text style={s.small}>Kelimeler bildirim ve widget ile gün içinde sana gelir. İnternet gerekmez, hesap gerekmez.</Text>
         <Pressable onPress={() => Linking.openURL('mailto:yazilimci.alas@gmail.com')}>

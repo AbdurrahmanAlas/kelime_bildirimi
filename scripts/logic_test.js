@@ -9,6 +9,7 @@ const { wordAt, recentWords, nextSlots, poolFor } = load(ROOT + '/src/wordPicker
 const { DEFAULTS, loadSettings } = load(ROOT + '/src/storage.ts');
 const { formatWord, needsReschedule } = load(ROOT + '/src/scheduler.ts');
 const ent = load(ROOT + '/src/entitlement.ts');
+const adm = load(ROOT + '/src/admin.ts');
 const { planLayout } = load(ROOT + '/src/layoutPlan.ts');
 const { buildWidgetTree } = load(ROOT + '/node_modules/react-native-android-widget/src/api/build-widget-tree.ts');
 const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
@@ -32,6 +33,10 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   ok(w1 && ent.FREE_LEVELS.includes(w1.level), 'ücretsizde bildirim kelimesi açık seviyeden');
   ent.setProFlag(true);
 }
+
+// ---- yönetici kodu
+ok(adm.checkAdminCode('yanlis') === false && adm.checkAdminCode('') === false && adm.checkAdminCode('KW-AAAAAAAA') === false, 'yanlış yönetici kodu reddedilir');
+ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve boşluktan etkilenmez');
 
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');

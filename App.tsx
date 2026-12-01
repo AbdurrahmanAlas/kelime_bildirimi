@@ -12,6 +12,7 @@ import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
 import { Backdrop } from './src/Backdrop';
 import { buyPro, initBilling, loadPro, restorePro } from './src/pro';
+import { loadAdmin, loadPurchased, setAdmin } from './src/proStore';
 import { setProFlag } from './src/entitlement';
 import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
@@ -55,6 +56,7 @@ function Main() {
     setStamp(await getWidgetStamp());
   }, []);
 
+  const [admin, setAdminState] = useState(false);
   const proRef = useRef(false);
   // Pro durumu değişince (satın alma / geri yükleme) kelime havuzu değişir: widget ve bildirimler yenilenir.
   const applyPro = useCallback(async (v: boolean) => {
@@ -73,6 +75,7 @@ function Main() {
   useEffect(() => {
     (async () => {
       // Pro durumu, kelime seçiminden önce bilinmeli (ilk bildirim planı doğru havuzdan yapılsın).
+      setAdminState(await loadAdmin());
       const p = await loadPro();
       proRef.current = p;
       setProFlag(p);
@@ -131,6 +134,11 @@ function Main() {
       </>
     );
   }
+  const onAdmin = async (on: boolean) => {
+    await setAdmin(on);
+    setAdminState(on);
+    await applyPro(on || (await loadPurchased()));
+  };
   const onRestore = async () => {
     const ok = await restorePro();
     if (ok) await applyPro(true);
@@ -146,7 +154,7 @@ function Main() {
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} price={price} onBuy={onBuy} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} admin={admin} onAdmin={onAdmin} price={price} onBuy={onBuy} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
       </ScrollView>
 
       <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
