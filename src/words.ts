@@ -11,21 +11,51 @@ export const LANGS: { code: Lang; name: string }[] = [
 import data from '../data/words.json';
 import examplesData from '../data/examples.json';
 
-export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'TOP';
-export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'TOP'];
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'IELTS' | 'TOP';
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'TOP'];
 export const LEVEL_LABEL: Record<Level, string> = {
   A1: 'Başlangıç · A1',
   A2: 'Temel · A2',
   B1: 'Orta · B1',
   B2: 'İleri · B2',
+  C1: 'Üst düzey · C1',
+  C2: 'Uzman · C2',
+  YDS: 'YDS',
+  IELTS: 'IELTS',
   TOP: 'Sık kullanılan 1000',
 };
+/** Kısa gösterim (özet satırlarında). */
+export const LEVEL_SHORT: Record<Level, string> = {
+  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', IELTS: 'IELTS', TOP: 'Sık 1000',
+};
+/** Seviye seçicide gruplar. */
+export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
+  { title: 'Genel seviyeler', levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
+  { title: 'Sınav hazırlığı', levels: ['YDS', 'IELTS'] },
+  { title: 'Sık kullanılan', levels: ['TOP'] },
+];
 
 // es ve fr bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.
 export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; level: Level };
 
 /** Kelimenin seçili dildeki karşılığı (yoksa boş). */
 export const tx = (w: Word, l: Lang): string => w[l] ?? '';
+
+/** Uzun, virgüllü karşılıkları (örn. "yapmak, uygulamak, yerine getirmek") sığacak kadar kısaltır: ilk anlamlar kalır. */
+export function shortGloss(text: string, max = 24): string {
+  if (text.length <= max || !text.includes(',')) return text;
+  const parts = text.split(',').map((x) => x.trim());
+  let out = parts[0];
+  for (let i = 1; i < parts.length; i++) {
+    const next = `${out}, ${parts[i]}`;
+    if (next.length > max) break;
+    out = next;
+  }
+  return out;
+}
+
+/** Widget ve bildirim için kısa gösterim. */
+export const txs = (w: Word, l: Lang, max = 24): string => shortGloss(tx(w, l), max);
 
 /** Seçili dillerin hepsinde çevirisi olan kelime mi? */
 export const hasAll = (w: Word, langs: Lang[]): boolean => langs.every((l) => !!w[l]);

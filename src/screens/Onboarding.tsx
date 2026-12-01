@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { Alert, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
-import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level } from '../words';
+import { LANGS, Lang, Level } from '../words';
+import { LevelPicker } from '../LevelPicker';
 import { C } from '../theme';
 import { Chip, Row, Segmented } from '../ui';
 import { addWidgetToHome } from '../widget/pin';
@@ -16,7 +17,7 @@ const INTERVALS = [
 const FEATURES: { icon: keyof typeof Ionicons.glyphMap; title: string; text: string }[] = [
   { icon: 'notifications', title: 'Bildirimle öğren', text: 'Kelimeler gün içinde sessizce kilit ekranına gelir.' },
   { icon: 'apps', title: 'Widget ile hep gözünün önünde', text: 'Ana ekranda büyük, renkli ve ok tuşlu kelime kartı.' },
-  { icon: 'language', title: '5 dil, 1300+ kelime', text: 'Türkçe, İngilizce, Almanca, İspanyolca, Fransızca. İnternet gerekmez.' },
+  { icon: 'language', title: '5 dil, 1600+ kelime', text: 'A1\'den C2\'ye, YDS ve IELTS dahil. Her kelimede örnek cümle, internet gerekmez.' },
 ];
 
 export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: () => void }) {
@@ -82,11 +83,7 @@ export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: ()
             <Text style={s.step}>Adım 2 / 3</Text>
             <Text style={s.title}>İçeriğini seç</Text>
             <Text style={s.sub}>Hangi seviyedeki kelimeler gelsin?</Text>
-            <Row>
-              {LEVELS.map((lv) => (
-                <Chip key={lv} accent={t.accent} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />
-              ))}
-            </Row>
+            <LevelPicker levels={st.levels} accent={t.accent} onToggle={toggleLevel} />
             <Text style={[s.sub, { marginTop: 24 }]}>Ne gösterilsin?</Text>
             <Segmented
               accent={t.accent}

@@ -29,7 +29,13 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "expo-notifications",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#8E2DE2"
+        }
+      ],
       [
         "react-native-android-widget",
         {
@@ -44,7 +50,8 @@
               "targetCellHeight": 3,
               "resizeMode": "horizontal|vertical",
               "widgetCategory": "home_screen|keyguard",
-              "updatePeriodMillis": 1800000
+              "updatePeriodMillis": 1800000,
+              "previewImage": "./assets/widget-preview.png"
             }
           ]
         }

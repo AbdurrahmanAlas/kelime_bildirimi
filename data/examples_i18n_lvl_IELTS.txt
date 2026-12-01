@@ -1,0 +1,87 @@
+accommodation|Der Preis enthält die Unterkunft.||
+adolescent|Jugendliche brauchen viel Schlaf.||
+advertisement|Ich sah eine Werbung für die Stelle.||
+agriculture|Die Landwirtschaft ist wichtig für die Wirtschaft.||
+alternative|Wir brauchen eine Alternative.||
+architecture|Ich liebe moderne Architektur.||
+atmosphere|Das Restaurant hat eine warme Atmosphäre.||
+biodiversity|Wälder schützen die Artenvielfalt.||
+carbon|Autos erzeugen Kohlenstoffdioxid.||
+commute|Ich pendle mit dem Zug zur Arbeit.||
+consumption|Der Energieverbrauch steigt.||
+criminal|Die Polizei fasste den Kriminellen.||
+deforestation|Die Abholzung schadet der Tierwelt.||
+demographic|Es gibt einen demografischen Wandel.||
+destination|Paris ist ein beliebtes Reiseziel.||
+disability|Das Gebäude ist für Menschen mit Behinderung zugänglich.||
+emission|Wir müssen die Emissionen verringern.||
+endangered|Der Tiger ist ein gefährdetes Tier.||
+equipment|Das Fitnessstudio hat moderne Ausrüstung.||
+erosion|Starker Regen verursacht Bodenerosion.||
+ethical|Das ist keine ethische Entscheidung.||
+expedition|Sie gingen auf eine Expedition zum Pol.||
+fossil fuel|Kohle ist ein fossiler Brennstoff.||
+globalization|Die Globalisierung verbindet viele Länder.||
+greenhouse|Tomaten wachsen im Treibhaus.||
+habitat|Der Wald ist ein Lebensraum für viele Tiere.||
+hygiene|Gute Hygiene verhindert Krankheiten.||
+immigration|Die Einwanderung hat dieses Jahr zugenommen.||
+infrastructure|Die Stadt braucht eine bessere Infrastruktur.||
+innovation|Innovation treibt das Wachstum an.||
+literacy|Alphabetisierung ist eine Grundfähigkeit.||
+lifespan|Die Lebensdauer dieser Batterie beträgt zwei Jahre.||
+unemployment|Die Arbeitslosigkeit ist in dieser Region hoch.||
+obesity|Fettleibigkeit ist ein wachsendes Problem.||
+poverty|Viele Familien leben in Armut.||
+privacy|Ich schätze meine Privatsphäre.||
+productivity|Ruhe steigert die Produktivität.||
+recycling|Recycling hilft der Umwelt.||
+scholarship|Sie gewann ein Stipendium für ein Auslandsstudium.||
+sedentary|Ein bewegungsarmer Lebensstil ist ungesund.||
+species|Viele Spezies leben im Ozean.||
+stereotype|Glaube dem Stereotyp nicht.||
+sustainability|Nachhaltigkeit ist wichtig für die Zukunft.||
+tuition|Die Studiengebühren sind hoch.||
+urbanization|Die rasche Verstädterung schafft Probleme.||
+vaccine|Wissenschaftler entwickelten einen neuen Impfstoff.||
+vegetarian|Meine Schwester ist Vegetarierin.||
+volunteer|Er arbeitet als Freiwilliger im Krankenhaus.||
+wildlife|Der Park schützt die Tierwelt.||
+workforce|Die Firma hat viele Arbeitskräfte.||
+average|Das Durchschnittsalter beträgt dreißig.||
+breakthrough|Wissenschaftler erzielten einen Durchbruch.||
+curriculum|Die Schule änderte ihren Lehrplan.||
+diagnosis|Der Arzt stellte eine schnelle Diagnose.||
+deadline|Die Frist ist am Freitag.||
+disadvantage|Es gibt einen Nachteil.||
+drought|Die Dürre zerstörte die Ernte.||
+earthquake|Das Erdbeben erschütterte die Stadt.||
+enrollment|Die Einschreibung beginnt im September.||
+exhibition|Wir besuchten eine Kunstausstellung.||
+facility|Die Schule hat ausgezeichnete Einrichtungen.||
+flood|Die Überschwemmung beschädigte viele Häuser.||
+headline|Die Schlagzeile überraschte alle.||
+income|Ihr Einkommen ist sehr hoch.||
+inflation|Die Inflation macht das Leben teuer.||
+lecture|Die Vorlesung beginnt um zehn Uhr.||
+landscape|Die Landschaft ist wunderschön.||
+mortgage|Sie nahmen eine Hypothek auf.||
+nutrition|Gute Ernährung hält dich gesund.||
+orchestra|Das Orchester spielte wunderschön.||
+pension|Er bekommt eine kleine Rente.||
+platform|Der Zug fährt von Plattform zwei ab.||
+prejudice|Vorurteil ist eine Form von Unwissenheit.||
+refugee|Der Flüchtling fand ein neues Zuhause.||
+renovation|Das Haus braucht eine Renovierung.||
+reservoir|Der Stausee versorgt die Stadt mit Wasser.||
+revenue|Die Einnahmen der Firma stiegen.||
+satellite|Der Satellit umkreist die Erde.||
+seminar|Ich besuchte ein Seminar über Gesundheit.||
+shortage|Es gibt einen Mangel an Wasser.||
+statistics|Die Statistik zeigt einen klaren Trend.||
+survey|Die Umfrage befragte 500 Personen.||
+tourism|Der Tourismus wächst schnell.||
+transport|Der öffentliche Verkehr ist günstig.||
+urban|Das städtische Leben ist hektisch.||
+wealth|Wohlstand garantiert kein Glück.||
+welfare|Der Staat sorgt für die Wohlfahrt der Armen.||

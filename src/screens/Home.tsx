@@ -4,7 +4,7 @@ import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome } from '../widget/pin';
 import { AdBanner } from '../ads';
-import { LANGS, LEVEL_LABEL, exampleFor, exampleLangs, tx } from '../words';
+import { LANGS, LEVEL_SHORT, exampleFor, exampleLangs, tx } from '../words';
 import { C } from '../theme';
 import { wordAt } from '../wordPicker';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
@@ -45,7 +45,7 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
   const interval = st.intervalMin >= 60 ? `${st.intervalMin / 60} saat` : `${st.intervalMin} dk`;
   const summary = [
     st.langs.map((l) => names[l]).join(' · '),
-    st.levels.map((x) => (LEVEL_LABEL[x].split(' · ')[1] ?? 'Sık 1000')).join(', '),
+    st.levels.map((x) => LEVEL_SHORT[x]).join(', '),
     `${interval}'de bir`,
     st.showExamples ? 'Kelime + cümle' : 'Sadece kelime',
   ];

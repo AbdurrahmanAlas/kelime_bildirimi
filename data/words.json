@@ -8792,5 +8792,1913 @@
   "en": "perhaps",
   "de": "vielleicht",
   "level": "TOP"
+ },
+ {
+  "tr": "belirsiz, çok anlamlı",
+  "en": "ambiguous",
+  "de": "mehrdeutig",
+  "level": "C1"
+ },
+ {
+  "tr": "kapsamlı",
+  "en": "comprehensive",
+  "de": "umfassend",
+  "level": "C1"
+ },
+ {
+  "tr": "sonuç, netice",
+  "en": "consequence",
+  "de": "Folge",
+  "level": "C1"
+ },
+ {
+  "tr": "çelişmek",
+  "en": "contradict",
+  "de": "widersprechen",
+  "level": "C1"
+ },
+ {
+  "tr": "kasıtlı",
+  "en": "deliberate",
+  "de": "absichtlich",
+  "level": "C1"
+ },
+ {
+  "tr": "azaltmak, azalmak",
+  "en": "diminish",
+  "de": "verringern",
+  "level": "C1"
+ },
+ {
+  "tr": "ayrıntılandırmak",
+  "en": "elaborate",
+  "de": "ausführen",
+  "level": "C1"
+ },
+ {
+  "tr": "ortadan kaldırmak",
+  "en": "eliminate",
+  "de": "beseitigen",
+  "level": "C1"
+ },
+ {
+  "tr": "ortaya çıkmak",
+  "en": "emerge",
+  "de": "auftauchen",
+  "level": "C1"
+ },
+ {
+  "tr": "geliştirmek, artırmak",
+  "en": "enhance",
+  "de": "steigern",
+  "level": "C1"
+ },
+ {
+  "tr": "çok büyük",
+  "en": "enormous",
+  "de": "enorm",
+  "level": "C1"
+ },
+ {
+  "tr": "sağlamak, garanti etmek",
+  "en": "ensure",
+  "de": "sicherstellen",
+  "level": "C1"
+ },
+ {
+  "tr": "değerlendirmek",
+  "en": "evaluate",
+  "de": "bewerten",
+  "level": "C1"
+ },
+ {
+  "tr": "evrimleşmek, gelişmek",
+  "en": "evolve",
+  "de": "sich entwickeln",
+  "level": "C1"
+ },
+ {
+  "tr": "abartmak",
+  "en": "exaggerate",
+  "de": "übertreiben",
+  "level": "C1"
+ },
+ {
+  "tr": "aşmak",
+  "en": "exceed",
+  "de": "übersteigen",
+  "level": "C1"
+ },
+ {
+  "tr": "açık, net",
+  "en": "explicit",
+  "de": "ausdrücklich",
+  "level": "C1"
+ },
+ {
+  "tr": "dalgalanmak",
+  "en": "fluctuate",
+  "de": "schwanken",
+  "level": "C1"
+ },
+ {
+  "tr": "temel, esas",
+  "en": "fundamental",
+  "de": "grundlegend",
+  "level": "C1"
+ },
+ {
+  "tr": "engellemek, zorlaştırmak",
+  "en": "hinder",
+  "de": "behindern",
+  "level": "C1"
+ },
+ {
+  "tr": "uygulamak, hayata geçirmek",
+  "en": "implement",
+  "de": "umsetzen",
+  "level": "C1"
+ },
+ {
+  "tr": "ima, sonuç",
+  "en": "implication",
+  "de": "Implikation",
+  "level": "C1"
+ },
+ {
+  "tr": "teşvik",
+  "en": "incentive",
+  "de": "Anreiz",
+  "level": "C1"
+ },
+ {
+  "tr": "doğal, içkin",
+  "en": "inherent",
+  "de": "innewohnend",
+  "level": "C1"
+ },
+ {
+  "tr": "içgörü, kavrayış",
+  "en": "insight",
+  "de": "Einsicht",
+  "level": "C1"
+ },
+ {
+  "tr": "bütünleştirmek",
+  "en": "integrate",
+  "de": "integrieren",
+  "level": "C1"
+ },
+ {
+  "tr": "yoğun",
+  "en": "intense",
+  "de": "intensiv",
+  "level": "C1"
+ },
+ {
+  "tr": "yorumlamak",
+  "en": "interpret",
+  "de": "interpretieren",
+  "level": "C1"
+ },
+ {
+  "tr": "izole etmek",
+  "en": "isolate",
+  "de": "isolieren",
+  "level": "C1"
+ },
+ {
+  "tr": "haklı çıkarmak",
+  "en": "justify",
+  "de": "rechtfertigen",
+  "level": "C1"
+ },
+ {
+  "tr": "meşru",
+  "en": "legitimate",
+  "de": "legitim",
+  "level": "C1"
+ },
+ {
+  "tr": "büyüklük",
+  "en": "magnitude",
+  "de": "Ausmaß",
+  "level": "C1"
+ },
+ {
+  "tr": "zorunlu",
+  "en": "mandatory",
+  "de": "obligatorisch",
+  "level": "C1"
+ },
+ {
+  "tr": "hafifletmek",
+  "en": "mitigate",
+  "de": "mildern",
+  "level": "C1"
+ },
+ {
+  "tr": "kavram, düşünce",
+  "en": "notion",
+  "de": "Vorstellung",
+  "level": "C1"
+ },
+ {
+  "tr": "engel",
+  "en": "obstacle",
+  "de": "Hindernis",
+  "level": "C1"
+ },
+ {
+  "tr": "sonuç",
+  "en": "outcome",
+  "de": "Ausgang",
+  "level": "C1"
+ },
+ {
+  "tr": "olgu, fenomen",
+  "en": "phenomenon",
+  "de": "Phänomen",
+  "level": "C1"
+ },
+ {
+  "tr": "baskın",
+  "en": "predominant",
+  "de": "vorherrschend",
+  "level": "C1"
+ },
+ {
+  "tr": "ön, hazırlık",
+  "en": "preliminary",
+  "de": "vorläufig",
+  "level": "C1"
+ },
+ {
+  "tr": "yaygın",
+  "en": "prevalent",
+  "de": "verbreitet",
+  "level": "C1"
+ },
+ {
+  "tr": "derin",
+  "en": "profound",
+  "de": "tiefgründig",
+  "level": "C1"
+ },
+ {
+  "tr": "yasaklamak",
+  "en": "prohibit",
+  "de": "verbieten",
+  "level": "C1"
+ },
+ {
+  "tr": "isteksiz",
+  "en": "reluctant",
+  "de": "widerwillig",
+  "level": "C1"
+ },
+ {
+  "tr": "güvenilir",
+  "en": "reliable",
+  "de": "zuverlässig",
+  "level": "C1"
+ },
+ {
+  "tr": "dayanıklı, esnek",
+  "en": "resilient",
+  "de": "widerstandsfähig",
+  "level": "C1"
+ },
+ {
+  "tr": "detaylı incelemek",
+  "en": "scrutinize",
+  "de": "genau prüfen",
+  "level": "C1"
+ },
+ {
+  "tr": "sonraki",
+  "en": "subsequent",
+  "de": "nachfolgend",
+  "level": "C1"
+ },
+ {
+  "tr": "önemli ölçüde",
+  "en": "substantial",
+  "de": "beträchtlich",
+  "level": "C1"
+ },
+ {
+  "tr": "elle tutulur, somut",
+  "en": "tangible",
+  "de": "greifbar",
+  "level": "C1"
+ },
+ {
+  "tr": "kapsamlı, titiz",
+  "en": "thorough",
+  "de": "gründlich",
+  "level": "C1"
+ },
+ {
+  "tr": "tetiklemek",
+  "en": "trigger",
+  "de": "auslösen",
+  "level": "C1"
+ },
+ {
+  "tr": "baltalamak, zayıflatmak",
+  "en": "undermine",
+  "de": "untergraben",
+  "level": "C1"
+ },
+ {
+  "tr": "eşi görülmemiş",
+  "en": "unprecedented",
+  "de": "beispiellos",
+  "level": "C1"
+ },
+ {
+  "tr": "belirsiz, bulanık",
+  "en": "vague",
+  "de": "vage",
+  "level": "C1"
+ },
+ {
+  "tr": "uygulanabilir, yaşayabilir",
+  "en": "viable",
+  "de": "realisierbar",
+  "level": "C1"
+ },
+ {
+  "tr": "savunmasız, kırılgan",
+  "en": "vulnerable",
+  "de": "verwundbar",
+  "level": "C1"
+ },
+ {
+  "tr": "yaygın",
+  "en": "widespread",
+  "de": "weit verbreitet",
+  "level": "C1"
+ },
+ {
+  "tr": "bol",
+  "en": "abundant",
+  "de": "reichlich",
+  "level": "C1"
+ },
+ {
+  "tr": "biriktirmek",
+  "en": "accumulate",
+  "de": "ansammeln",
+  "level": "C1"
+ },
+ {
+  "tr": "kabul etmek, tanımak",
+  "en": "acknowledge",
+  "de": "anerkennen",
+  "level": "C1"
+ },
+ {
+  "tr": "yeterli",
+  "en": "adequate",
+  "de": "angemessen",
+  "level": "C1"
+ },
+ {
+  "tr": "savunmak",
+  "en": "advocate",
+  "de": "befürworten",
+  "level": "C1"
+ },
+ {
+  "tr": "tahsis etmek",
+  "en": "allocate",
+  "de": "zuweisen",
+  "level": "C1"
+ },
+ {
+  "tr": "öngörmek",
+  "en": "anticipate",
+  "de": "antizipieren",
+  "level": "C1"
+ },
+ {
+  "tr": "keyfi",
+  "en": "arbitrary",
+  "de": "willkürlich",
+  "level": "C1"
+ },
+ {
+  "tr": "tutarlı",
+  "en": "coherent",
+  "de": "kohärent",
+  "level": "C1"
+ },
+ {
+  "tr": "ikna edici",
+  "en": "compelling",
+  "de": "überzeugend",
+  "level": "C1"
+ },
+ {
+  "tr": "derlemek",
+  "en": "compile",
+  "de": "zusammenstellen",
+  "level": "C1"
+ },
+ {
+  "tr": "oluşmak, içermek",
+  "en": "comprise",
+  "de": "bestehen aus",
+  "level": "C1"
+ },
+ {
+  "tr": "tasarlamak, kavramak",
+  "en": "conceive",
+  "de": "sich ausdenken",
+  "level": "C1"
+ },
+ {
+  "tr": "kısıtlamak",
+  "en": "constrain",
+  "de": "einschränken",
+  "level": "C1"
+ },
+ {
+  "tr": "hantal, külfetli",
+  "en": "cumbersome",
+  "de": "umständlich",
+  "level": "C1"
+ },
+ {
+  "tr": "çeşitli, farklı",
+  "en": "diverse",
+  "de": "vielfältig",
+  "level": "C1"
+ },
+ {
+  "tr": "egemen olmak",
+  "en": "dominate",
+  "de": "dominieren",
+  "level": "C1"
+ },
+ {
+  "tr": "ele geçirilmesi zor",
+  "en": "elusive",
+  "de": "schwer fassbar",
+  "level": "C1"
+ },
+ {
+  "tr": "her yerde bulunan",
+  "en": "ubiquitous",
+  "de": "allgegenwärtig",
+  "level": "C2"
+ },
+ {
+  "tr": "geçici, kısa ömürlü",
+  "en": "ephemeral",
+  "de": "flüchtig",
+  "level": "C2"
+ },
+ {
+  "tr": "titiz",
+  "en": "meticulous",
+  "de": "akribisch",
+  "level": "C2"
+ },
+ {
+  "tr": "pragmatik, gerçekçi",
+  "en": "pragmatic",
+  "de": "pragmatisch",
+  "level": "C2"
+ },
+ {
+  "tr": "güzel konuşan",
+  "en": "eloquent",
+  "de": "redegewandt",
+  "level": "C2"
+ },
+ {
+  "tr": "açık sözlü",
+  "en": "candid",
+  "de": "aufrichtig",
+  "level": "C2"
+ },
+ {
+  "tr": "zahmetli, güç",
+  "en": "arduous",
+  "de": "mühsam",
+  "level": "C2"
+ },
+ {
+  "tr": "iyiliksever",
+  "en": "benevolent",
+  "de": "wohlwollend",
+  "level": "C2"
+ },
+ {
+  "tr": "göze çarpan",
+  "en": "conspicuous",
+  "de": "auffällig",
+  "level": "C2"
+ },
+ {
+  "tr": "bol, bereketli",
+  "en": "copious",
+  "de": "üppig",
+  "level": "C2"
+ },
+ {
+  "tr": "alaycı, kuşkucu",
+  "en": "cynical",
+  "de": "zynisch",
+  "level": "C2"
+ },
+ {
+  "tr": "ikilem",
+  "en": "dilemma",
+  "de": "Dilemma",
+  "level": "C2"
+ },
+ {
+  "tr": "tuhaf, eksantrik",
+  "en": "eccentric",
+  "de": "exzentrisch",
+  "level": "C2"
+ },
+ {
+  "tr": "empati",
+  "en": "empathy",
+  "de": "Empathie",
+  "level": "C2"
+ },
+ {
+  "tr": "kötüleştirmek",
+  "en": "exacerbate",
+  "de": "verschärfen",
+  "level": "C2"
+ },
+ {
+  "tr": "çetin, heybetli",
+  "en": "formidable",
+  "de": "gewaltig",
+  "level": "C2"
+ },
+ {
+  "tr": "sosyal, girişken",
+  "en": "gregarious",
+  "de": "gesellig",
+  "level": "C2"
+ },
+ {
+  "tr": "ikiyüzlülük",
+  "en": "hypocrisy",
+  "de": "Heuchelei",
+  "level": "C2"
+ },
+ {
+  "tr": "kusursuz",
+  "en": "impeccable",
+  "de": "makellos",
+  "level": "C2"
+ },
+ {
+  "tr": "istemeden",
+  "en": "inadvertently",
+  "de": "versehentlich",
+  "level": "C2"
+ },
+ {
+  "tr": "vazgeçilmez",
+  "en": "indispensable",
+  "de": "unverzichtbar",
+  "level": "C2"
+ },
+ {
+  "tr": "berrak, anlaşılır",
+  "en": "lucid",
+  "de": "einleuchtend",
+  "level": "C2"
+ },
+ {
+  "tr": "kötü niyetli",
+  "en": "malicious",
+  "de": "böswillig",
+  "level": "C2"
+ },
+ {
+  "tr": "sıradan, dünyevi",
+  "en": "mundane",
+  "de": "alltäglich",
+  "level": "C2"
+ },
+ {
+  "tr": "nostalji",
+  "en": "nostalgia",
+  "de": "Nostalgie",
+  "level": "C2"
+ },
+ {
+  "tr": "miadı dolmuş",
+  "en": "obsolete",
+  "de": "veraltet",
+  "level": "C2"
+ },
+ {
+  "tr": "gösterişli",
+  "en": "ostentatious",
+  "de": "protzig",
+  "level": "C2"
+ },
+ {
+  "tr": "paradoks",
+  "en": "paradox",
+  "de": "Paradoxon",
+  "level": "C2"
+ },
+ {
+  "tr": "düşünceli",
+  "en": "pensive",
+  "de": "nachdenklich",
+  "level": "C2"
+ },
+ {
+  "tr": "sürekli, daimi",
+  "en": "perpetual",
+  "de": "ständig",
+  "level": "C2"
+ },
+ {
+  "tr": "ilgili, yerinde",
+  "en": "pertinent",
+  "de": "zutreffend",
+  "level": "C2"
+ },
+ {
+  "tr": "makul, inandırıcı",
+  "en": "plausible",
+  "de": "plausibel",
+  "level": "C2"
+ },
+ {
+  "tr": "el değmemiş",
+  "en": "pristine",
+  "de": "unberührt",
+  "level": "C2"
+ },
+ {
+  "tr": "üretken",
+  "en": "prolific",
+  "de": "produktiv",
+  "level": "C2"
+ },
+ {
+  "tr": "tipik, özünü yansıtan",
+  "en": "quintessential",
+  "de": "schlechthin",
+  "level": "C2"
+ },
+ {
+  "tr": "anımsatan",
+  "en": "reminiscent",
+  "de": "erinnernd",
+  "level": "C2"
+ },
+ {
+  "tr": "dayanıklılık, psikolojik direnç",
+  "en": "resilience",
+  "de": "Resilienz",
+  "level": "C2"
+ },
+ {
+  "tr": "tesadüfen güzel şey bulma",
+  "en": "serendipity",
+  "de": "glücklicher Zufall",
+  "level": "C2"
+ },
+ {
+  "tr": "şüpheci",
+  "en": "skeptical",
+  "de": "skeptisch",
+  "level": "C2"
+ },
+ {
+  "tr": "yalnızlık (huzurlu)",
+  "en": "solitude",
+  "de": "Abgeschiedenheit",
+  "level": "C2"
+ },
+ {
+  "tr": "kendiliğinden",
+  "en": "spontaneous",
+  "de": "spontan",
+  "level": "C2"
+ },
+ {
+  "tr": "gereksiz",
+  "en": "superfluous",
+  "de": "überflüssig",
+  "level": "C2"
+ },
+ {
+  "tr": "azimli, inatçı",
+  "en": "tenacious",
+  "de": "hartnäckig",
+  "level": "C2"
+ },
+ {
+  "tr": "geçici",
+  "en": "transient",
+  "de": "vorübergehend",
+  "level": "C2"
+ },
+ {
+  "tr": "önemsiz",
+  "en": "trivial",
+  "de": "trivial",
+  "level": "C2"
+ },
+ {
+  "tr": "oybirliğiyle",
+  "en": "unanimous",
+  "de": "einstimmig",
+  "level": "C2"
+ },
+ {
+  "tr": "aklamak, haklı çıkarmak",
+  "en": "vindicate",
+  "de": "rehabilitieren",
+  "level": "C2"
+ },
+ {
+  "tr": "oynak, değişken",
+  "en": "volatile",
+  "de": "volatil",
+  "level": "C2"
+ },
+ {
+  "tr": "kaprisli, tuhaf",
+  "en": "whimsical",
+  "de": "launenhaft",
+  "level": "C2"
+ },
+ {
+  "tr": "hevesli, gayretli",
+  "en": "zealous",
+  "de": "eifrig",
+  "level": "C2"
+ },
+ {
+  "tr": "estetik",
+  "en": "aesthetic",
+  "de": "ästhetisch",
+  "level": "C2"
+ },
+ {
+  "tr": "kararsız, çelişkili",
+  "en": "ambivalent",
+  "de": "ambivalent",
+  "level": "C2"
+ },
+ {
+  "tr": "cüretkar",
+  "en": "audacious",
+  "de": "kühn",
+  "level": "C2"
+ },
+ {
+  "tr": "saldırgan",
+  "en": "belligerent",
+  "de": "streitlustig",
+  "level": "C2"
+ },
+ {
+  "tr": "değişken, kaprisli",
+  "en": "capricious",
+  "de": "launisch",
+  "level": "C2"
+ },
+ {
+  "tr": "bilmece, çıkmaz soru",
+  "en": "conundrum",
+  "de": "Rätsel",
+  "level": "C2"
+ },
+ {
+  "tr": "eşitsizlik, fark",
+  "en": "disparity",
+  "de": "Diskrepanz",
+  "level": "C2"
+ },
+ {
+  "tr": "örtmece",
+  "en": "euphemism",
+  "de": "Euphemismus",
+  "level": "C2"
+ },
+ {
+  "tr": "gereksiz, nedensiz",
+  "en": "gratuitous",
+  "de": "grundlos",
+  "level": "C2"
+ },
+ {
+  "tr": "yan yana koymak",
+  "en": "juxtapose",
+  "de": "gegenüberstellen",
+  "level": "C2"
+ },
+ {
+  "tr": "kaldırmak (yasa, uygulama)",
+  "en": "abolish",
+  "de": "abschaffen",
+  "level": "YDS"
+ },
+ {
+  "tr": "başarmak, tamamlamak",
+  "en": "accomplish",
+  "de": "vollbringen",
+  "level": "YDS"
+ },
+ {
+  "tr": "doğru, kesin",
+  "en": "accurate",
+  "de": "genau",
+  "level": "YDS"
+ },
+ {
+  "tr": "elde etmek, edinmek",
+  "en": "acquire",
+  "de": "erwerben",
+  "level": "YDS"
+ },
+ {
+  "tr": "bağlı kalmak",
+  "en": "adhere",
+  "de": "einhalten",
+  "level": "YDS"
+ },
+ {
+  "tr": "bitişik",
+  "en": "adjacent",
+  "de": "angrenzend",
+  "level": "YDS"
+ },
+ {
+  "tr": "ağırlaştırmak",
+  "en": "aggravate",
+  "de": "verschlimmern",
+  "level": "YDS"
+ },
+ {
+  "tr": "hafifletmek",
+  "en": "alleviate",
+  "de": "lindern",
+  "level": "YDS"
+ },
+ {
+  "tr": "değiştirmek",
+  "en": "alter",
+  "de": "verändern",
+  "level": "YDS"
+ },
+ {
+  "tr": "hırslı",
+  "en": "ambitious",
+  "de": "ehrgeizig",
+  "level": "YDS"
+ },
+ {
+  "tr": "değiştirmek (yasa)",
+  "en": "amend",
+  "de": "abändern",
+  "level": "YDS"
+ },
+ {
+  "tr": "bol, geniş",
+  "en": "ample",
+  "de": "reichlich",
+  "level": "YDS"
+ },
+ {
+  "tr": "belli, aşikar",
+  "en": "apparent",
+  "de": "offensichtlich",
+  "level": "YDS"
+ },
+ {
+  "tr": "uygun",
+  "en": "appropriate",
+  "de": "angemessen",
+  "level": "YDS"
+ },
+ {
+  "tr": "yaklaşık olarak",
+  "en": "approximately",
+  "de": "ungefähr",
+  "level": "YDS"
+ },
+ {
+  "tr": "değerlendirmek",
+  "en": "assess",
+  "de": "beurteilen",
+  "level": "YDS"
+ },
+ {
+  "tr": "görevlendirmek, atamak",
+  "en": "assign",
+  "de": "zuteilen",
+  "level": "YDS"
+ },
+ {
+  "tr": "ulaşmak, elde etmek",
+  "en": "attain",
+  "de": "erlangen",
+  "level": "YDS"
+ },
+ {
+  "tr": "atfetmek, nitelik",
+  "en": "attribute",
+  "de": "zuschreiben",
+  "level": "YDS"
+ },
+ {
+  "tr": "güçlükle, zar zor",
+  "en": "barely",
+  "de": "kaum",
+  "level": "YDS"
+ },
+ {
+  "tr": "yararlı",
+  "en": "beneficial",
+  "de": "vorteilhaft",
+  "level": "YDS"
+ },
+ {
+  "tr": "önyargı",
+  "en": "bias",
+  "de": "Voreingenommenheit",
+  "level": "YDS"
+ },
+ {
+  "tr": "sınır",
+  "en": "boundary",
+  "de": "Grenze",
+  "level": "YDS"
+ },
+ {
+  "tr": "kısa, özet",
+  "en": "brief",
+  "de": "knapp",
+  "level": "YDS"
+ },
+ {
+  "tr": "sona ermek, durdurmak",
+  "en": "cease",
+  "de": "aufhören",
+  "level": "YDS"
+ },
+ {
+  "tr": "durum, koşul",
+  "en": "circumstance",
+  "de": "Umstand",
+  "level": "YDS"
+ },
+ {
+  "tr": "alıntı yapmak",
+  "en": "cite",
+  "de": "zitieren",
+  "level": "YDS"
+ },
+ {
+  "tr": "açıklığa kavuşturmak",
+  "en": "clarify",
+  "de": "klären",
+  "level": "YDS"
+ },
+ {
+  "tr": "çökmek",
+  "en": "collapse",
+  "de": "zusammenbrechen",
+  "level": "YDS"
+ },
+ {
+  "tr": "iş arkadaşı, meslektaş",
+  "en": "colleague",
+  "de": "Kollege",
+  "level": "YDS"
+ },
+ {
+  "tr": "yoğunlaşmak, odaklanmak",
+  "en": "concentrate",
+  "de": "konzentrieren",
+  "level": "YDS"
+ },
+ {
+  "tr": "doğrulamak",
+  "en": "confirm",
+  "de": "bestätigen",
+  "level": "YDS"
+ },
+ {
+  "tr": "çatışma",
+  "en": "conflict",
+  "de": "Konflikt",
+  "level": "YDS"
+ },
+ {
+  "tr": "onay, rıza",
+  "en": "consent",
+  "de": "Zustimmung",
+  "level": "YDS"
+ },
+ {
+  "tr": "korumak (kaynak)",
+  "en": "conserve",
+  "de": "bewahren",
+  "level": "YDS"
+ },
+ {
+  "tr": "hatırı sayılır",
+  "en": "considerable",
+  "de": "erheblich",
+  "level": "YDS"
+ },
+ {
+  "tr": "sabit, sürekli",
+  "en": "constant",
+  "de": "konstant",
+  "level": "YDS"
+ },
+ {
+  "tr": "tüketmek",
+  "en": "consume",
+  "de": "verbrauchen",
+  "level": "YDS"
+ },
+ {
+  "tr": "iletmek, aktarmak",
+  "en": "convey",
+  "de": "vermitteln",
+  "level": "YDS"
+ },
+ {
+  "tr": "ikna etmek",
+  "en": "convince",
+  "de": "überzeugen",
+  "level": "YDS"
+ },
+ {
+  "tr": "işbirliği yapmak",
+  "en": "cooperate",
+  "de": "zusammenarbeiten",
+  "level": "YDS"
+ },
+ {
+  "tr": "çok önemli, kritik",
+  "en": "crucial",
+  "de": "entscheidend",
+  "level": "YDS"
+ },
+ {
+  "tr": "azalmak, düşmek",
+  "en": "decline",
+  "de": "nachlassen",
+  "level": "YDS"
+ },
+ {
+  "tr": "çıkarım yapmak",
+  "en": "deduce",
+  "de": "ableiten",
+  "level": "YDS"
+ },
+ {
+  "tr": "göstermek, kanıtlamak",
+  "en": "demonstrate",
+  "de": "demonstrieren",
+  "level": "YDS"
+ },
+ {
+  "tr": "kınamak, ihbar etmek",
+  "en": "denounce",
+  "de": "anprangern",
+  "level": "YDS"
+ },
+ {
+  "tr": "türetmek, elde etmek",
+  "en": "derive",
+  "de": "herleiten",
+  "level": "YDS"
+ },
+ {
+  "tr": "tespit etmek",
+  "en": "detect",
+  "de": "aufspüren",
+  "level": "YDS"
+ },
+ {
+  "tr": "kötüleşmek",
+  "en": "deteriorate",
+  "de": "sich verschlechtern",
+  "level": "YDS"
+ },
+ {
+  "tr": "adamak",
+  "en": "devote",
+  "de": "widmen",
+  "level": "YDS"
+ },
+ {
+  "tr": "atmak, elden çıkarmak",
+  "en": "discard",
+  "de": "wegwerfen",
+  "level": "YDS"
+ },
+ {
+  "tr": "açıklamak, ifşa etmek",
+  "en": "disclose",
+  "de": "offenlegen",
+  "level": "YDS"
+ },
+ {
+  "tr": "ayırt etmek",
+  "en": "distinguish",
+  "de": "unterscheiden",
+  "level": "YDS"
+ },
+ {
+  "tr": "dağıtmak",
+  "en": "distribute",
+  "de": "verteilen",
+  "level": "YDS"
+ },
+ {
+  "tr": "rahatsız etmek",
+  "en": "disturb",
+  "de": "stören",
+  "level": "YDS"
+ },
+ {
+  "tr": "yerli, ev içi",
+  "en": "domestic",
+  "de": "inländisch",
+  "level": "YDS"
+ },
+ {
+  "tr": "oturmak, ikamet etmek",
+  "en": "dwell",
+  "de": "wohnen",
+  "level": "YDS"
+ },
+ {
+  "tr": "hevesli",
+  "en": "eager",
+  "de": "eifrig",
+  "level": "YDS"
+ },
+ {
+  "tr": "vurgulamak",
+  "en": "emphasize",
+  "de": "betonen",
+  "level": "YDS"
+ },
+ {
+  "tr": "çabalamak",
+  "en": "endeavor",
+  "de": "bemühen",
+  "level": "YDS"
+ },
+ {
+  "tr": "temel, şart",
+  "en": "essential",
+  "de": "wesentlich",
+  "level": "YDS"
+ },
+ {
+  "tr": "tahmin etmek",
+  "en": "estimate",
+  "de": "schätzen",
+  "level": "YDS"
+ },
+ {
+  "tr": "dışlamak",
+  "en": "exclude",
+  "de": "ausschließen",
+  "level": "YDS"
+ },
+ {
+  "tr": "tüketmek, yormak",
+  "en": "exhaust",
+  "de": "erschöpfen",
+  "level": "YDS"
+ },
+ {
+  "tr": "genişletmek",
+  "en": "expand",
+  "de": "erweitern",
+  "level": "YDS"
+ },
+ {
+  "tr": "sömürmek, yararlanmak",
+  "en": "exploit",
+  "de": "ausnutzen",
+  "level": "YDS"
+ },
+ {
+  "tr": "ortaya çıkarmak",
+  "en": "expose",
+  "de": "bloßstellen",
+  "level": "YDS"
+ },
+ {
+  "tr": "uzatmak, genişletmek",
+  "en": "extend",
+  "de": "verlängern",
+  "level": "YDS"
+ },
+ {
+  "tr": "dış",
+  "en": "external",
+  "de": "äußere",
+  "level": "YDS"
+ },
+ {
+  "tr": "nesli tükenmiş",
+  "en": "extinct",
+  "de": "ausgestorben",
+  "level": "YDS"
+ },
+ {
+  "tr": "kolaylaştırmak",
+  "en": "facilitate",
+  "de": "erleichtern",
+  "level": "YDS"
+ },
+ {
+  "tr": "uygulanabilir",
+  "en": "feasible",
+  "de": "machbar",
+  "level": "YDS"
+ },
+ {
+  "tr": "esnek",
+  "en": "flexible",
+  "de": "flexibel",
+  "level": "YDS"
+ },
+ {
+  "tr": "yerine getirmek",
+  "en": "fulfill",
+  "de": "erfüllen",
+  "level": "YDS"
+ },
+ {
+  "tr": "ayrıca, dahası",
+  "en": "furthermore",
+  "de": "außerdem",
+  "level": "YDS"
+ },
+ {
+  "tr": "üretmek",
+  "en": "generate",
+  "de": "erzeugen",
+  "level": "YDS"
+ },
+ {
+  "tr": "gerçek, samimi",
+  "en": "genuine",
+  "de": "aufrichtig",
+  "level": "YDS"
+ },
+ {
+  "tr": "vermek (izin), bağışlamak",
+  "en": "grant",
+  "de": "gewähren",
+  "level": "YDS"
+ },
+ {
+  "tr": "garanti etmek",
+  "en": "guarantee",
+  "de": "garantieren",
+  "level": "YDS"
+ },
+ {
+  "tr": "zararlı",
+  "en": "harmful",
+  "de": "schädlich",
+  "level": "YDS"
+ },
+ {
+  "tr": "tereddüt etmek",
+  "en": "hesitate",
+  "de": "zögern",
+  "level": "YDS"
+ },
+ {
+  "tr": "düşmanca",
+  "en": "hostile",
+  "de": "feindlich",
+  "level": "YDS"
+ },
+ {
+  "tr": "aynı, özdeş",
+  "en": "identical",
+  "de": "identisch",
+  "level": "YDS"
+ },
+ {
+  "tr": "görmezden gelmek",
+  "en": "ignore",
+  "de": "ignorieren",
+  "level": "YDS"
+ },
+ {
+  "tr": "örneklemek, resmetmek",
+  "en": "illustrate",
+  "de": "veranschaulichen",
+  "level": "YDS"
+ },
+ {
+  "tr": "çok büyük",
+  "en": "immense",
+  "de": "gewaltig",
+  "level": "YDS"
+ },
+ {
+  "tr": "dayatmak",
+  "en": "impose",
+  "de": "auferlegen",
+  "level": "YDS"
+ },
+ {
+  "tr": "sormak, araştırmak",
+  "en": "inquire",
+  "de": "sich erkundigen",
+  "level": "YDS"
+ },
+ {
+  "tr": "ısrar etmek",
+  "en": "insist",
+  "de": "bestehen auf",
+  "level": "YDS"
+ },
+ {
+  "tr": "kurmak",
+  "en": "install",
+  "de": "installieren",
+  "level": "YDS"
+ },
+ {
+  "tr": "niyet etmek",
+  "en": "intend",
+  "de": "beabsichtigen",
+  "level": "YDS"
+ },
+ {
+  "tr": "müdahale etmek",
+  "en": "interfere",
+  "de": "sich einmischen",
+  "level": "YDS"
+ },
+ {
+  "tr": "yalıtılmış, tek başına",
+  "en": "isolated",
+  "de": "abgelegen",
+  "level": "YDS"
+ },
+ {
+  "tr": "başlatmak, piyasaya sürmek",
+  "en": "launch",
+  "de": "starten",
+  "level": "YDS"
+ },
+ {
+  "tr": "aynı şekilde",
+  "en": "likewise",
+  "de": "ebenso",
+  "level": "YDS"
+ },
+ {
+  "tr": "konaklama",
+  "en": "accommodation",
+  "de": "Unterkunft",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ergen",
+  "en": "adolescent",
+  "de": "Jugendlicher",
+  "level": "IELTS"
+ },
+ {
+  "tr": "reklam",
+  "en": "advertisement",
+  "de": "Werbung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tarım",
+  "en": "agriculture",
+  "de": "Landwirtschaft",
+  "level": "IELTS"
+ },
+ {
+  "tr": "alternatif",
+  "en": "alternative",
+  "de": "Alternative",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mimari",
+  "en": "architecture",
+  "de": "Architektur",
+  "level": "IELTS"
+ },
+ {
+  "tr": "atmosfer",
+  "en": "atmosphere",
+  "de": "Atmosphäre",
+  "level": "IELTS"
+ },
+ {
+  "tr": "biyoçeşitlilik",
+  "en": "biodiversity",
+  "de": "Artenvielfalt",
+  "level": "IELTS"
+ },
+ {
+  "tr": "karbon",
+  "en": "carbon",
+  "de": "Kohlenstoff",
+  "level": "IELTS"
+ },
+ {
+  "tr": "işe gidip gelmek",
+  "en": "commute",
+  "de": "pendeln",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tüketim",
+  "en": "consumption",
+  "de": "Verbrauch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "suçlu",
+  "en": "criminal",
+  "de": "Kriminelle",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ormansızlaşma",
+  "en": "deforestation",
+  "de": "Abholzung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "demografik",
+  "en": "demographic",
+  "de": "demografisch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "varış noktası",
+  "en": "destination",
+  "de": "Reiseziel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "engellilik",
+  "en": "disability",
+  "de": "Behinderung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "salınım, emisyon",
+  "en": "emission",
+  "de": "Emission",
+  "level": "IELTS"
+ },
+ {
+  "tr": "nesli tehlikede",
+  "en": "endangered",
+  "de": "gefährdet",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ekipman",
+  "en": "equipment",
+  "de": "Ausrüstung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "erozyon",
+  "en": "erosion",
+  "de": "Erosion",
+  "level": "IELTS"
+ },
+ {
+  "tr": "etik",
+  "en": "ethical",
+  "de": "ethisch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "keşif gezisi",
+  "en": "expedition",
+  "de": "Expedition",
+  "level": "IELTS"
+ },
+ {
+  "tr": "fosil yakıt",
+  "en": "fossil fuel",
+  "de": "fossiler Brennstoff",
+  "level": "IELTS"
+ },
+ {
+  "tr": "küreselleşme",
+  "en": "globalization",
+  "de": "Globalisierung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sera",
+  "en": "greenhouse",
+  "de": "Treibhaus",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yaşam alanı",
+  "en": "habitat",
+  "de": "Lebensraum",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hijyen",
+  "en": "hygiene",
+  "de": "Hygiene",
+  "level": "IELTS"
+ },
+ {
+  "tr": "göç (içeri)",
+  "en": "immigration",
+  "de": "Einwanderung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "altyapı",
+  "en": "infrastructure",
+  "de": "Infrastruktur",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yenilik",
+  "en": "innovation",
+  "de": "Innovation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "okuryazarlık",
+  "en": "literacy",
+  "de": "Alphabetisierung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ömür",
+  "en": "lifespan",
+  "de": "Lebensdauer",
+  "level": "IELTS"
+ },
+ {
+  "tr": "işsizlik",
+  "en": "unemployment",
+  "de": "Arbeitslosigkeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "obezite",
+  "en": "obesity",
+  "de": "Fettleibigkeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yoksulluk",
+  "en": "poverty",
+  "de": "Armut",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gizlilik",
+  "en": "privacy",
+  "de": "Privatsphäre",
+  "level": "IELTS"
+ },
+ {
+  "tr": "verimlilik",
+  "en": "productivity",
+  "de": "Produktivität",
+  "level": "IELTS"
+ },
+ {
+  "tr": "geri dönüşüm",
+  "en": "recycling",
+  "de": "Recycling",
+  "level": "IELTS"
+ },
+ {
+  "tr": "burs",
+  "en": "scholarship",
+  "de": "Stipendium",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hareketsiz",
+  "en": "sedentary",
+  "de": "bewegungsarm",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tür (biyolojik)",
+  "en": "species",
+  "de": "Spezies",
+  "level": "IELTS"
+ },
+ {
+  "tr": "basmakalıp",
+  "en": "stereotype",
+  "de": "Stereotyp",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sürdürülebilirlik",
+  "en": "sustainability",
+  "de": "Nachhaltigkeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "öğrenim ücreti",
+  "en": "tuition",
+  "de": "Studiengebühren",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kentleşme",
+  "en": "urbanization",
+  "de": "Verstädterung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "aşı",
+  "en": "vaccine",
+  "de": "Impfstoff",
+  "level": "IELTS"
+ },
+ {
+  "tr": "vejetaryen",
+  "en": "vegetarian",
+  "de": "Vegetarier",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gönüllü",
+  "en": "volunteer",
+  "de": "Freiwilliger",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yaban hayatı",
+  "en": "wildlife",
+  "de": "Tierwelt",
+  "level": "IELTS"
+ },
+ {
+  "tr": "işgücü",
+  "en": "workforce",
+  "de": "Arbeitskräfte",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ortalama",
+  "en": "average",
+  "de": "Durchschnitt",
+  "level": "IELTS"
+ },
+ {
+  "tr": "atılım",
+  "en": "breakthrough",
+  "de": "Durchbruch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "müfredat",
+  "en": "curriculum",
+  "de": "Lehrplan",
+  "level": "IELTS"
+ },
+ {
+  "tr": "teşhis",
+  "en": "diagnosis",
+  "de": "Diagnose",
+  "level": "IELTS"
+ },
+ {
+  "tr": "son teslim tarihi",
+  "en": "deadline",
+  "de": "Frist",
+  "level": "IELTS"
+ },
+ {
+  "tr": "dezavantaj",
+  "en": "disadvantage",
+  "de": "Nachteil",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kuraklık",
+  "en": "drought",
+  "de": "Dürre",
+  "level": "IELTS"
+ },
+ {
+  "tr": "deprem",
+  "en": "earthquake",
+  "de": "Erdbeben",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kayıt",
+  "en": "enrollment",
+  "de": "Einschreibung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sergi",
+  "en": "exhibition",
+  "de": "Ausstellung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tesis",
+  "en": "facility",
+  "de": "Einrichtung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sel",
+  "en": "flood",
+  "de": "Überschwemmung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "manşet",
+  "en": "headline",
+  "de": "Schlagzeile",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gelir",
+  "en": "income",
+  "de": "Einkommen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "enflasyon",
+  "en": "inflation",
+  "de": "Inflation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ders, konferans",
+  "en": "lecture",
+  "de": "Vorlesung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "manzara",
+  "en": "landscape",
+  "de": "Landschaft",
+  "level": "IELTS"
+ },
+ {
+  "tr": "konut kredisi",
+  "en": "mortgage",
+  "de": "Hypothek",
+  "level": "IELTS"
+ },
+ {
+  "tr": "beslenme",
+  "en": "nutrition",
+  "de": "Ernährung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "orkestra",
+  "en": "orchestra",
+  "de": "Orchester",
+  "level": "IELTS"
+ },
+ {
+  "tr": "emekli maaşı",
+  "en": "pension",
+  "de": "Rente",
+  "level": "IELTS"
+ },
+ {
+  "tr": "platform, peron",
+  "en": "platform",
+  "de": "Plattform",
+  "level": "IELTS"
+ },
+ {
+  "tr": "önyargı",
+  "en": "prejudice",
+  "de": "Vorurteil",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mülteci",
+  "en": "refugee",
+  "de": "Flüchtling",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yenileme",
+  "en": "renovation",
+  "de": "Renovierung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "rezervuar, baraj",
+  "en": "reservoir",
+  "de": "Stausee",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gelir (şirket)",
+  "en": "revenue",
+  "de": "Einnahmen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "uydu",
+  "en": "satellite",
+  "de": "Satellit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "seminer",
+  "en": "seminar",
+  "de": "Seminar",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kıtlık",
+  "en": "shortage",
+  "de": "Mangel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "istatistik",
+  "en": "statistics",
+  "de": "Statistik",
+  "level": "IELTS"
+ },
+ {
+  "tr": "anket",
+  "en": "survey",
+  "de": "Umfrage",
+  "level": "IELTS"
+ },
+ {
+  "tr": "turizm",
+  "en": "tourism",
+  "de": "Tourismus",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ulaşım",
+  "en": "transport",
+  "de": "Verkehr",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kentsel",
+  "en": "urban",
+  "de": "städtisch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "zenginlik",
+  "en": "wealth",
+  "de": "Wohlstand",
+  "level": "IELTS"
+ },
+ {
+  "tr": "refah",
+  "en": "welfare",
+  "de": "Wohlfahrt",
+  "level": "IELTS"
  }
 ]

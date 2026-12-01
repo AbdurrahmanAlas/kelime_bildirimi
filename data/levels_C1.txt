@@ -1,0 +1,76 @@
+ambiguous|belirsiz, çok anlamlı|mehrdeutig|The instructions were ambiguous.|Talimatlar belirsizdi.|Die Anweisungen waren mehrdeutig.
+comprehensive|kapsamlı|umfassend|She wrote a comprehensive report.|O kapsamlı bir rapor yazdı.|Sie schrieb einen umfassenden Bericht.
+consequence|sonuç, netice|Folge|Every action has a consequence.|Her eylemin bir sonucu vardır.|Jede Handlung hat eine Folge.
+contradict|çelişmek|widersprechen|Your words contradict your actions.|Sözlerin eylemlerinle çelişiyor.|Deine Worte widersprechen deinen Taten.
+deliberate|kasıtlı|absichtlich|It was a deliberate mistake.|Bu kasıtlı bir hataydı.|Es war ein absichtlicher Fehler.
+diminish|azaltmak, azalmak|verringern|Exercise can diminish stress.|Egzersiz stresi azaltabilir.|Sport kann Stress verringern.
+elaborate|ayrıntılandırmak|ausführen|Could you elaborate on that point?|Bu noktayı ayrıntılandırabilir misin?|Könntest du diesen Punkt ausführen?
+eliminate|ortadan kaldırmak|beseitigen|We must eliminate waste.|Israfı ortadan kaldırmalıyız.|Wir müssen Verschwendung beseitigen.
+emerge|ortaya çıkmak|auftauchen|A new problem began to emerge.|Yeni bir sorun ortaya çıkmaya başladı.|Ein neues Problem begann aufzutauchen.
+enhance|geliştirmek, artırmak|steigern|Good lighting can enhance the mood.|İyi bir ışık atmosferi güzelleştirebilir.|Gutes Licht kann die Stimmung steigern.
+enormous|çok büyük|enorm|The project needs enormous effort.|Proje çok büyük çaba gerektiriyor.|Das Projekt erfordert enormen Aufwand.
+ensure|sağlamak, garanti etmek|sicherstellen|Please ensure the door is locked.|Lütfen kapının kilitli olduğundan emin ol.|Bitte stelle sicher, dass die Tür abgeschlossen ist.
+evaluate|değerlendirmek|bewerten|Teachers evaluate the students' work.|Öğretmenler öğrencilerin çalışmalarını değerlendirir.|Lehrer bewerten die Arbeit der Schüler.
+evolve|evrimleşmek, gelişmek|sich entwickeln|Languages evolve over time.|Diller zamanla evrimleşir.|Sprachen entwickeln sich mit der Zeit.
+exaggerate|abartmak|übertreiben|Don't exaggerate the problem.|Sorunu abartma.|Übertreibe das Problem nicht.
+exceed|aşmak|übersteigen|The cost will exceed our budget.|Maliyet bütçemizi aşacak.|Die Kosten werden unser Budget übersteigen.
+explicit|açık, net|ausdrücklich|He gave explicit instructions.|O açık talimatlar verdi.|Er gab ausdrückliche Anweisungen.
+fluctuate|dalgalanmak|schwanken|Prices fluctuate during the year.|Fiyatlar yıl boyunca dalgalanır.|Die Preise schwanken im Laufe des Jahres.
+fundamental|temel, esas|grundlegend|This is a fundamental right.|Bu temel bir haktır.|Das ist ein grundlegendes Recht.
+hinder|engellemek, zorlaştırmak|behindern|Bad weather may hinder our progress.|Kötü hava ilerlememizi zorlaştırabilir.|Schlechtes Wetter kann unseren Fortschritt behindern.
+implement|uygulamak, hayata geçirmek|umsetzen|The company will implement the plan.|Şirket planı hayata geçirecek.|Die Firma wird den Plan umsetzen.
+implication|ima, sonuç|Implikation|The study has important implications.|Çalışmanın önemli sonuçları var.|Die Studie hat wichtige Implikationen.
+incentive|teşvik|Anreiz|A bonus is a good incentive.|İkramiye iyi bir teşviktir.|Ein Bonus ist ein guter Anreiz.
+inherent|doğal, içkin|innewohnend|There are risks inherent in this job.|Bu işte doğal riskler vardır.|Dieser Arbeit sind Risiken innewohnend.
+insight|içgörü, kavrayış|Einsicht|The book gave me great insight.|Kitap bana büyük bir kavrayış kazandırdı.|Das Buch gab mir große Einsicht.
+integrate|bütünleştirmek|integrieren|They try to integrate new members.|Yeni üyeleri bütünleştirmeye çalışıyorlar.|Sie versuchen, neue Mitglieder zu integrieren.
+intense|yoğun|intensiv|The heat was intense.|Sıcak yoğundu.|Die Hitze war intensiv.
+interpret|yorumlamak|interpretieren|How do you interpret this poem?|Bu şiiri nasıl yorumluyorsun?|Wie interpretierst du dieses Gedicht?
+isolate|izole etmek|isolieren|Doctors isolate the sick patients.|Doktorlar hasta hastaları izole eder.|Ärzte isolieren die kranken Patienten.
+justify|haklı çıkarmak|rechtfertigen|Nothing can justify violence.|Hiçbir şey şiddeti haklı çıkaramaz.|Nichts kann Gewalt rechtfertigen.
+legitimate|meşru|legitim|It is a legitimate question.|Bu meşru bir soru.|Das ist eine legitime Frage.
+magnitude|büyüklük|Ausmaß|We did not realize the magnitude of the problem.|Sorunun büyüklüğünü fark etmedik.|Wir erkannten das Ausmaß des Problems nicht.
+mandatory|zorunlu|obligatorisch|Attendance is mandatory.|Katılım zorunludur.|Die Teilnahme ist obligatorisch.
+mitigate|hafifletmek|mildern|Trees help mitigate the heat.|Ağaçlar sıcağı hafifletmeye yardım eder.|Bäume helfen, die Hitze zu mildern.
+notion|kavram, düşünce|Vorstellung|He has a strange notion of freedom.|Onun özgürlük hakkında tuhaf bir düşüncesi var.|Er hat eine seltsame Vorstellung von Freiheit.
+obstacle|engel|Hindernis|Fear is the biggest obstacle.|Korku en büyük engeldir.|Angst ist das größte Hindernis.
+outcome|sonuç|Ausgang|We are happy with the outcome.|Sonuçtan memnunuz.|Wir sind mit dem Ausgang zufrieden.
+phenomenon|olgu, fenomen|Phänomen|The northern lights are a natural phenomenon.|Kuzey ışıkları doğal bir olgudur.|Das Nordlicht ist ein natürliches Phänomen.
+predominant|baskın|vorherrschend|Blue is the predominant color here.|Burada baskın renk mavidir.|Blau ist hier die vorherrschende Farbe.
+preliminary|ön, hazırlık|vorläufig|These are preliminary results.|Bunlar ön sonuçlardır.|Das sind vorläufige Ergebnisse.
+prevalent|yaygın|verbreitet|This disease is prevalent in cities.|Bu hastalık şehirlerde yaygındır.|Diese Krankheit ist in Städten verbreitet.
+profound|derin|tiefgründig|She asked a profound question.|O derin bir soru sordu.|Sie stellte eine tiefgründige Frage.
+prohibit|yasaklamak|verbieten|The law prohibits smoking here.|Yasa burada sigara içmeyi yasaklar.|Das Gesetz verbietet hier das Rauchen.
+reluctant|isteksiz|widerwillig|He was reluctant to speak.|O konuşmaya isteksizdi.|Er war widerwillig zu sprechen.
+reliable|güvenilir|zuverlässig|She is a reliable friend.|O güvenilir bir arkadaş.|Sie ist eine zuverlässige Freundin.
+resilient|dayanıklı, esnek|widerstandsfähig|Children are often resilient.|Çocuklar çoğu zaman dayanıklıdır.|Kinder sind oft widerstandsfähig.
+scrutinize|detaylı incelemek|genau prüfen|Experts scrutinize every detail.|Uzmanlar her ayrıntıyı detaylıca inceler.|Experten prüfen jedes Detail genau.
+subsequent|sonraki|nachfolgend|The subsequent chapters are easier.|Sonraki bölümler daha kolay.|Die nachfolgenden Kapitel sind einfacher.
+substantial|önemli ölçüde|beträchtlich|He earns a substantial income.|O önemli bir gelir elde ediyor.|Er verdient ein beträchtliches Einkommen.
+tangible|elle tutulur, somut|greifbar|We need tangible results.|Somut sonuçlara ihtiyacımız var.|Wir brauchen greifbare Ergebnisse.
+thorough|kapsamlı, titiz|gründlich|The doctor did a thorough exam.|Doktor titiz bir muayene yaptı.|Der Arzt führte eine gründliche Untersuchung durch.
+trigger|tetiklemek|auslösen|Stress can trigger headaches.|Stres baş ağrısını tetikleyebilir.|Stress kann Kopfschmerzen auslösen.
+undermine|baltalamak, zayıflatmak|untergraben|Rumors can undermine trust.|Söylentiler güveni zayıflatabilir.|Gerüchte können Vertrauen untergraben.
+unprecedented|eşi görülmemiş|beispiellos|The storm caused unprecedented damage.|Fırtına eşi görülmemiş hasara yol açtı.|Der Sturm verursachte beispiellose Schäden.
+vague|belirsiz, bulanık|vage|His answer was vague.|Onun cevabı belirsizdi.|Seine Antwort war vage.
+viable|uygulanabilir, yaşayabilir|realisierbar|This is not a viable solution.|Bu uygulanabilir bir çözüm değil.|Das ist keine realisierbare Lösung.
+vulnerable|savunmasız, kırılgan|verwundbar|Young animals are vulnerable.|Yavru hayvanlar savunmasızdır.|Junge Tiere sind verwundbar.
+widespread|yaygın|weit verbreitet|There is widespread support for the plan.|Plana yaygın bir destek var.|Der Plan hat weit verbreitete Unterstützung.
+abundant|bol|reichlich|Fruit is abundant in summer.|Yazın meyve boldur.|Im Sommer gibt es reichlich Obst.
+accumulate|biriktirmek|ansammeln|Dust can accumulate quickly.|Toz hızlıca birikebilir.|Staub kann sich schnell ansammeln.
+acknowledge|kabul etmek, tanımak|anerkennen|He acknowledged his responsibility.|O sorumluluğunu kabul etti.|Er erkannte seine Verantwortung an.
+adequate|yeterli|angemessen|The room is adequate for two people.|Oda iki kişi için yeterli.|Das Zimmer ist für zwei Personen angemessen.
+advocate|savunmak|befürworten|She advocates equal rights.|O eşit haklar için mücadele eder.|Sie befürwortet gleiche Rechte.
+allocate|tahsis etmek|zuweisen|The city will allocate more money.|Şehir daha fazla para tahsis edecek.|Die Stadt wird mehr Geld zuweisen.
+anticipate|öngörmek|antizipieren|We anticipate heavy traffic today.|Bugün yoğun trafik öngörüyoruz.|Wir antizipieren heute viel Verkehr.
+arbitrary|keyfi|willkürlich|The rule seems arbitrary.|Kural keyfi görünüyor.|Die Regel scheint willkürlich.
+coherent|tutarlı|kohärent|Write a coherent essay.|Tutarlı bir kompozisyon yaz.|Schreibe einen kohärenten Aufsatz.
+compelling|ikna edici|überzeugend|He gave a compelling speech.|O ikna edici bir konuşma yaptı.|Er hielt eine überzeugende Rede.
+compile|derlemek|zusammenstellen|I compile a list of words.|Bir kelime listesi derliyorum.|Ich stelle eine Liste von Wörtern zusammen.
+comprise|oluşmak, içermek|bestehen aus|The team comprises ten people.|Takım on kişiden oluşuyor.|Das Team besteht aus zehn Personen.
+conceive|tasarlamak, kavramak|sich ausdenken|She conceived a clever plan.|O zekice bir plan tasarladı.|Sie dachte sich einen klugen Plan aus.
+constrain|kısıtlamak|einschränken|Rules constrain our choices.|Kurallar seçeneklerimizi kısıtlar.|Regeln schränken unsere Wahl ein.
+cumbersome|hantal, külfetli|umständlich|The process is cumbersome.|Süreç külfetli.|Der Prozess ist umständlich.
+diverse|çeşitli, farklı|vielfältig|The city has a diverse population.|Şehrin çeşitli bir nüfusu var.|Die Stadt hat eine vielfältige Bevölkerung.
+dominate|egemen olmak|dominieren|One company dominates the market.|Bir şirket pazara egemen.|Ein Unternehmen dominiert den Markt.
+elusive|ele geçirilmesi zor|schwer fassbar|Success remains elusive.|Başarı hâlâ zor ele geçiyor.|Der Erfolg bleibt schwer fassbar.

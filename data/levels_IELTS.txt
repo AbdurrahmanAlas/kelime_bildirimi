@@ -1,0 +1,87 @@
+accommodation|konaklama|Unterkunft|The price includes accommodation.|Fiyata konaklama dahil.|Der Preis enthält die Unterkunft.
+adolescent|ergen|Jugendlicher|Adolescents need a lot of sleep.|Ergenlerin çok uykuya ihtiyacı var.|Jugendliche brauchen viel Schlaf.
+advertisement|reklam|Werbung|I saw an advertisement for the job.|İş için bir ilan gördüm.|Ich sah eine Werbung für die Stelle.
+agriculture|tarım|Landwirtschaft|Agriculture is important for the economy.|Tarım ekonomi için önemlidir.|Die Landwirtschaft ist wichtig für die Wirtschaft.
+alternative|alternatif|Alternative|We need an alternative plan.|Alternatif bir plana ihtiyacımız var.|Wir brauchen eine Alternative.
+architecture|mimari|Architektur|I love modern architecture.|Modern mimariyi seviyorum.|Ich liebe moderne Architektur.
+atmosphere|atmosfer|Atmosphäre|The restaurant has a warm atmosphere.|Restoranın sıcak bir atmosferi var.|Das Restaurant hat eine warme Atmosphäre.
+biodiversity|biyoçeşitlilik|Artenvielfalt|Forests protect biodiversity.|Ormanlar biyoçeşitliliği korur.|Wälder schützen die Artenvielfalt.
+carbon|karbon|Kohlenstoff|Cars produce carbon dioxide.|Arabalar karbondioksit üretir.|Autos erzeugen Kohlenstoffdioxid.
+commute|işe gidip gelmek|pendeln|I commute to work by train.|İşe trenle gidip geliyorum.|Ich pendle mit dem Zug zur Arbeit.
+consumption|tüketim|Verbrauch|Energy consumption is rising.|Enerji tüketimi artıyor.|Der Energieverbrauch steigt.
+criminal|suçlu|Kriminelle|The police caught the criminal.|Polis suçluyu yakaladı.|Die Polizei fasste den Kriminellen.
+deforestation|ormansızlaşma|Abholzung|Deforestation harms wildlife.|Ormansızlaşma yaban hayatına zarar verir.|Die Abholzung schadet der Tierwelt.
+demographic|demografik|demografisch|There is a demographic change.|Demografik bir değişim var.|Es gibt einen demografischen Wandel.
+destination|varış noktası|Reiseziel|Paris is a popular destination.|Paris popüler bir varış noktası.|Paris ist ein beliebtes Reiseziel.
+disability|engellilik|Behinderung|The building is accessible for people with a disability.|Bina engelli insanlar için erişilebilir.|Das Gebäude ist für Menschen mit Behinderung zugänglich.
+emission|salınım, emisyon|Emission|We must reduce carbon emissions.|Karbon emisyonlarını azaltmalıyız.|Wir müssen die Emissionen verringern.
+endangered|nesli tehlikede|gefährdet|The tiger is an endangered animal.|Kaplan nesli tehlikede bir hayvandır.|Der Tiger ist ein gefährdetes Tier.
+equipment|ekipman|Ausrüstung|The gym has modern equipment.|Spor salonunda modern ekipman var.|Das Fitnessstudio hat moderne Ausrüstung.
+erosion|erozyon|Erosion|Heavy rain causes soil erosion.|Şiddetli yağmur toprak erozyonuna yol açar.|Starker Regen verursacht Bodenerosion.
+ethical|etik|ethisch|It is not an ethical decision.|Bu etik bir karar değil.|Das ist keine ethische Entscheidung.
+expedition|keşif gezisi|Expedition|They went on an expedition to the pole.|Kutba bir keşif gezisine çıktılar.|Sie gingen auf eine Expedition zum Pol.
+fossil fuel|fosil yakıt|fossiler Brennstoff|Coal is a fossil fuel.|Kömür bir fosil yakıttır.|Kohle ist ein fossiler Brennstoff.
+globalization|küreselleşme|Globalisierung|Globalization connects many countries.|Küreselleşme birçok ülkeyi birbirine bağlar.|Die Globalisierung verbindet viele Länder.
+greenhouse|sera|Treibhaus|Tomatoes grow in a greenhouse.|Domates serada yetişir.|Tomaten wachsen im Treibhaus.
+habitat|yaşam alanı|Lebensraum|The forest is a habitat for many animals.|Orman birçok hayvanın yaşam alanıdır.|Der Wald ist ein Lebensraum für viele Tiere.
+hygiene|hijyen|Hygiene|Good hygiene prevents disease.|İyi hijyen hastalığı önler.|Gute Hygiene verhindert Krankheiten.
+immigration|göç (içeri)|Einwanderung|Immigration has increased this year.|Bu yıl göç arttı.|Die Einwanderung hat dieses Jahr zugenommen.
+infrastructure|altyapı|Infrastruktur|The city needs better infrastructure.|Şehrin daha iyi bir altyapıya ihtiyacı var.|Die Stadt braucht eine bessere Infrastruktur.
+innovation|yenilik|Innovation|Innovation drives growth.|Yenilik büyümeyi sağlar.|Innovation treibt das Wachstum an.
+literacy|okuryazarlık|Alphabetisierung|Literacy is a basic skill.|Okuryazarlık temel bir beceridir.|Alphabetisierung ist eine Grundfähigkeit.
+lifespan|ömür|Lebensdauer|The lifespan of this battery is two years.|Bu pilin ömrü iki yıldır.|Die Lebensdauer dieser Batterie beträgt zwei Jahre.
+unemployment|işsizlik|Arbeitslosigkeit|Unemployment is high in this region.|Bu bölgede işsizlik yüksek.|Die Arbeitslosigkeit ist in dieser Region hoch.
+obesity|obezite|Fettleibigkeit|Obesity is a growing problem.|Obezite büyüyen bir sorundur.|Fettleibigkeit ist ein wachsendes Problem.
+poverty|yoksulluk|Armut|Many families live in poverty.|Birçok aile yoksulluk içinde yaşıyor.|Viele Familien leben in Armut.
+privacy|gizlilik|Privatsphäre|I value my privacy.|Gizliliğime değer veririm.|Ich schätze meine Privatsphäre.
+productivity|verimlilik|Produktivität|Rest increases productivity.|Dinlenmek verimliliği artırır.|Ruhe steigert die Produktivität.
+recycling|geri dönüşüm|Recycling|Recycling helps the environment.|Geri dönüşüm çevreye yardım eder.|Recycling hilft der Umwelt.
+scholarship|burs|Stipendium|She won a scholarship to study abroad.|O yurt dışında okumak için burs kazandı.|Sie gewann ein Stipendium für ein Auslandsstudium.
+sedentary|hareketsiz|bewegungsarm|A sedentary lifestyle is unhealthy.|Hareketsiz bir yaşam sağlıksızdır.|Ein bewegungsarmer Lebensstil ist ungesund.
+species|tür (biyolojik)|Spezies|Many species live in the ocean.|Okyanusta birçok tür yaşar.|Viele Spezies leben im Ozean.
+stereotype|basmakalıp|Stereotyp|Don't believe the stereotype.|Basmakalıp yargıya inanma.|Glaube dem Stereotyp nicht.
+sustainability|sürdürülebilirlik|Nachhaltigkeit|Sustainability is important for the future.|Sürdürülebilirlik gelecek için önemlidir.|Nachhaltigkeit ist wichtig für die Zukunft.
+tuition|öğrenim ücreti|Studiengebühren|Tuition fees are high.|Öğrenim ücretleri yüksek.|Die Studiengebühren sind hoch.
+urbanization|kentleşme|Verstädterung|Rapid urbanization creates problems.|Hızlı kentleşme sorunlar yaratır.|Die rasche Verstädterung schafft Probleme.
+vaccine|aşı|Impfstoff|Scientists developed a new vaccine.|Bilim insanları yeni bir aşı geliştirdi.|Wissenschaftler entwickelten einen neuen Impfstoff.
+vegetarian|vejetaryen|Vegetarier|My sister is a vegetarian.|Kız kardeşim vejetaryen.|Meine Schwester ist Vegetarierin.
+volunteer|gönüllü|Freiwilliger|He works as a volunteer at the hospital.|O hastanede gönüllü olarak çalışıyor.|Er arbeitet als Freiwilliger im Krankenhaus.
+wildlife|yaban hayatı|Tierwelt|The park protects wildlife.|Park yaban hayatını korur.|Der Park schützt die Tierwelt.
+workforce|işgücü|Arbeitskräfte|The company has a large workforce.|Şirketin büyük bir işgücü var.|Die Firma hat viele Arbeitskräfte.
+average|ortalama|Durchschnitt|The average age is thirty.|Ortalama yaş otuz.|Das Durchschnittsalter beträgt dreißig.
+breakthrough|atılım|Durchbruch|Scientists made a breakthrough.|Bilim insanları bir atılım yaptı.|Wissenschaftler erzielten einen Durchbruch.
+curriculum|müfredat|Lehrplan|The school changed its curriculum.|Okul müfredatını değiştirdi.|Die Schule änderte ihren Lehrplan.
+diagnosis|teşhis|Diagnose|The doctor gave a quick diagnosis.|Doktor hızlı bir teşhis koydu.|Der Arzt stellte eine schnelle Diagnose.
+deadline|son teslim tarihi|Frist|The deadline is on Friday.|Son teslim tarihi cuma.|Die Frist ist am Freitag.
+disadvantage|dezavantaj|Nachteil|There is one disadvantage.|Bir dezavantaj var.|Es gibt einen Nachteil.
+drought|kuraklık|Dürre|The drought destroyed the crops.|Kuraklık mahsulleri yok etti.|Die Dürre zerstörte die Ernte.
+earthquake|deprem|Erdbeben|The earthquake shook the city.|Deprem şehri salladı.|Das Erdbeben erschütterte die Stadt.
+enrollment|kayıt|Einschreibung|Enrollment starts in September.|Kayıt eylülde başlıyor.|Die Einschreibung beginnt im September.
+exhibition|sergi|Ausstellung|We visited an art exhibition.|Bir sanat sergisini gezdik.|Wir besuchten eine Kunstausstellung.
+facility|tesis|Einrichtung|The school has excellent facilities.|Okulun mükemmel tesisleri var.|Die Schule hat ausgezeichnete Einrichtungen.
+flood|sel|Überschwemmung|The flood damaged many homes.|Sel birçok evi hasara uğrattı.|Die Überschwemmung beschädigte viele Häuser.
+headline|manşet|Schlagzeile|The headline surprised everyone.|Manşet herkesi şaşırttı.|Die Schlagzeile überraschte alle.
+income|gelir|Einkommen|Her income is very high.|Onun geliri çok yüksek.|Ihr Einkommen ist sehr hoch.
+inflation|enflasyon|Inflation|Inflation makes life expensive.|Enflasyon hayatı pahalı yapar.|Die Inflation macht das Leben teuer.
+lecture|ders, konferans|Vorlesung|The lecture starts at ten.|Ders onda başlıyor.|Die Vorlesung beginnt um zehn Uhr.
+landscape|manzara|Landschaft|The landscape is beautiful.|Manzara çok güzel.|Die Landschaft ist wunderschön.
+mortgage|konut kredisi|Hypothek|They took out a mortgage.|Konut kredisi çektiler.|Sie nahmen eine Hypothek auf.
+nutrition|beslenme|Ernährung|Good nutrition keeps you healthy.|İyi beslenme seni sağlıklı tutar.|Gute Ernährung hält dich gesund.
+orchestra|orkestra|Orchester|The orchestra played beautifully.|Orkestra güzel çaldı.|Das Orchester spielte wunderschön.
+pension|emekli maaşı|Rente|He receives a small pension.|O küçük bir emekli maaşı alıyor.|Er bekommt eine kleine Rente.
+platform|platform, peron|Plattform|The train leaves from platform two.|Tren ikinci perondan kalkıyor.|Der Zug fährt von Plattform zwei ab.
+prejudice|önyargı|Vorurteil|Prejudice is a form of ignorance.|Önyargı bir tür cehalettir.|Vorurteil ist eine Form von Unwissenheit.
+refugee|mülteci|Flüchtling|The refugee found a new home.|Mülteci yeni bir yuva buldu.|Der Flüchtling fand ein neues Zuhause.
+renovation|yenileme|Renovierung|The house needs a renovation.|Evin yenilenmeye ihtiyacı var.|Das Haus braucht eine Renovierung.
+reservoir|rezervuar, baraj|Stausee|The reservoir supplies the city with water.|Baraj şehre su sağlar.|Der Stausee versorgt die Stadt mit Wasser.
+revenue|gelir (şirket)|Einnahmen|The company's revenue grew.|Şirketin geliri arttı.|Die Einnahmen der Firma stiegen.
+satellite|uydu|Satellit|The satellite orbits the Earth.|Uydu Dünya'nın etrafında döner.|Der Satellit umkreist die Erde.
+seminar|seminer|Seminar|I attended a seminar on health.|Sağlık üzerine bir seminere katıldım.|Ich besuchte ein Seminar über Gesundheit.
+shortage|kıtlık|Mangel|There is a shortage of water.|Su kıtlığı var.|Es gibt einen Mangel an Wasser.
+statistics|istatistik|Statistik|The statistics show a clear trend.|İstatistikler net bir eğilim gösteriyor.|Die Statistik zeigt einen klaren Trend.
+survey|anket|Umfrage|The survey asked 500 people.|Anket 500 kişiye soruldu.|Die Umfrage befragte 500 Personen.
+tourism|turizm|Tourismus|Tourism is growing fast.|Turizm hızla büyüyor.|Der Tourismus wächst schnell.
+transport|ulaşım|Verkehr|Public transport is cheap.|Toplu taşıma ucuz.|Der öffentliche Verkehr ist günstig.
+urban|kentsel|städtisch|Urban life is busy.|Kent hayatı yoğundur.|Das städtische Leben ist hektisch.
+wealth|zenginlik|Wohlstand|Wealth does not guarantee happiness.|Zenginlik mutluluğu garanti etmez.|Wohlstand garantiert kein Glück.
+welfare|refah|Wohlfahrt|The state provides welfare for the poor.|Devlet yoksullara refah sağlar.|Der Staat sorgt für die Wohlfahrt der Armen.

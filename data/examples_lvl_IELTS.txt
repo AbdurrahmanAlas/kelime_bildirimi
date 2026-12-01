@@ -1,0 +1,87 @@
+accommodation|The price includes accommodation.|Fiyata konaklama dahil.
+adolescent|Adolescents need a lot of sleep.|Ergenlerin çok uykuya ihtiyacı var.
+advertisement|I saw an advertisement for the job.|İş için bir ilan gördüm.
+agriculture|Agriculture is important for the economy.|Tarım ekonomi için önemlidir.
+alternative|We need an alternative plan.|Alternatif bir plana ihtiyacımız var.
+architecture|I love modern architecture.|Modern mimariyi seviyorum.
+atmosphere|The restaurant has a warm atmosphere.|Restoranın sıcak bir atmosferi var.
+biodiversity|Forests protect biodiversity.|Ormanlar biyoçeşitliliği korur.
+carbon|Cars produce carbon dioxide.|Arabalar karbondioksit üretir.
+commute|I commute to work by train.|İşe trenle gidip geliyorum.
+consumption|Energy consumption is rising.|Enerji tüketimi artıyor.
+criminal|The police caught the criminal.|Polis suçluyu yakaladı.
+deforestation|Deforestation harms wildlife.|Ormansızlaşma yaban hayatına zarar verir.
+demographic|There is a demographic change.|Demografik bir değişim var.
+destination|Paris is a popular destination.|Paris popüler bir varış noktası.
+disability|The building is accessible for people with a disability.|Bina engelli insanlar için erişilebilir.
+emission|We must reduce carbon emissions.|Karbon emisyonlarını azaltmalıyız.
+endangered|The tiger is an endangered animal.|Kaplan nesli tehlikede bir hayvandır.
+equipment|The gym has modern equipment.|Spor salonunda modern ekipman var.
+erosion|Heavy rain causes soil erosion.|Şiddetli yağmur toprak erozyonuna yol açar.
+ethical|It is not an ethical decision.|Bu etik bir karar değil.
+expedition|They went on an expedition to the pole.|Kutba bir keşif gezisine çıktılar.
+fossil fuel|Coal is a fossil fuel.|Kömür bir fosil yakıttır.
+globalization|Globalization connects many countries.|Küreselleşme birçok ülkeyi birbirine bağlar.
+greenhouse|Tomatoes grow in a greenhouse.|Domates serada yetişir.
+habitat|The forest is a habitat for many animals.|Orman birçok hayvanın yaşam alanıdır.
+hygiene|Good hygiene prevents disease.|İyi hijyen hastalığı önler.
+immigration|Immigration has increased this year.|Bu yıl göç arttı.
+infrastructure|The city needs better infrastructure.|Şehrin daha iyi bir altyapıya ihtiyacı var.
+innovation|Innovation drives growth.|Yenilik büyümeyi sağlar.
+literacy|Literacy is a basic skill.|Okuryazarlık temel bir beceridir.
+lifespan|The lifespan of this battery is two years.|Bu pilin ömrü iki yıldır.
+unemployment|Unemployment is high in this region.|Bu bölgede işsizlik yüksek.
+obesity|Obesity is a growing problem.|Obezite büyüyen bir sorundur.
+poverty|Many families live in poverty.|Birçok aile yoksulluk içinde yaşıyor.
+privacy|I value my privacy.|Gizliliğime değer veririm.
+productivity|Rest increases productivity.|Dinlenmek verimliliği artırır.
+recycling|Recycling helps the environment.|Geri dönüşüm çevreye yardım eder.
+scholarship|She won a scholarship to study abroad.|O yurt dışında okumak için burs kazandı.
+sedentary|A sedentary lifestyle is unhealthy.|Hareketsiz bir yaşam sağlıksızdır.
+species|Many species live in the ocean.|Okyanusta birçok tür yaşar.
+stereotype|Don't believe the stereotype.|Basmakalıp yargıya inanma.
+sustainability|Sustainability is important for the future.|Sürdürülebilirlik gelecek için önemlidir.
+tuition|Tuition fees are high.|Öğrenim ücretleri yüksek.
+urbanization|Rapid urbanization creates problems.|Hızlı kentleşme sorunlar yaratır.
+vaccine|Scientists developed a new vaccine.|Bilim insanları yeni bir aşı geliştirdi.
+vegetarian|My sister is a vegetarian.|Kız kardeşim vejetaryen.
+volunteer|He works as a volunteer at the hospital.|O hastanede gönüllü olarak çalışıyor.
+wildlife|The park protects wildlife.|Park yaban hayatını korur.
+workforce|The company has a large workforce.|Şirketin büyük bir işgücü var.
+average|The average age is thirty.|Ortalama yaş otuz.
+breakthrough|Scientists made a breakthrough.|Bilim insanları bir atılım yaptı.
+curriculum|The school changed its curriculum.|Okul müfredatını değiştirdi.
+diagnosis|The doctor gave a quick diagnosis.|Doktor hızlı bir teşhis koydu.
+deadline|The deadline is on Friday.|Son teslim tarihi cuma.
+disadvantage|There is one disadvantage.|Bir dezavantaj var.
+drought|The drought destroyed the crops.|Kuraklık mahsulleri yok etti.
+earthquake|The earthquake shook the city.|Deprem şehri salladı.
+enrollment|Enrollment starts in September.|Kayıt eylülde başlıyor.
+exhibition|We visited an art exhibition.|Bir sanat sergisini gezdik.
+facility|The school has excellent facilities.|Okulun mükemmel tesisleri var.
+flood|The flood damaged many homes.|Sel birçok evi hasara uğrattı.
+headline|The headline surprised everyone.|Manşet herkesi şaşırttı.
+income|Her income is very high.|Onun geliri çok yüksek.
+inflation|Inflation makes life expensive.|Enflasyon hayatı pahalı yapar.
+lecture|The lecture starts at ten.|Ders onda başlıyor.
+landscape|The landscape is beautiful.|Manzara çok güzel.
+mortgage|They took out a mortgage.|Konut kredisi çektiler.
+nutrition|Good nutrition keeps you healthy.|İyi beslenme seni sağlıklı tutar.
+orchestra|The orchestra played beautifully.|Orkestra güzel çaldı.
+pension|He receives a small pension.|O küçük bir emekli maaşı alıyor.
+platform|The train leaves from platform two.|Tren ikinci perondan kalkıyor.
+prejudice|Prejudice is a form of ignorance.|Önyargı bir tür cehalettir.
+refugee|The refugee found a new home.|Mülteci yeni bir yuva buldu.
+renovation|The house needs a renovation.|Evin yenilenmeye ihtiyacı var.
+reservoir|The reservoir supplies the city with water.|Baraj şehre su sağlar.
+revenue|The company's revenue grew.|Şirketin geliri arttı.
+satellite|The satellite orbits the Earth.|Uydu Dünya'nın etrafında döner.
+seminar|I attended a seminar on health.|Sağlık üzerine bir seminere katıldım.
+shortage|There is a shortage of water.|Su kıtlığı var.
+statistics|The statistics show a clear trend.|İstatistikler net bir eğilim gösteriyor.
+survey|The survey asked 500 people.|Anket 500 kişiye soruldu.
+tourism|Tourism is growing fast.|Turizm hızla büyüyor.
+transport|Public transport is cheap.|Toplu taşıma ucuz.
+urban|Urban life is busy.|Kent hayatı yoğundur.
+wealth|Wealth does not guarantee happiness.|Zenginlik mutluluğu garanti etmez.
+welfare|The state provides welfare for the poor.|Devlet yoksullara refah sağlar.

@@ -2,7 +2,7 @@ import React from 'react';
 import { Dimensions, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
-import { Example, Word, exampleLangs, tx } from './words';
+import { Example, Word, exampleLangs, tx, txs } from './words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from './appearance';
 import { exampleSize, planLayout } from './layoutPlan';
 
@@ -29,7 +29,7 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     if (row) {
       const gap = (14 + (st.showLines ? 1 : 0)) * Math.max(0, st.langs.length - 1);
       const fit = fitScale(
-        st.langs.map((l, idx) => ({ text: tx(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
+        st.langs.map((l, idx) => ({ text: txs(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
         k, room, gap,
       );
       const h = ROW_MAIN_SIZE * k * scale * fit * 1.1;
@@ -39,7 +39,7 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
             <React.Fragment key={l}>
               {st.showLines && idx > 0 ? <View style={{ width: 1, height: h, backgroundColor: LINE }} /> : null}
               <Text numberOfLines={1} style={[p.text, shadow, { fontSize: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * k * scale * fit, color: `${langColor(st, l)}${fade}` }]}>
-                {tx(word, l)}
+                {txs(word, l)}
               </Text>
             </React.Fragment>
           ))}
@@ -48,12 +48,12 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     }
     return (
       <View key={word.en} style={{ alignItems, marginTop: i === 0 ? 0 : 8 }}>
-        <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale * fitScale([{ text: tx(word, main), size: MAIN_SIZE * scale }], k, room), color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
-          {tx(word, main)}
+        <Text numberOfLines={2} style={[p.text, shadow, { fontSize: MAIN_SIZE * k * scale * fitScale([{ text: txs(word, main), size: MAIN_SIZE * scale }], k, room), color: `${langColor(st, main)}${fade}`, textAlign: st.align }]}>
+          {txs(word, main)}
         </Text>
         {rest.map((l) => (
-          <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k * scale * fitScale([{ text: tx(word, l), size: REST_SIZE * scale }], k, room), color: `${langColor(st, l)}${fade}`, textAlign: st.align }]}>
-            {tx(word, l)}
+          <Text key={l} numberOfLines={1} style={[p.text, shadow, { fontSize: REST_SIZE * k * scale * fitScale([{ text: txs(word, l), size: REST_SIZE * scale }], k, room), color: `${langColor(st, l)}${fade}`, textAlign: st.align }]}>
+            {txs(word, l)}
           </Text>
         ))}
       </View>

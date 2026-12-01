@@ -1,0 +1,126 @@
+// Mantık testleri: karıştırma, zaman dilimleri, bildirim metni, widget yerleşimi, ayar geçişi.
+// Kullanım: node scripts/logic_test.js   (hata varsa çıkış kodu 1)
+const { ROOT, load, mem, React } = require('./_loader');
+let fails = 0, passes = 0;
+const ok = (c, m) => { if (c) passes++; else { fails++; console.log('KALDI  ' + m); } };
+
+const { WORDS, LEVELS, LEVEL_GROUPS, LEVEL_LABEL, LEVEL_SHORT, shortGloss, hasAll, exampleFor, exampleLangs } = load(ROOT + '/src/words.ts');
+const { wordAt, recentWords, nextSlots, poolFor } = load(ROOT + '/src/wordPicker.ts');
+const { DEFAULTS, loadSettings } = load(ROOT + '/src/storage.ts');
+const { formatWord, needsReschedule } = load(ROOT + '/src/scheduler.ts');
+const { planLayout } = load(ROOT + '/src/layoutPlan.ts');
+const { buildWidgetTree } = load(ROOT + '/node_modules/react-native-android-widget/src/api/build-widget-tree.ts');
+const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
+
+// ---- seviye tanımları
+ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
+ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');
+ok(LEVELS.every((l) => WORDS.some((w) => w.level === l)), 'her seviyede en az bir kelime var');
+
+// ---- kısaltma
+ok(shortGloss('yapmak, uygulamak, yerine getirmek') === 'yapmak, uygulamak', 'shortGloss uzun karşılığı kısaltıyor');
+ok(shortGloss('kısa') === 'kısa' && shortGloss('a, b') === 'a, b', 'shortGloss kısa metne dokunmuyor');
+ok(shortGloss('abcdefghijklmnopqrstuvwxyz1234') === 'abcdefghijklmnopqrstuvwxyz1234', 'shortGloss virgülsüz uzun metni bozmuyor');
+
+// ---- karıştırma: her tur havuzun tamamı, ardışık tekrar yok
+const base = { ...DEFAULTS, intervalMin: 10, startHour: 0, endHour: 24, seed: 987654, visibleCount: 3, exampleCount: 2 };
+const tz = new Date().getTimezoneOffset() * 60000;
+const at = (slot) => new Date(slot * 600000 + tz);
+for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en', 'tr', 'de']], [LEVELS, ['en', 'tr']], [['A1', 'B2'], ['de', 'es', 'fr']], [['C2'], ['tr', 'en']]]) {
+  const s = { ...base, levels, langs };
+  const n = poolFor(s).length;
+  ok(n > 0, `havuz boş değil ${levels.join('+')} ${langs.join('/')}`);
+  const K = 4000;
+  for (const c of [K, K + 1, K + 2]) {
+    const seen = new Set();
+    for (let i = 0; i < n; i++) seen.add(wordAt(at(c * n + i), s).en);
+    ok(seen.size === n, `tur tam: ${levels.join('+')} (${n}) tur ${c - K}`);
+  }
+  let adj = 0, prev = null;
+  for (let i = 0; i < n * 2 + 4; i++) { const w = wordAt(at(K * n + i), s).en; if (w === prev) adj++; prev = w; }
+  ok(adj === 0, `ardışık tekrar yok: ${levels.join('+')}`);
+}
+// es/fr seçiliyken sadece es/fr çevirisi olan kelimeler gelir
+{
+  const s = { ...base, levels: LEVELS, langs: ['en', 'es'] };
+  ok(poolFor(s).every((w) => w.es), 'es seçiliyken havuzda sadece İspanyolcası olanlar var');
+  ok(poolFor(s).length === WORDS.filter((w) => w.es).length, 'es havuzu = es çevirisi olan kelime sayısı');
+}
+
+// ---- zaman dilimleri
+{
+  const s = { ...base, levels: ['A1'], langs: ['en', 'tr'], startHour: 9, endHour: 18, intervalMin: 30 };
+  const slots = nextSlots(s, 60, new Date(2026, 11, 1, 8, 7, 33));
+  ok(slots.length === 60, 'nextSlots 60 zaman üretiyor');
+  ok(slots.every((d) => d.getHours() >= 9 && d.getHours() < 18), 'zamanlar saat aralığında');
+  ok(slots.every((d) => d.getMinutes() % 30 === 0 && d.getSeconds() === 0), 'zamanlar 30 dakikalık ızgaraya hizalı');
+  ok(slots.every((d, i) => i === 0 || d > slots[i - 1]), 'zamanlar artan sırada');
+  ok(slots[0].getTime() > new Date(2026, 11, 1, 8, 7, 33).getTime(), 'ilk zaman gelecekte');
+}
+
+// ---- bildirim metni
+{
+  const w = WORDS.find((x) => x.en === 'safe');
+  const s = { ...base, langs: ['en', 'tr'], showExamples: true };
+  const f = formatWord(w, s);
+  ok(f.title === 'safe  |  güvenli', 'bildirim başlığı: kelimeler yan yana');
+  ok(f.body === 'The city is very safe.  |  Şehir çok güvenli.', 'bildirim gövdesi: cümleler yan yana');
+  ok(formatWord(w, { ...s, showExamples: false }).body === '', 'sadece kelime modunda gövde boş');
+  const f3 = formatWord(w, { ...s, langs: ['de', 'en', 'tr'] });
+  ok(f3.title.split('  |  ').length === 3 && f3.body.split('  |  ').length === 3, '3 dilde başlık ve gövde 3 parça');
+  const long = WORDS.find((x) => x.tr.length > 30);
+  if (long) ok(formatWord(long, s).title.length < 60, 'çok uzun karşılık bildirim başlığında kısalıyor');
+  ok(needsReschedule(s, { ...s, fontScale: 2 }) === false, 'yazı boyutu bildirimi yeniden planlatmaz');
+  ok(needsReschedule(s, { ...s, intervalMin: 5 }) === true, 'sıklık bildirimi yeniden planlatır');
+}
+
+// ---- widget için son N kelime + ok navigasyonu
+{
+  const s = { ...base, levels: ['B1'], langs: ['en', 'tr'], widgetIntervalMin: 10, visibleCount: 3 };
+  const now = new Date(2026, 11, 1, 12, 0, 0);
+  const r = recentWords(s, now);
+  ok(r.length === 3 && new Set(r.map((w) => w.en)).size === 3, 'recentWords 3 farklı kelime');
+  ok(recentWords(s, now, 1)[0].en === wordAt(new Date(now.getTime() + 600000), { ...s, intervalMin: 10 }).en, 'ok ileri: bir sonraki zamanın kelimesi');
+  ok(recentWords(s, now, 1)[1].en === r[0].en, 'ok ileri: eski en yeni artık ikinci sırada');
+  ok(recentWords({ ...s, visibleCount: 0 }, now).length === 1, 'sınırsız (0) iken widget en az 1 kelime gösterir');
+}
+
+// ---- yerleşim planı ve widget ağacı
+{
+  const s = { ...base, levels: ['B1'], langs: ['en', 'tr'], showExamples: true, exampleCount: 2, visibleCount: 5, layout: 'row' };
+  const words = recentWords(s, new Date(2026, 11, 1, 12, 0, 0));
+  const small = planLayout(words, s, 200, 90);
+  ok(small.length >= 1 && small[0].example === null, 'alçak widget: en az 1 kelime, cümle yok');
+  const big = planLayout(words, s, 220, 420);
+  ok(big.length >= 2 && big.filter((i) => i.example).length === 2, 'yüksek widget: 2 kelimede cümle');
+  const noEx = planLayout(words, { ...s, showExamples: false }, 220, 420);
+  ok(noEx.every((i) => i.example === null), 'sadece kelime modunda hiç cümle yok');
+  let bad = 0, runs = 0;
+  for (const layout of ['row', 'column']) for (const showArrows of [true, false]) for (const showLines of [true, false])
+  for (const langs of [['en', 'tr'], ['tr', 'en', 'de'], ['de', 'es', 'fr', 'en', 'tr']]) for (const h of [80, 160, 300]) for (const wd of [160, 320]) {
+    const ss = { ...s, layout, showArrows, showLines, langs, widgetBg: 'color' };
+    const ws = recentWords(ss, new Date(2026, 11, 1, 9, 0, 0));
+    runs++;
+    try { buildWidgetTree(React.createElement(WordWidget, { words: ws, settings: ss, widthDp: wd, heightDp: h })); } catch (e) { bad++; if (bad < 3) console.log('  hata:', e.message); }
+  }
+  ok(bad === 0, `widget ağacı ${runs} kombinasyonda hatasız`);
+}
+
+// ---- eski ayarlardan geçiş (migration)
+(async () => {
+  for (const k of Object.keys(mem)) delete mem[k];
+  mem['settings.v1'] = JSON.stringify({ langs: ['en', 'tr'], intervalMin: 15, levels: ['A1', 'A2'], enabled: true, theme: 'ocean' });
+  const m = await loadSettings();
+  ok(m.levels.includes('TOP') && m.levels.includes('A1'), 'eski kullanıcı: yeni "Sık 1000" seviyesi eklendi, eskiler korundu');
+  ok(m.widgetIntervalMin === 15, 'eski kullanıcı: widget süresi bildirim süresiyle başlar');
+  ok(m.onboarded === true, 'eski kullanıcıya sihirbaz gösterilmez');
+  ok(typeof m.seed === 'number' && m.seed > 0, 'karıştırma tohumu üretildi');
+  ok(m.theme === 'ocean' && m.enabled === true, 'eski ayarlar korundu');
+  for (const k of Object.keys(mem)) delete mem[k];
+  const f = await loadSettings();
+  ok(f.onboarded === false && f.seed > 0 && f.levels.includes('A1'), 'yeni kullanıcı: sihirbaz gösterilir, tohum üretilir');
+  ok(['clear', 'dark', 'color', 'solid'].includes(f.widgetBg) && f.exampleCount >= 1, 'yeni kullanıcı varsayılanları geçerli');
+
+  console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
+  process.exit(fails ? 1 : 0);
+})();

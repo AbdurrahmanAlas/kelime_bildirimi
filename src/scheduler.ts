@@ -1,7 +1,7 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import { Settings } from './storage';
-import { Word, exampleFor, exampleLangs, tx } from './words';
+import { Word, exampleFor, exampleLangs, txs } from './words';
 import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
 
@@ -54,7 +54,7 @@ export async function permissionGranted(): Promise<boolean> {
 //   altı:   The city is very safe.  |  Şehir çok güvenli.   (açıksa, genişletince tamamı görünür)
 const SEP = '  |  ';
 export function formatWord(w: Word, s: Settings) {
-  const title = s.langs.map((l) => tx(w, l)).join(SEP);
+  const title = s.langs.map((l) => txs(w, l, 28)).join(SEP);
   let body = '';
   if (s.showExamples) {
     const ex = exampleFor(w);

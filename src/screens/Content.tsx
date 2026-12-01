@@ -1,6 +1,7 @@
 import React from 'react';
 import { Alert, Text, View } from 'react-native';
-import { LANGS, LEVELS, LEVEL_LABEL, Lang, Level } from '../words';
+import { LANGS, Lang, Level } from '../words';
+import { LevelPicker } from '../LevelPicker';
 import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
 import { C } from '../theme';
 import { StyleSheet } from 'react-native';
@@ -56,13 +57,9 @@ export function Content({ st, t, update }: ScreenProps) {
 
       <Card icon="stats-chart" title="Seviye"
         hint={st.langs.some((l) => l === 'es' || l === 'fr')
-          ? "İspanyolca ve Fransızca seçiliyken 'Sık kullanılan 1000' kelimeleri gelmez (çevirileri henüz yok)."
-          : 'Bir ya da birkaç seviye seç'}>
-        <Row>
-          {LEVELS.map((lv) => (
-            <Chip key={lv} accent={t.accent} label={LEVEL_LABEL[lv]} on={st.levels.includes(lv)} onPress={() => toggleLevel(lv)} />
-          ))}
-        </Row>
+          ? 'İspanyolca ve Fransızca seçiliyken yalnızca A1-B2 kelimeleri gelir (diğer seviyelerde çevirileri henüz yok).'
+          : 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.'}>
+        <LevelPicker levels={st.levels} accent={t.accent} onToggle={toggleLevel} />
       </Card>
 
       <Card icon="albums" title="Ne gösterilsin?">

@@ -1,15 +1,19 @@
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
-import { LANGS, LEVEL_LABEL, WORDS, exampleFor, exampleLangs, hasAll, tx } from '../words';
+import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
-import { Card, ScreenHeader } from '../ui';
+import { Card, ScreenHeader, Segmented } from '../ui';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
 
-export function Library({ st, pro }: ScreenProps) {
+export function Library({ st, t, pro }: ScreenProps) {
   const [q, setQ] = useState('');
-  const pool = useMemo(() => WORDS.filter((w) => st.levels.includes(w.level) && hasAll(w, st.langs)), [st.levels]);
+  const [all, setAll] = useState(false); // false: seçili seviyeler, true: tüm kelimeler
+  const pool = useMemo(
+    () => WORDS.filter((w) => (all || st.levels.includes(w.level)) && hasAll(w, st.langs)),
+    [st.levels, st.langs, all],
+  );
   const shown = useMemo(() => {
     const needle = q.trim().toLowerCase();
     const list = needle
@@ -20,7 +24,11 @@ export function Library({ st, pro }: ScreenProps) {
 
   return (
     <>
-      <ScreenHeader title="Kelimeler" subtitle={`${pool.length} kelime · seçili seviyeler: ${st.levels.map((x) => (LEVEL_LABEL[x].split(' · ')[1] ?? 'Sık 1000')).join(', ')}`} />
+      <ScreenHeader title="Kelimeler" subtitle={`${pool.length} kelime · ${all ? 'tüm seviyeler' : 'seçili seviyeler: ' + st.levels.map((x) => LEVEL_SHORT[x]).join(', ')}`} />
+      <View style={{ marginBottom: 12 }}>
+        <Segmented accent={t.accent} value={all ? 'all' : 'sel'} onChange={(v) => setAll(v === 'all')}
+          options={[{ id: 'sel', label: 'Seçili seviyeler' }, { id: 'all', label: 'Tüm kelimeler' }]} />
+      </View>
       <TextInput
         value={q}
         onChangeText={setQ}
