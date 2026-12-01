@@ -1,0 +1,40 @@
+aid|yardım|Hilfe|The country received international aid.|Ülke uluslararası yardım aldı.|Das Land erhielt internationale Hilfe.
+allowance|ödenek, harçlık|Zuschuss|He gets a monthly allowance.|Aylık harçlık alıyor.|Er bekommt ein monatliches Taschengeld.
+antibiotic|antibiyotik|Antibiotikum|The doctor gave me an antibiotic.|Doktor bana antibiyotik verdi.|Der Arzt gab mir ein Antibiotikum.
+census|nüfus sayımı|Volkszählung|A census is held every ten years.|Nüfus sayımı on yılda bir yapılır.|Eine Volkszählung findet alle zehn Jahre statt.
+commuter|işe gidip gelen kişi|Pendler|Commuters spend hours on trains.|İşe gidip gelenler trenlerde saatler geçirir.|Pendler verbringen Stunden in Zügen.
+congestion|yoğunluk, tıkanıklık|Stau|Traffic congestion is a daily problem.|Trafik yoğunluğu günlük bir sorun.|Verkehrsstau ist ein tägliches Problem.
+conservation|koruma|Naturschutz|Wildlife conservation is vital.|Yaban hayatını koruma hayati önem taşır.|Der Naturschutz ist lebenswichtig.
+crime rate|suç oranı|Kriminalitätsrate|The crime rate has fallen.|Suç oranı düştü.|Die Kriminalitätsrate ist gesunken.
+dissertation|tez|Dissertation|She is writing her dissertation.|O tezini yazıyor.|Sie schreibt ihre Dissertation.
+domestic|yerli, ev içi|inländisch|Domestic flights are cheaper.|İç hat uçuşları daha ucuz.|Inlandsflüge sind billiger.
+drought-resistant|kuraklığa dayanıklı|dürreresistent|Farmers plant drought-resistant crops.|Çiftçiler kuraklığa dayanıklı ürünler eker.|Landwirte pflanzen dürreresistente Pflanzen.
+extinct|nesli tükenmiş|ausgestorben|Dinosaurs are extinct.|Dinozorlar nesli tükenmiş canlılardır.|Dinosaurier sind ausgestorben.
+famine|kıtlık, açlık|Hungersnot|The famine killed thousands.|Kıtlık binlerce kişiyi öldürdü.|Die Hungersnot tötete Tausende.
+fertile|verimli|fruchtbar|The valley has fertile soil.|Vadinin toprağı verimli.|Das Tal hat fruchtbaren Boden.
+flood|sel, taşkın|Überschwemmung|The flood destroyed many homes.|Sel birçok evi yıktı.|Die Überschwemmung zerstörte viele Häuser.
+glacier|buzul|Gletscher|The glacier is melting fast.|Buzul hızla eriyor.|Der Gletscher schmilzt schnell.
+graduate|mezun|Absolvent|She is a university graduate.|O üniversite mezunu.|Sie ist Universitätsabsolventin.
+heritage|miras|Erbe|The old town is a world heritage site.|Eski kent bir dünya mirası alanıdır.|Die Altstadt ist ein Weltkulturerbe.
+inequality|eşitsizlik|Ungleichheit|Income inequality is growing.|Gelir eşitsizliği artıyor.|Die Einkommensungleichheit wächst.
+mortgage|ipotek, konut kredisi|Hypothek|They took out a mortgage.|Konut kredisi çektiler.|Sie nahmen eine Hypothek auf.
+nuclear|nükleer|nuklear|The country has a nuclear power plant.|Ülkenin bir nükleer santrali var.|Das Land hat ein Atomkraftwerk.
+outbreak|salgın, patlak verme|Ausbruch|An outbreak of flu closed the school.|Grip salgını okulu kapattı.|Ein Grippeausbruch schloss die Schule.
+peninsula|yarımada|Halbinsel|Italy is a peninsula.|İtalya bir yarımadadır.|Italien ist eine Halbinsel.
+questionnaire|anket formu|Fragebogen|Please fill in the questionnaire.|Lütfen anket formunu doldurun.|Bitte füllen Sie den Fragebogen aus.
+refugee|mülteci|Flüchtling|Many refugees crossed the border.|Birçok mülteci sınırı geçti.|Viele Flüchtlinge überquerten die Grenze.
+revenue|gelir, hasılat|Einnahmen|Tourism brings in revenue.|Turizm gelir sağlar.|Der Tourismus bringt Einnahmen.
+subsidy|sübvansiyon|Subvention|Farmers receive a subsidy.|Çiftçiler sübvansiyon alır.|Landwirte erhalten eine Subvention.
+suburb|banliyö|Vorort|They live in a quiet suburb.|Sakin bir banliyöde yaşıyorlar.|Sie wohnen in einem ruhigen Vorort.
+sustainable development|sürdürülebilir kalkınma|nachhaltige Entwicklung|We need sustainable development.|Sürdürülebilir kalkınmaya ihtiyacımız var.|Wir brauchen eine nachhaltige Entwicklung.
+tuition|ders, öğretim|Unterricht|She gives private tuition in maths.|Özel matematik dersi veriyor.|Sie gibt Nachhilfe in Mathematik.
+turnover|ciro, personel devri|Umsatz|The firm's turnover doubled.|Firmanın cirosu iki katına çıktı.|Der Umsatz der Firma hat sich verdoppelt.
+undergraduate|lisans öğrencisi|Student|He is an undergraduate in law.|O hukuk lisans öğrencisi.|Er ist Student der Rechtswissenschaften.
+unanimous|oy birliğiyle|einstimmig|The decision was unanimous.|Karar oy birliğiyle alındı.|Die Entscheidung war einstimmig.
+welfare|refah, sosyal yardım|Wohlfahrt|The state pays welfare to the poor.|Devlet yoksullara sosyal yardım öder.|Der Staat zahlt den Armen Sozialhilfe.
+sewage|atık su|Abwasser|Sewage pollutes the river.|Atık su nehri kirletir.|Abwasser verschmutzt den Fluss.
+tsunami|tsunami|Tsunami|The tsunami hit the coast.|Tsunami kıyıya çarptı.|Der Tsunami traf die Küste.
+earthquake|deprem|Erdbeben|The earthquake destroyed many buildings.|Deprem birçok binayı yıktı.|Das Erdbeben zerstörte viele Gebäude.
+cultivate|ekmek, yetiştirmek|anbauen|Farmers cultivate wheat here.|Çiftçiler burada buğday yetiştirir.|Hier bauen Bauern Weizen an.
+irrigation|sulama|Bewässerung|Irrigation helps crops grow in dry areas.|Sulama kurak bölgelerde ürünlerin yetişmesine yardım eder.|Bewässerung hilft Pflanzen in trockenen Gebieten zu wachsen.
+solar panel|güneş paneli|Solarpanel|They installed a solar panel on the roof.|Çatıya güneş paneli taktılar.|Sie installierten ein Solarpanel auf dem Dach.

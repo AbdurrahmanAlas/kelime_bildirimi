@@ -1,0 +1,37 @@
+uncle|amca, dayı|Onkel|My uncle lives in Ankara.|Amcam Ankara'da yaşıyor.|Mein Onkel wohnt in Ankara.
+aunt|teyze, hala|Tante|My aunt cooks very well.|Teyzem çok güzel yemek yapar.|Meine Tante kocht sehr gut.
+baby|bebek|Baby|The baby is sleeping.|Bebek uyuyor.|Das Baby schläft.
+boy|erkek çocuk|Junge|The boy plays with a ball.|Erkek çocuk topla oynuyor.|Der Junge spielt mit einem Ball.
+girl|kız çocuk|Mädchen|The girl reads a book.|Kız çocuğu kitap okuyor.|Das Mädchen liest ein Buch.
+name|isim, ad|Name|My name is Ali.|Benim adım Ali.|Mein Name ist Ali.
+age|yaş|Alter|What is your age?|Yaşın kaç?|Wie alt bist du?
+family|aile|Familie|I have a big family.|Büyük bir ailem var.|Ich habe eine große Familie.
+breakfast table|kahvaltı sofrası|Frühstückstisch|The breakfast table is ready.|Kahvaltı sofrası hazır.|Der Frühstückstisch ist fertig.
+umbrella|şemsiye|Regenschirm|Take an umbrella; it is raining.|Şemsiye al; yağmur yağıyor.|Nimm einen Regenschirm; es regnet.
+clock|duvar saati|Uhr|The clock is on the wall.|Saat duvarda.|Die Uhr hängt an der Wand.
+watch|kol saati|Armbanduhr|He has a new watch.|Onun yeni bir kol saati var.|Er hat eine neue Armbanduhr.
+glass|bardak, cam|Glas|I need a glass of water.|Bir bardak suya ihtiyacım var.|Ich brauche ein Glas Wasser.
+cup|fincan|Tasse|She drinks tea from a cup.|O fincanla çay içer.|Sie trinkt Tee aus einer Tasse.
+plate|tabak|Teller|The plate is on the table.|Tabak masanın üstünde.|Der Teller steht auf dem Tisch.
+spoon|kaşık|Löffel|I eat soup with a spoon.|Çorbayı kaşıkla içerim.|Ich esse Suppe mit einem Löffel.
+fork|çatal|Gabel|Where is my fork?|Çatalım nerede?|Wo ist meine Gabel?
+knife|bıçak|Messer|Be careful with the knife.|Bıçakla dikkatli ol.|Sei vorsichtig mit dem Messer.
+box|kutu|Schachtel|The box is on the shelf.|Kutu rafta.|Die Schachtel steht im Regal.
+paper|kâğıt|Papier|I need a sheet of paper.|Bir kâğıda ihtiyacım var.|Ich brauche ein Blatt Papier.
+picture|resim, fotoğraf|Bild|There is a picture on the wall.|Duvarda bir resim var.|An der Wand hängt ein Bild.
+music|müzik|Musik|I listen to music every day.|Her gün müzik dinlerim.|Ich höre jeden Tag Musik.
+song|şarkı|Lied|This song is beautiful.|Bu şarkı güzel.|Dieses Lied ist schön.
+film|film|Film|We watch a film tonight.|Bu akşam bir film izliyoruz.|Wir sehen heute Abend einen Film.
+game|oyun|Spiel|The children love this game.|Çocuklar bu oyunu sever.|Die Kinder lieben dieses Spiel.
+ball|top|Ball|He kicks the ball.|O topa vurur.|Er tritt den Ball.
+sport|spor|Sport|I do sport on Sundays.|Pazar günleri spor yaparım.|Sonntags mache ich Sport.
+holiday|tatil|Urlaub|We are on holiday next week.|Gelecek hafta tatildeyiz.|Wir haben nächste Woche Urlaub.
+summer|yaz|Sommer|Summer is my favorite season.|Yaz en sevdiğim mevsim.|Der Sommer ist meine Lieblingsjahreszeit.
+winter|kış|Winter|It is cold in winter.|Kışın hava soğuktur.|Im Winter ist es kalt.
+spring|ilkbahar|Frühling|Flowers bloom in spring.|İlkbaharda çiçekler açar.|Im Frühling blühen die Blumen.
+autumn|sonbahar|Herbst|The leaves fall in autumn.|Sonbaharda yapraklar düşer.|Im Herbst fallen die Blätter.
+Monday|pazartesi|Montag|I work on Monday.|Pazartesi günü çalışırım.|Am Montag arbeite ich.
+Sunday|pazar (gün)|Sonntag|We rest on Sunday.|Pazar günü dinleniriz.|Am Sonntag ruhen wir uns aus.
+cold|soğuk algınlığı|Erkältung|I have a cold.|Soğuk algınlığım var.|Ich habe eine Erkältung.
+doctor|doktor|Arzt|The doctor is kind.|Doktor nazik.|Der Arzt ist freundlich.
+sick|hasta|krank|My son is sick today.|Oğlum bugün hasta.|Mein Sohn ist heute krank.

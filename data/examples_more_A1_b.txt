@@ -1,0 +1,17 @@
+uncle|My uncle lives in Ankara.|Amcam Ankara'da yaşıyor.
+aunt|My aunt cooks very well.|Teyzem çok güzel yemek yapar.
+baby|The baby is sleeping.|Bebek uyuyor.
+boy|The boy plays with a ball.|Erkek çocuk topla oynuyor.
+girl|The girl reads a book.|Kız çocuğu kitap okuyor.
+name|My name is Ali.|Benim adım Ali.
+age|What is your age?|Yaşın kaç?
+breakfast table|The breakfast table is ready.|Kahvaltı sofrası hazır.
+umbrella|Take an umbrella; it is raining.|Şemsiye al; yağmur yağıyor.
+clock|The clock is on the wall.|Saat duvarda.
+watch|He has a new watch.|Onun yeni bir kol saati var.
+cup|She drinks tea from a cup.|O fincanla çay içer.
+box|The box is on the shelf.|Kutu rafta.
+paper|I need a sheet of paper.|Bir kâğıda ihtiyacım var.
+ball|He kicks the ball.|O topa vurur.
+Sunday|We rest on Sunday.|Pazar günü dinleniriz.
+cold|I have a cold.|Soğuk algınlığım var.

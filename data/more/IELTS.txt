@@ -1,0 +1,62 @@
+abroad|yurt dışında|im Ausland|She studied abroad for two years.|İki yıl yurt dışında okudu.|Sie hat zwei Jahre im Ausland studiert.
+accommodation|konaklama|Unterkunft|We booked accommodation near the beach.|Plajın yakınında konaklama ayırttık.|Wir haben eine Unterkunft am Strand gebucht.
+adolescent|ergen|Jugendlicher|Adolescents need more sleep.|Ergenlerin daha fazla uykuya ihtiyacı var.|Jugendliche brauchen mehr Schlaf.
+agriculture|tarım|Landwirtschaft|Agriculture is important for the economy.|Tarım ekonomi için önemlidir.|Die Landwirtschaft ist wichtig für die Wirtschaft.
+architecture|mimari|Architektur|The city is famous for its architecture.|Şehir mimarisiyle ünlüdür.|Die Stadt ist berühmt für ihre Architektur.
+atmosphere|atmosfer, ortam|Atmosphäre|The café has a friendly atmosphere.|Kafenin samimi bir ortamı var.|Das Café hat eine freundliche Atmosphäre.
+biodiversity|biyoçeşitlilik|Artenvielfalt|Forests protect biodiversity.|Ormanlar biyoçeşitliliği korur.|Wälder schützen die Artenvielfalt.
+cuisine|mutfak (yemek kültürü)|Küche|Turkish cuisine is famous worldwide.|Türk mutfağı dünyaca ünlüdür.|Die türkische Küche ist weltberühmt.
+curriculum|müfredat|Lehrplan|The curriculum includes two foreign languages.|Müfredat iki yabancı dil içerir.|Der Lehrplan umfasst zwei Fremdsprachen.
+deforestation|ormansızlaşma|Abholzung|Deforestation destroys animal habitats.|Ormansızlaşma hayvanların yaşam alanlarını yok eder.|Die Abholzung zerstört Lebensräume von Tieren.
+demographic|nüfus bilimsel, demografik|demografisch|There is a major demographic shift.|Büyük bir demografik değişim var.|Es gibt einen großen demografischen Wandel.
+destination|varış noktası, destinasyon|Reiseziel|Italy is a popular holiday destination.|İtalya popüler bir tatil destinasyonu.|Italien ist ein beliebtes Urlaubsziel.
+disability|engellilik|Behinderung|The building is accessible to people with disabilities.|Bina engellilerin erişimine uygun.|Das Gebäude ist für Menschen mit Behinderung zugänglich.
+drought|kuraklık|Dürre|The drought destroyed the harvest.|Kuraklık ürünü yok etti.|Die Dürre zerstörte die Ernte.
+ecosystem|ekosistem|Ökosystem|Pollution damages the ecosystem.|Kirlilik ekosisteme zarar verir.|Verschmutzung schädigt das Ökosystem.
+emission|emisyon, salınım|Emission|Car emissions are rising.|Araç emisyonları artıyor.|Die Autoemissionen steigen.
+endangered|nesli tükenmekte olan|gefährdet|The tiger is an endangered species.|Kaplan nesli tükenmekte olan bir türdür.|Der Tiger ist eine gefährdete Art.
+enrol|kaydolmak|sich einschreiben|I enrolled in a language course.|Bir dil kursuna kaydoldum.|Ich habe mich für einen Sprachkurs eingeschrieben.
+erosion|erozyon|Erosion|Soil erosion is a serious problem.|Toprak erozyonu ciddi bir sorun.|Bodenerosion ist ein ernstes Problem.
+fossil fuel|fosil yakıt|fossiler Brennstoff|We must reduce fossil fuel use.|Fosil yakıt kullanımını azaltmalıyız.|Wir müssen den Verbrauch fossiler Brennstoffe senken.
+globalization|küreselleşme|Globalisierung|Globalization has changed trade.|Küreselleşme ticareti değiştirdi.|Die Globalisierung hat den Handel verändert.
+greenhouse gas|sera gazı|Treibhausgas|Cars produce greenhouse gases.|Arabalar sera gazı üretir.|Autos erzeugen Treibhausgase.
+habitat|yaşam alanı|Lebensraum|Forests are the habitat of many animals.|Ormanlar birçok hayvanın yaşam alanıdır.|Wälder sind der Lebensraum vieler Tiere.
+household|hane, aile|Haushalt|Every household received a leaflet.|Her haneye bir broşür ulaştı.|Jeder Haushalt erhielt ein Faltblatt.
+immigrant|göçmen|Einwanderer|Many immigrants work in the city.|Birçok göçmen şehirde çalışıyor.|Viele Einwanderer arbeiten in der Stadt.
+infrastructure|altyapı|Infrastruktur|The country needs better infrastructure.|Ülkenin daha iyi altyapıya ihtiyacı var.|Das Land braucht eine bessere Infrastruktur.
+landscape|manzara, peyzaj|Landschaft|The landscape is breathtaking.|Manzara nefes kesici.|Die Landschaft ist atemberaubend.
+literacy|okuryazarlık|Lese- und Schreibfähigkeit|Literacy rates have risen.|Okuryazarlık oranları yükseldi.|Die Alphabetisierungsrate ist gestiegen.
+lecture|ders, konferans|Vorlesung|The lecture lasted an hour.|Ders bir saat sürdü.|Die Vorlesung dauerte eine Stunde.
+nutrition|beslenme|Ernährung|Good nutrition is important for children.|İyi beslenme çocuklar için önemlidir.|Gute Ernährung ist für Kinder wichtig.
+obesity|obezite|Fettleibigkeit|Obesity is a growing problem.|Obezite büyüyen bir sorun.|Fettleibigkeit ist ein wachsendes Problem.
+overpopulation|aşırı nüfus|Überbevölkerung|Overpopulation puts pressure on resources.|Aşırı nüfus kaynaklar üzerinde baskı yaratır.|Überbevölkerung setzt die Ressourcen unter Druck.
+pedestrian|yaya|Fußgänger|Pedestrians use the zebra crossing.|Yayalar yaya geçidini kullanır.|Fußgänger benutzen den Zebrastreifen.
+pension|emekli maaşı|Rente|He lives on a small pension.|Küçük bir emekli maaşıyla geçiniyor.|Er lebt von einer kleinen Rente.
+plagiarism|intihal|Plagiat|Plagiarism is not allowed at university.|Üniversitede intihal yasaktır.|Plagiat ist an der Universität nicht erlaubt.
+poverty|yoksulluk|Armut|Many families live in poverty.|Birçok aile yoksulluk içinde yaşıyor.|Viele Familien leben in Armut.
+privacy|mahremiyet, gizlilik|Privatsphäre|Online privacy is important.|Çevrimiçi gizlilik önemlidir.|Die Privatsphäre im Internet ist wichtig.
+public transport|toplu taşıma|öffentliche Verkehrsmittel|I use public transport every day.|Her gün toplu taşıma kullanırım.|Ich benutze jeden Tag öffentliche Verkehrsmittel.
+recycling|geri dönüşüm|Recycling|Recycling reduces waste.|Geri dönüşüm atığı azaltır.|Recycling verringert den Müll.
+rural|kırsal|ländlich|He grew up in a rural area.|Kırsal bir bölgede büyüdü.|Er ist in einer ländlichen Gegend aufgewachsen.
+urban|kentsel|städtisch|Urban life is fast.|Kent hayatı hızlıdır.|Das städtische Leben ist schnell.
+scholarship|burs|Stipendium|She won a scholarship to study abroad.|Yurt dışında okumak için burs kazandı.|Sie gewann ein Stipendium für ein Auslandsstudium.
+shortage|kıtlık|Knappheit|There is a shortage of housing.|Konut sıkıntısı var.|Es gibt eine Wohnungsknappheit.
+sanitation|sağlık ve temizlik hizmetleri|Hygiene|Poor sanitation causes disease.|Kötü sağlık koşulları hastalığa yol açar.|Schlechte Hygiene verursacht Krankheiten.
+surveillance|gözetim|Überwachung|The shop uses video surveillance.|Dükkân kamera gözetimi kullanıyor.|Das Geschäft nutzt Videoüberwachung.
+tuition fee|öğrenim ücreti|Studiengebühr|Tuition fees are rising.|Öğrenim ücretleri artıyor.|Die Studiengebühren steigen.
+vaccination|aşılama|Impfung|Vaccination protects children.|Aşılama çocukları korur.|Impfung schützt Kinder.
+vegetarian|vejetaryen|Vegetarier|My sister is a vegetarian.|Kız kardeşim vejetaryen.|Meine Schwester ist Vegetarierin.
+wildlife|yaban hayatı|Tierwelt|The park protects local wildlife.|Park yerel yaban hayatını korur.|Der Park schützt die heimische Tierwelt.
+workforce|iş gücü|Arbeitskräfte|The workforce is getting older.|İş gücü yaşlanıyor.|Die Arbeitskräfte werden älter.
+volunteer|gönüllü|Freiwilliger|He works as a volunteer at the hospital.|Hastanede gönüllü olarak çalışıyor.|Er arbeitet freiwillig im Krankenhaus.
+remote work|uzaktan çalışma|Homeoffice|Remote work saves commuting time.|Uzaktan çalışma yol zamanından tasarruf ettirir.|Homeoffice spart Pendelzeit.
+carbon footprint|karbon ayak izi|CO2-Fußabdruck|We can reduce our carbon footprint.|Karbon ayak izimizi azaltabiliriz.|Wir können unseren CO2-Fußabdruck verringern.
+life expectancy|yaşam beklentisi|Lebenserwartung|Life expectancy has increased.|Yaşam beklentisi arttı.|Die Lebenserwartung ist gestiegen.
+standard of living|yaşam standardı|Lebensstandard|The standard of living is high here.|Burada yaşam standardı yüksek.|Der Lebensstandard ist hier hoch.
+peer pressure|akran baskısı|Gruppenzwang|Teenagers feel peer pressure.|Gençler akran baskısı hisseder.|Jugendliche spüren Gruppenzwang.
+work-life balance|iş-yaşam dengesi|Work-Life-Balance|A good work-life balance is important.|İyi bir iş-yaşam dengesi önemlidir.|Eine gute Work-Life-Balance ist wichtig.
+urbanization|kentleşme|Urbanisierung|Urbanization is changing the country.|Kentleşme ülkeyi değiştiriyor.|Die Urbanisierung verändert das Land.
+renewable energy|yenilenebilir enerji|erneuerbare Energie|Solar is a renewable energy source.|Güneş yenilenebilir bir enerji kaynağıdır.|Solarenergie ist eine erneuerbare Energiequelle.
+unemployment rate|işsizlik oranı|Arbeitslosenquote|The unemployment rate fell to five percent.|İşsizlik oranı yüzde beşe düştü.|Die Arbeitslosenquote sank auf fünf Prozent.
+climate change|iklim değişikliği|Klimawandel|Climate change affects everyone.|İklim değişikliği herkesi etkiler.|Der Klimawandel betrifft alle.
+global warming|küresel ısınma|globale Erwärmung|Global warming melts the glaciers.|Küresel ısınma buzulları eritir.|Die globale Erwärmung lässt die Gletscher schmelzen.

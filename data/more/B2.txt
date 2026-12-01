@@ -1,0 +1,77 @@
+achievement|başarı|Leistung|Winning the prize was a great achievement.|Ödülü kazanmak büyük bir başarıydı.|Den Preis zu gewinnen war eine große Leistung.
+alternative|alternatif|Alternative|We need an alternative plan.|Alternatif bir plana ihtiyacımız var.|Wir brauchen einen alternativen Plan.
+ambition|hırs, hedef|Ehrgeiz|Her ambition is to become a doctor.|Hedefi doktor olmak.|Ihr Ehrgeiz ist es, Ärztin zu werden.
+analysis|analiz|Analyse|The analysis shows a clear trend.|Analiz net bir eğilim gösteriyor.|Die Analyse zeigt einen klaren Trend.
+approach|yaklaşım|Ansatz|We need a new approach.|Yeni bir yaklaşıma ihtiyacımız var.|Wir brauchen einen neuen Ansatz.
+assumption|varsayım|Annahme|That is a false assumption.|Bu yanlış bir varsayım.|Das ist eine falsche Annahme.
+awareness|farkındalık|Bewusstsein|Awareness of the problem is growing.|Sorunla ilgili farkındalık artıyor.|Das Bewusstsein für das Problem wächst.
+benefit|fayda, yarar|Vorteil|Exercise has many benefits.|Egzersizin birçok faydası var.|Sport hat viele Vorteile.
+bias|önyargı|Voreingenommenheit|The report shows a clear bias.|Rapor açık bir önyargı gösteriyor.|Der Bericht zeigt eine deutliche Voreingenommenheit.
+campaign|kampanya|Kampagne|They started a campaign against waste.|İsrafa karşı bir kampanya başlattılar.|Sie starteten eine Kampagne gegen Verschwendung.
+capacity|kapasite|Kapazität|The hall has a capacity of 500.|Salonun kapasitesi 500 kişi.|Die Halle hat eine Kapazität von 500 Personen.
+concern|endişe, kaygı|Sorge|There is growing concern about prices.|Fiyatlar konusunda artan bir endişe var.|Es gibt wachsende Sorge wegen der Preise.
+conflict|çatışma, anlaşmazlık|Konflikt|The conflict lasted for years.|Çatışma yıllarca sürdü.|Der Konflikt dauerte Jahre.
+consumer|tüketici|Verbraucher|Consumers want lower prices.|Tüketiciler daha düşük fiyatlar istiyor.|Verbraucher wollen niedrigere Preise.
+contrast|zıtlık, karşıtlık|Kontrast|There is a sharp contrast between them.|Aralarında keskin bir zıtlık var.|Zwischen ihnen gibt es einen scharfen Kontrast.
+debate|tartışma, münazara|Debatte|The debate lasted two hours.|Tartışma iki saat sürdü.|Die Debatte dauerte zwei Stunden.
+demand|talep|Nachfrage|The demand for electric cars is rising.|Elektrikli araçlara talep artıyor.|Die Nachfrage nach Elektroautos steigt.
+dilemma|ikilem|Dilemma|She faced a difficult dilemma.|Zor bir ikilemle karşılaştı.|Sie stand vor einem schwierigen Dilemma.
+diversity|çeşitlilik|Vielfalt|The city values cultural diversity.|Şehir kültürel çeşitliliğe değer verir.|Die Stadt schätzt kulturelle Vielfalt.
+efficiency|verimlilik|Effizienz|We must improve efficiency.|Verimliliği artırmalıyız.|Wir müssen die Effizienz verbessern.
+emphasis|vurgu|Betonung|The teacher put emphasis on grammar.|Öğretmen dilbilgisine vurgu yaptı.|Der Lehrer legte die Betonung auf Grammatik.
+environment|çevre|Umwelt|We must protect the environment.|Çevreyi korumalıyız.|Wir müssen die Umwelt schützen.
+evaluation|değerlendirme|Bewertung|The evaluation takes two weeks.|Değerlendirme iki hafta sürer.|Die Bewertung dauert zwei Wochen.
+expense|gider, masraf|Ausgabe|Travel is our biggest expense.|Seyahat en büyük giderimiz.|Reisen ist unsere größte Ausgabe.
+factor|etken, faktör|Faktor|Price is an important factor.|Fiyat önemli bir etken.|Der Preis ist ein wichtiger Faktor.
+feature|özellik|Merkmal|The phone has many new features.|Telefonun birçok yeni özelliği var.|Das Handy hat viele neue Merkmale.
+flexible|esnek|flexibel|My working hours are flexible.|Çalışma saatlerim esnek.|Meine Arbeitszeiten sind flexibel.
+framework|çerçeve|Rahmen|The law sets a framework for trade.|Yasa ticaret için bir çerçeve çizer.|Das Gesetz setzt einen Rahmen für den Handel.
+generation|nesil|Generation|The younger generation uses apps daily.|Genç nesil her gün uygulama kullanır.|Die jüngere Generation nutzt täglich Apps.
+guarantee|garanti|Garantie|The watch has a two-year guarantee.|Saatin iki yıl garantisi var.|Die Uhr hat zwei Jahre Garantie.
+impact|etki|Auswirkung|The impact on prices was huge.|Fiyatlar üzerindeki etki çok büyüktü.|Die Auswirkung auf die Preise war enorm.
+improvement|gelişme, iyileşme|Verbesserung|There is a big improvement in his English.|İngilizcesinde büyük bir gelişme var.|Sein Englisch hat sich stark verbessert.
+independence|bağımsızlık|Unabhängigkeit|Teenagers want independence.|Gençler bağımsızlık ister.|Jugendliche wollen Unabhängigkeit.
+industry|sanayi, endüstri|Industrie|The car industry employs many people.|Otomobil sanayisi birçok kişiyi çalıştırır.|Die Autoindustrie beschäftigt viele Menschen.
+inflation|enflasyon|Inflation|Inflation is rising again.|Enflasyon yeniden yükseliyor.|Die Inflation steigt wieder.
+interview|mülakat, röportaj|Vorstellungsgespräch|I have a job interview tomorrow.|Yarın bir iş mülakatım var.|Ich habe morgen ein Vorstellungsgespräch.
+issue|konu, sorun|Problem|Climate change is a global issue.|İklim değişikliği küresel bir sorundur.|Der Klimawandel ist ein globales Problem.
+lack|eksiklik, yokluk|Mangel|There is a lack of clean water.|Temiz su eksikliği var.|Es gibt einen Mangel an sauberem Wasser.
+majority|çoğunluk|Mehrheit|The majority voted in favor.|Çoğunluk lehte oy kullandı.|Die Mehrheit stimmte dafür.
+method|yöntem|Methode|This method saves a lot of time.|Bu yöntem çok zaman kazandırır.|Diese Methode spart viel Zeit.
+minority|azınlık|Minderheit|A small minority disagreed.|Küçük bir azınlık aynı fikirde değildi.|Eine kleine Minderheit war anderer Meinung.
+motivation|motivasyon|Motivation|Motivation is the key to success.|Motivasyon başarının anahtarıdır.|Motivation ist der Schlüssel zum Erfolg.
+obstacle|engel|Hindernis|Lack of money is a big obstacle.|Para eksikliği büyük bir engel.|Geldmangel ist ein großes Hindernis.
+outcome|sonuç|Ergebnis|We are happy with the outcome.|Sonuçtan memnunuz.|Wir sind mit dem Ergebnis zufrieden.
+policy|politika, ilke|Politik|The company has a strict policy.|Şirketin katı bir politikası var.|Die Firma hat eine strenge Politik.
+priority|öncelik|Priorität|Safety is our first priority.|Güvenlik birinci önceliğimizdir.|Sicherheit hat für uns oberste Priorität.
+process|süreç|Prozess|Learning is a slow process.|Öğrenmek yavaş bir süreçtir.|Lernen ist ein langsamer Prozess.
+proposal|öneri, teklif|Vorschlag|They accepted my proposal.|Önerimi kabul ettiler.|Sie haben meinen Vorschlag angenommen.
+reputation|itibar|Ruf|The hotel has a good reputation.|Otelin iyi bir itibarı var.|Das Hotel hat einen guten Ruf.
+requirement|gereklilik, şart|Anforderung|A degree is a requirement for the job.|Diploma işin bir şartı.|Ein Abschluss ist eine Anforderung für die Stelle.
+reliable|güvenilir|zuverlässig|He is a reliable colleague.|O güvenilir bir iş arkadaşı.|Er ist ein zuverlässiger Kollege.
+shortage|kıtlık, yetersizlik|Mangel|There is a shortage of nurses.|Hemşire sıkıntısı var.|Es gibt einen Mangel an Krankenschwestern.
+source|kaynak|Quelle|Always check your sources.|Kaynaklarını her zaman kontrol et.|Überprüfe immer deine Quellen.
+standard|standart|Standard|The standard of service is high.|Hizmet standardı yüksek.|Der Standard des Services ist hoch.
+tendency|eğilim|Tendenz|There is a tendency to eat out more.|Daha sık dışarıda yeme eğilimi var.|Es gibt eine Tendenz, öfter auswärts zu essen.
+tension|gerilim|Spannung|There was tension in the room.|Odada bir gerilim vardı.|Im Raum herrschte Spannung.
+trend|eğilim, trend|Trend|Remote work is a growing trend.|Uzaktan çalışma yükselen bir trend.|Homeoffice ist ein wachsender Trend.
+unemployment|işsizlik|Arbeitslosigkeit|Unemployment is falling.|İşsizlik düşüyor.|Die Arbeitslosigkeit sinkt.
+value|değer|Wert|Honesty is an important value.|Dürüstlük önemli bir değerdir.|Ehrlichkeit ist ein wichtiger Wert.
+to accomplish|başarmak|erreichen|She accomplished all her goals.|Tüm hedeflerine ulaştı.|Sie hat alle ihre Ziele erreicht.
+to afford|karşılayabilmek|erschwinglich sein|Few people can afford such prices.|Çok az insan bu fiyatları karşılayabilir.|Nur wenige können sich solche Preise leisten.
+to approve|onaylamak|genehmigen|The board approved the plan.|Yönetim kurulu planı onayladı.|Der Vorstand genehmigte den Plan.
+to attract|çekmek|anziehen|The festival attracts many visitors.|Festival birçok ziyaretçi çeker.|Das Festival zieht viele Besucher an.
+to concentrate|odaklanmak|sich konzentrieren|I can't concentrate with this noise.|Bu gürültüde odaklanamıyorum.|Bei diesem Lärm kann ich mich nicht konzentrieren.
+to demonstrate|göstermek, kanıtlamak|zeigen|The study demonstrates a clear link.|Çalışma net bir bağlantı gösteriyor.|Die Studie zeigt einen klaren Zusammenhang.
+to determine|belirlemek|bestimmen|Test results determine your level.|Test sonuçları seviyeni belirler.|Die Testergebnisse bestimmen dein Niveau.
+to emphasize|vurgulamak|betonen|He emphasized the need for change.|Değişim ihtiyacını vurguladı.|Er betonte die Notwendigkeit der Veränderung.
+to establish|kurmak|gründen|They established the company in 1990.|Şirketi 1990'da kurdular.|Sie gründeten die Firma 1990.
+to estimate|tahmin etmek|schätzen|We estimate the cost at ten thousand.|Maliyeti on bin olarak tahmin ediyoruz.|Wir schätzen die Kosten auf zehntausend.
+to launch|başlatmak, piyasaya sürmek|einführen|They will launch a new product.|Yeni bir ürün piyasaya sürecekler.|Sie werden ein neues Produkt einführen.
+to participate|katılmak|teilnehmen|Everyone can participate in the game.|Herkes oyuna katılabilir.|Jeder kann am Spiel teilnehmen.
+to regulate|düzenlemek, denetlemek|regeln|The law regulates working hours.|Yasa çalışma saatlerini düzenler.|Das Gesetz regelt die Arbeitszeiten.
+to replace|değiştirmek, yerine koymak|ersetzen|We need to replace the old computer.|Eski bilgisayarı değiştirmeliyiz.|Wir müssen den alten Computer ersetzen.
+to resolve|çözmek|beilegen|They resolved the dispute quickly.|Anlaşmazlığı çabucak çözdüler.|Sie legten den Streit schnell bei.
+to reveal|ortaya çıkarmak|enthüllen|The report revealed serious problems.|Rapor ciddi sorunları ortaya çıkardı.|Der Bericht enthüllte ernste Probleme.
+to survive|hayatta kalmak|überleben|Few plants survive in the desert.|Çölde çok az bitki hayatta kalır.|In der Wüste überleben nur wenige Pflanzen.
+to tackle|ele almak, üstesinden gelmek|angehen|We must tackle this problem now.|Bu sorunu şimdi ele almalıyız.|Wir müssen dieses Problem jetzt angehen.

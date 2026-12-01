@@ -1,0 +1,56 @@
+advice|tavsiye, öğüt|Rat|She gave me good advice.|Bana iyi bir tavsiye verdi.|Sie gab mir einen guten Rat.
+attitude|tutum|Einstellung|His attitude has changed.|Tutumu değişti.|Seine Einstellung hat sich geändert.
+career|kariyer|Karriere|She wants a career in medicine.|Tıpta kariyer yapmak istiyor.|Sie will eine Karriere in der Medizin machen.
+challenge|zorluk, meydan okuma|Herausforderung|Learning German is a challenge.|Almanca öğrenmek bir meydan okumadır.|Deutsch zu lernen ist eine Herausforderung.
+chance|şans, fırsat|Chance|Give him a second chance.|Ona ikinci bir şans ver.|Gib ihm eine zweite Chance.
+comfortable|rahat|bequem|This chair is very comfortable.|Bu sandalye çok rahat.|Dieser Stuhl ist sehr bequem.
+competition|yarışma|Wettbewerb|She won the competition.|O yarışmayı kazandı.|Sie hat den Wettbewerb gewonnen.
+confidence|özgüven, güven|Selbstvertrauen|He speaks with confidence.|Özgüvenle konuşuyor.|Er spricht mit Selbstvertrauen.
+connection|bağlantı|Verbindung|The internet connection is slow.|İnternet bağlantısı yavaş.|Die Internetverbindung ist langsam.
+deadline|son tarih|Frist|The deadline is Friday.|Son tarih cuma.|Die Frist ist Freitag.
+disappointed|hayal kırıklığına uğramış|enttäuscht|I was disappointed with the result.|Sonuçtan hayal kırıklığına uğradım.|Ich war vom Ergebnis enttäuscht.
+employee|çalışan|Mitarbeiter|The company has fifty employees.|Şirketin elli çalışanı var.|Die Firma hat fünfzig Mitarbeiter.
+event|etkinlik, olay|Veranstaltung|The event starts at seven.|Etkinlik yedide başlıyor.|Die Veranstaltung beginnt um sieben.
+foreign|yabancı|fremd|She speaks three foreign languages.|O üç yabancı dil konuşuyor.|Sie spricht drei Fremdsprachen.
+guest|misafir|Gast|We have a guest tonight.|Bu akşam bir misafirimiz var.|Wir haben heute Abend einen Gast.
+income|gelir|Einkommen|Her income is low.|Onun geliri düşük.|Ihr Einkommen ist niedrig.
+journey|yolculuk|Reise|The journey took five hours.|Yolculuk beş saat sürdü.|Die Reise dauerte fünf Stunden.
+lifestyle|yaşam tarzı|Lebensstil|He has a healthy lifestyle.|Sağlıklı bir yaşam tarzı var.|Er hat einen gesunden Lebensstil.
+mood|ruh hali|Stimmung|I am in a good mood today.|Bugün keyfim yerinde.|Ich bin heute gut gelaunt.
+neighborhood|mahalle|Nachbarschaft|It is a quiet neighborhood.|Burası sakin bir mahalle.|Es ist eine ruhige Nachbarschaft.
+patient|hasta|Patient|The patient needs rest.|Hastanın dinlenmeye ihtiyacı var.|Der Patient braucht Ruhe.
+reason|neden, sebep|Grund|What is the reason for the delay?|Gecikmenin nedeni ne?|Was ist der Grund für die Verspätung?
+refund|geri ödeme, iade|Rückerstattung|I want a refund.|Para iadesi istiyorum.|Ich möchte eine Rückerstattung.
+review|inceleme, eleştiri|Bewertung|The film got good reviews.|Film iyi eleştiriler aldı.|Der Film bekam gute Bewertungen.
+schedule|program, takvim|Zeitplan|My schedule is full today.|Bugün programım dolu.|Mein Zeitplan ist heute voll.
+stress|stres|Stress|Exams cause a lot of stress.|Sınavlar çok stres yaratır.|Prüfungen verursachen viel Stress.
+suitcase|bavul|Koffer|My suitcase is too heavy.|Bavulum çok ağır.|Mein Koffer ist zu schwer.
+tourist|turist|Tourist|Many tourists visit the old town.|Birçok turist eski şehri ziyaret eder.|Viele Touristen besuchen die Altstadt.
+traffic|trafik|Verkehr|There is a lot of traffic.|Çok trafik var.|Es gibt viel Verkehr.
+trip|gezi, seyahat|Ausflug|We took a trip to the coast.|Sahile bir gezi yaptık.|Wir machten einen Ausflug an die Küste.
+view|manzara, görüş|Aussicht|The view from the hotel is great.|Otelden manzara harika.|Die Aussicht vom Hotel ist toll.
+weather forecast|hava durumu|Wetterbericht|The weather forecast says rain.|Hava durumu yağmur diyor.|Der Wetterbericht sagt Regen.
+to afford|gücü yetmek|sich leisten|I can't afford a new car.|Yeni bir arabaya gücüm yetmez.|Ich kann mir kein neues Auto leisten.
+to appear|görünmek, ortaya çıkmak|erscheinen|A message appeared on the screen.|Ekranda bir mesaj göründü.|Eine Nachricht erschien auf dem Bildschirm.
+to arrange|ayarlamak, düzenlemek|organisieren|She arranged a meeting.|O bir toplantı ayarladı.|Sie hat ein Treffen organisiert.
+to attend|katılmak, devam etmek|besuchen|I attend English classes.|İngilizce derslerine devam ediyorum.|Ich besuche Englischkurse.
+to borrow|ödünç almak|ausleihen|Can I borrow your pen?|Kalemini ödünç alabilir miyim?|Kann ich deinen Stift ausleihen?
+to cancel|iptal etmek|absagen|They cancelled the trip.|Geziyi iptal ettiler.|Sie haben die Reise abgesagt.
+to complain|şikâyet etmek|sich beschweren|He always complains about the food.|O hep yemekten şikâyet eder.|Er beschwert sich immer über das Essen.
+to depend|bağlı olmak|abhängen|It depends on the weather.|Hava durumuna bağlı.|Es hängt vom Wetter ab.
+to disagree|aynı fikirde olmamak|widersprechen|I disagree with you.|Seninle aynı fikirde değilim.|Ich widerspreche dir.
+to earn|kazanmak (para)|verdienen|She earns a good salary.|İyi bir maaş kazanıyor.|Sie verdient ein gutes Gehalt.
+to enjoy|keyif almak|genießen|We enjoyed the concert.|Konserden keyif aldık.|Wir haben das Konzert genossen.
+to fix|tamir etmek|reparieren|He fixed my bike.|O bisikletimi tamir etti.|Er hat mein Fahrrad repariert.
+to follow|takip etmek|folgen|Follow the signs to the station.|İstasyona kadar tabelaları takip et.|Folge den Schildern zum Bahnhof.
+to hurry|acele etmek|sich beeilen|Hurry up, we are late.|Acele et, geç kaldık.|Beeil dich, wir sind spät dran.
+to invite|davet etmek|einladen|I invited her to dinner.|Onu yemeğe davet ettim.|Ich habe sie zum Abendessen eingeladen.
+to lend|ödünç vermek|leihen|Could you lend me ten euros?|Bana on euro ödünç verebilir misin?|Könntest du mir zehn Euro leihen?
+to mention|söz etmek|erwähnen|He didn't mention the price.|Fiyattan söz etmedi.|Er hat den Preis nicht erwähnt.
+to realize|fark etmek|erkennen|I realized my mistake.|Hatamı fark ettim.|Ich habe meinen Fehler erkannt.
+to reduce|azaltmak|verringern|We must reduce the costs.|Maliyetleri azaltmalıyız.|Wir müssen die Kosten verringern.
+to rely|güvenmek, dayanmak|sich verlassen|You can rely on me.|Bana güvenebilirsin.|Du kannst dich auf mich verlassen.
+to repair|onarmak|reparieren|They repair old watches.|Eski saatleri onarırlar.|Sie reparieren alte Uhren.
+to search|aramak|suchen|I search for a job online.|İnternette iş arıyorum.|Ich suche online nach einer Stelle.
+to solve|çözmek|lösen|She solved the problem quickly.|Sorunu hızla çözdü.|Sie hat das Problem schnell gelöst.
+to waste|israf etmek|verschwenden|Don't waste your time.|Zamanını boşa harcama.|Verschwende deine Zeit nicht.

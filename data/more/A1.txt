@@ -1,0 +1,66 @@
+breakfast|kahvaltı|Frühstück|I eat breakfast at eight.|Saat sekizde kahvaltı yaparım.|Ich esse um acht Uhr Frühstück.
+lunch|öğle yemeği|Mittagessen|Lunch is at noon.|Öğle yemeği öğlen.|Das Mittagessen ist um zwölf Uhr.
+dinner|akşam yemeği|Abendessen|We have dinner together.|Akşam yemeğini birlikte yeriz.|Wir essen zusammen zu Abend.
+rice|pirinç, pilav|Reis|I like rice with chicken.|Tavuklu pilavı severim.|Ich mag Reis mit Hähnchen.
+chicken|tavuk|Hähnchen|The chicken is very tasty.|Tavuk çok lezzetli.|Das Hähnchen ist sehr lecker.
+soup|çorba|Suppe|The soup is hot.|Çorba sıcak.|Die Suppe ist heiß.
+salad|salata|Salat|She makes a fresh salad.|O taze bir salata yapar.|Sie macht einen frischen Salat.
+sugar|şeker|Zucker|I take tea without sugar.|Çayı şekersiz içerim.|Ich trinke Tee ohne Zucker.
+salt|tuz|Salz|Please pass the salt.|Lütfen tuzu uzat.|Bitte reich mir das Salz.
+juice|meyve suyu|Saft|He drinks orange juice.|O portakal suyu içer.|Er trinkt Orangensaft.
+banana|muz|Banane|The banana is yellow.|Muz sarıdır.|Die Banane ist gelb.
+orange|portakal|Orange|I eat an orange every day.|Her gün bir portakal yerim.|Ich esse jeden Tag eine Orange.
+tomato|domates|Tomate|The tomato is red.|Domates kırmızıdır.|Die Tomate ist rot.
+potato|patates|Kartoffel|We cook potatoes for dinner.|Akşam yemeğinde patates pişiriz.|Wir kochen Kartoffeln zum Abendessen.
+kitchen|mutfak|Küche|My mother is in the kitchen.|Annem mutfakta.|Meine Mutter ist in der Küche.
+bathroom|banyo|Badezimmer|The bathroom is small.|Banyo küçük.|Das Badezimmer ist klein.
+garden|bahçe|Garten|The garden is full of flowers.|Bahçe çiçeklerle dolu.|Der Garten ist voller Blumen.
+phone|telefon|Telefon|My phone is on the table.|Telefonum masanın üstünde.|Mein Telefon liegt auf dem Tisch.
+key|anahtar|Schlüssel|I lost my key.|Anahtarımı kaybettim.|Ich habe meinen Schlüssel verloren.
+bag|çanta|Tasche|Her bag is heavy.|Çantası ağır.|Ihre Tasche ist schwer.
+shoe|ayakkabı|Schuh|These shoes are new.|Bu ayakkabılar yeni.|Diese Schuhe sind neu.
+shirt|gömlek|Hemd|He wears a white shirt.|O beyaz bir gömlek giyer.|Er trägt ein weißes Hemd.
+hat|şapka|Hut|She has a big hat.|Onun büyük bir şapkası var.|Sie hat einen großen Hut.
+head|baş, kafa|Kopf|My head hurts.|Başım ağrıyor.|Mein Kopf tut weh.
+hand|el|Hand|Wash your hands.|Ellerini yıka.|Wasch dir die Hände.
+eye|göz|Auge|She has blue eyes.|Onun mavi gözleri var.|Sie hat blaue Augen.
+brother|erkek kardeş, ağabey|Bruder|My brother is tall.|Erkek kardeşim uzun boylu.|Mein Bruder ist groß.
+sister|kız kardeş, abla|Schwester|My sister likes music.|Kız kardeşim müziği sever.|Meine Schwester mag Musik.
+son|oğul|Sohn|Their son is five years old.|Oğulları beş yaşında.|Ihr Sohn ist fünf Jahre alt.
+daughter|kız evlat|Tochter|Her daughter goes to school.|Kızı okula gidiyor.|Ihre Tochter geht zur Schule.
+grandmother|büyükanne, nine|Großmutter|My grandmother tells nice stories.|Büyükannem güzel hikâyeler anlatır.|Meine Großmutter erzählt schöne Geschichten.
+neighbor|komşu|Nachbar|Our neighbor is very kind.|Komşumuz çok nazik.|Unser Nachbar ist sehr freundlich.
+shop|dükkân, mağaza|Geschäft|The shop opens at nine.|Dükkân dokuzda açılır.|Das Geschäft öffnet um neun Uhr.
+market|pazar|Markt|We buy vegetables at the market.|Pazardan sebze alırız.|Wir kaufen Gemüse auf dem Markt.
+hospital|hastane|Krankenhaus|The hospital is near here.|Hastane buraya yakın.|Das Krankenhaus ist in der Nähe.
+airport|havalimanı|Flughafen|The airport is far away.|Havalimanı çok uzakta.|Der Flughafen ist weit weg.
+to buy|satın almak|kaufen|I want to buy a new bag.|Yeni bir çanta almak istiyorum.|Ich möchte eine neue Tasche kaufen.
+to open|açmak|öffnen|Please open the door.|Lütfen kapıyı aç.|Bitte öffne die Tür.
+to close|kapatmak|schließen|He closes the window.|O pencereyi kapatır.|Er schließt das Fenster.
+to walk|yürümek|gehen|I walk to school.|Okula yürüyerek giderim.|Ich gehe zu Fuß zur Schule.
+to run|koşmak|rennen|The children run in the park.|Çocuklar parkta koşar.|Die Kinder rennen im Park.
+to cook|yemek pişirmek|kochen|My father likes to cook.|Babam yemek pişirmeyi sever.|Mein Vater kocht gern.
+to sing|şarkı söylemek|singen|She sings every morning.|O her sabah şarkı söyler.|Sie singt jeden Morgen.
+to play|oynamak|spielen|The boys play football.|Erkek çocuklar futbol oynar.|Die Jungen spielen Fußball.
+to wait|beklemek|warten|Please wait here.|Lütfen burada bekle.|Bitte warte hier.
+to live|yaşamak, oturmak|wohnen|I live in Istanbul.|İstanbul'da yaşıyorum.|Ich wohne in Istanbul.
+to give|vermek|geben|Give me the book, please.|Bana kitabı ver lütfen.|Gib mir bitte das Buch.
+to take|almak, götürmek|nehmen|Take your umbrella.|Şemsiyeni al.|Nimm deinen Regenschirm.
+to ask|sormak|fragen|I ask the teacher a question.|Öğretmene bir soru sorarım.|Ich stelle dem Lehrer eine Frage.
+to answer|cevaplamak|antworten|Please answer the phone.|Lütfen telefona cevap ver.|Bitte geh ans Telefon.
+to like|hoşlanmak, sevmek|mögen|I like this song.|Bu şarkıyı seviyorum.|Ich mag dieses Lied.
+to wash|yıkamak|waschen|She washes the dishes.|O bulaşıkları yıkar.|Sie wäscht das Geschirr ab.
+to sit|oturmak|sitzen|Sit here, please.|Lütfen buraya otur.|Setz dich bitte hierher.
+to stand|ayakta durmak|stehen|He stands near the door.|O kapının yanında durur.|Er steht neben der Tür.
+tall|uzun boylu|groß|My father is tall.|Babam uzun boyludur.|Mein Vater ist groß.
+short|kısa, kısa boylu|kurz|The film is short.|Film kısa.|Der Film ist kurz.
+cheap|ucuz|billig|This bag is cheap.|Bu çanta ucuz.|Diese Tasche ist billig.
+expensive|pahalı|teuer|The car is expensive.|Araba pahalı.|Das Auto ist teuer.
+clean|temiz|sauber|The room is clean.|Oda temiz.|Das Zimmer ist sauber.
+dirty|kirli|schmutzig|My shoes are dirty.|Ayakkabılarım kirli.|Meine Schuhe sind schmutzig.
+full|dolu|voll|The glass is full.|Bardak dolu.|Das Glas ist voll.
+empty|boş|leer|The box is empty.|Kutu boş.|Die Schachtel ist leer.
+here|burada|hier|I am here.|Ben buradayım.|Ich bin hier.
+there|orada|dort|The book is there.|Kitap orada.|Das Buch ist dort.
+left|sol|links|Turn left at the corner.|Köşeden sola dön.|Biegen Sie an der Ecke links ab.
+right|sağ|rechts|The bank is on the right.|Banka sağda.|Die Bank ist rechts.

@@ -1,0 +1,37 @@
+aid|The country received international aid.|Ülke uluslararası yardım aldı.
+allowance|He gets a monthly allowance.|Aylık harçlık alıyor.
+antibiotic|The doctor gave me an antibiotic.|Doktor bana antibiyotik verdi.
+census|A census is held every ten years.|Nüfus sayımı on yılda bir yapılır.
+commuter|Commuters spend hours on trains.|İşe gidip gelenler trenlerde saatler geçirir.
+congestion|Traffic congestion is a daily problem.|Trafik yoğunluğu günlük bir sorun.
+conservation|Wildlife conservation is vital.|Yaban hayatını koruma hayati önem taşır.
+crime rate|The crime rate has fallen.|Suç oranı düştü.
+dissertation|She is writing her dissertation.|O tezini yazıyor.
+drought-resistant|Farmers plant drought-resistant crops.|Çiftçiler kuraklığa dayanıklı ürünler eker.
+famine|The famine killed thousands.|Kıtlık binlerce kişiyi öldürdü.
+fertile|The valley has fertile soil.|Vadinin toprağı verimli.
+flood|The flood destroyed many homes.|Sel birçok evi yıktı.
+glacier|The glacier is melting fast.|Buzul hızla eriyor.
+graduate|She is a university graduate.|O üniversite mezunu.
+heritage|The old town is a world heritage site.|Eski kent bir dünya mirası alanıdır.
+inequality|Income inequality is growing.|Gelir eşitsizliği artıyor.
+mortgage|They took out a mortgage.|Konut kredisi çektiler.
+nuclear|The country has a nuclear power plant.|Ülkenin bir nükleer santrali var.
+outbreak|An outbreak of flu closed the school.|Grip salgını okulu kapattı.
+peninsula|Italy is a peninsula.|İtalya bir yarımadadır.
+questionnaire|Please fill in the questionnaire.|Lütfen anket formunu doldurun.
+refugee|Many refugees crossed the border.|Birçok mülteci sınırı geçti.
+revenue|Tourism brings in revenue.|Turizm gelir sağlar.
+subsidy|Farmers receive a subsidy.|Çiftçiler sübvansiyon alır.
+suburb|They live in a quiet suburb.|Sakin bir banliyöde yaşıyorlar.
+sustainable development|We need sustainable development.|Sürdürülebilir kalkınmaya ihtiyacımız var.
+tuition|She gives private tuition in maths.|Özel matematik dersi veriyor.
+turnover|The firm's turnover doubled.|Firmanın cirosu iki katına çıktı.
+undergraduate|He is an undergraduate in law.|O hukuk lisans öğrencisi.
+welfare|The state pays welfare to the poor.|Devlet yoksullara sosyal yardım öder.
+sewage|Sewage pollutes the river.|Atık su nehri kirletir.
+tsunami|The tsunami hit the coast.|Tsunami kıyıya çarptı.
+earthquake|The earthquake destroyed many buildings.|Deprem birçok binayı yıktı.
+cultivate|Farmers cultivate wheat here.|Çiftçiler burada buğday yetiştirir.
+irrigation|Irrigation helps crops grow in dry areas.|Sulama kurak bölgelerde ürünlerin yetişmesine yardım eder.
+solar panel|They installed a solar panel on the roof.|Çatıya güneş paneli taktılar.

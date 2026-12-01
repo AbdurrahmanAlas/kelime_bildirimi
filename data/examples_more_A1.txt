@@ -1,0 +1,23 @@
+chicken|The chicken is very tasty.|Tavuk çok lezzetli.
+salad|She makes a fresh salad.|O taze bir salata yapar.
+juice|He drinks orange juice.|O portakal suyu içer.
+banana|The banana is yellow.|Muz sarıdır.
+orange|I eat an orange every day.|Her gün bir portakal yerim.
+kitchen|My mother is in the kitchen.|Annem mutfakta.
+bathroom|The bathroom is small.|Banyo küçük.
+phone|My phone is on the table.|Telefonum masanın üstünde.
+brother|My brother is tall.|Erkek kardeşim uzun boylu.
+sister|My sister likes music.|Kız kardeşim müziği sever.
+son|Their son is five years old.|Oğulları beş yaşında.
+daughter|Her daughter goes to school.|Kızı okula gidiyor.
+grandmother|My grandmother tells nice stories.|Büyükannem güzel hikâyeler anlatır.
+neighbor|Our neighbor is very kind.|Komşumuz çok nazik.
+to like|I like this song.|Bu şarkıyı seviyorum.
+to sit|Sit here, please.|Lütfen buraya otur.
+to stand|He stands near the door.|O kapının yanında durur.
+tall|My father is tall.|Babam uzun boyludur.
+short|The film is short.|Film kısa.
+clean|The room is clean.|Oda temiz.
+dirty|My shoes are dirty.|Ayakkabılarım kirli.
+full|The glass is full.|Bardak dolu.
+empty|The box is empty.|Kutu boş.

@@ -1,0 +1,12 @@
+vocabulary|kelime hazinesi|Wortschatz|Reading improves your vocabulary.|Okumak kelime hazneni geliştirir.|Lesen verbessert deinen Wortschatz.
+pollutant|kirletici|Schadstoff|Factories release pollutants into the air.|Fabrikalar havaya kirletici salar.|Fabriken setzen Schadstoffe in die Luft frei.
+landfill|çöp depolama alanı|Mülldeponie|Most waste ends up in landfill.|Çöpün çoğu depolama alanlarında son bulur.|Der meiste Müll landet auf der Mülldeponie.
+poacher|kaçak avcı|Wilderer|The poacher was caught by rangers.|Kaçak avcı korucular tarafından yakalandı.|Der Wilderer wurde von den Rangern gefasst.
+vaccine|aşı|Impfstoff|Scientists developed a new vaccine.|Bilim insanları yeni bir aşı geliştirdi.|Wissenschaftler entwickelten einen neuen Impfstoff.
+epidemic|salgın|Epidemie|The epidemic spread quickly.|Salgın hızla yayıldı.|Die Epidemie breitete sich schnell aus.
+diet|beslenme düzeni, diyet|Ernährung|A balanced diet keeps you healthy.|Dengeli beslenme seni sağlıklı tutar.|Eine ausgewogene Ernährung hält dich gesund.
+wage|ücret|Lohn|The minimum wage was raised.|Asgari ücret artırıldı.|Der Mindestlohn wurde erhöht.
+broadband|geniş bant internet|Breitband|Rural areas lack broadband.|Kırsal bölgelerde geniş bant internet yok.|Ländlichen Gebieten fehlt Breitband.
+generation gap|kuşak çatışması|Generationenkonflikt|The generation gap causes misunderstandings.|Kuşak çatışması yanlış anlamalara yol açar.|Der Generationenkonflikt führt zu Missverständnissen.
+cosmopolitan|kozmopolit|kosmopolitisch|London is a cosmopolitan city.|Londra kozmopolit bir şehirdir.|London ist eine kosmopolitische Stadt.
+residential|konut amaçlı|Wohn-|This is a residential area.|Burası bir konut bölgesi.|Das ist ein Wohngebiet.
