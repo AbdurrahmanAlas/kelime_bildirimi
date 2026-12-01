@@ -1,3 +1,5 @@
+> Yayınlanan sürüm: `docs/privacy.html` (GitHub Pages). Metni değiştirirsen o dosyayı da güncelle.
+
 # Gizlilik Politikası — Kelime Widget
 
 Son güncelleme: 27 Kasım 2026
