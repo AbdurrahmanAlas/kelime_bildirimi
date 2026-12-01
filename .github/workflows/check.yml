@@ -1,0 +1,28 @@
+name: Kontrol (ücretsiz)
+
+# Her gönderimde çalışır. Expo build hakkı harcamaz.
+# Expo'da build başlatmadan önce bu kontrolün yeşil olduğundan emin ol.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tip, veri ve mantık testleri
+        run: npm run verify
+      - name: Android paketleme (Metro)
+        run: npx expo export --platform android --output-dir /tmp/export
+      - name: Native proje üretimi (expo prebuild)
+        run: npx expo prebuild --platform android --no-install
+      - name: Manifest kontrolü
+        run: node scripts/check_manifest.js
