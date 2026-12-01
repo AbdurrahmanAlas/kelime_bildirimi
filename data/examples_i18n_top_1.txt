@@ -1,0 +1,199 @@
+clearly|Er spricht sehr deutlich.||
+explain|Kannst du mir das erklären?||
+guy|Er ist ein netter Kerl.||
+candidate|Er ist ein guter Kandidat für die Stelle.||
+address|Wie lautet deine Adresse?||
+heavy|Diese Tasche ist sehr schwer.||
+agent|Er arbeitet als Reiseagent.||
+agency|Die Agentur hilft Touristen.||
+area|Dieser Bereich ist sehr ruhig.||
+get|Ich bekomme jede Woche einen Brief.||
+american|Er ist ein amerikanischer Sänger.||
+main|Die Hauptstraße ist gesperrt.||
+analysis|Die Analyse zeigt ein klares Ergebnis.||
+however|Es gefällt mir. Es ist jedoch teuer.||
+agreement|Sie haben die Vereinbarung gestern unterschrieben.||
+deal|Das war ein guter Deal.||
+call|Bitte ruf mich heute Abend an.||
+between|Das Geschäft liegt zwischen der Bank und der Schule.||
+among|Sie gehört unter die besten Schüler.||
+land|Der Bauer besitzt viel Land.||
+behind|Der Hund ist hinter der Tür.||
+increase|Die Preise erhöhen sich jedes Jahr.||
+indeed|Das ist tatsächlich eine großartige Idee.||
+actually|Eigentlich mag ich keinen Kaffee.||
+hang|Häng deinen Mantel am Haken auf.||
+fire|Das Feuer ist sehr heiß.||
+lawyer|Mein Onkel ist Anwalt.||
+attorney|Der Anwalt sprach mit dem Richter.||
+also|Ich spreche auch Deutsch.||
+leave|Wir verlassen das Haus um sieben Uhr.||
+few|Ich habe hier nur wenige Freunde.||
+less|Jetzt trinke ich weniger Kaffee.||
+leg|Mein Bein tut weh.||
+care|Sie kümmert sich um die Pflege ihrer Mutter.||
+look|Sieh dir dieses Bild an.||
+bank|Am Montag gehe ich zur Bank.||
+bar|Wir haben uns in einer Bar getroffen.||
+fail|Du darfst in der Prüfung nicht scheitern.||
+else|Möchtest du noch etwas anderes?||
+capital|Ankara ist die Hauptstadt der Türkei.||
+begin|Der Unterricht beginnt um neun Uhr.||
+baby|Das Baby schläft.||
+determine|Wir müssen die Ursache bestimmen.||
+identify|Kannst du diese Pflanze identifizieren?||
+indicate|Das Schild gibt den Ausgang an.||
+information|Ich brauche mehr Informationen.||
+knowledge|Wissen ist Macht.||
+know|Ich weiß, dass du recht hast.||
+building|Dieses Gebäude ist sehr hoch.||
+anything|Brauchst du irgendetwas?||
+individual|Jeder ist individuell anders.||
+finish|Ich beende die Arbeit heute.||
+along|Wir sind den Fluss entlang gelaufen.||
+find|Ich finde dieses Buch sehr nützlich.||
+growth|Das Wachstum der Stadt ist schnell.||
+grow|Kinder wachsen schnell.||
+live|Ich sehe mir die Live-Sendung an.||
+employee|Er ist ein neuer Mitarbeiter.||
+hit|Der Ball schlug gegen das Fenster.||
+environmental|Umweltbezogene Probleme nehmen zu.||
+couple|Das Paar ist sehr glücklich.||
+line|Bitte bleib hinter der Linie.||
+kid|Das Kind spielt im Garten.||
+majority|Die Menschen stimmen mehrheitlich zu.||
+lot|Ich habe viel Arbeit.||
+many|Hier wohnen viele Menschen.||
+because|Ich bleibe zu Hause, weil es regnet.||
+better|Dieses hier ist besser.||
+include|Im Preis ist das Frühstück enthalten.||
+including|Alle kamen, einschließlich meines Onkels.||
+case|Das ist ein schwieriger Fall.||
+behavior|Sein Verhalten ist seltsam.||
+change|Ich möchte mein Leben ändern.||
+democrat|Er ist ein Demokrat.||
+democratic|Es ist ein demokratisches Land.||
+degree|Draußen sind es dreißig Grad.||
+magazine|Ich lese jeden Monat ein Magazin.||
+deep|Der See ist sehr tief.||
+course|Ich besuche einen Englischkurs.||
+continue|Bitte mach mit deiner Geschichte weiter.||
+another|Kann ich noch eine Tasse Tee haben?||
+attention|Bitte schenk uns deine Aufmerksamkeit.||
+consider|Erwäge diese Idee sorgfältig.||
+listen|Hör der Musik zu.||
+born|Ich bin in Istanbul geboren.||
+east|Die Sonne geht im Osten auf.||
+fill|Füll das Glas mit Wasser.||
+beat|Unsere Mannschaft hat sie geschlagen.||
+feeling|Ich habe ein gutes Gefühl dabei.||
+hear|Ich kann dich nicht hören.||
+fall|Fall nicht vom Stuhl.||
+low|Der Preis ist niedrig.||
+drop|Lass das Glas nicht fallen.||
+effect|Das Medikament hat eine schnelle Wirkung.||
+if|Wenn es regnet, bleiben wir zu Hause.||
+add|Füge dem Tee etwas Zucker hinzu.||
+economic|Wir haben ein wirtschaftliches Problem.||
+least|Er hat am wenigsten Zeit.||
+best|Er spielt am besten.||
+finally|Endlich sind wir zu Hause angekommen.||
+industry|Die Autoindustrie ist groß.||
+boy|Der Junge ist neun Jahre alt.||
+brother|Mein Bruder wohnt in Deutschland.||
+early|Ich stehe früh auf.||
+impact|Der Film hatte große Auswirkungen auf mich.||
+affect|Das Wetter beeinflusst meine Stimmung.||
+around|Sie sitzen um den Tisch.||
+home|Ich gehe jetzt heim.||
+marriage|Ihre Ehe ist glücklich.||
+act|Denk nach, bevor du handelst.||
+action|Jetzt brauchen wir Aktion.||
+activity|Schwimmen ist meine Lieblingsaktivität.||
+interest|Die Bank zahlt Zinsen.||
+but|Ich bin müde, aber glücklich.||
+factor|Der Preis ist ein wichtiger Faktor.||
+different|Wir denken anders.||
+federal|Das ist ein föderales Gesetz.||
+final|Das Finale ist morgen.||
+cup|Ich trinke eine Tasse Kaffee.||
+firm|Er arbeitet bei einer Firma.||
+fund|Sie haben einen Fonds für die Schule gegründet.||
+form|Bitte fülle dieses Formular aus.||
+gas|Das Gas ist teuer.||
+late|Ich komme zu spät zur Schule.||
+development|Die Entwicklung der Stadt ist schnell.||
+develop|Sie entwickeln neue Technologie.||
+come|Komm heute Abend zu mir.||
+general|Das ist allgemein bekannt.||
+large|Es ist ein großes Zimmer.||
+fact|Das ist eine Tatsache.||
+back|Ich bin bald zurück.||
+bring|Bring deinen Freund zur Party mit.||
+as|Er arbeitet als Lehrer.||
+enter|Bitte betritt den Raum.||
+go|Lass uns nach Hause gehen.||
+according|Nach ihm stimmt das.||
+appear|Die Sonne erscheint hinter den Wolken.||
+image|Das Bild ist sehr klar.||
+group|Wir lernen in einer Gruppe.||
+laugh|Sie lachen über seine Witze.||
+about|Dieses Buch ist über Tiere.||
+great|Das ist eine großartige Idee.||
+disease|Diese Krankheit ist gefährlich.||
+air|Die Luft ist hier frisch.||
+imagine|Stell dir vor, du bist am Strand.||
+animal|Die Katze ist ein kleines Tier.||
+every|Ich rufe jeden Tag meine Mutter an.||
+each|Jede Schülerin hat ein Buch.||
+anyway|Trotzdem lass uns weitermachen.||
+both|Beide sind Ärzte.||
+everything|Alles ist bereit.||
+all|Alle Schüler sind hier.||
+anywhere|Du kannst überall sitzen.||
+any|Hast du irgendwelche Fragen?||
+everybody|Alle mögen Musik.||
+everyone|Alle sind hier.||
+account|Ich habe ein Bankkonto eröffnet.||
+ever|Warst du jemals in Paris?||
+feel|Ich fühle mich sehr glücklich.||
+cell|Die Zelle ist sehr klein.||
+inside|Die Katze bleibt innen im Haus.||
+into|Er ging ins Zimmer hinein.||
+forward|Bitte geh nach vorne.||
+light|Mach das Licht an.||
+let|Lass mich dir helfen.||
+contain|Diese Kiste enthält Bücher.||
+involve|Der Job beinhaltet viele Reisen.||
+for|Dieses Geschenk ist für dich.||
+in|Das Buch ist in der Tasche.||
+claim|Er behauptet, dass er recht hat.||
+concern|Sicherheit ist unser wichtigstes Anliegen.||
+first|Das ist mein erster Besuch.||
+believe|Ich glaube dir.||
+human|Jeder Mensch braucht Wasser.||
+build|Sie bauen Häuser.||
+business|Er hat ein kleines Geschäft.||
+fine|Das Wetter ist heute in Ordnung.||
+improve|Ich möchte mein Englisch verbessern.||
+allow|Hunde sind hier nicht erlaubt.||
+ability|Sie hat die Fähigkeit, schnell zu lernen.||
+accept|Bitte akzeptiere mein Geschenk.||
+admit|Er gab seinen Fehler zu.||
+campaign|Sie haben eine neue Kampagne gestartet.||
+blood|Blut ist rot.||
+cancer|Krebsforschung ist wichtig.||
+close|Bitte schließ die Tür.||
+character|Er hat einen starken Charakter.||
+dark|Draußen ist es dunkel.||
+decide|Ich kann mich nicht entscheiden.||
+career|Sie hat eine erfolgreiche Karriere.||
+against|Wir haben gegen sie gespielt.||
+compare|Vergleiche diese beiden Bücher.||
+across|Er wohnt direkt gegenüber.||
+card|Ich habe mit Karte bezahlt.||
+join|Schließ dich uns zum Abendessen an.||
+agree|Ich stimme dir zu.||
+fight|Sie streiten ständig.||
+lose|Verlier deine Schlüssel nicht.||
+loss|Die Firma meldete einen großen Verlust.||

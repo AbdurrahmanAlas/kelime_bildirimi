@@ -19,3 +19,8 @@ Yapılacaklar: ana ekran/kilit ekranı widget'ı, büyük kelime listesi, EAS Bu
 
 iOS için Apple Developer hesabı gerekir (EAS kimlik bilgilerini ilk build'de ister).
 Paket adı: `com.abdurrahmanalas.kelimebildirimi` (Play Store yayınından sonra değiştirilemez).
+
+## Veri
+- `data/words.json`: kelimeler (TR/EN/DE hepsinde; ES/FR çekirdek 506 kelimede)
+- `data/examples_*.txt`, `data/examples_i18n_*.txt`: örnek cümle kaynakları
+- `python3 scripts/build_examples.py`: cümleleri birleştirir (`data/examples.json`) ve kelimenin cümlede geçip geçmediğini denetler

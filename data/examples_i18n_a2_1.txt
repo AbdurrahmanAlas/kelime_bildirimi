@@ -1,0 +1,126 @@
+shopping|Am Wochenende gehe ich gern einkaufen.|Me encanta ir de compras los fines de semana.|J'adore faire des achats le week-end.
+shop|Das Geschäft schließt um neun Uhr.|La tienda cierra a las nueve.|Le magasin ferme à neuf heures.
+market|Wir kaufen Gemüse auf dem Markt.|Compramos verdura en el mercado.|Nous achetons des légumes au marché.
+price|Der Preis ist sehr hoch.|El precio es muy alto.|Le prix est très élevé.
+expensive|Dieser Mantel ist zu teuer.|Este abrigo es demasiado caro.|Ce manteau est trop cher.
+cheap|Die Fahrkarten sind billig.|Los billetes son baratos.|Les billets sont bon marché.
+hospital|Er arbeitet im Krankenhaus.|Él trabaja en el hospital.|Il travaille à l'hôpital.
+doctor|Ich muss zum Arzt gehen.|Tengo que ver a un médico.|Je dois voir un médecin.
+medicine|Nimm dieses Medikament zweimal am Tag.|Toma esta medicina dos veces al día.|Prends ce médicament deux fois par jour.
+pain|Ich habe Schmerzen im Rücken.|Tengo dolor de espalda.|J'ai mal au dos, une douleur vive.
+head|Mein Kopf tut weh.|Me duele la cabeza.|J'ai mal à la tête.
+hand|Wasch dir die Hände.|Lávate las manos.|Lave-toi les mains.
+foot|Mein Fuß ist kalt.|Mi pie está frío.|Mon pied est froid.
+eye|Sie hat blaue Augen.|Ella tiene ojos azules.|Elle a les yeux bleus.
+ear|Der Hund hat große Ohren.|El perro tiene orejas grandes.|Le chien a de grandes oreilles.
+nose|Meine Nase ist rot.|Mi nariz está roja.|Mon nez est rouge.
+mouth|Mach den Mund auf.|Abre la boca.|Ouvre la bouche.
+tooth|Ich putze mir jeden Tag die Zähne.|Me cepillo los dientes todos los días.|Je me brosse les dents tous les jours.
+heart|Er hat ein gutes Herz.|Él tiene un buen corazón.|Il a bon cœur.
+health|Gesundheit ist wichtiger als Geld.|La salud es más importante que el dinero.|La santé est plus importante que l'argent.
+sick|Heute fühle ich mich krank.|Hoy me siento enfermo.|Aujourd'hui, je me sens malade.
+airport|Der Flughafen ist weit von hier.|El aeropuerto está lejos de aquí.|L'aéroport est loin d'ici.
+station|Der Bahnhof ist in der Nähe.|La estación de tren está cerca.|La gare est près d'ici.
+ticket|Ich habe zwei Fahrkarten gekauft.|Compré dos billetes.|J'ai acheté deux billets.
+suitcase|Mein Koffer ist schwer.|Mi maleta es pesada.|Ma valise est lourde.
+hotel|Wir übernachten in einem Hotel.|Nos alojamos en un hotel.|Nous logeons dans un hôtel.
+reservation|Ich habe eine Reservierung für zwei Personen.|Tengo una reserva para dos.|J'ai une réservation pour deux.
+map|Ich brauche eine Karte der Stadt.|Necesito un mapa de la ciudad.|J'ai besoin d'une carte de la ville.
+journey|Die Reise dauert drei Stunden.|El viaje dura tres horas.|Le voyage dure trois heures.
+holiday|Im Juli machen wir Urlaub.|Nos vamos de vacaciones en julio.|Nous partons en vacances en juillet.
+beach|Die Kinder spielen am Strand.|Los niños juegan en la playa.|Les enfants jouent sur la plage.
+lake|Der See ist sehr ruhig.|El lago está muy tranquilo.|Le lac est très calme.
+forest|Wir gehen im Wald spazieren.|Caminamos por el bosque.|Nous marchons dans la forêt.
+garden|Sie arbeitet im Garten.|Ella trabaja en el jardín.|Elle travaille dans le jardin.
+bridge|Die Brücke ist sehr alt.|El puente es muy antiguo.|Le pont est très vieux.
+museum|Heute besuchen wir das Museum.|Hoy visitamos el museo.|Aujourd'hui, nous visitons le musée.
+library|Ich lerne in der Bibliothek.|Estudio en la biblioteca.|J'étudie à la bibliothèque.
+restaurant|Dieses Restaurant ist berühmt.|Este restaurante es famoso.|Ce restaurant est célèbre.
+bill|Können wir bitte die Rechnung haben?|¿Nos trae la cuenta, por favor?|L'addition, s'il vous plaît.
+breakfast|Ich frühstücke um acht Uhr.|Desayuno a las ocho.|Je prends mon petit-déjeuner à huit heures.
+lunch|Das Mittagessen gibt es um zwölf Uhr.|El almuerzo es al mediodía.|Nous déjeunons à midi.
+dinner|Das Abendessen ist fertig.|La cena está lista.|Le dîner est prêt.
+dessert|Ich möchte einen Nachtisch.|Quiero un postre.|Je voudrais un dessert.
+fruit|Ich esse jeden Tag Obst.|Como fruta todos los días.|Je mange des fruits tous les jours.
+vegetable|Iss mehr Gemüse.|Come más verdura.|Mange plus de légumes.
+potato|Ich mag Bratkartoffeln.|Me gustan las patatas fritas.|J'aime les pommes de terre frites.
+tomato|Die Tomate ist rot.|El tomate es rojo.|La tomate est rouge.
+sugar|Bitte keinen Zucker in meinen Tee.|Sin azúcar en mi té, por favor.|Pas de sucre dans mon thé, s'il vous plaît.
+salt|Gib ein wenig Salz dazu.|Añade un poco de sal.|Ajoute un peu de sel.
+oil|Nimm Olivenöl für den Salat.|Usa aceite de oliva para la ensalada.|Utilise de l'huile d'olive pour la salade.
+rice|Wir essen Reis mit Hähnchen.|Comemos arroz con pollo.|Nous mangeons du riz avec du poulet.
+soup|Die Suppe ist heiß.|La sopa está caliente.|La soupe est chaude.
+knife|Sei vorsichtig mit dem Messer.|Ten cuidado con el cuchillo.|Fais attention au couteau.
+spoon|Ich brauche einen Löffel.|Necesito una cuchara.|J'ai besoin d'une cuillère.
+fork|Wo ist meine Gabel?|¿Dónde está mi tenedor?|Où est ma fourchette ?
+plate|Leg das Essen auf den Teller.|Pon la comida en el plato.|Mets la nourriture dans l'assiette.
+glass|Gib mir ein Glas Wasser.|Dame un vaso de agua.|Donne-moi un verre d'eau.
+bottle|Ich habe eine Flasche Wasser gekauft.|Compré una botella de agua.|J'ai acheté une bouteille d'eau.
+shirt|Er trägt ein weißes Hemd.|Él lleva una camisa blanca.|Il porte une chemise blanche.
+trousers|Diese Hose ist zu lang.|Este pantalón es demasiado largo.|Ce pantalon est trop long.
+shoe|Ich brauche neue Schuhe.|Necesito zapatos nuevos.|J'ai besoin de nouvelles chaussures.
+hat|Sie trägt einen roten Hut.|Ella lleva un sombrero rojo.|Elle porte un chapeau rouge.
+jacket|Nimm deine Jacke mit.|Lleva tu chaqueta contigo.|Prends ta veste avec toi.
+bag|Meine Tasche liegt auf dem Stuhl.|Mi bolso está sobre la silla.|Mon sac est sur la chaise.
+key|Ich habe meinen Schlüssel verloren.|Perdí mi llave.|J'ai perdu ma clé.
+telephone|Das Telefon klingelt.|El teléfono está sonando.|Le téléphone sonne.
+computer|Ich arbeite an meinem Computer.|Trabajo en mi ordenador.|Je travaille sur mon ordinateur.
+television|Abends sitzen wir vor dem Fernseher.|Por la noche vemos la televisión.|Le soir, nous regardons la télévision.
+music|Ich höre jeden Tag Musik.|Escucho música todos los días.|J'écoute de la musique tous les jours.
+film|Wir haben einen guten Film gesehen.|Vimos una buena película.|Nous avons vu un bon film.
+game|Gefällt dir dieses Spiel?|¿Te gusta este juego?|Aimes-tu ce jeu ?
+sport|Fußball ist mein Lieblingssport.|El fútbol es mi deporte favorito.|Le football est mon sport préféré.
+football|Am Sonntag spielen sie Fußball.|El domingo juegan al fútbol.|Le dimanche, ils jouent au football.
+team|Unsere Mannschaft hat das Spiel gewonnen.|Nuestro equipo ganó el partido.|Notre équipe a gagné le match.
+song|Ich liebe dieses Lied.|Me encanta esta canción.|J'adore cette chanson.
+picture|Sie malt ein Bild.|Ella dibuja una imagen.|Elle dessine une image.
+photo|Mach ein Foto von uns.|Hazme una foto con nosotros.|Prends une photo de nous.
+letter|Ich habe meinem Freund einen Brief geschrieben.|Escribí una carta a mi amigo.|J'ai écrit une lettre à mon ami.
+news|Hast du die Nachricht gehört?|¿Oíste la noticia?|As-tu entendu la nouvelle ?
+question|Ich habe eine Frage.|Tengo una pregunta.|J'ai une question.
+answer|Bitte schreib deine Antwort hier auf.|Por favor, escribe tu respuesta aquí.|Écris ta réponse ici, s'il te plaît.
+problem|Wir haben ein kleines Problem.|Tenemos un pequeño problema.|Nous avons un petit problème.
+idea|Das ist eine gute Idee.|Es una buena idea.|C'est une bonne idée.
+reason|Was ist der Grund?|¿Cuál es la razón?|Quelle est la raison ?
+example|Gib mir ein Beispiel.|Dame un ejemplo.|Donne-moi un exemple.
+word|Ich kenne dieses Wort nicht.|No conozco esta palabra.|Je ne connais pas ce mot.
+sentence|Lies den Satz noch einmal.|Lee la frase otra vez.|Relis la phrase.
+language|Englisch ist eine Weltsprache.|El inglés es un idioma global.|L'anglais est une langue mondiale.
+country|Die Türkei ist ein schönes Land.|Turquía es un país hermoso.|La Turquie est un beau pays.
+village|Er wohnt in einem kleinen Dorf.|Él vive en un pueblo pequeño.|Il habite dans un petit village.
+neighbour|Mein Nachbar ist sehr nett.|Mi vecino es muy amable.|Mon voisin est très gentil.
+guest|Heute Abend haben wir einen Gast.|Esta noche tenemos un invitado.|Ce soir, nous avons un invité.
+birthday|Heute ist mein Geburtstag.|Hoy es mi cumpleaños.|Aujourd'hui, c'est mon anniversaire.
+gift|Dieses Geschenk ist für dich.|Este regalo es para ti.|Ce cadeau est pour toi.
+wedding|Am Samstag gehen wir zu einer Hochzeit.|El sábado vamos a una boda.|Samedi, nous allons à un mariage.
+festival|Das Fest beginnt morgen.|La fiesta comienza mañana.|La fête commence demain.
+weather|Das Wetter ist heute schön.|El tiempo está bien hoy.|La météo est belle aujourd'hui.
+cloud|Am Himmel ist eine dunkle Wolke.|Hay una nube oscura en el cielo.|Il y a un nuage sombre dans le ciel.
+storm|Ein Sturm zieht auf.|Se acerca una tormenta.|Une tempête arrive.
+temperature|Die Temperatur beträgt zehn Grad.|La temperatura es de diez grados.|La température est de dix degrés.
+spring|Im Frühling blühen die Blumen.|En primavera florecen las flores.|Au printemps, les fleurs s'ouvrent.
+summer|Im Sommer schwimmen wir.|En verano nadamos.|En été, nous nageons.
+autumn|Im Herbst fallen die Blätter.|En otoño caen las hojas.|En automne, les feuilles tombent.
+winter|Der Winter ist hier sehr kalt.|El invierno es muy frío aquí.|L'hiver est très froid ici.
+Monday|Am Montag fange ich mit der Arbeit an.|El lunes empiezo a trabajar.|Lundi, je commence le travail.
+Friday|Am Freitag gehen wir aus.|El viernes salimos.|Vendredi, nous sortons.
+weekend|Schönes Wochenende!|¡Feliz fin de semana!|Bon week-end !
+minute|Warte bitte eine Minute.|Espera un minuto, por favor.|Attends une minute, s'il te plaît.
+second|Nur eine Sekunde!|¡Solo un segundo!|Juste une seconde !
+always|Morgens trinke ich immer Tee.|Siempre bebo té por la mañana.|Le matin, je bois toujours du thé.
+sometimes|Manchmal gehen wir zu Fuß zur Schule.|A veces vamos a la escuela a pie.|Parfois, nous allons à l'école à pied.
+never|Ich esse nie Fleisch.|Nunca como carne.|Je ne mange jamais de viande.
+very|Die Suppe ist sehr heiß.|La sopa está muy caliente.|La soupe est très chaude.
+a little|Ich spreche ein bisschen Deutsch.|Hablo un poco de alemán.|Je parle un peu allemand.
+maybe|Vielleicht können wir morgen gehen.|Quizás podamos ir mañana.|Peut-être pouvons-nous y aller demain.
+now|Jetzt bin ich beschäftigt.|Ahora estoy ocupado.|Maintenant, je suis occupé.
+later|Ich rufe dich später an.|Te llamaré luego.|Je t'appellerai plus tard.
+before|Wasch dir vor dem Essen die Hände.|Lávate las manos antes de comer.|Lave-toi les mains avant de manger.
+here|Ich wohne hier.|Yo vivo aquí.|J'habite ici.
+there|Die Schlüssel sind dort drüben.|Las llaves están allí.|Les clés sont là-bas.
+near|Das Geschäft ist nah bei meinem Haus.|La tienda está cerca de mi casa.|Le magasin est près de chez moi.
+far|Meine Schule ist weit von hier.|Mi escuela está lejos de aquí.|Mon école est loin d'ici.
+right|Biege an der Ecke rechts ab.|Gira a la derecha en la esquina.|Tourne à droite au coin.
+left|Biege hier links ab.|Gira a la izquierda aquí.|Tourne à gauche ici.
+up|Schau nach oben zum Himmel.|Mira hacia arriba, al cielo.|Regarde en haut, vers le ciel.
+down|Stell die Tasche unten ab.|Deja el bolso abajo.|Pose le sac en bas.

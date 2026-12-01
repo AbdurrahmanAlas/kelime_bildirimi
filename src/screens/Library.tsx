@@ -37,7 +37,7 @@ export function Library({ st, pro }: ScreenProps) {
             ))}
             {st.showExamples && exampleFor(w) ? (
               <View style={s.examples}>
-                {exampleLangs(st.langs).map((l) => (
+                {exampleLangs(st.langs, exampleFor(w)!).map((l) => (
                   <Text key={l} style={[s.example, { color: langColor(st, l) }]}>{exampleFor(w)![l]}</Text>
                 ))}
               </View>

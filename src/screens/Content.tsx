@@ -35,7 +35,6 @@ export function Content({ st, t, update }: ScreenProps) {
   const count = st.visibleCount; // 0 = sınırsız
   const maxEx = Math.max(1, count || 10);
   const exCount = Math.min(Math.max(1, st.exampleCount), maxEx);
-  const noEnglishOrTurkish = !st.langs.includes('en') && !st.langs.includes('tr');
 
   return (
     <>
@@ -75,7 +74,7 @@ export function Content({ st, t, update }: ScreenProps) {
         />
         <Text style={s.hint}>
           {st.showExamples
-            ? 'Kelimenin altında İngilizce örnek cümle ve Türkçesi görünür.'
+            ? 'Kelimenin altında, seçtiğin her dilde bir örnek cümle görünür.'
             : 'Yalnızca kelimeler ve karşılıkları görünür.'}
         </Text>
 
@@ -104,9 +103,6 @@ export function Content({ st, t, update }: ScreenProps) {
             <Text style={s.hint}>
               {`Örnek: ${Math.max(count, exCount)} kelime görünür, ilk ${exCount} tanesinin altında cümlesi olur. Widget yeterince yüksek değilse sığmayanlar gizlenir.`}
             </Text>
-            {noEnglishOrTurkish && (
-              <Text style={[s.hint, { color: C.warn }]}>Cümleler İngilizce ve Türkçe içindir. Bu dillerden en az birini seçmelisin.</Text>
-            )}
           </View>
         )}
       </Card>

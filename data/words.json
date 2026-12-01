@@ -3626,7 +3626,7 @@
  {
   "tr": "bütçe",
   "en": "budget",
-  "de": "Haushalt",
+  "de": "Budget",
   "es": "presupuesto",
   "fr": "budget",
   "level": "B2"
@@ -4116,7 +4116,7 @@
  {
   "tr": "ana",
   "en": "main",
-  "de": "hauptsächlich",
+  "de": "Haupt-",
   "level": "TOP"
  },
  {
@@ -4140,7 +4140,7 @@
  {
   "tr": "anlaşmak",
   "en": "deal",
-  "de": "handeln",
+  "de": "Deal",
   "level": "TOP"
  },
  {
@@ -4386,7 +4386,7 @@
  {
   "tr": "canlı",
   "en": "live",
-  "de": "lebendig",
+  "de": "live",
   "level": "TOP"
  },
  {
@@ -4422,7 +4422,7 @@
  {
   "tr": "çizmek",
   "en": "draw",
-  "de": "ziehen",
+  "de": "zeichnen",
   "level": "TOP"
  },
  {
@@ -4536,7 +4536,7 @@
  {
   "tr": "diğeri",
   "en": "another",
-  "de": "ein anderer",
+  "de": "noch ein",
   "level": "TOP"
  },
  {
@@ -4704,13 +4704,13 @@
  {
   "tr": "evlilik",
   "en": "marriage",
-  "de": "Hochzeit",
+  "de": "Ehe",
   "level": "TOP"
  },
  {
   "tr": "eylem, davranış",
   "en": "act",
-  "de": "Handlung",
+  "de": "handeln",
   "level": "TOP"
  },
  {
@@ -4854,7 +4854,7 @@
  {
   "tr": "girmek, katılmak",
   "en": "enter",
-  "de": "eingeben",
+  "de": "betreten",
   "level": "TOP"
  },
  {
@@ -4974,7 +4974,7 @@
  {
   "tr": "herhangi, hiç, her",
   "en": "any",
-  "de": "beliebig",
+  "de": "irgendein",
   "level": "TOP"
  },
  {
@@ -5052,7 +5052,7 @@
  {
   "tr": "içermek, kapsamak",
   "en": "involve",
-  "de": "einbeziehen",
+  "de": "beinhalten",
   "level": "TOP"
  },
  {
@@ -5070,13 +5070,13 @@
  {
   "tr": "iddia etmek, iddia",
   "en": "claim",
-  "de": "beanspruchen",
+  "de": "behaupten",
   "level": "TOP"
  },
  {
   "tr": "ilişkisi olmak, ait olmak, ilgilendirmek",
   "en": "concern",
-  "de": "betreffen",
+  "de": "Anliegen",
   "level": "TOP"
  },
  {
@@ -5094,7 +5094,7 @@
  {
   "tr": "insan",
   "en": "human",
-  "de": "menschlich",
+  "de": "Mensch",
   "level": "TOP"
  },
  {
@@ -5112,7 +5112,7 @@
  {
   "tr": "iyi, güzel",
   "en": "fine",
-  "de": "fein",
+  "de": "in Ordnung",
   "level": "TOP"
  },
  {
@@ -5208,7 +5208,7 @@
  {
   "tr": "karşısında",
   "en": "across",
-  "de": "über",
+  "de": "gegenüber",
   "level": "TOP"
  },
  {
@@ -5220,7 +5220,7 @@
  {
   "tr": "katılmak",
   "en": "join",
-  "de": "verbinden",
+  "de": "sich anschließen",
   "level": "TOP"
  },
  {
@@ -5232,7 +5232,7 @@
  {
   "tr": "kavga",
   "en": "fight",
-  "de": "kämpfen",
+  "de": "streiten",
   "level": "TOP"
  },
  {
@@ -5256,19 +5256,19 @@
  {
   "tr": "kendini",
   "en": "herself",
-  "de": "sich",
+  "de": "sie selbst",
   "level": "TOP"
  },
  {
   "tr": "kendisi",
   "en": "himself",
-  "de": "sich selbst",
+  "de": "er selbst",
   "level": "TOP"
  },
  {
   "tr": "kendisi",
   "en": "itself",
-  "de": "selbst",
+  "de": "sich selbst",
   "level": "TOP"
  },
  {
@@ -5304,7 +5304,7 @@
  {
   "tr": "kırmak",
   "en": "break",
-  "de": "brechen",
+  "de": "zerbrechen",
   "level": "TOP"
  },
  {
@@ -5406,7 +5406,7 @@
  {
   "tr": "kutu",
   "en": "box",
-  "de": "Kasten",
+  "de": "Kiste",
   "level": "TOP"
  },
  {
@@ -5430,7 +5430,7 @@
  {
   "tr": "lider",
   "en": "leader",
-  "de": "Führer",
+  "de": "Anführer",
   "level": "TOP"
  },
  {
@@ -5478,7 +5478,7 @@
  {
   "tr": "merkez",
   "en": "center",
-  "de": "Center",
+  "de": "Zentrum",
   "level": "TOP"
  },
  {
@@ -5490,7 +5490,7 @@
  {
   "tr": "meslek",
   "en": "job",
-  "de": "Arbeit",
+  "de": "Job",
   "level": "TOP"
  },
  {
@@ -5574,7 +5574,7 @@
  {
   "tr": "olay",
   "en": "event",
-  "de": "Ereignis",
+  "de": "Veranstaltung",
   "level": "TOP"
  },
  {
@@ -5676,7 +5676,7 @@
  {
   "tr": "ön",
   "en": "front",
-  "de": "Front",
+  "de": "vorne",
   "level": "TOP"
  },
  {
@@ -5712,13 +5712,13 @@
  {
   "tr": "örtmek",
   "en": "cover",
-  "de": "Abdeckung",
+  "de": "abdecken",
   "level": "TOP"
  },
  {
   "tr": "ötesinde, öte",
   "en": "beyond",
-  "de": "darüber hinaus",
+  "de": "jenseits",
   "level": "TOP"
  },
  {
@@ -5772,7 +5772,7 @@
  {
   "tr": "sadece",
   "en": "just",
-  "de": "nur",
+  "de": "gerade",
   "level": "TOP"
  },
  {
@@ -5832,13 +5832,13 @@
  {
   "tr": "seviye",
   "en": "level",
-  "de": "Ebene",
+  "de": "Niveau",
   "level": "TOP"
  },
  {
   "tr": "sevmek, beğenmek",
   "en": "like",
-  "de": "wie",
+  "de": "mögen",
   "level": "TOP"
  },
  {
@@ -5886,7 +5886,7 @@
  {
   "tr": "son",
   "en": "last",
-  "de": "zuletzt",
+  "de": "letzte",
   "level": "TOP"
  },
  {
@@ -5940,13 +5940,13 @@
  {
   "tr": "şart",
   "en": "condition",
-  "de": "Bedingung",
+  "de": "Zustand",
   "level": "TOP"
  },
  {
   "tr": "şekil",
   "en": "figure",
-  "de": "Zahl",
+  "de": "Figur",
   "level": "TOP"
  },
  {
@@ -6006,7 +6006,7 @@
  {
   "tr": "tartışmak",
   "en": "argue",
-  "de": "argumentieren",
+  "de": "streiten",
   "level": "TOP"
  },
  {
@@ -6030,7 +6030,7 @@
  {
   "tr": "tekrar, yeniden",
   "en": "again",
-  "de": "wieder",
+  "de": "noch einmal",
   "level": "TOP"
  },
  {
@@ -6108,7 +6108,7 @@
  {
   "tr": "uygulamak, başvurmak",
   "en": "apply",
-  "de": "anwenden",
+  "de": "sich bewerben",
   "level": "TOP"
  },
  {
@@ -6240,7 +6240,7 @@
  {
   "tr": "yapmak",
   "en": "do",
-  "de": "Tun",
+  "de": "tun",
   "level": "TOP"
  },
  {
@@ -6258,7 +6258,7 @@
  {
   "tr": "yaratmak",
   "en": "create",
-  "de": "erstellen",
+  "de": "erschaffen",
   "level": "TOP"
  },
  {
@@ -6294,7 +6294,7 @@
  {
   "tr": "yazı tahtası",
   "en": "board",
-  "de": "Brett",
+  "de": "Tafel",
   "level": "TOP"
  },
  {
@@ -6504,7 +6504,7 @@
  {
   "tr": "alan",
   "en": "site",
-  "de": "Standort",
+  "de": "Gelände",
   "level": "TOP"
  },
  {
@@ -6522,7 +6522,7 @@
  {
   "tr": "bunlar",
   "en": "those",
-  "de": "diese",
+  "de": "jene",
   "level": "TOP"
  },
  {
@@ -6588,7 +6588,7 @@
  {
   "tr": "hala",
   "en": "still",
-  "de": "trotzdem",
+  "de": "noch",
   "level": "TOP"
  },
  {
@@ -6606,7 +6606,7 @@
  {
   "tr": "işçi",
   "en": "worker",
-  "de": "Arbeitnehmer",
+  "de": "Arbeiter",
   "level": "TOP"
  },
  {
@@ -6738,7 +6738,7 @@
  {
   "tr": "fark etmek",
   "en": "notice",
-  "de": "beachten",
+  "de": "bemerken",
   "level": "TOP"
  },
  {
@@ -6762,7 +6762,7 @@
  {
   "tr": "geçmek",
   "en": "pass",
-  "de": "passieren",
+  "de": "bestehen",
   "level": "TOP"
  },
  {
@@ -6780,7 +6780,7 @@
  {
   "tr": "yöntem",
   "en": "method",
-  "de": "Verfahren",
+  "de": "Methode",
   "level": "TOP"
  },
  {
@@ -6918,7 +6918,7 @@
  {
   "tr": "izlemek",
   "en": "watch",
-  "de": "betrachten",
+  "de": "anschauen",
   "level": "TOP"
  },
  {
@@ -6984,7 +6984,7 @@
  {
   "tr": "burçlar kuşağı",
   "en": "zodiac",
-  "de": "Tierkreis",
+  "de": "Sternzeichen",
   "level": "TOP"
  },
  {
@@ -7068,7 +7068,7 @@
  {
   "tr": "onları",
   "en": "them",
-  "de": "ihnen",
+  "de": "sie",
   "level": "TOP"
  },
  {
@@ -7134,7 +7134,7 @@
  {
   "tr": "koymak",
   "en": "put",
-  "de": "setzen",
+  "de": "legen",
   "level": "TOP"
  },
  {
@@ -7248,7 +7248,7 @@
  {
   "tr": "devlet, durum",
   "en": "state",
-  "de": "Staat",
+  "de": "Zustand",
   "level": "TOP"
  },
  {
@@ -7260,7 +7260,7 @@
  {
   "tr": "boyama",
   "en": "painting",
-  "de": "Malerei",
+  "de": "Gemälde",
   "level": "TOP"
  },
  {
@@ -7380,25 +7380,25 @@
  {
   "tr": "bazı",
   "en": "some",
-  "de": "manche",
+  "de": "etwas",
   "level": "TOP"
  },
  {
   "tr": "boşluk",
   "en": "space",
-  "de": "Raum",
+  "de": "Platz",
   "level": "TOP"
  },
  {
   "tr": "ses",
   "en": "sound",
-  "de": "Klang",
+  "de": "Geräusch",
   "level": "TOP"
  },
  {
   "tr": "çoğu",
   "en": "most",
-  "de": "am meisten",
+  "de": "die meisten",
   "level": "TOP"
  },
  {
@@ -7650,7 +7650,7 @@
  {
   "tr": "aynı",
   "en": "same",
-  "de": "dasselbe",
+  "de": "derselbe",
   "level": "TOP"
  },
  {
@@ -7704,7 +7704,7 @@
  {
   "tr": "seslenmek",
   "en": "yelling",
-  "de": "rufen",
+  "de": "anschreien",
   "level": "TOP"
  },
  {
@@ -7746,7 +7746,7 @@
  {
   "tr": "test",
   "en": "test",
-  "de": "prüfen",
+  "de": "Test",
   "level": "TOP"
  },
  {
@@ -7788,7 +7788,7 @@
  {
   "tr": "kıdemli, yaşça büyük",
   "en": "senior",
-  "de": "Senior",
+  "de": "leitend",
   "level": "TOP"
  },
  {
@@ -7908,7 +7908,7 @@
  {
   "tr": "yükselmek",
   "en": "rise",
-  "de": "erheben",
+  "de": "aufgehen",
   "level": "TOP"
  },
  {
@@ -7944,7 +7944,7 @@
  {
   "tr": "kadın eş",
   "en": "wife",
-  "de": "Gattin",
+  "de": "Ehefrau",
   "level": "TOP"
  },
  {
@@ -7956,7 +7956,7 @@
  {
   "tr": "bitti",
   "en": "over",
-  "de": "über",
+  "de": "vorbei",
   "level": "TOP"
  },
  {
@@ -7968,7 +7968,7 @@
  {
   "tr": "menzil, aralık",
   "en": "range",
-  "de": "Reichweite",
+  "de": "Bandbreite",
   "level": "TOP"
  },
  {
@@ -8034,7 +8034,7 @@
  {
   "tr": "politika",
   "en": "policy",
-  "de": "Politik",
+  "de": "Richtlinie",
   "level": "TOP"
  },
  {
@@ -8142,7 +8142,7 @@
  {
   "tr": "model",
   "en": "model",
-  "de": "Modell",
+  "de": "Model",
   "level": "TOP"
  },
  {
@@ -8154,7 +8154,7 @@
  {
   "tr": "görünmek",
   "en": "seem",
-  "de": "erscheinen",
+  "de": "wirken",
   "level": "TOP"
  },
  {
@@ -8184,7 +8184,7 @@
  {
   "tr": "güç",
   "en": "power",
-  "de": "Macht",
+  "de": "Strom",
   "level": "TOP"
  },
  {
@@ -8196,7 +8196,7 @@
  {
   "tr": "reel, gerçek",
   "en": "real",
-  "de": "real",
+  "de": "echt",
   "level": "TOP"
  },
  {
@@ -8268,7 +8268,7 @@
  {
   "tr": "sorun",
   "en": "trouble",
-  "de": "Problem",
+  "de": "Schwierigkeiten",
   "level": "TOP"
  },
  {
@@ -8304,7 +8304,7 @@
  {
   "tr": "ders çalışma",
   "en": "study",
-  "de": "Studie",
+  "de": "lernen",
   "level": "TOP"
  },
  {
@@ -8346,7 +8346,7 @@
  {
   "tr": "yükseltmek",
   "en": "raise",
-  "de": "erheben",
+  "de": "heben",
   "level": "TOP"
  },
  {
@@ -8364,7 +8364,7 @@
  {
   "tr": "eğitim, antrenman",
   "en": "training",
-  "de": "Ausbildung",
+  "de": "Training",
   "level": "TOP"
  },
  {
@@ -8382,7 +8382,7 @@
  {
   "tr": "çevirmek",
   "en": "turn",
-  "de": "drehen",
+  "de": "abbiegen",
   "level": "TOP"
  },
  {
@@ -8394,7 +8394,7 @@
  {
   "tr": "görünüm",
   "en": "view",
-  "de": "Ansicht",
+  "de": "Aussicht",
   "level": "TOP"
  },
  {
@@ -8412,13 +8412,13 @@
  {
   "tr": "sipariş, sipariş vermek",
   "en": "order",
-  "de": "Bestellung",
+  "de": "bestellen",
   "level": "TOP"
  },
  {
   "tr": "merak etmek, şaşmak",
   "en": "wonder",
-  "de": "sich wundern",
+  "de": "sich fragen",
   "level": "TOP"
  },
  {
@@ -8496,7 +8496,7 @@
  {
   "tr": "memur",
   "en": "officer",
-  "de": "Offizier",
+  "de": "Beamter",
   "level": "TOP"
  },
  {
@@ -8592,7 +8592,7 @@
  {
   "tr": "gülümseme",
   "en": "smile",
-  "de": "lächeln",
+  "de": "Lächeln",
   "level": "TOP"
  },
  {
@@ -8646,7 +8646,7 @@
  {
   "tr": "yarış",
   "en": "race",
-  "de": "Wettrennen",
+  "de": "Rennen",
   "level": "TOP"
  },
  {

@@ -49,7 +49,7 @@ attack|The dog attacked the cat.|Köpek kediye saldırdı.
 artist|He is a famous artist.|O ünlü bir sanatçı.
 buy|I want to buy a new bag.|Yeni bir çanta almak istiyorum.
 defense|The defense of our team is strong.|Takımımızın savunması güçlü.
-cause|What is the cause of the problem?|Sorunun sebebi nedir?
+cause|Smoking can cause illness.|Sigara hastalığa sebep olabilir.
 choice|You have a choice.|Bir seçeneğin var.
 choose|Choose a color.|Bir renk seç.
 eight|The class starts at eight.|Ders sekizde başlıyor.
@@ -60,7 +60,7 @@ heat|The heat is terrible today.|Bugün sıcak çok bunaltıcı.
 class|Our class has twenty students.|Sınıfımızda yirmi öğrenci var.
 during|I sleep during the flight.|Uçuş sırasında uyurum.
 gun|The police have a gun.|Polisin bir silahı var.
-civil|He is a civil engineer.|O bir inşaat mühendisi.
+civil|Every citizen has civil rights.|Her vatandaşın medeni hakları vardır.
 end|The end of the film was sad.|Filmin sonu üzücüydü.
 last|This is my last day here.|Bu benim burada son günüm.
 after|Call me after dinner.|Akşam yemeğinden sonra beni ara.
@@ -141,7 +141,7 @@ direction|Which direction is the station?|İstasyon hangi yönde?
 executive|He is a company executive.|O bir şirket yöneticisi.
 management|The management made a decision.|Yönetim bir karar verdi.
 administration|The school administration is helpful.|Okul idaresi yardımsever.
-manage|I can manage on my own.|Kendi başıma idare edebilirim.
+manage|She manages the hotel.|O oteli yönetiyor.
 director|The director of the film is famous.|Filmin yönetmeni ünlü.
 above|The picture is above the sofa.|Resim kanepenin yukarısında.
 high|The wall is very high.|Duvar çok yüksek.

@@ -1,0 +1,39 @@
+to open|Öffne bitte die Tür.|Abre la puerta, por favor.|Ouvre la porte, s'il te plaît.
+to close|Schließ das Fenster.|Cierra la ventana.|Ferme la fenêtre.
+to buy|Ich möchte ein neues Handy kaufen.|Quiero comprar un teléfono nuevo.|Je veux acheter un nouveau téléphone.
+to sell|Sie verkaufen frisches Obst.|Venden fruta fresca.|Ils vendent des fruits frais.
+to pay|Ich zahle mit Karte.|Pagaré con tarjeta.|Je paie par carte.
+to wait|Bitte warte hier.|Por favor, espera aquí.|Attends ici, s'il te plaît.
+to look for|Ich suche meine Schlüssel.|Estoy buscando mis llaves.|Je cherche mes clés.
+to find|Ich kann mein Handy nicht finden.|No puedo encontrar mi teléfono.|Je n'arrive pas à trouver mon téléphone.
+to give|Gib mir das Buch.|Dame el libro.|Donne-moi le livre.
+to take|Nimm deinen Regenschirm.|Toma tu paraguas.|Prends ton parapluie.
+to start|Der Film fängt um acht Uhr an.|La película empieza a las ocho.|Le film commence à huit heures.
+to finish|Ich beende die Arbeit um sechs Uhr.|Termino el trabajo a las seis.|Je finis le travail à six heures.
+to walk|Ich gehe zu Fuß zur Schule.|Camino a la escuela.|Je marche jusqu'à l'école.
+to run|Ich laufe im Park.|Corro en el parque.|Je cours dans le parc.
+to play|Die Kinder spielen draußen.|Los niños juegan afuera.|Les enfants jouent dehors.
+to sing|Sie singt sehr schön.|Ella canta muy bien.|Elle chante très bien.
+to dance|Sie tanzen auf der Hochzeit.|Bailan en la boda.|Ils dansent au mariage.
+to swim|Ich kann schwimmen.|Sé nadar.|Je sais nager.
+to cook|Mein Vater kocht das Abendessen.|Mi padre cocina la cena.|Mon père cuisine le dîner.
+to clean|Ich putze jede Woche mein Zimmer.|Limpio mi habitación cada semana.|Je nettoie ma chambre chaque semaine.
+to wash|Wasch dir das Gesicht.|Lávate la cara.|Lave-toi le visage.
+to listen|Hör dem Lehrer zu.|Escucha al profesor.|Écoute le professeur.
+to look|Schau dir das Bild an.|Mira la imagen.|Regarde l'image.
+to fall|Pass auf, du kannst hinfallen.|Ten cuidado, puedes caerte.|Fais attention, tu peux tomber.
+to laugh|Wir lachen viel zusammen.|Nos reímos mucho juntos.|Nous rions beaucoup ensemble.
+to cry|Das Baby weint.|El bebé está llorando.|Le bébé pleure.
+to ask|Frag deinen Lehrer.|Pregunta a tu profesor.|Demande à ton professeur.
+to answer|Bitte geh ans Telefon.|Por favor, contesta el teléfono.|Réponds au téléphone, s'il te plaît.
+to use|Kann ich deinen Stift benutzen?|¿Puedo usar tu bolígrafo?|Puis-je utiliser ton stylo ?
+to send|Ich schicke meiner Mutter eine Nachricht.|Envío un mensaje a mi madre.|J'envoie un message à ma mère.
+to bring|Bring morgen dein Buch mit.|Trae tu libro mañana.|Apporte ton livre demain.
+to stay|Heute bleiben wir zu Hause.|Hoy nos quedamos en casa.|Aujourd'hui, nous restons à la maison.
+to live|Ich wohne in Ankara.|Vivo en Ankara.|J'habite à Ankara.
+to die|Blumen sterben ohne Wasser.|Las flores mueren sin agua.|Les fleurs meurent sans eau.
+to be born|Ich wurde 1995 geboren.|Nací en 1995.|Je suis né en 1995.
+joy|Sie hüpft vor Freude.|Ella salta de alegría.|Elle saute de joie.
+fear|Er hat Angst vor Hunden.|Él tiene miedo a los perros.|Il a peur des chiens.
+anger|Er schreit vor Wut.|Él grita de ira.|Il crie de colère.
+surprise|Was für eine schöne Überraschung!|¡Qué linda sorpresa!|Quelle belle surprise !

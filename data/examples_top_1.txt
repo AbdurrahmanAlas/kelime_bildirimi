@@ -54,7 +54,7 @@ along|We walked along the river.|Nehir boyunca yürüdük.
 find|I find this book very useful.|Bu kitabı çok faydalı buluyorum.
 growth|The growth of the city is fast.|Şehrin büyümesi hızlı.
 grow|Children grow fast.|Çocuklar hızlı büyür.
-live|They live in a small house.|Küçük bir evde yaşıyorlar.
+live|I watch the live show.|Canlı yayını izliyorum.
 employee|He is a new employee.|O yeni bir çalışan.
 hit|The ball hit the window.|Top pencereye çarptı.
 environmental|Environmental problems are increasing.|Çevre sorunları artıyor.
@@ -242,7 +242,7 @@ conference|The conference starts at nine.|Konferans dokuzda başlıyor.
 congress|Congress meets next week.|Kongre gelecek hafta toplanıyor.
 control|He lost control of the car.|Arabanın kontrolünü kaybetti.
 check|Please check your email.|Lütfen e-postanı kontrol et.
-matter|It does not matter.|Önemi yok.
+matter|This is a serious matter.|Bu ciddi bir mesele.
 establish|They established a new school.|Yeni bir okul kurdular.
 institution|The bank is a financial institution.|Banka mali bir kurumdur.
 box|The box is empty.|Kutu boş.
@@ -257,7 +257,7 @@ machine|The machine is broken.|Makine bozuk.
 financial|He has financial problems.|Onun mali sorunları var.
 cost|The trip costs a lot.|Gezi çok pahalıya mal oluyor.
 material|This material is soft.|Bu malzeme yumuşak.
-may|It may rain tomorrow.|Yarın yağmur yağabilir.
+may|School ends in May.|Okul mayıs ayında biter.
 center|The center of the city is crowded.|Şehir merkezi kalabalık.
 central|The central station is near.|Merkez istasyon yakın.
 job|I am looking for a job.|İş arıyorum.

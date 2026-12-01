@@ -1,0 +1,100 @@
+excellent|Deine Arbeit ist ausgezeichnet.|Tu trabajo es excelente.|Ton travail est excellent.
+extraordinary|Es war ein außergewöhnlicher Tag.|Fue un día extraordinario.|C'était une journée extraordinaire.
+inevitable|Veränderung ist unvermeidlich.|El cambio es inevitable.|Le changement est inévitable.
+sufficient|Diese Menge ist ausreichend.|Esta cantidad es suficiente.|Cette quantité est suffisante.
+insufficient|Die Beweise sind unzureichend.|Las pruebas son insuficientes.|Les preuves sont insuffisantes.
+uncertain|Die Zukunft ist ungewiss.|El futuro es incierto.|L'avenir est incertain.
+certain|Da bin ich mir sicher.|Estoy seguro de eso.|J'en suis certain.
+sustainable|Wir brauchen nachhaltige Energie.|Necesitamos energía sostenible.|Nous avons besoin d'une énergie durable.
+effective|Dieses Medikament ist sehr wirksam.|Esta medicina es muy eficaz.|Ce médicament est très efficace.
+profitable|Das Geschäft ist rentabel.|El negocio es rentable.|L'affaire est rentable.
+independent|Sie ist eine sehr unabhängige Frau.|Ella es una mujer muy independiente.|C'est une femme très indépendante.
+contemporary|Ich mag zeitgenössische Kunst.|Me gusta el arte contemporáneo.|J'aime l'art contemporain.
+traditional|Wir kochen traditionelle Gerichte.|Cocinamos comida tradicional.|Nous cuisinons des plats traditionnels.
+equal|Alle Menschen sind gleich.|Todas las personas son iguales.|Tous les gens sont égaux.
+fair|Das ist nicht gerecht.|Eso no es justo.|Ce n'est pas juste.
+responsible|Er ist für das Projekt verantwortlich.|Él es responsable del proyecto.|Il est responsable du projet.
+complex|Das ist ein komplexes Problem.|Este es un problema complejo.|C'est un problème complexe.
+simple|Die Regel ist schlicht und einfach.|La regla es sencilla.|La règle est simple.
+detail|Erzähl mir bitte jede Einzelheit.|Por favor, cuéntame cada detalle.|Raconte-moi chaque détail, s'il te plaît.
+point of view|Von meinem Standpunkt aus ist es ein Fehler.|Desde mi punto de vista, es un error.|De mon point de vue, c'est une erreur.
+opinion|Was ist deine Meinung?|¿Cuál es tu opinión?|Quelle est ton opinion ?
+to claim|Er behauptet, er sei unschuldig.|Él afirma que es inocente.|Il prétend être innocent.
+to prove|Du musst es beweisen.|Debes demostrarlo.|Tu dois le prouver.
+to assume|Ich nehme an, dass du recht hast.|Supongo que tienes razón.|Je suppose que tu as raison.
+to conclude|Wir schlussfolgern, dass es funktioniert.|Concluimos que funciona.|Nous concluons que cela fonctionne.
+to influence|Musik kann unsere Stimmung beeinflussen.|La música puede influir en nuestro ánimo.|La musique peut influencer notre humeur.
+to provide|Das Hotel stellt ein kostenloses Frühstück bereit.|El hotel proporciona desayuno gratis.|L'hôtel fournit un petit-déjeuner gratuit.
+to require|Diese Arbeit erfordert Erfahrung.|Este trabajo requiere experiencia.|Ce travail exige de l'expérience.
+to prevent|Sport kann Krankheiten verhindern.|El ejercicio puede impedir enfermedades.|Le sport peut empêcher des maladies.
+to contribute|Jeder kann zum Projekt beitragen.|Todos pueden contribuir al proyecto.|Chacun peut contribuer au projet.
+to consider|Bitte berücksichtige mein Angebot.|Por favor, considera mi oferta.|Considère mon offre, s'il te plaît.
+to give up|Gib niemals auf.|Nunca te rindas.|N'abandonne jamais.
+to postpone|Wir haben die Besprechung verschoben.|Aplazamos la reunión.|Nous avons reporté la réunion.
+to cancel|Ich muss meine Reservierung absagen.|Tengo que cancelar mi reserva.|Je dois annuler ma réservation.
+to complain|Beschwer dich nicht die ganze Zeit.|No te quejes todo el tiempo.|Ne te plains pas tout le temps.
+to criticize|Es ist leicht, andere zu kritisieren.|Es fácil criticar a los demás.|Il est facile de critiquer les autres.
+to praise|Lehrer sollten gute Arbeit loben.|Los profesores deben elogiar el buen trabajo.|Les professeurs doivent louer le bon travail.
+to warn|Ich warne dich, es ist gefährlich.|Te advierto, es peligroso.|Je t'avertis, c'est dangereux.
+to encourage|Eltern ermutigen ihre Kinder.|Los padres animan a sus hijos.|Les parents encouragent leurs enfants.
+to inspire|Ihre Geschichte inspiriert mich.|Su historia me inspira.|Son histoire m'inspire.
+to imagine|Stell dir eine Welt ohne Krieg vor.|Imagina un mundo sin guerra.|Imagine un monde sans guerre.
+to guess|Kannst du mein Alter raten?|¿Puedes adivinar mi edad?|Peux-tu deviner mon âge ?
+to notice|Ich habe den Fehler nicht bemerkt.|No noté el error.|Je n'ai pas remarqué l'erreur.
+to remind|Bitte erinnere mich morgen daran.|Por favor, recuérdamelo mañana.|Rappelle-le-moi demain, s'il te plaît.
+to adopt|Sie haben einen Hund übernommen.|Adoptaron un perro.|Ils ont adopté un chien.
+to manage|Sie leitet ein kleines Team.|Ella dirige un equipo pequeño.|Elle dirige une petite équipe.
+investment|Bildung ist eine gute Investition.|La educación es una buena inversión.|L'éducation est un bon investissement.
+budget|Wir haben ein kleines Budget.|Tenemos un presupuesto pequeño.|Nous avons un petit budget.
+debt|Er hat viele Schulden.|Él tiene muchas deudas.|Il a beaucoup de dettes.
+tax|Wir zahlen jedes Jahr Steuern.|Pagamos impuestos cada año.|Nous payons des impôts chaque année.
+profit|Die Firma hat einen großen Gewinn gemacht.|La empresa obtuvo un gran beneficio.|L'entreprise a fait un gros bénéfice.
+damage|Der Sturm hat großen Schaden angerichtet.|La tormenta causó mucho daño.|La tempête a causé beaucoup de dommages.
+risk|Es besteht das Risiko von Regen.|Hay riesgo de lluvia.|Il y a un risque de pluie.
+threat|Verschmutzung ist eine Bedrohung für die Natur.|La contaminación es una amenaza para la naturaleza.|La pollution est une menace pour la nature.
+solution|Wir brauchen eine Lösung.|Necesitamos una solución.|Nous avons besoin d'une solution.
+strategy|Wir brauchen eine neue Strategie.|Necesitamos una nueva estrategia.|Nous avons besoin d'une nouvelle stratégie.
+competition|Es gibt viel Wettbewerb.|Hay mucha competencia.|Il y a beaucoup de concurrence.
+failure|Aus einem Misserfolg lernt man viel.|El fracaso nos enseña mucho.|L'échec nous apprend beaucoup.
+victory|Der Sieg machte alle glücklich.|La victoria hizo felices a todos.|La victoire a rendu tout le monde heureux.
+peace|Jeder wünscht sich Frieden.|Todos quieren la paz.|Tout le monde veut la paix.
+war|Krieg ist schrecklich.|La guerra es terrible.|La guerre est terrible.
+law|Du musst dich an das Gesetz halten.|Debes cumplir la ley.|Tu dois respecter la loi.
+court|Der Fall liegt vor Gericht.|El caso está en el tribunal.|L'affaire est devant le tribunal.
+election|Die Wahl ist nächsten Monat.|La elección es el próximo mes.|L'élection a lieu le mois prochain.
+citizen|Jeder Bürger darf wählen.|Todo ciudadano puede votar.|Chaque citoyen peut voter.
+migration|Die Migration nimmt zu.|La migración está aumentando.|La migration augmente.
+population|Die Bevölkerung der Stadt wächst.|La población de la ciudad está creciendo.|La population de la ville augmente.
+climate|Das Klima verändert sich.|El clima está cambiando.|Le climat change.
+pollution|Luftverschmutzung ist ein großes Problem.|La contaminación del aire es un gran problema.|La pollution de l'air est un grand problème.
+resource|Wasser ist eine wertvolle Ressource.|El agua es un recurso valioso.|L'eau est une ressource précieuse.
+renewable|Solarenergie ist erneuerbare Energie.|La energía solar es energía renovable.|L'énergie solaire est une énergie renouvelable.
+research|Wissenschaftler betreiben jeden Tag Forschung.|Los científicos hacen investigación todos los días.|Les scientifiques font de la recherche chaque jour.
+discovery|Das war eine wichtige Entdeckung.|Fue un descubrimiento importante.|C'était une découverte importante.
+invention|Das Telefon ist eine großartige Erfindung.|El teléfono es un gran invento.|Le téléphone est une grande invention.
+experiment|Das Experiment war erfolgreich.|El experimento fue exitoso.|L'expérience a été réussie.
+theory|Das ist nur eine Theorie.|Eso es solo una teoría.|Ce n'est qu'une théorie.
+evidence|Es gibt keinen Beweis.|No hay pruebas.|Il n'y a pas de preuve.
+limited|Das Angebot ist begrenzt.|La oferta es limitada.|L'offre est limitée.
+secret|Das ist ein Geheimnis.|Es un secreto.|C'est un secret.
+common|Wir haben ein gemeinsames Ziel.|Tenemos un objetivo común.|Nous avons un objectif commun.
+private|Das ist eine private Feier.|Esta es una fiesta privada.|C'est une fête privée.
+consciousness|Er hat das Bewusstsein verloren.|Perdió la conciencia.|Il a perdu conscience.
+happiness|Geld kann kein Glück kaufen.|El dinero no puede comprar la felicidad.|L'argent ne peut pas acheter le bonheur.
+self-confidence|Erfolg gibt dir Selbstvertrauen.|El éxito te da autoconfianza.|Le succès te donne confiance en soi.
+curiosity|Neugier ist der Schlüssel zum Lernen.|La curiosidad es la clave del aprendizaje.|La curiosité est la clé de l'apprentissage.
+patience|Lernen braucht Geduld.|Aprender necesita paciencia.|Apprendre demande de la patience.
+courage|Es braucht Mut, seine Meinung zu sagen.|Se necesita valentía para dar tu opinión.|Il faut du courage pour dire ce qu'on pense.
+kindness|Freundlichkeit kostet nichts.|La amabilidad es gratis.|La gentillesse ne coûte rien.
+respect|Zeige allen Respekt.|Muestra respeto a todos.|Montre du respect à tout le monde.
+pride|Er empfand großen Stolz.|Él sintió mucho orgullo.|Il a ressenti une grande fierté.
+regret|Ich bereue nichts.|No tengo arrepentimientos.|Je n'ai aucun regret.
+dream|Ich habe einen großen Traum.|Tengo un gran sueño.|J'ai un grand rêve.
+fate|Manche Menschen glauben an das Schicksal.|Algunas personas creen en el destino.|Certaines personnes croient au destin.
+memory|Ich habe eine gute Erinnerung daran.|Tengo un buen recuerdo de eso.|J'en garde un bon souvenir.
+loneliness|Einsamkeit kann schwer sein.|La soledad puede ser difícil.|La solitude peut être difficile.
+friendship|Freundschaft ist sehr wichtig.|La amistad es muy importante.|L'amitié est très importante.
+family|Meine Familie ist sehr groß.|Mi familia es muy grande.|Ma famille est très grande.
+generation|Die junge Generation nutzt Technologie.|La generación joven usa tecnología.|La jeune génération utilise la technologie.
+elderly|Wir müssen die Älteren respektieren.|Debemos respetar a los ancianos.|Nous devons respecter les personnes âgées.
+young|Mein Bruder ist jung.|Mi hermano es joven.|Mon frère est jeune.

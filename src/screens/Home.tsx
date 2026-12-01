@@ -68,7 +68,7 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
         ))}
         {st.showExamples && w && exampleFor(w) ? (
           <View style={h.heroExamples}>
-            {exampleLangs(st.langs).map((l) => (
+            {exampleLangs(st.langs, exampleFor(w)!).map((l) => (
               <Text key={l} style={[h.heroExample, { color: langColor(st, l) }]}>{exampleFor(w)![l]}</Text>
             ))}
           </View>

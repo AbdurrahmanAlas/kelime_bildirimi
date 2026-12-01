@@ -1,0 +1,201 @@
+draw|Kannst du eine Katze zeichnen?||
+edge|Stell dich an den Rand des Sees.||
+herself|Sie hat es selbst gemacht.||
+himself|Er hat sich selbst Englisch beigebracht.||
+itself|Die Katze putzt sich selbst.||
+certainly|Ich komme sicherlich.||
+exactly|Das ist genau richtig.||
+cut|Schneide bitte das Brot.||
+discover|Wissenschaftler entdecken neue Dinge.||
+enjoy|Ich genieße meine Arbeit.||
+break|Zerbrich das Glas nicht.||
+girl|Das Mädchen liest ein Buch.||
+daughter|Ihre Tochter ist fünf Jahre alt.||
+church|Die Kirche ist sehr alt.||
+anyone|Weiß irgendjemand die Antwort?||
+husband|Ihr Ehemann ist Arzt.||
+huge|Es ist ein riesiges Haus.||
+coach|Der Trainer ist sehr streng.||
+arm|Mein Arm ist gebrochen.||
+college|Sie geht auf die Hochschule.||
+conference|Die Konferenz beginnt um neun Uhr.||
+congress|Der Kongress tritt nächste Woche zusammen.||
+control|Er hat die Kontrolle über das Auto verloren.||
+check|Bitte überprüfe deine E-Mails.||
+matter|Das ist eine ernste Angelegenheit.||
+establish|Sie haben eine neue Schule gegründet.||
+institution|Die Bank ist eine Finanzinstitution.||
+box|Die Kiste ist leer.||
+force|Der Wind hat große Kraft.||
+little|Ich habe wenig Zeit.||
+cultural|Das ist eine kulturelle Veranstaltung.||
+leader|Er ist ein starker Anführer.||
+list|Mach eine Einkaufsliste.||
+article|Ich habe einen interessanten Artikel gelesen.||
+machine|Die Maschine ist kaputt.||
+financial|Er hat finanzielle Probleme.||
+cost|Die Reise kostet viel.||
+material|Dieses Material ist weich.||
+may|Die Schule endet im Mai.||
+center|Das Zentrum der Stadt ist überfüllt.||
+central|Der zentrale Bahnhof ist in der Nähe.||
+job|Ich suche einen Job.||
+challenge|Das ist eine große Herausforderung.||
+billion|Die Firma ist eine Milliarde Dollar wert.||
+likely|Es wird heute wahrscheinlich regnen.||
+kitchen|Sie ist in der Küche.||
+manager|Der Manager ist in einer Besprechung.||
+available|Das Zimmer ist heute Nacht verfügbar.||
+debate|Sie führen jede Woche eine Debatte.||
+how|Wie geht es dir heute?||
+almost|Ich bin fast fertig.||
+april|Mein Geburtstag ist im April.||
+it|Es ist ein schöner Tag.||
+he|Er ist mein Lehrer.||
+focus|Ich kann mich heute nicht fokussieren.||
+event|Die Veranstaltung beginnt um acht Uhr.||
+happen|Was wird als Nächstes passieren?||
+become|Ich möchte Arzt werden.||
+be|Ich möchte glücklich sein.||
+decade|Er hat ein Jahrzehnt hier gelebt.||
+her|Ich habe ihr ein Buch gegeben.||
+afterwards|Wir haben gegessen und sind danach spazieren gegangen.||
+him|Ich habe ihn gestern angerufen.||
+its|Der Hund wedelte mit seinem Schwanz.||
+his|Das ist sein Auto.||
+item|Jeder Artikel ist im Angebot.||
+afternoon|Am Nachmittag ruhe ich mich aus.||
+learn|Ich möchte Deutsch lernen.||
+kill|Töte die Spinne nicht.||
+die|Pflanzen sterben ohne Wasser.||
+dead|Die Batterie ist tot.||
+death|Der Tod ist ein Teil des Lebens.||
+front|Er sitzt vorne in der ersten Reihe.||
+ago|Ich habe ihn vor zwei Tagen gesehen.||
+former|Er ist ein ehemaliger Lehrer.||
+lead|Er wird das Team führen.||
+ahead|Das Geschäft liegt gleich voraus.||
+avoid|Vermeide die befahrene Straße.||
+cover|Deck das Essen bitte ab.||
+beyond|Das Dorf liegt jenseits des Berges.||
+especially|Ich liebe Obst, besonders Äpfel.||
+finger|Ich habe mir in den Finger geschnitten.||
+all right|Ist es in Ordnung, wenn ich hier sitze?||
+despite|Trotz des Regens sind wir ausgegangen.||
+although|Obwohl es kalt war, sind wir gelaufen.||
+color|Welche Farbe hat dein Auto?||
+interview|Morgen habe ich ein Interview für einen Job.||
+hair|Sie hat lange Haare.||
+just|Ich bin gerade angekommen.||
+have|Ich habe zwei Brüder.||
+attack|Der Angriff des Hundes erschreckte die Katze.||
+artist|Er ist ein berühmter Künstler.||
+buy|Ich möchte eine neue Tasche kaufen.||
+defense|Die Verteidigung unserer Mannschaft ist stark.||
+cause|Rauchen kann Krankheiten verursachen.||
+choice|Du hast eine Auswahl.||
+choose|Wähle eine Farbe.||
+eight|Der Unterricht beginnt um acht.||
+level|Mein Englischniveau ist gut.||
+like|Ich mag dieses Lied.||
+audience|Das Publikum liebte die Show.||
+heat|Die Hitze ist heute schrecklich.||
+class|Unsere Klasse hat zwanzig Schüler.||
+during|Ich schlafe während des Fluges.||
+gun|Die Polizei hat eine Pistole.||
+civil|Jeder Bürger hat bürgerliche Rechte.||
+end|Das Ende des Films war traurig.||
+last|Das ist mein letzter Tag hier.||
+after|Ruf mich nach dem Abendessen an.||
+ask|Frag den Lehrer.||
+issue|Das ist ein wichtiges Anliegen.||
+crime|Die Polizei hat das Verbrechen verhindert.||
+maintain|Wir pflegen den Garten jede Woche.||
+drive|Ich fahre zur Arbeit.||
+chance|Das ist deine letzte Chance.||
+charge|Lade dein Handy heute Nacht auf.||
+condition|Das Auto ist in gutem Zustand.||
+figure|Ich kann die Figur nicht klar erkennen.||
+current|Der aktuelle Preis ist hoch.||
+guess|Rate mal, was passiert ist!||
+follow|Folge mir, bitte.||
+full|Der Bus ist voll.||
+entire|Ich habe das gesamte Buch gelesen.||
+describe|Beschreibe dein Haus.||
+by|Das Buch wurde von ihm geschrieben.||
+field|Die Kinder spielen auf dem Feld.||
+discussion|Wir hatten eine lange Diskussion.||
+argue|Streite nicht mit mir.||
+discuss|Lass uns den Plan diskutieren.||
+design|Mir gefällt das Design dieses Stuhls.||
+carry|Kannst du diese Tasche tragen?||
+again|Bitte sag es noch einmal.||
+clear|Der Himmel ist heute klar.||
+commercial|Das ist ein kommerzielles Gebäude.||
+ball|Das Kind tritt den Ball.||
+collection|Sie hat eine große Büchersammlung.||
+community|Unsere Gemeinschaft ist klein.||
+hold|Halte bitte meine Tasche.||
+keep|Behalte das Wechselgeld.||
+consumer|Verbraucher wollen niedrigere Preise.||
+fly|Vögel fliegen am Himmel.||
+international|Das ist ein internationaler Flughafen.||
+expect|Ich erwarte dich um neun Uhr.||
+forget|Vergiss deine Schlüssel nicht.||
+apply|Du kannst dich online bewerben.||
+drug|Diese Droge ist sehr stark.||
+away|Er ist gerade weg.||
+expert|Sie ist eine Expertin für Geschichte.||
+long|Es ist eine lange Straße.||
+free|Der Eintritt ist frei.||
+base|Die Basis des Berges ist breit.||
+exist|Drachen existieren nicht.||
+arrive|Der Zug kommt um fünf Uhr an.||
+assume|Ich nehme an, dass du müde bist.||
+and|Ich mag Tee und Kaffee.||
+data|Wir brauchen mehr Daten.||
+give|Gib mir ein Glas Wasser.||
+body|Sport ist gut für den Körper.||
+either|Du kannst entweder das eine oder das andere nehmen.||
+foreign|Sie spricht eine ausländische Sprache.||
+catch|Fang den Ball!||
+approach|Wir brauchen einen neuen Ansatz.||
+lie|Erzähl keine Lüge.||
+alone|Ich wohne allein.||
+can|Ich kann schwimmen.||
+able|Er ist fähig, drei Sprachen zu sprechen.||
+do|Was tust du?||
+make|Jeden Morgen mache ich Tee.||
+benefit|Der Nutzen von Sport ist groß.||
+create|Künstler erschaffen schöne Dinge.||
+half|Die Hälfte des Kuchens ist weg.||
+legal|Ist es legal, hier zu parken?||
+age|Wie ist dein Alter?||
+lay|Leg das Baby ins Bett.||
+author|Der Autor hat zehn Bücher geschrieben.||
+board|Schreib es an die Tafel.||
+eat|Wir essen um sieben Uhr zu Abend.||
+local|Ich kaufe lokale Lebensmittel.||
+instead|Trink stattdessen Wasser.||
+enough|Ich habe genug Geld.||
+adult|Erwachsene müssen für die Fahrkarte bezahlen.||
+authority|Die Behörde ist für die Genehmigung zuständig.||
+direction|In welcher Richtung liegt der Bahnhof?||
+executive|Er ist eine Führungskraft in der Firma.||
+management|Das Management hat eine Entscheidung getroffen.||
+administration|Die Schulverwaltung ist hilfsbereit.||
+manage|Sie leitet das Hotel.||
+director|Der Direktor des Films ist berühmt.||
+above|Das Bild hängt oben über dem Sofa.||
+high|Die Mauer ist sehr hoch.||
+face|Wasch dir das Gesicht.||
+hundred|Hier sind hundert Menschen.||
+century|Dieses Haus ist ein Jahrhundert alt.||
+already|Ich habe bereits gegessen.||
+floor|Der Boden ist sauber.||
+ground|Der Ball liegt auf dem Boden.||
+hard|Diese Übung ist hart.||
+unit|Diese Einheit hat zehn Lektionen.||
+must|Du musst einen Helm tragen.||
+pattern|Das Kleid hat ein hübsches Muster.||
+shot|Er hat einen tollen Schuss gemacht.||

@@ -1,25 +1,63 @@
-"""data/examples_*.txt (en|İngilizce cümle|Türkçe cümle) dosyalarını data/examples.json'a çevirir.
-Anahtar: kelimenin İngilizcesi (küçük harf). words.json ile eşleşme oranını raporlar."""
-import json, glob
+"""Örnek cümleleri data/examples.json içinde birleştirir.
+
+Kaynaklar:
+  data/examples_*.txt        : en|İngilizce cümle|Türkçe cümle
+  data/examples_i18n_*.txt   : en|Almanca|İspanyolca|Fransızca   (ES/FR boş olabilir)
+Anahtar: kelimenin İngilizcesi (küçük harf).
+
+Kalite denetimi: her cümlede kelimenin kendi dildeki karşılığının kökü geçmeli; geçmeyenler raporlanır.
+"""
+import glob, json, re, unicodedata
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s.lower())
+    return ''.join(c for c in s if not unicodedata.combining(c))
+
 ex = {}
 for f in sorted(glob.glob('data/examples_*.txt')):
+    if '_i18n_' in f:
+        continue
     for line in open(f, encoding='utf-8'):
         line = line.strip()
         if not line: continue
         p = line.split('|')
         assert len(p) == 3, (f, line)
-        ex.setdefault(p[0].strip().lower(), {'en': p[1].strip(), 'tr': p[2].strip()})  # ilk yazılan korunur
+        ex.setdefault(p[0].strip().lower(), {'en': p[1].strip(), 'tr': p[2].strip()})
+
+for f in sorted(glob.glob('data/examples_i18n_*.txt')):
+    for line in open(f, encoding='utf-8'):
+        line = line.strip()
+        if not line: continue
+        p = line.split('|')
+        assert len(p) == 4, (f, line)
+        k = p[0].strip().lower()
+        assert k in ex, ('anahtar yok', f, k)
+        for lang, val in zip(('de', 'es', 'fr'), p[1:]):
+            if val.strip():
+                ex[k][lang] = val.strip()
+
 json.dump(ex, open('data/examples.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
 words = json.load(open('data/words.json', encoding='utf-8'))
-from collections import Counter
-have = Counter(); total = Counter()
-missing = []
+cov = {}
+bad = []
 for w in words:
-    total[w['level']] += 1
-    if w['en'].lower() in ex: have[w['level']] += 1
-    elif w['level'] != 'TOP': missing.append(w['en'])
-keys = {w['en'].lower() for w in words}
-orphan = [k for k in ex if k not in keys]
-print({lv: f"{have[lv]}/{total[lv]}" for lv in total})
-print('cümlesi eksik (A1-B2):', missing[:40], len(missing))
-print('eşleşmeyen anahtarlar:', orphan[:20], len(orphan))
+    e = ex.get(w['en'].lower())
+    for lang in ('en', 'tr', 'de', 'es', 'fr'):
+        has_word = bool(w.get(lang))
+        has_ex = bool(e and e.get(lang))
+        c = cov.setdefault(lang, {'cümle': 0, 'kelime': 0})
+        c['kelime'] += has_word
+        c['cümle'] += has_ex
+        if has_ex and has_word and lang in ('de', 'es', 'fr'):
+            word = norm(re.sub(r"\(.*?\)", "", w[lang]))
+            # fiil mastarı / çok sözcüklü: ilk kelimenin kökü
+            first = word.replace('to ', '').split()[0] if word.split() else word
+            stem = first[: max(3, len(first) - 3)]
+            if stem and stem not in norm(e[lang]) and not any(t[:max(3, len(t) - 3)] in norm(e[lang]) for t in word.split() if len(t) > 3):
+                bad.append((lang, w['en'], w[lang], e[lang]))
+
+print({l: f"{v['cümle']}/{v['kelime']}" for l, v in cov.items()})
+print('kelimesi cümlede geçmeyen:', len(bad))
+for b in bad[:200]:
+    print('  ', b)

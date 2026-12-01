@@ -1,7 +1,7 @@
 import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
-import { Word, exampleLangs, tx } from '../words';
+import { Example, Word, exampleLangs, tx } from '../words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
 import { exampleSize, planLayout } from '../layoutPlan';
 
@@ -115,10 +115,9 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
     );
   };
 
-  const exLangs = exampleLangs(langs);
 
   // Not: Widget ağacı oluşturucu React Fragment (<>) desteklemez; düz dizi kullanılır.
-  const renderExample = (ex: { en: string; tr: string }, i: number) => (
+  const renderExample = (ex: Example, i: number) => (
     <FlexWidget
       key={`example-${i}`}
       style={{
@@ -129,14 +128,14 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
       }}
     >
       {lines ? <FlexWidget style={{ width: 'match_parent', height: 1, backgroundColor: LINE_COLOR, marginBottom: 6 }} /> : null}
-      {exLangs.map((l) => (
+      {exampleLangs(langs, ex).map((l) => (
         <TextWidget
           key={l}
-          text={ex[l]}
+          text={ex[l] ?? ''}
           maxLines={2}
           truncate="END"
           style={{
-            fontSize: Math.round(exampleSize(ex[l], k, room, i)),
+            fontSize: Math.round(exampleSize(ex[l] ?? '', k, room, i)),
             fontStyle: 'italic',
             textAlign: align,
             color: `${langColor(settings, l)}${i === 0 ? '' : i === 1 ? 'CC' : '99'}` as Hex,

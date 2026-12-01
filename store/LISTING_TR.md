@@ -11,7 +11,7 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Widget, seçtiğin s
 
 ✔ 5 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca
 ✔ İstediğin dil çiftini seç, ana dili belirle
-✔ 1300'den fazla kelime, her birinin İngilizce ve Türkçe örnek cümlesiyle
+✔ 1300'den fazla kelime; her birinin Türkçe, İngilizce ve Almanca örnek cümlesi var (İspanyolca ve Fransızca için 500'den fazla kelime)
 ✔ Sadece kelime ya da kelime + cümle: sen seç
 ✔ Seviyeler: A1'den B2'ye ve en sık kullanılan 1000 kelime
 ✔ 5 dakikadan 2 saate kadar sıklık seçimi

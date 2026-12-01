@@ -38,7 +38,6 @@ export function planLayout(words: Word[], s: Settings, room: number, heightDp: n
   const full = (MAIN_SIZE + (s.langs.length - 1) * REST_SIZE) * k * LINE_H;
   const newestH = row ? ROW_MAIN_SIZE * k * LINE_H : full;
   const olderH = (row ? ROW_MAIN_SIZE * 0.6 * k * LINE_H : full * 0.6) + 8;
-  const exLangs = exampleLangs(s.langs);
   const withExamples = s.showExamples ? Math.max(1, s.exampleCount) : 0;
 
   const items: PlanItem[] = [];
@@ -48,11 +47,12 @@ export function planLayout(words: Word[], s: Settings, room: number, heightDp: n
     if (i > 0 && used + wh > hRoom) break;
     let example: Example | null = null;
     let exH = 0;
-    if (i < withExamples && exLangs.length) {
+    if (i < withExamples) {
       const ex = exampleFor(words[i]);
-      if (ex) {
+      const exLangs = ex ? exampleLangs(s.langs, ex) : [];
+      if (ex && exLangs.length) {
         const sc = i === 0 ? 1 : OLDER_EX_SCALE;
-        exH = exLangs.reduce((a, l) => a + exampleLines(ex[l], k * sc, room) * EX_SIZE * k * sc * LINE_H, 0) + 16;
+        exH = exLangs.reduce((a, l) => a + exampleLines(ex[l] ?? '', k * sc, room) * EX_SIZE * k * sc * LINE_H, 0) + 16;
         if (used + wh + exH <= hRoom) example = ex;
         else exH = 0;
       }

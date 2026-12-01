@@ -58,7 +58,7 @@ export function formatWord(w: Word, s: Settings) {
   let body = '';
   if (s.showExamples) {
     const ex = exampleFor(w);
-    if (ex) body = exampleLangs(s.langs).map((l) => ex[l]).join(SEP);
+    if (ex) body = exampleLangs(s.langs, ex).map((l) => ex[l]).join(SEP);
   }
   return { title, body };
 }

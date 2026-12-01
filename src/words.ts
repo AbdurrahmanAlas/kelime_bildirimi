@@ -32,12 +32,11 @@ export const hasAll = (w: Word, langs: Lang[]): boolean => langs.every((l) => !!
 
 export const WORDS = data as Word[];
 
-export type Example = { en: string; tr: string };
+export type Example = { en: string; tr: string; de?: string; es?: string; fr?: string };
 const EXAMPLES = examplesData as Record<string, Example>;
 
 /** Kelimenin örnek cümlesi (İngilizce + Türkçe). Yoksa null. */
 export const exampleFor = (w: Word): Example | null => EXAMPLES[w.en.toLowerCase()] ?? null;
 
-/** Seçili diller arasındaki cümle dilleri (en, tr), seçim sırasına göre. */
-export const exampleLangs = (langs: Lang[]): ('en' | 'tr')[] =>
-  langs.filter((l): l is 'en' | 'tr' => l === 'en' || l === 'tr');
+/** Bu kelimenin cümlesi olan seçili diller, seçim sırasına göre (ES/FR bazı kelimelerde yoktur). */
+export const exampleLangs = (langs: Lang[], ex: Example): Lang[] => langs.filter((l) => !!ex[l]);

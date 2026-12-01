@@ -2,7 +2,7 @@ import React from 'react';
 import { Dimensions, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Settings } from './storage';
-import { Word, exampleLangs, tx } from './words';
+import { Example, Word, exampleLangs, tx } from './words';
 import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from './appearance';
 import { exampleSize, planLayout } from './layoutPlan';
 
@@ -22,7 +22,6 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
   // Önizleme kutusunun yaklaşık genişliği ve tipik 3 hücrelik widget yüksekliği
   const room = textRoom(Dimensions.get('window').width - 40 - 32, st.showArrows);
   const items = planLayout(words, st, room, 230);
-  const exLangs = exampleLangs(st.langs);
 
   const renderWord = (word: Word, i: number) => {
     const scale = i === 0 ? 1 : 0.6;
@@ -61,11 +60,11 @@ export function WidgetPreview({ st, words }: { st: Settings; words: Word[] }) {
     );
   };
 
-  const renderExample = (ex: { en: string; tr: string }, i: number) => (
+  const renderExample = (ex: Example, i: number) => (
     <View key={`ex-${i}`} style={{ alignSelf: 'stretch', alignItems, marginTop: 6 }}>
       {st.showLines ? <View style={{ height: 1, backgroundColor: LINE, marginBottom: 6, alignSelf: 'stretch' }} /> : null}
-      {exLangs.map((l) => (
-        <Text key={l} numberOfLines={2} style={[shadow, { fontStyle: 'italic', fontWeight: '600', fontSize: exampleSize(ex[l], k, room, i), color: `${langColor(st, l)}${i === 0 ? '' : i === 1 ? 'CC' : '99'}`, textAlign: st.align }]}>
+      {exampleLangs(st.langs, ex).map((l) => (
+        <Text key={l} numberOfLines={2} style={[shadow, { fontStyle: 'italic', fontWeight: '600', fontSize: exampleSize(ex[l] ?? '', k, room, i), color: `${langColor(st, l)}${i === 0 ? '' : i === 1 ? 'CC' : '99'}`, textAlign: st.align }]}>
           {ex[l]}
         </Text>
       ))}

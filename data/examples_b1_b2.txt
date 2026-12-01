@@ -200,7 +200,7 @@ theory|This is just a theory.|Bu sadece bir teori.
 evidence|There is no evidence.|Kanıt yok.
 limited|The offer is limited.|Teklif sınırlı.
 secret|It is a secret.|Bu bir sır.
-common|This is a common mistake.|Bu yaygın bir hatadır.
+common|We have a common goal.|Ortak bir hedefimiz var.
 private|This is a private party.|Bu özel bir parti.
 consciousness|He lost consciousness.|O bilincini kaybetti.
 happiness|Money cannot buy happiness.|Para mutluluğu satın alamaz.

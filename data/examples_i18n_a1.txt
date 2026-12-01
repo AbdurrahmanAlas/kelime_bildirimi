@@ -1,0 +1,119 @@
+hello|Hallo, wie geht es dir?|Hola, ¿cómo estás?|Bonjour, comment ça va ?
+goodbye|Auf Wiedersehen, bis morgen.|Adiós, hasta mañana.|Au revoir, à demain.
+please|Bitte setz dich.|Por favor, siéntate.|Assieds-toi, s'il te plaît.
+thank you|Danke für deine Hilfe.|Gracias por tu ayuda.|Merci pour ton aide.
+yes|Ja, ich verstehe.|Sí, entiendo.|Oui, je comprends.
+no|Nein, das gefällt mir nicht.|No, no me gusta.|Non, ça ne me plaît pas.
+water|Ich trinke jeden Tag Wasser.|Bebo agua todos los días.|Je bois de l'eau tous les jours.
+bread|Sie kauft frisches Brot.|Ella compra pan fresco.|Elle achète du pain frais.
+milk|Das Baby trinkt Milch.|El bebé bebe leche.|Le bébé boit du lait.
+coffee|Morgens mag ich Kaffee.|Por la mañana me gusta el café.|Le matin, j'aime le café.
+tea|Möchtest du etwas Tee?|¿Quieres un poco de té?|Veux-tu du thé ?
+food|Das Essen ist lecker.|La comida está deliciosa.|La nourriture est délicieuse.
+apple|Er isst einen Apfel.|Él come una manzana.|Il mange une pomme.
+cheese|Ich möchte Käse auf meinem Brot.|Quiero queso en mi pan.|Je veux du fromage sur mon pain.
+meat|Wir essen kein Fleisch.|No comemos carne.|Nous ne mangeons pas de viande.
+fish|Der Fisch ist im Wasser.|El pescado está en el agua.|Le poisson est dans l'eau.
+egg|Zum Frühstück esse ich ein Ei.|Para el desayuno como un huevo.|Au petit-déjeuner, je mange un œuf.
+house|Unser Haus ist groß.|Nuestra casa es grande.|Notre maison est grande.
+room|Mein Zimmer ist klein.|Mi habitación es pequeña.|Ma chambre est petite.
+door|Bitte schließ die Tür.|Por favor, cierra la puerta.|Ferme la porte, s'il te plaît.
+window|Öffne bitte das Fenster.|Abre la ventana, por favor.|Ouvre la fenêtre, s'il te plaît.
+table|Das Buch liegt auf dem Tisch.|El libro está sobre la mesa.|Le livre est sur la table.
+chair|Setz dich auf den Stuhl.|Siéntate en la silla.|Assieds-toi sur la chaise.
+bed|Ich gehe früh ins Bett.|Me voy temprano a la cama.|Je vais tôt au lit.
+mother|Meine Mutter kocht gut.|Mi madre cocina bien.|Ma mère cuisine bien.
+father|Mein Vater arbeitet hier.|Mi padre trabaja aquí.|Mon père travaille ici.
+sibling|Ich habe ein Geschwisterchen.|Tengo un hermano.|J'ai un frère.
+child|Das Kind spielt.|El niño está jugando.|L'enfant joue.
+friend|Er ist mein bester Freund.|Él es mi mejor amigo.|C'est mon meilleur ami.
+man|Der Mann ist groß.|El hombre es alto.|L'homme est grand.
+woman|Die Frau ist Ärztin.|La mujer es médica.|La femme est médecin.
+school|Ich fahre mit dem Bus zur Schule.|Voy a la escuela en autobús.|Je vais à l'école en bus.
+book|Ich lese jede Woche ein Buch.|Leo un libro cada semana.|Je lis un livre chaque semaine.
+pen|Hast du einen Stift?|¿Tienes un bolígrafo?|As-tu un stylo ?
+teacher|Der Lehrer ist freundlich.|El profesor es amable.|Le professeur est gentil.
+work|Ich arbeite von zu Hause aus.|Trabajo desde casa.|Je travaille depuis chez moi.
+money|Ich brauche etwas Geld.|Necesito algo de dinero.|J'ai besoin d'argent.
+city|Istanbul ist eine große Stadt.|Estambul es una ciudad grande.|Istanbul est une grande ville.
+street|Die Straße ist ruhig.|La calle está tranquila.|La rue est calme.
+car|Er fährt ein rotes Auto.|Él conduce un coche rojo.|Il conduit une voiture rouge.
+bus|Der Bus hat Verspätung.|El autobús llega tarde.|Le bus est en retard.
+train|Der Zug fährt um neun Uhr ab.|El tren sale a las nueve.|Le train part à neuf heures.
+airplane|Das Flugzeug ist sehr schnell.|El avión es muy rápido.|L'avion est très rapide.
+bicycle|Sie fährt Fahrrad.|Ella monta en bicicleta.|Elle fait du vélo.
+dog|Der Hund bellt.|El perro está ladrando.|Le chien aboie.
+cat|Die Katze schläft auf dem Sofa.|El gato duerme en el sofá.|Le chat dort sur le canapé.
+bird|Ein Vogel singt.|Un pájaro está cantando.|Un oiseau chante.
+horse|Das Pferd läuft schnell.|El caballo corre rápido.|Le cheval court vite.
+tree|Im Garten steht ein Baum.|Hay un árbol en el jardín.|Il y a un arbre dans le jardin.
+flower|Sie hat mir eine Blume geschenkt.|Ella me dio una flor.|Elle m'a offert une fleur.
+sun|Die Sonne scheint.|El sol brilla.|Le soleil brille.
+moon|Der Mond ist heute Nacht hell.|La luna está brillante esta noche.|La lune est brillante ce soir.
+star|Ich sehe einen Stern.|Puedo ver una estrella.|Je vois une étoile.
+rain|Heute fällt Regen.|Hoy cae lluvia.|Aujourd'hui, la pluie tombe.
+snow|Im Winter schneit es.|En invierno nieva.|En hiver, il neige.
+wind|Der Wind ist stark.|El viento es fuerte.|Le vent est fort.
+sea|Wir schwimmen im Meer.|Nadamos en el mar.|Nous nageons dans la mer.
+mountain|Der Berg ist sehr hoch.|La montaña es muy alta.|La montagne est très haute.
+river|Der Fluss ist lang.|El río es largo.|La rivière est longue.
+day|Einen schönen Tag noch!|¡Que tengas un buen día!|Bonne journée !
+night|Gute Nacht!|¡Buenas noches!|Bonne nuit !
+morning|Morgens stehe ich früh auf.|Por la mañana me levanto temprano.|Le matin, je me lève tôt.
+evening|Abends sehen wir fern.|Por la tarde vemos la televisión.|Le soir, nous regardons la télé.
+today|Heute ist ein schöner Tag.|Hoy es un día hermoso.|Aujourd'hui, c'est une belle journée.
+tomorrow|Bis morgen.|Hasta mañana.|À demain.
+yesterday|Gestern war ich zu Hause.|Ayer estuve en casa.|Hier, j'étais à la maison.
+week|Ich arbeite fünf Tage in der Woche.|Trabajo cinco días a la semana.|Je travaille cinq jours par semaine.
+month|Dieser Monat ist sehr voll.|Este mes está muy ocupado.|Ce mois-ci est très chargé.
+year|Dieses Jahr lerne ich Deutsch.|Este año aprenderé alemán.|Cette année, j'apprendrai l'allemand.
+hour|Der Film dauert zwei Stunden.|La película dura dos horas.|Le film dure deux heures.
+time|Wie spät ist es?|¿Qué hora es?|Quelle heure est-il ?
+one|Ich habe einen Bruder.|Tengo un hermano.|J'ai un frère.
+two|Sie hat zwei Katzen.|Ella tiene dos gatos.|Elle a deux chats.
+three|Es gibt drei Bücher.|Hay tres libros.|Il y a trois livres.
+four|Wir sind zu viert.|Somos cuatro personas.|Nous sommes quatre.
+five|Es ist fünf Uhr.|Son las cinco.|Il est cinq heures.
+ten|Ich zähle bis zehn.|Cuento hasta diez.|Je compte jusqu'à dix.
+red|Der Apfel ist rot.|La manzana es roja.|La pomme est rouge.
+blue|Der Himmel ist blau.|El cielo es azul.|Le ciel est bleu.
+green|Das Gras ist grün.|La hierba es verde.|L'herbe est verte.
+yellow|Die Sonne ist gelb.|El sol es amarillo.|Le soleil est jaune.
+black|Ich habe eine schwarze Katze.|Tengo un gato negro.|J'ai un chat noir.
+white|Sie trägt ein weißes Kleid.|Ella lleva un vestido blanco.|Elle porte une robe blanche.
+big|Es ist ein großes Haus.|Es una casa grande.|C'est une grande maison.
+small|Ich wohne in einer kleinen Stadt.|Vivo en un pueblo pequeño.|J'habite dans une petite ville.
+beautiful|Der Garten ist schön.|El jardín es hermoso.|Le jardin est beau.
+good|Das ist ein gutes Buch.|Este es un buen libro.|C'est un bon livre.
+bad|Das Wetter ist heute schlecht.|El tiempo está malo hoy.|Le temps est mauvais aujourd'hui.
+new|Ich habe ein neues Handy.|Tengo un teléfono nuevo.|J'ai un nouveau téléphone.
+old|Mein Auto ist alt.|Mi coche es viejo.|Ma voiture est vieille.
+hot|Der Tee ist heiß.|El té está caliente.|Le thé est chaud.
+cold|Draußen ist es kalt.|Afuera hace frío.|Il fait froid dehors.
+fast|Er läuft sehr schnell.|Él corre muy rápido.|Il court très vite.
+slow|Der Bus ist langsam.|El autobús es lento.|Le bus est lent.
+happy|Ich bin heute glücklich.|Hoy estoy feliz.|Je suis heureux aujourd'hui.
+sad|Sie sieht traurig aus.|Ella parece triste.|Elle a l'air triste.
+tired|Ich bin sehr müde.|Estoy muy cansado.|Je suis très fatigué.
+hungry|Hast du Hunger?|¿Tienes hambre?|As-tu faim ?
+to be|Ich möchte Arzt sein.|Quiero ser médico.|Je veux être médecin.
+to have|Ich habe eine große Familie.|Tengo una familia grande.|J'ai une grande famille.
+to do|Was machst du?|¿Qué haces?|Que fais-tu ?
+to go|Ich gehe mit dem Auto zur Arbeit.|Voy al trabajo en coche.|Je vais au travail en voiture.
+to come|Bitte komm her.|Por favor, ven aquí.|Viens ici, s'il te plaît.
+to see|Ich kann das Meer sehen.|Puedo ver el mar.|Je peux voir la mer.
+to eat|Wir essen um sieben Uhr zu Abend.|Cenamos a las siete.|Nous dînons à sept heures.
+to drink|Jeden Morgen trinke ich Tee.|Todas las mañanas bebo té.|Chaque matin, je bois du thé.
+to sleep|Ich schlafe acht Stunden.|Duermo ocho horas.|Je dors huit heures.
+to read|Ich lese gern Bücher.|Me gusta leer libros.|J'aime lire des livres.
+to write|Sie schreibt einen Brief.|Ella escribe una carta.|Elle écrit une lettre.
+to speak|Sprichst du Englisch?|¿Hablas inglés?|Parles-tu anglais ?
+to love|Ich liebe meine Familie.|Amo a mi familia.|J'aime ma famille.
+to want|Ich will etwas Wasser.|Quiero un poco de agua.|Je veux de l'eau.
+to know|Ich weiß die Antwort.|Sé la respuesta.|Je sais la réponse.
+to learn|Ich lerne jeden Tag neue Wörter.|Aprendo palabras nuevas todos los días.|J'apprends de nouveaux mots tous les jours.
+to work|Ich arbeite in einem Büro.|Trabajo en una oficina.|Je travaille dans un bureau.
+help|Kannst du mir helfen?|¿Puedes ayudarme?|Peux-tu m'aider ?
+love|Liebe ist wichtig.|El amor es importante.|L'amour est important.
+life|Das Leben ist schön.|La vida es hermosa.|La vie est belle.
+world|Die Welt ist groß.|El mundo es grande.|Le monde est grand.

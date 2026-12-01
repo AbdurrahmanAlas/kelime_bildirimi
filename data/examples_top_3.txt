@@ -16,7 +16,7 @@ record|I record my voice.|Sesimi kaydediyorum.
 option|You have two options.|İki seçeneğin var.
 system|The system is very simple.|Sistem çok basit.
 property|He owns a lot of property.|Onun çok mülkü var.
-shoot|The photographer shoots a film.|Fotoğrafçı bir film çekiyor.
+shoot|He shoots the ball at the goal.|Topa kaleye doğru şut çekiyor.
 per|The ticket costs ten euros per person.|Bilet kişi başı on euro.
 youth|Youth is a beautiful time.|Gençlik güzel bir zamandır.
 scene|The scene was very funny.|Sahne çok komikti.
@@ -76,7 +76,7 @@ within|I will call you within an hour.|Seni bir saat içinde arayacağım.
 scientist|The scientist works in a lab.|Bilim insanı laboratuvarda çalışıyor.
 wish|I wish you good luck.|Sana bol şans diliyorum.
 wear|I wear a coat in winter.|Kışın mont giyerim.
-watch|I watch television at night.|Geceleri televizyon izlerim.
+watch|I watch a film at night.|Geceleri bir film izlerim.
 soon|I will be home soon.|Yakında evde olacağım.
 step|Take one step forward.|Bir adım ileri at.
 wall|There is a picture on the wall.|Duvarda bir resim var.
@@ -132,13 +132,13 @@ name|What is your name?|Adın ne?
 structure|The structure of the bridge is strong.|Köprünün yapısı sağlam.
 then|First read, then write.|Önce oku, sonra yaz.
 state|The state of the road is bad.|Yolun durumu kötü.
-mind|Do you mind if I sit here?|Burada oturmamın sakıncası var mı?
+mind|A healthy mind needs rest.|Sağlıklı bir zihin dinlenmeye ihtiyaç duyar.
 painting|The painting is beautiful.|Resim çok güzel.
-set|Set the table, please.|Masayı kur, lütfen.
+set|Set the alarm for seven.|Alarmı yediye ayarla.
 speak|Do you speak English?|İngilizce konuşuyor musun?
 my|This is my bag.|Bu benim çantam.
 partner|He is my business partner.|O benim iş ortağım.
-whom|Whom did you call?|Kimi aradın?
+whom|To whom did you give the book?|Kitabı kime verdin?
 suddenly|Suddenly, it started to rain.|Aniden yağmur başladı.
 serious|This is a serious problem.|Bu ciddi bir sorun.
 participant|Each participant gets a gift.|Her katılımcı bir hediye alır.
@@ -237,24 +237,24 @@ north|It is cold in the north.|Kuzeyde hava soğuktur.
 way|Which way is the station?|İstasyon hangi yönde?
 send|Send me a message.|Bana bir mesaj gönder.
 rest|You need to rest.|Dinlenmen gerekiyor.
-top|The cat is on the top of the car.|Kedi arabanın üstünde.
+top|There is snow on the top of the mountain.|Dağın tepesinde kar var.
 total|The total price is fifty euros.|Toplam fiyat elli euro.
 read|I read the newspaper every morning.|Her sabah gazete okurum.
 something|I want to eat something.|Bir şey yemek istiyorum.
 rise|The sun rises in the east.|Güneş doğudan doğar.
 recent|Her recent film is great.|Onun son filmi harika.
-performance|The performance was wonderful.|Gösteri harikaydı.
+performance|His performance at work is excellent.|İşteki performansı mükemmel.
 see|I can see the mountain.|Dağı görebiliyorum.
 story|She told a funny story.|O komik bir hikaye anlattı.
 where|Where do you live?|Nerede yaşıyorsun?
 wife|His wife is a teacher.|Onun karısı bir öğretmen.
 prepare|I prepare dinner at six.|Altıda akşam yemeğini hazırlarım.
 over|The game is over.|Oyun bitti.
-spend|I spend a lot of time here.|Burada çok zaman harcıyorum.
+spend|I spend a lot of money here.|Burada çok para harcıyorum.
 range|The shop has a wide range of products.|Dükkanın geniş bir ürün yelpazesi var.
 person|She is a very kind person.|O çok nazik bir insan.
 official|It is an official document.|Bu resmi bir belge.
-perform|They perform at the theater.|Tiyatroda sahne alıyorlar.
+perform|They perform the test every year.|Testi her yıl uygularlar.
 suggest|I suggest we go early.|Erken gitmemizi öneririm.
 successful|He is a successful man.|O başarılı bir adam.
 win|Our team wants to win.|Takımımız kazanmak istiyor.
@@ -274,7 +274,7 @@ or|Do you want tea or coffee?|Çay mı kahve mi istersin?
 support|Thank you for your support.|Desteğin için teşekkürler.
 sister|My sister is a nurse.|Kız kardeşim hemşire.
 onto|The cat jumped onto the table.|Kedi masanın üstüne atladı.
-remove|Remove your shoes, please.|Ayakkabılarını çıkar, lütfen.
+remove|Please remove the cover.|Lütfen kapağı çıkar.
 situation|The situation is difficult.|Durum zor.
 product|This product is very popular.|Bu ürün çok popüler.
 movement|The movement of the train is slow.|Trenin hareketi yavaş.
@@ -308,18 +308,18 @@ positive|Be positive!|Pozitif ol!
 under|The cat is under the table.|Kedi masanın altında.
 zoo|We visited the zoo.|Hayvanat bahçesini gezdik.
 study|I study at the library.|Kütüphanede ders çalışıyorum.
-upon|Once upon a time, there was a king.|Bir zamanlar bir kral vardı.
+upon|He put his hand upon the table.|Elini masanın üzerine koydu.
 middle|He is in the middle of the room.|O odanın ortasında.
 reflect|The mirror reflects the light.|Ayna ışığı yansıtır.
 relate|The two things relate to each other.|Bu iki şey birbiriyle ilişkilidir.
-sign|Please sign here.|Lütfen buraya imzala.
+sign|I see a sign on the road.|Yolda bir işaret görüyorum.
 statement|He made a short statement.|O kısa bir açıklama yaptı.
 raise|Raise your hand.|Elini kaldır.
 west|The sun sets in the west.|Güneş batıda batar.
 zipper|The zipper on my bag is broken.|Çantamın fermuarı bozuk.
 training|The training lasts two weeks.|Eğitim iki hafta sürüyor.
 treatment|The treatment is working well.|Tedavi iyi çalışıyor.
-vote|Every citizen can vote.|Her vatandaş oy kullanabilir.
+vote|The vote is tomorrow.|Oylama yarın.
 turn|Turn left at the corner.|Köşeden sola dön.
 nice|She is a nice person.|O iyi bir insan.
 view|The view from the hotel is great.|Otelden manzara harika.
@@ -372,7 +372,7 @@ me|Call me tomorrow.|Beni yarın ara.
 rule|This is an important rule.|Bu önemli bir kural.
 particular|Is there a particular reason?|Belirli bir sebep var mı?
 million|The city has a million people.|Şehirde bir milyon insan var.
-show|The show starts at eight.|Gösteri sekizde başlıyor.
+show|Show me the way.|Bana yolu göster.
 store|There is a store near my house.|Evimin yakınında bir mağaza var.
 movie|We watched a good movie.|İyi bir film izledik.
 security|Security is very important.|Güvenlik çok önemlidir.
