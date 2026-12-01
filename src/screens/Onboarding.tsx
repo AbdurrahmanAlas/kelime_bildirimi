@@ -4,6 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
+import { levelsPatch } from '../levelChange';
 import { C } from '../theme';
 import { Chip, Row, Segmented } from '../ui';
 import { addWidgetToHome } from '../widget/pin';
@@ -17,7 +18,7 @@ const INTERVALS = [
 const FEATURES: { icon: keyof typeof Ionicons.glyphMap; title: string; text: string }[] = [
   { icon: 'notifications', title: 'Bildirimle öğren', text: 'Kelimeler gün içinde sessizce kilit ekranına gelir.' },
   { icon: 'apps', title: 'Widget ile hep gözünün önünde', text: 'Ana ekranda büyük, renkli ve ok tuşlu kelime kartı.' },
-  { icon: 'language', title: '5 dil, 2000+ kelime', text: 'A1\'den C2\'ye, YDS ve IELTS dahil. Her kelimede örnek cümle, internet gerekmez.' },
+  { icon: 'language', title: '5 dil, 2800+ kelime ve cümle', text: 'A1\'den C2\'ye, YDS, IELTS ve günlük konuşma cümleleri. Her birinde örnek, internet gerekmez.' },
 ];
 
 export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & { onDone: () => void }) {
@@ -78,7 +79,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
             <Text style={s.step}>Adım 2 / 3</Text>
             <Text style={s.title}>İçeriğini seç</Text>
             <Text style={s.sub}>Hangi seviyedeki kelimeler gelsin?</Text>
-            <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => update({ levels })} onBuy={onBuy} />
+            <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
             <Text style={[s.sub, { marginTop: 24 }]}>Ne gösterilsin?</Text>
             <Segmented
               accent={t.accent}

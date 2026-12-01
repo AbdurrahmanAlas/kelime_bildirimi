@@ -45,7 +45,7 @@ Ana mağaza girişi → metinleri `store/LISTING_TR.md` dosyasından yapıştır
 
 ## 6. Uygulama içeriği ve formlar
 Politika → **Uygulama içeriği** bölümünde sırayla: gizlilik politikası adresi, reklamlar (Evet), uygulama erişimi, içerik derecelendirme, hedef kitle (13+), veri güvenliği, reklam kimliği. Ne yazılacağı `store/PLAY_FORMS_TR.md` dosyasında.
-Para kazanma → **Ürünler** → Uygulama içi ürünler → Oluştur: kimlik **`kelime_pro`**, ad "Kelime Pro", açıklama "Tüm seviyeler (B1-C2, YDS, IELTS, En sık 1000) + reklamsız", tür tek seferlik, fiyatı sen belirle, etkinleştir.
+Para kazanma → **Ürünler** → Uygulama içi ürünler → Oluştur: kimlik **`kelime_pro`**, ad "Kelime Pro", açıklama "Tüm seviyeler (B1-C2, YDS, IELTS), günlük konuşma cümleleri + reklamsız", tür tek seferlik, fiyatı sen belirle, etkinleştir.
 
 ## 7. AdMob
 - **SENİN:** admob.google.com → hesap → Uygulama ekle (Android) → bir **banner** birimi oluştur.

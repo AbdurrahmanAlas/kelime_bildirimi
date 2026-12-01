@@ -1,0 +1,112 @@
+Good morning!|Good morning! Did you sleep well?|Günaydın! İyi uyudun mu?
+Good evening!|Good evening! Nice to see you.|İyi akşamlar! Seni görmek güzel.
+Good night!|Good night! See you tomorrow.|İyi geceler! Yarın görüşürüz.
+How are you?|I'm fine, thanks. And you?|İyiyim, teşekkürler. Sen nasılsın?
+I'm fine, thank you.|Great! I'm glad to hear that.|Harika! Bunu duyduğuma sevindim.
+Nice to meet you.|Nice to meet you too.|Ben de memnun oldum.
+What's your name?|My name is Ali. What's yours?|Benim adım Ali. Seninki ne?
+Where are you from?|I'm from Turkey.|Türkiye'denim.
+See you later!|See you! Take care.|Görüşürüz! Kendine iyi bak.
+See you tomorrow.|Yes, see you tomorrow.|Evet, yarın görüşürüz.
+Have a nice day!|Thanks, you too!|Teşekkürler, sana da!
+Take care!|You too. Bye!|Sen de. Hoşça kal!
+Welcome!|Thank you. It's good to be here.|Teşekkürler. Burada olmak güzel.
+Long time no see!|I know! How have you been?|Biliyorum! Nasıl gidiyor?
+How was your day?|It was busy, but good.|Yoğundu ama iyiydi.
+What's up?|Not much. You?|Pek bir şey yok. Sen?
+Thank you very much.|You're welcome.|Rica ederim.
+You're welcome.|Thanks again for your help.|Yardımın için tekrar teşekkürler.
+Thanks a lot.|No problem at all.|Hiç sorun değil.
+Please.|Please come in.|Lütfen içeri gel.
+Excuse me.|Yes, can I help you?|Evet, size yardımcı olabilir miyim?
+I'm sorry.|That's okay. Don't worry.|Sorun değil. Merak etme.
+That's okay.|Thank you for understanding.|Anlayışın için teşekkürler.
+No problem.|Thanks, I really appreciate it.|Teşekkürler, gerçekten minnettarım.
+I don't understand.|Let me explain it again.|Tekrar açıklayayım.
+Could you repeat that, please?|Of course. I said it's ten o'clock.|Tabii. Saatin on olduğunu söyledim.
+Can you speak more slowly?|Sure, no problem.|Tabii, sorun değil.
+Do you speak English?|Yes, a little.|Evet, biraz.
+I speak a little German.|That's great! Let's practice.|Bu harika! Hadi pratik yapalım.
+What does this mean?|It means "thank you".|"Teşekkür ederim" demek.
+How do you say this in English?|You say "good morning".|"Good morning" dersin.
+I don't know.|That's fine. We can find out.|Sorun değil. Öğrenebiliriz.
+I think so.|Me too.|Ben de.
+I agree.|I'm glad we agree.|Hemfikir olmamıza sevindim.
+I don't think so.|Why not?|Neden?
+Maybe.|Let's decide later.|Sonra karar verelim.
+Of course!|Great, thank you!|Harika, teşekkürler!
+Sure.|Thanks!|Teşekkürler!
+Really?|Yes, really.|Evet, gerçekten.
+That's great!|I'm happy for you.|Senin adına sevindim.
+That's too bad.|Yes, but it's okay.|Evet ama sorun değil.
+Congratulations!|Thank you so much!|Çok teşekkürler!
+Good luck!|Thanks, I need it.|Sağ ol, buna ihtiyacım var.
+Happy birthday!|Thank you! That's very kind.|Teşekkürler! Çok naziksin.
+Bless you!|Thank you.|Teşekkürler.
+Cheers!|Cheers! To your health.|Şerefe! Sağlığına.
+Enjoy your meal!|Thank you, same to you.|Teşekkürler, sana da.
+Where is the bathroom?|It's down the hall on the left.|Koridorun sonunda solda.
+Can I help you?|Yes, I'm looking for the station.|Evet, istasyonu arıyorum.
+I need help.|What can I do for you?|Senin için ne yapabilirim?
+Just a moment, please.|Sure, take your time.|Tabii, acele etmeyin.
+Wait for me.|Okay, I'll wait here.|Tamam, burada bekleyeceğim.
+Hurry up!|I'm coming!|Geliyorum!
+Come with me.|Where are we going?|Nereye gidiyoruz?
+Let's go!|Okay, I'm ready.|Tamam, hazırım.
+Follow me.|Okay, lead the way.|Tamam, sen önden git.
+Look at this!|Wow, that's amazing!|Vay, bu harika!
+Be careful!|Thanks for the warning.|Uyarın için teşekkürler.
+Don't worry.|Thanks, that helps.|Sağ ol, iyi geldi.
+Calm down.|You're right. I'm sorry.|Haklısın. Özür dilerim.
+I'm tired.|Get some rest.|Biraz dinlen.
+I'm hungry.|Let's get something to eat.|Hadi bir şeyler yiyelim.
+I'm thirsty.|Here, have some water.|Al, biraz su iç.
+I'm bored.|Let's watch a movie.|Hadi bir film izleyelim.
+I'm happy.|I'm happy for you too.|Senin adına da mutluyum.
+I'm sad.|What's wrong?|Ne oldu?
+I'm angry.|Tell me what happened.|Ne olduğunu anlat.
+I'm nervous.|Take a deep breath.|Derin bir nefes al.
+I'm worried.|It will be fine.|Her şey yoluna girecek.
+I'm in a hurry.|Then let's be quick.|O zaman çabuk olalım.
+I'm late.|That's okay, we just started.|Sorun değil, yeni başladık.
+I'm lost.|Where do you want to go?|Nereye gitmek istiyorsun?
+I'm ready.|Great, let's start.|Harika, başlayalım.
+I'm busy right now.|No problem, I'll call later.|Sorun değil, sonra ararım.
+I'm free tomorrow.|Then let's meet tomorrow.|O zaman yarın buluşalım.
+I miss you.|I miss you too.|Ben de seni özledim.
+I love you.|I love you too.|Ben de seni seviyorum.
+I like it.|I'm glad you like it.|Beğenmene sevindim.
+I don't like it.|What don't you like about it?|Nesini beğenmedin?
+I want this one.|Okay, I'll get it for you.|Tamam, sana getireyim.
+I need some time.|Of course, take your time.|Tabii, acele etme.
+I forgot.|It's okay, I'll remind you.|Sorun değil, sana hatırlatırım.
+I remember.|Good, then tell me.|İyi, o zaman anlat.
+I made a mistake.|Don't worry, we all do.|Merak etme, hepimiz yaparız.
+It's my fault.|Don't blame yourself.|Kendini suçlama.
+It's not your fault.|Thank you for saying that.|Bunu söylediğin için sağ ol.
+It's up to you.|Then let's go with the first one.|O zaman ilkini seçelim.
+It doesn't matter.|Are you sure?|Emin misin?
+It's very important.|I understand.|Anlıyorum.
+It's a good idea.|Thanks, let's try it.|Teşekkürler, deneyelim.
+It's a secret.|I won't tell anyone.|Kimseye söylemem.
+It's raining.|Take an umbrella.|Şemsiye al.
+It's cold today.|Yes, wear a warm coat.|Evet, kalın bir mont giy.
+It's hot today.|Let's drink something cold.|Hadi soğuk bir şey içelim.
+It's a beautiful day.|Let's go for a walk.|Hadi yürüyüşe çıkalım.
+What time is it?|It's half past three.|Saat üç buçuk.
+What day is it today?|Today is Friday.|Bugün cuma.
+What's the date today?|It's the fifth of May.|Mayısın beşi.
+How old are you?|I'm twenty-five.|Yirmi beş yaşındayım.
+Do you have any brothers or sisters?|Yes, I have one sister.|Evet, bir kız kardeşim var.
+Where do you live?|I live in Istanbul.|İstanbul'da yaşıyorum.
+What do you do?|I'm a teacher.|Öğretmenim.
+Do you like your job?|Yes, I enjoy it a lot.|Evet, çok keyif alıyorum.
+What do you like to do?|I like reading and swimming.|Kitap okumayı ve yüzmeyi severim.
+Do you have any plans for the weekend?|Yes, we're going to the beach.|Evet, plaja gidiyoruz.
+Would you like some tea?|Yes, please.|Evet, lütfen.
+Would you like to come with us?|I'd love to!|Çok isterim!
+Can I sit here?|Of course, go ahead.|Tabii, buyur.
+Can I borrow your pen?|Sure, here you go.|Tabii, buyur.
+Can I ask you something?|Sure, go ahead.|Tabii, sor.
+Can you help me?|Of course. What do you need?|Tabii. Neye ihtiyacın var?
+Can you do me a favor?|Sure, what is it?|Tabii, nedir?

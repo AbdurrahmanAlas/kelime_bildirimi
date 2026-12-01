@@ -5,7 +5,7 @@ def norm(s):
     s = unicodedata.normalize('NFKD', s.lower())
     return ''.join(c for c in s if not unicodedata.combining(c))
 
-LEVELS = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'TOP'}
+LEVELS = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'DAILY'}
 words = json.load(open('data/words.json', encoding='utf-8'))
 ex = json.load(open('data/examples.json', encoding='utf-8'))
 errors, warns = [], []
@@ -47,9 +47,9 @@ from collections import Counter
 lv = Counter(w['level'] for w in words)
 print('kelime:', len(words), dict(lv))
 print('cümle: en/tr/de', sum(1 for w in words if ex.get(w['en'].lower(), {}).get('de')), '| es/fr', sum(1 for w in words if ex.get(w['en'].lower(), {}).get('es')))
-for lv in ['A1','A2','B1','B2','C1','C2','YDS','IELTS']:
+for lv in ['A1','A2','B1','B2','C1','C2','YDS','IELTS','DAILY']:
     n = sum(1 for w in words if w['level'] == lv)
-    if n < 150: errors.append(f'{lv} seviyesinde {n} kelime var (en az 150 olmalı)')
+    if n < 300: errors.append(f'{lv} seviyesinde {n} kelime var (en az 300 olmalı)')
 print(f'HATA: {len(errors)}  UYARI: {len(warns)}')
 for e in errors[:40]: print('  HATA ', e)
 for w in warns[:25]: print('  uyarı', w)

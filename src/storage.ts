@@ -38,7 +38,7 @@ export const DEFAULTS: Settings = {
   widgetIntervalMin: 10,
   startHour: 9,
   endHour: 23,
-  levels: ['A1', 'A2', 'TOP'],
+  levels: ['A1', 'A2'],
   theme: 'sunset',
   enabled: false,
   visibleCount: 3,
@@ -54,7 +54,7 @@ export const DEFAULTS: Settings = {
   exampleCount: 1,
   showLines: true,
   align: 'center',
-  dataVersion: 2,
+  dataVersion: 3,
   onboarded: false,
 };
 
@@ -98,10 +98,12 @@ export async function loadSettings(): Promise<Settings> {
     saved.seed = Math.floor(Math.random() * 2147483647);
     await AsyncStorage.setItem(KEY, JSON.stringify(saved));
   }
-  // v2: yeni "Sık kullanılan 1000" kelimeleri mevcut kullanıcıların döngüsüne de eklenir
-  if ((JSON.parse(raw).dataVersion ?? 1) < 2) {
-    if (!saved.levels.includes('TOP')) saved.levels = [...saved.levels, 'TOP'];
-    saved.dataVersion = 2;
+  // v3: "Sık kullanılan 1000" listesi kaldırıldı (kelimeleri A1-B2'ye dağıtıldı). Eski seçimden temizlenir.
+  if ((JSON.parse(raw).dataVersion ?? 1) < 3) {
+    const kept = (saved.levels as string[]).filter((x) => x !== 'TOP') as Settings['levels'];
+    saved.levels = kept.length ? kept : ['A1', 'A2'];
+    saved.dataVersion = 3;
+    await AsyncStorage.setItem(KEY, JSON.stringify(saved));
   }
   return saved;
 }

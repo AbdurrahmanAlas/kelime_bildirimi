@@ -1,0 +1,92 @@
+What do you think?|I think it's a good plan.|Bence iyi bir plan.
+In my opinion, it's too early.|I see what you mean.|Ne demek istediğini anlıyorum.
+I'm not sure.|Let's ask someone.|Hadi birine soralım.
+That makes sense.|I'm glad you think so.|Öyle düşünmene sevindim.
+You're right.|Thanks for saying so.|Bunu söylediğin için sağ ol.
+You're wrong.|Are you sure?|Emin misin?
+Let's try again.|Okay, one more time.|Tamam, bir kez daha.
+What happened?|I missed the bus.|Otobüsü kaçırdım.
+What's the matter?|Nothing, I'm just tired.|Hiçbir şey, sadece yorgunum.
+What are you doing?|I'm cooking dinner.|Akşam yemeği pişiriyorum.
+Where are you going?|I'm going to the market.|Pazara gidiyorum.
+Who is it?|It's me, open the door.|Benim, kapıyı aç.
+Why not?|Because I'm busy.|Çünkü meşgulüm.
+How long does it take?|About twenty minutes.|Yaklaşık yirmi dakika.
+How far is it?|About two kilometers.|Yaklaşık iki kilometre.
+How many people are coming?|Around ten.|On kadar.
+How often do you go to the gym?|Three times a week.|Haftada üç kez.
+What time does it start?|At eight o'clock.|Saat sekizde.
+What time does the shop open?|At nine in the morning.|Sabah dokuzda.
+Is it open on Sundays?|No, it's closed on Sundays.|Hayır, pazar günleri kapalı.
+Is there a supermarket nearby?|Yes, just around the corner.|Evet, hemen köşede.
+Where can I charge my phone?|There's a socket over there.|Şurada bir priz var.
+Do you have free Wi-Fi?|Yes, ask at the counter.|Evet, tezgâhtan sorun.
+Could you take a picture of us?|Sure, say cheese!|Tabii, gülümseyin!
+Can you turn the volume down?|Sorry, is it too loud?|Pardon, çok mu yüksek?
+Please turn off the light.|Okay, good night.|Tamam, iyi geceler.
+Please close the window.|Sure, it's cold in here.|Tabii, burası soğuk.
+Could you open the door?|Of course.|Tabii.
+Can I use your phone?|Sure, go ahead.|Tabii, kullan.
+I'll be right back.|Okay, I'll wait here.|Tamam, burada beklerim.
+I've got to go.|Okay, see you soon.|Tamam, yakında görüşürüz.
+I'm on my way.|Great, see you soon.|Harika, görüşürüz.
+I'm at home.|Can I come over?|Gelebilir miyim?
+I'm at work.|Call me when you finish.|İşin bitince ara.
+I'm going to bed.|Sleep well.|İyi uykular.
+I woke up late.|That's why you look tired.|O yüzden yorgun görünüyorsun.
+I take the bus to work.|How long does it take?|Ne kadar sürüyor?
+I walk to school.|That's healthy.|Bu sağlıklı.
+I usually get up at seven.|That's early.|Bu erken.
+I have lunch at noon.|What do you usually eat?|Genelde ne yersin?
+I'm learning to cook.|Can you cook something for me?|Bana bir şey pişirir misin?
+I enjoy listening to music.|What kind of music?|Ne tür müzik?
+I play football on weekends.|Can I join you?|Katılabilir miyim?
+I read before going to sleep.|What are you reading now?|Şimdi ne okuyorsun?
+I'm saving money for a trip.|Where do you want to go?|Nereye gitmek istiyorsun?
+I'm looking for a job.|I'll let you know if I hear something.|Bir şey duyarsam sana haber veririm.
+I got a new job.|Congratulations!|Tebrikler!
+I'm studying for an exam.|Good luck!|Bol şans!
+I passed the exam.|That's wonderful news!|Bu harika bir haber!
+I need a break.|Let's get a coffee.|Hadi bir kahve içelim.
+I have to work late tonight.|That's too bad.|Çok yazık.
+I have the day off.|Lucky you!|Şanslısın!
+I'm on vacation.|Enjoy it!|Tadını çıkar!
+I'm moving next month.|Do you need any help?|Yardıma ihtiyacın var mı?
+I'm getting married.|Congratulations! When?|Tebrikler! Ne zaman?
+We're expecting a baby.|That's wonderful news!|Bu harika bir haber!
+I have no idea.|Let's look it up.|Hadi araştıralım.
+I can't find my keys.|Check your bag.|Çantana bak.
+I can't hear you.|Is this better?|Böyle daha iyi mi?
+I can't see anything.|Turn on the light.|Işığı aç.
+I can't believe it!|It's true!|Doğru!
+I'd like a glass of water.|Here you are.|Buyurun.
+I'd like to make a reservation.|For when?|Ne zaman için?
+I'd like to pay.|That's fifteen euros.|On beş euro.
+I'd like to return this.|Do you have the receipt?|Fişiniz var mı?
+I'd like to change my seat.|Let me see what's available.|Neler müsait bakayım.
+I'd like a window seat.|Certainly.|Tabii.
+What's the Wi-Fi password?|It's on the wall.|Duvarda yazıyor.
+What's the weather like today?|It's sunny and warm.|Güneşli ve ılık.
+What's the weather forecast for tomorrow?|It's going to rain.|Yağmur yağacak.
+What's your phone number?|It's zero five three...|Sıfır beş üç...
+What's your address?|I live on Main Street.|Ana Cadde'de oturuyorum.
+What's your favorite food?|I love pizza.|Pizzayı çok severim.
+What's your favorite color?|Blue, I think.|Mavi, sanırım.
+What would you like to drink?|Just water, please.|Sadece su, lütfen.
+What would you like to eat?|Something light.|Hafif bir şey.
+What do you mean?|I mean we should leave now.|Şimdi çıkmalıyız demek istiyorum.
+What a surprise!|I wanted to see you.|Seni görmek istedim.
+What a lovely house!|Thank you, come in.|Teşekkürler, içeri gel.
+Welcome back!|Thanks, it's good to be back.|Sağ ol, dönmek güzel.
+Safe travels!|Thank you, see you soon.|Teşekkürler, yakında görüşürüz.
+Get well soon!|Thank you, I feel better already.|Teşekkürler, şimdiden daha iyiyim.
+Sweet dreams!|You too.|Sana da.
+Happy New Year!|Happy New Year to you too!|Sana da yeni yılın kutlu olsun!
+Merry Christmas!|The same to you!|Sana da!
+Have a safe trip.|Thanks, I'll text you when I arrive.|Sağ ol, vardığımda mesaj atarım.
+Have fun!|Thanks, we will.|Sağ ol, eğleneceğiz.
+Thank you for your time.|My pleasure.|Rica ederim.
+Thank you for everything.|Anytime.|Her zaman.
+I appreciate your help.|Glad I could help.|Yardımcı olabildiğime sevindim.
+It was nice talking to you.|Likewise.|Ben de aynı şekilde.
+Let's stay in touch.|Definitely.|Kesinlikle.

@@ -2,6 +2,7 @@ import React from 'react';
 import { Alert, Text, View } from 'react-native';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
+import { levelsPatch } from '../levelChange';
 import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
 import { C } from '../theme';
 import { StyleSheet } from 'react-native';
@@ -24,6 +25,7 @@ export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
     const has = st.langs.includes(code);
     if (has && st.langs.length <= 2) return Alert.alert('En az 2 dil seçmelisin');
     if (!has && st.langs.length >= 5) return Alert.alert('En fazla 5 dil seçebilirsin');
+    if (!has && (code === 'es' || code === 'fr') && st.levels.includes('DAILY')) return Alert.alert('Günlük konuşma', 'Günlük konuşma cümleleri Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca için önce bir seviye seç.');
     update({ langs: has ? st.langs.filter((l) => l !== code) : [...st.langs, code] });
   };
   const setPrimary = (code: Lang) => update({ langs: [code, ...st.langs.filter((l) => l !== code)] });
@@ -51,10 +53,10 @@ export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
       </Card>
 
       <Card icon="stats-chart" title="Seviye"
-        hint={st.langs.some((l) => l === 'es' || l === 'fr')
+        hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr')
           ? 'İspanyolca ve Fransızca seçiliyken yalnızca A1-B2 kelimeleri gelir (diğer seviyelerin İspanyolca ve Fransızca çevirileri henüz yok).'
           : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : 'Ücretsiz pakette A1 ve A2 açık. 🔒 işaretli seviyeler Pro ile açılır.'}>
-        <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => update({ levels })} onBuy={onBuy} />
+        <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
       </Card>
 
       <Card icon="albums" title="Ne gösterilsin?">

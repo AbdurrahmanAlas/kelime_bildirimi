@@ -1,0 +1,107 @@
+How much is this?|Bu ne kadar?|Wie viel kostet das?|It's twenty euros.|Yirmi euro.|Das kostet zwanzig Euro.
+It's too expensive.|Bu çok pahalı.|Das ist zu teuer.|I can give you a discount.|Size indirim yapabilirim.|Ich kann Ihnen einen Rabatt geben.
+Do you have a smaller size?|Daha küçük bir bedeniniz var mı?|Haben Sie eine kleinere Größe?|Let me check for you.|Sizin için bakayım.|Ich schaue für Sie nach.
+Can I try it on?|Deneyebilir miyim?|Kann ich es anprobieren?|Yes, the fitting room is over there.|Evet, deneme kabini şurada.|Ja, die Umkleidekabine ist dort drüben.
+I'm just looking, thanks.|Sadece bakıyorum, teşekkürler.|Ich schaue nur, danke.|Let me know if you need help.|Yardım isterseniz söyleyin.|Sagen Sie Bescheid, wenn Sie Hilfe brauchen.
+I'll take it.|Bunu alıyorum.|Ich nehme es.|Would you like a bag?|Poşet ister misiniz?|Möchten Sie eine Tüte?
+Can I pay by card?|Kartla ödeyebilir miyim?|Kann ich mit Karte zahlen?|Yes, of course.|Evet, tabii.|Ja, natürlich.
+Do you accept cash?|Nakit kabul ediyor musunuz?|Nehmen Sie Bargeld an?|Yes, we accept both.|Evet, ikisini de kabul ediyoruz.|Ja, wir nehmen beides an.
+Can I have a receipt, please?|Fiş alabilir miyim lütfen?|Kann ich bitte eine Quittung haben?|Here you go.|Buyurun.|Bitte schön.
+Where can I buy a ticket?|Nereden bilet alabilirim?|Wo kann ich eine Fahrkarte kaufen?|At the machine over there.|Şuradaki makineden.|Am Automaten dort drüben.
+Is there a discount for students?|Öğrenciler için indirim var mı?|Gibt es eine Ermäßigung für Studenten?|Yes, with a student card.|Evet, öğrenci kartıyla.|Ja, mit einem Studentenausweis.
+I'd like a table for two.|İki kişilik bir masa istiyorum.|Ich hätte gern einen Tisch für zwei.|Right this way, please.|Buyurun, bu tarafa.|Hier entlang, bitte.
+Can I see the menu, please?|Menüyü görebilir miyim lütfen?|Kann ich bitte die Speisekarte sehen?|Of course, here it is.|Tabii, buyurun.|Natürlich, hier bitte.
+What do you recommend?|Ne tavsiye edersiniz?|Was empfehlen Sie?|The fish is very good today.|Bugün balık çok güzel.|Der Fisch ist heute sehr gut.
+I'd like to order.|Sipariş vermek istiyorum.|Ich möchte bestellen.|Yes, what would you like?|Evet, ne istersiniz?|Ja, was möchten Sie?
+I'll have the soup, please.|Çorba alayım lütfen.|Ich nehme die Suppe, bitte.|Anything to drink?|İçecek bir şey?|Etwas zu trinken?
+Water, please.|Su lütfen.|Wasser, bitte.|Still or sparkling?|Sade mi gazlı mı?|Still oder mit Kohlensäure?
+Could we have the bill, please?|Hesabı alabilir miyiz lütfen?|Könnten wir bitte die Rechnung haben?|Certainly. Cash or card?|Tabii. Nakit mi kart mı?|Gerne. Bar oder mit Karte?
+Keep the change.|Üstü kalsın.|Stimmt so.|Thank you very much!|Çok teşekkür ederim!|Vielen Dank!
+The food is delicious.|Yemek çok lezzetli.|Das Essen ist köstlich.|I'm glad you like it.|Beğenmenize sevindim.|Es freut mich, dass es Ihnen schmeckt.
+I'm allergic to nuts.|Fındığa alerjim var.|Ich bin gegen Nüsse allergisch.|We'll make sure it has no nuts.|Fındık içermediğinden emin olacağız.|Wir sorgen dafür, dass keine Nüsse enthalten sind.
+I'm a vegetarian.|Vejetaryenim.|Ich bin Vegetarier.|We have several vegetarian dishes.|Birkaç vejetaryen yemeğimiz var.|Wir haben mehrere vegetarische Gerichte.
+Another coffee, please.|Bir kahve daha lütfen.|Noch einen Kaffee, bitte.|Coming right up.|Hemen geliyor.|Kommt sofort.
+Where is the train station?|Tren istasyonu nerede?|Wo ist der Bahnhof?|Go straight and turn left.|Düz gidip sola dönün.|Gehen Sie geradeaus und biegen Sie links ab.
+How do I get to the airport?|Havalimanına nasıl giderim?|Wie komme ich zum Flughafen?|Take bus number five.|Beş numaralı otobüse binin.|Nehmen Sie den Bus Nummer fünf.
+Is it far from here?|Buradan uzak mı?|Ist es weit von hier?|No, it's five minutes on foot.|Hayır, yürüyerek beş dakika.|Nein, es sind fünf Minuten zu Fuß.
+Turn right at the traffic light.|Trafik ışığında sağa dönün.|Biegen Sie an der Ampel rechts ab.|Thank you, I understand.|Teşekkürler, anladım.|Danke, ich habe verstanden.
+Go straight ahead.|Düz ilerleyin.|Gehen Sie geradeaus.|And then?|Sonra?|Und dann?
+It's next to the bank.|Bankanın yanında.|Es ist neben der Bank.|Great, I see it.|Harika, görüyorum.|Super, ich sehe es.
+It's on the corner.|Köşede.|Es ist an der Ecke.|Thanks a lot.|Çok sağ olun.|Vielen Dank.
+Where can I find a taxi?|Nereden taksi bulabilirim?|Wo finde ich ein Taxi?|There's a taxi stand over there.|Şurada bir taksi durağı var.|Dort drüben ist ein Taxistand.
+To the airport, please.|Havalimanına lütfen.|Zum Flughafen, bitte.|Sure. Do you have any luggage?|Tabii. Bagajınız var mı?|Klar. Haben Sie Gepäck?
+Stop here, please.|Burada durun lütfen.|Halten Sie hier bitte an.|That's ten euros.|On euro.|Das macht zehn Euro.
+When does the next train leave?|Bir sonraki tren ne zaman kalkıyor?|Wann fährt der nächste Zug?|In fifteen minutes.|On beş dakika sonra.|In fünfzehn Minuten.
+Which platform?|Hangi peron?|Welches Gleis?|Platform three.|Üçüncü peron.|Gleis drei.
+A one-way ticket, please.|Tek yön bilet lütfen.|Eine einfache Fahrt, bitte.|That will be eight euros.|Sekiz euro tutuyor.|Das macht acht Euro.
+A return ticket, please.|Gidiş dönüş bilet lütfen.|Eine Hin- und Rückfahrt, bitte.|Here you are.|Buyurun.|Bitte sehr.
+Is this seat taken?|Bu koltuk dolu mu?|Ist dieser Platz besetzt?|No, please sit down.|Hayır, lütfen oturun.|Nein, setzen Sie sich bitte.
+The train is delayed.|Tren rötarlı.|Der Zug hat Verspätung.|How long is the delay?|Rötar ne kadar?|Wie lange ist die Verspätung?
+I missed my flight.|Uçağımı kaçırdım.|Ich habe meinen Flug verpasst.|Let me check the next flight.|Bir sonraki uçuşa bakayım.|Ich prüfe den nächsten Flug.
+Where is the gate?|Kapı nerede?|Wo ist das Gate?|Gate twelve, on your left.|On iki numaralı kapı, solunuzda.|Gate zwölf, links von Ihnen.
+Here is my passport.|İşte pasaportum.|Hier ist mein Reisepass.|Thank you. How long are you staying?|Teşekkürler. Ne kadar kalacaksınız?|Danke. Wie lange bleiben Sie?
+I have a reservation.|Rezervasyonum var.|Ich habe eine Reservierung.|What name is it under?|Hangi isimle?|Auf welchen Namen?
+I'd like to book a room.|Bir oda ayırtmak istiyorum.|Ich möchte ein Zimmer buchen.|For how many nights?|Kaç gece için?|Für wie viele Nächte?
+What time is check-out?|Çıkış saati kaçta?|Wann ist der Check-out?|At eleven o'clock.|Saat on birde.|Um elf Uhr.
+Is breakfast included?|Kahvaltı dahil mi?|Ist das Frühstück inbegriffen?|Yes, from seven to ten.|Evet, yediden ona kadar.|Ja, von sieben bis zehn Uhr.
+The room is very noisy.|Oda çok gürültülü.|Das Zimmer ist sehr laut.|I'll move you to another room.|Sizi başka bir odaya geçireyim.|Ich bringe Sie in ein anderes Zimmer.
+The air conditioning doesn't work.|Klima çalışmıyor.|Die Klimaanlage funktioniert nicht.|I'll send someone right away.|Hemen birini gönderiyorum.|Ich schicke sofort jemanden.
+Can I have the Wi-Fi password?|Wi-Fi şifresini alabilir miyim?|Kann ich das WLAN-Passwort haben?|Yes, it's on this card.|Evet, bu kartta yazıyor.|Ja, es steht auf dieser Karte.
+Can you recommend a good restaurant?|İyi bir restoran önerir misiniz?|Können Sie ein gutes Restaurant empfehlen?|There's a nice one around the corner.|Köşede güzel bir tane var.|Um die Ecke gibt es ein schönes.
+Where is the nearest pharmacy?|En yakın eczane nerede?|Wo ist die nächste Apotheke?|It's two streets from here.|Buradan iki sokak ötede.|Sie ist zwei Straßen von hier entfernt.
+I don't feel well.|Kendimi iyi hissetmiyorum.|Mir geht es nicht gut.|Do you want to sit down?|Oturmak ister misin?|Möchtest du dich hinsetzen?
+I have a headache.|Başım ağrıyor.|Ich habe Kopfschmerzen.|Take some medicine and rest.|İlaç al ve dinlen.|Nimm eine Tablette und ruh dich aus.
+I have a stomachache.|Karnım ağrıyor.|Ich habe Bauchschmerzen.|Maybe you ate something bad.|Belki kötü bir şey yedin.|Vielleicht hast du etwas Schlechtes gegessen.
+I have a fever.|Ateşim var.|Ich habe Fieber.|You should see a doctor.|Doktora görünmelisin.|Du solltest zum Arzt gehen.
+I have a cold.|Soğuk algınlığım var.|Ich bin erkältet.|Drink plenty of tea.|Bol çay iç.|Trink viel Tee.
+I have a sore throat.|Boğazım ağrıyor.|Ich habe Halsschmerzen.|Try some warm water with honey.|Ballı ılık su dene.|Probiere warmes Wasser mit Honig.
+I need to see a doctor.|Bir doktora görünmem gerek.|Ich muss zum Arzt.|Let me call one for you.|Sizin için arayayım.|Ich rufe einen für Sie an.
+Call an ambulance!|Ambulans çağırın!|Rufen Sie einen Krankenwagen!|I'm calling right now.|Hemen arıyorum.|Ich rufe sofort an.
+Call the police!|Polisi arayın!|Rufen Sie die Polizei!|They're on their way.|Yoldalar.|Sie sind unterwegs.
+It's an emergency.|Acil bir durum.|Es ist ein Notfall.|What's your location?|Neredesiniz?|Wo befinden Sie sich?
+I lost my wallet.|Cüzdanımı kaybettim.|Ich habe meine Brieftasche verloren.|Where did you last see it?|En son nerede gördün?|Wo hast du sie zuletzt gesehen?
+My phone was stolen.|Telefonum çalındı.|Mein Handy wurde gestohlen.|You should report it to the police.|Polise bildirmelisin.|Du solltest es der Polizei melden.
+I need a charger.|Şarj aletine ihtiyacım var.|Ich brauche ein Ladegerät.|You can use mine.|Benimkini kullanabilirsin.|Du kannst meins benutzen.
+My battery is dead.|Pilim bitti.|Mein Akku ist leer.|Here, plug it in.|Al, tak şunu.|Hier, steck es an.
+Hello, this is Ali speaking.|Merhaba, ben Ali konuşuyorum.|Hallo, hier spricht Ali.|Hi Ali, how can I help?|Merhaba Ali, nasıl yardımcı olabilirim?|Hallo Ali, wie kann ich helfen?
+Can I speak to Mr. Smith?|Bay Smith ile görüşebilir miyim?|Kann ich mit Herrn Smith sprechen?|One moment, please.|Bir dakika lütfen.|Einen Moment bitte.
+He is not available right now.|Şu an müsait değil.|Er ist gerade nicht erreichbar.|Can I leave a message?|Mesaj bırakabilir miyim?|Kann ich eine Nachricht hinterlassen?
+I'll call you back.|Seni geri arayacağım.|Ich rufe dich zurück.|Okay, talk to you later.|Tamam, sonra konuşuruz.|Okay, bis später.
+Sorry, wrong number.|Pardon, yanlış numara.|Entschuldigung, falsche Nummer.|No problem.|Sorun değil.|Kein Problem.
+The line is busy.|Hat meşgul.|Die Leitung ist besetzt.|I'll try again later.|Daha sonra tekrar deneyeceğim.|Ich versuche es später noch einmal.
+Please send me an email.|Lütfen bana e-posta gönder.|Bitte schick mir eine E-Mail.|Sure, what's your address?|Tabii, adresin nedir?|Klar, wie lautet deine Adresse?
+I'll text you.|Sana mesaj atarım.|Ich schreibe dir eine Nachricht.|Okay, I'll wait.|Tamam, bekleyeceğim.|Okay, ich warte.
+Let's meet at six.|Saat altıda buluşalım.|Lass uns um sechs treffen.|Sounds good to me.|Bana uyar.|Passt mir gut.
+Where shall we meet?|Nerede buluşalım?|Wo wollen wir uns treffen?|In front of the cinema.|Sinemanın önünde.|Vor dem Kino.
+I'll be there in ten minutes.|On dakikaya orada olurum.|Ich bin in zehn Minuten da.|Great, I'll wait for you.|Harika, seni bekliyorum.|Super, ich warte auf dich.
+Sorry I'm late.|Geç kaldığım için özür dilerim.|Entschuldige die Verspätung.|No worries, I just got here.|Sorun değil, ben de yeni geldim.|Keine Sorge, ich bin auch gerade erst gekommen.
+Can we reschedule?|Ertelesek olur mu?|Können wir den Termin verschieben?|Yes, how about Thursday?|Evet, perşembe nasıl?|Ja, wie wäre es mit Donnerstag?
+I have an appointment at three.|Saat üçte randevum var.|Ich habe um drei Uhr einen Termin.|Then you should leave soon.|O zaman yakında çıkmalısın.|Dann solltest du bald gehen.
+I'm working from home today.|Bugün evden çalışıyorum.|Ich arbeite heute von zu Hause.|That's convenient.|Bu rahat bir şey.|Das ist praktisch.
+I have a meeting at ten.|Saat onda toplantım var.|Ich habe um zehn Uhr eine Besprechung.|Good luck with it.|Bol şans.|Viel Erfolg dabei.
+Let me think about it.|Bir düşüneyim.|Lass mich darüber nachdenken.|Take your time.|Acele etme.|Lass dir Zeit.
+I'll get back to you.|Size dönüş yapacağım.|Ich melde mich bei Ihnen.|Thank you, I'll wait.|Teşekkürler, bekleyeceğim.|Danke, ich warte.
+Let me know.|Bana haber ver.|Gib mir Bescheid.|I will, don't worry.|Veririm, merak etme.|Mach ich, keine Sorge.
+Keep in touch.|Görüşmeye devam edelim.|Bleib in Kontakt.|Of course, I'll write to you.|Tabii, sana yazarım.|Natürlich, ich schreibe dir.
+Make yourself at home.|Kendi evin gibi davran.|Fühl dich wie zu Hause.|Thank you, you're very kind.|Teşekkürler, çok naziksiniz.|Danke, du bist sehr nett.
+Thank you for having me.|Beni ağırladığın için teşekkürler.|Danke für die Einladung.|It was a pleasure.|Zevkti.|Es war mir ein Vergnügen.
+Please help yourself.|Lütfen buyurun, kendiniz alın.|Bedien dich bitte.|Thank you, it looks delicious.|Teşekkürler, çok lezzetli görünüyor.|Danke, es sieht köstlich aus.
+I'd like some more, please.|Biraz daha alabilir miyim?|Ich hätte gern noch etwas.|Of course, here you go.|Tabii, buyurun.|Natürlich, bitte sehr.
+I'm full.|Doydum.|Ich bin satt.|Would you like some tea?|Çay ister misin?|Möchtest du einen Tee?
+This is my friend.|Bu benim arkadaşım.|Das ist mein Freund.|Nice to meet you.|Tanıştığımıza memnun oldum.|Freut mich.
+This is my family.|Bu benim ailem.|Das ist meine Familie.|You have a lovely family.|Çok güzel bir ailen var.|Du hast eine schöne Familie.
+Let me introduce myself.|Kendimi tanıtayım.|Darf ich mich vorstellen?|Please do.|Lütfen.|Bitte gern.
+I'm learning English.|İngilizce öğreniyorum.|Ich lerne Englisch.|That's great! Keep going.|Bu harika! Devam et.|Das ist toll! Mach weiter so.
+Your English is very good.|İngilizcen çok iyi.|Dein Englisch ist sehr gut.|Thank you, I practice every day.|Teşekkürler, her gün pratik yapıyorum.|Danke, ich übe jeden Tag.
+I'm still learning.|Hâlâ öğreniyorum.|Ich lerne noch.|You're doing well.|İyi gidiyorsun.|Du machst das gut.
+Practice makes perfect.|Pratik mükemmelleştirir.|Übung macht den Meister.|That's true.|Doğru.|Das stimmt.
+Better late than never.|Geç olsun güç olmasın.|Besser spät als nie.|Exactly!|Kesinlikle!|Genau!
+It's a piece of cake.|Çocuk oyuncağı.|Das ist ein Kinderspiel.|Really? For me it's hard.|Gerçekten mi? Bana zor geliyor.|Wirklich? Für mich ist es schwer.
+Never mind.|Boş ver.|Schon gut.|Are you sure?|Emin misin?|Bist du sicher?
+Good for you!|Aferin sana!|Gut für dich!|Thanks, I worked hard.|Teşekkürler, çok çalıştım.|Danke, ich habe hart gearbeitet.
+Just kidding!|Şaka yapıyorum!|Ich mache nur Spaß!|Very funny.|Çok komik.|Sehr witzig.
+Me too.|Ben de.|Ich auch.|What a coincidence!|Ne tesadüf!|Was für ein Zufall!
+Me neither.|Ben de değil.|Ich auch nicht.|Then we're the same.|O zaman aynıyız.|Dann sind wir gleich.
+Mind your own business.|Kendi işine bak.|Kümmere dich um deine Angelegenheiten.|Sorry, I was only asking.|Pardon, sadece soruyordum.|Entschuldige, ich habe nur gefragt.
+What a pity!|Ne yazık!|Wie schade!|Maybe next time.|Belki bir dahaki sefere.|Vielleicht beim nächsten Mal.
+Never give up.|Asla pes etme.|Gib niemals auf.|Thanks, that means a lot.|Teşekkürler, bu çok önemli.|Danke, das bedeutet mir viel.

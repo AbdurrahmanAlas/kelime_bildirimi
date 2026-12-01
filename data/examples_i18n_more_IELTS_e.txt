@@ -1,0 +1,82 @@
+hazard|Rauchen ist eine Gesundheitsgefahr.||
+hygiene|Gute Hygiene beugt Krankheiten vor.||
+illiteracy|Analphabetismus ist in manchen Ländern noch ein Problem.||
+import|Das Land ist auf Lebensmittelimporte angewiesen.||
+inhabitant|Die Stadt hat zehntausend Einwohner.||
+injury|Er erlitt eine schwere Verletzung.||
+insurance|Eine Krankenversicherung ist Pflicht.||
+intelligence|Intelligenz hat nicht nur mit Noten zu tun.||
+jury|Die Jury befand ihn für schuldig.||
+labour market|Der Arbeitsmarkt ist wettbewerbsintensiv.||
+leisure|Menschen haben heute mehr Freizeit.||
+lifespan|Die durchschnittliche Lebensdauer hat zugenommen.||
+livestock|Landwirte halten Vieh.||
+logging|Illegaler Holzeinschlag zerstört Wälder.||
+low-income|Einkommensschwache Familien brauchen Unterstützung.||
+luxury|Ein Auto ist für viele Menschen ein Luxus.||
+malnutrition|Unterernährung betrifft viele Kinder.||
+manufacture|Sie stellen elektronische Waren her.||
+marine|Das Meeresleben ist in Gefahr.||
+mass media|Massenmedien beeinflussen die öffentliche Meinung.||
+means of transport|Der Bus ist ein billiges Verkehrsmittel.||
+minimum wage|Der Mindestlohn stieg dieses Jahr.||
+mining|Der Bergbau schadet der Umwelt.||
+mortality|Die Kindersterblichkeit ist gesunken.||
+multicultural|London ist eine multikulturelle Stadt.||
+municipal|Kommunale Dienste umfassen die Müllabfuhr.||
+nationality|Welche Staatsangehörigkeit hast du?||
+natural resources|Das Land ist reich an Bodenschätzen.||
+nursery|Unser Kind geht in den Kindergarten.||
+occupation|Bitte geben Sie Ihren Beruf an.||
+online shopping|Online-Shopping ist bequem.||
+organic|Biologische Lebensmittel sind teurer.||
+overseas|Viele Studenten studieren in Übersee.||
+overtime|Er macht viele Überstunden.||
+parliament|Das Parlament verabschiedete das neue Gesetz.||
+passenger|Der Bus befördert fünfzig Passagiere.||
+pesticide|Pestizide können Wildtieren schaden.||
+pharmacy|Die Apotheke ist die ganze Nacht geöffnet.||
+physical|Regelmäßige körperliche Aktivität ist wichtig.||
+prejudice|Vorurteile sind schwer zu überwinden.||
+preservation|Die Erhaltung alter Gebäude ist teuer.||
+preschool|Die Vorschule bereitet Kinder auf die Schule vor.||
+promotion|Sie bekam letzten Monat eine Beförderung.||
+property|Die Immobilienpreise steigen.||
+prosperity|Bildung bringt Wohlstand.||
+public health|Die öffentliche Gesundheit hat sich verbessert.||
+qualification|Sie hat die richtigen Qualifikationen für die Stelle.||
+rainfall|Der jährliche Niederschlag ist hier gering.||
+recruitment|Die Personalbeschaffung dauert mehrere Wochen.||
+rehabilitation|Rehabilitation hilft Häftlingen, in die Gesellschaft zurückzukehren.||
+remedy|Es gibt kein einfaches Heilmittel.||
+rent|Die Miete ist in der Stadt sehr hoch.||
+reservoir|Der Stausee versorgt die Stadt mit Wasser.||
+resident|Anwohner beschwerten sich über den Lärm.||
+retail|Sie arbeitet im Einzelhandel.||
+retirement|Er genießt seinen Ruhestand.||
+rubbish|Lasse keinen Müll am Strand liegen.||
+rural area|Ländlichen Gebieten fehlen öffentliche Dienste.||
+satellite|Der Satellit umkreist die Erde.||
+savings|Sie gab alle ihre Ersparnisse aus.||
+sector|Der Dienstleistungssektor wächst.||
+self-employed|Er ist selbstständig.||
+shift work|Schichtarbeit beeinflusst den Schlaf.||
+skyscraper|Die Stadt hat viele Wolkenkratzer.||
+slum|Millionen leben in Slums.||
+social media|Soziale Medien verbinden Menschen.||
+species|Viele Arten sind in Gefahr.||
+stability|Politische Stabilität zieht Investoren an.||
+stereotype|Der Film stellt Stereotype infrage.||
+supermarket|Der Supermarkt ist bis zehn Uhr geöffnet.||
+supply|Die Stadt hat eine sichere Wasserversorgung.||
+tenant|Der Mieter zahlte die Miete zu spät.||
+textbook|Studenten kaufen jedes Jahr Lehrbücher.||
+tourism|Der Tourismus ist für die Insel lebenswichtig.||
+trade|Der Handel zwischen den beiden Ländern wuchs.||
+transport|Der öffentliche Verkehr ist hier billig.||
+unemployed|Viele junge Leute sind arbeitslos.||
+unemployment benefit|Er bekommt Arbeitslosengeld.||
+utility|Die Nebenkosten sind im Winter hoch.||
+waste|Wir produzieren zu viel Abfall.||
+wealth|Reichtum ist nicht gleichmäßig verteilt.||
+welfare state|Der Sozialstaat unterstützt die Armen.||

@@ -1,0 +1,94 @@
+hazard|tehlike, risk|Gefahr|Smoking is a health hazard.|Sigara sağlık için bir tehlikedir.|Rauchen ist eine Gesundheitsgefahr.
+hygiene|hijyen|Hygiene|Good hygiene prevents disease.|İyi hijyen hastalıkları önler.|Gute Hygiene beugt Krankheiten vor.
+illiteracy|okuma yazma bilmemek|Analphabetismus|Illiteracy is still a problem in some countries.|Okuma yazma bilmemek bazı ülkelerde hâlâ bir sorun.|Analphabetismus ist in manchen Ländern noch ein Problem.
+import|ithalat|Import|The country relies on food imports.|Ülke gıda ithalatına bağımlı.|Das Land ist auf Lebensmittelimporte angewiesen.
+inhabitant|sakin|Einwohner|The town has ten thousand inhabitants.|Kasabanın on bin sakini var.|Die Stadt hat zehntausend Einwohner.
+injury|yaralanma|Verletzung|He suffered a serious injury.|Ciddi bir yaralanma geçirdi.|Er erlitt eine schwere Verletzung.
+insurance|sigorta|Versicherung|Health insurance is compulsory.|Sağlık sigortası zorunludur.|Eine Krankenversicherung ist Pflicht.
+intelligence|zekâ|Intelligenz|Intelligence is not only about grades.|Zekâ yalnızca notlarla ilgili değildir.|Intelligenz hat nicht nur mit Noten zu tun.
+jury|jüri|Jury|The jury found him guilty.|Jüri onu suçlu buldu.|Die Jury befand ihn für schuldig.
+labour market|işgücü piyasası|Arbeitsmarkt|The labour market is competitive.|İşgücü piyasası rekabetçi.|Der Arbeitsmarkt ist wettbewerbsintensiv.
+leisure|boş zaman|Freizeit|People have more leisure time today.|İnsanların bugün daha çok boş zamanı var.|Menschen haben heute mehr Freizeit.
+lifespan|ömür|Lebensdauer|The average lifespan has increased.|Ortalama ömür arttı.|Die durchschnittliche Lebensdauer hat zugenommen.
+livestock|çiftlik hayvanları|Vieh|Farmers keep livestock.|Çiftçiler çiftlik hayvanı besler.|Landwirte halten Vieh.
+logging|ağaç kesimi|Holzeinschlag|Illegal logging destroys forests.|Yasa dışı ağaç kesimi ormanları yok eder.|Illegaler Holzeinschlag zerstört Wälder.
+low-income|düşük gelirli|einkommensschwach|Low-income families need support.|Düşük gelirli ailelerin desteğe ihtiyacı var.|Einkommensschwache Familien brauchen Unterstützung.
+luxury|lüks|Luxus|A car is a luxury for many people.|Araba birçok insan için lüks.|Ein Auto ist für viele Menschen ein Luxus.
+malnutrition|yetersiz beslenme|Unterernährung|Malnutrition affects many children.|Yetersiz beslenme birçok çocuğu etkiliyor.|Unterernährung betrifft viele Kinder.
+manufacture|üretmek|herstellen|They manufacture electronic goods.|Elektronik ürünler üretiyorlar.|Sie stellen elektronische Waren her.
+marine|deniz, denizle ilgili|marin|Marine life is in danger.|Deniz yaşamı tehlikede.|Das Meeresleben ist in Gefahr.
+mass media|kitle iletişim araçları|Massenmedien|Mass media influence public opinion.|Kitle iletişim araçları kamuoyunu etkiler.|Massenmedien beeinflussen die öffentliche Meinung.
+means of transport|ulaşım aracı|Verkehrsmittel|The bus is a cheap means of transport.|Otobüs ucuz bir ulaşım aracıdır.|Der Bus ist ein billiges Verkehrsmittel.
+migration|göç|Migration|Migration to cities has increased.|Şehirlere göç arttı.|Die Migration in die Städte hat zugenommen.
+minimum wage|asgari ücret|Mindestlohn|The minimum wage rose this year.|Asgari ücret bu yıl arttı.|Der Mindestlohn stieg dieses Jahr.
+mining|madencilik|Bergbau|Mining damages the environment.|Madencilik çevreye zarar verir.|Der Bergbau schadet der Umwelt.
+mortality|ölüm oranı|Sterblichkeit|Child mortality has fallen.|Çocuk ölümleri azaldı.|Die Kindersterblichkeit ist gesunken.
+multicultural|çok kültürlü|multikulturell|London is a multicultural city.|Londra çok kültürlü bir şehir.|London ist eine multikulturelle Stadt.
+municipal|belediyeye ait|kommunal|Municipal services include waste collection.|Belediye hizmetleri çöp toplamayı içerir.|Kommunale Dienste umfassen die Müllabfuhr.
+nationality|uyruk|Staatsangehörigkeit|What is your nationality?|Uyruğun nedir?|Welche Staatsangehörigkeit hast du?
+natural resources|doğal kaynaklar|Bodenschätze|The country is rich in natural resources.|Ülke doğal kaynaklar bakımından zengin.|Das Land ist reich an Bodenschätzen.
+nursery|kreş, fidanlık|Kindergarten|Our child goes to nursery.|Çocuğumuz kreşe gidiyor.|Unser Kind geht in den Kindergarten.
+occupation|meslek|Beruf|Please state your occupation.|Lütfen mesleğinizi belirtin.|Bitte geben Sie Ihren Beruf an.
+online shopping|çevrimiçi alışveriş|Online-Shopping|Online shopping is convenient.|Çevrimiçi alışveriş kolaydır.|Online-Shopping ist bequem.
+opportunity|fırsat|Gelegenheit|Education gives equal opportunity.|Eğitim eşit fırsat sağlar.|Bildung bietet Chancengleichheit.
+organic|organik|biologisch|Organic food is more expensive.|Organik gıda daha pahalıdır.|Biologische Lebensmittel sind teurer.
+overseas|yurt dışı|Übersee|Many students study overseas.|Birçok öğrenci yurt dışında okuyor.|Viele Studenten studieren in Übersee.
+overtime|fazla mesai|Überstunden|He works a lot of overtime.|Çok fazla mesai yapıyor.|Er macht viele Überstunden.
+parliament|parlamento|Parlament|Parliament passed the new law.|Parlamento yeni yasayı kabul etti.|Das Parlament verabschiedete das neue Gesetz.
+passenger|yolcu|Passagier|The bus carries fifty passengers.|Otobüs elli yolcu taşıyor.|Der Bus befördert fünfzig Passagiere.
+pesticide|böcek ilacı|Pestizid|Pesticides can harm wildlife.|Böcek ilaçları yaban hayatına zarar verebilir.|Pestizide können Wildtieren schaden.
+pharmacy|eczane|Apotheke|The pharmacy is open all night.|Eczane bütün gece açık.|Die Apotheke ist die ganze Nacht geöffnet.
+physical|fiziksel|körperlich|Regular physical activity is important.|Düzenli fiziksel aktivite önemlidir.|Regelmäßige körperliche Aktivität ist wichtig.
+pollution|kirlilik|Verschmutzung|Air pollution is a major concern.|Hava kirliliği büyük bir endişe.|Luftverschmutzung ist ein großes Problem.
+population|nüfus|Bevölkerung|The population is growing fast.|Nüfus hızla artıyor.|Die Bevölkerung wächst schnell.
+prejudice|önyargı|Vorurteil|Prejudice is hard to overcome.|Önyargıyı yenmek zordur.|Vorurteile sind schwer zu überwinden.
+preservation|koruma|Erhaltung|The preservation of old buildings is costly.|Eski binaların korunması pahalıdır.|Die Erhaltung alter Gebäude ist teuer.
+preschool|okul öncesi|Vorschule|Preschool prepares children for school.|Okul öncesi çocukları okula hazırlar.|Die Vorschule bereitet Kinder auf die Schule vor.
+profit|kâr|Gewinn|The firm made a large profit.|Firma büyük bir kâr etti.|Die Firma machte einen großen Gewinn.
+promotion|terfi, tanıtım|Beförderung|She got a promotion last month.|Geçen ay terfi aldı.|Sie bekam letzten Monat eine Beförderung.
+property|mülk|Eigentum|Property prices are rising.|Mülk fiyatları yükseliyor.|Die Immobilienpreise steigen.
+prosperity|refah|Wohlstand|Education brings prosperity.|Eğitim refah getirir.|Bildung bringt Wohlstand.
+public health|halk sağlığı|öffentliche Gesundheit|Public health has improved.|Halk sağlığı iyileşti.|Die öffentliche Gesundheit hat sich verbessert.
+qualification|nitelik, diploma|Qualifikation|She has the right qualifications for the job.|İş için doğru niteliklere sahip.|Sie hat die richtigen Qualifikationen für die Stelle.
+rainfall|yağış|Niederschlag|Annual rainfall is low here.|Yıllık yağış burada düşüktür.|Der jährliche Niederschlag ist hier gering.
+recruitment|işe alım|Personalbeschaffung|Recruitment takes several weeks.|İşe alım birkaç hafta sürer.|Die Personalbeschaffung dauert mehrere Wochen.
+rehabilitation|rehabilitasyon|Rehabilitation|Rehabilitation helps prisoners return to society.|Rehabilitasyon mahkûmların topluma dönmesine yardım eder.|Rehabilitation hilft Häftlingen, in die Gesellschaft zurückzukehren.
+reliable|güvenilir|zuverlässig|Public transport must be reliable.|Toplu taşıma güvenilir olmalı.|Öffentliche Verkehrsmittel müssen zuverlässig sein.
+remedy|çare, ilaç|Heilmittel|There is no easy remedy.|Kolay bir çare yok.|Es gibt kein einfaches Heilmittel.
+rent|kira|Miete|Rent is very high in the city.|Şehirde kira çok yüksek.|Die Miete ist in der Stadt sehr hoch.
+reservoir|baraj gölü, depo|Stausee|The reservoir supplies the city with water.|Baraj gölü şehre su sağlıyor.|Der Stausee versorgt die Stadt mit Wasser.
+resident|sakin|Anwohner|Residents complained about the noise.|Sakinler gürültüden şikâyet etti.|Anwohner beschwerten sich über den Lärm.
+retail|perakende|Einzelhandel|She works in retail.|Perakende sektöründe çalışıyor.|Sie arbeitet im Einzelhandel.
+retirement|emeklilik|Ruhestand|He enjoys his retirement.|Emekliliğinin tadını çıkarıyor.|Er genießt seinen Ruhestand.
+rubbish|çöp|Müll|Don't leave rubbish on the beach.|Plajda çöp bırakma.|Lasse keinen Müll am Strand liegen.
+rural area|kırsal bölge|ländliches Gebiet|Rural areas lack public services.|Kırsal bölgelerde kamu hizmetleri yetersiz.|Ländlichen Gebieten fehlen öffentliche Dienste.
+salary|maaş|Gehalt|The salary is paid monthly.|Maaş aylık ödenir.|Das Gehalt wird monatlich gezahlt.
+satellite|uydu|Satellit|The satellite orbits the Earth.|Uydu Dünya'nın etrafında döner.|Der Satellit umkreist die Erde.
+savings|birikim|Ersparnisse|She spent all her savings.|Tüm birikimini harcadı.|Sie gab alle ihre Ersparnisse aus.
+sector|sektör|Sektor|The service sector is growing.|Hizmet sektörü büyüyor.|Der Dienstleistungssektor wächst.
+self-employed|serbest çalışan|selbstständig|He is self-employed.|O serbest çalışıyor.|Er ist selbstständig.
+shift work|vardiyalı çalışma|Schichtarbeit|Shift work affects sleep.|Vardiyalı çalışma uykuyu etkiler.|Schichtarbeit beeinflusst den Schlaf.
+skyscraper|gökdelen|Wolkenkratzer|The city has many skyscrapers.|Şehirde birçok gökdelen var.|Die Stadt hat viele Wolkenkratzer.
+slum|gecekondu bölgesi|Slum|Millions live in slums.|Milyonlarca kişi gecekondu bölgelerinde yaşıyor.|Millionen leben in Slums.
+social media|sosyal medya|soziale Medien|Social media connects people.|Sosyal medya insanları birbirine bağlar.|Soziale Medien verbinden Menschen.
+species|tür|Art|Many species are in danger.|Birçok tür tehlikede.|Viele Arten sind in Gefahr.
+stability|istikrar|Stabilität|Political stability attracts investors.|Siyasi istikrar yatırımcıları çeker.|Politische Stabilität zieht Investoren an.
+stereotype|kalıp yargı|Stereotyp|The film challenges stereotypes.|Film kalıp yargılara meydan okuyor.|Der Film stellt Stereotype infrage.
+supermarket|süpermarket|Supermarkt|The supermarket is open until ten.|Süpermarket ona kadar açık.|Der Supermarkt ist bis zehn Uhr geöffnet.
+supply|arz, tedarik|Versorgung|The city has a safe water supply.|Şehrin güvenli bir su kaynağı var.|Die Stadt hat eine sichere Wasserversorgung.
+sustainable|sürdürülebilir|nachhaltig|We need sustainable farming.|Sürdürülebilir tarıma ihtiyacımız var.|Wir brauchen nachhaltige Landwirtschaft.
+tax|vergi|Steuer|Income tax is deducted monthly.|Gelir vergisi aylık kesilir.|Die Einkommensteuer wird monatlich abgezogen.
+temperature|sıcaklık|Temperatur|Global temperatures are rising.|Küresel sıcaklıklar artıyor.|Die globalen Temperaturen steigen.
+tenant|kiracı|Mieter|The tenant paid the rent late.|Kiracı kirayı geç ödedi.|Der Mieter zahlte die Miete zu spät.
+textbook|ders kitabı|Lehrbuch|Students buy textbooks each year.|Öğrenciler her yıl ders kitabı alır.|Studenten kaufen jedes Jahr Lehrbücher.
+tourism|turizm|Tourismus|Tourism is vital for the island.|Turizm ada için hayati önem taşır.|Der Tourismus ist für die Insel lebenswichtig.
+trade|ticaret|Handel|Trade between the two countries grew.|İki ülke arasındaki ticaret büyüdü.|Der Handel zwischen den beiden Ländern wuchs.
+traditional|geleneksel|traditionell|Traditional food is popular.|Geleneksel yemekler popüler.|Traditionelles Essen ist beliebt.
+transport|ulaşım|Verkehr|Public transport is cheap here.|Burada toplu ulaşım ucuz.|Der öffentliche Verkehr ist hier billig.
+unemployed|işsiz|arbeitslos|Many young people are unemployed.|Birçok genç işsiz.|Viele junge Leute sind arbeitslos.
+unemployment benefit|işsizlik maaşı|Arbeitslosengeld|He receives unemployment benefit.|İşsizlik maaşı alıyor.|Er bekommt Arbeitslosengeld.
+university|üniversite|Universität|She studies at a good university.|İyi bir üniversitede okuyor.|Sie studiert an einer guten Universität.
+utility|kamu hizmeti|Versorgungsbetrieb|Utility bills are high in winter.|Kış aylarında fatura yüksek gelir.|Die Nebenkosten sind im Winter hoch.
+waste|atık|Abfall|We produce too much waste.|Çok fazla atık üretiyoruz.|Wir produzieren zu viel Abfall.
+wealth|zenginlik|Reichtum|Wealth is not evenly shared.|Zenginlik eşit paylaşılmıyor.|Reichtum ist nicht gleichmäßig verteilt.
+welfare state|refah devleti|Sozialstaat|The welfare state supports the poor.|Refah devleti yoksulları destekler.|Der Sozialstaat unterstützt die Armen.

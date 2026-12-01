@@ -11,8 +11,8 @@ export const LANGS: { code: Lang; name: string }[] = [
 import data from '../data/words.json';
 import examplesData from '../data/examples.json';
 
-export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'IELTS' | 'TOP';
-export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'TOP'];
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'IELTS' | 'DAILY';
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'DAILY'];
 export const LEVEL_LABEL: Record<Level, string> = {
   A1: 'Başlangıç · A1',
   A2: 'Temel · A2',
@@ -22,17 +22,17 @@ export const LEVEL_LABEL: Record<Level, string> = {
   C2: 'Uzman · C2',
   YDS: 'YDS',
   IELTS: 'IELTS',
-  TOP: 'Sık kullanılan 1000',
+  DAILY: 'Günlük konuşma',
 };
 /** Kısa gösterim (özet satırlarında). */
 export const LEVEL_SHORT: Record<Level, string> = {
-  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', IELTS: 'IELTS', TOP: 'Sık 1000',
+  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', IELTS: 'IELTS', DAILY: 'Konuşma',
 };
 /** Seviye seçicide gruplar. */
 export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
   { title: 'Genel seviyeler', levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
   { title: 'Sınav hazırlığı', levels: ['YDS', 'IELTS'] },
-  { title: 'Sık kullanılan', levels: ['TOP'] },
+  { title: 'Konuşma', levels: ['DAILY'] },
 ];
 
 // es ve fr bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.

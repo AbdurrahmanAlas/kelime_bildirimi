@@ -11,9 +11,10 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Widget, seçtiğin s
 
 ✔ 5 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca
 ✔ İstediğin dil çiftini seç, ana dili belirle
-✔ 2000'den fazla kelime; her birinin Türkçe, İngilizce ve Almanca örnek cümlesi var (İspanyolca ve Fransızca için A1-B2'de 650'den fazla kelime)
+✔ 2800'den fazla kelime ve cümle; her birinin Türkçe, İngilizce ve Almanca örnek cümlesi var (İspanyolca ve Fransızca için A1-B2'de 650'den fazla kelime)
 ✔ Sadece kelime ya da kelime + cümle: sen seç
-✔ Her seviyede en az 150 kelime. Seviyeler: A1, A2, B1, B2, C1, C2, YDS, IELTS ve en sık kullanılan 1000 kelime
+✔ Her seviyede 300'den fazla kelime. Seviyeler: A1, A2, B1, B2, C1, C2, YDS, IELTS
+✔ 💬 Günlük konuşma: 300'den fazla hazır cümle (selamlaşma, alışveriş, yol tarifi, restoran, otel, sağlık, telefon) — açınca doğrudan konuşma cümleleri gelir
 ✔ 5 dakikadan 2 saate kadar sıklık seçimi
 ✔ Saat aralığı: sadece uyanık olduğun saatlerde bildirim
 ✔ Sessiz bildirimler: ses ve titreşim yok
@@ -36,4 +37,4 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Widget, seçtiğin s
 - Hedef kitle: 13 yaş ve üzeri.
 - Veri güvenliği formu: "Reklam kimliği" (cihaz veya diğer kimlikler) toplanıyor ve reklam amacıyla paylaşılıyor olarak işaretle. Başka veri toplanmıyor.
 - Uygulama içeriği → "Reklamlar içeriyor": Evet.
-- Uygulama içi ürünler: "Kelime Pro" (tek seferlik): tüm seviyeler + reklamsız. Ücretsiz paket: A1 ve A2 (323 kelime), reklamlı.
+- Uygulama içi ürünler: "Kelime Pro" (tek seferlik): tüm seviyeler + günlük konuşma + reklamsız. Ücretsiz paket: A1 ve A2 (678 kelime), reklamlı.

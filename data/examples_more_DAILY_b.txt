@@ -1,0 +1,107 @@
+How much is this?|It's twenty euros.|Yirmi euro.
+It's too expensive.|I can give you a discount.|Size indirim yapabilirim.
+Do you have a smaller size?|Let me check for you.|Sizin için bakayım.
+Can I try it on?|Yes, the fitting room is over there.|Evet, deneme kabini şurada.
+I'm just looking, thanks.|Let me know if you need help.|Yardım isterseniz söyleyin.
+I'll take it.|Would you like a bag?|Poşet ister misiniz?
+Can I pay by card?|Yes, of course.|Evet, tabii.
+Do you accept cash?|Yes, we accept both.|Evet, ikisini de kabul ediyoruz.
+Can I have a receipt, please?|Here you go.|Buyurun.
+Where can I buy a ticket?|At the machine over there.|Şuradaki makineden.
+Is there a discount for students?|Yes, with a student card.|Evet, öğrenci kartıyla.
+I'd like a table for two.|Right this way, please.|Buyurun, bu tarafa.
+Can I see the menu, please?|Of course, here it is.|Tabii, buyurun.
+What do you recommend?|The fish is very good today.|Bugün balık çok güzel.
+I'd like to order.|Yes, what would you like?|Evet, ne istersiniz?
+I'll have the soup, please.|Anything to drink?|İçecek bir şey?
+Water, please.|Still or sparkling?|Sade mi gazlı mı?
+Could we have the bill, please?|Certainly. Cash or card?|Tabii. Nakit mi kart mı?
+Keep the change.|Thank you very much!|Çok teşekkür ederim!
+The food is delicious.|I'm glad you like it.|Beğenmenize sevindim.
+I'm allergic to nuts.|We'll make sure it has no nuts.|Fındık içermediğinden emin olacağız.
+I'm a vegetarian.|We have several vegetarian dishes.|Birkaç vejetaryen yemeğimiz var.
+Another coffee, please.|Coming right up.|Hemen geliyor.
+Where is the train station?|Go straight and turn left.|Düz gidip sola dönün.
+How do I get to the airport?|Take bus number five.|Beş numaralı otobüse binin.
+Is it far from here?|No, it's five minutes on foot.|Hayır, yürüyerek beş dakika.
+Turn right at the traffic light.|Thank you, I understand.|Teşekkürler, anladım.
+Go straight ahead.|And then?|Sonra?
+It's next to the bank.|Great, I see it.|Harika, görüyorum.
+It's on the corner.|Thanks a lot.|Çok sağ olun.
+Where can I find a taxi?|There's a taxi stand over there.|Şurada bir taksi durağı var.
+To the airport, please.|Sure. Do you have any luggage?|Tabii. Bagajınız var mı?
+Stop here, please.|That's ten euros.|On euro.
+When does the next train leave?|In fifteen minutes.|On beş dakika sonra.
+Which platform?|Platform three.|Üçüncü peron.
+A one-way ticket, please.|That will be eight euros.|Sekiz euro tutuyor.
+A return ticket, please.|Here you are.|Buyurun.
+Is this seat taken?|No, please sit down.|Hayır, lütfen oturun.
+The train is delayed.|How long is the delay?|Rötar ne kadar?
+I missed my flight.|Let me check the next flight.|Bir sonraki uçuşa bakayım.
+Where is the gate?|Gate twelve, on your left.|On iki numaralı kapı, solunuzda.
+Here is my passport.|Thank you. How long are you staying?|Teşekkürler. Ne kadar kalacaksınız?
+I have a reservation.|What name is it under?|Hangi isimle?
+I'd like to book a room.|For how many nights?|Kaç gece için?
+What time is check-out?|At eleven o'clock.|Saat on birde.
+Is breakfast included?|Yes, from seven to ten.|Evet, yediden ona kadar.
+The room is very noisy.|I'll move you to another room.|Sizi başka bir odaya geçireyim.
+The air conditioning doesn't work.|I'll send someone right away.|Hemen birini gönderiyorum.
+Can I have the Wi-Fi password?|Yes, it's on this card.|Evet, bu kartta yazıyor.
+Can you recommend a good restaurant?|There's a nice one around the corner.|Köşede güzel bir tane var.
+Where is the nearest pharmacy?|It's two streets from here.|Buradan iki sokak ötede.
+I don't feel well.|Do you want to sit down?|Oturmak ister misin?
+I have a headache.|Take some medicine and rest.|İlaç al ve dinlen.
+I have a stomachache.|Maybe you ate something bad.|Belki kötü bir şey yedin.
+I have a fever.|You should see a doctor.|Doktora görünmelisin.
+I have a cold.|Drink plenty of tea.|Bol çay iç.
+I have a sore throat.|Try some warm water with honey.|Ballı ılık su dene.
+I need to see a doctor.|Let me call one for you.|Sizin için arayayım.
+Call an ambulance!|I'm calling right now.|Hemen arıyorum.
+Call the police!|They're on their way.|Yoldalar.
+It's an emergency.|What's your location?|Neredesiniz?
+I lost my wallet.|Where did you last see it?|En son nerede gördün?
+My phone was stolen.|You should report it to the police.|Polise bildirmelisin.
+I need a charger.|You can use mine.|Benimkini kullanabilirsin.
+My battery is dead.|Here, plug it in.|Al, tak şunu.
+Hello, this is Ali speaking.|Hi Ali, how can I help?|Merhaba Ali, nasıl yardımcı olabilirim?
+Can I speak to Mr. Smith?|One moment, please.|Bir dakika lütfen.
+He is not available right now.|Can I leave a message?|Mesaj bırakabilir miyim?
+I'll call you back.|Okay, talk to you later.|Tamam, sonra konuşuruz.
+Sorry, wrong number.|No problem.|Sorun değil.
+The line is busy.|I'll try again later.|Daha sonra tekrar deneyeceğim.
+Please send me an email.|Sure, what's your address?|Tabii, adresin nedir?
+I'll text you.|Okay, I'll wait.|Tamam, bekleyeceğim.
+Let's meet at six.|Sounds good to me.|Bana uyar.
+Where shall we meet?|In front of the cinema.|Sinemanın önünde.
+I'll be there in ten minutes.|Great, I'll wait for you.|Harika, seni bekliyorum.
+Sorry I'm late.|No worries, I just got here.|Sorun değil, ben de yeni geldim.
+Can we reschedule?|Yes, how about Thursday?|Evet, perşembe nasıl?
+I have an appointment at three.|Then you should leave soon.|O zaman yakında çıkmalısın.
+I'm working from home today.|That's convenient.|Bu rahat bir şey.
+I have a meeting at ten.|Good luck with it.|Bol şans.
+Let me think about it.|Take your time.|Acele etme.
+I'll get back to you.|Thank you, I'll wait.|Teşekkürler, bekleyeceğim.
+Let me know.|I will, don't worry.|Veririm, merak etme.
+Keep in touch.|Of course, I'll write to you.|Tabii, sana yazarım.
+Make yourself at home.|Thank you, you're very kind.|Teşekkürler, çok naziksiniz.
+Thank you for having me.|It was a pleasure.|Zevkti.
+Please help yourself.|Thank you, it looks delicious.|Teşekkürler, çok lezzetli görünüyor.
+I'd like some more, please.|Of course, here you go.|Tabii, buyurun.
+I'm full.|Would you like some tea?|Çay ister misin?
+This is my friend.|Nice to meet you.|Tanıştığımıza memnun oldum.
+This is my family.|You have a lovely family.|Çok güzel bir ailen var.
+Let me introduce myself.|Please do.|Lütfen.
+I'm learning English.|That's great! Keep going.|Bu harika! Devam et.
+Your English is very good.|Thank you, I practice every day.|Teşekkürler, her gün pratik yapıyorum.
+I'm still learning.|You're doing well.|İyi gidiyorsun.
+Practice makes perfect.|That's true.|Doğru.
+Better late than never.|Exactly!|Kesinlikle!
+It's a piece of cake.|Really? For me it's hard.|Gerçekten mi? Bana zor geliyor.
+Never mind.|Are you sure?|Emin misin?
+Good for you!|Thanks, I worked hard.|Teşekkürler, çok çalıştım.
+Just kidding!|Very funny.|Çok komik.
+Me too.|What a coincidence!|Ne tesadüf!
+Me neither.|Then we're the same.|O zaman aynıyız.
+Mind your own business.|Sorry, I was only asking.|Pardon, sadece soruyordum.
+What a pity!|Maybe next time.|Belki bir dahaki sefere.
+Never give up.|Thanks, that means a lot.|Teşekkürler, bu çok önemli.

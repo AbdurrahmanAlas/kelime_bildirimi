@@ -28,7 +28,7 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   ok(full.length >= 300 && full.length === WORDS.length, `Pro'da tüm kelimeler açık (${full.length})`);
   ok(poolFor({ ...s0, levels: ['C2'] }).every((w) => w.level === 'C2'), "Pro'da seçilen seviye aynen uygulanır");
   ent.setProFlag(false);
-  ok(ent.allowedLevels(['TOP', 'B1']).join() === 'A1,A2', 'hiç açık seviye kalmazsa A1+A2');
+  ok(ent.allowedLevels(["DAILY", "B1"]).join() === "A1,A2", 'hiç açık seviye kalmazsa A1+A2');
   const w1 = wordAt(new Date(2026, 5, 1, 12), { ...s0, levels: ['A1', 'A2'], seed: 5, intervalMin: 10 });
   ok(w1 && ent.FREE_LEVELS.includes(w1.level), 'ücretsizde bildirim kelimesi açık seviyeden');
   ent.setProFlag(true);
@@ -38,10 +38,27 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
 ok(adm.checkAdminCode('yanlis') === false && adm.checkAdminCode('') === false && adm.checkAdminCode('KW-AAAAAAAA') === false, 'yanlış yönetici kodu reddedilir');
 ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve boşluktan etkilenmez');
 
+// ---- günlük konuşma
+{
+  const lc = load(ROOT + '/src/levelChange.ts');
+  const d = WORDS.filter((w) => w.level === 'DAILY');
+  ok(d.length >= 300, `günlük konuşmada en az 300 cümle (${d.length})`);
+  ok(d.every((w) => w.tr && w.en && w.de), 'günlük konuşma: tr/en/de tam');
+  ent.setProFlag(true);
+  const sd = { ...DEFAULTS, levels: ['DAILY'], langs: ['en', 'tr'], intervalMin: 10, seed: 3 };
+  ok(poolFor(sd).length === d.length && poolFor(sd).every((w) => w.level === 'DAILY'), "günlük konuşma modunda sadece konuşma cümleleri gelir");
+  ent.setProFlag(false);
+  ok(poolFor(sd).every((w) => w.level !== 'DAILY'), 'ücretsizde günlük konuşma kilitli (A1/A2 gelir)');
+  ent.setProFlag(true);
+  const r = lc.levelsPatch(['DAILY'], ['en', 'es', 'fr']);
+  ok(r.droppedLangs && r.patch.langs.join() === 'en,tr', 'günlük konuşmada es/fr çıkarılır, en az 2 dil kalır');
+  ok(!lc.levelsPatch(['A1'], ['en', 'es']).droppedLangs, 'seviye seçimi dilleri bozmaz');
+}
+
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
 ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');
-ok(LEVELS.every((l) => WORDS.some((w) => w.level === l)), 'her seviyede en az bir kelime var');
+ok(LEVELS.every((l) => WORDS.filter((w) => w.level === l).length >= 300), 'her seviyede en az 300 kelime var');
 
 // ---- kısaltma
 ok(shortGloss('yapmak, uygulamak, yerine getirmek') === 'yapmak, uygulamak', 'shortGloss uzun karşılığı kısaltıyor');
@@ -129,15 +146,22 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     runs++;
     try { buildWidgetTree(React.createElement(WordWidget, { words: ws, settings: ss, widthDp: wd, heightDp: h })); } catch (e) { bad++; if (bad < 3) console.log('  hata:', e.message); }
   }
+  ent.setProFlag(true);
+  for (const layout of ['row', 'column']) for (const showArrows of [true, false]) for (const h of [90, 180, 320]) for (const wd of [160, 320]) {
+    const ss = { ...s, levels: ['DAILY'], langs: ['en', 'tr', 'de'], layout, showArrows, widgetBg: 'color', visibleCount: 5 };
+    const ws = recentWords(ss, new Date(2026, 11, 1, 9, 0, 0));
+    runs++;
+    try { buildWidgetTree(React.createElement(WordWidget, { words: ws, settings: ss, widthDp: wd, heightDp: h })); } catch (e) { bad++; if (bad < 3) console.log('  hata:', e.message); }
+  }
   ok(bad === 0, `widget ağacı ${runs} kombinasyonda hatasız`);
 }
 
 // ---- eski ayarlardan geçiş (migration)
 (async () => {
   for (const k of Object.keys(mem)) delete mem[k];
-  mem['settings.v1'] = JSON.stringify({ langs: ['en', 'tr'], intervalMin: 15, levels: ['A1', 'A2'], enabled: true, theme: 'ocean' });
+  mem['settings.v1'] = JSON.stringify({ langs: ['en', 'tr'], intervalMin: 15, levels: ['A1', 'A2', 'TOP'], enabled: true, theme: 'ocean' });
   const m = await loadSettings();
-  ok(m.levels.includes('TOP') && m.levels.includes('A1'), 'eski kullanıcı: yeni "Sık 1000" seviyesi eklendi, eskiler korundu');
+  ok(!m.levels.includes('TOP') && m.levels.includes('A1') && m.levels.includes('A2'), 'eski kullanıcı: kaldırılan "Sık 1000" seçimi temizlendi, A1/A2 korundu');
   ok(m.widgetIntervalMin === 15, 'eski kullanıcı: widget süresi bildirim süresiyle başlar');
   ok(m.onboarded === true, 'eski kullanıcıya sihirbaz gösterilmez');
   ok(typeof m.seed === 'number' && m.seed > 0, 'karıştırma tohumu üretildi');

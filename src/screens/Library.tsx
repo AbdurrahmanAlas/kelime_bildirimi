@@ -14,7 +14,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
   const [all, setAll] = useState(false); // false: seçili seviyeler, true: tüm kelimeler
   const levels = allowedLevels(st.levels, pro);
   const pool = useMemo(
-    () => WORDS.filter((w) => (all ? pro || isFreeLevel(w.level) : levels.includes(w.level)) && hasAll(w, st.langs)),
+    () => WORDS.filter((w) => (all ? w.level !== 'DAILY' && (pro || isFreeLevel(w.level)) : levels.includes(w.level)) && hasAll(w, st.langs)),
     [levels.join(), st.langs, all, pro],
   );
   const lockedCount = useMemo(
@@ -45,8 +45,8 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
       />
       {lockedCount > 0 && (
         <Pressable onPress={onBuy} style={s.upsell}>
-          <Text style={s.upsellTitle}>🔒 {lockedCount} kelime daha seni bekliyor</Text>
-          <Text style={s.upsellText}>B1, B2, C1, C2, YDS, IELTS ve En sık 1000 Pro ile açılır. Reklamlar da kalkar.</Text>
+          <Text style={s.upsellTitle}>🔒 {lockedCount} kelime ve cümle daha seni bekliyor</Text>
+          <Text style={s.upsellText}>B1, B2, C1, C2, YDS, IELTS ve günlük konuşma cümleleri Pro ile açılır. Reklamlar da kalkar.</Text>
         </Pressable>
       )}
       <AdBanner pro={pro} />
@@ -63,7 +63,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
                 ))}
               </View>
             ) : null}
-            <Text style={s.level}>{w.level}</Text>
+            <Text style={s.level}>{LEVEL_SHORT[w.level]}</Text>
           </Card>
           {(i + 1) % 25 === 0 && <AdBanner pro={pro} />}
         </React.Fragment>

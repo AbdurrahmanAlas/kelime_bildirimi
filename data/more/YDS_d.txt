@@ -1,0 +1,91 @@
+define|tanımlamak|bestimmen|Scientists define the term differently.|Bilim insanları terimi farklı tanımlar.|Wissenschaftler bestimmen den Begriff unterschiedlich.
+demonstrate|göstermek|vorführen|The teacher demonstrated the experiment.|Öğretmen deneyi gösterdi.|Der Lehrer führte das Experiment vor.
+deny|inkâr etmek|leugnen|He denied taking the money.|Parayı almayı inkâr etti.|Er leugnete, das Geld genommen zu haben.
+depend|bağlı olmak|abhängen|Success depends on hard work.|Başarı çok çalışmaya bağlıdır.|Erfolg hängt von harter Arbeit ab.
+depict|tasvir etmek|schildern|The novel depicts life in a small town.|Roman küçük bir kasabadaki hayatı tasvir ediyor.|Der Roman schildert das Leben in einer Kleinstadt.
+design|tasarlamak|entwerfen|She designs furniture.|Mobilya tasarlıyor.|Sie entwirft Möbel.
+despite|rağmen|ungeachtet|Despite the rain, the match continued.|Yağmura rağmen maç devam etti.|Ungeachtet des Regens ging das Spiel weiter.
+detect|fark etmek, saptamak|entdecken|The device detects smoke.|Cihaz dumanı saptar.|Das Gerät erkennt Rauch.
+device|aygıt|Gerät|This device saves energy.|Bu aygıt enerji tasarrufu sağlar.|Dieses Gerät spart Energie.
+devote|adamak|widmen|He devoted his life to science.|Hayatını bilime adadı.|Er widmete sein Leben der Wissenschaft.
+differ|farklı olmak|sich unterscheiden|Opinions differ on this point.|Bu konuda görüşler farklıdır.|Die Meinungen unterscheiden sich in diesem Punkt.
+dimension|boyut|Dimension|Consider the social dimension too.|Toplumsal boyutu da düşün.|Berücksichtige auch die soziale Dimension.
+discriminate|ayrım yapmak|diskriminieren|It is illegal to discriminate against workers.|İşçilere ayrımcılık yapmak yasa dışıdır.|Es ist illegal, Arbeiter zu diskriminieren.
+display|sergilemek, göstermek|ausstellen|The museum displays old coins.|Müze eski sikkeleri sergiliyor.|Das Museum stellt alte Münzen aus.
+dominant|baskın|dominant|English is the dominant language here.|Burada baskın dil İngilizcedir.|Englisch ist hier die dominierende Sprache.
+domestic|ulusal, ev içi|häuslich|Domestic sales fell last year.|Yurt içi satışlar geçen yıl düştü.|Die Inlandsverkäufe sind letztes Jahr gefallen.
+draft|taslak|Entwurf|Please read my first draft.|Lütfen ilk taslağımı oku.|Bitte lies meinen ersten Entwurf.
+dramatic|çarpıcı|dramatisch|There was a dramatic rise in prices.|Fiyatlarda çarpıcı bir artış oldu.|Es gab einen dramatischen Preisanstieg.
+duration|süre|Dauer|The duration of the flight is two hours.|Uçuş süresi iki saat.|Die Flugdauer beträgt zwei Stunden.
+economy|ekonomi|Wirtschaft|The economy is growing slowly.|Ekonomi yavaş büyüyor.|Die Wirtschaft wächst langsam.
+edit|düzenlemek|bearbeiten|She edits scientific articles.|Bilimsel makaleleri düzenliyor.|Sie bearbeitet wissenschaftliche Artikel.
+element|öğe, unsur|Element|Trust is a key element of friendship.|Güven, arkadaşlığın temel unsurudur.|Vertrauen ist ein Schlüsselelement der Freundschaft.
+eliminate|ortadan kaldırmak|beseitigen|We must eliminate waste.|Israfı ortadan kaldırmalıyız.|Wir müssen Verschwendung beseitigen.
+emphasize|vurgulamak|hervorheben|The report emphasizes safety.|Rapor güvenliği vurguluyor.|Der Bericht hebt die Sicherheit hervor.
+enable|olanak vermek|befähigen|Technology enables us to work from home.|Teknoloji evden çalışmamıza olanak verir.|Technologie befähigt uns, von zu Hause zu arbeiten.
+encounter|karşılaşmak|treffen|We encountered a bear on the trail.|Patikada bir ayıyla karşılaştık.|Wir trafen auf dem Weg einen Bären.
+energy|enerji|Energie|Solar energy is clean.|Güneş enerjisi temizdir.|Solarenergie ist sauber.
+enforce|uygulamak, yaptırmak|durchsetzen|The police enforce traffic laws.|Polis trafik kurallarını uygular.|Die Polizei setzt die Verkehrsregeln durch.
+estimate|tahmin|Schätzung|The estimate was too low.|Tahmin çok düşüktü.|Die Schätzung war zu niedrig.
+ethnic|etnik|ethnisch|The city has many ethnic groups.|Şehirde birçok etnik grup var.|Die Stadt hat viele ethnische Gruppen.
+evaluate|değerlendirmek|bewerten|Teachers evaluate students' work.|Öğretmenler öğrencilerin çalışmalarını değerlendirir.|Lehrer bewerten die Arbeit der Schüler.
+eventually|sonunda|schließlich|Eventually, he found a job.|Sonunda bir iş buldu.|Schließlich fand er eine Arbeit.
+evidence|kanıt|Beweis|There is no evidence of fraud.|Hile olduğuna dair kanıt yok.|Es gibt keinen Beweis für Betrug.
+evolution|evrim|Evolution|Darwin studied evolution.|Darwin evrimi inceledi.|Darwin erforschte die Evolution.
+exceed|aşmak|überschreiten|Do not exceed the speed limit.|Hız sınırını aşma.|Überschreite nicht die Höchstgeschwindigkeit.
+exclude|dışarıda bırakmak|ausschließen|The price excludes delivery.|Fiyat teslimatı kapsamaz.|Der Preis schließt die Lieferung aus.
+execute|yürütmek, uygulamak|ausführen|They executed the plan perfectly.|Planı kusursuz uyguladılar.|Sie führten den Plan perfekt aus.
+exhibit|sergilemek|ausstellen|The gallery exhibits modern art.|Galeri modern sanat sergiliyor.|Die Galerie stellt moderne Kunst aus.
+expand|büyümek|erweitern|The company plans to expand.|Şirket büyümeyi planlıyor.|Die Firma plant zu expandieren.
+expert|uzman|Experte|She is an expert in genetics.|O genetik uzmanı.|Sie ist Expertin für Genetik.
+explicit|açık, net|eindeutig|The rules are explicit.|Kurallar açık.|Die Regeln sind eindeutig.
+exploit|yararlanmak, sömürmek|ausnutzen|Some companies exploit workers.|Bazı şirketler işçileri sömürür.|Manche Firmen beuten Arbeiter aus.
+expose|açığa çıkarmak|aufdecken|The journalist exposed the scandal.|Gazeteci skandalı açığa çıkardı.|Der Journalist deckte den Skandal auf.
+external|dışsal|extern|External factors affect sales.|Dış etkenler satışları etkiler.|Externe Faktoren beeinflussen den Absatz.
+extract|çıkarmak|gewinnen|They extract salt from sea water.|Deniz suyundan tuz çıkarıyorlar.|Sie gewinnen Salz aus Meerwasser.
+facilitate|kolaylaştırmak|erleichtern|Technology facilitates learning.|Teknoloji öğrenmeyi kolaylaştırır.|Technologie erleichtert das Lernen.
+factor|etken|Faktor|Diet is a key factor in health.|Beslenme sağlıkta kilit etkendir.|Ernährung ist ein Schlüsselfaktor für die Gesundheit.
+feature|özellik|Merkmal|Safety is a main feature of the car.|Güvenlik arabanın başlıca özelliğidir.|Sicherheit ist ein Hauptmerkmal des Autos.
+federal|federal|bundesstaatlich|The federal government made the decision.|Federal hükümet kararı verdi.|Die Bundesregierung traf die Entscheidung.
+fee|ücret|Gebühr|There is a small entry fee.|Küçük bir giriş ücreti var.|Es gibt eine kleine Eintrittsgebühr.
+file|dosya|Datei|Save the file before closing.|Kapatmadan önce dosyayı kaydet.|Speichere die Datei vor dem Schließen.
+finance|finansman|Finanzen|She works in finance.|Finans alanında çalışıyor.|Sie arbeitet im Finanzwesen.
+flexible|esnek|flexibel|The schedule is flexible.|Program esnek.|Der Zeitplan ist flexibel.
+fluctuate|dalgalanmak|schwanken|Prices fluctuate daily.|Fiyatlar günlük dalgalanır.|Die Preise schwanken täglich.
+focus|odaklanmak|sich konzentrieren|Focus on the main points.|Ana noktalara odaklan.|Konzentriere dich auf die Hauptpunkte.
+format|biçim|Format|Check the file format.|Dosya biçimini kontrol et.|Überprüfe das Dateiformat.
+formula|formül|Formel|There is no magic formula for success.|Başarı için sihirli bir formül yok.|Es gibt keine Zauberformel für Erfolg.
+foundation|temel, vakıf|Grundlage|Education is the foundation of society.|Eğitim toplumun temelidir.|Bildung ist die Grundlage der Gesellschaft.
+framework|çerçeve|Struktur|The framework of the study is clear.|Çalışmanın çerçevesi net.|Die Struktur der Studie ist klar.
+function|işlev, görev|Funktion|The heart has an important function.|Kalbin önemli bir işlevi var.|Das Herz hat eine wichtige Funktion.
+fund|fon, finanse etmek|finanzieren|The state funds the research.|Devlet araştırmayı finanse ediyor.|Der Staat finanziert die Forschung.
+generate|üretmek|erzeugen|Wind turbines generate electricity.|Rüzgâr türbinleri elektrik üretir.|Windturbinen erzeugen Strom.
+generation|nesil|Generation|The next generation will face new challenges.|Sonraki nesil yeni zorluklarla karşılaşacak.|Die nächste Generation wird neuen Herausforderungen begegnen.
+global|küresel|global|Climate change is a global problem.|İklim değişikliği küresel bir sorundur.|Der Klimawandel ist ein globales Problem.
+goal|hedef|Ziel|Her goal is to win a medal.|Hedefi madalya kazanmak.|Ihr Ziel ist es, eine Medaille zu gewinnen.
+grant|vermek, bağış|gewähren|The bank granted him a loan.|Banka ona kredi verdi.|Die Bank gewährte ihm einen Kredit.
+guarantee|garanti etmek|garantieren|We guarantee fast delivery.|Hızlı teslimat garanti ediyoruz.|Wir garantieren schnelle Lieferung.
+guideline|yönerge|Richtlinie|Follow the safety guidelines.|Güvenlik yönergelerini izle.|Befolge die Sicherheitsrichtlinien.
+highlight|vurgulamak|hervorheben|The report highlights key problems.|Rapor temel sorunları vurguluyor.|Der Bericht hebt die Hauptprobleme hervor.
+hypothesis|varsayım|Annahme|His hypothesis was proved right.|Varsayımı doğru çıktı.|Seine Annahme erwies sich als richtig.
+identify|belirlemek|identifizieren|Police identified the suspect.|Polis şüpheliyi belirledi.|Die Polizei identifizierte den Verdächtigen.
+ignore|görmezden gelmek|ignorieren|Don't ignore the warning signs.|Uyarı işaretlerini görmezden gelme.|Ignoriere die Warnzeichen nicht.
+image|imge, görüntü|Bild|The company has a good public image.|Şirketin kamuoyunda iyi bir imajı var.|Die Firma hat ein gutes öffentliches Bild.
+impact|etki|Wirkung|Social media has a huge impact on teens.|Sosyal medyanın gençler üzerinde büyük bir etkisi var.|Soziale Medien haben große Wirkung auf Jugendliche.
+implement|uygulamaya koymak|umsetzen|The school implemented new rules.|Okul yeni kurallar uygulamaya koydu.|Die Schule setzte neue Regeln um.
+implication|sonuç, çıkarım|Folge|The decision has serious implications.|Kararın ciddi sonuçları var.|Die Entscheidung hat ernste Folgen.
+imply|ima etmek|andeuten|His words imply that he is unhappy.|Sözleri mutsuz olduğunu ima ediyor.|Seine Worte deuten an, dass er unglücklich ist.
+impose|dayatmak|auferlegen|The state imposed new taxes.|Devlet yeni vergiler getirdi.|Der Staat erlegte neue Steuern auf.
+incentive|teşvik|Anreiz|Bonuses are a good incentive.|Primler iyi bir teşviktir.|Prämien sind ein guter Anreiz.
+income|gelir|Einkommen|The average income has risen.|Ortalama gelir arttı.|Das Durchschnittseinkommen ist gestiegen.
+index|dizin, endeks|Index|The book has a useful index.|Kitabın yararlı bir dizini var.|Das Buch hat ein nützliches Register.
+indicate|göstermek|anzeigen|The graph indicates a rise in sales.|Grafik satışlarda artış gösteriyor.|Die Grafik zeigt einen Anstieg der Verkäufe an.
+individual|birey|Individuum|Every individual has rights.|Her bireyin hakları vardır.|Jedes Individuum hat Rechte.
+induce|neden olmak|auslösen|The medicine can induce sleep.|İlaç uykuya neden olabilir.|Das Medikament kann Schlaf auslösen.
+initial|ilk|anfänglich|The initial results were good.|İlk sonuçlar iyiydi.|Die ersten Ergebnisse waren gut.
+initiate|başlatmak|einleiten|The government initiated reforms.|Hükümet reformlar başlattı.|Die Regierung leitete Reformen ein.
+injure|yaralamak|verletzen|He injured his leg playing football.|Futbol oynarken bacağını yaraladı.|Er verletzte sich beim Fußball am Bein.
+innovation|yenilik|Innovation|Innovation drives growth.|Yenilik büyümeyi sürükler.|Innovation treibt das Wachstum an.
+input|girdi|Beitrag|We value your input.|Katkınıza değer veriyoruz.|Wir schätzen Ihren Beitrag.
+insight|kavrayış|Erkenntnis|The study gives new insights.|Çalışma yeni kavrayışlar sağlıyor.|Die Studie liefert neue Erkenntnisse.
+inspect|incelemek, denetlemek|prüfen|Officials inspect the factory.|Yetkililer fabrikayı denetliyor.|Beamte prüfen die Fabrik.

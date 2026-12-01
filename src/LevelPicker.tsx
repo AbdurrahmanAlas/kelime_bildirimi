@@ -24,14 +24,17 @@ export function LevelPicker({ levels, pro, accent, onChange, onBuy }: {
     if (!pro && !isFreeLevel(lv)) {
       Alert.alert(
         'Pro ile açılır',
-        `${LEVEL_LABEL[lv]} seviyesi (${counts[lv] ?? 0} kelime) Kelime Pro ile açılır. Pro ile toplam ${total} kelimenin tamamı açılır ve reklamlar kalkar. Tek seferlik ödeme.`,
+        `${LEVEL_LABEL[lv]} (${counts[lv] ?? 0} ${lv === 'DAILY' ? 'cümle' : 'kelime'}) Kelime Pro ile açılır. Pro ile toplam ${total} kelime ve cümlenin tamamı açılır, reklamlar kalkar. Tek seferlik ödeme.`,
         [{ text: 'Vazgeç', style: 'cancel' }, { text: 'Pro\'yu gör', onPress: onBuy }],
       );
       return;
     }
-    const has = active.includes(lv);
-    if (has && active.length === 1) return;
-    onChange(has ? active.filter((x) => x !== lv) : [...active, lv]);
+    // Günlük konuşma kendi başına bir moddur: seçilince sadece o gelir, bir seviyeye dokununca kelimelere dönülür.
+    if (lv === 'DAILY') return onChange(['DAILY']);
+    const base = active.includes('DAILY') ? [] : active;
+    const has = base.includes(lv);
+    if (has && base.length === 1) return;
+    onChange(has ? base.filter((x) => x !== lv) : [...base, lv]);
   };
 
   return (
@@ -43,7 +46,7 @@ export function LevelPicker({ levels, pro, accent, onChange, onBuy }: {
             {g.levels.map((lv) => {
               const locked = !pro && !isFreeLevel(lv);
               return (
-                <Chip key={lv} accent={accent} label={`${locked ? '🔒 ' : ''}${LEVEL_LABEL[lv]} · ${counts[lv] ?? 0}`} on={!locked && active.includes(lv)} onPress={() => press(lv)} />
+                <Chip key={lv} accent={accent} label={`${locked ? '🔒 ' : ''}${lv === 'DAILY' ? '💬 ' : ''}${LEVEL_LABEL[lv]} · ${counts[lv] ?? 0}`} on={!locked && active.includes(lv)} onPress={() => press(lv)} />
               );
             })}
           </Row>

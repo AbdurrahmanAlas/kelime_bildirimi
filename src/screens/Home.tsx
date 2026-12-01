@@ -135,7 +135,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo }: ScreenProps & {
         <Pressable onPress={onBuy}>
           <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.proCard}>
             <Text style={h.proTitle}>💎 Kelime Pro</Text>
-            <Text style={h.proText}>{WORDS.length - WORDS.filter((w) => isFreeLevel(w.level)).length} kelime daha: B1'den C2'ye, YDS, IELTS ve En sık 1000. Reklamsız. Tek seferlik ödeme.</Text>
+            <Text style={h.proText}>{WORDS.length - WORDS.filter((w) => isFreeLevel(w.level)).length} kelime ve cümle daha: B1'den C2'ye, YDS, IELTS ve günlük konuşma. Reklamsız. Tek seferlik ödeme.</Text>
           </LinearGradient>
         </Pressable>
       )}
