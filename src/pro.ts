@@ -1,19 +1,11 @@
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   fetchProducts, finishTransaction, getAvailablePurchases, initConnection,
   purchaseErrorListener, purchaseUpdatedListener, requestPurchase, restorePurchases,
 } from 'expo-iap';
 import { PRO_SKU } from './config';
+import { loadPro, setPro } from './proStore';
 
-const KEY = 'pro.v1';
-
-export async function loadPro(): Promise<boolean> {
-  return (await AsyncStorage.getItem(KEY)) === '1';
-}
-
-async function setPro(v: boolean) {
-  await AsyncStorage.setItem(KEY, v ? '1' : '0');
-}
+export { loadPro };
 
 /**
  * Google Play Faturalandırma bağlantısını açar. Uygulama Play'den (en az test kanalından)

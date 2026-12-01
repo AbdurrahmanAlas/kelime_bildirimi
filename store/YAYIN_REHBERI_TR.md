@@ -22,7 +22,7 @@ Play Console → **Uygulama oluştur**
 
 ## 3. Dahili test (kendi hesapların, bekleme yok)
 Test et → **Dahili test** → Yeni sürüm oluştur → AAB'yi yükle → Test kullanıcıları: kendi Gmail adreslerin → Kaydet → Yayına al.
-Gelen bağlantıdan uygulamayı Play üzerinden kur. Burada şunları dene: bildirim, widget, cümleler, **"Reklamları kaldır" satın alması** (ürün önce oluşturulmalı, bkz. adım 6).
+Gelen bağlantıdan uygulamayı Play üzerinden kur. Burada şunları dene: bildirim, widget, cümleler, **"Kelime Pro" satın alması** (ürün önce oluşturulmalı, bkz. adım 6).
 
 ## 4. Kapalı test (14 günlük sayaç)
 Test et → **Kapalı test** → Yeni sürüm → aynı AAB → Test kullanıcıları: en az **12 farklı kişinin Gmail adresi** → ülkeleri seç (Türkiye) → Kaydet → Yayına al.
@@ -45,7 +45,7 @@ Ana mağaza girişi → metinleri `store/LISTING_TR.md` dosyasından yapıştır
 
 ## 6. Uygulama içeriği ve formlar
 Politika → **Uygulama içeriği** bölümünde sırayla: gizlilik politikası adresi, reklamlar (Evet), uygulama erişimi, içerik derecelendirme, hedef kitle (13+), veri güvenliği, reklam kimliği. Ne yazılacağı `store/PLAY_FORMS_TR.md` dosyasında.
-Para kazanma → **Ürünler** → Uygulama içi ürünler → Oluştur: kimlik **`remove_ads`**, tür tek seferlik, fiyatı sen belirle, etkinleştir.
+Para kazanma → **Ürünler** → Uygulama içi ürünler → Oluştur: kimlik **`kelime_pro`**, ad "Kelime Pro", açıklama "Tüm seviyeler (B1-C2, YDS, IELTS, En sık 1000) + reklamsız", tür tek seferlik, fiyatı sen belirle, etkinleştir.
 
 ## 7. AdMob
 - **SENİN:** admob.google.com → hesap → Uygulama ekle (Android) → bir **banner** birimi oluştur.

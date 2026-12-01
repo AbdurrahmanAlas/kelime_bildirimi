@@ -1,25 +1,51 @@
 import React, { useMemo } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Alert, StyleSheet, Text, View } from 'react-native';
 import { LEVEL_GROUPS, LEVEL_LABEL, Level, WORDS } from './words';
 import { Chip, Row } from './ui';
 import { C } from './theme';
+import { allowedLevels, isFreeLevel } from './entitlement';
 
-/** Seviye seçici: genel seviyeler, sınav hazırlığı (YDS/IELTS) ve sık kullanılanlar ayrı gruplarda. */
-export function LevelPicker({ levels, accent, onToggle }: { levels: Level[]; accent: string; onToggle: (lv: Level) => void }) {
+/**
+ * Seviye seçici. Ücretsiz pakette yalnızca A1 ve A2 açıktır; diğerleri kilitli görünür,
+ * dokununca Pro teklifi çıkar.
+ */
+export function LevelPicker({ levels, pro, accent, onChange, onBuy }: {
+  levels: Level[]; pro: boolean; accent: string; onChange: (l: Level[]) => void; onBuy: () => void;
+}) {
   const counts = useMemo(() => {
     const c: Record<string, number> = {};
     for (const w of WORDS) c[w.level] = (c[w.level] ?? 0) + 1;
     return c;
   }, []);
+  const active = allowedLevels(levels, pro);
+  const total = WORDS.length;
+
+  const press = (lv: Level) => {
+    if (!pro && !isFreeLevel(lv)) {
+      Alert.alert(
+        'Pro ile açılır',
+        `${LEVEL_LABEL[lv]} seviyesi (${counts[lv] ?? 0} kelime) Kelime Pro ile açılır. Pro ile toplam ${total} kelimenin tamamı açılır ve reklamlar kalkar. Tek seferlik ödeme.`,
+        [{ text: 'Vazgeç', style: 'cancel' }, { text: 'Pro\'yu gör', onPress: onBuy }],
+      );
+      return;
+    }
+    const has = active.includes(lv);
+    if (has && active.length === 1) return;
+    onChange(has ? active.filter((x) => x !== lv) : [...active, lv]);
+  };
+
   return (
     <View>
       {LEVEL_GROUPS.map((g, i) => (
         <View key={g.title} style={i > 0 ? s.group : undefined}>
           <Text style={s.title}>{g.title}</Text>
           <Row>
-            {g.levels.map((lv) => (
-              <Chip key={lv} accent={accent} label={`${LEVEL_LABEL[lv]} · ${counts[lv] ?? 0}`} on={levels.includes(lv)} onPress={() => onToggle(lv)} />
-            ))}
+            {g.levels.map((lv) => {
+              const locked = !pro && !isFreeLevel(lv);
+              return (
+                <Chip key={lv} accent={accent} label={`${locked ? '🔒 ' : ''}${LEVEL_LABEL[lv]} · ${counts[lv] ?? 0}`} on={!locked && active.includes(lv)} onPress={() => press(lv)} />
+              );
+            })}
           </Row>
         </View>
       ))}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Alert, Text, View } from 'react-native';
-import { LANGS, Lang, Level } from '../words';
+import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
 import { C } from '../theme';
@@ -17,7 +17,7 @@ const COUNTS = [
 ];
 
 /** "İçerik" ekranı: hangi diller, hangi seviye, ne gösterilsin, kaç tane, ne sıklıkla. */
-export function Content({ st, t, update }: ScreenProps) {
+export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
 
   const toggleLang = (code: Lang) => {
@@ -27,11 +27,6 @@ export function Content({ st, t, update }: ScreenProps) {
     update({ langs: has ? st.langs.filter((l) => l !== code) : [...st.langs, code] });
   };
   const setPrimary = (code: Lang) => update({ langs: [code, ...st.langs.filter((l) => l !== code)] });
-  const toggleLevel = (lv: Level) => {
-    const has = st.levels.includes(lv);
-    if (has && st.levels.length === 1) return;
-    update({ levels: has ? st.levels.filter((x) => x !== lv) : [...st.levels, lv] });
-  };
 
   const count = st.visibleCount; // 0 = sınırsız
   const maxEx = Math.max(1, count || 10);
@@ -58,8 +53,8 @@ export function Content({ st, t, update }: ScreenProps) {
       <Card icon="stats-chart" title="Seviye"
         hint={st.langs.some((l) => l === 'es' || l === 'fr')
           ? 'İspanyolca ve Fransızca seçiliyken yalnızca A1-B2 kelimeleri gelir (diğer seviyelerde çevirileri henüz yok).'
-          : 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.'}>
-        <LevelPicker levels={st.levels} accent={t.accent} onToggle={toggleLevel} />
+          : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : 'Ücretsiz pakette A1 ve A2 açık. 🔒 işaretli seviyeler Pro ile açılır.'}>
+        <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => update({ levels })} onBuy={onBuy} />
       </Card>
 
       <Card icon="albums" title="Ne gösterilsin?">

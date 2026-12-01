@@ -12,6 +12,7 @@ import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
 import { Backdrop } from './src/Backdrop';
 import { buyPro, initBilling, loadPro, restorePro } from './src/pro';
+import { setProFlag } from './src/entitlement';
 import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
 import { Look } from './src/screens/Look';
@@ -54,21 +55,42 @@ function Main() {
     setStamp(await getWidgetStamp());
   }, []);
 
+  const proRef = useRef(false);
+  // Pro durumu değişince (satın alma / geri yükleme) kelime havuzu değişir: widget ve bildirimler yenilenir.
+  const applyPro = useCallback(async (v: boolean) => {
+    if (proRef.current === v) return;
+    proRef.current = v;
+    setProFlag(v);
+    setPro(v);
+    if (readyRef.current) {
+      await refreshWidgets(stRef.current);
+      await rescheduleAll(stRef.current);
+      await refreshStatus();
+    }
+  }, [refreshStatus]);
+  const readyRef = useRef(false);
+
   useEffect(() => {
-    loadSettings().then(async (v) => {
+    (async () => {
+      // Pro durumu, kelime seçiminden önce bilinmeli (ilk bildirim planı doğru havuzdan yapılsın).
+      const p = await loadPro();
+      proRef.current = p;
+      setProFlag(p);
+      setPro(p);
+      const v = await loadSettings();
       stRef.current = v;
       setSt(v);
       setReady(true);
+      readyRef.current = true;
       await refreshWidgets(v);
       await rescheduleAll(v);
       await refreshStatus();
-    });
+    })();
     const sub = AppState.addEventListener('change', (a) => a === 'active' && refreshStatus());
-    loadPro().then(setPro);
     let cleanup = () => {};
-    initBilling(setPro).then((b) => { setPrice(b.price); cleanup = b.cleanup; });
+    initBilling((v) => { applyPro(v); }).then((b) => { setPrice(b.price); cleanup = b.cleanup; });
     return () => { sub.remove(); cleanup(); };
-  }, [refreshStatus]);
+  }, [refreshStatus, applyPro]);
 
   const update = useCallback(async (patch: Partial<Settings>) => {
     let denied = false;
@@ -97,7 +119,10 @@ function Main() {
 
   if (!ready) return null;
   const t = themeOf(st.theme);
-  const props = { st, t, update, pro };
+  const onBuy = async () => {
+    try { await buyPro(); } catch { Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.'); }
+  };
+  const props = { st, t, update, pro, onBuy };
   if (!st.onboarded) {
     return (
       <>
@@ -106,12 +131,9 @@ function Main() {
       </>
     );
   }
-  const onBuy = async () => {
-    try { await buyPro(); } catch { Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.'); }
-  };
   const onRestore = async () => {
     const ok = await restorePro();
-    if (ok) setPro(true);
+    if (ok) await applyPro(true);
     Alert.alert(ok ? 'Satın alımın geri yüklendi' : 'Geri yüklenecek satın alım bulunamadı');
   };
 

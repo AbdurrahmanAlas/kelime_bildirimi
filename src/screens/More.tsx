@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { C } from '../theme';
 import { WORDS } from '../words';
+import { isFreeLevel } from '../entitlement';
 import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
@@ -28,12 +29,20 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
     <>
       <ScreenHeader title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
 
-      <Card icon="diamond" title={pro ? 'Pro · Reklamlar kapalı' : 'Reklamları kaldır'}
-        hint={pro ? 'Desteğin için teşekkürler! Uygulamada reklam gösterilmiyor.' : 'Tek seferlik satın alma ile uygulama içindeki reklamlar kalıcı olarak kapanır.'}>
+      <Card icon="diamond" title={pro ? 'Kelime Pro · Aktif' : 'Kelime Pro'}
+        hint={pro ? 'Desteğin için teşekkürler! Tüm seviyeler açık, reklam yok.' : 'Tek seferlik ödeme, abonelik yok. Kalıcı olarak açılır.'}>
+        {!pro && (
+          <View style={s.perks}>
+            <Text style={s.perk}>✓ Tüm {WORDS.length} kelime ve örnek cümleleri</Text>
+            <Text style={s.perk}>✓ B1, B2, C1, C2, YDS, IELTS ve En sık 1000</Text>
+            <Text style={s.perk}>✓ Reklamsız deneyim</Text>
+            <Text style={s.perkFree}>Ücretsiz paket: A1 ve A2 seviyeleri ({WORDS.filter((w) => isFreeLevel(w.level)).length} kelime), reklamlı.</Text>
+          </View>
+        )}
         {!pro && (
           <View style={s.btnRow}>
             <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onBuy}>
-              <Text style={s.btnPrimaryText}>{price ? `Reklamları kaldır · ${price}` : 'Reklamları kaldır'}</Text>
+              <Text style={s.btnPrimaryText}>{price ? `Pro'ya geç · ${price}` : "Pro'ya geç"}</Text>
             </Pressable>
             <Pressable style={s.btnGhost} onPress={onRestore}>
               <Text style={s.btnGhostText}>Satın alımı geri yükle</Text>
@@ -94,6 +103,9 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
 }
 
 const s = StyleSheet.create({
+  perks: { marginBottom: 12, gap: 4 },
+  perk: { color: C.text, fontSize: 14, fontWeight: '600' },
+  perkFree: { color: C.muted, fontSize: 12, marginTop: 4 },
   title: { color: C.text, fontSize: 30, fontWeight: '800', marginTop: 12, marginBottom: 18 },
   statusRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   dot: { width: 10, height: 10, borderRadius: 5 },

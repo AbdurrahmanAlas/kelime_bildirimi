@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Alert, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
-import { LANGS, Lang, Level } from '../words';
+import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { C } from '../theme';
 import { Chip, Row, Segmented } from '../ui';
@@ -20,7 +20,7 @@ const FEATURES: { icon: keyof typeof Ionicons.glyphMap; title: string; text: str
   { icon: 'language', title: '5 dil, 2000+ kelime', text: 'A1\'den C2\'ye, YDS ve IELTS dahil. Her kelimede örnek cümle, internet gerekmez.' },
 ];
 
-export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: () => void }) {
+export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & { onDone: () => void }) {
   const [step, setStep] = useState(0);
   const last = 3;
 
@@ -29,11 +29,6 @@ export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: ()
     if (has && st.langs.length <= 2) return Alert.alert('En az 2 dil seçmelisin');
     if (!has && st.langs.length >= 5) return Alert.alert('En fazla 5 dil seçebilirsin');
     update({ langs: has ? st.langs.filter((l) => l !== code) : [...st.langs, code] });
-  };
-  const toggleLevel = (lv: Level) => {
-    const has = st.levels.includes(lv);
-    if (has && st.levels.length === 1) return;
-    update({ levels: has ? st.levels.filter((x) => x !== lv) : [...st.levels, lv] });
   };
 
   const finish = async () => {
@@ -83,7 +78,7 @@ export function Onboarding({ st, t, update, onDone }: ScreenProps & { onDone: ()
             <Text style={s.step}>Adım 2 / 3</Text>
             <Text style={s.title}>İçeriğini seç</Text>
             <Text style={s.sub}>Hangi seviyedeki kelimeler gelsin?</Text>
-            <LevelPicker levels={st.levels} accent={t.accent} onToggle={toggleLevel} />
+            <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => update({ levels })} onBuy={onBuy} />
             <Text style={[s.sub, { marginTop: 24 }]}>Ne gösterilsin?</Text>
             <Segmented
               accent={t.accent}

@@ -8,9 +8,30 @@ const { WORDS, LEVELS, LEVEL_GROUPS, LEVEL_LABEL, LEVEL_SHORT, shortGloss, hasAl
 const { wordAt, recentWords, nextSlots, poolFor } = load(ROOT + '/src/wordPicker.ts');
 const { DEFAULTS, loadSettings } = load(ROOT + '/src/storage.ts');
 const { formatWord, needsReschedule } = load(ROOT + '/src/scheduler.ts');
+const ent = load(ROOT + '/src/entitlement.ts');
 const { planLayout } = load(ROOT + '/src/layoutPlan.ts');
 const { buildWidgetTree } = load(ROOT + '/node_modules/react-native-android-widget/src/api/build-widget-tree.ts');
 const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
+
+// ---- Pro / ücretsiz paket
+{
+  const s0 = { ...DEFAULTS, levels: LEVELS, langs: ['en', 'tr'] };
+  ent.setProFlag(false);
+  const free = poolFor(s0);
+  ok(free.length >= 100, `ücretsiz pakette en az 100 kelime var (${free.length})`);
+  ok(free.every((w) => ent.FREE_LEVELS.includes(w.level)), 'ücretsiz havuzda sadece A1/A2 var');
+  ok(poolFor({ ...s0, levels: ['YDS', 'IELTS'] }).length === free.length, 'ücretsizde kilitli seviye seçili olsa bile ücretsiz havuza düşer');
+  ok(poolFor({ ...s0, levels: ['B2', 'A1'] }).every((w) => w.level === 'A1'), 'karışık seçimde yalnızca açık seviye kalır');
+  ent.setProFlag(true);
+  const full = poolFor(s0);
+  ok(full.length >= 300 && full.length === WORDS.length, `Pro'da tüm kelimeler açık (${full.length})`);
+  ok(poolFor({ ...s0, levels: ['C2'] }).every((w) => w.level === 'C2'), "Pro'da seçilen seviye aynen uygulanır");
+  ent.setProFlag(false);
+  ok(ent.allowedLevels(['TOP', 'B1']).join() === 'A1,A2', 'hiç açık seviye kalmazsa A1+A2');
+  const w1 = wordAt(new Date(2026, 5, 1, 12), { ...s0, levels: ['A1', 'A2'], seed: 5, intervalMin: 10 });
+  ok(w1 && ent.FREE_LEVELS.includes(w1.level), 'ücretsizde bildirim kelimesi açık seviyeden');
+  ent.setProFlag(true);
+}
 
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');

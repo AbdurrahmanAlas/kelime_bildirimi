@@ -4,15 +4,22 @@ import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx } from 
 import { C } from '../theme';
 import { langColor } from '../appearance';
 import { Card, ScreenHeader, Segmented } from '../ui';
+import { Pressable } from 'react-native';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
+import { allowedLevels, isFreeLevel } from '../entitlement';
 
-export function Library({ st, t, pro }: ScreenProps) {
+export function Library({ st, t, pro, onBuy }: ScreenProps) {
   const [q, setQ] = useState('');
   const [all, setAll] = useState(false); // false: seçili seviyeler, true: tüm kelimeler
+  const levels = allowedLevels(st.levels, pro);
   const pool = useMemo(
-    () => WORDS.filter((w) => (all || st.levels.includes(w.level)) && hasAll(w, st.langs)),
-    [st.levels, st.langs, all],
+    () => WORDS.filter((w) => (all ? pro || isFreeLevel(w.level) : levels.includes(w.level)) && hasAll(w, st.langs)),
+    [levels.join(), st.langs, all, pro],
+  );
+  const lockedCount = useMemo(
+    () => (pro ? 0 : WORDS.filter((w) => !isFreeLevel(w.level) && hasAll(w, st.langs)).length),
+    [pro, st.langs],
   );
   const shown = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -24,7 +31,7 @@ export function Library({ st, t, pro }: ScreenProps) {
 
   return (
     <>
-      <ScreenHeader title="Kelimeler" subtitle={`${pool.length} kelime · ${all ? 'tüm seviyeler' : 'seçili seviyeler: ' + st.levels.map((x) => LEVEL_SHORT[x]).join(', ')}`} />
+      <ScreenHeader title="Kelimeler" subtitle={`${pool.length} kelime · ${all ? 'tüm seviyeler' : 'seçili seviyeler: ' + levels.map((x) => LEVEL_SHORT[x]).join(', ')}`} />
       <View style={{ marginBottom: 12 }}>
         <Segmented accent={t.accent} value={all ? 'all' : 'sel'} onChange={(v) => setAll(v === 'all')}
           options={[{ id: 'sel', label: 'Seçili seviyeler' }, { id: 'all', label: 'Tüm kelimeler' }]} />
@@ -36,6 +43,12 @@ export function Library({ st, t, pro }: ScreenProps) {
         placeholderTextColor="rgba(255,255,255,0.4)"
         style={s.input}
       />
+      {lockedCount > 0 && (
+        <Pressable onPress={onBuy} style={s.upsell}>
+          <Text style={s.upsellTitle}>🔒 {lockedCount} kelime daha seni bekliyor</Text>
+          <Text style={s.upsellText}>B1, B2, C1, C2, YDS, IELTS ve En sık 1000 Pro ile açılır. Reklamlar da kalkar.</Text>
+        </Pressable>
+      )}
       <AdBanner pro={pro} />
       {shown.map((w, i) => (
         <React.Fragment key={w.en + i}>
@@ -72,5 +85,8 @@ const s = StyleSheet.create({
   examples: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.14)', marginTop: 10, paddingTop: 8, gap: 2 },
   example: { fontStyle: 'italic', fontSize: 14, lineHeight: 20 },
   level: { color: C.muted, fontSize: 11, marginTop: 8, letterSpacing: 1 },
+  upsell: { backgroundColor: 'rgba(255,255,255,0.1)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.25)', borderRadius: 16, padding: 14, marginBottom: 14 },
+  upsellTitle: { color: C.text, fontSize: 15, fontWeight: '800' },
+  upsellText: { color: C.muted, fontSize: 13, marginTop: 4 },
   empty: { color: C.muted, textAlign: 'center', marginVertical: 16 },
 });

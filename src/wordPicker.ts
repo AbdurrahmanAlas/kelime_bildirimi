@@ -1,8 +1,10 @@
 import { Settings } from './storage';
 import { WORDS, Word, hasAll } from './words';
+import { allowedLevels } from './entitlement';
 
 export function poolFor(s: Settings): Word[] {
-  return WORDS.filter((w) => s.levels.includes(w.level) && hasAll(w, s.langs));
+  const lv = allowedLevels(s.levels);
+  return WORDS.filter((w) => lv.includes(w.level) && hasAll(w, s.langs));
 }
 
 // Tohumlu rastgele sayı üreteci: aynı tohum her zaman aynı sırayı verir.

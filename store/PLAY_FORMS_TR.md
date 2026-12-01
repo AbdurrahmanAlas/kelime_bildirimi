@@ -34,7 +34,7 @@ Kategori: **Referans, haber veya eğitim**. Şiddet, cinsellik, kumar, uyuşturu
 - **Kullanıcı veri silme talep edebilir mi:** Uygulama hesap tutmadığı için "Hayır, hesap yok" olarak belirt ve gizlilik politikasına bağlantı ver.
 
 ## Uygulama içi ürün
-- Ürün kimliği: `remove_ads` (tek seferlik, "Reklamları kaldır").
+- Ürün kimliği: `kelime_pro` (tek seferlik, "Kelime Pro": tüm seviyeler + reklamsız).
 - Fiyatı sen belirlersin.
 
 ## Mağaza sayfası

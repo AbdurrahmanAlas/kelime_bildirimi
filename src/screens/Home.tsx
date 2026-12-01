@@ -1,3 +1,4 @@
+import { allowedLevels } from '../entitlement';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { getWidgetInfo } from 'react-native-android-widget';
@@ -45,7 +46,7 @@ export function Home({ st, t, update, pro, count, goTo }: ScreenProps & { count:
   const interval = st.intervalMin >= 60 ? `${st.intervalMin / 60} saat` : `${st.intervalMin} dk`;
   const summary = [
     st.langs.map((l) => names[l]).join(' · '),
-    st.levels.map((x) => LEVEL_SHORT[x]).join(', '),
+    allowedLevels(st.levels, pro).map((x) => LEVEL_SHORT[x]).join(', '),
     `${interval}'de bir`,
     st.showExamples ? 'Kelime + cümle' : 'Sadece kelime',
   ];

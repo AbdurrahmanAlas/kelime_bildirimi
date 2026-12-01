@@ -1,10 +1,10 @@
-# Para kazanma: reklam + "Reklamları kaldır" (Pro)
+# Para kazanma: reklam + "Kelime Pro"
 
 Kod hazır. Şu an Google'ın TEST kimlikleri kullanılıyor. Gerçek gelir için aşağıdaki adımları sırayla yap.
 
 ## Nasıl çalışıyor
 - Uygulamanın kendi ekranlarında (Kelimeler, Görünüm, Ayarlar) küçük bir AdMob banner gösterilir. Widget ve bildirimde reklam yoktur (Google Play politikası).
-- Ayarlar ekranındaki "Reklamları kaldır" ile tek seferlik satın alma yapılır. Satın alan kullanıcıya reklam görünmez.
+- Ayarlar ekranındaki "Pro'ya geç" ile tek seferlik satın alma yapılır. Ücretsiz paket A1+A2 (323 kelime) ve reklamlıdır; Pro tüm 2039 kelimeyi açar ve reklamları kaldırır.
 - Avrupa kullanıcılarına reklam izni penceresi otomatik gösterilir.
 
 ## Senin yapacakların
@@ -12,7 +12,7 @@ Kod hazır. Şu an Google'ın TEST kimlikleri kullanılıyor. Gerçek gelir içi
 2. **AdMob hesabı** aç (ücretsiz): admob.google.com → Uygulamalar → Uygulama ekle (Android). Bir **banner** reklam birimi oluştur.
    - Uygulama kimliği: `ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY`
    - Banner birimi kimliği: `ca-app-pub-XXXXXXXXXXXXXXXX/ZZZZZZZZZZ`
-3. **Play Console → Para kazanma → Uygulama içi ürünler** bölümünde tek seferlik bir ürün oluştur. Ürün kimliği: `remove_ads` (farklı yazarsan `src/config.ts` içindeki `PRO_SKU`'yu da değiştir). Fiyatı belirle ve etkinleştir.
+3. **Play Console → Para kazanma → Uygulama içi ürünler** bölümünde tek seferlik bir ürün oluştur. Ürün kimliği: `kelime_pro` (farklı yazarsan `src/config.ts` içindeki `PRO_SKU`'yu da değiştir). Fiyatı belirle ve etkinleştir.
 4. Kimlikleri koda yaz:
    - `app.json` → `react-native-google-mobile-ads` → `androidAppId`: gerçek uygulama kimliği
    - `src/config.ts` → `ADMOB_BANNER_ID`: gerçek banner kimliği, `USE_TEST_ADS = false`

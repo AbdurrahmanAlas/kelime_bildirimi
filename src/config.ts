@@ -9,5 +9,5 @@ export const USE_TEST_ADS = true;
 /** AdMob'daki gerçek banner reklam birimi kimliği (örn. ca-app-pub-XXXX/YYYY). */
 export const ADMOB_BANNER_ID = '';
 
-/** Play Console'da oluşturacağın tek seferlik ürünün kimliği ("Reklamları kaldır"). */
-export const PRO_SKU = 'remove_ads';
+/** Play Console'da oluşturacağın tek seferlik ürünün kimliği ("Kelime Pro": tüm seviyeler + reklamsız). */
+export const PRO_SKU = 'kelime_pro';
