@@ -18,4 +18,4 @@ Yapılacaklar: ana ekran/kilit ekranı widget'ı, büyük kelime listesi, EAS Bu
 4. Build bitince expo.dev'deki build sayfasından APK'yı indir.
 
 iOS için Apple Developer hesabı gerekir (EAS kimlik bilgilerini ilk build'de ister).
-Paket adı: `app.json` içindeki `com.example.kelimeapp` değerini kendi adınla değiştir.
+Paket adı: `com.abdurrahmanalas.kelimebildirimi` (Play Store yayınından sonra değiştirilemez).

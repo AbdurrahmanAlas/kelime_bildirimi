@@ -8,7 +8,7 @@ Kod hazır. Şu an Google'ın TEST kimlikleri kullanılıyor. Gerçek gelir içi
 - Avrupa kullanıcılarına reklam izni penceresi otomatik gösterilir.
 
 ## Senin yapacakların
-1. **Play Console hesabı** aç (25$, tek sefer) ve uygulamayı oluştur. Paket adını kalıcı seç (`app.json` → `android.package`).
+1. **Play Console hesabı** aç (25$, tek sefer) ve uygulamayı oluştur. Paket adını kalıcı seç (`app.json` → `android.package`, şu an `com.abdurrahmanalas.kelimebildirimi`).
 2. **AdMob hesabı** aç (ücretsiz): admob.google.com → Uygulamalar → Uygulama ekle (Android). Bir **banner** reklam birimi oluştur.
    - Uygulama kimliği: `ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY`
    - Banner birimi kimliği: `ca-app-pub-XXXXXXXXXXXXXXXX/ZZZZZZZZZZ`

@@ -8,7 +8,7 @@
     "userInterfaceStyle": "dark",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.example.kelimeapp"
+      "bundleIdentifier": "com.abdurrahmanalas.kelimebildirimi"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,7 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.example.kelimeapp"
+      "package": "com.abdurrahmanalas.kelimebildirimi"
     },
     "web": {
       "favicon": "./assets/favicon.png"
