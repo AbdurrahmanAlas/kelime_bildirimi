@@ -14,7 +14,7 @@ const INTERVALS = [
 ];
 const COUNTS = [
   { label: '1', n: 1 }, { label: '2', n: 2 }, { label: '3', n: 3 }, { label: '5', n: 5 },
-  { label: '10', n: 10 }, { label: 'Sınırsız', n: 0 },
+  { label: '7', n: 7 }, { label: '10', n: 10 }, { label: 'Sınırsız', n: 0 },
 ];
 
 /** "İçerik" ekranı: hangi diller, hangi seviye, ne gösterilsin, kaç tane, ne sıklıkla. */

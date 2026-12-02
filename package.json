@@ -31,5 +31,14 @@
     "postinstall": "patch-package",
     "verify": "tsc --noEmit && python3 scripts/verify_data.py && node scripts/logic_test.js"
   },
-  "private": true
+  "private": true,
+  "expo": {
+    "autolinking": {
+      "android": {
+        "buildFromSource": [
+          "expo-notifications"
+        ]
+      }
+    }
+  }
 }

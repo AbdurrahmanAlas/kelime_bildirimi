@@ -52,6 +52,13 @@ jobs:
           echo "path=$APK" >> "$GITHUB_OUTPUT"
           ls -lh "$APK"
 
+      - name: Bildirim sınırı yaması APK'ya girdi mi? (girmediyse derleme başarısız olur)
+        run: |
+          APK="${{ steps.apk.outputs.path }}"
+          for s in maxVisible timeoutAfterMs; do
+            if unzip -p "$APK" 'classes*.dex' | grep -aq "$s"; then echo "tamam: $s"; else echo "HATA: $s APK'da yok (yama uygulanmamış)"; exit 1; fi
+          done
+
       - name: Release olarak yayınla (telefondan doğrudan indirilir)
         uses: softprops/action-gh-release@v2
         with:
