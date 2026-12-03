@@ -43,7 +43,8 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
           <View style={s.perks}>
             <Text style={s.perk}>✓ Tüm {WORDS.length} kelime ve cümle, örnek cümleleriyle</Text>
             <Text style={s.perk}>✓ B1, B2, C1, C2, YDS, IELTS seviyeleri
-            ✓ 💬 Günlük konuşma cümleleri</Text>
+            ✓ 💬 Günlük konuşma cümleleri
+            ✓ Bildirim ve widget için ayrı seviye seçimi</Text>
             <Text style={s.perk}>✓ Reklamsız deneyim</Text>
             <Text style={s.perkFree}>Ücretsiz paket: A1 ve A2 seviyeleri ({WORDS.filter((w) => isFreeLevel(w.level)).length} kelime), reklamlı.</Text>
           </View>

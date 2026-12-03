@@ -1,6 +1,6 @@
 import { Settings } from './storage';
 import { WORDS, Word, hasAll } from './words';
-import { allowedLevels } from './entitlement';
+import { allowedLevels, isPro } from './entitlement';
 
 export function poolFor(s: Settings): Word[] {
   const lv = allowedLevels(s.levels);
@@ -83,7 +83,9 @@ export function nextSlots(s: Settings, count: number, from = new Date()): Date[]
  */
 export function recentWords(s: Settings, now = new Date(), offset = 0): Word[] {
   const iv = s.widgetIntervalMin ?? s.intervalMin;
-  const sw: Settings = { ...s, intervalMin: iv };
+  // Pro: widget kendi seviyelerini kullanabilir (bildirimden bağımsız)
+  const own = s.widgetSeparate && isPro() && s.widgetLevels?.length;
+  const sw: Settings = { ...s, intervalMin: iv, levels: own ? s.widgetLevels : s.levels };
   const n = Math.max(1, s.visibleCount);
   const out: Word[] = [];
   for (let k = 0; k < n; k++) {

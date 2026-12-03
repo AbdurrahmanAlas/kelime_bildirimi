@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Text, View } from 'react-native';
+import { Alert, Switch, Text, View } from 'react-native';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { levelsPatch } from '../levelChange';
@@ -51,11 +51,36 @@ export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
         </Row>
       </Card>
 
-      <Card icon="stats-chart" title="Seviye"
+      <Card icon="stats-chart" title={st.widgetSeparate && pro ? 'Bildirim seviyesi' : 'Seviye'}
         hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr')
           ? 'İspanyolca ve Fransızca seçiliyken yalnızca çevirisi hazır olanlar gelir: günlük konuşmanın tamamı ve A1-B2 seviyelerinin bir kısmı. C1, C2, YDS ve IELTS için bu çeviriler henüz yok.'
           : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : 'Ücretsiz pakette A1 ve A2 açık. 🔒 işaretli seviyeler Pro ile açılır.'}>
         <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
+      </Card>
+
+      <Card icon="apps" title="Widget için ayrı seviye"
+        hint={pro ? 'Bildirimde bir seviye, widget\'ta başka bir seviye gelsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.' : 'Pro ile bildirim ve widget için ayrı seviye seçebilirsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.'}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <Text style={[s.label, { marginBottom: 0, flex: 1 }]}>{pro ? 'Widget kendi seviyesini kullansın' : '🔒 Pro ile açılır'}</Text>
+          <Switch
+            value={pro && st.widgetSeparate}
+            onValueChange={(v) => {
+              if (!pro) {
+                Alert.alert('Pro ile açılır', 'Bildirim ve widget için ayrı seviye seçmek Kelime Pro ile açılır. Tek seferlik ödeme, reklamlar da kalkar.', [{ text: 'Vazgeç', style: 'cancel' }, { text: "Pro'yu gör", onPress: onBuy }]);
+                return;
+              }
+              update({ widgetSeparate: v, widgetLevels: v && !st.widgetLevels?.length ? st.levels : st.widgetLevels });
+            }}
+            trackColor={{ true: t.accent, false: 'rgba(255,255,255,0.2)' }}
+            thumbColor="#fff"
+          />
+        </View>
+        {pro && st.widgetSeparate && (
+          <View style={{ marginTop: 12 }}>
+            <Text style={s.sub}>Widget'ta gelecek seviyeler</Text>
+            <LevelPicker levels={st.widgetLevels} pro={pro} accent={t.accent} onChange={(widgetLevels) => update({ widgetLevels })} onBuy={onBuy} />
+          </View>
+        )}
       </Card>
 
       <Card icon="albums" title="Ne gösterilsin?">

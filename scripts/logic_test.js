@@ -38,6 +38,20 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
 ok(adm.checkAdminCode('yanlis') === false && adm.checkAdminCode('') === false && adm.checkAdminCode('KW-AAAAAAAA') === false, 'yanlış yönetici kodu reddedilir');
 ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve boşluktan etkilenmez');
 
+// ---- bildirim ve widget için ayrı seviye (Pro)
+{
+  const base2 = { ...DEFAULTS, levels: ['A1', 'A2'], langs: ['en', 'tr'], widgetIntervalMin: 10, visibleCount: 3, seed: 9 };
+  const now = new Date(2026, 11, 1, 12, 0, 0);
+  ent.setProFlag(true);
+  const sep = { ...base2, widgetSeparate: true, widgetLevels: ['YDS', 'IELTS'] };
+  ok(recentWords(sep, now).every((w) => w.level === 'YDS' || w.level === 'IELTS'), 'Pro: widget kendi seviyelerinden (YDS/IELTS) kelime alır');
+  ok(wordAt(now, sep).level === 'A1' || wordAt(now, sep).level === 'A2', 'Pro: bildirim seviyesi (A1/A2) etkilenmez');
+  ok(recentWords({ ...sep, widgetSeparate: false }, now).every((w) => w.level === 'A1' || w.level === 'A2'), 'ayrı seviye kapalıyken widget bildirimle aynı seviyeyi kullanır');
+  ent.setProFlag(false);
+  ok(recentWords(sep, now).every((w) => w.level === 'A1' || w.level === 'A2'), 'ücretsizde ayrı widget seviyesi çalışmaz');
+  ent.setProFlag(true);
+}
+
 // ---- günlük konuşma
 {
   const lc = load(ROOT + '/src/levelChange.ts');

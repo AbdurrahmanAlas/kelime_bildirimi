@@ -10,7 +10,9 @@ export type Settings = {
   widgetIntervalMin: number; // widget'ta kelimenin değişme aralığı (dakika)
   startHour: number;      // günlük başlangıç saati
   endHour: number;        // günlük bitiş saati
-  levels: Level[];        // kelime seviyeleri
+  levels: Level[];        // kelime seviyeleri (bildirim için; widget ayrı seçilmediyse widget için de)
+  widgetSeparate: boolean; // Pro: widget kendi seviyelerini kullansın
+  widgetLevels: Level[];  // widget'ın seviyeleri (widgetSeparate açıkken)
   theme: ThemeId;         // renk teması
   enabled: boolean;       // bildirimler açık mı
   visibleCount: number;   // ekranda aynı anda kalacak kelime sayısı (0 = sınırsız)
@@ -39,6 +41,8 @@ export const DEFAULTS: Settings = {
   startHour: 9,
   endHour: 23,
   levels: ['A1', 'A2'],
+  widgetSeparate: false,
+  widgetLevels: ['A1', 'A2'],
   theme: 'sunset',
   enabled: false,
   visibleCount: 3,
