@@ -16,10 +16,10 @@ index 769b552..d675ee4 100644
      // eg. in ExpoPresentationDelegate when we fetch active notifications.
      // Otherwise we'd have to create expo.Notification from android.Notification
 diff --git a/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt b/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt
-index e365e8a..64f0e6d 100644
+index e365e8a..c3ec7b9 100644
 --- a/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt
 +++ b/node_modules/expo-notifications/android/src/main/java/expo/modules/notifications/service/delegates/ExpoPresentationDelegate.kt
-@@ -147,6 +147,24 @@ open class ExpoPresentationDelegate(
+@@ -147,6 +147,42 @@ open class ExpoPresentationDelegate(
  
        notificationManager.notify(tag, id, androidNotification)
  
@@ -40,6 +40,24 @@ index e365e8a..64f0e6d 100644
 +          }
 +        }
 +      }.onFailure { Log.e("expo-notifications", "Failed to enforce the visible notification limit.", it) }
++
++      // [kelime-app patch] Bildirim gösterilirken widget da yenilenir. Widget'ın kendi alarm zinciri koparsa
++      // (bazı telefonlar arka plan alarmlarını engeller) her bildirim zinciri yeniden başlatır.
++      runCatching {
++        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
++          val awm = android.appwidget.AppWidgetManager.getInstance(context)
++          for (info in awm.getInstalledProvidersForPackage(context.packageName, null)) {
++            val ids = awm.getAppWidgetIds(info.provider)
++            if (ids.isNotEmpty()) {
++              val refresh = android.content.Intent(android.appwidget.AppWidgetManager.ACTION_APPWIDGET_UPDATE)
++              refresh.component = info.provider
++              refresh.putExtra(android.appwidget.AppWidgetManager.EXTRA_APPWIDGET_IDS, ids)
++              context.sendBroadcast(refresh)
++            }
++          }
++          Log.i("KelimeWidget", "widget refresh requested by notification")
++        }
++      }.onFailure { Log.e("expo-notifications", "Failed to refresh widgets.", it) }
 +
        request.content.group?.let { group ->
          runCatching { postGroupSummary(group, tag, androidNotification) }

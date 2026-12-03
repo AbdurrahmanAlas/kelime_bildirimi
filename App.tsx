@@ -89,7 +89,12 @@ function Main() {
       await rescheduleAll(v);
       await refreshStatus();
     })();
-    const sub = AppState.addEventListener('change', (a) => a === 'active' && refreshStatus());
+    const sub = AppState.addEventListener('change', (a) => {
+      if (a !== 'active') return;
+      refreshStatus();
+      // Uygulama açılınca widget da güncel kelimeyle yenilenir
+      if (readyRef.current) refreshWidgets(stRef.current);
+    });
     let cleanup = () => {};
     initBilling((v) => { applyPro(v); }).then((b) => { setPrice(b.price); cleanup = b.cleanup; });
     return () => { sub.remove(); cleanup(); };

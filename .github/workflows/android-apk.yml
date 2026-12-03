@@ -55,7 +55,7 @@ jobs:
       - name: Bildirim sınırı yaması APK'ya girdi mi? (girmediyse derleme başarısız olur)
         run: |
           APK="${{ steps.apk.outputs.path }}"
-          for s in maxVisible timeoutAfterMs; do
+          for s in maxVisible timeoutAfterMs KelimeWidget; do
             if unzip -p "$APK" 'classes*.dex' | grep -aq "$s"; then echo "tamam: $s"; else echo "HATA: $s APK'da yok (yama uygulanmamış)"; exit 1; fi
           done
 

@@ -59,6 +59,16 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
         )}
       </Card>
 
+      <Card icon="speedometer" title="Widget güncellenmiyorsa"
+        hint="Bazı telefonlar (Xiaomi, Oppo, Samsung vb.) arka plandaki uygulamaları durdurur. Widget'ın kelimeyi zamanında değiştirmesi için pil kısıtlamasını kaldır.">
+        <Text style={s.small}>1. Aşağıdaki düğmeyle uygulama ayarlarını aç.{'\n'}2. Pil / Pil tasarrufu bölümünde "Kısıtlama yok" seç.{'\n'}3. Varsa "Otomatik başlat" seçeneğini aç.{'\n'}4. Son uygulamalar ekranında Kelime Widget'ı kilitle (kartı basılı tut).</Text>
+        <View style={s.btnRow}>
+          <Pressable style={s.btnGhost} onPress={() => Linking.openSettings()}>
+            <Text style={s.btnGhostText}>Uygulama ayarlarını aç</Text>
+          </Pressable>
+        </View>
+      </Card>
+
       <Card icon="notifications" title="Bildirim durumu">
         <View style={s.statusRow}>
           <View style={[s.dot, { backgroundColor: granted ? C.success : C.danger }]} />
