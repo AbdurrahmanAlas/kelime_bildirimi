@@ -184,7 +184,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
   for (const k of Object.keys(mem)) delete mem[k];
   const f = await loadSettings();
   ok(f.onboarded === false && f.seed > 0 && f.levels.includes('A1'), 'yeni kullanıcı: sihirbaz gösterilir, tohum üretilir');
-  ok(['clear', 'dark', 'color', 'solid'].includes(f.widgetBg) && f.exampleCount >= 1, 'yeni kullanıcı varsayılanları geçerli');
+  ok(f.widgetBg === 'dark' && f.exampleCount >= 1, 'yeni kullanıcı: widget arka planı koyu cam');
 
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);

@@ -4,6 +4,7 @@ import { checkAdminCode } from '../admin';
 import { C } from '../theme';
 import { WORDS } from '../words';
 import { isFreeLevel } from '../entitlement';
+import { openBatterySettings } from '../battery';
 import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
@@ -63,8 +64,8 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
         hint="Bazı telefonlar (Xiaomi, Oppo, Samsung vb.) arka plandaki uygulamaları durdurur. Widget'ın kelimeyi zamanında değiştirmesi için pil kısıtlamasını kaldır.">
         <Text style={s.small}>1. Aşağıdaki düğmeyle uygulama ayarlarını aç.{'\n'}2. Pil / Pil tasarrufu bölümünde "Kısıtlama yok" seç.{'\n'}3. Varsa "Otomatik başlat" seçeneğini aç.{'\n'}4. Son uygulamalar ekranında Kelime Widget'ı kilitle (kartı basılı tut).</Text>
         <View style={s.btnRow}>
-          <Pressable style={s.btnGhost} onPress={() => Linking.openSettings()}>
-            <Text style={s.btnGhostText}>Uygulama ayarlarını aç</Text>
+          <Pressable style={s.btnGhost} onPress={() => openBatterySettings()}>
+            <Text style={s.btnGhostText}>Pil ayarını aç</Text>
           </Pressable>
         </View>
       </Card>

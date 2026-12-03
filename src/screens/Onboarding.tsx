@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Alert, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
@@ -8,6 +8,7 @@ import { levelsPatch } from '../levelChange';
 import { C } from '../theme';
 import { Chip, Row, Segmented } from '../ui';
 import { addWidgetToHome } from '../widget/pin';
+import { openBatterySettings } from '../battery';
 import { ScreenProps } from './types';
 
 const INTERVALS = [
@@ -32,9 +33,20 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
     update({ langs: has ? st.langs.filter((l) => l !== code) : [...st.langs, code] });
   };
 
+  // Son adıma gelince bildirim varsayılan olarak açılır (izin penceresi çıkar); istersen kapatabilirsin.
+  const autoEnabled = useRef(false);
+  useEffect(() => {
+    if (step === last && !autoEnabled.current) {
+      autoEnabled.current = true;
+      if (!st.enabled) update({ enabled: true });
+    }
+  }, [step]);
+
   const finish = async () => {
     await update({ onboarded: true });
     onDone();
+    // Kurulum bitince widget da ana ekrana eklenir (telefon "Ekle" onayı ister)
+    if (Platform.OS === 'android') addWidgetToHome();
   };
 
   return (
@@ -120,7 +132,18 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
                 </Pressable>
               </View>
             )}
-            <Text style={s.hint}>Bunları istediğin zaman Bugün sekmesinden değiştirebilirsin.</Text>
+            {Platform.OS === 'android' && (
+              <View style={s.optionCard}>
+                <View style={{ flex: 1, paddingRight: 12 }}>
+                  <Text style={s.featureTitle}>Kesintisiz çalışsın</Text>
+                  <Text style={s.featureText}>Pil kısıtlamasını kaldır; kelime ve widget zamanında değişsin. Listeden Kelime Widget'ı seçip "İzin ver" de.</Text>
+                </View>
+                <Pressable style={[s.smallBtn, { backgroundColor: t.accent }]} onPress={openBatterySettings}>
+                  <Text style={s.smallBtnText}>Aç</Text>
+                </Pressable>
+              </View>
+            )}
+            <Text style={s.hint}>Bitirince widget'ı ana ekrana eklemen için telefon onay isteyecek. Bunları istediğin zaman değiştirebilirsin.</Text>
           </>
         )}
       </ScrollView>

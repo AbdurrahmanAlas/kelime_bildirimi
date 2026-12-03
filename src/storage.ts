@@ -43,7 +43,7 @@ export const DEFAULTS: Settings = {
   enabled: false,
   visibleCount: 3,
   fontScale: 1,
-  widgetBg: 'color',
+  widgetBg: 'dark',
   widgetOpacity: 90,
   widgetSolid: '#111827',
   langColors: {},
