@@ -55,9 +55,19 @@ jobs:
       - name: Bildirim sınırı yaması APK'ya girdi mi? (girmediyse derleme başarısız olur)
         run: |
           APK="${{ steps.apk.outputs.path }}"
-          for s in maxVisible timeoutAfterMs KelimeWidget; do
+          for s in maxVisible timeoutAfterMs KelimeWidget 'wake refresh'; do
             if unzip -p "$APK" 'classes*.dex' | grep -aq "$s"; then echo "tamam: $s"; else echo "HATA: $s APK'da yok (yama uygulanmamış)"; exit 1; fi
           done
+
+      - name: Widget yeniden başlatma alıcısı manifestte mi?
+        run: |
+          python3 - "${{ steps.apk.outputs.path }}" <<'PY'
+          import sys, zipfile
+          m = zipfile.ZipFile(sys.argv[1]).read('AndroidManifest.xml')
+          ok = b'RNWidgetWakeReceiver' in m or 'RNWidgetWakeReceiver'.encode('utf-16-le') in m
+          print('tamam: RNWidgetWakeReceiver' if ok else 'HATA: RNWidgetWakeReceiver manifestte yok')
+          sys.exit(0 if ok else 1)
+          PY
 
       - name: Release olarak yayınla (telefondan doğrudan indirilir)
         uses: softprops/action-gh-release@v2
