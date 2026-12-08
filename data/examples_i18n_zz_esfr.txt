@@ -1,48 +1,48 @@
-analysis||El análisis muestra una tendencia clara.|L'analyse montre une tendance claire.
+analysis||El análisis muestra un resultado claro.|L'analyse montre un résultat clair.
 baby||El bebé está durmiendo.|Le bébé dort.
-employee||La empresa tiene cincuenta empleados.|L'entreprise a cinquante employés.
-majority||La mayoría votó a favor.|La majorité a voté pour.
-industry||La industria del automóvil emplea a mucha gente.|L'industrie automobile emploie beaucoup de gens.
-boy||El niño juega con una pelota.|Le garçon joue avec un ballon.
-brother||Mi hermano es alto.|Mon frère est grand.
-impact||El impacto en los precios fue enorme.|L'impact sur les prix a été énorme.
+employee||Es un empleado nuevo.|C'est un nouvel employé.
+majority||La mayoría de la gente está de acuerdo.|La majorité des gens sont d'accord.
+industry||La industria del automóvil es grande.|L'industrie automobile est importante.
+boy||El niño tiene nueve años.|Le garçon a neuf ans.
+brother||Mi hermano vive en Alemania.|Mon frère habite en Allemagne.
+impact||La película tuvo un gran impacto en mí.|Le film a eu un grand impact sur moi.
 factor||El precio es un factor importante.|Le prix est un facteur important.
-cup||Ella bebe té en una taza.|Elle boit du thé dans une tasse.
-concern||Hay una preocupación creciente por los precios.|Il y a une inquiétude croissante au sujet des prix.
-campaign||Lanzaron una campaña contra el desperdicio.|Ils ont lancé une campagne contre le gaspillage.
-career||Ella quiere una carrera en medicina.|Elle veut faire carrière dans la médecine.
-girl||La niña lee un libro.|La fille lit un livre.
-daughter||Su hija va a la escuela.|Sa fille va à l'école.
-box||La caja está en el estante.|La boîte est sur l'étagère.
-challenge||Aprender alemán es un desafío.|Apprendre l'allemand est un défi.
-kitchen||Mi madre está en la cocina.|Ma mère est dans la cuisine.
-debate||El debate duró dos horas.|Le débat a duré deux heures.
-event||El evento empieza a las siete.|L'événement commence à sept heures.
+cup||Bebo una taza de café.|Je bois une tasse de café.
+concern||La seguridad es nuestra principal preocupación.|La sécurité est notre principale préoccupation.
+campaign||Han iniciado una nueva campaña.|Ils ont lancé une nouvelle campagne.
+career||Ella tiene una carrera exitosa.|Elle a une carrière réussie.
+girl||La niña está leyendo un libro.|La fille lit un livre.
+daughter||Su hija tiene cinco años.|Leur fille a cinq ans.
+box||La caja está vacía.|La boîte est vide.
+challenge||Es un gran desafío.|C'est un grand défi.
+kitchen||Ella está en la cocina.|Elle est dans la cuisine.
+debate||Tienen un debate cada semana.|Ils ont un débat chaque semaine.
+event||El evento empieza a las ocho.|L'événement commence à huit heures.
 interview||Mañana tengo una entrevista de trabajo.|J'ai un entretien d'embauche demain.
-issue||El cambio climático es un problema global.|Le changement climatique est un problème mondial.
-chance||Dale una segunda oportunidad.|Donne-lui une deuxième chance.
-full||El vaso está lleno.|Le verre est plein.
-ball||Él patea la pelota.|Il frappe le ballon.
+issue||Es un asunto importante.|C'est un sujet important.
+chance||Es tu última oportunidad.|C'est ta dernière chance.
+full||El autobús está lleno.|Le bus est plein.
+ball||El niño patea la pelota.|L'enfant frappe le ballon.
 consumer||Los consumidores quieren precios más bajos.|Les consommateurs veulent des prix plus bas.
-foreign||Ella habla tres idiomas extranjeros.|Elle parle trois langues étrangères.
+foreign||Ella habla un idioma extranjero.|Elle parle une langue étrangère.
 approach||Necesitamos un nuevo enfoque.|Nous avons besoin d'une nouvelle approche.
 benefit||El ejercicio tiene muchos beneficios.|L'exercice a de nombreux avantages.
 age||¿Cuál es tu edad?|Quel âge as-tu ?
-method||Este método ahorra mucho tiempo.|Cette méthode fait gagner beaucoup de temps.
-watch||Él tiene un reloj nuevo.|Il a une nouvelle montre.
-short||La película es corta.|Le film est court.
-value||La honestidad es un valor importante.|L'honnêteté est une valeur importante.
-name||Mi nombre es Ali.|Je m'appelle Ali.
+method||Este método funciona bien.|Cette méthode fonctionne bien.
+watch||Veo una película por la noche.|Je regarde un film le soir.
+short||La película es muy corta.|Le film est très court.
+value||El valor de la casa es alto.|La valeur de la maison est élevée.
+name||¿Cuál es tu nombre?|Quel est ton nom ?
 process||Aprender es un proceso lento.|Apprendre est un processus lent.
 paper||Necesito una hoja de papel.|J'ai besoin d'une feuille de papier.
-source||Comprueba siempre tus fuentes.|Vérifie toujours tes sources.
-policy||La empresa tiene una política estricta.|L'entreprise a une politique stricte.
-sister||A mi hermana le gusta la música.|Ma sœur aime la musique.
+source||El río es una fuente de agua.|La rivière est une source d'eau.
+policy||La empresa tiene una nueva política.|L'entreprise a une nouvelle politique.
+sister||Mi hermana es enfermera.|Ma sœur est infirmière.
 phone||Mi teléfono está sobre la mesa.|Mon téléphone est sur la table.
-standard||El nivel del servicio es alto.|Le niveau de service est élevé.
-trip||Hicimos un viaje a la costa.|Nous avons fait une excursion à la côte.
+standard||Este es el precio estándar.|C'est le prix standard.
+trip||Hicimos un viaje.|Nous avons fait un voyage.
 view||La vista desde el hotel es genial.|La vue depuis l'hôtel est superbe.
-son||Su hijo tiene cinco años.|Leur fils a cinq ans.
+son||Su hijo tiene diez años.|Leur fils a dix ans.
 chicken||El pollo está muy rico.|Le poulet est très bon.
 salad||Ella prepara una ensalada fresca.|Elle prépare une salade fraîche.
 juice||Él bebe zumo de naranja.|Il boit du jus d'orange.

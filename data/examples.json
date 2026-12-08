@@ -639,7 +639,7 @@
  "cold": {
   "en": "It is cold outside.",
   "tr": "Dışarısı soğuk.",
-  "de": "Ich habe eine Erkältung.",
+  "de": "Draußen ist es kalt.",
   "es": "Afuera hace frío.",
   "fr": "Il fait froid dehors."
  },
@@ -2340,7 +2340,7 @@
  "patient": {
   "en": "Be patient, please.",
   "tr": "Lütfen sabırlı ol.",
-  "de": "Der Patient braucht Ruhe.",
+  "de": "Sei bitte geduldig.",
   "es": "Sé paciente, por favor.",
   "fr": "Sois patient, s'il te plaît."
  },
@@ -3523,7 +3523,7 @@
  "generation": {
   "en": "The young generation uses technology.",
   "tr": "Genç nesil teknolojiyi kullanıyor.",
-  "de": "Die jüngere Generation nutzt täglich Apps.",
+  "de": "Die junge Generation nutzt Technologie.",
   "es": "La generación joven usa tecnología.",
   "fr": "La jeune génération utilise la technologie."
  },
@@ -3569,12 +3569,12 @@
  "diminish": {
   "en": "Exercise can diminish stress.",
   "tr": "Egzersiz stresi azaltabilir.",
-  "de": "Ihre Ängste begannen abzunehmen."
+  "de": "Sport kann Stress verringern."
  },
  "elaborate": {
   "en": "Could you elaborate on that point?",
   "tr": "Bu noktayı ayrıntılandırabilir misin?",
-  "de": "Sie gab eine ausführliche Erklärung."
+  "de": "Könntest du diesen Punkt ausführen?"
  },
  "eliminate": {
   "en": "We must eliminate waste.",
@@ -3589,7 +3589,7 @@
  "enhance": {
   "en": "Good lighting can enhance the mood.",
   "tr": "İyi bir ışık atmosferi güzelleştirebilir.",
-  "de": "Gutes Licht verbessert den Raum."
+  "de": "Gutes Licht kann die Stimmung steigern."
  },
  "enormous": {
   "en": "The project needs enormous effort.",
@@ -3609,7 +3609,7 @@
  "evolve": {
   "en": "Languages evolve over time.",
   "tr": "Diller zamanla evrimleşir.",
-  "de": "Die Firma entwickelte sich mit der Zeit."
+  "de": "Sprachen entwickeln sich mit der Zeit."
  },
  "exaggerate": {
   "en": "Don't exaggerate the problem.",
@@ -3634,17 +3634,17 @@
  "fundamental": {
   "en": "This is a fundamental right.",
   "tr": "Bu temel bir haktır.",
-  "de": "Das ist ein grundlegendes Problem."
+  "de": "Das ist ein grundlegendes Recht."
  },
  "hinder": {
   "en": "Bad weather may hinder our progress.",
   "tr": "Kötü hava ilerlememizi zorlaştırabilir.",
-  "de": "Lärm behindert meine Konzentration."
+  "de": "Schlechtes Wetter kann unseren Fortschritt behindern."
  },
  "implement": {
   "en": "The company will implement the plan.",
   "tr": "Şirket planı hayata geçirecek.",
-  "de": "Sie werden den Plan nächstes Jahr umsetzen."
+  "de": "Die Firma wird den Plan umsetzen."
  },
  "implication": {
   "en": "The study has important implications.",
@@ -3654,22 +3654,22 @@
  "incentive": {
   "en": "A bonus is a good incentive.",
   "tr": "İkramiye iyi bir teşviktir.",
-  "de": "Steuersenkungen sind ein Anreiz zu investieren."
+  "de": "Ein Bonus ist ein guter Anreiz."
  },
  "inherent": {
   "en": "There are risks inherent in this job.",
   "tr": "Bu işte doğal riskler vardır.",
-  "de": "Jeder Sport birgt innewohnende Risiken."
+  "de": "Dieser Arbeit sind Risiken innewohnend."
  },
  "insight": {
   "en": "The book gave me great insight.",
   "tr": "Kitap bana büyük bir kavrayış kazandırdı.",
-  "de": "Das Buch gibt einen tiefen Einblick in das Thema."
+  "de": "Das Buch gab mir große Einsicht."
  },
  "integrate": {
   "en": "They try to integrate new members.",
   "tr": "Yeni üyeleri bütünleştirmeye çalışıyorlar.",
-  "de": "Neuankömmlinge sollten sich schnell integrieren."
+  "de": "Sie versuchen, neue Mitglieder zu integrieren."
  },
  "intense": {
   "en": "The heat was intense.",
@@ -3684,7 +3684,7 @@
  "isolate": {
   "en": "Doctors isolate the sick patients.",
   "tr": "Doktorlar hasta hastaları izole eder.",
-  "de": "Sie isolierten die kranken Patienten."
+  "de": "Ärzte isolieren die kranken Patienten."
  },
  "justify": {
   "en": "Nothing can justify violence.",
@@ -3694,27 +3694,27 @@
  "legitimate": {
   "en": "It is a legitimate question.",
   "tr": "Bu meşru bir soru.",
-  "de": "Er ist der rechtmäßige Eigentümer."
+  "de": "Das ist eine legitime Frage."
  },
  "magnitude": {
   "en": "We did not realize the magnitude of the problem.",
   "tr": "Sorunun büyüklüğünü fark etmedik.",
-  "de": "Wir begriffen das Ausmaß des Problems nicht."
+  "de": "Wir erkannten das Ausmaß des Problems nicht."
  },
  "mandatory": {
   "en": "Attendance is mandatory.",
   "tr": "Katılım zorunludur.",
-  "de": "Die Teilnahme ist verpflichtend."
+  "de": "Die Teilnahme ist obligatorisch."
  },
  "mitigate": {
   "en": "Trees help mitigate the heat.",
   "tr": "Ağaçlar sıcağı hafifletmeye yardım eder.",
-  "de": "Bäume mildern die Auswirkungen der Hitze."
+  "de": "Bäume helfen, die Hitze zu mildern."
  },
  "notion": {
   "en": "He has a strange notion of freedom.",
   "tr": "Onun özgürlük hakkında tuhaf bir düşüncesi var.",
-  "de": "Die Vorstellung von Zeit ist relativ."
+  "de": "Er hat eine seltsame Vorstellung von Freiheit."
  },
  "obstacle": {
   "en": "Fear is the biggest obstacle.",
@@ -3749,7 +3749,7 @@
  "profound": {
   "en": "She asked a profound question.",
   "tr": "O derin bir soru sordu.",
-  "de": "Der Krieg hatte einen tiefgreifenden Einfluss auf ihn."
+  "de": "Sie stellte eine tiefgründige Frage."
  },
  "prohibit": {
   "en": "The law prohibits smoking here.",
@@ -3759,7 +3759,7 @@
  "reluctant": {
   "en": "He was reluctant to speak.",
   "tr": "O konuşmaya isteksizdi.",
-  "de": "Er war zögerlich zu sprechen."
+  "de": "Er war widerwillig zu sprechen."
  },
  "reliable": {
   "en": "She is a reliable friend.",
@@ -3769,7 +3769,7 @@
  "resilient": {
   "en": "Children are often resilient.",
   "tr": "Çocuklar çoğu zaman dayanıklıdır.",
-  "de": "Kinder sind oft sehr widerstandsfähig."
+  "de": "Kinder sind oft widerstandsfähig."
  },
  "scrutinize": {
   "en": "Experts scrutinize every detail.",
@@ -3784,7 +3784,7 @@
  "substantial": {
   "en": "He earns a substantial income.",
   "tr": "O önemli bir gelir elde ediyor.",
-  "de": "Sie hat ein erhebliches Einkommen."
+  "de": "Er verdient ein beträchtliches Einkommen."
  },
  "tangible": {
   "en": "We need tangible results.",
@@ -3804,7 +3804,7 @@
  "undermine": {
   "en": "Rumors can undermine trust.",
   "tr": "Söylentiler güveni zayıflatabilir.",
-  "de": "Gerüchte untergruben seine Autorität."
+  "de": "Gerüchte können Vertrauen untergraben."
  },
  "unprecedented": {
   "en": "The storm caused unprecedented damage.",
@@ -3824,7 +3824,7 @@
  "vulnerable": {
   "en": "Young animals are vulnerable.",
   "tr": "Yavru hayvanlar savunmasızdır.",
-  "de": "Kinder sind für diese Krankheit anfällig."
+  "de": "Junge Tiere sind verwundbar."
  },
  "widespread": {
   "en": "There is widespread support for the plan.",
@@ -3834,12 +3834,12 @@
  "abundant": {
   "en": "Fruit is abundant in summer.",
   "tr": "Yazın meyve boldur.",
-  "de": "Die Region hat reichlich Bodenschätze."
+  "de": "Im Sommer gibt es reichlich Obst."
  },
  "accumulate": {
   "en": "Dust can accumulate quickly.",
   "tr": "Toz hızlıca birikebilir.",
-  "de": "Die Schulden begannen sich anzuhäufen."
+  "de": "Staub kann sich schnell ansammeln."
  },
  "acknowledge": {
   "en": "He acknowledged his responsibility.",
@@ -3849,32 +3849,32 @@
  "adequate": {
   "en": "The room is adequate for two people.",
   "tr": "Oda iki kişi için yeterli.",
-  "de": "Das Gehalt ist für eine kleine Familie angemessen."
+  "de": "Das Zimmer ist für zwei Personen angemessen."
  },
  "advocate": {
   "en": "She advocates equal rights.",
   "tr": "O eşit haklar için mücadele eder.",
-  "de": "Sie setzt sich für Kinderrechte ein."
+  "de": "Sie befürwortet gleiche Rechte."
  },
  "allocate": {
   "en": "The city will allocate more money.",
   "tr": "Şehir daha fazla para tahsis edecek.",
-  "de": "Sie wiesen den Schulen mehr Geld zu."
+  "de": "Die Stadt wird mehr Geld zuweisen."
  },
  "anticipate": {
   "en": "We anticipate heavy traffic today.",
   "tr": "Bugün yoğun trafik öngörüyoruz.",
-  "de": "Wir sehen einen Anstieg der Nachfrage voraus."
+  "de": "Wir antizipieren heute viel Verkehr."
  },
  "arbitrary": {
   "en": "The rule seems arbitrary.",
   "tr": "Kural keyfi görünüyor.",
-  "de": "Die Entscheidung wirkte willkürlich."
+  "de": "Die Regel scheint willkürlich."
  },
  "coherent": {
   "en": "Write a coherent essay.",
   "tr": "Tutarlı bir kompozisyon yaz.",
-  "de": "Sie gab eine schlüssige Erklärung."
+  "de": "Schreibe einen kohärenten Aufsatz."
  },
  "compelling": {
   "en": "He gave a compelling speech.",
@@ -3884,17 +3884,17 @@
  "compile": {
   "en": "I compile a list of words.",
   "tr": "Bir kelime listesi derliyorum.",
-  "de": "Er stellte eine Liste von Quellen zusammen."
+  "de": "Ich stelle eine Liste von Wörtern zusammen."
  },
  "comprise": {
   "en": "The team comprises ten people.",
   "tr": "Takım on kişiden oluşuyor.",
-  "de": "Das Team umfasst zehn Mitglieder."
+  "de": "Das Team besteht aus zehn Personen."
  },
  "conceive": {
   "en": "She conceived a clever plan.",
   "tr": "O zekice bir plan tasarladı.",
-  "de": "Ich kann mir ein Leben ohne Musik nicht vorstellen."
+  "de": "Sie dachte sich einen klugen Plan aus."
  },
  "constrain": {
   "en": "Rules constrain our choices.",
@@ -3929,12 +3929,12 @@
  "ephemeral": {
   "en": "Fame can be ephemeral.",
   "tr": "Şöhret geçici olabilir.",
-  "de": "Schönheit ist flüchtig."
+  "de": "Ruhm kann flüchtig sein."
  },
  "meticulous": {
   "en": "He is meticulous about his work.",
   "tr": "O işinde çok titizdir.",
-  "de": "Sie ist akribisch bei Details."
+  "de": "Er ist bei seiner Arbeit akribisch."
  },
  "pragmatic": {
   "en": "She takes a pragmatic approach.",
@@ -3944,12 +3944,12 @@
  "eloquent": {
   "en": "He is an eloquent speaker.",
   "tr": "O güzel konuşan biridir.",
-  "de": "Er hielt eine beredte Rede."
+  "de": "Er ist ein redegewandter Redner."
  },
  "candid": {
   "en": "Please give me your candid opinion.",
   "tr": "Lütfen bana açık sözlü fikrini ver.",
-  "de": "Sie gab eine offene Antwort."
+  "de": "Bitte gib mir deine aufrichtige Meinung."
  },
  "arduous": {
   "en": "It was an arduous journey.",
@@ -3959,7 +3959,7 @@
  "benevolent": {
   "en": "He was a benevolent leader.",
   "tr": "O iyiliksever bir liderdi.",
-  "de": "Ein wohlwollender Spender bezahlte die Schule."
+  "de": "Er war ein wohlwollender Anführer."
  },
  "conspicuous": {
   "en": "Her red coat was conspicuous.",
@@ -3969,7 +3969,7 @@
  "copious": {
   "en": "She took copious notes.",
   "tr": "O bolca not aldı.",
-  "de": "Sie trank reichlich Wasser."
+  "de": "Sie machte üppige Notizen."
  },
  "cynical": {
   "en": "He has a cynical view of politics.",
@@ -3989,12 +3989,12 @@
  "empathy": {
   "en": "Good doctors show empathy.",
   "tr": "İyi doktorlar empati gösterir.",
-  "de": "Gute Lehrer zeigen Empathie."
+  "de": "Gute Ärzte zeigen Empathie."
  },
  "exacerbate": {
   "en": "Stress can exacerbate the pain.",
   "tr": "Stres ağrıyı kötüleştirebilir.",
-  "de": "Stress kann das Problem verschlimmern."
+  "de": "Stress kann die Schmerzen verschärfen."
  },
  "formidable": {
   "en": "They faced a formidable opponent.",
@@ -4009,7 +4009,7 @@
  "hypocrisy": {
   "en": "I hate hypocrisy.",
   "tr": "İkiyüzlülükten nefret ederim.",
-  "de": "Seine Heuchelei ärgerte alle."
+  "de": "Ich hasse Heuchelei."
  },
  "impeccable": {
   "en": "Her manners are impeccable.",
@@ -4029,7 +4029,7 @@
  "lucid": {
   "en": "The teacher gave a lucid explanation.",
   "tr": "Öğretmen anlaşılır bir açıklama yaptı.",
-  "de": "Sie gab eine klare Erklärung."
+  "de": "Der Lehrer gab eine einleuchtende Erklärung."
  },
  "malicious": {
   "en": "It was a malicious rumor.",
@@ -4039,7 +4039,7 @@
  "mundane": {
   "en": "She hates mundane tasks.",
   "tr": "O sıradan işlerden nefret eder.",
-  "de": "Er wurde der alltäglichen Aufgaben müde."
+  "de": "Sie hasst alltägliche Aufgaben."
  },
  "nostalgia": {
   "en": "The old song filled me with nostalgia.",
@@ -4054,7 +4054,7 @@
  "ostentatious": {
   "en": "They live in an ostentatious house.",
   "tr": "Gösterişli bir evde yaşıyorlar.",
-  "de": "Sie wohnen in einer protzigen Villa."
+  "de": "Sie wohnen in einem protzigen Haus."
  },
  "paradox": {
   "en": "It is a strange paradox.",
@@ -4079,7 +4079,7 @@
  "plausible": {
   "en": "His story sounds plausible.",
   "tr": "Hikayesi inandırıcı geliyor.",
-  "de": "Seine Erklärung klingt plausibel."
+  "de": "Seine Geschichte klingt plausibel."
  },
  "pristine": {
   "en": "The lake is pristine.",
@@ -4094,7 +4094,7 @@
  "quintessential": {
   "en": "It is the quintessential Turkish breakfast.",
   "tr": "Bu tipik bir Türk kahvaltısı.",
-  "de": "Er ist der typische Gentleman."
+  "de": "Das ist das Frühstück schlechthin."
  },
  "reminiscent": {
   "en": "The smell is reminiscent of my childhood.",
@@ -4109,7 +4109,7 @@
  "serendipity": {
   "en": "Meeting you was pure serendipity.",
   "tr": "Seninle tanışmak tam bir güzel tesadüftü.",
-  "de": "Das Buch zu finden war reiner glücklicher Zufall."
+  "de": "Dich zu treffen war ein glücklicher Zufall."
  },
  "skeptical": {
   "en": "I am skeptical about the results.",
@@ -4134,7 +4134,7 @@
  "tenacious": {
   "en": "She is a tenacious fighter.",
   "tr": "O azimli bir savaşçı.",
-  "de": "Sie ist eine hartnäckige Verhandlerin."
+  "de": "Sie ist eine hartnäckige Kämpferin."
  },
  "transient": {
   "en": "It is a transient problem.",
@@ -4159,7 +4159,7 @@
  "volatile": {
   "en": "The market is very volatile.",
   "tr": "Piyasa çok oynak.",
-  "de": "Der Markt ist sehr unbeständig."
+  "de": "Der Markt ist sehr volatil."
  },
  "whimsical": {
   "en": "He has a whimsical sense of humor.",
@@ -4169,7 +4169,7 @@
  "zealous": {
   "en": "He is a zealous supporter.",
   "tr": "O gayretli bir destekçi.",
-  "de": "Er ist ein eifriger Anhänger der Mannschaft."
+  "de": "Er ist ein eifriger Anhänger."
  },
  "aesthetic": {
   "en": "I love the aesthetic of this room.",
@@ -4179,7 +4179,7 @@
  "ambivalent": {
   "en": "I feel ambivalent about the move.",
   "tr": "Taşınma konusunda kararsızım.",
-  "de": "Ich habe zwiespältige Gefühle beim Umzug."
+  "de": "Ich fühle mich ambivalent wegen des Umzugs."
  },
  "audacious": {
   "en": "It was an audacious plan.",
@@ -4194,22 +4194,22 @@
  "capricious": {
   "en": "The weather is capricious in spring.",
   "tr": "İlkbaharda hava kaprislidir.",
-  "de": "Das Wetter hier ist launisch."
+  "de": "Das Wetter ist im Frühling launisch."
  },
  "conundrum": {
   "en": "The case is a real conundrum.",
   "tr": "Dava tam bir bilmece.",
-  "de": "Das Problem ist ein echtes Rätsel."
+  "de": "Der Fall ist ein echtes Rätsel."
  },
  "disparity": {
   "en": "There is a big disparity in income.",
   "tr": "Gelirde büyük bir eşitsizlik var.",
-  "de": "Es gibt eine große Ungleichheit bei den Löhnen."
+  "de": "Es gibt eine große Diskrepanz beim Einkommen."
  },
  "euphemism": {
   "en": "\"Passed away\" is a euphemism for died.",
   "tr": "\"Hayata veda etti\" ölmek için bir örtmecedir.",
-  "de": "\"Entschlafen\" ist ein Euphemismus für \"gestorben\"."
+  "de": "\"Entschlafen\" ist ein Euphemismus für sterben."
  },
  "gratuitous": {
   "en": "The film has gratuitous violence.",
@@ -4219,22 +4219,22 @@
  "juxtapose": {
   "en": "The artist juxtaposes old and new.",
   "tr": "Sanatçı eskiyi ve yeniyi yan yana koyuyor.",
-  "de": "Die Ausstellung stellt alte und neue Kunst gegenüber."
+  "de": "Der Künstler stellt Altes und Neues gegenüber."
  },
  "accommodation": {
   "en": "The price includes accommodation.",
   "tr": "Fiyata konaklama dahil.",
-  "de": "Wir haben eine Unterkunft am Strand gebucht."
+  "de": "Der Preis enthält die Unterkunft."
  },
  "adolescent": {
   "en": "Adolescents need a lot of sleep.",
   "tr": "Ergenlerin çok uykuya ihtiyacı var.",
-  "de": "Jugendliche brauchen mehr Schlaf."
+  "de": "Jugendliche brauchen viel Schlaf."
  },
  "advertisement": {
   "en": "I saw an advertisement for the job.",
   "tr": "İş için bir ilan gördüm.",
-  "de": "Die Werbung war sehr clever."
+  "de": "Ich sah eine Werbung für die Stelle."
  },
  "agriculture": {
   "en": "Agriculture is important for the economy.",
@@ -4249,12 +4249,12 @@
  "architecture": {
   "en": "I love modern architecture.",
   "tr": "Modern mimariyi seviyorum.",
-  "de": "Die Stadt ist berühmt für ihre Architektur."
+  "de": "Ich liebe moderne Architektur."
  },
  "atmosphere": {
   "en": "The restaurant has a warm atmosphere.",
   "tr": "Restoranın sıcak bir atmosferi var.",
-  "de": "Das Café hat eine freundliche Atmosphäre."
+  "de": "Das Restaurant hat eine warme Atmosphäre."
  },
  "biodiversity": {
   "en": "Forests protect biodiversity.",
@@ -4279,22 +4279,22 @@
  "criminal": {
   "en": "The police caught the criminal.",
   "tr": "Polis suçluyu yakaladı.",
-  "de": "Der Verbrecher wurde festgenommen."
+  "de": "Die Polizei fasste den Kriminellen."
  },
  "deforestation": {
   "en": "Deforestation harms wildlife.",
   "tr": "Ormansızlaşma yaban hayatına zarar verir.",
-  "de": "Die Abholzung zerstört Lebensräume von Tieren."
+  "de": "Die Abholzung schadet der Tierwelt."
  },
  "demographic": {
   "en": "There is a demographic change.",
   "tr": "Demografik bir değişim var.",
-  "de": "Es gibt einen großen demografischen Wandel."
+  "de": "Es gibt einen demografischen Wandel."
  },
  "destination": {
   "en": "Paris is a popular destination.",
   "tr": "Paris popüler bir varış noktası.",
-  "de": "Italien ist ein beliebtes Urlaubsziel."
+  "de": "Paris ist ein beliebtes Reiseziel."
  },
  "disability": {
   "en": "The building is accessible for people with a disability.",
@@ -4304,22 +4304,22 @@
  "emission": {
   "en": "We must reduce carbon emissions.",
   "tr": "Karbon emisyonlarını azaltmalıyız.",
-  "de": "Die Autoemissionen steigen."
+  "de": "Wir müssen die Emissionen verringern."
  },
  "endangered": {
   "en": "The tiger is an endangered animal.",
   "tr": "Kaplan nesli tehlikede bir hayvandır.",
-  "de": "Der Tiger ist eine gefährdete Art."
+  "de": "Der Tiger ist ein gefährdetes Tier."
  },
  "equipment": {
   "en": "The gym has modern equipment.",
   "tr": "Spor salonunda modern ekipman var.",
-  "de": "Das Labor hat moderne Ausrüstung."
+  "de": "Das Fitnessstudio hat moderne Ausrüstung."
  },
  "erosion": {
   "en": "Heavy rain causes soil erosion.",
   "tr": "Şiddetli yağmur toprak erozyonuna yol açar.",
-  "de": "Bodenerosion ist ein ernstes Problem."
+  "de": "Starker Regen verursacht Bodenerosion."
  },
  "ethical": {
   "en": "It is not an ethical decision.",
@@ -4334,12 +4334,12 @@
  "fossil fuel": {
   "en": "Coal is a fossil fuel.",
   "tr": "Kömür bir fosil yakıttır.",
-  "de": "Wir müssen den Verbrauch fossiler Brennstoffe senken."
+  "de": "Kohle ist ein fossiler Brennstoff."
  },
  "globalization": {
   "en": "Globalization connects many countries.",
   "tr": "Küreselleşme birçok ülkeyi birbirine bağlar.",
-  "de": "Die Globalisierung hat den Handel verändert."
+  "de": "Die Globalisierung verbindet viele Länder."
  },
  "greenhouse": {
   "en": "Tomatoes grow in a greenhouse.",
@@ -4349,12 +4349,12 @@
  "habitat": {
   "en": "The forest is a habitat for many animals.",
   "tr": "Orman birçok hayvanın yaşam alanıdır.",
-  "de": "Wälder sind der Lebensraum vieler Tiere."
+  "de": "Der Wald ist ein Lebensraum für viele Tiere."
  },
  "hygiene": {
   "en": "Good hygiene prevents disease.",
   "tr": "İyi hijyen hastalığı önler.",
-  "de": "Gute Hygiene beugt Krankheiten vor."
+  "de": "Gute Hygiene verhindert Krankheiten."
  },
  "immigration": {
   "en": "Immigration has increased this year.",
@@ -4364,7 +4364,7 @@
  "infrastructure": {
   "en": "The city needs better infrastructure.",
   "tr": "Şehrin daha iyi bir altyapıya ihtiyacı var.",
-  "de": "Das Land braucht eine bessere Infrastruktur."
+  "de": "Die Stadt braucht eine bessere Infrastruktur."
  },
  "innovation": {
   "en": "Innovation drives growth.",
@@ -4374,12 +4374,12 @@
  "literacy": {
   "en": "Literacy is a basic skill.",
   "tr": "Okuryazarlık temel bir beceridir.",
-  "de": "Die Alphabetisierungsrate ist gestiegen."
+  "de": "Alphabetisierung ist eine Grundfähigkeit."
  },
  "lifespan": {
   "en": "The lifespan of this battery is two years.",
   "tr": "Bu pilin ömrü iki yıldır.",
-  "de": "Die durchschnittliche Lebensdauer hat zugenommen."
+  "de": "Die Lebensdauer dieser Batterie beträgt zwei Jahre."
  },
  "unemployment": {
   "en": "Unemployment is high in this region.",
@@ -4399,7 +4399,7 @@
  "privacy": {
   "en": "I value my privacy.",
   "tr": "Gizliliğime değer veririm.",
-  "de": "Die Privatsphäre im Internet ist wichtig."
+  "de": "Ich schätze meine Privatsphäre."
  },
  "productivity": {
   "en": "Rest increases productivity.",
@@ -4409,7 +4409,7 @@
  "recycling": {
   "en": "Recycling helps the environment.",
   "tr": "Geri dönüşüm çevreye yardım eder.",
-  "de": "Recycling verringert den Müll."
+  "de": "Recycling hilft der Umwelt."
  },
  "scholarship": {
   "en": "She won a scholarship to study abroad.",
@@ -4424,12 +4424,12 @@
  "species": {
   "en": "Many species live in the ocean.",
   "tr": "Okyanusta birçok tür yaşar.",
-  "de": "Viele Arten sind in Gefahr."
+  "de": "Viele Spezies leben im Ozean."
  },
  "stereotype": {
   "en": "Don't believe the stereotype.",
   "tr": "Basmakalıp yargıya inanma.",
-  "de": "Der Film stellt Stereotype infrage."
+  "de": "Glaube dem Stereotyp nicht."
  },
  "sustainability": {
   "en": "Sustainability is important for the future.",
@@ -4439,12 +4439,12 @@
  "tuition": {
   "en": "Tuition fees are high.",
   "tr": "Öğrenim ücretleri yüksek.",
-  "de": "Sie gibt Nachhilfe in Mathematik."
+  "de": "Die Studiengebühren sind hoch."
  },
  "urbanization": {
   "en": "Rapid urbanization creates problems.",
   "tr": "Hızlı kentleşme sorunlar yaratır.",
-  "de": "Die Urbanisierung verändert das Land."
+  "de": "Die rasche Verstädterung schafft Probleme."
  },
  "vaccine": {
   "en": "Scientists developed a new vaccine.",
@@ -4459,17 +4459,17 @@
  "volunteer": {
   "en": "He works as a volunteer at the hospital.",
   "tr": "O hastanede gönüllü olarak çalışıyor.",
-  "de": "Er arbeitet freiwillig im Krankenhaus."
+  "de": "Er arbeitet als Freiwilliger im Krankenhaus."
  },
  "wildlife": {
   "en": "The park protects wildlife.",
   "tr": "Park yaban hayatını korur.",
-  "de": "Der Park schützt die heimische Tierwelt."
+  "de": "Der Park schützt die Tierwelt."
  },
  "workforce": {
   "en": "The company has a large workforce.",
   "tr": "Şirketin büyük bir işgücü var.",
-  "de": "Die Arbeitskräfte werden älter."
+  "de": "Die Firma hat viele Arbeitskräfte."
  },
  "average": {
   "en": "The average age is thirty.",
@@ -4484,7 +4484,7 @@
  "curriculum": {
   "en": "The school changed its curriculum.",
   "tr": "Okul müfredatını değiştirdi.",
-  "de": "Der Lehrplan umfasst zwei Fremdsprachen."
+  "de": "Die Schule änderte ihren Lehrplan."
  },
  "diagnosis": {
   "en": "The doctor gave a quick diagnosis.",
@@ -4509,7 +4509,7 @@
  "earthquake": {
   "en": "The earthquake shook the city.",
   "tr": "Deprem şehri salladı.",
-  "de": "Das Erdbeben zerstörte viele Gebäude."
+  "de": "Das Erdbeben erschütterte die Stadt."
  },
  "enrollment": {
   "en": "Enrollment starts in September.",
@@ -4524,12 +4524,12 @@
  "facility": {
   "en": "The school has excellent facilities.",
   "tr": "Okulun mükemmel tesisleri var.",
-  "de": "Die Stadt hat eine neue Sporteinrichtung."
+  "de": "Die Schule hat ausgezeichnete Einrichtungen."
  },
  "flood": {
   "en": "The flood damaged many homes.",
   "tr": "Sel birçok evi hasara uğrattı.",
-  "de": "Die Überschwemmung zerstörte viele Häuser."
+  "de": "Die Überschwemmung beschädigte viele Häuser."
  },
  "headline": {
   "en": "The headline surprised everyone.",
@@ -4549,12 +4549,12 @@
  "lecture": {
   "en": "The lecture starts at ten.",
   "tr": "Ders onda başlıyor.",
-  "de": "Die Vorlesung dauerte eine Stunde."
+  "de": "Die Vorlesung beginnt um zehn Uhr."
  },
  "landscape": {
   "en": "The landscape is beautiful.",
   "tr": "Manzara çok güzel.",
-  "de": "Die Landschaft ist atemberaubend."
+  "de": "Die Landschaft ist wunderschön."
  },
  "mortgage": {
   "en": "They took out a mortgage.",
@@ -4564,7 +4564,7 @@
  "nutrition": {
   "en": "Good nutrition keeps you healthy.",
   "tr": "İyi beslenme seni sağlıklı tutar.",
-  "de": "Gute Ernährung ist für Kinder wichtig."
+  "de": "Gute Ernährung hält dich gesund."
  },
  "orchestra": {
   "en": "The orchestra played beautifully.",
@@ -4574,7 +4574,7 @@
  "pension": {
   "en": "He receives a small pension.",
   "tr": "O küçük bir emekli maaşı alıyor.",
-  "de": "Er lebt von einer kleinen Rente."
+  "de": "Er bekommt eine kleine Rente."
  },
  "platform": {
   "en": "The train leaves from platform two.",
@@ -4584,12 +4584,12 @@
  "prejudice": {
   "en": "Prejudice is a form of ignorance.",
   "tr": "Önyargı bir tür cehalettir.",
-  "de": "Vorurteile sind schwer zu überwinden."
+  "de": "Vorurteil ist eine Form von Unwissenheit."
  },
  "refugee": {
   "en": "The refugee found a new home.",
   "tr": "Mülteci yeni bir yuva buldu.",
-  "de": "Viele Flüchtlinge überquerten die Grenze."
+  "de": "Der Flüchtling fand ein neues Zuhause."
  },
  "renovation": {
   "en": "The house needs a renovation.",
@@ -4604,7 +4604,7 @@
  "revenue": {
   "en": "The company's revenue grew.",
   "tr": "Şirketin geliri arttı.",
-  "de": "Der Tourismus bringt Einnahmen."
+  "de": "Die Einnahmen der Firma stiegen."
  },
  "satellite": {
   "en": "The satellite orbits the Earth.",
@@ -4619,7 +4619,7 @@
  "shortage": {
   "en": "There is a shortage of water.",
   "tr": "Su kıtlığı var.",
-  "de": "Es gibt eine Wohnungsknappheit."
+  "de": "Es gibt einen Mangel an Wasser."
  },
  "statistics": {
   "en": "The statistics show a clear trend.",
@@ -4634,27 +4634,27 @@
  "tourism": {
   "en": "Tourism is growing fast.",
   "tr": "Turizm hızla büyüyor.",
-  "de": "Der Tourismus ist für die Insel lebenswichtig."
+  "de": "Der Tourismus wächst schnell."
  },
  "transport": {
   "en": "Public transport is cheap.",
   "tr": "Toplu taşıma ucuz.",
-  "de": "Der öffentliche Verkehr ist hier billig."
+  "de": "Der öffentliche Verkehr ist günstig."
  },
  "urban": {
   "en": "Urban life is busy.",
   "tr": "Kent hayatı yoğundur.",
-  "de": "Das städtische Leben ist schnell."
+  "de": "Das städtische Leben ist hektisch."
  },
  "wealth": {
   "en": "Wealth does not guarantee happiness.",
   "tr": "Zenginlik mutluluğu garanti etmez.",
-  "de": "Reichtum ist nicht gleichmäßig verteilt."
+  "de": "Wohlstand garantiert kein Glück."
  },
  "welfare": {
   "en": "The state provides welfare for the poor.",
   "tr": "Devlet yoksullara refah sağlar.",
-  "de": "Der Staat zahlt den Armen Sozialhilfe."
+  "de": "Der Staat sorgt für die Wohlfahrt der Armen."
  },
  "abolish": {
   "en": "The country abolished the death penalty.",
@@ -4664,17 +4664,17 @@
  "accomplish": {
   "en": "She accomplished all her goals.",
   "tr": "O tüm hedeflerini başardı.",
-  "de": "Sie vollbrachten die Aufgabe in einer Woche."
+  "de": "Sie hat alle ihre Ziele vollbracht."
  },
  "accurate": {
   "en": "The report must be accurate.",
   "tr": "Rapor doğru olmalı.",
-  "de": "Der Bericht ist genau."
+  "de": "Der Bericht muss genau sein."
  },
  "acquire": {
   "en": "He acquired a lot of experience.",
   "tr": "O çok deneyim edindi.",
-  "de": "Sie erwarb gute Französischkenntnisse."
+  "de": "Er erwarb viel Erfahrung."
  },
  "adhere": {
   "en": "You must adhere to the rules.",
@@ -4689,7 +4689,7 @@
  "aggravate": {
   "en": "Cold weather can aggravate the pain.",
   "tr": "Soğuk hava ağrıyı ağırlaştırabilir.",
-  "de": "Rauchen verschärft den Zustand."
+  "de": "Kaltes Wetter kann die Schmerzen verschlimmern."
  },
  "alleviate": {
   "en": "This medicine will alleviate the pain.",
@@ -4699,7 +4699,7 @@
  "alter": {
   "en": "We had to alter our plans.",
   "tr": "Planlarımızı değiştirmek zorunda kaldık.",
-  "de": "Sie änderten den Plan in letzter Minute."
+  "de": "Wir mussten unsere Pläne verändern."
  },
  "ambitious": {
   "en": "She is a very ambitious student.",
@@ -4724,7 +4724,7 @@
  "appropriate": {
   "en": "Wear appropriate clothes.",
   "tr": "Uygun kıyafetler giy.",
-  "de": "Trage für das Vorstellungsgespräch angemessene Kleidung."
+  "de": "Trage angemessene Kleidung."
  },
  "approximately": {
   "en": "The trip takes approximately two hours.",
@@ -4734,17 +4734,17 @@
  "assess": {
   "en": "Doctors assess the patient's condition.",
   "tr": "Doktorlar hastanın durumunu değerlendirir.",
-  "de": "Lehrer beurteilen Schüler regelmäßig."
+  "de": "Ärzte beurteilen den Zustand des Patienten."
  },
  "assign": {
   "en": "The teacher assigned homework.",
   "tr": "Öğretmen ödev verdi.",
-  "de": "Der Lehrer wies Hausaufgaben zu."
+  "de": "Der Lehrer teilte Hausaufgaben zu."
  },
  "attain": {
   "en": "He attained his dream.",
   "tr": "O hayaline ulaştı.",
-  "de": "Sie erlangte eine hohe Position."
+  "de": "Er erlangte seinen Traum."
  },
  "attribute": {
   "en": "They attribute the success to teamwork.",
@@ -4764,7 +4764,7 @@
  "bias": {
   "en": "The judge showed no bias.",
   "tr": "Hakim hiçbir önyargı göstermedi.",
-  "de": "Der Artikel zeigt ein klares Vorurteil."
+  "de": "Der Richter zeigte keine Voreingenommenheit."
  },
  "boundary": {
   "en": "The river forms a boundary.",
@@ -4774,12 +4774,12 @@
  "brief": {
   "en": "Please give a brief summary.",
   "tr": "Lütfen kısa bir özet ver.",
-  "de": "Gib mir eine kurze Zusammenfassung."
+  "de": "Bitte gib eine knappe Zusammenfassung."
  },
  "cease": {
   "en": "The noise finally ceased.",
   "tr": "Gürültü sonunda kesildi.",
-  "de": "Der Lärm hörte um Mitternacht auf."
+  "de": "Der Lärm hörte endlich auf."
  },
  "circumstance": {
   "en": "Under no circumstance should you leave.",
@@ -4789,32 +4789,32 @@
  "cite": {
   "en": "He cited a famous author.",
   "tr": "O ünlü bir yazardan alıntı yaptı.",
-  "de": "Er zitierte mehrere Studien."
+  "de": "Er zitierte einen berühmten Autor."
  },
  "clarify": {
   "en": "Can you clarify your question?",
   "tr": "Sorunu açıklığa kavuşturabilir misin?",
-  "de": "Lass mich meine Position klarstellen."
+  "de": "Kannst du deine Frage klären?"
  },
  "collapse": {
   "en": "The old bridge collapsed.",
   "tr": "Eski köprü çöktü.",
-  "de": "Die alte Brücke stürzte ein."
+  "de": "Die alte Brücke brach zusammen."
  },
  "colleague": {
   "en": "My colleague is very helpful.",
   "tr": "İş arkadaşım çok yardımsever.",
-  "de": "Mein Kollege hat mir geholfen."
+  "de": "Mein Kollege ist sehr hilfsbereit."
  },
  "concentrate": {
   "en": "I cannot concentrate with this noise.",
   "tr": "Bu gürültüyle odaklanamıyorum.",
-  "de": "Konzentriere dich auf dein Studium."
+  "de": "Ich kann mich bei diesem Lärm nicht konzentrieren."
  },
  "confirm": {
   "en": "Please confirm your reservation.",
   "tr": "Lütfen rezervasyonunu doğrula.",
-  "de": "Bitte bestätigen Sie Ihre Reservierung."
+  "de": "Bitte bestätige deine Reservierung."
  },
  "conflict": {
   "en": "The conflict lasted for years.",
@@ -4834,17 +4834,17 @@
  "considerable": {
   "en": "She made a considerable effort.",
   "tr": "O hatırı sayılır bir çaba gösterdi.",
-  "de": "Es kostete eine beträchtliche Summe."
+  "de": "Sie machte eine erhebliche Anstrengung."
  },
  "constant": {
   "en": "The temperature stays constant.",
   "tr": "Sıcaklık sabit kalıyor.",
-  "de": "Draußen war ständiger Lärm."
+  "de": "Die Temperatur bleibt konstant."
  },
  "consume": {
   "en": "Cars consume a lot of fuel.",
   "tr": "Arabalar çok yakıt tüketir.",
-  "de": "Autos verbrauchen viel Kraftstoff."
+  "de": "Autos verbrauchen viel Treibstoff."
  },
  "convey": {
   "en": "The film conveys a strong message.",
@@ -4854,22 +4854,22 @@
  "convince": {
   "en": "I couldn't convince him.",
   "tr": "Onu ikna edemedim.",
-  "de": "Er überzeugte mich mitzumachen."
+  "de": "Ich konnte ihn nicht überzeugen."
  },
  "cooperate": {
   "en": "The two countries cooperate closely.",
   "tr": "İki ülke yakın işbirliği yapıyor.",
-  "de": "Die beiden Länder kooperieren in der Forschung."
+  "de": "Die beiden Länder arbeiten eng zusammen."
  },
  "crucial": {
   "en": "This is a crucial moment.",
   "tr": "Bu çok önemli bir an.",
-  "de": "Schlaf ist entscheidend für die Gesundheit."
+  "de": "Das ist ein entscheidender Moment."
  },
  "decline": {
   "en": "Sales began to decline.",
   "tr": "Satışlar düşmeye başladı.",
-  "de": "Die Verkäufe gingen letztes Jahr zurück."
+  "de": "Der Absatz begann nachzulassen."
  },
  "deduce": {
   "en": "We can deduce the answer from the facts.",
@@ -4879,7 +4879,7 @@
  "demonstrate": {
   "en": "The test demonstrates the problem.",
   "tr": "Test sorunu gösteriyor.",
-  "de": "Der Lehrer führte das Experiment vor."
+  "de": "Der Test demonstriert das Problem."
  },
  "denounce": {
   "en": "Leaders denounced the attack.",
@@ -4889,12 +4889,12 @@
  "derive": {
   "en": "The word derives from Latin.",
   "tr": "Kelime Latinceden türemiştir.",
-  "de": "Das Wort leitet sich vom Lateinischen ab."
+  "de": "Das Wort lässt sich aus dem Lateinischen herleiten."
  },
  "detect": {
   "en": "The device can detect smoke.",
   "tr": "Cihaz dumanı tespit edebilir.",
-  "de": "Das Gerät erkennt Rauch."
+  "de": "Das Gerät kann Rauch aufspüren."
  },
  "deteriorate": {
   "en": "His health began to deteriorate.",
@@ -4904,7 +4904,7 @@
  "devote": {
   "en": "She devoted her life to science.",
   "tr": "O hayatını bilime adadı.",
-  "de": "Er widmete sein Leben der Wissenschaft."
+  "de": "Sie widmete ihr Leben der Wissenschaft."
  },
  "discard": {
   "en": "Please discard the old papers.",
@@ -4919,7 +4919,7 @@
  "distinguish": {
   "en": "I can't distinguish the twins.",
   "tr": "İkizleri ayırt edemiyorum.",
-  "de": "Kannst du die beiden Zwillinge unterscheiden?"
+  "de": "Ich kann die Zwillinge nicht unterscheiden."
  },
  "distribute": {
   "en": "They distribute food to the poor.",
@@ -4934,7 +4934,7 @@
  "domestic": {
   "en": "The airline offers domestic flights.",
   "tr": "Havayolu iç hat uçuşları sunuyor.",
-  "de": "Die Inlandsverkäufe sind letztes Jahr gefallen."
+  "de": "Die Fluggesellschaft bietet inländische Flüge an."
  },
  "dwell": {
   "en": "They dwell in a small village.",
@@ -4949,7 +4949,7 @@
  "emphasize": {
   "en": "The teacher emphasized the rules.",
   "tr": "Öğretmen kuralları vurguladı.",
-  "de": "Der Bericht hebt die Sicherheit hervor."
+  "de": "Der Lehrer betonte die Regeln."
  },
  "endeavor": {
   "en": "We endeavor to improve every day.",
@@ -4964,12 +4964,12 @@
  "estimate": {
   "en": "I estimate the cost at fifty euros.",
   "tr": "Maliyeti elli euro olarak tahmin ediyorum.",
-  "de": "Die Schätzung war zu niedrig."
+  "de": "Ich schätze die Kosten auf fünfzig Euro."
  },
  "exclude": {
   "en": "The price excludes tax.",
   "tr": "Fiyat vergiyi kapsamıyor.",
-  "de": "Der Preis schließt die Lieferung aus."
+  "de": "Der Preis schließt die Steuer aus."
  },
  "exhaust": {
   "en": "The long walk exhausted us.",
@@ -4979,17 +4979,17 @@
  "expand": {
   "en": "They plan to expand the business.",
   "tr": "İşlerini genişletmeyi planlıyorlar.",
-  "de": "Die Firma plant zu expandieren."
+  "de": "Sie planen, das Geschäft zu erweitern."
  },
  "exploit": {
   "en": "Some companies exploit workers.",
   "tr": "Bazı şirketler işçileri sömürür.",
-  "de": "Manche Firmen beuten Arbeiter aus."
+  "de": "Manche Firmen nutzen Arbeiter aus."
  },
  "expose": {
   "en": "The article exposed the truth.",
   "tr": "Makale gerçeği ortaya çıkardı.",
-  "de": "Der Journalist deckte den Skandal auf."
+  "de": "Der Artikel stellte die Wahrheit bloß."
  },
  "extend": {
   "en": "Can we extend the deadline?",
@@ -4999,7 +4999,7 @@
  "external": {
   "en": "There are external factors.",
   "tr": "Dış etkenler var.",
-  "de": "Externe Faktoren beeinflussen den Absatz."
+  "de": "Es gibt äußere Faktoren."
  },
  "extinct": {
   "en": "Dinosaurs are extinct.",
@@ -5009,7 +5009,7 @@
  "facilitate": {
   "en": "Technology facilitates communication.",
   "tr": "Teknoloji iletişimi kolaylaştırır.",
-  "de": "Technologie erleichtert das Lernen."
+  "de": "Technologie erleichtert die Kommunikation."
  },
  "feasible": {
   "en": "The plan is not feasible.",
@@ -5019,7 +5019,7 @@
  "flexible": {
   "en": "I have flexible working hours.",
   "tr": "Esnek çalışma saatlerim var.",
-  "de": "Der Zeitplan ist flexibel."
+  "de": "Ich habe flexible Arbeitszeiten."
  },
  "fulfill": {
   "en": "He fulfilled his promise.",
@@ -5029,12 +5029,12 @@
  "furthermore": {
   "en": "It is cheap. Furthermore, it is fast.",
   "tr": "Ucuz. Ayrıca hızlı.",
-  "de": "Der Plan ist billig; außerdem ist er schnell."
+  "de": "Es ist billig. Außerdem ist es schnell."
  },
  "generate": {
   "en": "Wind turbines generate electricity.",
   "tr": "Rüzgar türbinleri elektrik üretir.",
-  "de": "Windturbinen erzeugen Strom."
+  "de": "Windräder erzeugen Strom."
  },
  "genuine": {
   "en": "She showed genuine interest.",
@@ -5044,12 +5044,12 @@
  "grant": {
   "en": "The school granted him a scholarship.",
   "tr": "Okul ona burs verdi.",
-  "de": "Die Bank gewährte ihm einen Kredit."
+  "de": "Die Schule gewährte ihm ein Stipendium."
  },
  "guarantee": {
   "en": "We guarantee the quality.",
   "tr": "Kaliteyi garanti ediyoruz.",
-  "de": "Wir garantieren schnelle Lieferung."
+  "de": "Wir garantieren die Qualität."
  },
  "harmful": {
   "en": "Smoking is harmful to health.",
@@ -5074,12 +5074,12 @@
  "ignore": {
   "en": "Don't ignore the warning.",
   "tr": "Uyarıyı görmezden gelme.",
-  "de": "Ignoriere die Warnzeichen nicht."
+  "de": "Ignoriere die Warnung nicht."
  },
  "illustrate": {
   "en": "This graph illustrates the trend.",
   "tr": "Bu grafik eğilimi gösteriyor.",
-  "de": "Die Grafik veranschaulicht den Trend."
+  "de": "Diese Grafik veranschaulicht den Trend."
  },
  "immense": {
   "en": "The mountain is immense.",
@@ -5089,7 +5089,7 @@
  "impose": {
   "en": "The government imposed a new tax.",
   "tr": "Hükümet yeni bir vergi getirdi.",
-  "de": "Der Staat erlegte neue Steuern auf."
+  "de": "Die Regierung erlegte eine neue Steuer auf."
  },
  "inquire": {
   "en": "I inquired about the price.",
@@ -5129,7 +5129,7 @@
  "likewise": {
   "en": "She smiled, and he did likewise.",
   "tr": "O gülümsedi, o da aynı şekilde yaptı.",
-  "de": "Sie lächelte und er tat ebenso."
+  "de": "Sie lächelte, und er tat ebenso."
  },
  "chicken": {
   "en": "The chicken is very tasty.",
@@ -5166,54 +5166,12 @@
   "es": "Como una naranja cada día.",
   "fr": "Je mange une orange chaque jour."
  },
- "kitchen": {
-  "en": "My mother is in the kitchen.",
-  "tr": "Annem mutfakta.",
-  "de": "Sie ist in der Küche.",
-  "es": "Mi madre está en la cocina.",
-  "fr": "Ma mère est dans la cuisine."
- },
  "bathroom": {
   "en": "The bathroom is small.",
   "tr": "Banyo küçük.",
   "de": "Das Badezimmer ist klein.",
   "es": "El baño es pequeño.",
   "fr": "La salle de bains est petite."
- },
- "phone": {
-  "en": "My phone is on the table.",
-  "tr": "Telefonum masanın üstünde.",
-  "de": "Mein Telefon liegt auf dem Tisch.",
-  "es": "Mi teléfono está sobre la mesa.",
-  "fr": "Mon téléphone est sur la table."
- },
- "brother": {
-  "en": "My brother is tall.",
-  "tr": "Erkek kardeşim uzun boylu.",
-  "de": "Mein Bruder wohnt in Deutschland.",
-  "es": "Mi hermano es alto.",
-  "fr": "Mon frère est grand."
- },
- "sister": {
-  "en": "My sister likes music.",
-  "tr": "Kız kardeşim müziği sever.",
-  "de": "Meine Schwester ist Krankenschwester.",
-  "es": "A mi hermana le gusta la música.",
-  "fr": "Ma sœur aime la musique."
- },
- "son": {
-  "en": "Their son is five years old.",
-  "tr": "Oğulları beş yaşında.",
-  "de": "Ihr Sohn ist zehn Jahre alt.",
-  "es": "Su hijo tiene cinco años.",
-  "fr": "Leur fils a cinq ans."
- },
- "daughter": {
-  "en": "Her daughter goes to school.",
-  "tr": "Kızı okula gidiyor.",
-  "de": "Ihre Tochter ist fünf Jahre alt.",
-  "es": "Su hija va a la escuela.",
-  "fr": "Sa fille va à l'école."
  },
  "grandmother": {
   "en": "My grandmother tells nice stories.",
@@ -5257,13 +5215,6 @@
   "es": "Mi padre es alto.",
   "fr": "Mon père est grand."
  },
- "short": {
-  "en": "The film is short.",
-  "tr": "Film kısa.",
-  "de": "Der Film ist sehr kurz.",
-  "es": "La película es corta.",
-  "fr": "Le film est court."
- },
  "clean": {
   "en": "The room is clean.",
   "tr": "Oda temiz.",
@@ -5277,13 +5228,6 @@
   "de": "Meine Schuhe sind schmutzig.",
   "es": "Mis zapatos están sucios.",
   "fr": "Mes chaussures sont sales."
- },
- "full": {
-  "en": "The glass is full.",
-  "tr": "Bardak dolu.",
-  "de": "Der Bus ist voll.",
-  "es": "El vaso está lleno.",
-  "fr": "Le verre est plein."
  },
  "empty": {
   "en": "The box is empty.",
@@ -5306,41 +5250,6 @@
   "es": "Mi tía cocina muy bien.",
   "fr": "Ma tante cuisine très bien."
  },
- "baby": {
-  "en": "The baby is sleeping.",
-  "tr": "Bebek uyuyor.",
-  "de": "Das Baby schläft.",
-  "es": "El bebé está durmiendo.",
-  "fr": "Le bébé dort."
- },
- "boy": {
-  "en": "The boy plays with a ball.",
-  "tr": "Erkek çocuk topla oynuyor.",
-  "de": "Der Junge ist neun Jahre alt.",
-  "es": "El niño juega con una pelota.",
-  "fr": "Le garçon joue avec un ballon."
- },
- "girl": {
-  "en": "The girl reads a book.",
-  "tr": "Kız çocuğu kitap okuyor.",
-  "de": "Das Mädchen liest ein Buch.",
-  "es": "La niña lee un libro.",
-  "fr": "La fille lit un livre."
- },
- "name": {
-  "en": "My name is Ali.",
-  "tr": "Benim adım Ali.",
-  "de": "Wie lautet dein Name?",
-  "es": "Mi nombre es Ali.",
-  "fr": "Je m'appelle Ali."
- },
- "age": {
-  "en": "What is your age?",
-  "tr": "Yaşın kaç?",
-  "de": "Wie ist dein Alter?",
-  "es": "¿Cuál es tu edad?",
-  "fr": "Quel âge as-tu ?"
- },
  "breakfast table": {
   "en": "The breakfast table is ready.",
   "tr": "Kahvaltı sofrası hazır.",
@@ -5362,41 +5271,6 @@
   "es": "El reloj está en la pared.",
   "fr": "L'horloge est au mur."
  },
- "watch": {
-  "en": "He has a new watch.",
-  "tr": "Onun yeni bir kol saati var.",
-  "de": "Abends schaue ich mir einen Film an.",
-  "es": "Él tiene un reloj nuevo.",
-  "fr": "Il a une nouvelle montre."
- },
- "cup": {
-  "en": "She drinks tea from a cup.",
-  "tr": "O fincanla çay içer.",
-  "de": "Ich trinke eine Tasse Kaffee.",
-  "es": "Ella bebe té en una taza.",
-  "fr": "Elle boit du thé dans une tasse."
- },
- "box": {
-  "en": "The box is on the shelf.",
-  "tr": "Kutu rafta.",
-  "de": "Die Kiste ist leer.",
-  "es": "La caja está en el estante.",
-  "fr": "La boîte est sur l'étagère."
- },
- "paper": {
-  "en": "I need a sheet of paper.",
-  "tr": "Bir kâğıda ihtiyacım var.",
-  "de": "Ich brauche ein Blatt Papier.",
-  "es": "Necesito una hoja de papel.",
-  "fr": "J'ai besoin d'une feuille de papier."
- },
- "ball": {
-  "en": "He kicks the ball.",
-  "tr": "O topa vurur.",
-  "de": "Das Kind tritt den Ball.",
-  "es": "Él patea la pelota.",
-  "fr": "Il frappe le ballon."
- },
  "sunday": {
   "en": "We rest on Sunday.",
   "tr": "Pazar günü dinleniriz.",
@@ -5417,27 +5291,6 @@
   "de": "Seine Einstellung hat sich geändert.",
   "es": "Su actitud ha cambiado.",
   "fr": "Son attitude a changé."
- },
- "career": {
-  "en": "She wants a career in medicine.",
-  "tr": "Tıpta kariyer yapmak istiyor.",
-  "de": "Sie hat eine erfolgreiche Karriere.",
-  "es": "Ella quiere una carrera en medicina.",
-  "fr": "Elle veut faire carrière dans la médecine."
- },
- "challenge": {
-  "en": "Learning German is a challenge.",
-  "tr": "Almanca öğrenmek bir meydan okumadır.",
-  "de": "Das ist eine große Herausforderung.",
-  "es": "Aprender alemán es un desafío.",
-  "fr": "Apprendre l'allemand est un défi."
- },
- "chance": {
-  "en": "Give him a second chance.",
-  "tr": "Ona ikinci bir şans ver.",
-  "de": "Das ist deine letzte Chance.",
-  "es": "Dale una segunda oportunidad.",
-  "fr": "Donne-lui une deuxième chance."
  },
  "comfortable": {
   "en": "This chair is very comfortable.",
@@ -5466,27 +5319,6 @@
   "de": "Ich war vom Ergebnis enttäuscht.",
   "es": "Quedé decepcionado con el resultado.",
   "fr": "J'ai été déçu par le résultat."
- },
- "employee": {
-  "en": "The company has fifty employees.",
-  "tr": "Şirketin elli çalışanı var.",
-  "de": "Er ist ein neuer Mitarbeiter.",
-  "es": "La empresa tiene cincuenta empleados.",
-  "fr": "L'entreprise a cinquante employés."
- },
- "event": {
-  "en": "The event starts at seven.",
-  "tr": "Etkinlik yedide başlıyor.",
-  "de": "Die Veranstaltung beginnt um acht Uhr.",
-  "es": "El evento empieza a las siete.",
-  "fr": "L'événement commence à sept heures."
- },
- "foreign": {
-  "en": "She speaks three foreign languages.",
-  "tr": "O üç yabancı dil konuşuyor.",
-  "de": "Sie spricht eine ausländische Sprache.",
-  "es": "Ella habla tres idiomas extranjeros.",
-  "fr": "Elle parle trois langues étrangères."
  },
  "lifestyle": {
   "en": "He has a healthy lifestyle.",
@@ -5550,20 +5382,6 @@
   "de": "Es gibt viel Verkehr.",
   "es": "Hay mucho tráfico.",
   "fr": "Il y a beaucoup de circulation."
- },
- "trip": {
-  "en": "We took a trip to the coast.",
-  "tr": "Sahile bir gezi yaptık.",
-  "de": "Wir haben eine Reise gemacht.",
-  "es": "Hicimos un viaje a la costa.",
-  "fr": "Nous avons fait une excursion à la côte."
- },
- "view": {
-  "en": "The view from the hotel is great.",
-  "tr": "Otelden manzara harika.",
-  "de": "Die Aussicht vom Hotel ist toll.",
-  "es": "La vista desde el hotel es genial.",
-  "fr": "La vue depuis l'hôtel est superbe."
  },
  "weather forecast": {
   "en": "The weather forecast says rain.",
@@ -5740,20 +5558,6 @@
   "es": "Su ambición es ser médica.",
   "fr": "Son ambition est de devenir médecin."
  },
- "analysis": {
-  "en": "The analysis shows a clear trend.",
-  "tr": "Analiz net bir eğilim gösteriyor.",
-  "de": "Die Analyse zeigt ein klares Ergebnis.",
-  "es": "El análisis muestra una tendencia clara.",
-  "fr": "L'analyse montre une tendance claire."
- },
- "approach": {
-  "en": "We need a new approach.",
-  "tr": "Yeni bir yaklaşıma ihtiyacımız var.",
-  "de": "Wir brauchen einen neuen Ansatz.",
-  "es": "Necesitamos un nuevo enfoque.",
-  "fr": "Nous avons besoin d'une nouvelle approche."
- },
  "assumption": {
   "en": "That is a false assumption.",
   "tr": "Bu yanlış bir varsayım.",
@@ -5768,20 +5572,6 @@
   "es": "La conciencia del problema está creciendo.",
   "fr": "La prise de conscience du problème grandit."
  },
- "benefit": {
-  "en": "Exercise has many benefits.",
-  "tr": "Egzersizin birçok faydası var.",
-  "de": "Der Nutzen von Sport ist groß.",
-  "es": "El ejercicio tiene muchos beneficios.",
-  "fr": "L'exercice a de nombreux avantages."
- },
- "campaign": {
-  "en": "They started a campaign against waste.",
-  "tr": "İsrafa karşı bir kampanya başlattılar.",
-  "de": "Sie haben eine neue Kampagne gestartet.",
-  "es": "Lanzaron una campaña contra el desperdicio.",
-  "fr": "Ils ont lancé une campagne contre le gaspillage."
- },
  "capacity": {
   "en": "The hall has a capacity of 500.",
   "tr": "Salonun kapasitesi 500 kişi.",
@@ -5789,33 +5579,12 @@
   "es": "La sala tiene una capacidad de 500 personas.",
   "fr": "La salle a une capacité de 500 personnes."
  },
- "concern": {
-  "en": "There is growing concern about prices.",
-  "tr": "Fiyatlar konusunda artan bir endişe var.",
-  "de": "Sicherheit ist unser wichtigstes Anliegen.",
-  "es": "Hay una preocupación creciente por los precios.",
-  "fr": "Il y a une inquiétude croissante au sujet des prix."
- },
- "consumer": {
-  "en": "Consumers want lower prices.",
-  "tr": "Tüketiciler daha düşük fiyatlar istiyor.",
-  "de": "Verbraucher wollen niedrigere Preise.",
-  "es": "Los consumidores quieren precios más bajos.",
-  "fr": "Les consommateurs veulent des prix plus bas."
- },
  "contrast": {
   "en": "There is a sharp contrast between them.",
   "tr": "Aralarında keskin bir zıtlık var.",
   "de": "Zwischen ihnen gibt es einen scharfen Kontrast.",
   "es": "Hay un fuerte contraste entre ellos.",
   "fr": "Il y a un fort contraste entre eux."
- },
- "debate": {
-  "en": "The debate lasted two hours.",
-  "tr": "Tartışma iki saat sürdü.",
-  "de": "Sie führen jede Woche eine Debatte.",
-  "es": "El debate duró dos horas.",
-  "fr": "Le débat a duré deux heures."
  },
  "demand": {
   "en": "The demand for electric cars is rising.",
@@ -5859,13 +5628,6 @@
   "es": "Los viajes son nuestro mayor gasto.",
   "fr": "Les voyages sont notre plus grosse dépense."
  },
- "factor": {
-  "en": "Price is an important factor.",
-  "tr": "Fiyat önemli bir etken.",
-  "de": "Der Preis ist ein wichtiger Faktor.",
-  "es": "El precio es un factor importante.",
-  "fr": "Le prix est un facteur important."
- },
  "feature": {
   "en": "The phone has many new features.",
   "tr": "Telefonun birçok yeni özelliği var.",
@@ -5879,13 +5641,6 @@
   "de": "Das Gesetz setzt einen Rahmen für den Handel.",
   "es": "La ley establece un marco para el comercio.",
   "fr": "La loi fixe un cadre pour le commerce."
- },
- "impact": {
-  "en": "The impact on prices was huge.",
-  "tr": "Fiyatlar üzerindeki etki çok büyüktü.",
-  "de": "Der Film hatte große Auswirkungen auf mich.",
-  "es": "El impacto en los precios fue enorme.",
-  "fr": "L'impact sur les prix a été énorme."
  },
  "improvement": {
   "en": "There is a big improvement in his English.",
@@ -5901,47 +5656,12 @@
   "es": "Los adolescentes quieren independencia.",
   "fr": "Les adolescents veulent de l'indépendance."
  },
- "industry": {
-  "en": "The car industry employs many people.",
-  "tr": "Otomobil sanayisi birçok kişiyi çalıştırır.",
-  "de": "Die Autoindustrie ist groß.",
-  "es": "La industria del automóvil emplea a mucha gente.",
-  "fr": "L'industrie automobile emploie beaucoup de gens."
- },
- "interview": {
-  "en": "I have a job interview tomorrow.",
-  "tr": "Yarın bir iş mülakatım var.",
-  "de": "Morgen habe ich ein Interview für einen Job.",
-  "es": "Mañana tengo una entrevista de trabajo.",
-  "fr": "J'ai un entretien d'embauche demain."
- },
- "issue": {
-  "en": "Climate change is a global issue.",
-  "tr": "İklim değişikliği küresel bir sorundur.",
-  "de": "Das ist ein wichtiges Anliegen.",
-  "es": "El cambio climático es un problema global.",
-  "fr": "Le changement climatique est un problème mondial."
- },
  "lack": {
   "en": "There is a lack of clean water.",
   "tr": "Temiz su eksikliği var.",
   "de": "Es gibt einen Mangel an sauberem Wasser.",
   "es": "Hay falta de agua limpia.",
   "fr": "Il y a un manque d'eau potable."
- },
- "majority": {
-  "en": "The majority voted in favor.",
-  "tr": "Çoğunluk lehte oy kullandı.",
-  "de": "Die Menschen stimmen mehrheitlich zu.",
-  "es": "La mayoría votó a favor.",
-  "fr": "La majorité a voté pour."
- },
- "method": {
-  "en": "This method saves a lot of time.",
-  "tr": "Bu yöntem çok zaman kazandırır.",
-  "de": "Diese Methode funktioniert gut.",
-  "es": "Este método ahorra mucho tiempo.",
-  "fr": "Cette méthode fait gagner beaucoup de temps."
  },
  "minority": {
   "en": "A small minority disagreed.",
@@ -5957,26 +5677,12 @@
   "es": "La motivación es la clave del éxito.",
   "fr": "La motivation est la clé du succès."
  },
- "policy": {
-  "en": "The company has a strict policy.",
-  "tr": "Şirketin katı bir politikası var.",
-  "de": "Die Firma hat eine neue Richtlinie.",
-  "es": "La empresa tiene una política estricta.",
-  "fr": "L'entreprise a une politique stricte."
- },
  "priority": {
   "en": "Safety is our first priority.",
   "tr": "Güvenlik birinci önceliğimizdir.",
   "de": "Sicherheit hat für uns oberste Priorität.",
   "es": "La seguridad es nuestra primera prioridad.",
   "fr": "La sécurité est notre première priorité."
- },
- "process": {
-  "en": "Learning is a slow process.",
-  "tr": "Öğrenmek yavaş bir süreçtir.",
-  "de": "Lernen ist ein langsamer Prozess.",
-  "es": "Aprender es un proceso lento.",
-  "fr": "Apprendre est un processus lent."
  },
  "proposal": {
   "en": "They accepted my proposal.",
@@ -5999,20 +5705,6 @@
   "es": "Un título es un requisito para el puesto.",
   "fr": "Un diplôme est une exigence pour le poste."
  },
- "source": {
-  "en": "Always check your sources.",
-  "tr": "Kaynaklarını her zaman kontrol et.",
-  "de": "Der Fluss ist eine Wasserquelle.",
-  "es": "Comprueba siempre tus fuentes.",
-  "fr": "Vérifie toujours tes sources."
- },
- "standard": {
-  "en": "The standard of service is high.",
-  "tr": "Hizmet standardı yüksek.",
-  "de": "Das ist der Standardpreis.",
-  "es": "El nivel del servicio es alto.",
-  "fr": "Le niveau de service est élevé."
- },
  "tendency": {
   "en": "There is a tendency to eat out more.",
   "tr": "Daha sık dışarıda yeme eğilimi var.",
@@ -6033,13 +5725,6 @@
   "de": "Homeoffice ist ein wachsender Trend.",
   "es": "El teletrabajo es una tendencia creciente.",
   "fr": "Le télétravail est une tendance croissante."
- },
- "value": {
-  "en": "Honesty is an important value.",
-  "tr": "Dürüstlük önemli bir değerdir.",
-  "de": "Der Wert des Hauses ist hoch.",
-  "es": "La honestidad es un valor importante.",
-  "fr": "L'honnêteté est une valeur importante."
  },
  "to accomplish": {
   "en": "She accomplished all her goals.",
@@ -7124,11 +6809,6 @@
   "en": "We incorporated your ideas into the plan.",
   "tr": "Fikirlerinizi plana dahil ettik.",
   "de": "Wir haben Ihre Ideen in den Plan eingebaut."
- },
- "indicate": {
-  "en": "Studies indicate a rise in sales.",
-  "tr": "Araştırmalar satışlarda artış olduğunu gösteriyor.",
-  "de": "Das Schild gibt den Ausgang an."
  },
  "indulge": {
   "en": "She likes to indulge in chocolate.",
@@ -11062,11 +10742,6 @@
   "tr": "Telefon bağımlılığı artıyor.",
   "de": "Handysucht nimmt zu."
  },
- "administration": {
-  "en": "The school administration made a decision.",
-  "tr": "Okul yönetimi bir karar aldı.",
-  "de": "Die Schulverwaltung ist hilfsbereit."
- },
  "advertise": {
   "en": "Companies advertise on television.",
   "tr": "Şirketler televizyonda reklam yapar.",
@@ -11106,11 +10781,6 @@
   "en": "Attendance at lectures is poor.",
   "tr": "Derslere devam düşük.",
   "de": "Die Anwesenheit bei den Vorlesungen ist schlecht."
- },
- "audience": {
-  "en": "The audience applauded loudly.",
-  "tr": "Seyirci yüksek sesle alkışladı.",
-  "de": "Das Publikum liebte die Show."
  },
  "automation": {
   "en": "Automation reduces labor costs.",
@@ -11187,11 +10857,6 @@
   "tr": "Sanat yaratıcılığı teşvik eder.",
   "de": "Kunst fördert Kreativität."
  },
- "cultural": {
-  "en": "The city has a rich cultural life.",
-  "tr": "Şehrin zengin bir kültürel hayatı var.",
-  "de": "Das ist eine kulturelle Veranstaltung."
- },
  "currency": {
   "en": "The local currency is the lira.",
   "tr": "Yerel para birimi liradır.",
@@ -11211,11 +10876,6 @@
   "en": "Dairy products are rich in calcium.",
   "tr": "Süt ürünleri kalsiyum bakımından zengindir.",
   "de": "Milchprodukte sind reich an Kalzium."
- },
- "degree": {
-  "en": "He has a degree in engineering.",
-  "tr": "Mühendislik diploması var.",
-  "de": "Draußen sind es dreißig Grad."
  },
  "density": {
   "en": "The city has a high population density.",
@@ -11326,11 +10986,6 @@
   "en": "Farmers use fertilizer to grow crops.",
   "tr": "Çiftçiler ürün yetiştirmek için gübre kullanır.",
   "de": "Landwirte verwenden Dünger, um Pflanzen anzubauen."
- },
- "fine": {
-  "en": "He paid a fine for speeding.",
-  "tr": "Hız yaptığı için para cezası ödedi.",
-  "de": "Das Wetter ist heute in Ordnung."
  },
  "flexible hours": {
   "en": "The job offers flexible hours.",
@@ -11552,11 +11207,6 @@
   "tr": "Eczane bütün gece açık.",
   "de": "Die Apotheke ist die ganze Nacht geöffnet."
  },
- "physical": {
-  "en": "Regular physical activity is important.",
-  "tr": "Düzenli fiziksel aktivite önemlidir.",
-  "de": "Physische Aktivität ist gesund."
- },
  "preservation": {
   "en": "The preservation of old buildings is costly.",
   "tr": "Eski binaların korunması pahalıdır.",
@@ -11571,11 +11221,6 @@
   "en": "She got a promotion last month.",
   "tr": "Geçen ay terfi aldı.",
   "de": "Sie bekam letzten Monat eine Beförderung."
- },
- "property": {
-  "en": "Property prices are rising.",
-  "tr": "Mülk fiyatları yükseliyor.",
-  "de": "Er besitzt viel Eigentum."
  },
  "prosperity": {
   "en": "Education brings prosperity.",
@@ -11702,11 +11347,6 @@
   "tr": "Öğrenciler her yıl ders kitabı alır.",
   "de": "Studenten kaufen jedes Jahr Lehrbücher."
  },
- "trade": {
-  "en": "Trade between the two countries grew.",
-  "tr": "İki ülke arasındaki ticaret büyüdü.",
-  "de": "Das Land hat starken Handel."
- },
  "unemployed": {
   "en": "Many young people are unemployed.",
   "tr": "Birçok genç işsiz.",
@@ -11741,11 +11381,6 @@
   "en": "The workplace is clean and safe.",
   "tr": "İş yeri temiz ve güvenli.",
   "de": "Der Arbeitsplatz ist sauber und sicher."
- },
- "youth": {
-  "en": "Youth unemployment is a concern.",
-  "tr": "Genç işsizliği bir endişe.",
-  "de": "Die Jugend ist eine schöne Zeit."
  },
  "zoning": {
   "en": "Zoning rules limit new buildings.",
@@ -11807,11 +11442,6 @@
   "tr": "İnsanlar kırmızıyı tehlikeyle ilişkilendirir.",
   "de": "Menschen verbinden Rot mit Gefahr."
  },
- "available": {
-  "en": "The tickets are no longer available.",
-  "tr": "Biletler artık mevcut değil.",
-  "de": "Das Zimmer ist heute Nacht verfügbar."
- },
  "bearing": {
   "en": "This has no bearing on the case.",
   "tr": "Bunun davayla ilgisi yok.",
@@ -11841,11 +11471,6 @@
   "en": "Define the term in your own words.",
   "tr": "Terimi kendi sözlerinle tanımla.",
   "de": "Wissenschaftler bestimmen den Begriff unterschiedlich."
- },
- "despite": {
-  "en": "He went out despite the rain.",
-  "tr": "Yağmura rağmen dışarı çıktı.",
-  "de": "Trotz des Regens sind wir ausgegangen."
  },
  "dispute": {
   "en": "The dispute was settled in court.",
@@ -11912,11 +11537,6 @@
   "tr": "Vizeyi internetten alabilirsin.",
   "de": "Er beschaffte die Informationen online."
  },
- "occur": {
-  "en": "Accidents occur every day.",
-  "tr": "Kazalar her gün meydana gelir.",
-  "de": "Unfälle geschehen jeden Tag."
- },
  "overcome": {
   "en": "She overcame her fear of flying.",
   "tr": "Uçma korkusunu yendi.",
@@ -11972,11 +11592,6 @@
   "tr": "Sinemaya pek gitmeyiz.",
   "de": "Wir gehen selten ins Kino."
  },
- "significant": {
-  "en": "There was a significant change.",
-  "tr": "Önemli bir değişiklik oldu.",
-  "de": "Es gibt einen bedeutsamen Unterschied."
- },
  "substitute": {
   "en": "You can substitute butter with oil.",
   "tr": "Tereyağı yerine yağ kullanabilirsin.",
@@ -11986,11 +11601,6 @@
   "en": "He saved time, thereby reducing costs.",
   "tr": "Zaman kazandı ve böylece maliyetleri düşürdü.",
   "de": "Er sparte Zeit und senkte dadurch die Kosten."
- },
- "thus": {
-  "en": "He failed to prepare, and thus lost.",
-  "tr": "Hazırlanmadı ve böylece kaybetti.",
-  "de": "Er kam zu spät, daher verpasste er den Bus."
  },
  "undergo": {
   "en": "She underwent surgery last week.",
@@ -12152,11 +11762,6 @@
   "tr": "Şirketin mali işlerini yönetiyor.",
   "de": "Er verwaltet die Finanzen der Firma."
  },
- "affect": {
-  "en": "The weather affects my mood.",
-  "tr": "Hava ruh halimi etkiler.",
-  "de": "Das Wetter beeinflusst meine Stimmung."
- },
  "aim": {
   "en": "The project aims to reduce waste.",
   "tr": "Proje atığı azaltmayı amaçlıyor.",
@@ -12171,11 +11776,6 @@
   "en": "Rome is an ancient city.",
   "tr": "Roma çok eski bir şehir.",
   "de": "Rom ist eine antike Stadt."
- },
- "apply": {
-  "en": "He applied for a scholarship.",
-  "tr": "Bir burs için başvurdu.",
-  "de": "Du kannst dich online bewerben."
  },
  "arise": {
   "en": "Problems may arise at any time.",
@@ -12197,11 +11797,6 @@
   "tr": "Gönüllüler yaşlılara yardım etti.",
   "de": "Freiwillige unterstützten die Älteren."
  },
- "assume": {
-  "en": "I assumed you knew.",
-  "tr": "Bildiğini varsaydım.",
-  "de": "Ich nehme an, dass du müde bist."
- },
  "attempt": {
   "en": "The attempt to climb the mountain failed.",
   "tr": "Dağa tırmanma girişimi başarısız oldu.",
@@ -12211,11 +11806,6 @@
   "en": "The books are sorted by category.",
   "tr": "Kitaplar kategoriye göre sıralı.",
   "de": "Die Bücher sind nach Kategorie sortiert."
- },
- "claim": {
-  "en": "She claims to know the answer.",
-  "tr": "Cevabı bildiğini iddia ediyor.",
-  "de": "Er behauptet, dass er recht hat."
  },
  "coincide": {
   "en": "The meeting coincides with the holiday.",
@@ -12231,16 +11821,6 @@
   "en": "Animals communicate with sounds.",
   "tr": "Hayvanlar seslerle iletişim kurar.",
   "de": "Tiere kommunizieren mit Lauten."
- },
- "community": {
-  "en": "The local community supports the school.",
-  "tr": "Yerel topluluk okulu destekliyor.",
-  "de": "Unsere Gemeinschaft ist klein."
- },
- "compare": {
-  "en": "Compare the two prices.",
-  "tr": "İki fiyatı karşılaştır.",
-  "de": "Vergleiche diese beiden Bücher."
  },
  "compete": {
   "en": "Many firms compete for the contract.",
@@ -12322,11 +11902,6 @@
   "tr": "Sonuçlar tahminlerimize karşılık geliyor.",
   "de": "Die Ergebnisse entsprechen unseren Vorhersagen."
  },
- "create": {
-  "en": "The company created many new jobs.",
-  "tr": "Şirket birçok yeni iş yarattı.",
-  "de": "Künstler erschaffen schöne Dinge."
- },
  "criteria": {
   "en": "The criteria are clearly stated.",
   "tr": "Ölçütler açıkça belirtilmiş.",
@@ -12337,16 +11912,6 @@
   "tr": "Su döngüsü önemlidir.",
   "de": "Der Wasserkreislauf ist wichtig."
  },
- "data": {
-  "en": "The data show a clear trend.",
-  "tr": "Veriler net bir eğilim gösteriyor.",
-  "de": "Wir brauchen mehr Daten."
- },
- "decade": {
-  "en": "The city changed in the last decade.",
-  "tr": "Şehir son on yılda değişti.",
-  "de": "Er hat ein Jahrzehnt hier gelebt."
- },
  "deny": {
   "en": "He denied taking the money.",
   "tr": "Parayı almayı inkâr etti.",
@@ -12356,11 +11921,6 @@
   "en": "Success depends on hard work.",
   "tr": "Başarı çok çalışmaya bağlıdır.",
   "de": "Erfolg hängt von harter Arbeit ab."
- },
- "design": {
-  "en": "She designs furniture.",
-  "tr": "Mobilya tasarlıyor.",
-  "de": "Mir gefällt das Design dieses Stuhls."
  },
  "device": {
   "en": "This device saves energy.",
@@ -12437,16 +11997,6 @@
   "tr": "Galeri modern sanat sergiliyor.",
   "de": "Die Galerie stellt moderne Kunst aus."
  },
- "expert": {
-  "en": "She is an expert in genetics.",
-  "tr": "O genetik uzmanı.",
-  "de": "Sie ist eine Expertin für Geschichte."
- },
- "federal": {
-  "en": "The federal government made the decision.",
-  "tr": "Federal hükümet kararı verdi.",
-  "de": "Das ist ein föderales Gesetz."
- },
  "fee": {
   "en": "There is a small entry fee.",
   "tr": "Küçük bir giriş ücreti var.",
@@ -12461,11 +12011,6 @@
   "en": "She works in finance.",
   "tr": "Finans alanında çalışıyor.",
   "de": "Sie arbeitet im Finanzwesen."
- },
- "focus": {
-  "en": "Focus on the main points.",
-  "tr": "Ana noktalara odaklan.",
-  "de": "Ich kann mich heute nicht fokussieren."
  },
  "format": {
   "en": "Check the file format.",
@@ -12487,11 +12032,6 @@
   "tr": "Kalbin önemli bir işlevi var.",
   "de": "Das Herz hat eine wichtige Funktion."
  },
- "fund": {
-  "en": "The state funds the research.",
-  "tr": "Devlet araştırmayı finanse ediyor.",
-  "de": "Sie haben einen Fonds für die Schule gegründet."
- },
  "global": {
   "en": "Climate change is a global problem.",
   "tr": "İklim değişikliği küresel bir sorundur.",
@@ -12507,25 +12047,10 @@
   "tr": "Rapor temel sorunları vurguluyor.",
   "de": "Der Bericht hebt die Hauptprobleme hervor."
  },
- "identify": {
-  "en": "Police identified the suspect.",
-  "tr": "Polis şüpheliyi belirledi.",
-  "de": "Kannst du diese Pflanze identifizieren?"
- },
- "image": {
-  "en": "The company has a good public image.",
-  "tr": "Şirketin kamuoyunda iyi bir imajı var.",
-  "de": "Das Bild ist sehr klar."
- },
  "index": {
   "en": "The book has a useful index.",
   "tr": "Kitabın yararlı bir dizini var.",
   "de": "Das Buch hat ein nützliches Register."
- },
- "individual": {
-  "en": "Every individual has rights.",
-  "tr": "Her bireyin hakları vardır.",
-  "de": "Jeder ist individuell anders."
  },
  "initial": {
   "en": "The initial results were good.",
@@ -12587,21 +12112,6 @@
   "tr": "Polis suçu soruşturuyor.",
   "de": "Die Polizei untersucht das Verbrechen."
  },
- "involve": {
-  "en": "The job involves a lot of travel.",
-  "tr": "İş çok seyahat içeriyor.",
-  "de": "Der Job beinhaltet viele Reisen."
- },
- "item": {
-  "en": "Check each item on the list.",
-  "tr": "Listedeki her maddeyi kontrol et.",
-  "de": "Jeder Artikel ist im Angebot."
- },
- "job": {
-  "en": "He found a new job.",
-  "tr": "Yeni bir iş buldu.",
-  "de": "Ich suche einen Job."
- },
  "journal": {
   "en": "The article appeared in a scientific journal.",
   "tr": "Makale bilimsel bir dergide yayımlandı.",
@@ -12621,11 +12131,6 @@
   "en": "There is a thin layer of ice.",
   "tr": "İnce bir buz tabakası var.",
   "de": "Es gibt eine dünne Eisschicht."
- },
- "legal": {
-  "en": "It is not legal to park here.",
-  "tr": "Buraya park etmek yasal değil.",
-  "de": "Ist es legal, hier zu parken?"
  },
  "legislation": {
   "en": "New legislation protects consumers.",
@@ -12667,11 +12172,6 @@
   "tr": "Savunmasında mantık eksik.",
   "de": "Seinem Argument fehlt die Logik."
  },
- "maintain": {
-  "en": "It is hard to maintain good habits.",
-  "tr": "İyi alışkanlıkları sürdürmek zor.",
-  "de": "Wir pflegen den Garten jede Woche."
- },
  "major": {
   "en": "This is a major problem.",
   "tr": "Bu büyük bir sorun.",
@@ -12707,20 +12207,10 @@
   "tr": "Kilidin basit bir mekanizması var.",
   "de": "Das Schloss hat einen einfachen Mechanismus."
  },
- "media": {
-  "en": "The media reported the news quickly.",
-  "tr": "Medya haberi hızla duyurdu.",
-  "de": "Die Medien berichten die Nachrichten."
- },
  "mental": {
   "en": "Sleep is important for mental health.",
   "tr": "Uyku zihinsel sağlık için önemlidir.",
   "de": "Schlaf ist wichtig für die psychische Gesundheit."
- },
- "military": {
-  "en": "He joined the military at eighteen.",
-  "tr": "On sekiz yaşında orduya katıldı.",
-  "de": "Er ist beim Militär."
  },
  "minimal": {
   "en": "The damage was minimal.",
@@ -12752,11 +12242,6 @@
   "tr": "Orijinal tasarımı değiştirdiler.",
   "de": "Sie änderten den ursprünglichen Entwurf."
  },
- "network": {
-  "en": "The network is down.",
-  "tr": "Ağ çalışmıyor.",
-  "de": "Das Netzwerk ist sehr langsam."
- },
  "norm": {
   "en": "It is the social norm here.",
   "tr": "Burada toplumsal norm bu.",
@@ -12787,11 +12272,6 @@
   "tr": "Soruşturma sürüyor.",
   "de": "Die Ermittlungen laufen noch."
  },
- "option": {
-  "en": "You have two options.",
-  "tr": "İki seçeneğin var.",
-  "de": "Du hast zwei Optionen."
- },
  "orient": {
   "en": "The course is oriented toward practice.",
   "tr": "Kurs uygulamaya yönelik.",
@@ -12816,11 +12296,6 @@
   "en": "Set the parameters carefully.",
   "tr": "Parametreleri dikkatle ayarla.",
   "de": "Stelle die Parameter sorgfältig ein."
- },
- "partner": {
-  "en": "He is my business partner.",
-  "tr": "O benim iş ortağım.",
-  "de": "Er ist mein Geschäftspartner."
  },
  "clearly": {
   "en": "He speaks very clearly.",
@@ -12881,6 +12356,13 @@
   "en": "The main road is closed.",
   "tr": "Ana yol kapalı.",
   "de": "Die Hauptstraße ist gesperrt."
+ },
+ "analysis": {
+  "en": "The analysis shows a clear result.",
+  "tr": "Analiz açık bir sonuç gösteriyor.",
+  "de": "Die Analyse zeigt ein klares Ergebnis.",
+  "es": "El análisis muestra un resultado claro.",
+  "fr": "L'analyse montre un résultat clair."
  },
  "however": {
   "en": "I like it. However, it is expensive.",
@@ -13022,10 +12504,27 @@
   "tr": "Ders dokuzda başlıyor.",
   "de": "Der Unterricht beginnt um neun Uhr."
  },
+ "baby": {
+  "en": "The baby is sleeping.",
+  "tr": "Bebek uyuyor.",
+  "de": "Das Baby schläft.",
+  "es": "El bebé está durmiendo.",
+  "fr": "Le bébé dort."
+ },
  "determine": {
   "en": "We must determine the cause.",
   "tr": "Sebebi belirlememiz gerekiyor.",
   "de": "Wir müssen die Ursache bestimmen."
+ },
+ "identify": {
+  "en": "Can you identify this plant?",
+  "tr": "Bu bitkiyi tanımlayabilir misin?",
+  "de": "Kannst du diese Pflanze identifizieren?"
+ },
+ "indicate": {
+  "en": "The sign indicates the exit.",
+  "tr": "Tabela çıkışı gösteriyor.",
+  "de": "Das Schild gibt den Ausgang an."
  },
  "information": {
   "en": "I need more information.",
@@ -13051,6 +12550,11 @@
   "en": "Do you need anything?",
   "tr": "Bir şeye ihtiyacın var mı?",
   "de": "Brauchst du irgendetwas?"
+ },
+ "individual": {
+  "en": "Each individual is different.",
+  "tr": "Her birey farklıdır.",
+  "de": "Jeder ist individuell anders."
  },
  "finish": {
   "en": "I will finish the work today.",
@@ -13082,6 +12586,13 @@
   "tr": "Canlı yayını izliyorum.",
   "de": "Ich sehe mir die Live-Sendung an."
  },
+ "employee": {
+  "en": "He is a new employee.",
+  "tr": "O yeni bir çalışan.",
+  "de": "Er ist ein neuer Mitarbeiter.",
+  "es": "Es un empleado nuevo.",
+  "fr": "C'est un nouvel employé."
+ },
  "hit": {
   "en": "The ball hit the window.",
   "tr": "Top pencereye çarptı.",
@@ -13111,6 +12622,13 @@
   "en": "The kid is playing in the garden.",
   "tr": "Çocuk bahçede oynuyor.",
   "de": "Das Kind spielt im Garten."
+ },
+ "majority": {
+  "en": "The majority of people agree.",
+  "tr": "İnsanların çoğunluğu katılıyor.",
+  "de": "Die Menschen stimmen mehrheitlich zu.",
+  "es": "La mayoría de la gente está de acuerdo.",
+  "fr": "La majorité des gens sont d'accord."
  },
  "lot": {
   "en": "I have a lot of work.",
@@ -13166,6 +12684,11 @@
   "en": "It is a democratic country.",
   "tr": "Burası demokratik bir ülke.",
   "de": "Es ist ein demokratisches Land."
+ },
+ "degree": {
+  "en": "It is thirty degrees outside.",
+  "tr": "Dışarıda otuz derece var.",
+  "de": "Draußen sind es dreißig Grad."
  },
  "magazine": {
   "en": "I read a magazine every month.",
@@ -13287,10 +12810,43 @@
   "tr": "Sonunda eve vardık.",
   "de": "Endlich sind wir zu Hause angekommen."
  },
+ "industry": {
+  "en": "The car industry is big.",
+  "tr": "Otomotiv endüstrisi büyük.",
+  "de": "Die Autoindustrie ist groß.",
+  "es": "La industria del automóvil es grande.",
+  "fr": "L'industrie automobile est importante."
+ },
+ "boy": {
+  "en": "The boy is nine years old.",
+  "tr": "Erkek çocuk dokuz yaşında.",
+  "de": "Der Junge ist neun Jahre alt.",
+  "es": "El niño tiene nueve años.",
+  "fr": "Le garçon a neuf ans."
+ },
+ "brother": {
+  "en": "My brother lives in Germany.",
+  "tr": "Kardeşim Almanya'da yaşıyor.",
+  "de": "Mein Bruder wohnt in Deutschland.",
+  "es": "Mi hermano vive en Alemania.",
+  "fr": "Mon frère habite en Allemagne."
+ },
  "early": {
   "en": "I wake up early.",
   "tr": "Erken kalkarım.",
   "de": "Ich stehe früh auf."
+ },
+ "impact": {
+  "en": "The film had a big impact on me.",
+  "tr": "Film üzerimde büyük bir etki bıraktı.",
+  "de": "Der Film hatte große Auswirkungen auf mich.",
+  "es": "La película tuvo un gran impacto en mí.",
+  "fr": "Le film a eu un grand impact sur moi."
+ },
+ "affect": {
+  "en": "The weather affects my mood.",
+  "tr": "Hava ruh halimi etkiliyor.",
+  "de": "Das Wetter beeinflusst meine Stimmung."
  },
  "around": {
   "en": "They sit around the table.",
@@ -13332,20 +12888,44 @@
   "tr": "Yorgunum ama mutluyum.",
   "de": "Ich bin müde, aber glücklich."
  },
+ "factor": {
+  "en": "Price is an important factor.",
+  "tr": "Fiyat önemli bir faktör.",
+  "de": "Der Preis ist ein wichtiger Faktor.",
+  "es": "El precio es un factor importante.",
+  "fr": "Le prix est un facteur important."
+ },
  "different": {
   "en": "We have different ideas.",
   "tr": "Farklı fikirlerimiz var.",
   "de": "Wir denken anders."
+ },
+ "federal": {
+  "en": "It is a federal law.",
+  "tr": "Bu federal bir yasa.",
+  "de": "Das ist ein föderales Gesetz."
  },
  "final": {
   "en": "The final exam is tomorrow.",
   "tr": "Final sınavı yarın.",
   "de": "Das Finale ist morgen."
  },
+ "cup": {
+  "en": "I drink a cup of coffee.",
+  "tr": "Bir fincan kahve içerim.",
+  "de": "Ich trinke eine Tasse Kaffee.",
+  "es": "Bebo una taza de café.",
+  "fr": "Je bois une tasse de café."
+ },
  "firm": {
   "en": "He works for a law firm.",
   "tr": "O bir hukuk firmasında çalışıyor.",
   "de": "Er arbeitet bei einer Firma."
+ },
+ "fund": {
+  "en": "They raised a fund for the school.",
+  "tr": "Okul için bir fon topladılar.",
+  "de": "Sie haben einen Fonds für die Schule gegründet."
  },
  "form": {
   "en": "Please fill out this form.",
@@ -13426,6 +13006,11 @@
   "en": "The sun appears from behind the clouds.",
   "tr": "Güneş bulutların arkasından görünüyor.",
   "de": "Die Sonne erscheint hinter den Wolken."
+ },
+ "image": {
+  "en": "The image is very clear.",
+  "tr": "Görüntü çok net.",
+  "de": "Das Bild ist sehr klar."
  },
  "group": {
   "en": "We study in a group.",
@@ -13567,6 +13152,11 @@
   "tr": "Bu kutu kitap içeriyor.",
   "de": "Diese Kiste enthält Bücher."
  },
+ "involve": {
+  "en": "The job involves a lot of travel.",
+  "tr": "İş çok seyahat içeriyor.",
+  "de": "Der Job beinhaltet viele Reisen."
+ },
  "for": {
   "en": "This gift is for you.",
   "tr": "Bu hediye senin için.",
@@ -13576,6 +13166,18 @@
   "en": "The book is in the bag.",
   "tr": "Kitap çantanın içinde.",
   "de": "Das Buch ist in der Tasche."
+ },
+ "claim": {
+  "en": "He claims he is right.",
+  "tr": "O haklı olduğunu iddia ediyor.",
+  "de": "Er behauptet, dass er recht hat."
+ },
+ "concern": {
+  "en": "Safety is our main concern.",
+  "tr": "Güvenlik asıl endişemiz.",
+  "de": "Sicherheit ist unser wichtigstes Anliegen.",
+  "es": "La seguridad es nuestra principal preocupación.",
+  "fr": "La sécurité est notre principale préoccupation."
  },
  "first": {
   "en": "This is my first visit.",
@@ -13602,6 +13204,11 @@
   "tr": "Onun küçük bir işi var.",
   "de": "Er hat ein kleines Geschäft."
  },
+ "fine": {
+  "en": "The weather is fine today.",
+  "tr": "Bugün hava güzel.",
+  "de": "Das Wetter ist heute in Ordnung."
+ },
  "improve": {
   "en": "I want to improve my English.",
   "tr": "İngilizcemi geliştirmek istiyorum.",
@@ -13626,6 +13233,13 @@
   "en": "He admitted his mistake.",
   "tr": "O hatasını kabul etti.",
   "de": "Er gab seinen Fehler zu."
+ },
+ "campaign": {
+  "en": "They started a new campaign.",
+  "tr": "Yeni bir kampanya başlattılar.",
+  "de": "Sie haben eine neue Kampagne gestartet.",
+  "es": "Han iniciado una nueva campaña.",
+  "fr": "Ils ont lancé une nouvelle campagne."
  },
  "blood": {
   "en": "Blood is red.",
@@ -13657,10 +13271,22 @@
   "tr": "Karar veremiyorum.",
   "de": "Ich kann mich nicht entscheiden."
  },
+ "career": {
+  "en": "She has a successful career.",
+  "tr": "Onun başarılı bir kariyeri var.",
+  "de": "Sie hat eine erfolgreiche Karriere.",
+  "es": "Ella tiene una carrera exitosa.",
+  "fr": "Elle a une carrière réussie."
+ },
  "against": {
   "en": "We played against them.",
   "tr": "Onlara karşı oynadık.",
   "de": "Wir haben gegen sie gespielt."
+ },
+ "compare": {
+  "en": "Compare these two books.",
+  "tr": "Bu iki kitabı karşılaştır.",
+  "de": "Vergleiche diese beiden Bücher."
  },
  "across": {
   "en": "He lives across the street.",
@@ -13747,6 +13373,20 @@
   "tr": "Bardağı kırma.",
   "de": "Zerbrich das Glas nicht."
  },
+ "girl": {
+  "en": "The girl is reading a book.",
+  "tr": "Kız kitap okuyor.",
+  "de": "Das Mädchen liest ein Buch.",
+  "es": "La niña está leyendo un libro.",
+  "fr": "La fille lit un livre."
+ },
+ "daughter": {
+  "en": "Their daughter is five years old.",
+  "tr": "Kızları beş yaşında.",
+  "de": "Ihre Tochter ist fünf Jahre alt.",
+  "es": "Su hija tiene cinco años.",
+  "fr": "Leur fille a cinq ans."
+ },
  "church": {
   "en": "The church is very old.",
   "tr": "Kilise çok eski.",
@@ -13817,6 +13457,13 @@
   "tr": "Banka mali bir kurumdur.",
   "de": "Die Bank ist eine Finanzinstitution."
  },
+ "box": {
+  "en": "The box is empty.",
+  "tr": "Kutu boş.",
+  "de": "Die Kiste ist leer.",
+  "es": "La caja está vacía.",
+  "fr": "La boîte est vide."
+ },
  "force": {
   "en": "The wind has a strong force.",
   "tr": "Rüzgarın güçlü bir kuvveti var.",
@@ -13826,6 +13473,11 @@
   "en": "I have a little time.",
   "tr": "Biraz zamanım var.",
   "de": "Ich habe wenig Zeit."
+ },
+ "cultural": {
+  "en": "It is a cultural event.",
+  "tr": "Bu kültürel bir etkinlik.",
+  "de": "Das ist eine kulturelle Veranstaltung."
  },
  "leader": {
   "en": "He is a strong leader.",
@@ -13877,6 +13529,18 @@
   "tr": "Merkez istasyon yakın.",
   "de": "Der zentrale Bahnhof ist in der Nähe."
  },
+ "job": {
+  "en": "I am looking for a job.",
+  "tr": "İş arıyorum.",
+  "de": "Ich suche einen Job."
+ },
+ "challenge": {
+  "en": "It is a big challenge.",
+  "tr": "Bu büyük bir meydan okuma.",
+  "de": "Das ist eine große Herausforderung.",
+  "es": "Es un gran desafío.",
+  "fr": "C'est un grand défi."
+ },
  "billion": {
   "en": "The company is worth a billion dollars.",
   "tr": "Şirket bir milyar dolar değerinde.",
@@ -13887,10 +13551,29 @@
   "tr": "Bugün yağmur yağması muhtemel.",
   "de": "Es wird heute wahrscheinlich regnen."
  },
+ "kitchen": {
+  "en": "She is in the kitchen.",
+  "tr": "O mutfakta.",
+  "de": "Sie ist in der Küche.",
+  "es": "Ella está en la cocina.",
+  "fr": "Elle est dans la cuisine."
+ },
  "manager": {
   "en": "The manager is in a meeting.",
   "tr": "Müdür toplantıda.",
   "de": "Der Manager ist in einer Besprechung."
+ },
+ "available": {
+  "en": "The room is available tonight.",
+  "tr": "Oda bu gece müsait.",
+  "de": "Das Zimmer ist heute Nacht verfügbar."
+ },
+ "debate": {
+  "en": "They have a debate every week.",
+  "tr": "Her hafta bir tartışma yapıyorlar.",
+  "de": "Sie führen jede Woche eine Debatte.",
+  "es": "Tienen un debate cada semana.",
+  "fr": "Ils ont un débat chaque semaine."
  },
  "how": {
   "en": "How are you today?",
@@ -13917,6 +13600,18 @@
   "tr": "O benim öğretmenim.",
   "de": "Er ist mein Lehrer."
  },
+ "focus": {
+  "en": "I can't focus today.",
+  "tr": "Bugün odaklanamıyorum.",
+  "de": "Ich kann mich heute nicht fokussieren."
+ },
+ "event": {
+  "en": "The event starts at eight.",
+  "tr": "Etkinlik sekizde başlıyor.",
+  "de": "Die Veranstaltung beginnt um acht Uhr.",
+  "es": "El evento empieza a las ocho.",
+  "fr": "L'événement commence à huit heures."
+ },
  "happen": {
   "en": "What will happen next?",
   "tr": "Sonra ne olacak?",
@@ -13931,6 +13626,11 @@
   "en": "I want to be happy.",
   "tr": "Mutlu olmak istiyorum.",
   "de": "Ich möchte glücklich sein."
+ },
+ "decade": {
+  "en": "He lived here for a decade.",
+  "tr": "O burada on yıl yaşadı.",
+  "de": "Er hat ein Jahrzehnt hier gelebt."
  },
  "her": {
   "en": "I gave her a book.",
@@ -13956,6 +13656,11 @@
   "en": "This is his car.",
   "tr": "Bu onun arabası.",
   "de": "Das ist sein Auto."
+ },
+ "item": {
+  "en": "Every item is on sale.",
+  "tr": "Her ürün indirimde.",
+  "de": "Jeder Artikel ist im Angebot."
  },
  "afternoon": {
   "en": "I rest in the afternoon.",
@@ -14042,6 +13747,11 @@
   "tr": "Burada oturmam sorun olur mu?",
   "de": "Ist es in Ordnung, wenn ich hier sitze?"
  },
+ "despite": {
+  "en": "Despite the rain, we went out.",
+  "tr": "Yağmura rağmen dışarı çıktık.",
+  "de": "Trotz des Regens sind wir ausgegangen."
+ },
  "although": {
   "en": "Although it was cold, we walked.",
   "tr": "Hava soğuk olmasına rağmen yürüdük.",
@@ -14051,6 +13761,13 @@
   "en": "What color is your car?",
   "tr": "Arabanın rengi ne?",
   "de": "Welche Farbe hat dein Auto?"
+ },
+ "interview": {
+  "en": "I have a job interview tomorrow.",
+  "tr": "Yarın bir iş görüşmem var.",
+  "de": "Morgen habe ich ein Interview für einen Job.",
+  "es": "Mañana tengo una entrevista de trabajo.",
+  "fr": "J'ai un entretien d'embauche demain."
  },
  "hair": {
   "en": "She has long hair.",
@@ -14117,6 +13834,11 @@
   "tr": "Bu şarkıyı beğeniyorum.",
   "de": "Ich mag dieses Lied."
  },
+ "audience": {
+  "en": "The audience loved the show.",
+  "tr": "Seyirci gösteriyi çok sevdi.",
+  "de": "Das Publikum liebte die Show."
+ },
  "heat": {
   "en": "The heat is terrible today.",
   "tr": "Bugün sıcak çok bunaltıcı.",
@@ -14162,15 +13884,34 @@
   "tr": "Öğretmene sor.",
   "de": "Frag den Lehrer."
  },
+ "issue": {
+  "en": "This is an important issue.",
+  "tr": "Bu önemli bir mesele.",
+  "de": "Das ist ein wichtiges Anliegen.",
+  "es": "Es un asunto importante.",
+  "fr": "C'est un sujet important."
+ },
  "crime": {
   "en": "The police stopped the crime.",
   "tr": "Polis suçu önledi.",
   "de": "Die Polizei hat das Verbrechen verhindert."
  },
+ "maintain": {
+  "en": "We maintain the garden every week.",
+  "tr": "Bahçeyi her hafta bakımda tutuyoruz.",
+  "de": "Wir pflegen den Garten jede Woche."
+ },
  "drive": {
   "en": "I drive to work.",
   "tr": "İşe araba sürerek giderim.",
   "de": "Ich fahre zur Arbeit."
+ },
+ "chance": {
+  "en": "This is your last chance.",
+  "tr": "Bu senin son şansın.",
+  "de": "Das ist deine letzte Chance.",
+  "es": "Es tu última oportunidad.",
+  "fr": "C'est ta dernière chance."
  },
  "charge": {
   "en": "Charge your phone tonight.",
@@ -14201,6 +13942,13 @@
   "en": "Follow me, please.",
   "tr": "Beni takip et, lütfen.",
   "de": "Folge mir, bitte."
+ },
+ "full": {
+  "en": "The bus is full.",
+  "tr": "Otobüs dolu.",
+  "de": "Der Bus ist voll.",
+  "es": "El autobús está lleno.",
+  "fr": "Le bus est plein."
  },
  "entire": {
   "en": "I read the entire book.",
@@ -14237,6 +13985,11 @@
   "tr": "Planı tartışalım.",
   "de": "Lass uns den Plan diskutieren."
  },
+ "design": {
+  "en": "I like the design of this chair.",
+  "tr": "Bu sandalyenin tasarımını beğeniyorum.",
+  "de": "Mir gefällt das Design dieses Stuhls."
+ },
  "carry": {
   "en": "Can you carry this bag?",
   "tr": "Bu çantayı taşıyabilir misin?",
@@ -14257,10 +14010,22 @@
   "tr": "Bu ticari bir bina.",
   "de": "Das ist ein kommerzielles Gebäude."
  },
+ "ball": {
+  "en": "The child kicks the ball.",
+  "tr": "Çocuk topa vuruyor.",
+  "de": "Das Kind tritt den Ball.",
+  "es": "El niño patea la pelota.",
+  "fr": "L'enfant frappe le ballon."
+ },
  "collection": {
   "en": "She has a large book collection.",
   "tr": "Onun büyük bir kitap koleksiyonu var.",
   "de": "Sie hat eine große Büchersammlung."
+ },
+ "community": {
+  "en": "Our community is small.",
+  "tr": "Topluluğumuz küçük.",
+  "de": "Unsere Gemeinschaft ist klein."
  },
  "hold": {
   "en": "Hold my bag, please.",
@@ -14271,6 +14036,13 @@
   "en": "Keep the change.",
   "tr": "Para üstü sende kalsın.",
   "de": "Behalte das Wechselgeld."
+ },
+ "consumer": {
+  "en": "Consumers want lower prices.",
+  "tr": "Tüketiciler daha düşük fiyat istiyor.",
+  "de": "Verbraucher wollen niedrigere Preise.",
+  "es": "Los consumidores quieren precios más bajos.",
+  "fr": "Les consommateurs veulent des prix plus bas."
  },
  "fly": {
   "en": "Birds fly in the sky.",
@@ -14292,6 +14064,11 @@
   "tr": "Anahtarlarını unutma.",
   "de": "Vergiss deine Schlüssel nicht."
  },
+ "apply": {
+  "en": "You can apply online.",
+  "tr": "İnternetten başvurabilirsin.",
+  "de": "Du kannst dich online bewerben."
+ },
  "drug": {
   "en": "This drug is very strong.",
   "tr": "Bu ilaç çok güçlü.",
@@ -14301,6 +14078,11 @@
   "en": "He is away on a trip.",
   "tr": "O, seyahatte.",
   "de": "Er ist gerade weg."
+ },
+ "expert": {
+  "en": "She is an expert on history.",
+  "tr": "O, tarih konusunda bir uzman.",
+  "de": "Sie ist eine Expertin für Geschichte."
  },
  "long": {
   "en": "It is a long road.",
@@ -14327,10 +14109,20 @@
   "tr": "Tren beşte varıyor.",
   "de": "Der Zug kommt um fünf Uhr an."
  },
+ "assume": {
+  "en": "I assume you are tired.",
+  "tr": "Yorgun olduğunu varsayıyorum.",
+  "de": "Ich nehme an, dass du müde bist."
+ },
  "and": {
   "en": "I like tea and coffee.",
   "tr": "Çay ve kahveyi severim.",
   "de": "Ich mag Tee und Kaffee."
+ },
+ "data": {
+  "en": "We need more data.",
+  "tr": "Daha fazla veriye ihtiyacımız var.",
+  "de": "Wir brauchen mehr Daten."
  },
  "give": {
   "en": "Give me a glass of water.",
@@ -14347,10 +14139,24 @@
   "tr": "İkisinden birini alabilirsin.",
   "de": "Du kannst entweder das eine oder das andere nehmen."
  },
+ "foreign": {
+  "en": "She speaks a foreign language.",
+  "tr": "O bir yabancı dil konuşuyor.",
+  "de": "Sie spricht eine ausländische Sprache.",
+  "es": "Ella habla un idioma extranjero.",
+  "fr": "Elle parle une langue étrangère."
+ },
  "catch": {
   "en": "Catch the ball!",
   "tr": "Topu yakala!",
   "de": "Fang den Ball!"
+ },
+ "approach": {
+  "en": "We need a new approach.",
+  "tr": "Yeni bir yaklaşıma ihtiyacımız var.",
+  "de": "Wir brauchen einen neuen Ansatz.",
+  "es": "Necesitamos un nuevo enfoque.",
+  "fr": "Nous avons besoin d'une nouvelle approche."
  },
  "lie": {
   "en": "Don't tell a lie.",
@@ -14382,10 +14188,34 @@
   "tr": "Her sabah çay yaparım.",
   "de": "Jeden Morgen mache ich Tee."
  },
+ "benefit": {
+  "en": "Exercise has many benefits.",
+  "tr": "Egzersizin birçok faydası var.",
+  "de": "Der Nutzen von Sport ist groß.",
+  "es": "El ejercicio tiene muchos beneficios.",
+  "fr": "L'exercice a de nombreux avantages."
+ },
+ "create": {
+  "en": "Artists create beautiful things.",
+  "tr": "Sanatçılar güzel şeyler yaratır.",
+  "de": "Künstler erschaffen schöne Dinge."
+ },
  "half": {
   "en": "Half of the cake is gone.",
   "tr": "Pastanın yarısı bitti.",
   "de": "Die Hälfte des Kuchens ist weg."
+ },
+ "legal": {
+  "en": "Is it legal to park here?",
+  "tr": "Burada park etmek yasal mı?",
+  "de": "Ist es legal, hier zu parken?"
+ },
+ "age": {
+  "en": "What is your age?",
+  "tr": "Yaşın kaç?",
+  "de": "Wie ist dein Alter?",
+  "es": "¿Cuál es tu edad?",
+  "fr": "Quel âge as-tu ?"
  },
  "lay": {
   "en": "Lay the baby in the bed.",
@@ -14446,6 +14276,11 @@
   "en": "The management made a decision.",
   "tr": "Yönetim bir karar verdi.",
   "de": "Das Management hat eine Entscheidung getroffen."
+ },
+ "administration": {
+  "en": "The school administration is helpful.",
+  "tr": "Okul idaresi yardımsever.",
+  "de": "Die Schulverwaltung ist hilfsbereit."
  },
  "manage": {
   "en": "She manages the hotel.",
@@ -14597,10 +14432,20 @@
   "tr": "Sesimi kaydediyorum.",
   "de": "Ich zeichne meine Stimme auf."
  },
+ "option": {
+  "en": "You have two options.",
+  "tr": "İki seçeneğin var.",
+  "de": "Du hast zwei Optionen."
+ },
  "system": {
   "en": "The system is very simple.",
   "tr": "Sistem çok basit.",
   "de": "Das System ist sehr einfach."
+ },
+ "property": {
+  "en": "He owns a lot of property.",
+  "tr": "Onun çok mülkü var.",
+  "de": "Er besitzt viel Eigentum."
  },
  "shoot": {
   "en": "He shoots the ball at the goal.",
@@ -14611,6 +14456,11 @@
   "en": "The ticket costs ten euros per person.",
   "tr": "Bilet kişi başı on euro.",
   "de": "Die Fahrkarte kostet zehn Euro pro Person."
+ },
+ "youth": {
+  "en": "Youth is a beautiful time.",
+  "tr": "Gençlik güzel bir zamandır.",
+  "de": "Die Jugend ist eine schöne Zeit."
  },
  "scene": {
   "en": "The scene was very funny.",
@@ -14651,6 +14501,11 @@
   "en": "This is our house.",
   "tr": "Bu bizim evimiz.",
   "de": "Das ist unser Haus."
+ },
+ "thus": {
+  "en": "He was late, thus he missed the bus.",
+  "tr": "Geç kaldı, böylece otobüsü kaçırdı.",
+  "de": "Er kam zu spät, daher verpasste er den Bus."
  },
  "safe": {
   "en": "The city is very safe.",
@@ -14777,6 +14632,13 @@
   "tr": "Ne tür müzik seversin?",
   "de": "Welche Sorte Musik magst du?"
  },
+ "method": {
+  "en": "This method works well.",
+  "tr": "Bu yöntem iyi çalışıyor.",
+  "de": "Diese Methode funktioniert gut.",
+  "es": "Este método funciona bien.",
+  "fr": "Cette méthode fonctionne bien."
+ },
  "politics": {
   "en": "He is interested in politics.",
   "tr": "O, siyasetle ilgileniyor.",
@@ -14887,6 +14749,13 @@
   "tr": "Kışın mont giyerim.",
   "de": "Im Winter trage ich einen Mantel."
  },
+ "watch": {
+  "en": "I watch a film at night.",
+  "tr": "Geceleri bir film izlerim.",
+  "de": "Abends schaue ich mir einen Film an.",
+  "es": "Veo una película por la noche.",
+  "fr": "Je regarde un film le soir."
+ },
  "soon": {
   "en": "I will be home soon.",
   "tr": "Yakında evde olacağım.",
@@ -14927,6 +14796,11 @@
   "tr": "Çok güzel bir gündü.",
   "de": "Es war ein solch schöner Tag."
  },
+ "physical": {
+  "en": "Physical exercise is healthy.",
+  "tr": "Fiziksel egzersiz sağlıklıdır.",
+  "de": "Physische Aktivität ist gesund."
+ },
  "natural": {
   "en": "It is a natural process.",
   "tr": "Bu doğal bir süreç.",
@@ -14951,6 +14825,13 @@
   "en": "She needs medical help.",
   "tr": "Onun tıbbi yardıma ihtiyacı var.",
   "de": "Sie braucht medizinische Hilfe."
+ },
+ "short": {
+  "en": "The film is very short.",
+  "tr": "Film çok kısa.",
+  "de": "Der Film ist sehr kurz.",
+  "es": "La película es muy corta.",
+  "fr": "Le film est très court."
  },
  "measure": {
   "en": "Measure the table, please.",
@@ -15072,6 +14953,11 @@
   "tr": "O cevap yanlış.",
   "de": "Diese Antwort ist falsch."
  },
+ "network": {
+  "en": "The network is very slow.",
+  "tr": "Ağ çok yavaş.",
+  "de": "Das Netzwerk ist sehr langsam."
+ },
  "none": {
   "en": "None of them came.",
   "tr": "Hiçbiri gelmedi.",
@@ -15112,6 +14998,13 @@
   "tr": "Biraz çay isterim.",
   "de": "Ich würde gern etwas Tee trinken."
  },
+ "value": {
+  "en": "The value of the house is high.",
+  "tr": "Evin değeri yüksek.",
+  "de": "Der Wert des Hauses ist hoch.",
+  "es": "El valor de la casa es alto.",
+  "fr": "La valeur de la maison est élevée."
+ },
  "outside": {
   "en": "The children play outside.",
   "tr": "Çocuklar dışarıda oynuyor.",
@@ -15121,6 +15014,13 @@
   "en": "We must reduce the cost.",
   "tr": "Maliyeti azaltmalıyız.",
   "de": "Wir müssen die Kosten reduzieren."
+ },
+ "name": {
+  "en": "What is your name?",
+  "tr": "Adın ne?",
+  "de": "Wie lautet dein Name?",
+  "es": "¿Cuál es tu nombre?",
+  "fr": "Quel est ton nom ?"
  },
  "structure": {
   "en": "The structure of the bridge is strong.",
@@ -15162,6 +15062,11 @@
   "tr": "Bu benim çantam.",
   "de": "Das ist meine Tasche."
  },
+ "partner": {
+  "en": "He is my business partner.",
+  "tr": "O benim iş ortağım.",
+  "de": "Er ist mein Geschäftspartner."
+ },
  "whom": {
   "en": "To whom did you give the book?",
   "tr": "Kitabı kime verdin?",
@@ -15197,10 +15102,24 @@
   "tr": "Altıda uyanırım.",
   "de": "Ich stehe um sechs Uhr auf."
  },
+ "process": {
+  "en": "Learning is a slow process.",
+  "tr": "Öğrenmek yavaş bir süreçtir.",
+  "de": "Lernen ist ein langsamer Prozess.",
+  "es": "Aprender es un proceso lento.",
+  "fr": "Apprendre est un processus lent."
+ },
  "reveal": {
   "en": "He revealed the secret.",
   "tr": "O sırrı ortaya çıkardı.",
   "de": "Er deckte das Geheimnis auf."
+ },
+ "paper": {
+  "en": "I need a sheet of paper.",
+  "tr": "Bir kağıda ihtiyacım var.",
+  "de": "Ich brauche ein Blatt Papier.",
+  "es": "Necesito una hoja de papel.",
+  "fr": "J'ai besoin d'une feuille de papier."
  },
  "more": {
   "en": "I want more water.",
@@ -15316,6 +15235,11 @@
   "en": "She has a beautiful voice.",
   "tr": "Onun güzel bir sesi var.",
   "de": "Sie hat eine schöne Stimme."
+ },
+ "occur": {
+  "en": "Accidents occur every day.",
+  "tr": "Kazalar her gün meydana gelir.",
+  "de": "Unfälle geschehen jeden Tag."
  },
  "pressure": {
   "en": "I feel pressure at work.",
@@ -15457,6 +15381,11 @@
   "tr": "Çalışmanı kaydet.",
   "de": "Speichere deine Arbeit."
  },
+ "media": {
+  "en": "The media reports the news.",
+  "tr": "Medya haberleri duyurur.",
+  "de": "Die Medien berichten die Nachrichten."
+ },
  "play": {
   "en": "The children play in the garden.",
   "tr": "Çocuklar bahçede oynuyor.",
@@ -15492,6 +15421,11 @@
   "tr": "Bana bağırmayı bırak.",
   "de": "Hör auf, mich anzuschreien."
  },
+ "military": {
+  "en": "He is in the military.",
+  "tr": "O askeriyede.",
+  "de": "Er ist beim Militär."
+ },
  "themselves": {
   "en": "They did it themselves.",
   "tr": "Bunu kendileri yaptı.",
@@ -15511,6 +15445,13 @@
   "en": "Tell me the truth.",
   "tr": "Bana doğruyu söyle.",
   "de": "Sag mir die Wahrheit."
+ },
+ "source": {
+  "en": "The river is a source of water.",
+  "tr": "Nehir bir su kaynağıdır.",
+  "de": "Der Fluss ist eine Wasserquelle.",
+  "es": "El río es una fuente de agua.",
+  "fr": "La rivière est une source d'eau."
  },
  "test": {
   "en": "We have a test tomorrow.",
@@ -15752,6 +15693,13 @@
   "tr": "Evde kalmayı tercih ederim.",
   "de": "Ich bleibe eher zu Hause."
  },
+ "policy": {
+  "en": "The company has a new policy.",
+  "tr": "Şirketin yeni bir politikası var.",
+  "de": "Die Firma hat eine neue Richtlinie.",
+  "es": "La empresa tiene una nueva política.",
+  "fr": "L'entreprise a une nouvelle politique."
+ },
  "others": {
   "en": "Help others when you can.",
   "tr": "Yapabildiğinde başkalarına yardım et.",
@@ -15761,6 +15709,11 @@
   "en": "The rate of growth is high.",
   "tr": "Büyüme oranı yüksek.",
   "de": "Die Wachstumsrate ist hoch."
+ },
+ "significant": {
+  "en": "There is a significant difference.",
+  "tr": "Önemli bir fark var.",
+  "de": "Es gibt einen bedeutsamen Unterschied."
  },
  "represent": {
   "en": "The flag represents our country.",
@@ -15791,6 +15744,13 @@
   "en": "Thank you for your support.",
   "tr": "Desteğin için teşekkürler.",
   "de": "Danke für deine Unterstützung."
+ },
+ "sister": {
+  "en": "My sister is a nurse.",
+  "tr": "Kız kardeşim hemşire.",
+  "de": "Meine Schwester ist Krankenschwester.",
+  "es": "Mi hermana es enfermera.",
+  "fr": "Ma sœur est infirmière."
  },
  "onto": {
   "en": "The cat jumped onto the table.",
@@ -15877,6 +15837,13 @@
   "tr": "Bu gerçek altın mı?",
   "de": "Ist das echtes Gold?"
  },
+ "phone": {
+  "en": "My phone is on the table.",
+  "tr": "Telefonum masanın üstünde.",
+  "de": "Mein Telefon liegt auf dem Tisch.",
+  "es": "Mi teléfono está sobre la mesa.",
+  "fr": "Mon téléphone est sur la table."
+ },
  "period": {
   "en": "The period of the course is three months.",
   "tr": "Kursun süresi üç ay.",
@@ -15887,10 +15854,22 @@
   "tr": "Bir otelde kalıyoruz.",
   "de": "Wir bleiben in einem Hotel."
  },
+ "standard": {
+  "en": "This is the standard price.",
+  "tr": "Bu standart fiyat.",
+  "de": "Das ist der Standardpreis.",
+  "es": "Este es el precio estándar.",
+  "fr": "C'est le prix standard."
+ },
  "start": {
   "en": "The lesson starts at nine.",
   "tr": "Ders dokuzda başlıyor.",
   "de": "Der Unterricht startet um neun Uhr."
+ },
+ "trade": {
+  "en": "The country has strong trade.",
+  "tr": "Ülkenin güçlü bir ticareti var.",
+  "de": "Das Land hat starken Handel."
  },
  "third": {
   "en": "This is my third visit.",
@@ -15911,6 +15890,13 @@
   "en": "Don't mention it.",
   "tr": "Lafı bile olmaz.",
   "de": "Erwähne es nicht."
+ },
+ "trip": {
+  "en": "We went on a trip.",
+  "tr": "Bir geziye çıktık.",
+  "de": "Wir haben eine Reise gemacht.",
+  "es": "Hicimos un viaje.",
+  "fr": "Nous avons fait un voyage."
  },
  "trouble": {
   "en": "I am in trouble.",
@@ -16016,6 +16002,13 @@
   "en": "She is a nice person.",
   "tr": "O iyi bir insan.",
   "de": "Sie ist ein netter Mensch."
+ },
+ "view": {
+  "en": "The view from the hotel is great.",
+  "tr": "Otelden manzara harika.",
+  "de": "Die Aussicht vom Hotel ist toll.",
+  "es": "La vista desde el hotel es genial.",
+  "fr": "La vue depuis l'hôtel est superbe."
  },
  "when": {
   "en": "When do you arrive?",
@@ -16141,6 +16134,13 @@
   "en": "Try this cake.",
   "tr": "Bu pastayı dene.",
   "de": "Versuch diesen Kuchen."
+ },
+ "son": {
+  "en": "Their son is ten years old.",
+  "tr": "Onların oğlu on yaşında.",
+  "de": "Ihr Sohn ist zehn Jahre alt.",
+  "es": "Su hijo tiene diez años.",
+  "fr": "Leur fils a dix ans."
  },
  "page": {
   "en": "Open the book on page ten.",

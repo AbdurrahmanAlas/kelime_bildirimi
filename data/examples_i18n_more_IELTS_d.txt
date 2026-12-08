@@ -1,9 +1,7 @@
 abuse|Drogenmissbrauch ist ein ernstes Problem.||
 academic|Sie hat eine akademische Laufbahn.||
 addiction|Handysucht nimmt zu.||
-administration|Die Schulverwaltung traf eine Entscheidung.||
 advertise|Firmen werben im Fernsehen.||
-advertisement|Die Werbung war sehr clever.||
 aging population|Eine alternde Bevölkerung belastet das Gesundheitssystem.||
 alcohol|Alkohol ist im Park verboten.||
 allowance|Kinder bekommen wöchentlich Taschengeld.||
@@ -12,7 +10,6 @@ appliance|Moderne Haushaltsgeräte sparen Zeit.||
 artificial|Künstliche Intelligenz entwickelt sich schnell.||
 athlete|Der Sportler trainierte jeden Tag.||
 attendance|Die Anwesenheit bei den Vorlesungen ist schlecht.||
-audience|Das Publikum klatschte laut.||
 automation|Automatisierung senkt die Arbeitskosten.||
 birth rate|Die Geburtenrate sinkt.||
 boredom|Langeweile kann zu schlechten Gewohnheiten führen.||
@@ -25,17 +22,13 @@ colony|Die Insel war einst eine Kolonie.||
 community service|Er leistete Gemeinschaftsdienst als Strafe.||
 competitor|Unser Hauptkonkurrent senkte seine Preise.||
 complaint|Sie reichte eine Beschwerde über den Lärm ein.||
-consumption|Der Energieverbrauch steigt.||
 contaminate|Chemikalien verunreinigten den Fluss.||
 council|Der Stadtrat genehmigte den Plan.||
 creativity|Kunst fördert Kreativität.||
-criminal|Der Verbrecher wurde festgenommen.||
-cultural|Die Stadt hat ein reiches kulturelles Leben.||
 currency|Die lokale Währung ist die Lira.||
 customs|Wir kamen schnell durch den Zoll.||
 cut down|Versuche, weniger Zucker zu essen.||
 dairy|Milchprodukte sind reich an Kalzium.||
-degree|Er hat einen Abschluss in Ingenieurwesen.||
 density|Die Stadt hat eine hohe Bevölkerungsdichte.||
 dependence|Die Abhängigkeit vom Öl ist riskant.||
 deposit|Du musst eine Kaution zahlen.||
@@ -49,19 +42,15 @@ earnings|Die durchschnittlichen Einkünfte sind gestiegen.||
 economic growth|Das Wirtschaftswachstum verlangsamte sich.||
 emergency|Rufe im Notfall die 112 an.||
 employer|Der Arbeitgeber bot ein gutes Gehalt an.||
-enrollment|Die Einschreibung beginnt im September.||
 entertainment|Die Stadt bietet viel Unterhaltung.||
 entrepreneur|Sie ist eine junge Unternehmerin.||
 equality|Gleichheit ist ein Grundrecht.||
-equipment|Das Labor hat moderne Ausrüstung.||
 expenditure|Die Staatsausgaben stiegen.||
 exploration|Die Raumforschung ist teuer.||
 export|Öl ist das wichtigste Exportgut.||
 extinction|Viele Arten sind vom Aussterben bedroht.||
-facility|Die Stadt hat eine neue Sporteinrichtung.||
 fare|Die Fahrpreise stiegen.||
 fertilizer|Landwirte verwenden Dünger, um Pflanzen anzubauen.||
-fine|Er zahlte eine Strafe fürs Rasen.||
 flexible hours|Die Stelle bietet flexible Arbeitszeiten.||
 forecast|Experten sagen ein langsames Wachstum voraus.||
 fossil|Sie fanden ein Fossil eines Fisches.||

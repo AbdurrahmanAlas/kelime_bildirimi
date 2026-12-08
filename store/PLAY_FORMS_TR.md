@@ -34,7 +34,7 @@ Kategori: **Referans, haber veya eğitim**. Şiddet, cinsellik, kumar, uyuşturu
 - **Kullanıcı veri silme talep edebilir mi:** Uygulama hesap tutmadığı için "Hayır, hesap yok" olarak belirt ve gizlilik politikasına bağlantı ver.
 
 ## Uygulama içi ürün
-- Ürün kimliği: `kelime_pro` (tek seferlik, "Kelime Pro": tüm seviyeler + reklamsız).
+- Ürün kimliği: `kelime_pro` (tek seferlik "Ömür boyu Pro": tüm seviyeler + reklamsız). İsteğe bağlı: abonelik `kelime_pro_yearly` (yıllık). Ayrıntı: `store/FIYATLANDIRMA_TR.md`.
 - Fiyatı sen belirlersin.
 
 ## Mağaza sayfası

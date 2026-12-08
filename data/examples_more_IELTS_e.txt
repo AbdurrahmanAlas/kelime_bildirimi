@@ -1,5 +1,4 @@
 hazard|Smoking is a health hazard.|Sigara sağlık için bir tehlikedir.
-hygiene|Good hygiene prevents disease.|İyi hijyen hastalıkları önler.
 illiteracy|Illiteracy is still a problem in some countries.|Okuma yazma bilmemek bazı ülkelerde hâlâ bir sorun.
 import|The country relies on food imports.|Ülke gıda ithalatına bağımlı.
 inhabitant|The town has ten thousand inhabitants.|Kasabanın on bin sakini var.
@@ -9,7 +8,6 @@ intelligence|Intelligence is not only about grades.|Zekâ yalnızca notlarla ilg
 jury|The jury found him guilty.|Jüri onu suçlu buldu.
 labour market|The labour market is competitive.|İşgücü piyasası rekabetçi.
 leisure|People have more leisure time today.|İnsanların bugün daha çok boş zamanı var.
-lifespan|The average lifespan has increased.|Ortalama ömür arttı.
 livestock|Farmers keep livestock.|Çiftçiler çiftlik hayvanı besler.
 logging|Illegal logging destroys forests.|Yasa dışı ağaç kesimi ormanları yok eder.
 low-income|Low-income families need support.|Düşük gelirli ailelerin desteğe ihtiyacı var.
@@ -36,12 +34,9 @@ parliament|Parliament passed the new law.|Parlamento yeni yasayı kabul etti.
 passenger|The bus carries fifty passengers.|Otobüs elli yolcu taşıyor.
 pesticide|Pesticides can harm wildlife.|Böcek ilaçları yaban hayatına zarar verebilir.
 pharmacy|The pharmacy is open all night.|Eczane bütün gece açık.
-physical|Regular physical activity is important.|Düzenli fiziksel aktivite önemlidir.
-prejudice|Prejudice is hard to overcome.|Önyargıyı yenmek zordur.
 preservation|The preservation of old buildings is costly.|Eski binaların korunması pahalıdır.
 preschool|Preschool prepares children for school.|Okul öncesi çocukları okula hazırlar.
 promotion|She got a promotion last month.|Geçen ay terfi aldı.
-property|Property prices are rising.|Mülk fiyatları yükseliyor.
 prosperity|Education brings prosperity.|Eğitim refah getirir.
 public health|Public health has improved.|Halk sağlığı iyileşti.
 qualification|She has the right qualifications for the job.|İş için doğru niteliklere sahip.
@@ -50,13 +45,11 @@ recruitment|Recruitment takes several weeks.|İşe alım birkaç hafta sürer.
 rehabilitation|Rehabilitation helps prisoners return to society.|Rehabilitasyon mahkûmların topluma dönmesine yardım eder.
 remedy|There is no easy remedy.|Kolay bir çare yok.
 rent|Rent is very high in the city.|Şehirde kira çok yüksek.
-reservoir|The reservoir supplies the city with water.|Baraj gölü şehre su sağlıyor.
 resident|Residents complained about the noise.|Sakinler gürültüden şikâyet etti.
 retail|She works in retail.|Perakende sektöründe çalışıyor.
 retirement|He enjoys his retirement.|Emekliliğinin tadını çıkarıyor.
 rubbish|Don't leave rubbish on the beach.|Plajda çöp bırakma.
 rural area|Rural areas lack public services.|Kırsal bölgelerde kamu hizmetleri yetersiz.
-satellite|The satellite orbits the Earth.|Uydu Dünya'nın etrafında döner.
 savings|She spent all her savings.|Tüm birikimini harcadı.
 sector|The service sector is growing.|Hizmet sektörü büyüyor.
 self-employed|He is self-employed.|O serbest çalışıyor.
@@ -64,19 +57,13 @@ shift work|Shift work affects sleep.|Vardiyalı çalışma uykuyu etkiler.
 skyscraper|The city has many skyscrapers.|Şehirde birçok gökdelen var.
 slum|Millions live in slums.|Milyonlarca kişi gecekondu bölgelerinde yaşıyor.
 social media|Social media connects people.|Sosyal medya insanları birbirine bağlar.
-species|Many species are in danger.|Birçok tür tehlikede.
 stability|Political stability attracts investors.|Siyasi istikrar yatırımcıları çeker.
-stereotype|The film challenges stereotypes.|Film kalıp yargılara meydan okuyor.
 supermarket|The supermarket is open until ten.|Süpermarket ona kadar açık.
 supply|The city has a safe water supply.|Şehrin güvenli bir su kaynağı var.
 tenant|The tenant paid the rent late.|Kiracı kirayı geç ödedi.
 textbook|Students buy textbooks each year.|Öğrenciler her yıl ders kitabı alır.
-tourism|Tourism is vital for the island.|Turizm ada için hayati önem taşır.
-trade|Trade between the two countries grew.|İki ülke arasındaki ticaret büyüdü.
-transport|Public transport is cheap here.|Burada toplu ulaşım ucuz.
 unemployed|Many young people are unemployed.|Birçok genç işsiz.
 unemployment benefit|He receives unemployment benefit.|İşsizlik maaşı alıyor.
 utility|Utility bills are high in winter.|Kış aylarında fatura yüksek gelir.
 waste|We produce too much waste.|Çok fazla atık üretiyoruz.
-wealth|Wealth is not evenly shared.|Zenginlik eşit paylaşılmıyor.
 welfare state|The welfare state supports the poor.|Refah devleti yoksulları destekler.

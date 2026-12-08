@@ -1,48 +1,48 @@
-analysis|análisis|analyse|El análisis muestra una tendencia clara.|L'analyse montre une tendance claire.
+analysis|análisis|analyse|El análisis muestra un resultado claro.|L'analyse montre un résultat clair.
 baby|bebé|bébé|El bebé está durmiendo.|Le bébé dort.
-employee|empleado|employé|La empresa tiene cincuenta empleados.|L'entreprise a cinquante employés.
-majority|mayoría|majorité|La mayoría votó a favor.|La majorité a voté pour.
-industry|industria|industrie|La industria del automóvil emplea a mucha gente.|L'industrie automobile emploie beaucoup de gens.
-boy|niño|garçon|El niño juega con una pelota.|Le garçon joue avec un ballon.
-brother|hermano|frère|Mi hermano es alto.|Mon frère est grand.
-impact|impacto|impact|El impacto en los precios fue enorme.|L'impact sur les prix a été énorme.
+employee|empleado|employé|Es un empleado nuevo.|C'est un nouvel employé.
+majority|mayoría|majorité|La mayoría de la gente está de acuerdo.|La majorité des gens sont d'accord.
+industry|industria|industrie|La industria del automóvil es grande.|L'industrie automobile est importante.
+boy|niño|garçon|El niño tiene nueve años.|Le garçon a neuf ans.
+brother|hermano|frère|Mi hermano vive en Alemania.|Mon frère habite en Allemagne.
+impact|impacto|impact|La película tuvo un gran impacto en mí.|Le film a eu un grand impact sur moi.
 factor|factor|facteur|El precio es un factor importante.|Le prix est un facteur important.
-cup|taza|tasse|Ella bebe té en una taza.|Elle boit du thé dans une tasse.
-concern|preocupación|inquiétude|Hay una preocupación creciente por los precios.|Il y a une inquiétude croissante au sujet des prix.
-campaign|campaña|campagne|Lanzaron una campaña contra el desperdicio.|Ils ont lancé une campagne contre le gaspillage.
-career|carrera|carrière|Ella quiere una carrera en medicina.|Elle veut faire carrière dans la médecine.
-girl|niña|fille|La niña lee un libro.|La fille lit un livre.
-daughter|hija|fille|Su hija va a la escuela.|Sa fille va à l'école.
-box|caja|boîte|La caja está en el estante.|La boîte est sur l'étagère.
-challenge|desafío|défi|Aprender alemán es un desafío.|Apprendre l'allemand est un défi.
-kitchen|cocina|cuisine|Mi madre está en la cocina.|Ma mère est dans la cuisine.
-debate|debate|débat|El debate duró dos horas.|Le débat a duré deux heures.
-event|evento|événement|El evento empieza a las siete.|L'événement commence à sept heures.
+cup|taza|tasse|Bebo una taza de café.|Je bois une tasse de café.
+concern|preocupación|inquiétude|La seguridad es nuestra principal preocupación.|La sécurité est notre principale préoccupation.
+campaign|campaña|campagne|Han iniciado una nueva campaña.|Ils ont lancé une nouvelle campagne.
+career|carrera|carrière|Ella tiene una carrera exitosa.|Elle a une carrière réussie.
+girl|niña|fille|La niña está leyendo un libro.|La fille lit un livre.
+daughter|hija|fille|Su hija tiene cinco años.|Leur fille a cinq ans.
+box|caja|boîte|La caja está vacía.|La boîte est vide.
+challenge|desafío|défi|Es un gran desafío.|C'est un grand défi.
+kitchen|cocina|cuisine|Ella está en la cocina.|Elle est dans la cuisine.
+debate|debate|débat|Tienen un debate cada semana.|Ils ont un débat chaque semaine.
+event|evento|événement|El evento empieza a las ocho.|L'événement commence à huit heures.
 interview|entrevista|entretien|Mañana tengo una entrevista de trabajo.|J'ai un entretien d'embauche demain.
-issue|asunto|problème|El cambio climático es un problema global.|Le changement climatique est un problème mondial.
-chance|oportunidad|chance|Dale una segunda oportunidad.|Donne-lui une deuxième chance.
-full|lleno|plein|El vaso está lleno.|Le verre est plein.
-ball|pelota|ballon|Él patea la pelota.|Il frappe le ballon.
+issue|asunto|problème|Es un asunto importante.|C'est un sujet important.
+chance|oportunidad|chance|Es tu última oportunidad.|C'est ta dernière chance.
+full|lleno|plein|El autobús está lleno.|Le bus est plein.
+ball|pelota|ballon|El niño patea la pelota.|L'enfant frappe le ballon.
 consumer|consumidor|consommateur|Los consumidores quieren precios más bajos.|Les consommateurs veulent des prix plus bas.
-foreign|extranjero|étranger|Ella habla tres idiomas extranjeros.|Elle parle trois langues étrangères.
+foreign|extranjero|étranger|Ella habla un idioma extranjero.|Elle parle une langue étrangère.
 approach|enfoque|approche|Necesitamos un nuevo enfoque.|Nous avons besoin d'une nouvelle approche.
 benefit|beneficio|avantage|El ejercicio tiene muchos beneficios.|L'exercice a de nombreux avantages.
 age|edad|âge|¿Cuál es tu edad?|Quel âge as-tu ?
-method|método|méthode|Este método ahorra mucho tiempo.|Cette méthode fait gagner beaucoup de temps.
-watch|reloj de pulsera|montre|Él tiene un reloj nuevo.|Il a une nouvelle montre.
-short|corto|court|La película es corta.|Le film est court.
-value|valor|valeur|La honestidad es un valor importante.|L'honnêteté est une valeur importante.
-name|nombre|nom|Mi nombre es Ali.|Je m'appelle Ali.
+method|método|méthode|Este método funciona bien.|Cette méthode fonctionne bien.
+watch|mirar, ver|regarder|Veo una película por la noche.|Je regarde un film le soir.
+short|corto|court|La película es muy corta.|Le film est très court.
+value|valor|valeur|El valor de la casa es alto.|La valeur de la maison est élevée.
+name|nombre|nom|¿Cuál es tu nombre?|Quel est ton nom ?
 process|proceso|processus|Aprender es un proceso lento.|Apprendre est un processus lent.
 paper|papel|papier|Necesito una hoja de papel.|J'ai besoin d'une feuille de papier.
-source|fuente|source|Comprueba siempre tus fuentes.|Vérifie toujours tes sources.
-policy|política|politique|La empresa tiene una política estricta.|L'entreprise a une politique stricte.
-sister|hermana|sœur|A mi hermana le gusta la música.|Ma sœur aime la musique.
+source|fuente|source|El río es una fuente de agua.|La rivière est une source d'eau.
+policy|política|politique|La empresa tiene una nueva política.|L'entreprise a une nouvelle politique.
+sister|hermana|sœur|Mi hermana es enfermera.|Ma sœur est infirmière.
 phone|teléfono|téléphone|Mi teléfono está sobre la mesa.|Mon téléphone est sur la table.
-standard|estándar|norme|El nivel del servicio es alto.|Le niveau de service est élevé.
-trip|viaje|excursion|Hicimos un viaje a la costa.|Nous avons fait une excursion à la côte.
+standard|estándar|norme|Este es el precio estándar.|C'est le prix standard.
+trip|viaje|excursion|Hicimos un viaje.|Nous avons fait un voyage.
 view|vista|vue|La vista desde el hotel es genial.|La vue depuis l'hôtel est superbe.
-son|hijo|fils|Su hijo tiene cinco años.|Leur fils a cinq ans.
+son|hijo|fils|Su hijo tiene diez años.|Leur fils a dix ans.
 chicken|pollo|poulet|El pollo está muy rico.|Le poulet est très bon.
 salad|ensalada|salade|Ella prepara una ensalada fresca.|Elle prépare une salade fraîche.
 juice|zumo|jus|Él bebe zumo de naranja.|Il boit du jus d'orange.

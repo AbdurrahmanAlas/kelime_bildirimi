@@ -5,14 +5,10 @@ interact|Kinder interagieren durch Spiel.||
 internal|Die Firma hat eine interne Prüfung.||
 invest|Sie investierte in ein kleines Unternehmen.||
 investigate|Die Polizei untersucht das Verbrechen.||
-involve|Die Arbeit beinhaltet viele Reisen.||
-item|Überprüfe jeden Punkt auf der Liste.||
-job|Er hat eine neue Arbeit gefunden.||
 journal|Der Artikel erschien in einer Fachzeitschrift.||
 label|Lies das Etikett sorgfältig.||
 labor|Die Arbeitskosten sind gestiegen.||
 layer|Es gibt eine dünne Eisschicht.||
-legal|Es ist nicht legal, hier zu parken.||
 legislation|Neue Gesetzgebung schützt Verbraucher.||
 levy|Der Staat erhob eine neue Steuer.||
 liberal|Sie hat liberale Ansichten.||
@@ -21,7 +17,6 @@ likelihood|Es besteht eine hohe Regenwahrscheinlichkeit.||
 link|Es gibt eine Verbindung zwischen Ernährung und Gesundheit.||
 locate|Die Polizei fand das vermisste Kind.||
 logic|Seinem Argument fehlt die Logik.||
-maintain|Es ist schwer, gute Gewohnheiten aufrechtzuerhalten.||
 major|Das ist ein großes Problem.||
 manipulate|Er versuchte, die Ergebnisse zu manipulieren.||
 margin|Die Gewinnspanne ist klein.||
@@ -29,16 +24,13 @@ mass|Eine Menschenmasse versammelte sich.||
 mature|Sie ist sehr reif für ihr Alter.||
 maximum|Die Höchstgeschwindigkeit beträgt 90 km/h.||
 mechanism|Das Schloss hat einen einfachen Mechanismus.||
-media|Die Medien berichteten schnell über die Nachricht.||
 mental|Schlaf ist wichtig für die psychische Gesundheit.||
-military|Er trat mit achtzehn dem Militär bei.||
 minimal|Der Schaden war minimal.||
 minimize|Wir müssen die Risiken minimieren.||
 minimum|Das Mindestalter beträgt achtzehn.||
 ministry|Das Ministerium kündigte neue Regeln an.||
 mode|Stelle das Handy auf lautlos.||
 modify|Sie änderten den ursprünglichen Entwurf.||
-network|Das Netzwerk ist ausgefallen.||
 norm|Das ist hier die soziale Norm.||
 objective|Das Hauptziel ist es, Geld zu sparen.||
 obtain|Er beschaffte die Informationen online.||
@@ -46,10 +38,8 @@ obvious|Die Antwort ist offensichtlich.||
 occupy|Das Zimmer ist besetzt.||
 offset|Einsparungen gleichen die höheren Kosten aus.||
 ongoing|Die Ermittlungen laufen noch.||
-option|Du hast zwei Optionen.||
 orient|Der Kurs ist praxisorientiert.||
 output|Die Fabrikproduktion stieg.||
 overall|Insgesamt waren die Ergebnisse gut.||
 overlap|Die beiden Kurse überschneiden sich.||
 parameter|Stelle die Parameter sorgfältig ein.||
-partner|Er ist mein Geschäftspartner.||

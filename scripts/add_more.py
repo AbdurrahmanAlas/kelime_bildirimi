@@ -6,6 +6,8 @@ Sonra: python3 scripts/build_examples.py
 """
 import json, glob, os
 words = json.load(open('data/words.json', encoding='utf-8'))
+# Eklemelerden önce var olan kelimelerin kendi (tutarlı, çok dilli) cümleleri korunur; ek dosyalardaki cümleler onların üstüne yazılmaz.
+original = set(json.load(open('data/original_keys.json', encoding='utf-8')))
 seen = {w['en'].lower() for w in words}
 idx = {w['en'].lower(): w for w in words}
 for path in sorted(glob.glob('data/more/*.txt')):
@@ -23,7 +25,8 @@ for path in sorted(glob.glob('data/more/*.txt')):
                 idx[en.lower()]['level'] = lv; moved += 1
             elif idx[en.lower()]['level'] != lv:
                 skipped.append(en); continue
-            ex.append(f'{en}|{s_en}|{s_tr}'); i18n.append(f'{en}|{s_de}||')
+            if en.lower() not in original:
+                ex.append(f'{en}|{s_en}|{s_tr}'); i18n.append(f'{en}|{s_de}||')
             continue
         seen.add(en.lower())
         nw = {'tr': tr, 'en': en, 'de': de, 'level': lv}; words.append(nw); idx[en.lower()] = nw

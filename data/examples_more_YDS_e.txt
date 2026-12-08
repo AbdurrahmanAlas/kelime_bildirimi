@@ -5,14 +5,10 @@ interact|Children interact through play.|Çocuklar oyun yoluyla etkileşim kurar
 internal|The company has an internal audit.|Şirketin bir iç denetimi var.
 invest|She invested in a small business.|Küçük bir işe yatırım yaptı.
 investigate|Police are investigating the crime.|Polis suçu soruşturuyor.
-involve|The job involves a lot of travel.|İş çok seyahat içeriyor.
-item|Check each item on the list.|Listedeki her maddeyi kontrol et.
-job|He found a new job.|Yeni bir iş buldu.
 journal|The article appeared in a scientific journal.|Makale bilimsel bir dergide yayımlandı.
 label|Read the label carefully.|Etiketi dikkatle oku.
 labor|Labor costs have increased.|İş gücü maliyetleri arttı.
 layer|There is a thin layer of ice.|İnce bir buz tabakası var.
-legal|It is not legal to park here.|Buraya park etmek yasal değil.
 legislation|New legislation protects consumers.|Yeni mevzuat tüketicileri koruyor.
 levy|The state levied a new tax.|Devlet yeni bir vergi koydu.
 liberal|She has liberal views.|Özgürlükçü görüşleri var.
@@ -21,7 +17,6 @@ likelihood|There is a high likelihood of rain.|Yağmur olasılığı yüksek.
 link|There is a link between diet and health.|Beslenme ile sağlık arasında bir bağlantı var.
 locate|Police located the missing child.|Polis kayıp çocuğu buldu.
 logic|His argument lacks logic.|Savunmasında mantık eksik.
-maintain|It is hard to maintain good habits.|İyi alışkanlıkları sürdürmek zor.
 major|This is a major problem.|Bu büyük bir sorun.
 manipulate|He tried to manipulate the results.|Sonuçları manipüle etmeye çalıştı.
 margin|The profit margin is small.|Kâr marjı küçük.
@@ -29,16 +24,13 @@ mass|A mass of people gathered.|Bir insan kitlesi toplandı.
 mature|She is very mature for her age.|Yaşına göre çok olgun.
 maximum|The maximum speed is 90 km/h.|Azami hız 90 km/saat.
 mechanism|The lock has a simple mechanism.|Kilidin basit bir mekanizması var.
-media|The media reported the news quickly.|Medya haberi hızla duyurdu.
 mental|Sleep is important for mental health.|Uyku zihinsel sağlık için önemlidir.
-military|He joined the military at eighteen.|On sekiz yaşında orduya katıldı.
 minimal|The damage was minimal.|Hasar çok azdı.
 minimize|We must minimize the risks.|Riskleri en aza indirmeliyiz.
 minimum|The minimum age is eighteen.|Asgari yaş on sekizdir.
 ministry|The ministry announced new rules.|Bakanlık yeni kurallar açıkladı.
 mode|Switch the phone to silent mode.|Telefonu sessiz moda al.
 modify|They modified the original design.|Orijinal tasarımı değiştirdiler.
-network|The network is down.|Ağ çalışmıyor.
 norm|It is the social norm here.|Burada toplumsal norm bu.
 objective|The main objective is to save money.|Ana amaç para biriktirmek.
 obtain|He obtained the information online.|Bilgiyi internetten elde etti.
@@ -46,10 +38,8 @@ obvious|The answer is obvious.|Cevap açık.
 occupy|The room is occupied.|Oda dolu.
 offset|Savings offset the higher costs.|Tasarruflar yüksek maliyetleri dengeliyor.
 ongoing|The investigation is ongoing.|Soruşturma sürüyor.
-option|You have two options.|İki seçeneğin var.
 orient|The course is oriented toward practice.|Kurs uygulamaya yönelik.
 output|Factory output increased.|Fabrika üretimi arttı.
 overall|Overall, the results were good.|Genel olarak sonuçlar iyiydi.
 overlap|The two courses overlap.|İki ders örtüşüyor.
 parameter|Set the parameters carefully.|Parametreleri dikkatle ayarla.
-partner|He is my business partner.|O benim iş ortağım.

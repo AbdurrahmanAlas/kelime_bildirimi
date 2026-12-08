@@ -1,62 +1,35 @@
 define|Scientists define the term differently.|Bilim insanları terimi farklı tanımlar.
-demonstrate|The teacher demonstrated the experiment.|Öğretmen deneyi gösterdi.
 deny|He denied taking the money.|Parayı almayı inkâr etti.
 depend|Success depends on hard work.|Başarı çok çalışmaya bağlıdır.
-design|She designs furniture.|Mobilya tasarlıyor.
-despite|Despite the rain, the match continued.|Yağmura rağmen maç devam etti.
-detect|The device detects smoke.|Cihaz dumanı saptar.
 device|This device saves energy.|Bu aygıt enerji tasarrufu sağlar.
-devote|He devoted his life to science.|Hayatını bilime adadı.
 differ|Opinions differ on this point.|Bu konuda görüşler farklıdır.
 dimension|Consider the social dimension too.|Toplumsal boyutu da düşün.
 discriminate|It is illegal to discriminate against workers.|İşçilere ayrımcılık yapmak yasa dışıdır.
 display|The museum displays old coins.|Müze eski sikkeleri sergiliyor.
 dominant|English is the dominant language here.|Burada baskın dil İngilizcedir.
-domestic|Domestic sales fell last year.|Yurt içi satışlar geçen yıl düştü.
 draft|Please read my first draft.|Lütfen ilk taslağımı oku.
 dramatic|There was a dramatic rise in prices.|Fiyatlarda çarpıcı bir artış oldu.
 edit|She edits scientific articles.|Bilimsel makaleleri düzenliyor.
 element|Trust is a key element of friendship.|Güven, arkadaşlığın temel unsurudur.
-emphasize|The report emphasizes safety.|Rapor güvenliği vurguluyor.
 enable|Technology enables us to work from home.|Teknoloji evden çalışmamıza olanak verir.
 encounter|We encountered a bear on the trail.|Patikada bir ayıyla karşılaştık.
-estimate|The estimate was too low.|Tahmin çok düşüktü.
 ethnic|The city has many ethnic groups.|Şehirde birçok etnik grup var.
 eventually|Eventually, he found a job.|Sonunda bir iş buldu.
 evolution|Darwin studied evolution.|Darwin evrimi inceledi.
-exclude|The price excludes delivery.|Fiyat teslimatı kapsamaz.
 execute|They executed the plan perfectly.|Planı kusursuz uyguladılar.
 exhibit|The gallery exhibits modern art.|Galeri modern sanat sergiliyor.
-expand|The company plans to expand.|Şirket büyümeyi planlıyor.
-expert|She is an expert in genetics.|O genetik uzmanı.
-exploit|Some companies exploit workers.|Bazı şirketler işçileri sömürür.
-expose|The journalist exposed the scandal.|Gazeteci skandalı açığa çıkardı.
-external|External factors affect sales.|Dış etkenler satışları etkiler.
-facilitate|Technology facilitates learning.|Teknoloji öğrenmeyi kolaylaştırır.
-federal|The federal government made the decision.|Federal hükümet kararı verdi.
 fee|There is a small entry fee.|Küçük bir giriş ücreti var.
 file|Save the file before closing.|Kapatmadan önce dosyayı kaydet.
 finance|She works in finance.|Finans alanında çalışıyor.
-flexible|The schedule is flexible.|Program esnek.
-focus|Focus on the main points.|Ana noktalara odaklan.
 format|Check the file format.|Dosya biçimini kontrol et.
 formula|There is no magic formula for success.|Başarı için sihirli bir formül yok.
 foundation|Education is the foundation of society.|Eğitim toplumun temelidir.
 function|The heart has an important function.|Kalbin önemli bir işlevi var.
-fund|The state funds the research.|Devlet araştırmayı finanse ediyor.
-generate|Wind turbines generate electricity.|Rüzgâr türbinleri elektrik üretir.
 global|Climate change is a global problem.|İklim değişikliği küresel bir sorundur.
-grant|The bank granted him a loan.|Banka ona kredi verdi.
-guarantee|We guarantee fast delivery.|Hızlı teslimat garanti ediyoruz.
 guideline|Follow the safety guidelines.|Güvenlik yönergelerini izle.
 highlight|The report highlights key problems.|Rapor temel sorunları vurguluyor.
 hypothesis|His hypothesis was proved right.|Varsayımı doğru çıktı.
-identify|Police identified the suspect.|Polis şüpheliyi belirledi.
-ignore|Don't ignore the warning signs.|Uyarı işaretlerini görmezden gelme.
-image|The company has a good public image.|Şirketin kamuoyunda iyi bir imajı var.
-impose|The state imposed new taxes.|Devlet yeni vergiler getirdi.
 index|The book has a useful index.|Kitabın yararlı bir dizini var.
-individual|Every individual has rights.|Her bireyin hakları vardır.
 initial|The initial results were good.|İlk sonuçlar iyiydi.
 initiate|The government initiated reforms.|Hükümet reformlar başlattı.
 injure|He injured his leg playing football.|Futbol oynarken bacağını yaraladı.

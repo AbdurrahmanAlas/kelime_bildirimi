@@ -1,9 +1,7 @@
 abuse|Drug abuse is a serious problem.|Uyuşturucu kullanımı ciddi bir sorundur.
 academic|She has an academic career.|Akademik bir kariyeri var.
 addiction|Phone addiction is increasing.|Telefon bağımlılığı artıyor.
-administration|The school administration made a decision.|Okul yönetimi bir karar aldı.
 advertise|Companies advertise on television.|Şirketler televizyonda reklam yapar.
-advertisement|The advertisement was very clever.|Reklam çok zekiceydi.
 aging population|An aging population puts pressure on health care.|Yaşlanan nüfus sağlık hizmetlerine baskı yapar.
 alcohol|Alcohol is banned in the park.|Parkta alkol yasak.
 allowance|Children get a weekly allowance.|Çocuklar haftalık harçlık alır.
@@ -12,7 +10,6 @@ appliance|Modern appliances save time.|Modern ev aletleri zaman kazandırır.
 artificial|Artificial intelligence is developing fast.|Yapay zekâ hızla gelişiyor.
 athlete|The athlete trained every day.|Sporcu her gün antrenman yaptı.
 attendance|Attendance at lectures is poor.|Derslere devam düşük.
-audience|The audience applauded loudly.|Seyirci yüksek sesle alkışladı.
 automation|Automation reduces labor costs.|Otomasyon iş gücü maliyetini azaltır.
 birth rate|The birth rate is falling.|Doğum oranı düşüyor.
 boredom|Boredom can lead to bad habits.|Can sıkıntısı kötü alışkanlıklara yol açabilir.
@@ -25,17 +22,13 @@ colony|The island was once a colony.|Ada bir zamanlar koloniydi.
 community service|He did community service as punishment.|Ceza olarak toplum hizmeti yaptı.
 competitor|Our main competitor lowered its prices.|Ana rakibimiz fiyatlarını düşürdü.
 complaint|She made a complaint about the noise.|Gürültü hakkında şikâyette bulundu.
-consumption|Energy consumption is rising.|Enerji tüketimi artıyor.
 contaminate|Chemicals contaminated the river.|Kimyasallar nehri kirletti.
 council|The city council approved the plan.|Belediye meclisi planı onayladı.
 creativity|Art encourages creativity.|Sanat yaratıcılığı teşvik eder.
-criminal|The criminal was arrested.|Suçlu tutuklandı.
-cultural|The city has a rich cultural life.|Şehrin zengin bir kültürel hayatı var.
 currency|The local currency is the lira.|Yerel para birimi liradır.
 customs|We passed through customs quickly.|Gümrükten hızlıca geçtik.
 cut down|Try to cut down on sugar.|Şekeri azaltmaya çalış.
 dairy|Dairy products are rich in calcium.|Süt ürünleri kalsiyum bakımından zengindir.
-degree|He has a degree in engineering.|Mühendislik diploması var.
 density|The city has a high population density.|Şehrin nüfus yoğunluğu yüksek.
 dependence|Dependence on oil is risky.|Petrole bağımlılık risklidir.
 deposit|You must pay a deposit.|Depozito ödemelisin.
@@ -49,19 +42,15 @@ earnings|Average earnings have risen.|Ortalama kazançlar arttı.
 economic growth|Economic growth slowed down.|Ekonomik büyüme yavaşladı.
 emergency|Call 112 in an emergency.|Acil durumda 112'yi ara.
 employer|The employer offered a good salary.|İşveren iyi bir maaş önerdi.
-enrollment|Enrollment starts in September.|Kayıt eylülde başlıyor.
 entertainment|The city offers lots of entertainment.|Şehir çok eğlence sunuyor.
 entrepreneur|She is a young entrepreneur.|O genç bir girişimci.
 equality|Equality is a basic right.|Eşitlik temel bir haktır.
-equipment|The lab has modern equipment.|Laboratuvarda modern ekipman var.
 expenditure|Government expenditure increased.|Devlet harcamaları arttı.
 exploration|Space exploration is expensive.|Uzay keşfi pahalıdır.
 export|Oil is the main export.|Petrol ana ihraç ürünüdür.
 extinction|Many species face extinction.|Birçok tür yok olma tehlikesiyle karşı karşıya.
-facility|The city has a new sports facility.|Şehrin yeni bir spor tesisi var.
 fare|Bus fares went up.|Otobüs ücretleri arttı.
 fertilizer|Farmers use fertilizer to grow crops.|Çiftçiler ürün yetiştirmek için gübre kullanır.
-fine|He paid a fine for speeding.|Hız yaptığı için para cezası ödedi.
 flexible hours|The job offers flexible hours.|İş esnek çalışma saatleri sunuyor.
 forecast|Experts forecast slow growth.|Uzmanlar yavaş büyüme tahmin ediyor.
 fossil|They found a fossil of a fish.|Bir balık fosili buldular.
