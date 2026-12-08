@@ -1,0 +1,188 @@
+cow|inek|Kuh|The cow gives us milk.|İnek bize süt verir.|Die Kuh gibt uns Milch.
+sheep|koyun|Schaf|The sheep are on the hill.|Koyunlar tepede.|Die Schafe sind auf dem Hügel.
+goat|keçi|Ziege|The goat eats grass.|Keçi ot yer.|Die Ziege frisst Gras.
+duck|ördek|Ente|The duck swims on the lake.|Ördek gölde yüzer.|Die Ente schwimmt auf dem See.
+rabbit|tavşan|Kaninchen|The rabbit is very fast.|Tavşan çok hızlı.|Das Kaninchen ist sehr schnell.
+mouse|fare|Maus|A mouse is in the kitchen.|Mutfakta bir fare var.|In der Küche ist eine Maus.
+pig|domuz|Schwein|The pig lives on the farm.|Domuz çiftlikte yaşar.|Das Schwein lebt auf dem Bauernhof.
+lion|aslan|Löwe|The lion is the king of animals.|Aslan hayvanların kralıdır.|Der Löwe ist der König der Tiere.
+tiger|kaplan|Tiger|The tiger is a big cat.|Kaplan büyük bir kedidir.|Der Tiger ist eine große Katze.
+bear|ayı|Bär|The bear sleeps in winter.|Ayı kışın uyur.|Der Bär schläft im Winter.
+elephant|fil|Elefant|The elephant is very big.|Fil çok büyüktür.|Der Elefant ist sehr groß.
+monkey|maymun|Affe|The monkey eats a banana.|Maymun muz yer.|Der Affe isst eine Banane.
+snake|yılan|Schlange|I am afraid of snakes.|Yılanlardan korkarım.|Ich habe Angst vor Schlangen.
+frog|kurbağa|Frosch|The frog jumps into the water.|Kurbağa suya atlar.|Der Frosch springt ins Wasser.
+butterfly|kelebek|Schmetterling|A butterfly sits on the flower.|Çiçeğin üstüne bir kelebek kondu.|Ein Schmetterling sitzt auf der Blume.
+bee|arı|Biene|The bee makes honey.|Arı bal yapar.|Die Biene macht Honig.
+ant|karınca|Ameise|An ant carries a leaf.|Bir karınca yaprak taşıyor.|Eine Ameise trägt ein Blatt.
+spider|örümcek|Spinne|There is a spider on the wall.|Duvarda bir örümcek var.|An der Wand sitzt eine Spinne.
+wolf|kurt|Wolf|The wolf lives in the forest.|Kurt ormanda yaşar.|Der Wolf lebt im Wald.
+fox|tilki|Fuchs|The fox is clever.|Tilki akıllıdır.|Der Fuchs ist schlau.
+deer|geyik|Hirsch|We saw a deer in the forest.|Ormanda bir geyik gördük.|Wir sahen einen Hirsch im Wald.
+turtle|kaplumbağa|Schildkröte|The turtle is very slow.|Kaplumbağa çok yavaştır.|Die Schildkröte ist sehr langsam.
+dolphin|yunus|Delfin|Dolphins are friendly animals.|Yunuslar dost canlısı hayvanlardır.|Delfine sind freundliche Tiere.
+whale|balina|Wal|The whale is the biggest animal.|Balina en büyük hayvandır.|Der Wal ist das größte Tier.
+shark|köpekbalığı|Hai|Sharks live in the sea.|Köpekbalıkları denizde yaşar.|Haie leben im Meer.
+parrot|papağan|Papagei|The parrot can talk.|Papağan konuşabilir.|Der Papagei kann sprechen.
+eagle|kartal|Adler|The eagle flies high.|Kartal yükseklerde uçar.|Der Adler fliegt hoch.
+owl|baykuş|Eule|The owl sleeps during the day.|Baykuş gündüz uyur.|Die Eule schläft tagsüber.
+neck|boyun|Hals|My neck hurts.|Boynum ağrıyor.|Mein Hals tut weh.
+stomach|mide, karın|Magen|My stomach hurts.|Midem ağrıyor.|Mein Magen tut weh.
+knee|diz|Knie|I hurt my knee.|Dizimi incittim.|Ich habe mir das Knie verletzt.
+coat|palto, mont|Mantel|Wear your coat; it is cold.|Montunu giy; hava soğuk.|Zieh deinen Mantel an; es ist kalt.
+dress|elbise|Kleid|She wears a red dress.|O kırmızı bir elbise giyer.|Sie trägt ein rotes Kleid.
+skirt|etek|Rock|This skirt is too short.|Bu etek çok kısa.|Dieser Rock ist zu kurz.
+socks|çorap|Socken|I need new socks.|Yeni çoraplara ihtiyacım var.|Ich brauche neue Socken.
+scarf|atkı, eşarp|Schal|She wears a warm scarf.|O sıcak bir atkı takıyor.|Sie trägt einen warmen Schal.
+gloves|eldiven|Handschuhe|Put on your gloves.|Eldivenlerini tak.|Zieh deine Handschuhe an.
+boots|bot, çizme|Stiefel|These boots are warm.|Bu botlar sıcak.|Diese Stiefel sind warm.
+belt|kemer|Gürtel|He wears a black belt.|O siyah bir kemer takıyor.|Er trägt einen schwarzen Gürtel.
+pocket|cep|Tasche|My phone is in my pocket.|Telefonum cebimde.|Mein Handy ist in meiner Tasche.
+button|düğme|Knopf|A button is missing.|Bir düğme eksik.|Ein Knopf fehlt.
+sofa|kanepe|Sofa|The cat sleeps on the sofa.|Kedi kanepede uyuyor.|Die Katze schläft auf dem Sofa.
+carpet|halı|Teppich|The carpet is very soft.|Halı çok yumuşak.|Der Teppich ist sehr weich.
+curtain|perde|Vorhang|Close the curtain, please.|Perdeyi kapat lütfen.|Schließ bitte den Vorhang.
+mirror|ayna|Spiegel|I look in the mirror.|Aynaya bakıyorum.|Ich schaue in den Spiegel.
+lamp|lamba|Lampe|Turn on the lamp.|Lambayı aç.|Schalte die Lampe an.
+bookshelf|kitaplık|Bücherregal|The bookshelf is full of books.|Kitaplık kitaplarla dolu.|Das Bücherregal ist voller Bücher.
+wardrobe|gardırop|Kleiderschrank|My clothes are in the wardrobe.|Kıyafetlerim gardıropta.|Meine Kleider sind im Kleiderschrank.
+fridge|buzdolabı|Kühlschrank|The milk is in the fridge.|Süt buzdolabında.|Die Milch ist im Kühlschrank.
+oven|fırın|Backofen|The cake is in the oven.|Kek fırında.|Der Kuchen ist im Backofen.
+stove|ocak|Herd|The soup is on the stove.|Çorba ocakta.|Die Suppe steht auf dem Herd.
+dish|yemek, tabak|Gericht|This dish is delicious.|Bu yemek çok lezzetli.|Dieses Gericht ist köstlich.
+bowl|kase|Schüssel|I eat soup from a bowl.|Çorbayı kaseden içerim.|Ich esse Suppe aus einer Schüssel.
+basket|sepet|Korb|The basket is full of apples.|Sepet elmalarla dolu.|Der Korb ist voller Äpfel.
+bucket|kova|Eimer|Fill the bucket with water.|Kovayı suyla doldur.|Fülle den Eimer mit Wasser.
+brush|fırça|Bürste|I use a brush for my hair.|Saçım için fırça kullanırım.|Ich benutze eine Bürste für meine Haare.
+soap|sabun|Seife|Wash your hands with soap.|Ellerini sabunla yıka.|Wasch dir die Hände mit Seife.
+towel|havlu|Handtuch|Here is a clean towel.|İşte temiz bir havlu.|Hier ist ein sauberes Handtuch.
+toothbrush|diş fırçası|Zahnbürste|I have a new toothbrush.|Yeni bir diş fırçam var.|Ich habe eine neue Zahnbürste.
+pillow|yastık|Kissen|This pillow is soft.|Bu yastık yumuşak.|Dieses Kissen ist weich.
+blanket|battaniye|Decke|I need a warm blanket.|Sıcak bir battaniyeye ihtiyacım var.|Ich brauche eine warme Decke.
+roof|çatı|Dach|The roof is red.|Çatı kırmızı.|Das Dach ist rot.
+stairs|merdiven|Treppe|Take the stairs, not the lift.|Asansörü değil, merdiveni kullan.|Nimm die Treppe, nicht den Aufzug.
+balcony|balkon|Balkon|We drink tea on the balcony.|Balkonda çay içiyoruz.|Wir trinken Tee auf dem Balkon.
+bedroom|yatak odası|Schlafzimmer|My bedroom is small.|Yatak odam küçük.|Mein Schlafzimmer ist klein.
+living room|oturma odası|Wohnzimmer|The family is in the living room.|Aile oturma odasında.|Die Familie ist im Wohnzimmer.
+garage|garaj|Garage|The car is in the garage.|Araba garajda.|Das Auto ist in der Garage.
+fence|çit|Zaun|There is a fence around the garden.|Bahçenin etrafında bir çit var.|Um den Garten steht ein Zaun.
+farm|çiftlik|Bauernhof|They live on a farm.|Onlar bir çiftlikte yaşıyor.|Sie leben auf einem Bauernhof.
+corner|köşe|Ecke|The shop is on the corner.|Dükkân köşede.|Der Laden ist an der Ecke.
+square|meydan, kare|Platz|We meet in the square.|Meydanda buluşuyoruz.|Wir treffen uns auf dem Platz.
+park|park|Park|The children play in the park.|Çocuklar parkta oynuyor.|Die Kinder spielen im Park.
+island|ada|Insel|We visit an island.|Bir adayı ziyaret ediyoruz.|Wir besuchen eine Insel.
+hill|tepe|Hügel|The house is on a hill.|Ev bir tepede.|Das Haus steht auf einem Hügel.
+sky|gökyüzü|Himmel|The sky is blue today.|Gökyüzü bugün mavi.|Der Himmel ist heute blau.
+fog|sis|Nebel|There is fog this morning.|Bu sabah sis var.|Heute Morgen gibt es Nebel.
+ice|buz|Eis|I put ice in my drink.|İçeceğime buz koyuyorum.|Ich gebe Eis in mein Getränk.
+earth|dünya, toprak|Erde|The Earth is round.|Dünya yuvarlaktır.|Die Erde ist rund.
+stone|taş|Stein|The wall is made of stone.|Duvar taştan yapılmış.|Die Mauer ist aus Stein.
+sand|kum|Sand|The sand is hot.|Kum sıcak.|Der Sand ist heiß.
+grass|çimen, ot|Gras|The grass is green.|Çimen yeşil.|Das Gras ist grün.
+leaf|yaprak|Blatt|A leaf falls from the tree.|Ağaçtan bir yaprak düşüyor.|Ein Blatt fällt vom Baum.
+carrot|havuç|Karotte|Rabbits like carrots.|Tavşanlar havucu sever.|Kaninchen mögen Karotten.
+onion|soğan|Zwiebel|I cut the onion.|Soğanı doğruyorum.|Ich schneide die Zwiebel.
+garlic|sarımsak|Knoblauch|I add garlic to the soup.|Çorbaya sarımsak ekliyorum.|Ich gebe Knoblauch in die Suppe.
+lemon|limon|Zitrone|I like tea with lemon.|Çayı limonlu severim.|Ich mag Tee mit Zitrone.
+grape|üzüm|Traube|These grapes are sweet.|Bu üzümler tatlı.|Diese Trauben sind süß.
+strawberry|çilek|Erdbeere|I love strawberry cake.|Çilekli keki çok severim.|Ich liebe Erdbeerkuchen.
+cherry|kiraz|Kirsche|The cherries are red.|Kirazlar kırmızı.|Die Kirschen sind rot.
+peach|şeftali|Pfirsich|This peach is juicy.|Bu şeftali sulu.|Dieser Pfirsich ist saftig.
+pear|armut|Birne|She eats a pear.|O bir armut yiyor.|Sie isst eine Birne.
+melon|kavun|Melone|We eat melon in summer.|Yazın kavun yeriz.|Im Sommer essen wir Melone.
+cucumber|salatalık|Gurke|I put cucumber in the salad.|Salataya salatalık koyuyorum.|Ich gebe Gurke in den Salat.
+pepper|biber|Paprika|Add one pepper to the pan.|Tavaya bir biber ekle.|Gib eine Paprika in die Pfanne.
+mushroom|mantar|Pilz|The mushroom soup is hot.|Mantar çorbası sıcak.|Die Pilzsuppe ist heiß.
+nut|fındık, ceviz, kuruyemiş|Nuss|I eat nuts as a snack.|Atıştırmalık olarak kuruyemiş yerim.|Ich esse Nüsse als Snack.
+honey|bal|Honig|I put honey in my tea.|Çayıma bal koyuyorum.|Ich gebe Honig in meinen Tee.
+butter|tereyağı|Butter|Put butter on the bread.|Ekmeğe tereyağı sür.|Streich Butter aufs Brot.
+jam|reçel|Marmelade|I like jam on my bread.|Ekmeğime reçel sürmeyi severim.|Ich mag Marmelade auf meinem Brot.
+cake|kek, pasta|Kuchen|She bakes a cake.|O bir kek pişiriyor.|Sie backt einen Kuchen.
+biscuit|bisküvi|Keks|He eats a biscuit with tea.|O çayla bisküvi yiyor.|Er isst einen Keks zum Tee.
+chocolate|çikolata|Schokolade|Children love chocolate.|Çocuklar çikolatayı sever.|Kinder lieben Schokolade.
+ice cream|dondurma|Eis|I want an ice cream.|Bir dondurma istiyorum.|Ich möchte ein Eis.
+pizza|pizza|Pizza|We eat pizza on Fridays.|Cuma günleri pizza yeriz.|Wir essen freitags Pizza.
+sandwich|sandviç|Sandwich|I have a sandwich for lunch.|Öğle yemeğinde sandviç yiyorum.|Ich esse ein Sandwich zum Mittag.
+hamburger|hamburger|Hamburger|He eats a hamburger.|O bir hamburger yiyor.|Er isst einen Hamburger.
+noodles|erişte, noodle|Nudeln|The noodles are hot.|Erişteler sıcak.|Die Nudeln sind heiß.
+pasta|makarna|Pasta|I cook pasta for dinner.|Akşam yemeğinde makarna pişiriyorum.|Ich koche Pasta zum Abendessen.
+flour|un|Mehl|We need flour for the bread.|Ekmek için una ihtiyacımız var.|Wir brauchen Mehl für das Brot.
+beef|dana eti|Rindfleisch|I do not eat beef.|Dana eti yemem.|Ich esse kein Rindfleisch.
+lamb|kuzu eti, kuzu|Lamm|We eat lamb on holidays.|Bayramlarda kuzu eti yeriz.|An Feiertagen essen wir Lamm.
+sausage|sosis|Wurst|He eats a sausage for breakfast.|O kahvaltıda sosis yiyor.|Er isst eine Wurst zum Frühstück.
+shrimp|karides|Garnele|I like shrimp.|Karidesi severim.|Ich mag Garnelen.
+snack|atıştırmalık|Snack|I eat a snack at four.|Saat dörtte bir şeyler atıştırırım.|Um vier Uhr esse ich einen Snack.
+menu|menü|Speisekarte|Can I see the menu?|Menüyü görebilir miyim?|Kann ich die Speisekarte sehen?
+waiter|garson|Kellner|The waiter brings the food.|Garson yemeği getiriyor.|Der Kellner bringt das Essen.
+cafe|kafe|Café|We meet at the cafe.|Kafede buluşuyoruz.|Wir treffen uns im Café.
+bakery|fırın, unlu mamuller dükkânı|Bäckerei|The bakery opens at six.|Fırın altıda açılıyor.|Die Bäckerei öffnet um sechs.
+post office|postane|Post|The post office is near the bank.|Postane bankanın yanında.|Die Post ist neben der Bank.
+cinema|sinema|Kino|Let's go to the cinema.|Haydi sinemaya gidelim.|Lass uns ins Kino gehen.
+theater|tiyatro|Theater|We go to the theater tonight.|Bu akşam tiyatroya gidiyoruz.|Wir gehen heute Abend ins Theater.
+stadium|stadyum|Stadion|The stadium is full.|Stadyum dolu.|Das Stadion ist voll.
+mosque|cami|Moschee|The mosque is very old.|Cami çok eski.|Die Moschee ist sehr alt.
+factory|fabrika|Fabrik|He works in a factory.|O bir fabrikada çalışıyor.|Er arbeitet in einer Fabrik.
+firefighter|itfaiyeci|Feuerwehrmann|The firefighter helps people.|İtfaiyeci insanlara yardım eder.|Der Feuerwehrmann hilft Menschen.
+nurse|hemşire|Krankenschwester|The nurse is very kind.|Hemşire çok nazik.|Die Krankenschwester ist sehr freundlich.
+farmer|çiftçi|Bauer|The farmer has many cows.|Çiftçinin birçok ineği var.|Der Bauer hat viele Kühe.
+driver|şoför, sürücü|Fahrer|The bus driver is friendly.|Otobüs şoförü güler yüzlü.|Der Busfahrer ist freundlich.
+cook|aşçı|Koch|My father is a cook.|Babam aşçı.|Mein Vater ist Koch.
+singer|şarkıcı|Sänger|The singer has a beautiful voice.|Şarkıcının güzel bir sesi var.|Der Sänger hat eine schöne Stimme.
+actor|aktör, oyuncu|Schauspieler|He is a famous actor.|O ünlü bir oyuncu.|Er ist ein berühmter Schauspieler.
+painter|ressam, boyacı|Maler|The painter paints the wall.|Boyacı duvarı boyuyor.|Der Maler streicht die Wand.
+engineer|mühendis|Ingenieur|My brother is an engineer.|Kardeşim mühendis.|Mein Bruder ist Ingenieur.
+pilot|pilot|Pilot|The pilot is very experienced.|Pilot çok tecrübeli.|Der Pilot ist sehr erfahren.
+boss|patron, müdür|Chef|My boss is nice.|Patronum iyi biri.|Mein Chef ist nett.
+stranger|yabancı kişi|Fremder|A stranger asks for help.|Bir yabancı yardım istiyor.|Ein Fremder bittet um Hilfe.
+king|kral|König|The king lives in a castle.|Kral bir kalede yaşar.|Der König lebt in einem Schloss.
+queen|kraliçe|Königin|The queen is wearing a crown.|Kraliçe taç takıyor.|Die Königin trägt eine Krone.
+prince|prens|Prinz|The prince is young.|Prens genç.|Der Prinz ist jung.
+vacation|tatil|Ferien|We are on vacation.|Tatildeyiz.|Wir sind in den Ferien.
+passport|pasaport|Reisepass|Show your passport, please.|Pasaportunu göster lütfen.|Zeig bitte deinen Reisepass.
+luggage|bagaj|Gepäck|My luggage is heavy.|Bagajım ağır.|Mein Gepäck ist schwer.
+taxi|taksi|Taxi|Let's take a taxi.|Hadi taksiye binelim.|Lass uns ein Taxi nehmen.
+motorcycle|motosiklet|Motorrad|He rides a motorcycle.|O motosiklet sürüyor.|Er fährt Motorrad.
+truck|kamyon|Lastwagen|The truck is very big.|Kamyon çok büyük.|Der Lastwagen ist sehr groß.
+ship|gemi|Schiff|The ship goes to Italy.|Gemi İtalya'ya gidiyor.|Das Schiff fährt nach Italien.
+boat|tekne, kayık|Boot|We go fishing by boat.|Tekneyle balık tutmaya gidiyoruz.|Wir fahren mit dem Boot angeln.
+helicopter|helikopter|Hubschrauber|A helicopter flies over the city.|Şehrin üstünde bir helikopter uçuyor.|Ein Hubschrauber fliegt über die Stadt.
+subway|metro|U-Bahn|I go to work by subway.|İşe metroyla giderim.|Ich fahre mit der U-Bahn zur Arbeit.
+tour|tur, gezi|Tour|We take a tour of the city.|Şehirde bir tur yapıyoruz.|Wir machen eine Stadtrundfahrt.
+keyboard|klavye|Tastatur|The keyboard is new.|Klavye yeni.|Die Tastatur ist neu.
+screen|ekran|Bildschirm|The screen is very bright.|Ekran çok parlak.|Der Bildschirm ist sehr hell.
+battery|pil, batarya|Batterie|The battery is low.|Pil azalmış.|Die Batterie ist schwach.
+email|e-posta|E-Mail|I send an email to my teacher.|Öğretmenime e-posta gönderiyorum.|Ich schicke meinem Lehrer eine E-Mail.
+website|web sitesi|Webseite|The website is very useful.|Web sitesi çok yararlı.|Die Webseite ist sehr nützlich.
+notebook|defter|Heft|I write in my notebook.|Defterime yazıyorum.|Ich schreibe in mein Heft.
+pencil|kurşun kalem|Bleistift|I need a pencil.|Bir kurşun kaleme ihtiyacım var.|Ich brauche einen Bleistift.
+eraser|silgi|Radiergummi|Can I borrow your eraser?|Silgini ödünç alabilir miyim?|Kann ich deinen Radiergummi ausleihen?
+ruler|cetvel|Lineal|Draw a line with a ruler.|Cetvelle bir çizgi çiz.|Zeichne eine Linie mit einem Lineal.
+scissors|makas|Schere|I cut the paper with scissors.|Kâğıdı makasla kesiyorum.|Ich schneide das Papier mit einer Schere.
+glue|yapıştırıcı|Kleber|I need glue for this.|Bunun için yapıştırıcıya ihtiyacım var.|Dafür brauche ich Kleber.
+backpack|sırt çantası|Rucksack|His backpack is heavy.|Onun sırt çantası ağır.|Sein Rucksack ist schwer.
+wallet|cüzdan|Brieftasche|My wallet is in my bag.|Cüzdanım çantamda.|Meine Brieftasche ist in meiner Tasche.
+glasses|gözlük|Brille|She wears glasses.|O gözlük takıyor.|Sie trägt eine Brille.
+ring|yüzük|Ring|She has a gold ring.|Onun altın bir yüzüğü var.|Sie hat einen goldenen Ring.
+necklace|kolye|Halskette|This necklace is beautiful.|Bu kolye çok güzel.|Diese Halskette ist wunderschön.
+eleven|on bir|elf|There are eleven players.|On bir oyuncu var.|Es gibt elf Spieler.
+twelve|on iki|zwölf|There are twelve months in a year.|Bir yılda on iki ay vardır.|Ein Jahr hat zwölf Monate.
+twenty|yirmi|zwanzig|I have twenty books.|Yirmi kitabım var.|Ich habe zwanzig Bücher.
+thirty|otuz|dreißig|The class has thirty students.|Sınıfta otuz öğrenci var.|Die Klasse hat dreißig Schüler.
+fifty|elli|fünfzig|It costs fifty euros.|Elli euro tutuyor.|Es kostet fünfzig Euro.
+zero|sıfır|null|Zero is a number.|Sıfır bir sayıdır.|Null ist eine Zahl.
+January|ocak|Januar|January is cold.|Ocak soğuk.|Der Januar ist kalt.
+February|şubat|Februar|February has 28 days.|Şubatta 28 gün vardır.|Der Februar hat 28 Tage.
+March|mart|März|Spring begins in March.|İlkbahar mart ayında başlar.|Im März beginnt der Frühling.
+June|haziran|Juni|School ends in June.|Okul haziranda biter.|Die Schule endet im Juni.
+July|temmuz|Juli|It is hot in July.|Temmuzda hava sıcaktır.|Im Juli ist es heiß.
+August|ağustos|August|We travel in August.|Ağustosta seyahat ederiz.|Im August reisen wir.
+September|eylül|September|School starts in September.|Okul eylülde başlar.|Die Schule beginnt im September.
+October|ekim|Oktober|The leaves fall in October.|Ekimde yapraklar dökülür.|Im Oktober fallen die Blätter.
+November|kasım|November|November is rainy.|Kasım yağmurludur.|Der November ist regnerisch.
+December|aralık|Dezember|Winter starts in December.|Kış aralıkta başlar.|Im Dezember beginnt der Winter.
+Tuesday|salı|Dienstag|I have class on Tuesday.|Salı günü dersim var.|Am Dienstag habe ich Unterricht.
+Wednesday|çarşamba|Mittwoch|We meet on Wednesday.|Çarşamba günü buluşuyoruz.|Wir treffen uns am Mittwoch.
+Thursday|perşembe|Donnerstag|The shop is closed on Thursday.|Dükkân perşembe günü kapalı.|Am Donnerstag ist das Geschäft geschlossen.
+Saturday|cumartesi|Samstag|We go out on Saturday.|Cumartesi günü dışarı çıkıyoruz.|Am Samstag gehen wir aus.
+noon|öğle|Mittag|We eat lunch at noon.|Öğlen yemek yeriz.|Mittags essen wir.
+midnight|gece yarısı|Mitternacht|The film ends at midnight.|Film gece yarısı bitiyor.|Der Film endet um Mitternacht.

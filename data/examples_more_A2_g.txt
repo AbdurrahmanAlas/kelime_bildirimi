@@ -1,0 +1,203 @@
+to carry|He carries the heavy bags.|O ağır çantaları taşıyor.
+to catch|Can you catch the ball?|Topu yakalayabilir misin?
+to climb|We climb the mountain.|Dağa tırmanıyoruz.
+to collect|She collects old coins.|O eski paralar topluyor.
+to count|Count from one to ten.|Birden ona kadar say.
+to cut|Cut the bread, please.|Ekmeği kes lütfen.
+to decide|I cannot decide.|Karar veremiyorum.
+to draw|The child draws a house.|Çocuk bir ev çiziyor.
+to dream|I dream about the sea.|Deniz hakkında rüya görüyorum.
+to drive|My father drives to work.|Babam işe araba sürüyor.
+to feel|I feel tired today.|Bugün yorgun hissediyorum.
+to fill|Fill the glass with water.|Bardağı suyla doldur.
+to fly|Birds can fly.|Kuşlar uçabilir.
+to hide|The cat hides under the bed.|Kedi yatağın altına saklanıyor.
+to hope|I hope you are well.|Umarım iyisindir.
+to jump|The dog jumps over the fence.|Köpek çitin üstünden zıplıyor.
+to kick|He kicks the ball.|O topa vuruyor.
+to kiss|She kisses her baby.|O bebeğini öpüyor.
+to knock|Please knock before you enter.|Girmeden önce lütfen kapıyı çal.
+to lift|I cannot lift this box.|Bu kutuyu kaldıramıyorum.
+to look after|She looks after her little brother.|O küçük kardeşine bakıyor.
+to mix|Mix the eggs and the flour.|Yumurtaları ve unu karıştır.
+to move|Do not move!|Kıpırdama!
+to need|I need some help.|Biraz yardıma ihtiyacım var.
+to order|We order two pizzas.|İki pizza sipariş ediyoruz.
+to pack|I pack my bag for the trip.|Gezi için çantamı hazırlıyorum.
+to paint|She paints the wall white.|O duvarı beyaza boyuyor.
+to pass|Pass me the salt, please.|Tuzu uzat lütfen.
+to pick up|I pick up my son from school.|Oğlumu okuldan alıyorum.
+to pour|Pour the milk into the glass.|Sütü bardağa dök.
+to press|Press the red button.|Kırmızı düğmeye bas.
+to pull|Pull the door.|Kapıyı çek.
+to push|Push the door to open it.|Açmak için kapıyı it.
+to put|Put the book on the table.|Kitabı masaya koy.
+to reach|I cannot reach the shelf.|Rafa uzanamıyorum.
+to rest|I rest after lunch.|Öğle yemeğinden sonra dinlenirim.
+to ride|She rides a bike to school.|O okula bisikletle gidiyor.
+to ring|The phone is ringing.|Telefon çalıyor.
+to rise|The sun rises in the east.|Güneş doğudan doğar.
+to save|I save money every month.|Her ay para biriktiriyorum.
+to shout|Don't shout in the library.|Kütüphanede bağırma.
+to show|Show me your photos.|Bana fotoğraflarını göster.
+to shut|Shut the door, please.|Kapıyı kapat lütfen.
+to sign|Please sign here.|Lütfen buraya imzala.
+to smell|The flowers smell nice.|Çiçekler güzel kokuyor.
+to smile|She smiles at me.|O bana gülümsüyor.
+to sneeze|I sneeze a lot in spring.|İlkbaharda çok hapşırırım.
+to spend|I spend too much money.|Çok fazla para harcıyorum.
+to stop|The bus stops here.|Otobüs burada durur.
+to taste|Taste the soup.|Çorbayı tat.
+to touch|Do not touch the fire.|Ateşe dokunma.
+to travel|We travel by train.|Trenle seyahat ediyoruz.
+to turn|Turn left at the corner.|Köşeden sola dön.
+to wake up|I wake up at seven.|Yedide uyanırım.
+to wear|She wears a blue dress.|O mavi bir elbise giyiyor.
+to worry|Don't worry about it.|Bunun için endişelenme.
+to wrap|She wraps the gift.|O hediyeyi paketliyor.
+angry|He is angry with me.|O bana kızgın.
+afraid|I am afraid of dogs.|Köpeklerden korkarım.
+awake|I am still awake.|Hâlâ uyanığım.
+bright|The room is bright.|Oda aydınlık.
+broken|My phone is broken.|Telefonum bozuk.
+careful|Be careful on the road.|Yolda dikkatli ol.
+clever|She is a clever girl.|O zeki bir kız.
+cloudy|It is cloudy today.|Bugün hava bulutlu.
+cool|The water is cool.|Su serin.
+crowded|The bus is crowded.|Otobüs kalabalık.
+dry|The towel is dry.|Havlu kuru.
+excited|The children are excited.|Çocuklar heyecanlı.
+famous|He is a famous singer.|O ünlü bir şarkıcı.
+fat|The cat is fat.|Kedi şişman.
+fresh|The bread is fresh.|Ekmek taze.
+friendly|The people here are friendly.|Buradaki insanlar arkadaş canlısı.
+loud|The music is too loud.|Müzik çok yüksek sesli.
+lucky|You are lucky.|Sen şanslısın.
+narrow|The street is narrow.|Sokak dar.
+nervous|I am nervous before the exam.|Sınavdan önce gerginim.
+noisy|The classroom is noisy.|Sınıf gürültülü.
+quiet|The street is quiet.|Sokak sessiz.
+ripe|The apple is ripe.|Elma olgun.
+rough|The wall is rough.|Duvar pürüzlü.
+round|The table is round.|Masa yuvarlak.
+sharp|The knife is very sharp.|Bıçak çok keskin.
+silent|The room is silent.|Oda sessiz.
+slim|She is tall and slim.|O uzun ve ince.
+smooth|The table is smooth.|Masa pürüzsüz.
+soft|The bed is soft.|Yatak yumuşak.
+sour|The lemon is sour.|Limon ekşi.
+sweet|The tea is too sweet.|Çay çok tatlı.
+tidy|Her room is always tidy.|Onun odası hep derli toplu.
+tiny|The baby has tiny hands.|Bebeğin minicik elleri var.
+ugly|This picture is ugly.|Bu resim çirkin.
+warm|The soup is warm.|Çorba ılık.
+weak|I feel weak today.|Bugün kendimi zayıf hissediyorum.
+wet|My shoes are wet.|Ayakkabılarım ıslak.
+wild|Wild animals live here.|Burada vahşi hayvanlar yaşıyor.
+accident|There was an accident on the road.|Yolda bir kaza oldu.
+alarm|The alarm rings at six.|Alarm altıda çalıyor.
+anniversary|Today is our anniversary.|Bugün bizim yıldönümümüz.
+appointment|I have an appointment at three.|Saat üçte randevum var.
+arrival|The arrival time is ten o'clock.|Varış saati on.
+birth|The birth of the baby was a joy.|Bebeğin doğumu bir sevinçti.
+bottom|The key is at the bottom of the bag.|Anahtar çantanın dibinde.
+breath|Take a deep breath.|Derin bir nefes al.
+camp|We stay at a camp.|Bir kampta kalıyoruz.
+candle|She lights a candle.|O bir mum yakıyor.
+cash|I pay in cash.|Nakit ödüyorum.
+castle|The castle is on the hill.|Kale tepede.
+cave|A bear lives in the cave.|Mağarada bir ayı yaşıyor.
+circle|Draw a circle.|Bir daire çiz.
+coin|I have a coin in my pocket.|Cebimde bir madeni para var.
+contest|He won the contest.|O yarışmayı kazandı.
+copy|Make a copy of this paper.|Bu kâğıdın bir kopyasını çıkar.
+cottage|They have a cottage near the lake.|Gölün yakınında bir kır evleri var.
+crowd|A big crowd is in the square.|Meydanda büyük bir kalabalık var.
+custom|It is a local custom.|Bu yerel bir gelenek.
+danger|Danger! Do not enter.|Tehlike! Girmeyin.
+date|What is the date today?|Bugünün tarihi nedir?
+dentist|I go to the dentist tomorrow.|Yarın diş hekimine gidiyorum.
+desk|My desk is near the window.|Masam pencerenin yanında.
+diary|I write in my diary every night.|Her gece günlüğüme yazarım.
+drawer|The keys are in the drawer.|Anahtarlar çekmecede.
+elevator|The elevator is broken.|Asansör bozuk.
+entrance|The entrance is on the left.|Giriş solda.
+envelope|I put the letter in an envelope.|Mektubu bir zarfa koydum.
+exercise|Exercise is good for you.|Egzersiz sana iyi gelir.
+exit|The exit is over there.|Çıkış şurada.
+fan|He is a big football fan.|O büyük bir futbol hayranı.
+fashion|She likes fashion.|O modayı sever.
+feather|The bird has a blue feather.|Kuşun mavi bir tüyü var.
+fever|The child has a fever.|Çocuğun ateşi var.
+flag|The flag is red and white.|Bayrak kırmızı ve beyaz.
+flight|The flight takes two hours.|Uçuş iki saat sürüyor.
+gate|The gate is open.|Kapı açık.
+gold|The ring is made of gold.|Yüzük altından yapılmış.
+guide|The guide shows us the city.|Rehber bize şehri gösteriyor.
+gym|I go to the gym three times a week.|Haftada üç kez spor salonuna giderim.
+hall|The party is in the big hall.|Parti büyük salonda.
+height|What is your height?|Boyun kaç?
+hobby|My hobby is painting.|Hobim resim yapmak.
+hole|There is a hole in my sock.|Çorabımda bir delik var.
+horn|The driver sounds the horn.|Şoför kornaya basıyor.
+hunger|Hunger is a big problem.|Açlık büyük bir sorundur.
+jewelry|She wears gold jewelry.|O altın takılar takıyor.
+joke|He tells a funny joke.|O komik bir fıkra anlatıyor.
+kilometer|The school is two kilometers away.|Okul iki kilometre uzakta.
+ladder|He climbs the ladder.|O merdivene çıkıyor.
+laundry|I do the laundry on Sundays.|Pazar günleri çamaşır yıkarım.
+lip|She has red lips.|Onun kırmızı dudakları var.
+lock|The lock is broken.|Kilit bozuk.
+luck|Good luck with the exam!|Sınavda bol şans!
+mark|She got a good mark in math.|O matematikten iyi bir not aldı.
+meal|Breakfast is the first meal of the day.|Kahvaltı günün ilk öğünüdür.
+metal|The door is made of metal.|Kapı metalden yapılmış.
+mistake|I made a mistake.|Bir hata yaptım.
+noise|The noise is very loud.|Gürültü çok fazla.
+object|What is this object?|Bu nesne nedir?
+ocean|The ocean is very deep.|Okyanus çok derindir.
+oxygen|We need oxygen to live.|Yaşamak için oksijene ihtiyacımız var.
+package|A package is at the door.|Kapıda bir paket var.
+pair|I bought a pair of shoes.|Bir çift ayakkabı aldım.
+parade|The children watch the parade.|Çocuklar geçit törenini izliyor.
+planet|Earth is a planet.|Dünya bir gezegendir.
+plastic|This bottle is made of plastic.|Bu şişe plastikten yapılmış.
+pleasure|It is a pleasure to meet you.|Tanıştığımıza memnun oldum.
+plenty|We have plenty of time.|Bolca vaktimiz var.
+poison|This plant is poison.|Bu bitki zehirlidir.
+pool|We swim in the pool.|Havuzda yüzüyoruz.
+post|The post comes at noon.|Posta öğlen geliyor.
+prize|She won the first prize.|O birinci ödülü kazandı.
+promise|I keep my promise.|Sözümü tutarım.
+receipt|Keep the receipt.|Fişi sakla.
+reply|I am waiting for your reply.|Cevabını bekliyorum.
+rope|He pulls the rope.|O ipi çekiyor.
+route|This is the best route.|Bu en iyi güzergâh.
+sale|The shop has a sale this week.|Dükkânda bu hafta indirim var.
+shadow|The tree gives a lot of shadow.|Ağaç çok gölge veriyor.
+shape|What shape is it?|Bu hangi şekil?
+shelf|The book is on the shelf.|Kitap rafta.
+shift|He works the night shift.|O gece vardiyasında çalışıyor.
+shock|It was a big shock.|Büyük bir şoktu.
+silver|She wears a silver ring.|O gümüş bir yüzük takıyor.
+smoke|There is smoke in the kitchen.|Mutfakta duman var.
+speed|The speed limit is 50.|Hız sınırı 50.
+spot|There is a spot on my shirt.|Gömleğimde bir leke var.
+steel|The bridge is made of steel.|Köprü çelikten yapılmış.
+stick|The dog runs after the stick.|Köpek sopanın peşinden koşuyor.
+suit|He wears a dark suit.|O koyu renk bir takım elbise giyiyor.
+tape|I need some tape.|Biraz banta ihtiyacım var.
+tent|We sleep in a tent.|Çadırda uyuyoruz.
+tip|We leave a tip for the waiter.|Garsona bahşiş bırakıyoruz.
+tool|He has many tools.|Onun birçok aleti var.
+tower|The tower is very high.|Kule çok yüksek.
+trash|Take out the trash, please.|Çöpü çıkar lütfen.
+tube|I need a tube of toothpaste.|Bir tüp diş macununa ihtiyacım var.
+uniform|The students wear a uniform.|Öğrenciler üniforma giyiyor.
+union|The union meets today.|Sendika bugün toplanıyor.
+wave|The wave is high.|Dalga yüksek.
+wheel|The car has four wheels.|Arabanın dört tekerleği var.
+wire|The wire is too short.|Tel çok kısa.
+wood|The table is made of wood.|Masa ahşaptan yapılmış.
+wool|This sweater is made of wool.|Bu kazak yünden yapılmış.
+zone|This is a quiet zone.|Burası sessiz bir bölge.

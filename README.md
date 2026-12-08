@@ -3,8 +3,8 @@
 Çok dilli kelime ve günlük konuşma cümlelerini bildirim ve ana ekran widget'ı ile gösteren Expo (React Native) uygulaması.
 
 - Diller: TR / EN / DE / ES / FR (2-5 seçilebilir)
-- İçerik: A1-C2, YDS, IELTS (her biri 300+ kelime) ve 💬 günlük konuşma (300+ cümle) — toplam 2883
-- Paketler: Ücretsiz (A1+A2, reklamlı) ve Kelime Pro (tüm içerik, reklamsız; Ömür boyu ya da isteğe bağlı yıllık abonelik)
+- İçerik: A1-C2, YDS, IELTS (her biri 500+ kelime) ve 💬 günlük konuşma (500+ cümle) — toplam 4859
+- Paketler: Ücretsiz (A1+A2, 1069 kelime, reklamlı) ve Kelime Pro (tüm içerik, reklamsız; Ömür boyu ya da isteğe bağlı yıllık abonelik)
 - Widget: koyu cam / renkli / şeffaf, oklu, bildirimden bağımsız seviye seçimi (Pro)
 
 ## Geliştirme

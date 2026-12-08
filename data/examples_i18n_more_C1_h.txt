@@ -1,0 +1,133 @@
+kinship|Im Dorf gibt es ein starkes Zusammengehörigkeitsgefühl.||
+landmark|Der Turm ist ein berühmtes Wahrzeichen.||
+liable|Die Firma haftet für den Schaden.||
+mandate|Die Regierung hat ein klares Mandat.||
+maximize|Wir wollen unseren Gewinn maximieren.||
+mediate|Eine neutrale Person vermittelt im Streit.||
+merit|Die Idee hat einiges für sich.||
+milestone|Die Geburt des Kindes war ein Meilenstein.||
+momentum|Das Team gewinnt an Schwung.||
+monetary|Die Bank steuert die Geldpolitik.||
+monopoly|Die Firma hat ein Monopol auf dem Markt.||
+negligence|Der Unfall wurde durch Fahrlässigkeit verursacht.||
+negotiate|Sie verhandeln über den Preis.||
+nominal|Wir verlangen nur eine symbolische Gebühr.||
+novelty|Der Reiz der Neuheit verflog bald.||
+nurture|Eltern fördern ihre Kinder.||
+obscure|Es ist ein obskures kleines Dorf.||
+obstruct|Ein Lastwagen blockiert die Straße.||
+oppress|Das Regime unterdrückt das Volk.||
+optimum|Das ist die optimale Temperatur.||
+orchestrate|Sie hat die ganze Veranstaltung orchestriert.||
+orientation|Neue Studenten nehmen an einer Orientierung teil.||
+outweigh|Die Vorteile überwiegen die Risiken.||
+paradigm|Das ist ein neues Paradigma in der Wissenschaft.||
+partisan|Die Zeitung ist sehr parteiisch.||
+patent|Er hält ein Patent für die Erfindung.||
+peripheral|Das ist ein Randthema.||
+pinpoint|Wir können die Ursache nicht genau bestimmen.||
+pledge|Sie gaben ein Versprechen, zu helfen.||
+plunge|Die Preise stürzten letzte Woche ab.||
+poll|Eine neue Umfrage zeigt ein klares Ergebnis.||
+portray|Der Film stellt das Leben in den 1950ern dar.||
+postpone|Sie haben das Treffen verschoben.||
+potent|Es ist ein starkes Medikament.||
+precaution|Triff Vorsichtsmaßnahmen gegen die Kälte.||
+precedent|Der Fall schafft einen Präzedenzfall.||
+premise|Das Argument beruht auf einer falschen Prämisse.||
+prestige|Die Universität hat großes Prestige.||
+prevail|Der gesunde Menschenverstand wird sich durchsetzen.||
+procedure|Befolge das richtige Verfahren.||
+proclaim|Sie verkündeten einen Feiertag.||
+projection|Die Verkaufsprognose ist positiv.||
+prominent|Er ist ein prominenter Anwalt.||
+promote|Die Kampagne fördert gesunde Ernährung.||
+prompt|Danke für Ihre prompte Antwort.||
+proportion|Ein großer Anteil der Schüler stimmt zu.||
+proposition|Es ist ein interessanter Vorschlag.||
+protocol|Befolge das Sicherheitsprotokoll.||
+provision|Der Vertrag enthält eine besondere Bestimmung.||
+provoke|Provoziere den Hund nicht.||
+pursue|Sie verfolgt ihren Traum.||
+quota|Es gibt eine Quote für Importe.||
+radical|Sie schlagen eine radikale Veränderung vor.||
+rational|Es ist eine rationale Entscheidung.||
+rebel|Die Rebellen nahmen die Stadt ein.||
+recession|Das Land befindet sich in einer Rezession.||
+reconcile|Sie haben sich endlich versöhnt.||
+refine|Er verfeinerte seine Technik.||
+reform|Die Regierung plant eine Bildungsreform.||
+regime|Das alte Regime fiel.||
+reluctance|Er zeigte Zögern beim Sprechen.||
+reliance|Die Abhängigkeit vom Öl ist riskant.||
+render|Die Nachricht machte ihn sprachlos.||
+renew|Ich muss meinen Reisepass erneuern.||
+repress|Er unterdrückte seine Wut.||
+reside|Sie wohnt in Berlin.||
+resolve|Wir müssen das Problem lösen.||
+restore|Sie restaurieren das alte Gebäude.||
+restrain|Sie konnte ihr Lachen nicht zurückhalten.||
+restrict|Sie beschränken den Zugang zum Gebiet.||
+retain|Er behält seine Stellung.||
+retrieve|Ich rufe die Datei vom Laufwerk ab.||
+revise|Sie überarbeitet ihren Aufsatz.||
+revolt|Der Aufstand begann im Norden.||
+rigid|Die Regeln sind zu starr.||
+rotate|Die Erde dreht sich um ihre Achse.||
+ruthless|Er ist ein rücksichtsloser Geschäftsmann.||
+sanction|Das Land sieht sich wirtschaftlichen Sanktionen gegenüber.||
+scope|Der Umfang des Projekts ist groß.||
+segment|Die Orange hat zehn Segmente.||
+sequence|Bringe die Ereignisse in die richtige Reihenfolge.||
+shatter|Das Glas zerschellte auf dem Boden.||
+simulate|Das Programm simuliert einen Flug.||
+slender|Sie hat schlanke Finger.||
+sole|Er war der einzige Überlebende.||
+sovereign|Es ist ein souveränes Land.||
+speculate|Wir können über den Grund nur spekulieren.||
+stagnant|Die Wirtschaft stagniert.||
+stimulate|Musik regt das Gehirn an.||
+stipulate|Der Vertrag legt eine Gebühr fest.||
+subordinate|Er behandelt seine Untergebenen gut.||
+subtle|Es gibt einen subtilen Unterschied.||
+succeed|Sie war in ihrer Arbeit erfolgreich.||
+successive|Es regnete drei Tage hintereinander.||
+suffice|Eine kurze Notiz genügt.||
+summon|Der Richter rief den Zeugen herbei.||
+supervise|Ein Lehrer beaufsichtigt die Kinder.||
+suppress|Die Polizei unterdrückte den Aufruhr.||
+supreme|Es ist das höchste Gericht.||
+surge|Es gab einen Preisanstieg.||
+surplus|Das Land hat einen Nahrungsmittelüberschuss.||
+susceptible|Kinder sind anfällig für Erkältungen.||
+suspend|Sie haben den Dienst ausgesetzt.||
+symbolic|Die Geste war rein symbolisch.||
+tackle|Wir müssen das Problem angehen.||
+terminate|Die Firma beendete den Vertrag.||
+theme|Das Thema der Party ist das Meer.||
+thrive|Pflanzen gedeihen in der Sonne.||
+tolerate|Ich kann diesen Lärm nicht tolerieren.||
+transform|Technologie verwandelt unser Leben.||
+transition|Der Übergang zu einer neuen Stelle war leicht.||
+transparent|Die Firma ist bei ihren Kosten transparent.||
+turmoil|Das Land befindet sich in Aufruhr.||
+ultimate|Das endgültige Ziel ist Frieden.||
+underlying|Wir müssen die zugrunde liegende Ursache finden.||
+unify|Der Anführer vereinte das Land.||
+uphold|Das Gericht bestätigte die Entscheidung.||
+urge|Ich dränge dich, es dir zu überlegen.||
+utilize|Wir nutzen Sonnenenergie.||
+valid|Das Ticket ist einen Monat gültig.||
+vary|Die Preise variieren je nach Region.||
+verify|Bitte überprüfe deine Adresse.||
+versatile|Sie ist eine vielseitige Schauspielerin.||
+vigorous|Er treibt kräftigen Sport.||
+violate|Er verletzte die Verkehrsregeln.||
+virtual|Wir hatten ein virtuelles Treffen.||
+visualize|Stell dir dein Ziel vor.||
+volume|Stelle die Lautstärke leiser.||
+voluntary|Es ist ein freiwilliges Programm.||
+warrant|Die Lage rechtfertigt ein Handeln.||
+withdraw|Ich hebe Geld von der Bank ab.||
+withstand|Das Gebäude hält Erdbeben stand.||
+yield|Der Hof bringt gute Ernten.||

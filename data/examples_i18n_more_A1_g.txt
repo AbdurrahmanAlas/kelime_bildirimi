@@ -1,0 +1,188 @@
+cow|Die Kuh gibt uns Milch.||
+sheep|Die Schafe sind auf dem Hügel.||
+goat|Die Ziege frisst Gras.||
+duck|Die Ente schwimmt auf dem See.||
+rabbit|Das Kaninchen ist sehr schnell.||
+mouse|In der Küche ist eine Maus.||
+pig|Das Schwein lebt auf dem Bauernhof.||
+lion|Der Löwe ist der König der Tiere.||
+tiger|Der Tiger ist eine große Katze.||
+bear|Der Bär schläft im Winter.||
+elephant|Der Elefant ist sehr groß.||
+monkey|Der Affe isst eine Banane.||
+snake|Ich habe Angst vor Schlangen.||
+frog|Der Frosch springt ins Wasser.||
+butterfly|Ein Schmetterling sitzt auf der Blume.||
+bee|Die Biene macht Honig.||
+ant|Eine Ameise trägt ein Blatt.||
+spider|An der Wand sitzt eine Spinne.||
+wolf|Der Wolf lebt im Wald.||
+fox|Der Fuchs ist schlau.||
+deer|Wir sahen einen Hirsch im Wald.||
+turtle|Die Schildkröte ist sehr langsam.||
+dolphin|Delfine sind freundliche Tiere.||
+whale|Der Wal ist das größte Tier.||
+shark|Haie leben im Meer.||
+parrot|Der Papagei kann sprechen.||
+eagle|Der Adler fliegt hoch.||
+owl|Die Eule schläft tagsüber.||
+neck|Mein Hals tut weh.||
+stomach|Mein Magen tut weh.||
+knee|Ich habe mir das Knie verletzt.||
+coat|Zieh deinen Mantel an; es ist kalt.||
+dress|Sie trägt ein rotes Kleid.||
+skirt|Dieser Rock ist zu kurz.||
+socks|Ich brauche neue Socken.||
+scarf|Sie trägt einen warmen Schal.||
+gloves|Zieh deine Handschuhe an.||
+boots|Diese Stiefel sind warm.||
+belt|Er trägt einen schwarzen Gürtel.||
+pocket|Mein Handy ist in meiner Tasche.||
+button|Ein Knopf fehlt.||
+sofa|Die Katze schläft auf dem Sofa.||
+carpet|Der Teppich ist sehr weich.||
+curtain|Schließ bitte den Vorhang.||
+mirror|Ich schaue in den Spiegel.||
+lamp|Schalte die Lampe an.||
+bookshelf|Das Bücherregal ist voller Bücher.||
+wardrobe|Meine Kleider sind im Kleiderschrank.||
+fridge|Die Milch ist im Kühlschrank.||
+oven|Der Kuchen ist im Backofen.||
+stove|Die Suppe steht auf dem Herd.||
+dish|Dieses Gericht ist köstlich.||
+bowl|Ich esse Suppe aus einer Schüssel.||
+basket|Der Korb ist voller Äpfel.||
+bucket|Fülle den Eimer mit Wasser.||
+brush|Ich benutze eine Bürste für meine Haare.||
+soap|Wasch dir die Hände mit Seife.||
+towel|Hier ist ein sauberes Handtuch.||
+toothbrush|Ich habe eine neue Zahnbürste.||
+pillow|Dieses Kissen ist weich.||
+blanket|Ich brauche eine warme Decke.||
+roof|Das Dach ist rot.||
+stairs|Nimm die Treppe, nicht den Aufzug.||
+balcony|Wir trinken Tee auf dem Balkon.||
+bedroom|Mein Schlafzimmer ist klein.||
+living room|Die Familie ist im Wohnzimmer.||
+garage|Das Auto ist in der Garage.||
+fence|Um den Garten steht ein Zaun.||
+farm|Sie leben auf einem Bauernhof.||
+corner|Der Laden ist an der Ecke.||
+square|Wir treffen uns auf dem Platz.||
+park|Die Kinder spielen im Park.||
+island|Wir besuchen eine Insel.||
+hill|Das Haus steht auf einem Hügel.||
+sky|Der Himmel ist heute blau.||
+fog|Heute Morgen gibt es Nebel.||
+ice|Ich gebe Eis in mein Getränk.||
+earth|Die Erde ist rund.||
+stone|Die Mauer ist aus Stein.||
+sand|Der Sand ist heiß.||
+grass|Das Gras ist grün.||
+leaf|Ein Blatt fällt vom Baum.||
+carrot|Kaninchen mögen Karotten.||
+onion|Ich schneide die Zwiebel.||
+garlic|Ich gebe Knoblauch in die Suppe.||
+lemon|Ich mag Tee mit Zitrone.||
+grape|Diese Trauben sind süß.||
+strawberry|Ich liebe Erdbeerkuchen.||
+cherry|Die Kirschen sind rot.||
+peach|Dieser Pfirsich ist saftig.||
+pear|Sie isst eine Birne.||
+melon|Im Sommer essen wir Melone.||
+cucumber|Ich gebe Gurke in den Salat.||
+pepper|Gib eine Paprika in die Pfanne.||
+mushroom|Die Pilzsuppe ist heiß.||
+nut|Ich esse Nüsse als Snack.||
+honey|Ich gebe Honig in meinen Tee.||
+butter|Streich Butter aufs Brot.||
+jam|Ich mag Marmelade auf meinem Brot.||
+cake|Sie backt einen Kuchen.||
+biscuit|Er isst einen Keks zum Tee.||
+chocolate|Kinder lieben Schokolade.||
+ice cream|Ich möchte ein Eis.||
+pizza|Wir essen freitags Pizza.||
+sandwich|Ich esse ein Sandwich zum Mittag.||
+hamburger|Er isst einen Hamburger.||
+noodles|Die Nudeln sind heiß.||
+pasta|Ich koche Pasta zum Abendessen.||
+flour|Wir brauchen Mehl für das Brot.||
+beef|Ich esse kein Rindfleisch.||
+lamb|An Feiertagen essen wir Lamm.||
+sausage|Er isst eine Wurst zum Frühstück.||
+shrimp|Ich mag Garnelen.||
+snack|Um vier Uhr esse ich einen Snack.||
+menu|Kann ich die Speisekarte sehen?||
+waiter|Der Kellner bringt das Essen.||
+cafe|Wir treffen uns im Café.||
+bakery|Die Bäckerei öffnet um sechs.||
+post office|Die Post ist neben der Bank.||
+cinema|Lass uns ins Kino gehen.||
+theater|Wir gehen heute Abend ins Theater.||
+stadium|Das Stadion ist voll.||
+mosque|Die Moschee ist sehr alt.||
+factory|Er arbeitet in einer Fabrik.||
+firefighter|Der Feuerwehrmann hilft Menschen.||
+nurse|Die Krankenschwester ist sehr freundlich.||
+farmer|Der Bauer hat viele Kühe.||
+driver|Der Busfahrer ist freundlich.||
+cook|Mein Vater ist Koch.||
+singer|Der Sänger hat eine schöne Stimme.||
+actor|Er ist ein berühmter Schauspieler.||
+painter|Der Maler streicht die Wand.||
+engineer|Mein Bruder ist Ingenieur.||
+pilot|Der Pilot ist sehr erfahren.||
+boss|Mein Chef ist nett.||
+stranger|Ein Fremder bittet um Hilfe.||
+king|Der König lebt in einem Schloss.||
+queen|Die Königin trägt eine Krone.||
+prince|Der Prinz ist jung.||
+vacation|Wir sind in den Ferien.||
+passport|Zeig bitte deinen Reisepass.||
+luggage|Mein Gepäck ist schwer.||
+taxi|Lass uns ein Taxi nehmen.||
+motorcycle|Er fährt Motorrad.||
+truck|Der Lastwagen ist sehr groß.||
+ship|Das Schiff fährt nach Italien.||
+boat|Wir fahren mit dem Boot angeln.||
+helicopter|Ein Hubschrauber fliegt über die Stadt.||
+subway|Ich fahre mit der U-Bahn zur Arbeit.||
+tour|Wir machen eine Stadtrundfahrt.||
+keyboard|Die Tastatur ist neu.||
+screen|Der Bildschirm ist sehr hell.||
+battery|Die Batterie ist schwach.||
+email|Ich schicke meinem Lehrer eine E-Mail.||
+website|Die Webseite ist sehr nützlich.||
+notebook|Ich schreibe in mein Heft.||
+pencil|Ich brauche einen Bleistift.||
+eraser|Kann ich deinen Radiergummi ausleihen?||
+ruler|Zeichne eine Linie mit einem Lineal.||
+scissors|Ich schneide das Papier mit einer Schere.||
+glue|Dafür brauche ich Kleber.||
+backpack|Sein Rucksack ist schwer.||
+wallet|Meine Brieftasche ist in meiner Tasche.||
+glasses|Sie trägt eine Brille.||
+ring|Sie hat einen goldenen Ring.||
+necklace|Diese Halskette ist wunderschön.||
+eleven|Es gibt elf Spieler.||
+twelve|Ein Jahr hat zwölf Monate.||
+twenty|Ich habe zwanzig Bücher.||
+thirty|Die Klasse hat dreißig Schüler.||
+fifty|Es kostet fünfzig Euro.||
+zero|Null ist eine Zahl.||
+January|Der Januar ist kalt.||
+February|Der Februar hat 28 Tage.||
+March|Im März beginnt der Frühling.||
+June|Die Schule endet im Juni.||
+July|Im Juli ist es heiß.||
+August|Im August reisen wir.||
+September|Die Schule beginnt im September.||
+October|Im Oktober fallen die Blätter.||
+November|Der November ist regnerisch.||
+December|Im Dezember beginnt der Winter.||
+Tuesday|Am Dienstag habe ich Unterricht.||
+Wednesday|Wir treffen uns am Mittwoch.||
+Thursday|Am Donnerstag ist das Geschäft geschlossen.||
+Saturday|Am Samstag gehen wir aus.||
+noon|Mittags essen wir.||
+midnight|Der Film endet um Mitternacht.||

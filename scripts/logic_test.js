@@ -56,7 +56,7 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
 {
   const lc = load(ROOT + '/src/levelChange.ts');
   const d = WORDS.filter((w) => w.level === 'DAILY');
-  ok(d.length >= 300, `günlük konuşmada en az 300 cümle (${d.length})`);
+  ok(d.length >= 500, `günlük konuşmada en az 500 cümle (${d.length})`);
   ok(d.every((w) => w.tr && w.en && w.de), 'günlük konuşma: tr/en/de tam');
   ent.setProFlag(true);
   const sd = { ...DEFAULTS, levels: ['DAILY'], langs: ['en', 'tr'], intervalMin: 10, seed: 3 };
@@ -87,7 +87,7 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
 ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');
-ok(LEVELS.every((l) => WORDS.filter((w) => w.level === l).length >= 300), 'her seviyede en az 300 kelime var');
+ok(LEVELS.every((l) => WORDS.filter((w) => w.level === l).length >= 500), 'her seviyede en az 500 kelime var');
 
 // ---- kısaltma
 ok(shortGloss('yapmak, uygulamak, yerine getirmek') === 'yapmak, uygulamak', 'shortGloss uzun karşılığı kısaltıyor');

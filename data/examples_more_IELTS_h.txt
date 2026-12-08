@@ -1,0 +1,139 @@
+admission fee|The admission fee is ten euros.|Giriş ücreti on euro.
+air pollution|Air pollution is a serious problem in big cities.|Hava kirliliği büyük şehirlerde ciddi bir sorundur.
+algorithm|The algorithm sorts the data.|Algoritma verileri sıralıyor.
+alternative energy|They invest in alternative energy.|Alternatif enerjiye yatırım yapıyorlar.
+anthropology|She studies anthropology.|O antropoloji okuyor.
+antique|The table is an antique.|Masa bir antika.
+archive|The old photos are in the archive.|Eski fotoğraflar arşivde.
+artifact|The museum has many ancient artifacts.|Müzede birçok antik eser var.
+astronomy|He loves astronomy.|O astronomiyi çok seviyor.
+athletics|She is good at athletics.|O atletizmde iyi.
+attraction|The castle is a major attraction.|Kale önemli bir turistik yer.
+backpacking|He went backpacking in Europe.|O Avrupa'da sırt çantasıyla gezdi.
+bacteria|Bacteria can cause disease.|Bakteriler hastalığa neden olabilir.
+biodiesel|The bus runs on biodiesel.|Otobüs biyodizelle çalışıyor.
+bird watching|Bird watching is a quiet hobby.|Kuş gözlemciliği sakin bir hobidir.
+botany|She studies botany at university.|O üniversitede botanik okuyor.
+brainstorm|We brainstorm ideas for the project.|Proje için beyin fırtınası yapıyoruz.
+broadcaster|The broadcaster shows the match live.|Yayıncı maçı canlı gösteriyor.
+brochure|I picked up a travel brochure.|Bir seyahat broşürü aldım.
+campsite|We found a nice campsite near the lake.|Gölün yanında güzel bir kamp alanı bulduk.
+carbon tax|The government introduced a carbon tax.|Hükümet karbon vergisi getirdi.
+carpool|We carpool to work.|İşe ortak araçla gidiyoruz.
+catering|The catering at the wedding was excellent.|Düğündeki yemek hizmeti mükemmeldi.
+citizen science|Citizen science involves volunteers.|Vatandaş bilimi gönüllüleri kapsar.
+coastal erosion|Coastal erosion threatens the village.|Kıyı erozyonu köyü tehdit ediyor.
+colonization|The colonization of the island took years.|Adanın sömürgeleştirilmesi yıllar sürdü.
+community center|The community center offers free classes.|Toplum merkezi ücretsiz dersler sunuyor.
+compulsory|Education is compulsory until sixteen.|Eğitim on altı yaşına kadar zorunludur.
+conservationist|The conservationist protects wild animals.|Doğa koruyucu yabani hayvanları korur.
+consultation|The doctor offers a free consultation.|Doktor ücretsiz muayene sunuyor.
+cooperative|The farmers formed a cooperative.|Çiftçiler bir kooperatif kurdu.
+copyright|The book is under copyright.|Kitap telif hakkı altında.
+crowdfunding|They raised money by crowdfunding.|Kitle fonlamasıyla para topladılar.
+cultural heritage|We must protect our cultural heritage.|Kültürel mirasımızı korumalıyız.
+customs officer|The customs officer checked my bag.|Gümrük memuru çantamı kontrol etti.
+cycling lane|The city built a new cycling lane.|Şehir yeni bir bisiklet yolu yaptı.
+data protection|Data protection is very important.|Veri koruma çok önemlidir.
+decimal|Write the number as a decimal.|Sayıyı ondalık olarak yaz.
+detention|He was held in detention.|O gözaltında tutuldu.
+digital literacy|Digital literacy is a key skill.|Dijital okuryazarlık temel bir beceridir.
+dormitory|Students live in a dormitory.|Öğrenciler yurtta yaşıyor.
+download|I download the app.|Uygulamayı indiriyorum.
+drone|The drone takes photos from the air.|Dron havadan fotoğraf çekiyor.
+dyslexia|Dyslexia makes reading difficult.|Disleksi okumayı zorlaştırır.
+e-commerce|E-commerce is growing fast.|E-ticaret hızla büyüyor.
+eco-friendly|They use eco-friendly products.|Çevre dostu ürünler kullanıyorlar.
+electric vehicle|The electric vehicle is quiet.|Elektrikli araç sessiz.
+embassy|The embassy is in the capital.|Büyükelçilik başkentte.
+encyclopedia|I looked it up in the encyclopedia.|Ansiklopediye baktım.
+engineering|He studies engineering.|O mühendislik okuyor.
+entrance exam|She passed the entrance exam.|O giriş sınavını geçti.
+equator|The equator is hot.|Ekvator sıcaktır.
+ethics|He teaches ethics at the university.|O üniversitede etik dersi veriyor.
+excursion|The school organizes an excursion.|Okul bir gezi düzenliyor.
+exotic|They saw exotic animals.|Egzotik hayvanlar gördüler.
+fast food|Fast food is not healthy.|Fast food sağlıklı değildir.
+ferry|We take the ferry to the island.|Adaya feribotla gidiyoruz.
+fiber|Fruit is rich in fiber.|Meyve lif bakımından zengindir.
+fitness|Fitness is important for health.|Zindelik sağlık için önemlidir.
+flight attendant|The flight attendant serves tea.|Uçuş görevlisi çay servisi yapıyor.
+food chain|Plants are the base of the food chain.|Bitkiler besin zincirinin temelidir.
+forensic|Forensic experts examined the scene.|Adli uzmanlar olay yerini inceledi.
+frontier|The town is near the frontier.|Kasaba sınıra yakın.
+galaxy|Our galaxy is called the Milky Way.|Galaksimizin adı Samanyolu.
+garment|This garment is made of cotton.|Bu giysi pamuktan yapılmış.
+gene|Eye color depends on genes.|Göz rengi genlere bağlıdır.
+gravity|Gravity pulls things down.|Yerçekimi nesneleri aşağı çeker.
+guidebook|The guidebook lists all the sights.|Rehber kitap tüm görülecek yerleri listeliyor.
+gymnastics|She does gymnastics twice a week.|O haftada iki kez jimnastik yapıyor.
+herbal|I drink herbal tea.|Bitki çayı içiyorum.
+hiking|We go hiking in the mountains.|Dağlarda doğa yürüyüşüne gidiyoruz.
+historian|The historian wrote a new book.|Tarihçi yeni bir kitap yazdı.
+hostel|We stayed in a cheap hostel.|Ucuz bir hostelde kaldık.
+humidity|The humidity is high today.|Bugün nem yüksek.
+hydroelectric|The country has a hydroelectric dam.|Ülkenin hidroelektrik bir barajı var.
+immune system|Sleep strengthens the immune system.|Uyku bağışıklık sistemini güçlendirir.
+indigenous|Indigenous people have lived here for centuries.|Yerli halk burada yüzyıllardır yaşıyor.
+instructor|The driving instructor is patient.|Sürücü eğitmeni sabırlı.
+insulation|Good insulation saves energy.|İyi yalıtım enerji tasarrufu sağlar.
+interpreter|The interpreter translated the speech.|Tercüman konuşmayı çevirdi.
+itinerary|Our itinerary includes three cities.|Seyahat programımız üç şehri içeriyor.
+jet lag|I have jet lag after the flight.|Uçuştan sonra jet lag yaşıyorum.
+keynote|She gave the keynote speech.|O ana konuşmayı yaptı.
+landlord|The landlord raised the rent.|Ev sahibi kirayı artırdı.
+literacy rate|The literacy rate has increased.|Okuryazarlık oranı arttı.
+longitude|The map shows longitude and latitude.|Harita boylam ve enlemi gösteriyor.
+manuscript|The library has an old manuscript.|Kütüphanede eski bir el yazması var.
+mass transit|Mass transit reduces traffic.|Toplu taşıma trafiği azaltır.
+mechanic|The mechanic fixed my car.|Tamirci arabamı onardı.
+microscope|We look at the cell under a microscope.|Hücreye mikroskopla bakıyoruz.
+mineral|Milk contains many minerals.|Süt birçok mineral içerir.
+monsoon|The monsoon brings heavy rain.|Muson şiddetli yağmur getirir.
+nanny|They hired a nanny for the baby.|Bebek için bir dadı tuttular.
+navigation|The navigation system shows the way.|Navigasyon sistemi yolu gösteriyor.
+newsletter|I subscribe to a weekly newsletter.|Haftalık bir bültene abonedim.
+nomad|Nomads move with their animals.|Göçebeler hayvanlarıyla birlikte göç eder.
+organic farming|Organic farming avoids chemicals.|Organik tarım kimyasallardan kaçınır.
+pandemic|The pandemic changed our lives.|Pandemi hayatımızı değiştirdi.
+petroleum|The country exports petroleum.|Ülke petrol ihraç ediyor.
+pharmaceutical|He works for a pharmaceutical company.|O bir ilaç şirketinde çalışıyor.
+photosynthesis|Plants use photosynthesis to make food.|Bitkiler besin yapmak için fotosentez kullanır.
+plastic waste|Plastic waste pollutes the sea.|Plastik atık denizi kirletir.
+poultry|The farm raises poultry.|Çiftlik kümes hayvanı yetiştiriyor.
+precipitation|Annual precipitation is low here.|Buradaki yıllık yağış az.
+prehistoric|They found prehistoric tools.|Tarih öncesi aletler buldular.
+prototype|The engineers built a prototype.|Mühendisler bir prototip yaptı.
+raw material|Wood is a raw material.|Odun bir hammaddedir.
+recipe|I follow the recipe carefully.|Tarifi dikkatle izliyorum.
+reef|The coral reef is full of fish.|Mercan resifi balıklarla dolu.
+residence|His place of residence is Berlin.|İkametgâhı Berlin.
+resort|We stay at a seaside resort.|Deniz kenarında bir tatil köyünde kalıyoruz.
+retailer|The retailer sells clothes online.|Perakendeci internetten kıyafet satıyor.
+robot|The robot cleans the floor.|Robot yeri temizliyor.
+safari|We went on a safari in Africa.|Afrika'da safariye çıktık.
+sculpture|The sculpture stands in the square.|Heykel meydanda duruyor.
+shipping|Shipping is free for orders over fifty euros.|Elli euro üzeri siparişlerde gönderim ücretsiz.
+sightseeing|We spent the day sightseeing.|Günü gezerek geçirdik.
+skyline|The city skyline is beautiful at night.|Şehrin silüeti geceleri güzel.
+souvenir|I bought a souvenir for my mother.|Annem için bir hatıra eşya aldım.
+spacecraft|The spacecraft landed on the moon.|Uzay aracı aya indi.
+sprinkler|The sprinkler waters the garden.|Yağmurlama sistemi bahçeyi suluyor.
+sunscreen|Use sunscreen at the beach.|Plajda güneş kremi kullan.
+surgery|He had surgery on his knee.|Dizinden ameliyat oldu.
+tariff|The government raised the tariffs.|Hükümet gümrük vergilerini artırdı.
+telescope|He looks at the stars through a telescope.|O yıldızlara teleskopla bakıyor.
+tidal|Tidal energy comes from the sea.|Gelgit enerjisi denizden gelir.
+timber|The house is built of timber.|Ev keresteden yapılmış.
+trademark|The name is a registered trademark.|Bu isim tescilli bir ticari marka.
+traffic jam|We were stuck in a traffic jam.|Bir trafik sıkışıklığında kaldık.
+transmission|The transmission of the virus is fast.|Virüsün bulaşması hızlı.
+tutor|She has a private tutor for math.|Matematik için özel bir öğretmeni var.
+typhoon|A typhoon hit the coast.|Bir tayfun kıyıyı vurdu.
+urban sprawl|Urban sprawl eats up farmland.|Kentsel yayılma tarım arazisini yutuyor.
+vegetation|The vegetation here is thick.|Buradaki bitki örtüsü sık.
+visa|I need a visa to travel there.|Oraya gitmek için vizeye ihtiyacım var.
+volcano|The volcano is still active.|Yanardağ hâlâ aktif.
+waterfall|We visit a beautiful waterfall.|Güzel bir şelaleyi ziyaret ediyoruz.
+wind turbine|The wind turbine produces electricity.|Rüzgâr türbini elektrik üretiyor.
+wildlife reserve|The wildlife reserve protects lions.|Yaban hayatı koruma alanı aslanları koruyor.

@@ -1,0 +1,172 @@
+accuracy|doğruluk|Genauigkeit|The accuracy of the data is important.|Verilerin doğruluğu önemlidir.|Die Genauigkeit der Daten ist wichtig.
+acquaintance|tanıdık|Bekannter|He is just an acquaintance.|O sadece bir tanıdık.|Er ist nur ein Bekannter.
+adjustment|ayarlama, uyum|Anpassung|The plan needs a small adjustment.|Plan küçük bir ayarlama gerektiriyor.|Der Plan braucht eine kleine Anpassung.
+admiration|hayranlık|Bewunderung|She looks at him with admiration.|O ona hayranlıkla bakıyor.|Sie sieht ihn mit Bewunderung an.
+advantage|avantaj|Vorteil|Speaking two languages is an advantage.|İki dil konuşmak bir avantajdır.|Zwei Sprachen zu sprechen ist ein Vorteil.
+adventure|macera|Abenteuer|The trip was a great adventure.|Gezi büyük bir maceraydı.|Die Reise war ein großes Abenteuer.
+alliance|ittifak|Bündnis|The two countries formed an alliance.|İki ülke bir ittifak kurdu.|Die beiden Länder schlossen ein Bündnis.
+ambassador|büyükelçi|Botschafter|The ambassador gave a speech.|Büyükelçi bir konuşma yaptı.|Der Botschafter hielt eine Rede.
+anxiety|kaygı, endişe|Angst|Exams cause a lot of anxiety.|Sınavlar çok kaygı yaratır.|Prüfungen verursachen viel Angst.
+appeal|çekicilik, itiraz|Reiz|The city has a special appeal.|Şehrin özel bir çekiciliği var.|Die Stadt hat einen besonderen Reiz.
+appearance|görünüm, görünüş|Aussehen|Appearance is not everything.|Görünüş her şey değildir.|Das Aussehen ist nicht alles.
+appetite|iştah|Appetit|I have no appetite today.|Bugün iştahım yok.|Ich habe heute keinen Appetit.
+applicant|başvuru sahibi|Bewerber|The applicant has a lot of experience.|Başvuru sahibinin çok deneyimi var.|Der Bewerber hat viel Erfahrung.
+architect|mimar|Architekt|The architect designed the house.|Mimar evi tasarladı.|Der Architekt hat das Haus entworfen.
+argument|tartışma, argüman|Streit|They had an argument yesterday.|Dün bir tartışma yaşadılar.|Sie hatten gestern einen Streit.
+arrangement|düzenleme, hazırlık|Vereinbarung|We made an arrangement with the hotel.|Otelle bir düzenleme yaptık.|Wir haben eine Vereinbarung mit dem Hotel getroffen.
+assembly|toplantı, meclis|Versammlung|The school assembly starts at nine.|Okul toplantısı dokuzda başlıyor.|Die Schulversammlung beginnt um neun.
+assignment|ödev, görev|Aufgabe|I have a long assignment to finish.|Bitirmem gereken uzun bir ödev var.|Ich muss eine lange Aufgabe fertigstellen.
+assistance|yardım|Hilfe|Thank you for your assistance.|Yardımın için teşekkürler.|Danke für Ihre Hilfe.
+attachment|ek, bağlılık|Anhang|Please open the attachment.|Lütfen eki aç.|Bitte öffne den Anhang.
+balance|denge|Gleichgewicht|It is hard to keep your balance on ice.|Buzda dengeni korumak zor.|Auf Eis ist es schwer, das Gleichgewicht zu halten.
+barrier|engel, bariyer|Hindernis|Language is a barrier.|Dil bir engeldir.|Sprache ist ein Hindernis.
+basis|temel, esas|Grundlage|Trust is the basis of friendship.|Güven arkadaşlığın temelidir.|Vertrauen ist die Grundlage der Freundschaft.
+belief|inanç|Glaube|It is a common belief.|Bu yaygın bir inançtır.|Das ist ein weit verbreiteter Glaube.
+bonus|ikramiye, bonus|Bonus|He got a bonus at work.|İşte ikramiye aldı.|Er hat einen Bonus bei der Arbeit bekommen.
+brand|marka|Marke|This is a famous brand.|Bu ünlü bir marka.|Das ist eine berühmte Marke.
+breakdown|bozulma, çöküş|Panne|The car had a breakdown.|Arabada bir arıza oldu.|Das Auto hatte eine Panne.
+broadcast|yayın|Sendung|The broadcast starts at eight.|Yayın sekizde başlıyor.|Die Sendung beginnt um acht.
+bunch|demet, grup|Bund|He gave her a bunch of flowers.|O ona bir demet çiçek verdi.|Er gab ihr einen Strauß Blumen.
+catalog|katalog|Katalog|Look at the catalog.|Kataloğa bak.|Sieh dir den Katalog an.
+celebration|kutlama|Feier|The celebration lasted all night.|Kutlama bütün gece sürdü.|Die Feier dauerte die ganze Nacht.
+chairman|başkan|Vorsitzender|The chairman opened the meeting.|Başkan toplantıyı açtı.|Der Vorsitzende eröffnete die Sitzung.
+champion|şampiyon|Meister|She is the world champion.|O dünya şampiyonu.|Sie ist Weltmeisterin.
+channel|kanal|Kanal|Change the channel, please.|Kanalı değiştir lütfen.|Wechsle bitte den Kanal.
+chapter|bölüm|Kapitel|I read the first chapter.|İlk bölümü okudum.|Ich habe das erste Kapitel gelesen.
+characteristic|özellik, belirgin nitelik|Merkmal|Honesty is his best characteristic.|Dürüstlük onun en iyi özelliği.|Ehrlichkeit ist sein bestes Merkmal.
+charity|hayır kurumu, yardım|Wohltätigkeit|She works for a charity.|O bir hayır kurumunda çalışıyor.|Sie arbeitet für eine Wohltätigkeitsorganisation.
+chemical|kimyasal|Chemikalie|Be careful with these chemicals.|Bu kimyasallara dikkat et.|Sei vorsichtig mit diesen Chemikalien.
+classic|klasik|Klassiker|This film is a classic.|Bu film bir klasik.|Dieser Film ist ein Klassiker.
+clue|ipucu|Hinweis|The police found a clue.|Polis bir ipucu buldu.|Die Polizei fand einen Hinweis.
+collision|çarpışma|Kollision|There was a collision on the highway.|Otoyolda bir çarpışma oldu.|Auf der Autobahn gab es eine Kollision.
+combination|kombinasyon|Kombination|I forgot the combination of the lock.|Kilidin kombinasyonunu unuttum.|Ich habe die Kombination des Schlosses vergessen.
+comfort|rahatlık|Komfort|The hotel offers great comfort.|Otel büyük bir rahatlık sunuyor.|Das Hotel bietet großen Komfort.
+command|komut, emir|Befehl|The dog obeys the command.|Köpek komuta uyuyor.|Der Hund gehorcht dem Befehl.
+comment|yorum|Kommentar|She wrote a comment under the photo.|Fotoğrafın altına bir yorum yazdı.|Sie schrieb einen Kommentar unter das Foto.
+commitment|taahhüt, bağlılık|Verpflichtung|He made a commitment to the team.|O takıma bir taahhütte bulundu.|Er hat sich dem Team verpflichtet.
+committee|komite|Ausschuss|The committee meets on Monday.|Komite pazartesi günü toplanıyor.|Der Ausschuss tagt am Montag.
+communication|iletişim|Kommunikation|Good communication is important.|İyi iletişim önemlidir.|Gute Kommunikation ist wichtig.
+companion|yoldaş, arkadaş|Begleiter|The dog is her best companion.|Köpek onun en iyi yol arkadaşı.|Der Hund ist ihr bester Begleiter.
+comparison|karşılaştırma|Vergleich|The comparison shows a big difference.|Karşılaştırma büyük bir fark gösteriyor.|Der Vergleich zeigt einen großen Unterschied.
+concentration|konsantrasyon|Konzentration|I need quiet for concentration.|Konsantrasyon için sessizliğe ihtiyacım var.|Ich brauche Ruhe zur Konzentration.
+conclusion|sonuç|Schlussfolgerung|What is your conclusion?|Sonucun nedir?|Was ist deine Schlussfolgerung?
+confession|itiraf|Geständnis|He made a full confession.|O tam bir itirafta bulundu.|Er legte ein volles Geständnis ab.
+conscience|vicdan|Gewissen|He has a clear conscience.|Vicdanı rahat.|Er hat ein reines Gewissen.
+construction|inşaat|Bau|The construction of the bridge takes two years.|Köprünün inşaatı iki yıl sürüyor.|Der Bau der Brücke dauert zwei Jahre.
+consultant|danışman|Berater|She works as a consultant.|O danışman olarak çalışıyor.|Sie arbeitet als Beraterin.
+content|içerik|Inhalt|The content of the book is interesting.|Kitabın içeriği ilginç.|Der Inhalt des Buches ist interessant.
+contribution|katkı|Beitrag|Thank you for your contribution.|Katkın için teşekkürler.|Danke für deinen Beitrag.
+convenience|kolaylık|Bequemlichkeit|I like the convenience of online shopping.|Çevrimiçi alışverişin kolaylığını seviyorum.|Ich mag die Bequemlichkeit des Online-Shoppings.
+conversation|konuşma, sohbet|Gespräch|We had a long conversation.|Uzun bir sohbet ettik.|Wir hatten ein langes Gespräch.
+cooperation|iş birliği|Zusammenarbeit|We thank you for your cooperation.|İş birliğiniz için teşekkür ederiz.|Wir danken Ihnen für Ihre Zusammenarbeit.
+corporation|şirket, kurum|Konzern|The corporation has offices worldwide.|Şirketin dünya çapında ofisleri var.|Der Konzern hat weltweit Büros.
+correction|düzeltme|Korrektur|The teacher made a correction.|Öğretmen bir düzeltme yaptı.|Der Lehrer machte eine Korrektur.
+corruption|yolsuzluk|Korruption|Corruption is a serious problem.|Yolsuzluk ciddi bir sorundur.|Korruption ist ein ernstes Problem.
+creature|yaratık, canlı|Geschöpf|Every creature needs water.|Her canlının suya ihtiyacı var.|Jedes Geschöpf braucht Wasser.
+credit|kredi, itibar|Kredit|I pay by credit card.|Kredi kartıyla ödüyorum.|Ich zahle mit Kreditkarte.
+crisis|kriz|Krise|The country is in a crisis.|Ülke bir kriz içinde.|Das Land befindet sich in einer Krise.
+criticism|eleştiri|Kritik|He accepts criticism well.|O eleştiriyi iyi kabul ediyor.|Er nimmt Kritik gut an.
+crop|ürün, mahsul|Ernte|The farmers have a good crop this year.|Çiftçilerin bu yıl iyi bir mahsulü var.|Die Bauern haben dieses Jahr eine gute Ernte.
+declaration|beyan, bildiri|Erklärung|He made a public declaration.|O açık bir beyanda bulundu.|Er gab eine öffentliche Erklärung ab.
+decoration|dekorasyon, süs|Dekoration|I like the decoration of this room.|Bu odanın dekorasyonunu beğeniyorum.|Mir gefällt die Dekoration dieses Zimmers.
+decrease|azalma|Rückgang|There is a decrease in prices.|Fiyatlarda bir azalma var.|Es gibt einen Rückgang der Preise.
+definition|tanım|Definition|What is the definition of this word?|Bu kelimenin tanımı nedir?|Wie lautet die Definition dieses Wortes?
+delay|gecikme|Verspätung|The delay was two hours.|Gecikme iki saatti.|Die Verspätung betrug zwei Stunden.
+delivery|teslimat|Lieferung|The delivery takes three days.|Teslimat üç gün sürüyor.|Die Lieferung dauert drei Tage.
+democracy|demokrasi|Demokratie|Democracy is based on freedom.|Demokrasi özgürlüğe dayanır.|Die Demokratie beruht auf Freiheit.
+department|bölüm, departman|Abteilung|She works in the sales department.|O satış bölümünde çalışıyor.|Sie arbeitet in der Verkaufsabteilung.
+departure|kalkış|Abfahrt|The departure is at eight.|Kalkış saat sekizde.|Die Abfahrt ist um acht.
+description|tanım, betimleme|Beschreibung|Give me a description of the man.|Bana adamın tarifini ver.|Gib mir eine Beschreibung des Mannes.
+desire|arzu, istek|Wunsch|He has a strong desire to learn.|Öğrenmek için güçlü bir isteği var.|Er hat einen starken Wunsch zu lernen.
+destruction|yıkım|Zerstörung|The storm caused a lot of destruction.|Fırtına büyük bir yıkıma yol açtı.|Der Sturm verursachte große Zerstörung.
+determination|kararlılık|Entschlossenheit|She shows great determination.|O büyük bir kararlılık gösteriyor.|Sie zeigt große Entschlossenheit.
+dialogue|diyalog|Dialog|The film has good dialogue.|Filmin diyalogları güzel.|Der Film hat gute Dialoge.
+dignity|onur, saygınlık|Würde|She behaved with dignity.|O onurlu davrandı.|Sie verhielt sich mit Würde.
+diploma|diploma|Diplom|He received his diploma last year.|O diplomasını geçen yıl aldı.|Er hat sein Diplom letztes Jahr bekommen.
+discount|indirim|Rabatt|Is there a discount for students?|Öğrenciler için indirim var mı?|Gibt es einen Rabatt für Studenten?
+distance|mesafe|Entfernung|What is the distance to the airport?|Havalimanına mesafe ne kadar?|Wie weit ist es bis zum Flughafen?
+distribution|dağıtım|Verteilung|The distribution of food is free.|Yiyecek dağıtımı ücretsiz.|Die Verteilung von Essen ist kostenlos.
+district|bölge, semt|Bezirk|This district is very quiet.|Bu semt çok sakin.|Dieser Bezirk ist sehr ruhig.
+document|belge|Dokument|Please bring the documents.|Lütfen belgeleri getir.|Bitte bring die Dokumente mit.
+drama|drama, dizi|Drama|We watch a TV drama.|Bir televizyon dizisi izliyoruz.|Wir sehen ein Fernsehdrama.
+duty|görev|Pflicht|It is my duty to help.|Yardım etmek benim görevim.|Es ist meine Pflicht zu helfen.
+editor|editör|Redakteur|The editor reads the article.|Editör makaleyi okuyor.|Der Redakteur liest den Artikel.
+emotion|duygu|Emotion|She shows no emotion.|O hiçbir duygu göstermiyor.|Sie zeigt keine Emotion.
+employment|istihdam, iş|Beschäftigung|He is looking for employment.|O iş arıyor.|Er sucht Beschäftigung.
+enemy|düşman|Feind|The cat is the mouse's enemy.|Kedi farenin düşmanıdır.|Die Katze ist der Feind der Maus.
+engine|motor|Motor|The engine is very loud.|Motor çok gürültülü.|Der Motor ist sehr laut.
+enthusiasm|coşku|Begeisterung|The children show great enthusiasm.|Çocuklar büyük bir coşku gösteriyor.|Die Kinder zeigen große Begeisterung.
+entry|giriş|Eintritt|Entry is free for children.|Çocuklar için giriş ücretsiz.|Der Eintritt ist für Kinder frei.
+error|hata|Fehler|The system shows an error.|Sistem bir hata gösteriyor.|Das System zeigt einen Fehler an.
+essay|kompozisyon, deneme|Aufsatz|I write an essay about my family.|Ailem hakkında bir kompozisyon yazıyorum.|Ich schreibe einen Aufsatz über meine Familie.
+estate|mülk, emlak|Anwesen|They live on a large estate.|Büyük bir mülkte yaşıyorlar.|Sie leben auf einem großen Anwesen.
+examination|sınav, inceleme|Prüfung|The examination starts at ten.|Sınav saat onda başlıyor.|Die Prüfung beginnt um zehn.
+exception|istisna|Ausnahme|There is an exception to every rule.|Her kuralın bir istisnası vardır.|Jede Regel hat eine Ausnahme.
+exchange|değişim, takas|Austausch|The student exchange was a success.|Öğrenci değişimi başarılı oldu.|Der Schüleraustausch war ein Erfolg.
+excitement|heyecan|Aufregung|There was great excitement in the room.|Odada büyük bir heyecan vardı.|Im Raum herrschte große Aufregung.
+excuse|bahane, mazeret|Ausrede|That is a poor excuse.|Bu zayıf bir bahane.|Das ist eine schlechte Ausrede.
+expansion|genişleme|Erweiterung|The company plans an expansion.|Şirket bir genişleme planlıyor.|Die Firma plant eine Erweiterung.
+expectation|beklenti|Erwartung|The result met our expectations.|Sonuç beklentilerimizi karşıladı.|Das Ergebnis entsprach unseren Erwartungen.
+explanation|açıklama|Erklärung|I need an explanation.|Bir açıklamaya ihtiyacım var.|Ich brauche eine Erklärung.
+explosion|patlama|Explosion|There was a loud explosion.|Yüksek sesli bir patlama oldu.|Es gab eine laute Explosion.
+exposure|maruz kalma|Belastung|Too much exposure to the sun is bad.|Güneşe çok fazla maruz kalmak kötüdür.|Zu viel Sonneneinstrahlung ist schlecht.
+expression|ifade|Ausdruck|She has a sad expression.|Onun yüzünde üzgün bir ifade var.|Sie hat einen traurigen Ausdruck.
+extension|uzatma, ek|Verlängerung|I asked for an extension.|Uzatma talep ettim.|Ich habe um eine Verlängerung gebeten.
+extent|boyut, ölçü|Ausmaß|We do not know the extent of the damage.|Hasarın boyutunu bilmiyoruz.|Wir kennen das Ausmaß des Schadens nicht.
+faith|inanç, güven|Glaube|I have faith in you.|Sana inanıyorum.|Ich habe Vertrauen in dich.
+fame|şöhret|Ruhm|He found fame as a singer.|O şarkıcı olarak şöhret buldu.|Er fand Ruhm als Sänger.
+fault|hata, kusur|Schuld|It is not your fault.|Bu senin hatan değil.|Es ist nicht deine Schuld.
+favor|iyilik|Gefallen|Can you do me a favor?|Bana bir iyilik yapar mısın?|Kannst du mir einen Gefallen tun?
+fiction|kurgu|Fiktion|She reads a lot of fiction.|O çok kurgu okuyor.|Sie liest viel Fiktion.
+fortune|servet, talih|Vermögen|He made a fortune in business.|O işte servet kazandı.|Er hat ein Vermögen im Geschäft gemacht.
+fraction|kesir, kısım|Bruchteil|It costs only a fraction of the price.|Fiyatın yalnızca bir kısmına mal oluyor.|Es kostet nur einen Bruchteil des Preises.
+frequency|sıklık|Häufigkeit|The frequency of trains is every ten minutes.|Trenlerin sıklığı on dakikada bir.|Die Häufigkeit der Züge beträgt zehn Minuten.
+friction|sürtünme, anlaşmazlık|Reibung|There is friction between the two teams.|İki takım arasında bir sürtüşme var.|Es gibt Reibung zwischen den beiden Teams.
+furniture|mobilya|Möbel|We bought new furniture.|Yeni mobilya aldık.|Wir haben neue Möbel gekauft.
+gain|kazanç, artış|Gewinn|There is a gain in weight.|Kiloda bir artış var.|Es gibt eine Gewichtszunahme.
+gallery|galeri|Galerie|We visit an art gallery.|Bir sanat galerisini ziyaret ediyoruz.|Wir besuchen eine Kunstgalerie.
+gathering|toplantı, toplanma|Versammlung|There is a family gathering tonight.|Bu akşam bir aile toplantısı var.|Heute Abend gibt es ein Familientreffen.
+gesture|jest, hareket|Geste|It was a kind gesture.|Nazik bir jestti.|Es war eine nette Geste.
+glory|şan, zafer|Ruhm|The team returned in glory.|Takım zaferle döndü.|Das Team kehrte ruhmreich zurück.
+governor|vali|Gouverneur|The governor visits the city.|Vali şehri ziyaret ediyor.|Der Gouverneur besucht die Stadt.
+grade|not, sınıf|Note|She got a good grade.|O iyi bir not aldı.|Sie hat eine gute Note bekommen.
+grain|tahıl, tane|Getreide|The farmers grow grain.|Çiftçiler tahıl yetiştiriyor.|Die Bauern bauen Getreide an.
+guard|nöbetçi, koruma|Wachmann|The guard stands at the gate.|Nöbetçi kapıda duruyor.|Der Wachmann steht am Tor.
+guidance|rehberlik|Anleitung|I need some guidance.|Biraz rehberliğe ihtiyacım var.|Ich brauche etwas Anleitung.
+handle|sap, kulp|Griff|The handle of the door is broken.|Kapının kolu kırık.|Der Türgriff ist kaputt.
+harbor|liman|Hafen|The boats are in the harbor.|Tekneler limanda.|Die Boote liegen im Hafen.
+harm|zarar|Schaden|Smoking can do great harm.|Sigara büyük zarar verebilir.|Rauchen kann großen Schaden anrichten.
+harvest|hasat|Ernte|The harvest begins in autumn.|Hasat sonbaharda başlar.|Die Ernte beginnt im Herbst.
+hero|kahraman|Held|The firefighter is a hero.|İtfaiyeci bir kahraman.|Der Feuerwehrmann ist ein Held.
+highway|otoyol|Autobahn|The highway is very busy.|Otoyol çok yoğun.|Die Autobahn ist sehr voll.
+hint|ipucu|Hinweis|Can you give me a hint?|Bana bir ipucu verebilir misin?|Kannst du mir einen Hinweis geben?
+honor|onur|Ehre|It is an honor to meet you.|Sizinle tanışmak bir onurdur.|Es ist mir eine Ehre, Sie kennenzulernen.
+horizon|ufuk|Horizont|The sun sets on the horizon.|Güneş ufukta batıyor.|Die Sonne geht am Horizont unter.
+hospitality|misafirperverlik|Gastfreundschaft|Thank you for your hospitality.|Misafirperverliğiniz için teşekkürler.|Danke für Ihre Gastfreundschaft.
+humor|mizah|Humor|He has a good sense of humor.|Onun iyi bir mizah anlayışı var.|Er hat einen guten Sinn für Humor.
+identity|kimlik|Identität|Show your identity card.|Kimliğini göster.|Zeig deinen Ausweis.
+illness|hastalık|Krankheit|She stayed home due to illness.|O hastalık nedeniyle evde kaldı.|Sie blieb wegen Krankheit zu Hause.
+illustration|resim, örnek|Illustration|The book has beautiful illustrations.|Kitapta güzel resimler var.|Das Buch hat schöne Illustrationen.
+impression|izlenim|Eindruck|He made a good impression.|O iyi bir izlenim bıraktı.|Er hat einen guten Eindruck gemacht.
+influence|etki|Einfluss|Friends have a big influence on teenagers.|Arkadaşların gençler üzerinde büyük etkisi var.|Freunde haben großen Einfluss auf Jugendliche.
+ingredient|malzeme|Zutat|What are the ingredients?|Malzemeler neler?|Was sind die Zutaten?
+inquiry|soru, araştırma|Anfrage|I have an inquiry about the price.|Fiyat hakkında bir sorum var.|Ich habe eine Anfrage zum Preis.
+inspection|denetim|Kontrolle|The inspection takes place tomorrow.|Denetim yarın yapılacak.|Die Kontrolle findet morgen statt.
+instance|örnek, durum|Beispiel|For instance, you can call me.|Örneğin, beni arayabilirsin.|Zum Beispiel kannst du mich anrufen.
+instruction|talimat|Anweisung|Follow the instructions carefully.|Talimatları dikkatle izle.|Befolge die Anweisungen sorgfältig.
+instrument|enstrüman, alet|Instrument|He plays a musical instrument.|O bir müzik aleti çalıyor.|Er spielt ein Musikinstrument.
+intention|niyet|Absicht|I have no intention of leaving.|Ayrılmaya niyetim yok.|Ich habe nicht die Absicht zu gehen.
+interaction|etkileşim|Interaktion|Social interaction is important.|Sosyal etkileşim önemlidir.|Soziale Interaktion ist wichtig.
+interior|iç, iç mekân|Innenraum|The interior of the car is clean.|Arabanın içi temiz.|Der Innenraum des Autos ist sauber.
+interpretation|yorum|Auslegung|There are different interpretations.|Farklı yorumlar var.|Es gibt verschiedene Auslegungen.
+interval|ara, aralık|Pause|There is a short interval after the first act.|İlk perdeden sonra kısa bir ara var.|Nach dem ersten Akt gibt es eine kurze Pause.
+investigation|soruşturma|Untersuchung|The police start an investigation.|Polis bir soruşturma başlatıyor.|Die Polizei leitet eine Untersuchung ein.
+invitation|davetiye|Einladung|I got an invitation to the wedding.|Düğüne davetiye aldım.|Ich habe eine Einladung zur Hochzeit bekommen.
+justice|adalet|Gerechtigkeit|Everyone wants justice.|Herkes adalet ister.|Jeder will Gerechtigkeit.
+kingdom|krallık|Königreich|The kingdom was rich and large.|Krallık zengin ve büyüktü.|Das Königreich war reich und groß.
+legend|efsane|Legende|It is an old legend.|Bu eski bir efsane.|Das ist eine alte Legende.
+liberty|özgürlük|Freiheit|Liberty is a human right.|Özgürlük bir insan hakkıdır.|Freiheit ist ein Menschenrecht.
+limit|sınır|Grenze|There is a speed limit.|Bir hız sınırı var.|Es gibt eine Geschwindigkeitsbegrenzung.
+literature|edebiyat|Literatur|She studies English literature.|O İngiliz edebiyatı okuyor.|Sie studiert englische Literatur.
+loan|kredi, borç|Darlehen|He took out a bank loan.|O bankadan kredi çekti.|Er hat ein Bankdarlehen aufgenommen.
+location|konum|Standort|The location of the hotel is perfect.|Otelin konumu mükemmel.|Der Standort des Hotels ist perfekt.

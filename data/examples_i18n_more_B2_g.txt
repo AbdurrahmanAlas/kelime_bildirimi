@@ -1,0 +1,172 @@
+accuracy|Die Genauigkeit der Daten ist wichtig.||
+acquaintance|Er ist nur ein Bekannter.||
+adjustment|Der Plan braucht eine kleine Anpassung.||
+admiration|Sie sieht ihn mit Bewunderung an.||
+advantage|Zwei Sprachen zu sprechen ist ein Vorteil.||
+adventure|Die Reise war ein großes Abenteuer.||
+alliance|Die beiden Länder schlossen ein Bündnis.||
+ambassador|Der Botschafter hielt eine Rede.||
+anxiety|Prüfungen verursachen viel Angst.||
+appeal|Die Stadt hat einen besonderen Reiz.||
+appearance|Das Aussehen ist nicht alles.||
+appetite|Ich habe heute keinen Appetit.||
+applicant|Der Bewerber hat viel Erfahrung.||
+architect|Der Architekt hat das Haus entworfen.||
+argument|Sie hatten gestern einen Streit.||
+arrangement|Wir haben eine Vereinbarung mit dem Hotel getroffen.||
+assembly|Die Schulversammlung beginnt um neun.||
+assignment|Ich muss eine lange Aufgabe fertigstellen.||
+assistance|Danke für Ihre Hilfe.||
+attachment|Bitte öffne den Anhang.||
+balance|Auf Eis ist es schwer, das Gleichgewicht zu halten.||
+barrier|Sprache ist ein Hindernis.||
+basis|Vertrauen ist die Grundlage der Freundschaft.||
+belief|Das ist ein weit verbreiteter Glaube.||
+bonus|Er hat einen Bonus bei der Arbeit bekommen.||
+brand|Das ist eine berühmte Marke.||
+breakdown|Das Auto hatte eine Panne.||
+broadcast|Die Sendung beginnt um acht.||
+bunch|Er gab ihr einen Strauß Blumen.||
+catalog|Sieh dir den Katalog an.||
+celebration|Die Feier dauerte die ganze Nacht.||
+chairman|Der Vorsitzende eröffnete die Sitzung.||
+champion|Sie ist Weltmeisterin.||
+channel|Wechsle bitte den Kanal.||
+chapter|Ich habe das erste Kapitel gelesen.||
+characteristic|Ehrlichkeit ist sein bestes Merkmal.||
+charity|Sie arbeitet für eine Wohltätigkeitsorganisation.||
+chemical|Sei vorsichtig mit diesen Chemikalien.||
+classic|Dieser Film ist ein Klassiker.||
+clue|Die Polizei fand einen Hinweis.||
+collision|Auf der Autobahn gab es eine Kollision.||
+combination|Ich habe die Kombination des Schlosses vergessen.||
+comfort|Das Hotel bietet großen Komfort.||
+command|Der Hund gehorcht dem Befehl.||
+comment|Sie schrieb einen Kommentar unter das Foto.||
+commitment|Er hat sich dem Team verpflichtet.||
+committee|Der Ausschuss tagt am Montag.||
+communication|Gute Kommunikation ist wichtig.||
+companion|Der Hund ist ihr bester Begleiter.||
+comparison|Der Vergleich zeigt einen großen Unterschied.||
+concentration|Ich brauche Ruhe zur Konzentration.||
+conclusion|Was ist deine Schlussfolgerung?||
+confession|Er legte ein volles Geständnis ab.||
+conscience|Er hat ein reines Gewissen.||
+construction|Der Bau der Brücke dauert zwei Jahre.||
+consultant|Sie arbeitet als Beraterin.||
+content|Der Inhalt des Buches ist interessant.||
+contribution|Danke für deinen Beitrag.||
+convenience|Ich mag die Bequemlichkeit des Online-Shoppings.||
+conversation|Wir hatten ein langes Gespräch.||
+cooperation|Wir danken Ihnen für Ihre Zusammenarbeit.||
+corporation|Der Konzern hat weltweit Büros.||
+correction|Der Lehrer machte eine Korrektur.||
+corruption|Korruption ist ein ernstes Problem.||
+creature|Jedes Geschöpf braucht Wasser.||
+credit|Ich zahle mit Kreditkarte.||
+crisis|Das Land befindet sich in einer Krise.||
+criticism|Er nimmt Kritik gut an.||
+crop|Die Bauern haben dieses Jahr eine gute Ernte.||
+declaration|Er gab eine öffentliche Erklärung ab.||
+decoration|Mir gefällt die Dekoration dieses Zimmers.||
+decrease|Es gibt einen Rückgang der Preise.||
+definition|Wie lautet die Definition dieses Wortes?||
+delay|Die Verspätung betrug zwei Stunden.||
+delivery|Die Lieferung dauert drei Tage.||
+democracy|Die Demokratie beruht auf Freiheit.||
+department|Sie arbeitet in der Verkaufsabteilung.||
+departure|Die Abfahrt ist um acht.||
+description|Gib mir eine Beschreibung des Mannes.||
+desire|Er hat einen starken Wunsch zu lernen.||
+destruction|Der Sturm verursachte große Zerstörung.||
+determination|Sie zeigt große Entschlossenheit.||
+dialogue|Der Film hat gute Dialoge.||
+dignity|Sie verhielt sich mit Würde.||
+diploma|Er hat sein Diplom letztes Jahr bekommen.||
+discount|Gibt es einen Rabatt für Studenten?||
+distance|Wie weit ist es bis zum Flughafen?||
+distribution|Die Verteilung von Essen ist kostenlos.||
+district|Dieser Bezirk ist sehr ruhig.||
+document|Bitte bring die Dokumente mit.||
+drama|Wir sehen ein Fernsehdrama.||
+duty|Es ist meine Pflicht zu helfen.||
+editor|Der Redakteur liest den Artikel.||
+emotion|Sie zeigt keine Emotion.||
+employment|Er sucht Beschäftigung.||
+enemy|Die Katze ist der Feind der Maus.||
+engine|Der Motor ist sehr laut.||
+enthusiasm|Die Kinder zeigen große Begeisterung.||
+entry|Der Eintritt ist für Kinder frei.||
+error|Das System zeigt einen Fehler an.||
+essay|Ich schreibe einen Aufsatz über meine Familie.||
+estate|Sie leben auf einem großen Anwesen.||
+examination|Die Prüfung beginnt um zehn.||
+exception|Jede Regel hat eine Ausnahme.||
+exchange|Der Schüleraustausch war ein Erfolg.||
+excitement|Im Raum herrschte große Aufregung.||
+excuse|Das ist eine schlechte Ausrede.||
+expansion|Die Firma plant eine Erweiterung.||
+expectation|Das Ergebnis entsprach unseren Erwartungen.||
+explanation|Ich brauche eine Erklärung.||
+explosion|Es gab eine laute Explosion.||
+exposure|Zu viel Sonneneinstrahlung ist schlecht.||
+expression|Sie hat einen traurigen Ausdruck.||
+extension|Ich habe um eine Verlängerung gebeten.||
+extent|Wir kennen das Ausmaß des Schadens nicht.||
+faith|Ich habe Vertrauen in dich.||
+fame|Er fand Ruhm als Sänger.||
+fault|Es ist nicht deine Schuld.||
+favor|Kannst du mir einen Gefallen tun?||
+fiction|Sie liest viel Fiktion.||
+fortune|Er hat ein Vermögen im Geschäft gemacht.||
+fraction|Es kostet nur einen Bruchteil des Preises.||
+frequency|Die Häufigkeit der Züge beträgt zehn Minuten.||
+friction|Es gibt Reibung zwischen den beiden Teams.||
+furniture|Wir haben neue Möbel gekauft.||
+gain|Es gibt eine Gewichtszunahme.||
+gallery|Wir besuchen eine Kunstgalerie.||
+gathering|Heute Abend gibt es ein Familientreffen.||
+gesture|Es war eine nette Geste.||
+glory|Das Team kehrte ruhmreich zurück.||
+governor|Der Gouverneur besucht die Stadt.||
+grade|Sie hat eine gute Note bekommen.||
+grain|Die Bauern bauen Getreide an.||
+guard|Der Wachmann steht am Tor.||
+guidance|Ich brauche etwas Anleitung.||
+handle|Der Türgriff ist kaputt.||
+harbor|Die Boote liegen im Hafen.||
+harm|Rauchen kann großen Schaden anrichten.||
+harvest|Die Ernte beginnt im Herbst.||
+hero|Der Feuerwehrmann ist ein Held.||
+highway|Die Autobahn ist sehr voll.||
+hint|Kannst du mir einen Hinweis geben?||
+honor|Es ist mir eine Ehre, Sie kennenzulernen.||
+horizon|Die Sonne geht am Horizont unter.||
+hospitality|Danke für Ihre Gastfreundschaft.||
+humor|Er hat einen guten Sinn für Humor.||
+identity|Zeig deinen Ausweis.||
+illness|Sie blieb wegen Krankheit zu Hause.||
+illustration|Das Buch hat schöne Illustrationen.||
+impression|Er hat einen guten Eindruck gemacht.||
+influence|Freunde haben großen Einfluss auf Jugendliche.||
+ingredient|Was sind die Zutaten?||
+inquiry|Ich habe eine Anfrage zum Preis.||
+inspection|Die Kontrolle findet morgen statt.||
+instance|Zum Beispiel kannst du mich anrufen.||
+instruction|Befolge die Anweisungen sorgfältig.||
+instrument|Er spielt ein Musikinstrument.||
+intention|Ich habe nicht die Absicht zu gehen.||
+interaction|Soziale Interaktion ist wichtig.||
+interior|Der Innenraum des Autos ist sauber.||
+interpretation|Es gibt verschiedene Auslegungen.||
+interval|Nach dem ersten Akt gibt es eine kurze Pause.||
+investigation|Die Polizei leitet eine Untersuchung ein.||
+invitation|Ich habe eine Einladung zur Hochzeit bekommen.||
+justice|Jeder will Gerechtigkeit.||
+kingdom|Das Königreich war reich und groß.||
+legend|Das ist eine alte Legende.||
+liberty|Freiheit ist ein Menschenrecht.||
+limit|Es gibt eine Geschwindigkeitsbegrenzung.||
+literature|Sie studiert englische Literatur.||
+loan|Er hat ein Bankdarlehen aufgenommen.||
+location|Der Standort des Hotels ist perfekt.||

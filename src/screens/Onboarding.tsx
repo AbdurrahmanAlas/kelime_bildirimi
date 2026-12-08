@@ -19,7 +19,7 @@ const INTERVALS = [
 const FEATURES: { icon: keyof typeof Ionicons.glyphMap; title: string; text: string }[] = [
   { icon: 'notifications', title: 'Bildirimle öğren', text: 'Kelimeler gün içinde sessizce kilit ekranına gelir.' },
   { icon: 'apps', title: 'Widget ile hep gözünün önünde', text: 'Ana ekranda büyük, renkli ve ok tuşlu kelime kartı.' },
-  { icon: 'language', title: '5 dil, 2800+ kelime ve cümle', text: 'A1\'den C2\'ye, YDS, IELTS ve günlük konuşma cümleleri. Her birinde örnek, internet gerekmez.' },
+  { icon: 'language', title: '5 dil, 4800+ kelime ve cümle', text: 'A1\'den C2\'ye, YDS, IELTS ve günlük konuşma cümleleri. Her birinde örnek, internet gerekmez.' },
 ];
 
 export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & { onDone: () => void }) {

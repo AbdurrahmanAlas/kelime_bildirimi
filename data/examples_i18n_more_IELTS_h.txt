@@ -1,0 +1,139 @@
+admission fee|Der Eintrittspreis beträgt zehn Euro.||
+air pollution|Luftverschmutzung ist in Großstädten ein ernstes Problem.||
+algorithm|Der Algorithmus sortiert die Daten.||
+alternative energy|Sie investieren in alternative Energie.||
+anthropology|Sie studiert Anthropologie.||
+antique|Der Tisch ist eine Antiquität.||
+archive|Die alten Fotos sind im Archiv.||
+artifact|Das Museum hat viele antike Artefakte.||
+astronomy|Er liebt Astronomie.||
+athletics|Sie ist gut in Leichtathletik.||
+attraction|Das Schloss ist eine große Attraktion.||
+backpacking|Er ging in Europa rucksackreisen.||
+bacteria|Bakterien können Krankheiten verursachen.||
+biodiesel|Der Bus fährt mit Biodiesel.||
+bird watching|Vogelbeobachtung ist ein ruhiges Hobby.||
+botany|Sie studiert Botanik an der Universität.||
+brainstorm|Wir sammeln Ideen für das Projekt.||
+broadcaster|Der Sender zeigt das Spiel live.||
+brochure|Ich habe eine Reisebroschüre mitgenommen.||
+campsite|Wir fanden einen schönen Campingplatz am See.||
+carbon tax|Die Regierung führte eine CO2-Steuer ein.||
+carpool|Wir fahren in einer Fahrgemeinschaft zur Arbeit.||
+catering|Das Catering bei der Hochzeit war ausgezeichnet.||
+citizen science|Bürgerwissenschaft bezieht Freiwillige ein.||
+coastal erosion|Küstenerosion bedroht das Dorf.||
+colonization|Die Kolonisierung der Insel dauerte Jahre.||
+community center|Das Gemeindezentrum bietet kostenlose Kurse an.||
+compulsory|Bildung ist bis sechzehn Pflicht.||
+conservationist|Der Naturschützer schützt wilde Tiere.||
+consultation|Der Arzt bietet eine kostenlose Beratung an.||
+cooperative|Die Bauern gründeten eine Genossenschaft.||
+copyright|Das Buch steht unter Urheberrecht.||
+crowdfunding|Sie sammelten Geld durch Crowdfunding.||
+cultural heritage|Wir müssen unser Kulturerbe schützen.||
+customs officer|Der Zollbeamte kontrollierte meine Tasche.||
+cycling lane|Die Stadt baute einen neuen Radweg.||
+data protection|Datenschutz ist sehr wichtig.||
+decimal|Schreibe die Zahl als Dezimalzahl.||
+detention|Er wurde in Haft gehalten.||
+digital literacy|Digitale Kompetenz ist eine Schlüsselfähigkeit.||
+dormitory|Studenten wohnen im Wohnheim.||
+download|Ich lade die App herunter.||
+drone|Die Drohne macht Luftaufnahmen.||
+dyslexia|Legasthenie erschwert das Lesen.||
+e-commerce|E-Commerce wächst schnell.||
+eco-friendly|Sie verwenden umweltfreundliche Produkte.||
+electric vehicle|Das Elektrofahrzeug ist leise.||
+embassy|Die Botschaft ist in der Hauptstadt.||
+encyclopedia|Ich habe es in der Enzyklopädie nachgeschlagen.||
+engineering|Er studiert Ingenieurwesen.||
+entrance exam|Sie hat die Aufnahmeprüfung bestanden.||
+equator|Am Äquator ist es heiß.||
+ethics|Er unterrichtet Ethik an der Universität.||
+excursion|Die Schule organisiert einen Ausflug.||
+exotic|Sie sahen exotische Tiere.||
+fast food|Fastfood ist nicht gesund.||
+ferry|Wir nehmen die Fähre zur Insel.||
+fiber|Obst ist reich an Ballaststoffen.||
+fitness|Fitness ist wichtig für die Gesundheit.||
+flight attendant|Der Flugbegleiter serviert Tee.||
+food chain|Pflanzen sind die Basis der Nahrungskette.||
+forensic|Forensische Experten untersuchten den Tatort.||
+frontier|Die Stadt liegt nahe der Grenze.||
+galaxy|Unsere Galaxie heißt Milchstraße.||
+garment|Dieses Kleidungsstück ist aus Baumwolle.||
+gene|Die Augenfarbe hängt von den Genen ab.||
+gravity|Die Schwerkraft zieht Dinge nach unten.||
+guidebook|Der Reiseführer listet alle Sehenswürdigkeiten auf.||
+gymnastics|Sie macht zweimal pro Woche Gymnastik.||
+herbal|Ich trinke Kräutertee.||
+hiking|Wir gehen in den Bergen wandern.||
+historian|Der Historiker schrieb ein neues Buch.||
+hostel|Wir übernachteten in einer billigen Herberge.||
+humidity|Die Luftfeuchtigkeit ist heute hoch.||
+hydroelectric|Das Land hat einen Wasserkraft-Damm.||
+immune system|Schlaf stärkt das Immunsystem.||
+indigenous|Indigene Völker leben hier seit Jahrhunderten.||
+instructor|Der Fahrlehrer ist geduldig.||
+insulation|Gute Dämmung spart Energie.||
+interpreter|Der Dolmetscher übersetzte die Rede.||
+itinerary|Unsere Reiseroute umfasst drei Städte.||
+jet lag|Ich habe nach dem Flug Jetlag.||
+keynote|Sie hielt die Grundsatzrede.||
+landlord|Der Vermieter hat die Miete erhöht.||
+literacy rate|Die Alphabetisierungsrate ist gestiegen.||
+longitude|Die Karte zeigt Längen- und Breitengrad.||
+manuscript|Die Bibliothek hat ein altes Manuskript.||
+mass transit|Der öffentliche Nahverkehr verringert den Verkehr.||
+mechanic|Der Mechaniker hat mein Auto repariert.||
+microscope|Wir betrachten die Zelle unter dem Mikroskop.||
+mineral|Milch enthält viele Mineralien.||
+monsoon|Der Monsun bringt starken Regen.||
+nanny|Sie stellten ein Kindermädchen für das Baby ein.||
+navigation|Das Navigationssystem zeigt den Weg.||
+newsletter|Ich habe einen wöchentlichen Newsletter abonniert.||
+nomad|Nomaden ziehen mit ihren Tieren umher.||
+organic farming|Der ökologische Landbau vermeidet Chemikalien.||
+pandemic|Die Pandemie veränderte unser Leben.||
+petroleum|Das Land exportiert Erdöl.||
+pharmaceutical|Er arbeitet für ein Pharmaunternehmen.||
+photosynthesis|Pflanzen nutzen Photosynthese, um Nahrung herzustellen.||
+plastic waste|Plastikmüll verschmutzt das Meer.||
+poultry|Der Hof züchtet Geflügel.||
+precipitation|Der jährliche Niederschlag ist hier gering.||
+prehistoric|Sie fanden prähistorische Werkzeuge.||
+prototype|Die Ingenieure bauten einen Prototyp.||
+raw material|Holz ist ein Rohstoff.||
+recipe|Ich befolge das Rezept genau.||
+reef|Das Korallenriff ist voller Fische.||
+residence|Sein Wohnsitz ist Berlin.||
+resort|Wir übernachten in einem Urlaubsort am Meer.||
+retailer|Der Einzelhändler verkauft Kleidung online.||
+robot|Der Roboter putzt den Boden.||
+safari|Wir machten eine Safari in Afrika.||
+sculpture|Die Skulptur steht auf dem Platz.||
+shipping|Der Versand ist ab fünfzig Euro kostenlos.||
+sightseeing|Wir verbrachten den Tag mit Sightseeing.||
+skyline|Die Skyline der Stadt ist nachts schön.||
+souvenir|Ich habe ein Souvenir für meine Mutter gekauft.||
+spacecraft|Das Raumfahrzeug landete auf dem Mond.||
+sprinkler|Der Sprinkler bewässert den Garten.||
+sunscreen|Benutze am Strand Sonnencreme.||
+surgery|Er hatte eine Operation am Knie.||
+tariff|Die Regierung erhöhte die Zölle.||
+telescope|Er betrachtet die Sterne durch ein Teleskop.||
+tidal|Gezeitenenergie kommt aus dem Meer.||
+timber|Das Haus ist aus Holz gebaut.||
+trademark|Der Name ist eine eingetragene Marke.||
+traffic jam|Wir steckten im Stau fest.||
+transmission|Die Übertragung des Virus ist schnell.||
+tutor|Sie hat einen Nachhilfelehrer für Mathe.||
+typhoon|Ein Taifun traf die Küste.||
+urban sprawl|Zersiedelung frisst Ackerland auf.||
+vegetation|Die Vegetation hier ist dicht.||
+visa|Ich brauche ein Visum, um dorthin zu reisen.||
+volcano|Der Vulkan ist noch aktiv.||
+waterfall|Wir besuchen einen schönen Wasserfall.||
+wind turbine|Die Windturbine erzeugt Strom.||
+wildlife reserve|Das Wildreservat schützt Löwen.||

@@ -40,7 +40,7 @@ for w in words:
     # İngilizce cümle İngilizce kelimeyi içermeli (yumuşak denetim)
     base = norm(w['en']).replace('to ', '', 1).split()[0] if norm(w['en']).split() else norm(w['en'])
     stem = base[: max(3, len(base) - 3)]
-    if stem not in norm(e['en']) and len(base) > 3 and not w['en'][0].isupper():
+    if stem not in norm(e['en']) and len(base) > 3 and not w['en'][0].isupper() and ' ' not in w['en'].replace('to ', '', 1):
         warns.append(f"EN cümlede kelime yok: {w['en']}: {e['en']}")
 
 from collections import Counter
@@ -49,7 +49,7 @@ print('kelime:', len(words), dict(lv))
 print('cümle: en/tr/de', sum(1 for w in words if ex.get(w['en'].lower(), {}).get('de')), '| es/fr', sum(1 for w in words if ex.get(w['en'].lower(), {}).get('es')))
 for lv in ['A1','A2','B1','B2','C1','C2','YDS','IELTS','DAILY']:
     n = sum(1 for w in words if w['level'] == lv)
-    if n < 300: errors.append(f'{lv} seviyesinde {n} kelime var (en az 300 olmalı)')
+    if n < 500: errors.append(f'{lv} seviyesinde {n} kelime var (en az 500 olmalı)')
 print(f'HATA: {len(errors)}  UYARI: {len(warns)}')
 for e in errors[:40]: print('  HATA ', e)
 for w in warns[:25]: print('  uyarı', w)
