@@ -11,3 +11,10 @@ export const ADMOB_BANNER_ID = '';
 
 /** Play Console'da oluşturacağın tek seferlik ürünün kimliği ("Kelime Pro": tüm seviyeler + reklamsız). */
 export const PRO_SKU = 'kelime_pro';
+
+/**
+ * İsteğe bağlı yıllık abonelik. Play Console → Para kazanma → Abonelikler'de bu kimlikle bir abonelik
+ * ve içinde bir "temel plan" (yıllık) oluşturursan uygulama onu otomatik gösterir; oluşturmazsan sadece
+ * "Ömür boyu" seçeneği görünür. Fiyatlar (örn. 39 / 49 / 59 ₺) Play Console'da belirlenir, uygulamada sabit değildir.
+ */
+export const SUB_SKU = 'kelime_pro_yearly';

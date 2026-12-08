@@ -12,3 +12,13 @@ export async function openBatterySettings(): Promise<void> {
     await Linking.openSettings();
   }
 }
+
+/** Telefonun "Pil tasarrufu" ayar ekranını açar (kapatmak için). */
+export async function openBatterySaverSettings(): Promise<void> {
+  if (Platform.OS !== 'android') return Linking.openSettings();
+  try {
+    await Linking.sendIntent('android.settings.BATTERY_SAVER_SETTINGS');
+  } catch {
+    await Linking.openSettings();
+  }
+}

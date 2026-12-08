@@ -25,7 +25,7 @@ Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
-export function More({ st, t, pro, granted, count, onTest, price, onBuy, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin }: ScreenProps & { admin: boolean; onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; price: string | null; onBuy: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
+export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin }: ScreenProps & { admin: boolean; onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [taps, setTaps] = useState(0);
   const [code, setCode] = useState('');
@@ -38,22 +38,27 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
       <ScreenHeader title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
 
       <Card icon="diamond" title={pro ? 'Kelime Pro · Aktif' : 'Kelime Pro'}
-        hint={pro ? 'Desteğin için teşekkürler! Tüm seviyeler açık, reklam yok.' : 'Tek seferlik ödeme, abonelik yok. Kalıcı olarak açılır.'}>
+        hint={pro ? 'Desteğin için teşekkürler! Tüm seviyeler açık, reklam yok.' : (prices.yearly ? 'Ömür boyu tek seferlik ödeme ya da yıllık abonelik. Seçimi sen yaparsın.' : 'Tek seferlik ödeme, abonelik yok. Kalıcı olarak açılır.')}>
         {!pro && (
           <View style={s.perks}>
             <Text style={s.perk}>✓ Tüm {WORDS.length} kelime ve cümle, örnek cümleleriyle</Text>
-            <Text style={s.perk}>✓ B1, B2, C1, C2, YDS, IELTS seviyeleri
-            ✓ 💬 Günlük konuşma cümleleri
-            ✓ Bildirim ve widget için ayrı seviye seçimi</Text>
+            <Text style={s.perk}>✓ B1, B2, C1, C2, YDS, IELTS seviyeleri</Text>
+            <Text style={s.perk}>✓ 💬 Günlük konuşma cümleleri</Text>
+            <Text style={s.perk}>✓ Bildirim ve widget için ayrı seviye seçimi</Text>
             <Text style={s.perk}>✓ Reklamsız deneyim</Text>
             <Text style={s.perkFree}>Ücretsiz paket: A1 ve A2 seviyeleri ({WORDS.filter((w) => isFreeLevel(w.level)).length} kelime), reklamlı.</Text>
           </View>
         )}
         {!pro && (
           <View style={s.btnRow}>
-            <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onBuy}>
-              <Text style={s.btnPrimaryText}>{price ? `Pro'ya geç · ${price}` : "Pro'ya geç"}</Text>
+            <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onBuyLifetime}>
+              <Text style={s.btnPrimaryText}>{prices.lifetime ? `Ömür boyu Pro · ${prices.lifetime}` : "Ömür boyu Pro"}</Text>
             </Pressable>
+            {prices.yearly && (
+              <Pressable style={[s.btnPrimary, { backgroundColor: 'rgba(255,255,255,0.18)' }]} onPress={onBuySub}>
+                <Text style={s.btnPrimaryText}>{`Yıllık abonelik · ${prices.yearly}`}</Text>
+              </Pressable>
+            )}
             <Pressable style={s.btnGhost} onPress={onRestore}>
               <Text style={s.btnGhostText}>Satın alımı geri yükle</Text>
             </Pressable>
@@ -108,6 +113,8 @@ export function More({ st, t, pro, granted, count, onTest, price, onBuy, onResto
         {admin && (
           <View style={{ marginTop: 10 }}>
             <Text style={s.small}>Yönetici modu açık (tüm seviyeler).</Text>
+            <Text style={s.small}>Play ürünleri → Ömür boyu: {prices.lifetime ?? 'bulunamadı'} · Yıllık abonelik: {prices.yearly ?? 'bulunamadı'}</Text>
+            <Text style={s.small}>Fiyatları Play Console → Para kazanma bölümünden değiştirirsin (yeni derleme gerekmez).</Text>
             <Pressable style={[s.btnGhost, { marginTop: 8, alignSelf: 'flex-start' }]} onPress={() => onAdmin(false)}>
               <Text style={s.btnGhostText}>Yönetici modunu kapat</Text>
             </Pressable>

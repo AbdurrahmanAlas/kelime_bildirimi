@@ -1,4 +1,5 @@
 import { allowedLevels, isFreeLevel } from '../entitlement';
+import { openBatterySaverSettings, openBatterySettings } from '../battery';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { getWidgetInfo } from 'react-native-android-widget';
@@ -15,7 +16,7 @@ import { ScreenProps } from './types';
 export type Tab = 'home' | 'content' | 'look' | 'words' | 'more';
 
 /** "Bugün" ekranı: şu anki kelime + bildirim/widget anahtarları. Ayarlar İçerik ve Görünüm sekmelerinde. */
-export function Home({ st, t, update, pro, onBuy, count, goTo }: ScreenProps & { count: number; goTo: (tab: Tab) => void }) {
+export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: ScreenProps & { count: number; goTo: (tab: Tab) => void; lowPower: boolean }) {
   const w = wordAt(new Date(), st);
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const hour = new Date().getHours();
@@ -54,6 +55,21 @@ export function Home({ st, t, update, pro, onBuy, count, goTo }: ScreenProps & {
   return (
     <>
       <ScreenHeader title={greeting} subtitle="Bugünün kelimeleri hazır" />
+
+      {lowPower && Platform.OS === 'android' && (
+        <View style={h.warn}>
+          <Text style={h.warnTitle}>🔋 Pil tasarrufu açık</Text>
+          <Text style={h.warnText}>Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelime Widget'a izin ver.</Text>
+          <View style={[h.rowBetween, { marginTop: 10, gap: 10 }]}>
+            <Pressable style={[h.pill, { backgroundColor: t.accent }]} onPress={() => openBatterySaverSettings()}>
+              <Text style={h.pillText}>Pil tasarrufunu kapat</Text>
+            </Pressable>
+            <Pressable style={[h.pill, { backgroundColor: 'rgba(255,255,255,0.14)' }]} onPress={() => openBatterySettings()}>
+              <Text style={h.pillText}>Uygulamaya izin ver</Text>
+            </Pressable>
+          </View>
+        </View>
+      )}
 
       <Animated.View style={{ opacity: anim, transform: [{ scale: anim.interpolate({ inputRange: [0, 1], outputRange: [0.95, 1] }) }] }}>
       <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
@@ -146,6 +162,9 @@ export function Home({ st, t, update, pro, onBuy, count, goTo }: ScreenProps & {
 }
 
 const h = StyleSheet.create({
+  warn: { backgroundColor: 'rgba(255,170,0,0.16)', borderWidth: 1, borderColor: 'rgba(255,190,60,0.5)', borderRadius: 20, padding: 14, marginBottom: 14 },
+  warnTitle: { color: '#fff', fontSize: 15, fontWeight: '800' },
+  warnText: { color: 'rgba(255,255,255,0.88)', fontSize: 13, marginTop: 4, lineHeight: 19 },
   proCard: { borderRadius: 22, padding: 18, marginBottom: 14 },
   proTitle: { color: '#fff', fontSize: 17, fontWeight: '800' },
   proText: { color: 'rgba(255,255,255,0.92)', fontSize: 13, marginTop: 4, lineHeight: 19 },

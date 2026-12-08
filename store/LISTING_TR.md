@@ -37,4 +37,4 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Widget, seçtiğin s
 - Hedef kitle: 13 yaş ve üzeri.
 - Veri güvenliği formu: "Reklam kimliği" (cihaz veya diğer kimlikler) toplanıyor ve reklam amacıyla paylaşılıyor olarak işaretle. Başka veri toplanmıyor.
 - Uygulama içeriği → "Reklamlar içeriyor": Evet.
-- Uygulama içi ürünler: "Kelime Pro" (tek seferlik): tüm seviyeler + günlük konuşma + reklamsız. Ücretsiz paket: A1 ve A2 (678 kelime), reklamlı.
+- Uygulama içi ürünler: "Kelime Pro": tek seferlik "Ömür boyu" ve isteğe bağlı yıllık abonelik; tüm seviyeler + günlük konuşma + reklamsız. Ücretsiz paket: A1 ve A2 (678 kelime), reklamlı.

@@ -1,26 +1,26 @@
-# Kelime Widget
+# Kelime Widget: Dil Öğren
 
-Kilit ekranına çok dilli kelime bildirimi gönderen Expo (React Native) uygulaması.
+Çok dilli kelime ve günlük konuşma cümlelerini bildirim ve ana ekran widget'ı ile gösteren Expo (React Native) uygulaması.
 
 - Diller: TR / EN / DE / ES / FR (2-5 seçilebilir)
-- Sıklık: 10 dk, 30 dk, 1 saat, 2 saat
-- Planlama: yerel bildirimler (uygulama açılınca yenilenir)
+- İçerik: A1-C2, YDS, IELTS (her biri 300+ kelime) ve 💬 günlük konuşma (300+ cümle) — toplam 2883
+- Paketler: Ücretsiz (A1+A2, reklamlı) ve Kelime Pro (tüm içerik, reklamsız; Ömür boyu ya da isteğe bağlı yıllık abonelik)
+- Widget: koyu cam / renkli / şeffaf, oklu, bildirimden bağımsız seviye seçimi (Pro)
 
-Çalıştırma: `npm install && npx expo start`
+## Geliştirme
+- `npm install` (postinstall: `patch-package`, native yamaları uygular)
+- `npm run verify`: tip denetimi + veri denetimi + mantık testleri
+- Telefonda deneme (Expo hakkı harcamadan): GitHub → Actions → "Android APK (ücretsiz)" → Releases
+- Mağaza sürümü: Expo "GitHub'dan derleyin" → `main` → Android → `production` (AAB)
+- Rehberler: `store/` klasörü (yayın, fiyatlandırma, Expo hak tasarrufu, form cevapları)
 
-Yapılacaklar: ana ekran/kilit ekranı widget'ı, büyük kelime listesi, EAS Build ve mağaza yayını.
-
-## Derleme (EAS Build)
-
-1. expo.dev'de ücretsiz hesap aç → Account settings → Access tokens → token oluştur.
-2. GitHub repo → Settings → Secrets and variables → Actions → `EXPO_TOKEN` adıyla ekle.
-3. Actions → "EAS Build" → Run workflow (android + preview = telefona kurulabilen APK).
-4. Build bitince expo.dev'deki build sayfasından APK'yı indir.
-
-iOS için Apple Developer hesabı gerekir (EAS kimlik bilgilerini ilk build'de ister).
-Paket adı: `com.abdurrahmanalas.kelimebildirimi` (Play Store yayınından sonra değiştirilemez).
+## Native yamalar (`patches/`)
+- `expo-notifications`: ekranda en fazla N bildirim (`maxVisible`), süre sonunda silme, bildirimle widget yenileme. `package.json` → `expo.autolinking.android.buildFromSource` ile kaynaktan derlenir (hazır paket yamayı yok sayar).
+- `react-native-android-widget`: 5 dakikada bir kendini yenileyen alarm, telefon açılınca/kilit açılınca yenileme alıcısı.
+- APK akışı yamaların APK'ya girdiğini derlemede denetler.
 
 ## Veri
-- `data/words.json`: kelimeler (TR/EN/DE hepsinde; ES/FR çekirdek 506 kelimede)
-- `data/examples_*.txt`, `data/examples_i18n_*.txt`: örnek cümle kaynakları
-- `python3 scripts/build_examples.py`: cümleleri birleştirir (`data/examples.json`) ve kelimenin cümlede geçip geçmediğini denetler
+- `data/words.json`, `data/examples.json` (üretilmiş), `data/more/*.txt` (kaynak listeler), `scripts/` (ekleme ve denetim betikleri)
+- `python3 scripts/verify_data.py`: bütünlük denetimi (her seviyede en az 300 kelime vb.)
+
+Paket adı: `com.abdurrahmanalas.kelimebildirimi` (Play yayınından sonra değiştirilemez).

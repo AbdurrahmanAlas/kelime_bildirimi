@@ -11,8 +11,9 @@ import {
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
 import { Backdrop } from './src/Backdrop';
-import { buyPro, initBilling, loadPro, restorePro } from './src/pro';
-import { loadAdmin, loadPurchased, setAdmin } from './src/proStore';
+import { NO_PRICES, Prices, buyPro, buySub, initBilling, loadPro, restorePro } from './src/pro';
+import { loadAdmin, setAdmin } from './src/proStore';
+import * as Battery from 'expo-battery';
 import { setProFlag } from './src/entitlement';
 import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
@@ -45,7 +46,8 @@ function Main() {
   const [granted, setGranted] = useState<boolean | null>(null);
   const [count, setCount] = useState(0);
   const [pro, setPro] = useState(false);
-  const [price, setPrice] = useState<string | null>(null);
+  const [prices, setPrices] = useState<Prices>(NO_PRICES);
+  const [lowPower, setLowPower] = useState(false);
   const [widgetStamp, setStamp] = useState(0);
   // Her zaman en güncel ayar (hızlı art arda dokunuşlarda eski kopyayla ezilmesin)
   const stRef = useRef<Settings>(DEFAULTS);
@@ -96,8 +98,17 @@ function Main() {
       if (readyRef.current) refreshWidgets(stRef.current);
     });
     let cleanup = () => {};
-    initBilling((v) => { applyPro(v); }).then((b) => { setPrice(b.price); cleanup = b.cleanup; });
-    return () => { sub.remove(); cleanup(); };
+    initBilling(async () => { applyPro(await loadPro()); }).then((b) => { setPrices(b.prices); cleanup = b.cleanup; });
+    // Pil tasarrufu: açılıp kapanınca uyarı gösterilir; kapanınca widget ve bildirimler hemen toparlanır
+    let lowSub: { remove: () => void } | null = null;
+    Battery.isLowPowerModeEnabledAsync().then(setLowPower).catch(() => {});
+    try {
+      lowSub = Battery.addLowPowerModeListener(({ lowPowerMode }) => {
+        setLowPower(lowPowerMode);
+        if (!lowPowerMode && readyRef.current) { refreshWidgets(stRef.current); rescheduleAll(stRef.current); }
+      });
+    } catch {}
+    return () => { sub.remove(); cleanup(); lowSub?.remove(); };
   }, [refreshStatus, applyPro]);
 
   const update = useCallback(async (patch: Partial<Settings>) => {
@@ -127,9 +138,14 @@ function Main() {
 
   if (!ready) return null;
   const t = themeOf(st.theme);
-  const onBuy = async () => {
-    try { await buyPro(); } catch { Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.'); }
+  // "Pro'yu gör": kurulum bittiyse Ayarlar'daki Pro kartına götürür (orada seçenekler ve fiyatlar var)
+  const onBuy = () => {
+    if (!stRef.current.onboarded) Alert.alert('Kelime Pro', "Kurulumu bitirdikten sonra Ayarlar sekmesinden Pro'ya geçebilirsin.");
+    else setTab('more');
   };
+  const unavailable = () => Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.');
+  const onBuyLifetime = async () => { try { await buyPro(); } catch { unavailable(); } };
+  const onBuySub = async () => { try { await buySub(); } catch { unavailable(); } };
   const props = { st, t, update, pro, onBuy };
   if (!st.onboarded) {
     return (
@@ -142,11 +158,11 @@ function Main() {
   const onAdmin = async (on: boolean) => {
     await setAdmin(on);
     setAdminState(on);
-    await applyPro(on || (await loadPurchased()));
+    await applyPro(await loadPro());
   };
   const onRestore = async () => {
     const ok = await restorePro();
-    if (ok) await applyPro(true);
+    await applyPro(ok);
     Alert.alert(ok ? 'Satın alımın geri yüklendi' : 'Geri yüklenecek satın alım bulunamadı');
   };
 
@@ -155,11 +171,11 @@ function Main() {
       <StatusBar style="light" />
       <Backdrop t={t} />
       <ScrollView contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
-        {tab === 'home' && <Home {...props} count={count} goTo={setTab} />}
+        {tab === 'home' && <Home {...props} count={count} goTo={setTab} lowPower={lowPower} />}
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} admin={admin} onAdmin={onAdmin} price={price} onBuy={onBuy} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} admin={admin} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
       </ScrollView>
 
       <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
