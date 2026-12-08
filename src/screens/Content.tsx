@@ -4,6 +4,7 @@ import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { levelsPatch } from '../levelChange';
 import { getFreeA2 } from '../entitlement';
+import { AdminFreeCount } from '../AdminFreeCount';
 import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
 import { C } from '../theme';
 import { StyleSheet } from 'react-native';
@@ -19,7 +20,7 @@ const COUNTS = [
 ];
 
 /** "İçerik" ekranı: hangi diller, hangi seviye, ne gösterilsin, kaç tane, ne sıklıkla. */
-export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
+export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: ScreenProps) {
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
 
   const toggleLang = (code: Lang) => {
@@ -57,6 +58,7 @@ export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
           ? 'İspanyolca ve Fransızca seçiliyken yalnızca çevirisi hazır olanlar gelir: günlük konuşmanın tamamı ve A1-B2 seviyelerinin bir kısmı. C1, C2, YDS ve IELTS için bu çeviriler henüz yok.'
           : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : `Ücretsiz pakette A1 seviyesi tam, A2 seviyesinden ${getFreeA2()} kelime açık. 🔒 işaretli seviyeler Pro ile açılır.`}>
         <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
+        {admin && <AdminFreeCount accent={t.accent} onChange={onAdminChange} />}
       </Card>
 
       <Card icon="apps" title="Widget için ayrı seviye"

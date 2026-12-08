@@ -4,7 +4,7 @@ import { checkAdminCode } from '../admin';
 import { C } from '../theme';
 import { WORDS } from '../words';
 import { freeTotal, getFreeA2 } from '../entitlement';
-import { fetchRemoteConfig, hasAdminOverride, remoteValue, setAdminFreeA2 } from '../remoteConfig';
+import { AdminFreeCount } from '../AdminFreeCount';
 import { openBatterySettings } from '../battery';
 import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
@@ -26,20 +26,10 @@ Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
-export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { admin: boolean; onAdmin: (on: boolean) => void; onAdminChange: () => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
+export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [taps, setTaps] = useState(0);
-  const [remote, setRemote] = useState<number | null>(null);
-  const [override, setOverride] = useState(false);
-  const [, bump] = useState(0);
-  React.useEffect(() => {
-    if (!admin) return;
-    fetchRemoteConfig(true).then(() => remoteValue().then(setRemote));
-    remoteValue().then(setRemote);
-    hasAdminOverride().then(setOverride);
-  }, [admin]);
-  const stepFree = async (d: number) => { await setAdminFreeA2(getFreeA2() + d); setOverride(true); bump((n) => n + 1); onAdminChange(); };
-  const resetFree = async () => { await setAdminFreeA2(null); setOverride(false); bump((n) => n + 1); onAdminChange(); };
+
   const [code, setCode] = useState('');
   const submitCode = () => {
     if (checkAdminCode(code)) { setCode(''); setTaps(0); onAdmin(true); Alert.alert('Yönetici modu açıldı', 'Tüm seviyeler bu telefonda açık.'); }
@@ -127,16 +117,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
             <Text style={s.small}>Yönetici modu açık (tüm seviyeler).</Text>
             <Text style={s.small}>Play ürünleri → Ömür boyu: {prices.lifetime ?? 'bulunamadı'} · Yıllık abonelik: {prices.yearly ?? 'bulunamadı'}</Text>
             <Text style={s.small}>Fiyatları Play Console → Para kazanma bölümünden değiştirirsin (yeni derleme gerekmez).</Text>
-            <View style={{ marginTop: 10 }}>
-              <Text style={s.small}>Ücretsiz kullanıcıya açık A2 kelime sayısı: {getFreeA2()} (A2'de toplam 543)</Text>
-              <Text style={s.small}>Uzak ayar (tüm kullanıcılar): {remote ?? 'henüz indirilmedi'}{override ? ' · bu telefonda yerel değer kullanılıyor' : ''}</Text>
-              <View style={{ flexDirection: 'row', gap: 8, marginTop: 6, flexWrap: 'wrap' }}>
-                <Pressable style={s.btnGhost} onPress={() => stepFree(-50)}><Text style={s.btnGhostText}>−50</Text></Pressable>
-                <Pressable style={s.btnGhost} onPress={() => stepFree(50)}><Text style={s.btnGhostText}>+50</Text></Pressable>
-                <Pressable style={s.btnGhost} onPress={resetFree}><Text style={s.btnGhostText}>Uzak değere dön</Text></Pressable>
-              </View>
-              <Text style={s.small}>Bu düğmeler yalnızca bu telefonda ücretsiz kullanıcının ne göreceğini dener. Herkes için değiştirmek için GitHub'daki docs/config.json dosyasındaki freeA2Words sayısını değiştir; kullanıcılar en geç 6 saatte alır.</Text>
-            </View>
+            <AdminFreeCount accent={t.accent} onChange={onAdminChange} />
             <Pressable style={[s.btnGhost, { marginTop: 8, alignSelf: 'flex-start' }]} onPress={() => onAdmin(false)}>
               <Text style={s.btnGhostText}>Yönetici modunu kapat</Text>
             </Pressable>

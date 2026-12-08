@@ -160,7 +160,8 @@ function Main() {
   const unavailable = () => Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.');
   const onBuyLifetime = async () => { try { await buyPro(); } catch { unavailable(); } };
   const onBuySub = async () => { try { await buySub(); } catch { unavailable(); } };
-  const props = { st, t, update, pro, onBuy };
+  const onAdminChange = () => { setSt({ ...stRef.current }); refreshWidgets(stRef.current); rescheduleAll(stRef.current); };
+  const props = { st, t, update, pro, onBuy, admin, onAdminChange };
   if (!st.onboarded) {
     return (
       <>
@@ -189,7 +190,7 @@ function Main() {
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} admin={admin} onAdmin={onAdmin} onAdminChange={() => { setSt({ ...stRef.current }); refreshWidgets(stRef.current); rescheduleAll(stRef.current); }} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
       </ScrollView>
 
       <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>

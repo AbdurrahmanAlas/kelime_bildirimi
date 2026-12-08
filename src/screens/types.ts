@@ -7,4 +7,6 @@ export type ScreenProps = {
   update: (patch: Partial<Settings>) => Promise<void>;
   pro: boolean;
   onBuy: () => void;
+  admin: boolean;
+  onAdminChange: () => void;
 };
