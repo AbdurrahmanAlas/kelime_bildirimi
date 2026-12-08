@@ -3,7 +3,7 @@ import { Alert, StyleSheet, Text, View } from 'react-native';
 import { LEVEL_GROUPS, LEVEL_LABEL, Level, WORDS } from './words';
 import { Chip, Row } from './ui';
 import { C } from './theme';
-import { allowedLevels, isFreeLevel } from './entitlement';
+import { allowedLevels, freeCount, isFreeLevel } from './entitlement';
 
 /**
  * Seviye seçici. Ücretsiz pakette yalnızca A1 ve A2 açıktır; diğerleri kilitli görünür,
@@ -46,7 +46,7 @@ export function LevelPicker({ levels, pro, accent, onChange, onBuy }: {
             {g.levels.map((lv) => {
               const locked = !pro && !isFreeLevel(lv);
               return (
-                <Chip key={lv} accent={accent} label={`${locked ? '🔒 ' : ''}${lv === 'DAILY' ? '💬 ' : ''}${LEVEL_LABEL[lv]} · ${counts[lv] ?? 0}`} on={!locked && active.includes(lv)} onPress={() => press(lv)} />
+                <Chip key={lv} accent={accent} label={`${locked ? '🔒 ' : ''}${lv === 'DAILY' ? '💬 ' : ''}${LEVEL_LABEL[lv]} · ${!pro && !locked && freeCount(lv) < (counts[lv] ?? 0) ? `${freeCount(lv)}/${counts[lv]}` : (counts[lv] ?? 0)}`} on={!locked && active.includes(lv)} onPress={() => press(lv)} />
               );
             })}
           </Row>

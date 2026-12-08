@@ -4,7 +4,7 @@
 
 - Diller: TR / EN / DE / ES / FR (2-5 seçilebilir)
 - İçerik: A1-C2, YDS, IELTS (her biri 500+ kelime) ve 💬 günlük konuşma (500+ cümle) — toplam 4859
-- Paketler: Ücretsiz (A1+A2, 1069 kelime, reklamlı) ve Kelime Pro (tüm içerik, reklamsız; Ömür boyu ya da isteğe bağlı yıllık abonelik)
+- Paketler: Ücretsiz (A1 tam + A2'den 200 kelime = 726 kelime, reklamlı) ve Kelime Pro (tüm içerik, reklamsız; Ömür boyu ya da isteğe bağlı yıllık abonelik)
 - Widget: koyu cam / renkli / şeffaf, oklu, bildirimden bağımsız seviye seçimi (Pro)
 
 ## Geliştirme

@@ -1,10 +1,11 @@
 import { Settings } from './storage';
 import { WORDS, Word, hasAll } from './words';
-import { allowedLevels, isPro } from './entitlement';
+import { allowedLevels, isFreeWord, isPro } from './entitlement';
 
 export function poolFor(s: Settings): Word[] {
   const lv = allowedLevels(s.levels);
-  return WORDS.filter((w) => lv.includes(w.level) && hasAll(w, s.langs));
+  const free = !isPro();
+  return WORDS.filter((w) => lv.includes(w.level) && (!free || isFreeWord(w)) && hasAll(w, s.langs));
 }
 
 // Tohumlu rastgele sayı üreteci: aynı tohum her zaman aynı sırayı verir.

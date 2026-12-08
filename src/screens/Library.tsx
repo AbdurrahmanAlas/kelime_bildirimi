@@ -7,18 +7,18 @@ import { Card, ScreenHeader, Segmented } from '../ui';
 import { Pressable } from 'react-native';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
-import { allowedLevels, isFreeLevel } from '../entitlement';
+import { allowedLevels, freeTotal, isFreeWord } from '../entitlement';
 
 export function Library({ st, t, pro, onBuy }: ScreenProps) {
   const [q, setQ] = useState('');
   const [all, setAll] = useState(false); // false: seçili seviyeler, true: tüm kelimeler
   const levels = allowedLevels(st.levels, pro);
   const pool = useMemo(
-    () => WORDS.filter((w) => (all ? w.level !== 'DAILY' && (pro || isFreeLevel(w.level)) : levels.includes(w.level)) && hasAll(w, st.langs)),
+    () => WORDS.filter((w) => (all ? w.level !== 'DAILY' && (pro || isFreeWord(w)) : levels.includes(w.level) && (pro || isFreeWord(w))) && hasAll(w, st.langs)),
     [levels.join(), st.langs, all, pro],
   );
   const lockedCount = useMemo(
-    () => (pro ? 0 : WORDS.filter((w) => !isFreeLevel(w.level) && hasAll(w, st.langs)).length),
+    () => (pro ? 0 : WORDS.filter((w) => !isFreeWord(w) && hasAll(w, st.langs)).length),
     [pro, st.langs],
   );
   const shown = useMemo(() => {
@@ -46,7 +46,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
       {lockedCount > 0 && (
         <Pressable onPress={onBuy} style={s.upsell}>
           <Text style={s.upsellTitle}>🔒 {lockedCount} kelime ve cümle daha seni bekliyor</Text>
-          <Text style={s.upsellText}>B1, B2, C1, C2, YDS, IELTS ve günlük konuşma cümleleri Pro ile açılır. Reklamlar da kalkar.</Text>
+          <Text style={s.upsellText}>A2'nin devamı, B1, B2, C1, C2, YDS, IELTS ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.</Text>
         </Pressable>
       )}
       <AdBanner pro={pro} />

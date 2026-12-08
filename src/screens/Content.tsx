@@ -54,7 +54,7 @@ export function Content({ st, t, update, pro, onBuy }: ScreenProps) {
       <Card icon="stats-chart" title={st.widgetSeparate && pro ? 'Bildirim seviyesi' : 'Seviye'}
         hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr')
           ? 'İspanyolca ve Fransızca seçiliyken yalnızca çevirisi hazır olanlar gelir: günlük konuşmanın tamamı ve A1-B2 seviyelerinin bir kısmı. C1, C2, YDS ve IELTS için bu çeviriler henüz yok.'
-          : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : 'Ücretsiz pakette A1 ve A2 açık. 🔒 işaretli seviyeler Pro ile açılır.'}>
+          : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : 'Ücretsiz pakette A1 seviyesi tam, A2 seviyesinden 200 kelime açık. 🔒 işaretli seviyeler Pro ile açılır.'}>
         <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
       </Card>
 

@@ -20,7 +20,8 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   ent.setProFlag(false);
   const free = poolFor(s0);
   ok(free.length >= 100, `ücretsiz pakette en az 100 kelime var (${free.length})`);
-  ok(free.every((w) => ent.FREE_LEVELS.includes(w.level)), 'ücretsiz havuzda sadece A1/A2 var');
+  ok(free.every((w) => ent.isFreeWord(w)) && free.length === ent.freeTotal(), 'ücretsiz havuzda sadece ücretsiz kelimeler var');
+  ok(free.filter((w) => w.level === 'A2').length === ent.FREE_A2_WORDS && free.filter((w) => w.level === 'A1').length === WORDS.filter((w) => w.level === 'A1').length, 'ücretsiz: A1 tamamı + A2 seviyesinden ilk ' + ent.FREE_A2_WORDS + ' kelime');
   ok(poolFor({ ...s0, levels: ['YDS', 'IELTS'] }).length === free.length, 'ücretsizde kilitli seviye seçili olsa bile ücretsiz havuza düşer');
   ok(poolFor({ ...s0, levels: ['B2', 'A1'] }).every((w) => w.level === 'A1'), 'karışık seçimde yalnızca açık seviye kalır');
   ent.setProFlag(true);
@@ -30,7 +31,7 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   ent.setProFlag(false);
   ok(ent.allowedLevels(["DAILY", "B1"]).join() === "A1,A2", 'hiç açık seviye kalmazsa A1+A2');
   const w1 = wordAt(new Date(2026, 5, 1, 12), { ...s0, levels: ['A1', 'A2'], seed: 5, intervalMin: 10 });
-  ok(w1 && ent.FREE_LEVELS.includes(w1.level), 'ücretsizde bildirim kelimesi açık seviyeden');
+  ok(w1 && ent.isFreeWord(w1), 'ücretsizde bildirim kelimesi açık seviyeden');
   ent.setProFlag(true);
 }
 
