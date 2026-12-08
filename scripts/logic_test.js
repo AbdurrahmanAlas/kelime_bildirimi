@@ -21,7 +21,7 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   const free = poolFor(s0);
   ok(free.length >= 100, `ücretsiz pakette en az 100 kelime var (${free.length})`);
   ok(free.every((w) => ent.isFreeWord(w)) && free.length === ent.freeTotal(), 'ücretsiz havuzda sadece ücretsiz kelimeler var');
-  ok(free.filter((w) => w.level === 'A2').length === ent.FREE_A2_WORDS && free.filter((w) => w.level === 'A1').length === WORDS.filter((w) => w.level === 'A1').length, 'ücretsiz: A1 tamamı + A2 seviyesinden ilk ' + ent.FREE_A2_WORDS + ' kelime');
+  ok(free.filter((w) => w.level === 'A2').length === ent.getFreeA2() && free.filter((w) => w.level === 'A1').length === WORDS.filter((w) => w.level === 'A1').length, 'ücretsiz: A1 tamamı + A2 seviyesinden ilk ' + ent.getFreeA2() + ' kelime');
   ok(poolFor({ ...s0, levels: ['YDS', 'IELTS'] }).length === free.length, 'ücretsizde kilitli seviye seçili olsa bile ücretsiz havuza düşer');
   ok(poolFor({ ...s0, levels: ['B2', 'A1'] }).every((w) => w.level === 'A1'), 'karışık seçimde yalnızca açık seviye kalır');
   ent.setProFlag(true);
@@ -203,6 +203,36 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
   const f = await loadSettings();
   ok(f.onboarded === false && f.seed > 0 && f.levels.includes('A1'), 'yeni kullanıcı: sihirbaz gösterilir, tohum üretilir');
   ok(f.widgetBg === 'dark' && f.exampleCount >= 1, 'yeni kullanıcı: widget arka planı koyu cam');
+
+  // ---- uzak ayar: ücretsiz A2 kelime sayısı
+  {
+    const rc = load(ROOT + '/src/remoteConfig.ts');
+    for (const k of Object.keys(mem)) delete mem[k];
+    const a1 = WORDS.filter((w) => w.level === 'A1').length;
+    ent.setFreeA2(100);
+    ok(ent.freeTotal() === a1 + 100, 'ücretsiz sayı değişince ücretsiz havuz değişir');
+    ent.setFreeA2(200);
+    const resp = (v) => async () => ({ ok: true, json: async () => v });
+    global.fetch = resp({ freeA2Words: 300 });
+    ok((await rc.fetchRemoteConfig(true)) === true && ent.getFreeA2() === 300, 'uzak ayar indirilir ve uygulanır');
+    global.fetch = resp({ freeA2Words: -5 });
+    await rc.fetchRemoteConfig(true);
+    global.fetch = resp({ freeA2Words: 'abc' });
+    await rc.fetchRemoteConfig(true);
+    global.fetch = resp({ freeA2Words: 5000 });
+    await rc.fetchRemoteConfig(true);
+    ok(ent.getFreeA2() === 300, 'geçersiz uzak değerler (eksi, yazı, çok büyük) yok sayılır');
+    global.fetch = async () => { throw new Error('ağ yok'); };
+    ok((await rc.fetchRemoteConfig(true)) === false && ent.getFreeA2() === 300, 'ağ hatasında son değer korunur');
+    await rc.setAdminFreeA2(450);
+    ok(ent.getFreeA2() === 450 && (await rc.hasAdminOverride()), 'yönetici yerel değeri uzak değerin önüne geçer');
+    await rc.setAdminFreeA2(null);
+    ent.setFreeA2(200); await rc.loadCachedConfig();
+    ok(ent.getFreeA2() === 300 && !(await rc.hasAdminOverride()), 'yerel değer silinince uzak değere dönülür');
+    for (const k of Object.keys(mem)) delete mem[k];
+    await rc.loadCachedConfig();
+    ok(ent.getFreeA2() === 200, 'hiç ayar yoksa varsayılan 200');
+  }
 
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);

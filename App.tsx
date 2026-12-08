@@ -14,6 +14,7 @@ import { Backdrop } from './src/Backdrop';
 import { NO_PRICES, Prices, buyPro, buySub, initBilling, loadPro, restorePro } from './src/pro';
 import { loadAdmin, setAdmin } from './src/proStore';
 import * as Battery from 'expo-battery';
+import { fetchRemoteConfig, loadCachedConfig } from './src/remoteConfig';
 import { setProFlag } from './src/entitlement';
 import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
@@ -74,6 +75,16 @@ function Main() {
   }, [refreshStatus]);
   const readyRef = useRef(false);
 
+  // Uzak ayar değiştiyse kelime havuzu değişir: ekran, widget ve bildirimler yenilenir
+  const applyRemote = useCallback(async (force = false) => {
+    if (await fetchRemoteConfig(force)) {
+      setSt({ ...stRef.current });
+      await refreshWidgets(stRef.current);
+      await rescheduleAll(stRef.current);
+      await refreshStatus();
+    }
+  }, [refreshStatus]);
+
   useEffect(() => {
     (async () => {
       // Pro durumu, kelime seçiminden önce bilinmeli (ilk bildirim planı doğru havuzdan yapılsın).
@@ -82,6 +93,7 @@ function Main() {
       proRef.current = p;
       setProFlag(p);
       setPro(p);
+      await loadCachedConfig();
       const v = await loadSettings();
       stRef.current = v;
       setSt(v);
@@ -90,12 +102,14 @@ function Main() {
       await refreshWidgets(v);
       await rescheduleAll(v);
       await refreshStatus();
+      // Yöneticinin uzaktan belirlediği ücretsiz kelime sayısı (en fazla 6 saatte bir indirilir)
+      applyRemote();
     })();
     const sub = AppState.addEventListener('change', (a) => {
       if (a !== 'active') return;
       refreshStatus();
       // Uygulama açılınca widget da güncel kelimeyle yenilenir
-      if (readyRef.current) refreshWidgets(stRef.current);
+      if (readyRef.current) { refreshWidgets(stRef.current); applyRemote(); }
     });
     let cleanup = () => {};
     initBilling(async () => { applyPro(await loadPro()); }).then((b) => { setPrices(b.prices); cleanup = b.cleanup; });
@@ -109,7 +123,7 @@ function Main() {
       });
     } catch {}
     return () => { sub.remove(); cleanup(); lowSub?.remove(); };
-  }, [refreshStatus, applyPro]);
+  }, [refreshStatus, applyPro, applyRemote]);
 
   const update = useCallback(async (patch: Partial<Settings>) => {
     let denied = false;
@@ -175,7 +189,7 @@ function Main() {
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} admin={admin} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} admin={admin} onAdmin={onAdmin} onAdminChange={() => { setSt({ ...stRef.current }); refreshWidgets(stRef.current); rescheduleAll(stRef.current); }} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
       </ScrollView>
 
       <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
