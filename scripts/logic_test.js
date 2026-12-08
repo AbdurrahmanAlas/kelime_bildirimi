@@ -188,13 +188,16 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
 // ---- eski ayarlardan geçiş (migration)
 (async () => {
   for (const k of Object.keys(mem)) delete mem[k];
-  mem['settings.v1'] = JSON.stringify({ langs: ['en', 'tr'], intervalMin: 15, levels: ['A1', 'A2', 'TOP'], enabled: true, theme: 'ocean' });
+  mem['settings.v1'] = JSON.stringify({ langs: ['en', 'tr'], intervalMin: 15, levels: ['A1', 'A2', 'TOP'], enabled: true, theme: 'ocean', widgetBg: 'color' });
   const m = await loadSettings();
   ok(!m.levels.includes('TOP') && m.levels.includes('A1') && m.levels.includes('A2'), 'eski kullanıcı: kaldırılan "Sık 1000" seçimi temizlendi, A1/A2 korundu');
   ok(m.widgetIntervalMin === 15, 'eski kullanıcı: widget süresi bildirim süresiyle başlar');
   ok(m.onboarded === true, 'eski kullanıcıya sihirbaz gösterilmez');
   ok(typeof m.seed === 'number' && m.seed > 0, 'karıştırma tohumu üretildi');
   ok(m.theme === 'ocean' && m.enabled === true, 'eski ayarlar korundu');
+  ok(m.widgetBg === 'dark', 'eski kullanıcı: renkli widget varsayılanı koyu cama geçti');
+  mem['settings.v1'] = JSON.stringify({ ...JSON.parse(mem['settings.v1']), widgetBg: 'clear', dataVersion: 4 });
+  ok((await loadSettings()).widgetBg === 'clear', 'v4 sonrası kullanıcının seçtiği arka plan korunur');
   for (const k of Object.keys(mem)) delete mem[k];
   const f = await loadSettings();
   ok(f.onboarded === false && f.seed > 0 && f.levels.includes('A1'), 'yeni kullanıcı: sihirbaz gösterilir, tohum üretilir');

@@ -58,7 +58,7 @@ export const DEFAULTS: Settings = {
   exampleCount: 1,
   showLines: true,
   align: 'center',
-  dataVersion: 3,
+  dataVersion: 4,
   onboarded: false,
 };
 
@@ -107,6 +107,12 @@ export async function loadSettings(): Promise<Settings> {
     const kept = (saved.levels as string[]).filter((x) => x !== 'TOP') as Settings['levels'];
     saved.levels = kept.length ? kept : ['A1', 'A2'];
     saved.dataVersion = 3;
+    await AsyncStorage.setItem(KEY, JSON.stringify(saved));
+  }
+  // v4: varsayılan widget arka planı "Koyu cam" oldu. Eski varsayılan (renkli) olan kullanıcılar da buna geçer.
+  if ((JSON.parse(raw).dataVersion ?? 1) < 4) {
+    if (saved.widgetBg === 'color') saved.widgetBg = 'dark';
+    saved.dataVersion = 4;
     await AsyncStorage.setItem(KEY, JSON.stringify(saved));
   }
   return saved;
