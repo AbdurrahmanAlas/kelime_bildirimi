@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Kelimo",
+    "name": "Kelime Pop",
     "slug": "kelimebildirimi1",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -42,7 +42,7 @@
           "widgets": [
             {
               "name": "WordWidget",
-              "label": "Kelimo",
+              "label": "Kelime Pop",
               "description": "Günün kelimesini ana ekranda ve kilit ekranında göster",
               "minWidth": "250dp",
               "minHeight": "140dp",

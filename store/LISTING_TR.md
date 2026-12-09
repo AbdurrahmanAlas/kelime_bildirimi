@@ -1,13 +1,13 @@
 # Google Play mağaza metinleri (Türkçe)
 
 **Uygulama adı (en fazla 30 karakter):**
-Kelimo: Dil Öğren
+Kelime Pop: Dil Öğren
 
 **Kısa açıklama (en fazla 80 karakter):**
 Ana ekranına ve bildirimlerine her gün yeni kelime. 5 dil, örnek cümleli.
 
 **Tam açıklama:**
-Yabancı dil kelimelerini farkında olmadan öğren. Kelimo, seçtiğin sıklıkta telefonuna yeni bir kelime gönderir ve ana ekranda büyük, okunaklı bir widget olarak gösterir. İngilizce kelime, Almanca kelime ve daha fazlasını örnek cümlelerle öğren.
+Yabancı dil kelimelerini farkında olmadan öğren. Kelime Pop, seçtiğin sıklıkta telefonuna yeni bir kelime gönderir ve ana ekranda büyük, okunaklı bir widget olarak gösterir. İngilizce kelime, Almanca kelime ve daha fazlasını örnek cümlelerle öğren.
 
 ✔ 5 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca
 ✔ İstediğin dil çiftini seç, ana dili belirle

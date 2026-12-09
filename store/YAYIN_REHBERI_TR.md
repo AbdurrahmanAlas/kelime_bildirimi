@@ -9,7 +9,7 @@ Kod, mağaza metinleri, görseller, gizlilik sayfası ve paket adı hazır. Seni
 
 ## 1. Uygulamayı oluştur
 Play Console → **Uygulama oluştur**
-- Uygulama adı: `Kelimo: Dil Öğren`
+- Uygulama adı: `Kelime Pop: Dil Öğren`
 - Varsayılan dil: Türkçe
 - Uygulama / Oyun: **Uygulama**
 - Ücretsiz / Ücretli: **Ücretsiz**

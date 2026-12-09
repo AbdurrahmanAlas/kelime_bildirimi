@@ -59,7 +59,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
       {lowPower && Platform.OS === 'android' && (
         <View style={h.warn}>
           <Text style={h.warnTitle}>🔋 Pil tasarrufu açık</Text>
-          <Text style={h.warnText}>Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelimo'ya izin ver.</Text>
+          <Text style={h.warnText}>Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelime Pop'a izin ver.</Text>
           <View style={[h.rowBetween, { marginTop: 10, gap: 10 }]}>
             <Pressable style={[h.pill, { backgroundColor: t.accent }]} onPress={() => openBatterySaverSettings()}>
               <Text style={h.pillText}>Pil tasarrufunu kapat</Text>
