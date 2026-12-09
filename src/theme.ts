@@ -1,9 +1,9 @@
 export const C = {
   text: '#FFFFFF',
   muted: 'rgba(255,255,255,0.62)',
-  card: 'rgba(255,255,255,0.08)',
+  card: 'rgba(20,14,34,0.92)',
   cardBorder: 'rgba(255,255,255,0.14)',
-  chip: 'rgba(255,255,255,0.10)',
+  chip: 'rgba(255,255,255,0.12)',
   success: '#34D399',
   warn: '#FBBF24',
   danger: '#F87171',

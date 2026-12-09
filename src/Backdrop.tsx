@@ -52,7 +52,7 @@ function Glyph({ ch, left, size, duration, delay }: { ch: string; left: number; 
     <Animated.Text
       style={{
         position: 'absolute', left, bottom: -60, fontSize: size, fontWeight: '800', color: '#FFFFFF',
-        opacity: v.interpolate({ inputRange: [0, 0.15, 0.85, 1], outputRange: [0, 0.1, 0.1, 0] }),
+        opacity: v.interpolate({ inputRange: [0, 0.15, 0.85, 1], outputRange: [0, 0.07, 0.07, 0] }),
         transform: [
           { translateY: v.interpolate({ inputRange: [0, 1], outputRange: [0, -(H + 120)] }) },
           { translateX: v.interpolate({ inputRange: [0, 0.5, 1], outputRange: [0, 18, -10] }) },
