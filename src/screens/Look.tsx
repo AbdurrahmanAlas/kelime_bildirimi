@@ -112,7 +112,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
       </Card>
 
       <Card icon="help-circle" title="Widget nasıl eklenir?"
-        hint="Ana ekranda boş bir yere uzun bas → Widget'lar → Kelime Widget. Android 16 ve üstünde kilit ekranına da eklenebilir." />
+        hint="Ana ekranda boş bir yere uzun bas → Widget'lar → Kelimo. Android 16 ve üstünde kilit ekranına da eklenebilir." />
 
       <AdBanner pro={pro} />
     </>

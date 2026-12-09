@@ -1,10 +1,10 @@
 > Yayınlanan sürüm: `docs/privacy.html` (GitHub Pages). Metni değiştirirsen o dosyayı da güncelle.
 
-# Gizlilik Politikası — Kelime Widget
+# Gizlilik Politikası — Kelimo
 
 Son güncelleme: 27 Kasım 2026
 
-Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
+Kelimo, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 - Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
 - Uygulama hesap oluşturmanızı veya giriş yapmanızı istemez.

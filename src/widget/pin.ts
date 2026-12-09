@@ -12,7 +12,7 @@ export async function addWidgetToHome(): Promise<void> {
   if (!ok) {
     Alert.alert(
       'Widget ekle',
-      "Ana ekranda boş bir yere uzun bas → Widget'lar → Kelime Widget'ı seç ve ana ekrana sürükle."
+      "Ana ekranda boş bir yere uzun bas → Widget'lar → Kelimo'yu seç ve ana ekrana sürükle."
     );
   }
 }

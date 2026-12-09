@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Kelime Widget",
+    "name": "Kelimo",
     "slug": "kelimebildirimi1",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,7 +12,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#7C3AED",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -42,7 +42,7 @@
           "widgets": [
             {
               "name": "WordWidget",
-              "label": "Kelime Widget",
+              "label": "Kelimo",
               "description": "Günün kelimesini ana ekranda ve kilit ekranında göster",
               "minWidth": "250dp",
               "minHeight": "140dp",

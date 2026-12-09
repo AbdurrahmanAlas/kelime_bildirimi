@@ -14,7 +14,7 @@ import appJson from '../../app.json';
 
 const PRIVACY = `Gizlilik Politikası
 
-Kelime Widget, kişisel verilerinizi kendisi toplamaz veya saklamaz.
+Kelimo, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 • Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
 • Uygulama içinde Google AdMob reklamları gösterilebilir. AdMob, reklam göstermek için cihazınızın reklam kimliğini ve sınırlı cihaz bilgisini kullanabilir. Tek seferlik satın alma ile reklamlar kapatılabilir. Satın alma işlemi Google Play üzerinden yapılır.
@@ -70,7 +70,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
 
       <Card icon="speedometer" title="Widget güncellenmiyorsa"
         hint="Bazı telefonlar (Xiaomi, Oppo, Samsung vb.) arka plandaki uygulamaları durdurur. Widget'ın kelimeyi zamanında değiştirmesi için pil kısıtlamasını kaldır.">
-        <Text style={s.small}>1. Aşağıdaki düğmeyle uygulama ayarlarını aç.{'\n'}2. Pil / Pil tasarrufu bölümünde "Kısıtlama yok" seç.{'\n'}3. Varsa "Otomatik başlat" seçeneğini aç.{'\n'}4. Son uygulamalar ekranında Kelime Widget'ı kilitle (kartı basılı tut).</Text>
+        <Text style={s.small}>1. Aşağıdaki düğmeyle uygulama ayarlarını aç.{'\n'}2. Pil / Pil tasarrufu bölümünde "Kısıtlama yok" seç.{'\n'}3. Varsa "Otomatik başlat" seçeneğini aç.{'\n'}4. Son uygulamalar ekranında Kelimo'yu kilitle (kartı basılı tut).</Text>
         <View style={s.btnRow}>
           <Pressable style={s.btnGhost} onPress={() => openBatterySettings()}>
             <Text style={s.btnGhostText}>Pil ayarını aç</Text>
@@ -110,7 +110,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
 
       <Card icon="information-circle" title="Hakkında">
         <Pressable onPress={() => setTaps((n) => n + 1)}>
-          <Text style={s.small}>Kelime Widget · Sürüm {appJson.expo.version}</Text>
+          <Text style={s.small}>Kelimo · Sürüm {appJson.expo.version}</Text>
         </Pressable>
         {admin && (
           <View style={{ marginTop: 10 }}>

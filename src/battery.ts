@@ -2,7 +2,7 @@ import { Linking, Platform } from 'react-native';
 
 /**
  * Pil kısıtlamasını kaldırma ekranını açar. Android bunu uygulamanın kendi başına yapmasına izin vermez;
- * kullanıcı listeden "Kelime Widget"ı seçip "Kısıtlama yok / İzin ver" der.
+ * kullanıcı listeden "Kelimo"ı seçip "Kısıtlama yok / İzin ver" der.
  */
 export async function openBatterySettings(): Promise<void> {
   if (Platform.OS !== 'android') return Linking.openSettings();

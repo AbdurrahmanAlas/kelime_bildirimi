@@ -136,7 +136,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
               <View style={s.optionCard}>
                 <View style={{ flex: 1, paddingRight: 12 }}>
                   <Text style={s.featureTitle}>Kesintisiz çalışsın</Text>
-                  <Text style={s.featureText}>Pil kısıtlamasını kaldır; kelime ve widget zamanında değişsin. Listeden Kelime Widget'ı seçip "İzin ver" de.</Text>
+                  <Text style={s.featureText}>Pil kısıtlamasını kaldır; kelime ve widget zamanında değişsin. Listeden Kelimo'yu seçip "İzin ver" de.</Text>
                 </View>
                 <Pressable style={[s.smallBtn, { backgroundColor: t.accent }]} onPress={openBatterySettings}>
                   <Text style={s.smallBtnText}>Aç</Text>

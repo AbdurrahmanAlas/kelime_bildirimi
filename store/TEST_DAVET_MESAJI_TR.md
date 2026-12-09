@@ -7,7 +7,7 @@
 ## WhatsApp mesajı (kopyala, [BAĞLANTI] yerine test bağlantısını yaz)
 Merhaba, yeni yaptığım bir dil öğrenme uygulamasını Google Play'de yayına almak için 12 kişinin 2 hafta boyunca test etmesi gerekiyor. Yardım eder misin? 🙏
 
-Uygulama: Kelime Widget (ana ekrana ve bildirime her gün yeni İngilizce/Almanca kelime ve örnek cümle getiriyor).
+Uygulama: Kelimo (ana ekrana ve bildirime her gün yeni İngilizce/Almanca kelime ve örnek cümle getiriyor).
 
 Yapman gerekenler (2 dakika):
 1. Önce bana Play Store'da kullandığın Gmail adresini yaz, listeye ekleyeyim.

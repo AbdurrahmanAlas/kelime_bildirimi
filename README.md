@@ -1,4 +1,4 @@
-# Kelime Widget: Dil Öğren
+# Kelimo: Dil Öğren
 
 Çok dilli kelime ve günlük konuşma cümlelerini bildirim ve ana ekran widget'ı ile gösteren Expo (React Native) uygulaması.
 
