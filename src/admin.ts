@@ -13,4 +13,6 @@ function cyrb53(str: string, seed = 7): string {
 }
 export const hashCode = (code: string) => cyrb53('kelime-widget|' + code.trim().toUpperCase());
 const ADMIN_HASH = '187fc6ed085830';
-export const checkAdminCode = (code: string) => hashCode(code) === ADMIN_HASH;
+// Yalnızca test APK'sında (GitHub Actions, EXPO_PUBLIC_ADMIN=1) açık. Play'e giden production derlemede kapalıdır.
+export const ADMIN_ENABLED = process.env.EXPO_PUBLIC_ADMIN === '1';
+export const checkAdminCode = (code: string) => ADMIN_ENABLED && hashCode(code) === ADMIN_HASH;

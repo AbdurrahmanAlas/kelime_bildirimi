@@ -1,3 +1,4 @@
+import { ADMIN_ENABLED } from './admin';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Yalnızca yerel kayıt (expo-iap içermez): widget'ın arka plan koşusu da güvenle okuyabilsin.
@@ -11,7 +12,7 @@ export async function loadSub(): Promise<boolean> {
   return (await AsyncStorage.getItem(SUB)) === '1';
 }
 export async function loadAdmin(): Promise<boolean> {
-  return (await AsyncStorage.getItem(ADMIN)) === '1';
+  return ADMIN_ENABLED && (await AsyncStorage.getItem(ADMIN)) === '1';
 }
 /** Pro açık mı: satın alma, aktif abonelik ya da yönetici kilidi. */
 export async function loadPro(): Promise<boolean> {

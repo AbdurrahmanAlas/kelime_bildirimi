@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Alert, Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
-import { checkAdminCode } from '../admin';
+import { ADMIN_ENABLED, checkAdminCode } from '../admin';
 import { C } from '../theme';
 import { WORDS } from '../words';
 import { freeTotal, getFree } from '../entitlement';
@@ -109,7 +109,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
       </Card>
 
       <Card icon="information-circle" title="Hakkında">
-        <Pressable onPress={() => setTaps((n) => n + 1)}>
+        <Pressable onPress={() => ADMIN_ENABLED && setTaps((n) => n + 1)}>
           <Text style={s.small}>Kelime Pop · Sürüm {appJson.expo.version}</Text>
         </Pressable>
         {admin && (
