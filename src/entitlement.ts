@@ -1,16 +1,17 @@
 import { Level, WORDS, Word } from './words';
 
 /**
- * Ücretsiz paket: A1'in tamamı + A2'den ilk N kelime (reklamlı). N varsayılan 200'dür;
- * yönetici uzak ayar dosyasından (docs/config.json) ya da yönetici modundan değiştirebilir.
+ * Ücretsiz paket (reklamlı): A1'den ilk N1 ve A2'den ilk N2 kelime. Varsayılan A1 = 150, A2 = 70.
+ * Yönetici bu sayıları uzak ayar dosyasından (docs/config.json) ya da yönetici modundan değiştirebilir.
  * Pro: tüm seviyeler, günlük konuşma ve reklamsız.
  */
-export const DEFAULT_FREE_A2 = 200;
-let freeA2 = DEFAULT_FREE_A2;
-export const getFreeA2 = () => freeA2;
-export function setFreeA2(n: number) {
-  const v = Math.max(0, Math.min(1000, Math.round(Number.isFinite(n) ? n : DEFAULT_FREE_A2)));
-  if (v !== freeA2) { freeA2 = v; freeSet = null; }
+export type FreeLevel = 'A1' | 'A2';
+export const DEFAULT_FREE: Record<FreeLevel, number> = { A1: 150, A2: 70 };
+const free: Record<FreeLevel, number> = { ...DEFAULT_FREE };
+export const getFree = (lv: FreeLevel) => free[lv];
+export function setFree(lv: FreeLevel, n: number) {
+  const v = Math.max(0, Math.min(1000, Math.round(Number.isFinite(n) ? n : DEFAULT_FREE[lv])));
+  if (v !== free[lv]) { free[lv] = v; freeSet = null; }
 }
 /** Ücretsiz pakette en az bir kelimesi açık olan seviyeler. */
 export const FREE_LEVELS: Level[] = ['A1', 'A2'];
@@ -22,15 +23,14 @@ export function isPro() { return pro; }
 
 export const isFreeLevel = (lv: Level) => FREE_LEVELS.includes(lv);
 
-// Ücretsiz kelimeler: A1'in hepsi, A2'nin ilk N kelimesi (words.json sırasıyla)
+// Ücretsiz kelimeler: A1'den ilk N1, A2'den ilk N2 kelime (words.json sırasıyla)
 let freeSet: Set<Word> | null = null;
 function freeWords(): Set<Word> {
   if (freeSet) return freeSet;
   freeSet = new Set();
-  let a2 = 0;
+  const used: Record<FreeLevel, number> = { A1: 0, A2: 0 };
   for (const w of WORDS) {
-    if (w.level === 'A1') freeSet.add(w);
-    else if (w.level === 'A2' && a2 < freeA2) { freeSet.add(w); a2++; }
+    if ((w.level === 'A1' || w.level === 'A2') && used[w.level] < free[w.level]) { freeSet.add(w); used[w.level]++; }
   }
   return freeSet;
 }

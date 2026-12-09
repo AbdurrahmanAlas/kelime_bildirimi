@@ -80,7 +80,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
             <Text style={s.sub}>2 ile 5 dil seç. Önce seçtiğin dil en büyük yazılır, istersen sonra değiştirebilirsin.</Text>
             <Row>
               {LANGS.map((l) => (
-                <Chip key={l.code} accent={t.accent} label={l.name} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
+                <Chip key={l.code} accent={t.accent} label={`${l.flag} ${l.name}`} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
               ))}
             </Row>
           </>

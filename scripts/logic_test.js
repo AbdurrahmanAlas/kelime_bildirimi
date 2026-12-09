@@ -21,7 +21,8 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   const free = poolFor(s0);
   ok(free.length >= 100, `ücretsiz pakette en az 100 kelime var (${free.length})`);
   ok(free.every((w) => ent.isFreeWord(w)) && free.length === ent.freeTotal(), 'ücretsiz havuzda sadece ücretsiz kelimeler var');
-  ok(free.filter((w) => w.level === 'A2').length === ent.getFreeA2() && free.filter((w) => w.level === 'A1').length === WORDS.filter((w) => w.level === 'A1').length, 'ücretsiz: A1 tamamı + A2 seviyesinden ilk ' + ent.getFreeA2() + ' kelime');
+  ok(free.filter((w) => w.level === 'A1').length === 150 && free.filter((w) => w.level === 'A2').length === 70, 'ücretsiz: A1\'den 150 ve A2\'den 70 kelime');
+  ok(free.length === 220, 'ücretsiz toplam 220 kelime');
   ok(poolFor({ ...s0, levels: ['YDS', 'IELTS'] }).length === free.length, 'ücretsizde kilitli seviye seçili olsa bile ücretsiz havuza düşer');
   ok(poolFor({ ...s0, levels: ['B2', 'A1'] }).every((w) => w.level === 'A1'), 'karışık seçimde yalnızca açık seviye kalır');
   ent.setProFlag(true);
@@ -204,34 +205,31 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
   ok(f.onboarded === false && f.seed > 0 && f.levels.includes('A1'), 'yeni kullanıcı: sihirbaz gösterilir, tohum üretilir');
   ok(f.widgetBg === 'dark' && f.exampleCount >= 1, 'yeni kullanıcı: widget arka planı koyu cam');
 
-  // ---- uzak ayar: ücretsiz A2 kelime sayısı
+  // ---- uzak ayar: ücretsiz kelime sayıları
   {
     const rc = load(ROOT + '/src/remoteConfig.ts');
     for (const k of Object.keys(mem)) delete mem[k];
-    const a1 = WORDS.filter((w) => w.level === 'A1').length;
-    ent.setFreeA2(100);
-    ok(ent.freeTotal() === a1 + 100, 'ücretsiz sayı değişince ücretsiz havuz değişir');
-    ent.setFreeA2(200);
+    ent.setFree('A1', 100); ent.setFree('A2', 50);
+    ok(ent.freeTotal() === 150, 'ücretsiz sayılar değişince ücretsiz havuz değişir');
+    ent.setFree('A1', 150); ent.setFree('A2', 70);
     const resp = (v) => async () => ({ ok: true, json: async () => v });
-    global.fetch = resp({ freeA2Words: 300 });
-    ok((await rc.fetchRemoteConfig(true)) === true && ent.getFreeA2() === 300, 'uzak ayar indirilir ve uygulanır');
-    global.fetch = resp({ freeA2Words: -5 });
+    global.fetch = resp({ freeA1Words: 200, freeA2Words: 90 });
+    ok((await rc.fetchRemoteConfig(true)) === true && ent.getFree('A1') === 200 && ent.getFree('A2') === 90, 'uzak ayar indirilir ve uygulanır');
+    for (const bad of [{ freeA1Words: -5 }, { freeA1Words: 'abc' }, { freeA1Words: 5000 }, {}]) { global.fetch = resp(bad); await rc.fetchRemoteConfig(true); }
+    ok(ent.getFree('A1') === 200 && ent.getFree('A2') === 90, 'geçersiz uzak değerler yok sayılır');
+    global.fetch = resp({ freeA2Words: 120 });
     await rc.fetchRemoteConfig(true);
-    global.fetch = resp({ freeA2Words: 'abc' });
-    await rc.fetchRemoteConfig(true);
-    global.fetch = resp({ freeA2Words: 5000 });
-    await rc.fetchRemoteConfig(true);
-    ok(ent.getFreeA2() === 300, 'geçersiz uzak değerler (eksi, yazı, çok büyük) yok sayılır');
+    ok(ent.getFree('A1') === 200 && ent.getFree('A2') === 120, 'yalnızca bir seviye gelirse diğeri korunur');
     global.fetch = async () => { throw new Error('ağ yok'); };
-    ok((await rc.fetchRemoteConfig(true)) === false && ent.getFreeA2() === 300, 'ağ hatasında son değer korunur');
-    await rc.setAdminFreeA2(450);
-    ok(ent.getFreeA2() === 450 && (await rc.hasAdminOverride()), 'yönetici yerel değeri uzak değerin önüne geçer');
-    await rc.setAdminFreeA2(null);
-    ent.setFreeA2(200); await rc.loadCachedConfig();
-    ok(ent.getFreeA2() === 300 && !(await rc.hasAdminOverride()), 'yerel değer silinince uzak değere dönülür');
+    ok((await rc.fetchRemoteConfig(true)) === false && ent.getFree('A2') === 120, 'ağ hatasında son değer korunur');
+    await rc.setAdminFree({ A1: 300, A2: 400 });
+    ok(ent.getFree('A1') === 300 && ent.getFree('A2') === 400 && (await rc.hasAdminOverride()), 'yönetici yerel değeri uzak değerin önüne geçer');
+    await rc.setAdminFree(null);
+    ent.setFree('A1', 150); ent.setFree('A2', 70); await rc.loadCachedConfig();
+    ok(ent.getFree('A1') === 200 && ent.getFree('A2') === 120 && !(await rc.hasAdminOverride()), 'yerel değer silinince uzak değere dönülür');
     for (const k of Object.keys(mem)) delete mem[k];
     await rc.loadCachedConfig();
-    ok(ent.getFreeA2() === 200, 'hiç ayar yoksa varsayılan 200');
+    ok(ent.getFree('A1') === 150 && ent.getFree('A2') === 70, 'hiç ayar yoksa varsayılan A1 150, A2 70');
   }
 
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);

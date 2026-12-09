@@ -23,8 +23,8 @@ gösterdiği fiyatı kendisi çeker. Fiyatı değiştirmek için **yeni derleme 
 - Ayarlar'da "Sürüm"e 7 kez dokunup yönetici kodunu girersen Pro açılır ve Play'den gelen güncel fiyatlar görünür.
 - Kendi satın alma testlerin için Play Console → Ayarlar → Lisans testi bölümüne Gmail adreslerini ekle: satın almalar sana ücretsiz olur.
 
-## Ücretsiz kelime sayısı (yönetici)
-- Ücretsiz pakette A1'in tamamı + A2'den ilk **N** kelime açık. N varsayılan **200**.
-- **Herkes için değiştirmek:** GitHub → `docs/config.json` → `{ "freeA2Words": 200 }` içindeki sayıyı değiştir (0–543 arası mantıklı; en fazla 1000) → Commit. Kullanıcılar uygulamayı açtıklarında en geç 6 saat içinde yeni sayıyı alır; yeni derleme gerekmez. (İstersen bana söyle, ben değiştirip gönderirim.)
-- **Yalnızca kendi telefonunda denemek:** Ayarlar → "Sürüm"e 7 dokun → yönetici kodu → "−50 / +50". Yönetici modunu kapatınca ücretsiz kullanıcının görüşünü bu sayıyla görürsün. "Uzak değere dön" yerel değeri siler.
-- Sayıyı azaltmak mevcut kullanıcıları kızdırabilir; ilk yayında sıkı başla, sonra artır.
+## Ücretsiz kelime sayıları (yönetici)
+- Ücretsiz pakette **A1'den ilk 150** ve **A2'den ilk 70** kelime açık (toplam 220). Gerisi Pro.
+- **Herkes için değiştirmek:** GitHub → `docs/config.json` → `{ "freeA1Words": 150, "freeA2Words": 70 }` sayılarını değiştir → Commit. Kullanıcılar uygulamayı açtıklarında en geç 6 saat içinde alır; yeni derleme gerekmez. (İstersen bana söyle, ben değiştirip gönderirim.)
+- **Yalnızca kendi telefonunda denemek:** Ayarlar → "Sürüm"e 7 dokun → yönetici kodu → İçerik ya da Ayarlar'daki kutuya A1 ve A2 sayısını yaz → Uygula. Yönetici modunu kapatınca ücretsiz kullanıcının görüşünü bu sayılarla görürsün.
+- Sayıları azaltmak mevcut kullanıcıları kızdırabilir; ilk yayında sıkı başla, sonra artır.

@@ -3,7 +3,7 @@ import { Alert, Switch, Text, View } from 'react-native';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { levelsPatch } from '../levelChange';
-import { getFreeA2 } from '../entitlement';
+import { getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
 import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
 import { C } from '../theme';
@@ -37,12 +37,12 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
 
   return (
     <>
-      <ScreenHeader title="İçerik" subtitle="Hangi kelimeler, ne kadar ve ne zaman gelsin?" />
+      <ScreenHeader emoji="🎯" title="İçerik" subtitle="Hangi kelimeler, ne kadar ve ne zaman gelsin?" />
 
       <Card icon="language" title="Diller" hint="2 ile 5 dil seç">
         <Row>
           {LANGS.map((l) => (
-            <Chip key={l.code} accent={t.accent} label={l.name} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
+            <Chip key={l.code} accent={t.accent} label={`${l.flag} ${l.name}`} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
           ))}
         </Row>
         <Text style={s.sub}>Ana dil (en büyük yazılır)</Text>
@@ -56,7 +56,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
       <Card icon="stats-chart" title={st.widgetSeparate && pro ? 'Bildirim seviyesi' : 'Seviye'}
         hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr')
           ? 'İspanyolca ve Fransızca seçiliyken yalnızca çevirisi hazır olanlar gelir: günlük konuşmanın tamamı ve A1-B2 seviyelerinin bir kısmı. C1, C2, YDS ve IELTS için bu çeviriler henüz yok.'
-          : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : `Ücretsiz pakette A1 seviyesi tam, A2 seviyesinden ${getFreeA2()} kelime açık. 🔒 işaretli seviyeler Pro ile açılır.`}>
+          : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : `Ücretsiz pakette A1'den ${getFree('A1')}, A2'den ${getFree('A2')} kelime açık. 🔒 ve kısmen kilitli seviyeler Pro ile tamamen açılır.`}>
         <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
         {admin && <AdminFreeCount accent={t.accent} onChange={onAdminChange} />}
       </Card>

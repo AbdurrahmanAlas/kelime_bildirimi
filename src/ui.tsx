@@ -1,13 +1,18 @@
-import React from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useRef } from 'react';
+import { Animated, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { C } from './theme';
 
 export function Card({ title, hint, icon, children }: {
   title?: string; hint?: string; icon?: keyof typeof Ionicons.glyphMap; children?: React.ReactNode;
 }) {
+  // Kart ekrana yumuşakça süzülerek gelir
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    Animated.timing(v, { toValue: 1, duration: 420, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
+  }, [v]);
   return (
-    <View style={u.card}>
+    <Animated.View style={[u.card, { opacity: v, transform: [{ translateY: v.interpolate({ inputRange: [0, 1], outputRange: [18, 0] }) }] }]}>
       {title || hint ? (
         <View style={u.head}>
           {icon ? (
@@ -20,14 +25,19 @@ export function Card({ title, hint, icon, children }: {
         </View>
       ) : null}
       {children ? <View style={{ marginTop: title || hint ? 14 : 0 }}>{children}</View> : null}
-    </View>
+    </Animated.View>
   );
 }
 
 export function Chip({ label, on, onPress, accent }: { label: string; on: boolean; onPress: () => void; accent: string }) {
+  // Dokununca hafifçe küçülüp geri yaylanır
+  const sc = useRef(new Animated.Value(1)).current;
+  const to = (v: number) => Animated.spring(sc, { toValue: v, friction: 5, tension: 220, useNativeDriver: true }).start();
   return (
-    <Pressable onPress={onPress} style={[u.chip, on && { backgroundColor: accent, borderColor: accent }]}>
-      <Text style={[u.chipText, on && { color: '#fff' }]}>{label}</Text>
+    <Pressable onPress={onPress} onPressIn={() => to(0.93)} onPressOut={() => to(1)}>
+      <Animated.View style={[u.chip, on && { backgroundColor: accent, borderColor: accent, shadowColor: accent, shadowOpacity: 0.5, shadowRadius: 10, elevation: 4 }, { transform: [{ scale: sc }] }]}>
+        <Text style={[u.chipText, on && { color: '#fff' }]}>{label}</Text>
+      </Animated.View>
     </Pressable>
   );
 }
@@ -59,12 +69,19 @@ export function Swatches({ colors, value, onPick }: { colors: string[]; value?: 
 }
 
 /** Her sayfanın üstündeki tutarlı başlık. */
-export function ScreenHeader({ title, subtitle }: { title: string; subtitle?: string }) {
+export function ScreenHeader({ title, subtitle, emoji }: { title: string; subtitle?: string; emoji?: string }) {
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    Animated.timing(v, { toValue: 1, duration: 500, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
+  }, [v]);
   return (
-    <View style={{ marginTop: 8, marginBottom: 18 }}>
-      <Text style={u.h1}>{title}</Text>
-      {subtitle ? <Text style={u.h1sub}>{subtitle}</Text> : null}
-    </View>
+    <Animated.View style={{ marginTop: 8, marginBottom: 18, flexDirection: 'row', alignItems: 'center', opacity: v, transform: [{ translateX: v.interpolate({ inputRange: [0, 1], outputRange: [-16, 0] }) }] }}>
+      <View style={{ flex: 1 }}>
+        <Text style={u.h1}>{title}</Text>
+        {subtitle ? <Text style={u.h1sub}>{subtitle}</Text> : null}
+      </View>
+      {emoji ? <Text style={u.headEmoji}>{emoji}</Text> : null}
+    </Animated.View>
   );
 }
 
@@ -91,6 +108,7 @@ export function Row({ children }: { children: React.ReactNode }) {
 }
 
 export const u = StyleSheet.create({
+  headEmoji: { fontSize: 46, marginLeft: 10 },
   h1: { color: C.text, fontSize: 32, fontWeight: '800', letterSpacing: -0.5 },
   h1sub: { color: C.muted, fontSize: 14, marginTop: 4, lineHeight: 20 },
   seg: { flexDirection: 'row', backgroundColor: C.chip, borderRadius: 16, padding: 4, borderWidth: 1, borderColor: C.cardBorder },

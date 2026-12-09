@@ -31,7 +31,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
 
   return (
     <>
-      <ScreenHeader title="Kelimeler" subtitle={`${pool.length} kelime · ${all ? 'tüm seviyeler' : 'seçili seviyeler: ' + levels.map((x) => LEVEL_SHORT[x]).join(', ')}`} />
+      <ScreenHeader emoji="📚" title="Kelimeler" subtitle={`${pool.length} kelime · ${all ? 'tüm seviyeler' : 'seçili seviyeler: ' + levels.map((x) => LEVEL_SHORT[x]).join(', ')}`} />
       <View style={{ marginBottom: 12 }}>
         <Segmented accent={t.accent} value={all ? 'all' : 'sel'} onChange={(v) => setAll(v === 'all')}
           options={[{ id: 'sel', label: 'Seçili seviyeler' }, { id: 'all', label: 'Tüm kelimeler' }]} />
@@ -46,7 +46,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
       {lockedCount > 0 && (
         <Pressable onPress={onBuy} style={s.upsell}>
           <Text style={s.upsellTitle}>🔒 {lockedCount} kelime ve cümle daha seni bekliyor</Text>
-          <Text style={s.upsellText}>A2'nin devamı, B1, B2, C1, C2, YDS, IELTS ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.</Text>
+          <Text style={s.upsellText}>A1 ve A2'nin devamı, B1, B2, C1, C2, YDS, IELTS ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.</Text>
         </Pressable>
       )}
       <AdBanner pro={pro} />

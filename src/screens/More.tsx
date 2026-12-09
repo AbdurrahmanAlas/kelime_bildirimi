@@ -3,7 +3,7 @@ import { Alert, Linking, Platform, Pressable, StyleSheet, Text, TextInput, View 
 import { checkAdminCode } from '../admin';
 import { C } from '../theme';
 import { WORDS } from '../words';
-import { freeTotal, getFreeA2 } from '../entitlement';
+import { freeTotal, getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
 import { openBatterySettings } from '../battery';
 import { Card, ScreenHeader } from '../ui';
@@ -37,18 +37,18 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
   };
   return (
     <>
-      <ScreenHeader title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
+      <ScreenHeader emoji="⚙️" title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
 
       <Card icon="diamond" title={pro ? 'Kelime Pro · Aktif' : 'Kelime Pro'}
         hint={pro ? 'Desteğin için teşekkürler! Tüm seviyeler açık, reklam yok.' : (prices.yearly ? 'Ömür boyu tek seferlik ödeme ya da yıllık abonelik. Seçimi sen yaparsın.' : 'Tek seferlik ödeme, abonelik yok. Kalıcı olarak açılır.')}>
         {!pro && (
           <View style={s.perks}>
             <Text style={s.perk}>✓ Tüm {WORDS.length} kelime ve cümle, örnek cümleleriyle</Text>
-            <Text style={s.perk}>✓ A2'nin devamı, B1, B2, C1, C2, YDS, IELTS</Text>
+            <Text style={s.perk}>✓ A1 ve A2'nin tamamı, B1, B2, C1, C2, YDS, IELTS</Text>
             <Text style={s.perk}>✓ 💬 Günlük konuşma cümleleri</Text>
             <Text style={s.perk}>✓ Bildirim ve widget için ayrı seviye seçimi</Text>
             <Text style={s.perk}>✓ Reklamsız deneyim</Text>
-            <Text style={s.perkFree}>Ücretsiz paket: A1'in tamamı ve A2'den {getFreeA2()} kelime ({freeTotal()} kelime), reklamlı.</Text>
+            <Text style={s.perkFree}>Ücretsiz paket: A1'den {getFree('A1')} ve A2'den {getFree('A2')} kelime (toplam {freeTotal()}), reklamlı.</Text>
           </View>
         )}
         {!pro && (

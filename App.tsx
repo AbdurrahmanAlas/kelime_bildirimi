@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Alert, AppState, Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, Animated, AppState, Easing, Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
@@ -31,6 +31,22 @@ const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] =
   { id: 'more', label: 'Ayarlar', icon: 'settings' },
 ];
 
+/** Alt sekme düğmesi: seçilince simge yaylanarak büyür ve renklenir. */
+function TabButton({ icon, label, on, accent, onPress }: { icon: keyof typeof Ionicons.glyphMap; label: string; on: boolean; accent: string; onPress: () => void }) {
+  const sc = useRef(new Animated.Value(on ? 1 : 0)).current;
+  useEffect(() => {
+    Animated.spring(sc, { toValue: on ? 1 : 0, friction: 5, tension: 180, useNativeDriver: true }).start();
+  }, [on, sc]);
+  return (
+    <Pressable style={s.tab} onPress={onPress}>
+      <Animated.View style={[s.tabPill, on && { backgroundColor: `${accent}33` }, { transform: [{ scale: sc.interpolate({ inputRange: [0, 1], outputRange: [1, 1.18] }) }, { translateY: sc.interpolate({ inputRange: [0, 1], outputRange: [0, -3] }) }] }]}>
+        <Ionicons name={on ? icon : (`${icon}-outline` as any)} size={22} color={on ? accent : 'rgba(255,255,255,0.6)'} />
+      </Animated.View>
+      <Text style={[s.tabText, on && { color: accent }]}>{label}</Text>
+    </Pressable>
+  );
+}
+
 export default function App() {
   return (
     <SafeAreaProvider>
@@ -44,6 +60,14 @@ function Main() {
   const [st, setSt] = useState<Settings>(DEFAULTS);
   const [ready, setReady] = useState(false);
   const [tab, setTab] = useState<Tab>('home');
+  const pageAnim = useRef(new Animated.Value(1)).current;
+  const scrollRef = useRef<any>(null);
+  // Sekme değişince sayfa yumuşakça kayarak gelir ve en üste döner
+  useEffect(() => {
+    pageAnim.setValue(0);
+    scrollRef.current?.scrollTo({ y: 0, animated: false });
+    Animated.timing(pageAnim, { toValue: 1, duration: 320, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
+  }, [tab, pageAnim]);
   const [granted, setGranted] = useState<boolean | null>(null);
   const [count, setCount] = useState(0);
   const [pro, setPro] = useState(false);
@@ -185,12 +209,14 @@ function Main() {
     <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
       <StatusBar style="light" />
       <Backdrop t={t} />
-      <ScrollView contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+      <ScrollView ref={scrollRef} contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+        <Animated.View style={{ opacity: pageAnim, transform: [{ translateX: pageAnim.interpolate({ inputRange: [0, 1], outputRange: [28, 0] }) }] }}>
         {tab === 'home' && <Home {...props} count={count} goTo={setTab} lowPower={lowPower} />}
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
         {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+        </Animated.View>
       </ScrollView>
 
       <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
@@ -198,12 +224,7 @@ function Main() {
           {TABS.map((x) => {
             const on = tab === x.id;
             return (
-              <Pressable key={x.id} style={s.tab} onPress={() => setTab(x.id)}>
-                <View style={[s.tabPill, on && { backgroundColor: `${t.accent}33` }]}>
-                  <Ionicons name={on ? x.icon : (`${x.icon}-outline` as any)} size={22} color={on ? t.accent : 'rgba(255,255,255,0.6)'} />
-                </View>
-                <Text style={[s.tabText, on && { color: t.accent }]}>{x.label}</Text>
-              </Pressable>
+              <TabButton key={x.id} icon={x.icon} label={x.label} on={on} accent={t.accent} onPress={() => setTab(x.id)} />
             );
           })}
         </View>

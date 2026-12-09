@@ -28,7 +28,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
 
   return (
     <>
-      <ScreenHeader title="Görünüm" subtitle="Değişiklikler anında widget'a ve bildirime yansır." />
+      <ScreenHeader emoji="🎨" title="Görünüm" subtitle="Değişiklikler anında widget'a ve bildirime yansır." />
 
       <WidgetPreview st={st} words={words} />
 

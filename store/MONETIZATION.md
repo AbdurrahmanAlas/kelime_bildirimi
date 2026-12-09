@@ -4,7 +4,7 @@ Kod hazır. Şu an Google'ın TEST kimlikleri kullanılıyor. Gerçek gelir içi
 
 ## Nasıl çalışıyor
 - Uygulamanın kendi ekranlarında (Kelimeler, Görünüm, Ayarlar) küçük bir AdMob banner gösterilir. Widget ve bildirimde reklam yoktur (Google Play politikası).
-- Ayarlar ekranındaki "Pro'ya geç" ile tek seferlik satın alma yapılır. Ücretsiz paket A1'in tamamı ve A2'den ilk 200 kelime (726 kelime) ve reklamlıdır; Pro tüm 4859 kelime ve cümleyi (B1-C2, YDS, IELTS, günlük konuşma) açar ve reklamları kaldırır.
+- Ayarlar ekranındaki "Pro'ya geç" ile tek seferlik satın alma yapılır. Ücretsiz paket A1'den ilk 150 ve A2'den ilk 70 kelime (220 kelime) ve reklamlıdır; Pro tüm 4859 kelime ve cümleyi (B1-C2, YDS, IELTS, günlük konuşma) açar ve reklamları kaldırır.
 - Avrupa kullanıcılarına reklam izni penceresi otomatik gösterilir.
 
 ## Senin yapacakların

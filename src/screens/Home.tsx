@@ -54,7 +54,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
 
   return (
     <>
-      <ScreenHeader title={greeting} subtitle="Bugünün kelimeleri hazır" />
+      <ScreenHeader emoji="🌞" title={greeting} subtitle="Bugünün kelimeleri hazır" />
 
       {lowPower && Platform.OS === 'android' && (
         <View style={h.warn}>
@@ -75,6 +75,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
       <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
         <View style={h.heroOrb} />
         <View style={h.heroOrb2} />
+        <Animated.Text style={[h.heroEmoji, { transform: [{ translateY: anim.interpolate({ inputRange: [0, 1], outputRange: [10, 0] }) }, { rotate: '-8deg' }] }]}>{st.levels.includes('DAILY') ? '💬' : '📖'}</Animated.Text>
         <View style={h.heroChip}>
           <View style={h.heroDot} />
           <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
@@ -151,7 +152,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         <Pressable onPress={onBuy}>
           <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.proCard}>
             <Text style={h.proTitle}>💎 Kelime Pro</Text>
-            <Text style={h.proText}>{WORDS.length - freeTotal()} kelime ve cümle daha: A2'nin devamı, B1'den C2'ye, YDS, IELTS ve günlük konuşma. Reklamsız. Tek seferlik ödeme.</Text>
+            <Text style={h.proText}>{WORDS.length - freeTotal()} kelime ve cümle daha: A1 ve A2'nin devamı, B1'den C2'ye, YDS, IELTS ve günlük konuşma. Reklamsız. Tek seferlik ödeme.</Text>
           </LinearGradient>
         </Pressable>
       )}
@@ -162,6 +163,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
 }
 
 const h = StyleSheet.create({
+  heroEmoji: { position: 'absolute', right: 18, bottom: 8, fontSize: 64, opacity: 0.9 },
   warn: { backgroundColor: 'rgba(255,170,0,0.16)', borderWidth: 1, borderColor: 'rgba(255,190,60,0.5)', borderRadius: 20, padding: 14, marginBottom: 14 },
   warnTitle: { color: '#fff', fontSize: 15, fontWeight: '800' },
   warnText: { color: 'rgba(255,255,255,0.88)', fontSize: 13, marginTop: 4, lineHeight: 19 },

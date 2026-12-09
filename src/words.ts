@@ -1,11 +1,11 @@
 export type Lang = 'tr' | 'en' | 'de' | 'es' | 'fr';
 
-export const LANGS: { code: Lang; name: string }[] = [
-  { code: 'tr', name: 'Türkçe' },
-  { code: 'en', name: 'English' },
-  { code: 'de', name: 'Deutsch' },
-  { code: 'es', name: 'Español' },
-  { code: 'fr', name: 'Français' },
+export const LANGS: { code: Lang; name: string; flag: string }[] = [
+  { code: 'tr', name: 'Türkçe', flag: '🇹🇷' },
+  { code: 'en', name: 'English', flag: '🇬🇧' },
+  { code: 'de', name: 'Deutsch', flag: '🇩🇪' },
+  { code: 'es', name: 'Español', flag: '🇪🇸' },
+  { code: 'fr', name: 'Français', flag: '🇫🇷' },
 ];
 
 import data from '../data/words.json';
