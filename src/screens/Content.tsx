@@ -40,7 +40,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
       <ScreenHeader emoji="🎯" title="İçerik" subtitle="Hangi kelimeler, ne kadar ve ne zaman gelsin?" />
 
       <Card icon="language" title="Diller" hint="2 ile 5 dil seç">
-        <Row>
+        <Row cols={2}>
           {LANGS.map((l) => (
             <Chip key={l.code} accent={t.accent} label={`${l.flag} ${l.name}`} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
           ))}
@@ -101,7 +101,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
 
         <View style={s.block}>
           <Text style={s.label}>Ekranda aynı anda kaç kelime kalsın?</Text>
-          <Row>
+          <Row cols={4}>
             {COUNTS.map((c) => (
               <Chip key={c.n} accent={t.accent} label={c.label} on={count === c.n} onPress={() => update({ visibleCount: c.n })} />
             ))}
@@ -130,14 +130,14 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
 
       <Card icon="timer" title="Zamanlama">
         <Text style={s.label}>Bildirim: ne sıklıkla yeni kelime gelsin?</Text>
-        <Row>
+        <Row cols={3}>
           {INTERVALS.map((i) => (
             <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
           ))}
         </Row>
         <View style={s.block}>
           <Text style={s.label}>Widget: kelime ne sıklıkla değişsin?</Text>
-          <Row>
+          <Row cols={3}>
             {INTERVALS.map((i) => (
               <Chip key={i.min} accent={t.accent} label={i.label} on={st.widgetIntervalMin === i.min} onPress={() => update({ widgetIntervalMin: i.min })} />
             ))}

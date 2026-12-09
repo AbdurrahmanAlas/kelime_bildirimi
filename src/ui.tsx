@@ -29,13 +29,13 @@ export function Card({ title, hint, icon, children }: {
   );
 }
 
-export function Chip({ label, on, onPress, accent }: { label: string; on: boolean; onPress: () => void; accent: string }) {
+export function Chip({ label, on, onPress, accent, block }: { label: string; on: boolean; onPress: () => void; accent: string; block?: boolean }) {
   // Dokununca hafifçe küçülüp geri yaylanır
   const sc = useRef(new Animated.Value(1)).current;
   const to = (v: number) => Animated.spring(sc, { toValue: v, friction: 5, tension: 220, useNativeDriver: true }).start();
   return (
-    <Pressable onPress={onPress} onPressIn={() => to(0.93)} onPressOut={() => to(1)}>
-      <Animated.View style={[u.chip, on && { backgroundColor: accent, borderColor: accent, shadowColor: accent, shadowOpacity: 0.5, shadowRadius: 10, elevation: 4 }, { transform: [{ scale: sc }] }]}>
+    <Pressable onPress={onPress} onPressIn={() => to(0.93)} onPressOut={() => to(1)} style={block ? { alignSelf: 'stretch' } : undefined}>
+      <Animated.View style={[u.chip, block && { alignItems: 'center', paddingHorizontal: 8 }, on && { backgroundColor: accent, borderColor: accent, shadowColor: accent, shadowOpacity: 0.5, shadowRadius: 10, elevation: 4 }, { transform: [{ scale: sc }] }]}>
         <Text style={[u.chipText, on && { color: '#fff' }]}>{label}</Text>
       </Animated.View>
     </Pressable>
@@ -103,8 +103,19 @@ export function Segmented<T extends string>({ options, value, onChange, accent }
   );
 }
 
-export function Row({ children }: { children: React.ReactNode }) {
-  return <View style={u.chips}>{children}</View>;
+/** Düğme satırı. cols verilirse düğmeler eşit genişlikte, düzgün bir ızgara olur (2, 3 ya da 4 sütun). */
+export function Row({ children, cols }: { children: React.ReactNode; cols?: number }) {
+  if (!cols) return <View style={u.chips}>{children}</View>;
+  const w = `${(100 - (cols - 1) * 3) / cols}%` as `${number}%`;
+  return (
+    <View style={u.chips}>
+      {React.Children.toArray(children).map((c, i) => (
+        <View key={i} style={{ width: w }}>
+          {React.isValidElement(c) ? React.cloneElement(c as React.ReactElement<any>, { block: true }) : c}
+        </View>
+      ))}
+    </View>
+  );
 }
 
 export const u = StyleSheet.create({

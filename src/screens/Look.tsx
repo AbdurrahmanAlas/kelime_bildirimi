@@ -37,7 +37,7 @@ export function Look({ st, t, update, pro }: ScreenProps) {
       </Card>
 
       <Card icon="color-fill" title="Widget arka planı">
-        <Row>
+        <Row cols={2}>
           {BGS.map((b) => (
             <Chip key={b.id} accent={t.accent} label={b.label} on={st.widgetBg === b.id} onPress={() => update({ widgetBg: b.id })} />
           ))}
@@ -70,17 +70,17 @@ export function Look({ st, t, update, pro }: ScreenProps) {
       </Card>
 
       <Card icon="grid" title="Yerleşim" hint="Kelimeler yan yana (thousand | bin), altında çizgi ve örnek cümleler alt alta">
-        <Row>
+        <Row cols={2}>
           <Chip accent={t.accent} label="Yan yana" on={st.layout === 'row'} onPress={() => update({ layout: 'row' })} />
           <Chip accent={t.accent} label="Alt alta" on={st.layout === 'column'} onPress={() => update({ layout: 'column' })} />
         </Row>
         <View style={{ height: 12 }} />
-        <Row>
+        <Row cols={2}>
           <Chip accent={t.accent} label="Oklar açık" on={st.showArrows} onPress={() => update({ showArrows: true })} />
           <Chip accent={t.accent} label="Oklar kapalı" on={!st.showArrows} onPress={() => update({ showArrows: false })} />
         </Row>
         <View style={{ height: 12 }} />
-        <Row>
+        <Row cols={2}>
           <Chip accent={t.accent} label="Çizgiler açık" on={st.showLines} onPress={() => update({ showLines: true })} />
           <Chip accent={t.accent} label="Çizgiler kapalı" on={!st.showLines} onPress={() => update({ showLines: false })} />
         </Row>
@@ -88,12 +88,12 @@ export function Look({ st, t, update, pro }: ScreenProps) {
       </Card>
 
       <Card icon="brush" title="Yazı stili">
-        <Row>
+        <Row cols={2}>
           <Chip accent={t.accent} label="Gölge açık" on={st.shadow} onPress={() => update({ shadow: true })} />
           <Chip accent={t.accent} label="Gölge kapalı" on={!st.shadow} onPress={() => update({ shadow: false })} />
         </Row>
         <View style={{ height: 12 }} />
-        <Row>
+        <Row cols={2}>
           <Chip accent={t.accent} label="Ortala" on={st.align === 'center'} onPress={() => update({ align: 'center' })} />
           <Chip accent={t.accent} label="Sola yasla" on={st.align === 'left'} onPress={() => update({ align: 'left' })} />
         </Row>

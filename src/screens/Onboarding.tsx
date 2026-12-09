@@ -78,7 +78,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
             <Text style={s.step}>Adım 1 / 3</Text>
             <Text style={s.title}>Hangi dilleri öğrenmek istiyorsun?</Text>
             <Text style={s.sub}>2 ile 5 dil seç. Önce seçtiğin dil en büyük yazılır, istersen sonra değiştirebilirsin.</Text>
-            <Row>
+            <Row cols={2}>
               {LANGS.map((l) => (
                 <Chip key={l.code} accent={t.accent} label={`${l.flag} ${l.name}`} on={st.langs.includes(l.code)} onPress={() => toggleLang(l.code)} />
               ))}
@@ -100,7 +100,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
               options={[{ id: 'word', label: 'Sadece kelime' }, { id: 'both', label: 'Kelime + cümle' }]}
             />
             <Text style={[s.sub, { marginTop: 24 }]}>Ne sıklıkla yeni kelime gelsin?</Text>
-            <Row>
+            <Row cols={3}>
               {INTERVALS.map((i) => (
                 <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min, widgetIntervalMin: i.min })} />
               ))}
