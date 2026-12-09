@@ -4,10 +4,10 @@
 //   1) AdMob'dan aldığın gerçek kimlikleri aşağıya ve app.json'daki "androidAppId" alanına yaz,
 //   2) USE_TEST_ADS değerini false yap.
 
-export const USE_TEST_ADS = true;
+export const USE_TEST_ADS = false;
 
 /** AdMob'daki gerçek banner reklam birimi kimliği (örn. ca-app-pub-XXXX/YYYY). */
-export const ADMOB_BANNER_ID = '';
+export const ADMOB_BANNER_ID = 'ca-app-pub-1392122152642745/7892040563';
 
 /** Play Console'da oluşturacağın tek seferlik ürünün kimliği ("Kelime Pro": tüm seviyeler + reklamsız). */
 export const PRO_SKU = 'kelime_pro';
