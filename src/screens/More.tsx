@@ -5,7 +5,7 @@ import { C } from '../theme';
 import { WORDS } from '../words';
 import { freeTotal, getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
-import { openBatterySettings } from '../battery';
+import { openAutoStartSettings, openBatterySaverSettings, openBatterySettings } from '../battery';
 import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
@@ -68,12 +68,18 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
         )}
       </Card>
 
-      <Card icon="speedometer" title="Widget güncellenmiyorsa"
-        hint="Bazı telefonlar (Xiaomi, Oppo, Samsung vb.) arka plandaki uygulamaları durdurur. Widget'ın kelimeyi zamanında değiştirmesi için pil kısıtlamasını kaldır.">
-        <Text style={s.small}>1. Aşağıdaki düğmeyle uygulama ayarlarını aç.{'\n'}2. Pil / Pil tasarrufu bölümünde "Kısıtlama yok" seç.{'\n'}3. Varsa "Otomatik başlat" seçeneğini aç.{'\n'}4. Son uygulamalar ekranında Kelime Pop'u kilitle (kartı basılı tut).</Text>
+      <Card icon="speedometer" title="Widget durursa: 3 ayar"
+        hint="Telefon pil tasarrufunda uygulamayı kapatınca widget ve bildirim durabilir. Android bu ayarları uygulamanın yerine yapmaya izin vermez, ama her biri tek dokunuşla açılır. Üçünü bir kez yapman yeter.">
+        <Text style={s.small}>1. Otomatik başlat: Kelime Pop için aç.{'\n'}2. Pil: Kelime Pop için "Kısıtlama yok" seç.{'\n'}3. Pil tasarrufu: mümkünse kapalı tut.{'\n'}Ayrıca son uygulamalar ekranında Kelime Pop kartını basılı tutup kilitle.</Text>
         <View style={s.btnRow}>
+          <Pressable style={s.btnGhost} onPress={() => openAutoStartSettings()}>
+            <Text style={s.btnGhostText}>1 · Otomatik başlat</Text>
+          </Pressable>
           <Pressable style={s.btnGhost} onPress={() => openBatterySettings()}>
-            <Text style={s.btnGhostText}>Pil ayarını aç</Text>
+            <Text style={s.btnGhostText}>2 · Pil kısıtlaması</Text>
+          </Pressable>
+          <Pressable style={s.btnGhost} onPress={() => openBatterySaverSettings()}>
+            <Text style={s.btnGhostText}>3 · Pil tasarrufu</Text>
           </Pressable>
         </View>
       </Card>
