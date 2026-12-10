@@ -4,7 +4,8 @@
 //   1) AdMob'dan aldığın gerçek kimlikleri aşağıya ve app.json'daki "androidAppId" alanına yaz,
 //   2) USE_TEST_ADS değerini false yap.
 
-export const USE_TEST_ADS = false;
+// Play (production) derlemesinde false. Arkadaşlara verilen APK'da (GitHub Actions 'friends') true: gerçek reklama tıklama riski yok.
+export const USE_TEST_ADS = process.env.EXPO_PUBLIC_TEST_ADS === '1';
 
 /** AdMob'daki gerçek banner reklam birimi kimliği (örn. ca-app-pub-XXXX/YYYY). */
 export const ADMOB_BANNER_ID = 'ca-app-pub-1392122152642745/7892040563';
