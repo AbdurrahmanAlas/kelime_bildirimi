@@ -85,7 +85,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: apk-${{ github.run_number }}
-          name: APK #${{ github.run_number }}${{ inputs.friends && ' (arkadaşlar için)' || '' }}
+          name: "APK #${{ github.run_number }}${{ inputs.friends && ' (arkadaşlar için)' || '' }}"
           prerelease: true
           body: |
             Test APK (derleme #${{ github.run_number }}, ${{ github.sha }}).
