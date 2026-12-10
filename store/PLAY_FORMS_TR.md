@@ -41,3 +41,9 @@ Kategori: **Referans, haber veya eğitim**. Şiddet, cinsellik, kumar, uyuşturu
 - Metinler: `store/LISTING_TR.md`
 - Simge: `store/play-icon-512.png`, kapak: `store/feature-graphic-1024x500.png`
 - Ekran görüntüleri: uygulamayı telefonda kurduktan sonra 2-8 tane.
+
+## Ön plan hizmeti (Foreground service) bildirimi
+Play Console → Uygulama içeriği → "Ön plan hizmeti izinleri" formunda:
+- Tür: **Özel kullanım (specialUse)**
+- Açıklama: "Kullanıcı Ayarlar'dan 'Kesintisiz mod'u açarsa, telefon arka plandaki uygulamayı kapatıp widget ve kelime bildirimlerini durdurmasın diye sessiz bir ön plan hizmeti çalışır. Varsayılan olarak kapalıdır; kullanıcı istediği an kapatabilir."
+- Video: Ayarlar → Kesintisiz mod düğmesini açıp üstteki "Kelime Pop çalışıyor" bildirimini gösteren kısa ekran kaydı.

@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
-import { Alert, Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Linking, Platform, Pressable, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
 import { ADMIN_ENABLED, checkAdminCode } from '../admin';
 import { C } from '../theme';
 import { WORDS } from '../words';
 import { freeTotal, getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
+import { keepAliveIsOn, keepAliveSet, keepAliveSupported } from '../../modules/keepalive';
 import { openAutoStartSettings, openBatterySaverSettings, openBatterySettings } from '../battery';
 import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
@@ -29,6 +30,8 @@ Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [taps, setTaps] = useState(0);
+  const [keepOn, setKeepOn] = useState(keepAliveIsOn());
+  const toggleKeep = (v: boolean) => { const ok = keepAliveSet(v); setKeepOn(ok ? v : keepAliveIsOn()); };
 
   const [code, setCode] = useState('');
   const submitCode = () => {
@@ -68,6 +71,15 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
         )}
       </Card>
 
+      {keepAliveSupported && (
+        <Card icon="shield-checkmark" title="Kesintisiz mod"
+          hint="Widget ya da bildirim sık sık duruyorsa aç. Telefonda küçük, sessiz bir 'Kelime Pop çalışıyor' bildirimi görünür; uygulama arka planda kapanmaz. Pili biraz daha fazla kullanır.">
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+            <Text style={s.statusText}>{keepOn ? 'Açık' : 'Kapalı'}</Text>
+            <Switch value={keepOn} onValueChange={toggleKeep} trackColor={{ true: t.accent }} />
+          </View>
+        </Card>
+      )}
       <Card icon="speedometer" title="Widget durursa: 3 ayar"
         hint="Telefon pil tasarrufunda uygulamayı kapatınca widget ve bildirim durabilir. Android bu ayarları uygulamanın yerine yapmaya izin vermez, ama her biri tek dokunuşla açılır. Üçünü bir kez yapman yeter.">
         <Text style={s.small}>1. Otomatik başlat: Kelime Pop için aç.{'\n'}2. Pil: Kelime Pop için "Kısıtlama yok" seç.{'\n'}3. Pil tasarrufu: mümkünse kapalı tut.{'\n'}Ayrıca son uygulamalar ekranında Kelime Pop kartını basılı tutup kilitle.</Text>
