@@ -23,4 +23,4 @@
 - `data/words.json`, `data/examples.json` (üretilmiş), `data/more/*.txt` (kaynak listeler), `scripts/` (ekleme ve denetim betikleri)
 - `python3 scripts/verify_data.py`: bütünlük denetimi (her seviyede en az 300 kelime vb.)
 
-Paket adı: `com.abdurrahmanalas.kelimebildirimi` (Play yayınından sonra değiştirilemez).
+Paket adı: `com.kelimecumlepopdilogren.app` (eski paket adı com.abdurrahmanalas.kelimebildirimi bırakıldı; yeni Play uygulaması).

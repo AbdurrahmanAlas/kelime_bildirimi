@@ -1,6 +1,6 @@
 import { Linking, Platform } from 'react-native';
 
-const PKG = 'com.abdurrahmanalas.kelimebildirimi';
+const PKG = 'com.kelimecumlepopdilogren.app';
 
 /**
  * Pil kısıtlamasını kaldırma ekranını açar. Android bunu uygulamanın kendi başına yapmasına izin vermez;
