@@ -75,7 +75,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#140A1C;font-fam
  <div class="cap h1" style="top:150px"><span class="grad" id="cnt">0</span><br>kelime</div>
  <div class="cap h2" style="top:470px">A1'den C2'ye, sınav ve günlük konuşma</div>
  <div id="chips"></div>
- <div class="cap h1" style="top:1290px;font-size:70px">5 dil, yan yana</div>
+ <div class="cap h1" style="top:1290px;font-size:70px">6 dil, yan yana</div>
  <div id="langs"></div>
 </div>
 
@@ -110,15 +110,15 @@ const chips=$('chips');levels.forEach((l,i)=>{const d=document.createElement('di
 // düzeni elle: iki satır + üçüncü
 const pos=[[110,640],[310,640],[510,640],[710,640],[210,790],[410,790],[610,790],[160,940],[460,940]];
 [...chips.children].forEach((d,i)=>{d.style.left=pos[i][0]+'px';d.style.top=pos[i][1]+'px'});
-const langs=$('langs');const L=['Türkçe','English','Deutsch','Español','Français'];
-L.forEach((l,i)=>{const d=document.createElement('div');d.className='chip';d.textContent=l;d.style.left=(i<3?110+i*290:250+(i-3)*290)+'px';d.style.top=(1440+(i<3?0:130))+'px';langs.appendChild(d)});
+const langs=$('langs');const L=['Türkçe','English','Deutsch','Español','Français','العربية'];
+L.forEach((l,i)=>{const d=document.createElement('div');d.className='chip';d.textContent=l;d.style.left=(i<3?110+i*290:110+(i-3)*290)+'px';d.style.top=(1440+(i<3?0:130))+'px';langs.appendChild(d)});
 const themes=[['#FF5F6D','#FFC371'],['#1FA2FF','#12D8FA'],['#8E2DE2','#4A00E0'],['#11998E','#38EF7D'],['#00C9FF','#92FE9D'],['#F953C6','#4A00E0'],['#F7971E','#FFD200'],['#ff7e5f','#feb47b']];
 const circ=$('circles');themes.forEach((g,i)=>{const d=document.createElement('div');d.className='circle';d.style.background=`linear-gradient(135deg,${g[0]},${g[1]})`;d.style.left=(90+(i%4)*230)+'px';d.style.top=(560+Math.floor(i/4)*230)+'px';circ.appendChild(d)});
 const opts=$('opts');[['Sıklık','5 dk'],['Yazı boyutu','%90'],['Bildirimde','2 kelime'],['Widget\'ta','1 kelime']].forEach((o,i)=>{const d=document.createElement('div');d.className='chip on';d.innerHTML=`${o[0]}: <b>${o[1]}</b>`;d.style.left=(i%2?560:100)+'px';d.style.width='420px';d.style.textAlign='center';d.style.top=(1130+Math.floor(i/2)*150)+'px';d.style.fontSize='38px';opts.appendChild(d)});
 const apps=$('apps');const cl=['#4ade80','#60a5fa','#f472b6','#facc15','#a78bfa','#fb923c','#34d399','#f87171'];
 for(let i=0;i<8;i++){const d=document.createElement('div');d.className='app';d.style.background=cl[i];d.style.opacity=.85;d.style.left=(50+(i%4)*145)+'px';d.style.top=(700+Math.floor(i/4)*170)+'px';apps.appendChild(d)}
 
-const stepsEl=$('steps');[['1','Dilini ve seviyeni seç','2-5 dil, A1\'den C2\'ye'],['2','Bildirimi aç','İzin ver, gerisini uygulama yapar'],['3','Kelimeler kendiliğinden gelsin','Kilit ekranında ve widget\'ta öğren']].forEach((s,i)=>{const d=document.createElement('div');d.style.cssText=`position:absolute;left:90px;right:90px;top:${560+i*290}px;height:240px;border-radius:44px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);padding:36px 40px 0 200px`;d.innerHTML=`<div style="position:absolute;left:40px;top:60px;width:110px;height:110px;border-radius:55px;background:linear-gradient(135deg,#FF5F6D,#FFC371);color:#2a0f1a;font-size:64px;font-weight:800;text-align:center;line-height:110px">${s[0]}</div><div style="font-size:50px;font-weight:800;line-height:1.15">${s[1]}</div><div style="font-size:34px;color:#e8cfc3;margin-top:14px">${s[2]}</div>`;stepsEl.appendChild(d)});
+const stepsEl=$('steps');[['1','Dilini ve seviyeni seç','2-5 dil seç, A1\'den C2\'ye'],['2','Bildirimi aç','İzin ver, gerisini uygulama yapar'],['3','Kelimeler kendiliğinden gelsin','Kilit ekranında ve widget\'ta öğren']].forEach((s,i)=>{const d=document.createElement('div');d.style.cssText=`position:absolute;left:90px;right:90px;top:${560+i*290}px;height:240px;border-radius:44px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);padding:36px 40px 0 200px`;d.innerHTML=`<div style="position:absolute;left:40px;top:60px;width:110px;height:110px;border-radius:55px;background:linear-gradient(135deg,#FF5F6D,#FFC371);color:#2a0f1a;font-size:64px;font-weight:800;text-align:center;line-height:110px">${s[0]}</div><div style="font-size:50px;font-weight:800;line-height:1.15">${s[1]}</div><div style="font-size:34px;color:#e8cfc3;margin-top:14px">${s[2]}</div>`;stepsEl.appendChild(d)});
 function render(t){
  lay($('s1'),t,0,4.2,.4);
  const ic=$('ic');ic.style.transform=`scale(${.6+.4*back((t-.1)/.8)})`;ic.style.opacity=ease(t/.5);
