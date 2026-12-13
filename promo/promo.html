@@ -37,6 +37,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#140A1C;font-fam
  <div class="cap h2" id="t1b" style="top:1190px">Dil öğrenmenin en kolay yolu:<br>kilit ekranında.</div>
 </div>
 
+<!-- SX steps -->
+<div class="layer" id="sx">
+ <div class="cap h1" style="top:170px">3 adımda başla</div>
+ <div class="cap h2" style="top:330px">Kurulum bir dakika sürer</div>
+ <div id="steps"></div>
+</div>
+
 <!-- S2 notifications -->
 <div class="layer" id="s2">
  <div class="cap h1" style="top:130px">Bildirimde öğren</div>
@@ -52,7 +59,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#140A1C;font-fam
 <!-- S3 widget -->
 <div class="layer" id="s3">
  <div class="cap h1" style="top:130px">Ana ekranda widget</div>
- <div class="cap h2" style="top:290px">Her 5 dakikada yeni kelime.<br>Renk ve boyut senin elinde.</div>
+ <div class="cap h2" style="top:290px">Ana ekrana ekle, her 5 dakikada<br>yeni kelime görsün. Renk senin.</div>
  <div class="phone"><div class="screen" style="background:linear-gradient(160deg,#ff9a6b,#7b2d5b 55%,#1b1030)">
   <div class="widget">
    <div class="wd" id="w1" style="top:36px"><div class="a">brave</div><div class="b">cesur · mutig</div><div class="c">He is a brave boy.</div></div>
@@ -82,11 +89,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#140A1C;font-fam
 
 <!-- S6 CTA -->
 <div class="layer" id="s6">
- <img src="icon.png" style="position:absolute;left:340px;top:260px;width:400px;height:400px;border-radius:90px;box-shadow:0 30px 100px rgba(255,95,109,.45)">
- <div class="cap h1" style="top:740px">Ücretsiz başla</div>
- <div class="cap h2" style="top:900px">Kelime Pro ile reklamsız,<br>tüm seviyeler açık.<br>Tek seferlik ödeme.</div>
- <div class="btn" id="btn" style="top:1320px">Google Play'den indir</div>
- <div class="cap h2" style="top:1520px;font-size:44px">Kelime Pop: Dil Öğren</div>
+ <img src="icon.png" style="position:absolute;left:360px;top:230px;width:360px;height:360px;border-radius:90px;box-shadow:0 30px 100px rgba(255,95,109,.45)">
+ <div class="cap h1" style="top:700px">Ücretsiz başla</div>
+ <div class="cap h2" style="top:860px">Ücretsiz paketle hemen dene:<br>A1 ve A2'den kelimeler açık.<br><b style="color:#fff">Kelime Pro:</b> tüm seviyeler,<br>reklamsız, tek seferlik ödeme.</div>
+ <div class="btn" id="btn" style="top:1400px">Google Play'den indir</div>
+ <div class="cap h2" style="top:1600px;font-size:44px">Kelime Pop: Dil Öğren</div>
 </div>
 
 <script>
@@ -111,36 +118,33 @@ const opts=$('opts');[['Sıklık','5 dk'],['Yazı boyutu','%90'],['Bildirimde','
 const apps=$('apps');const cl=['#4ade80','#60a5fa','#f472b6','#facc15','#a78bfa','#fb923c','#34d399','#f87171'];
 for(let i=0;i<8;i++){const d=document.createElement('div');d.className='app';d.style.background=cl[i];d.style.opacity=.85;d.style.left=(50+(i%4)*145)+'px';d.style.top=(700+Math.floor(i/4)*170)+'px';apps.appendChild(d)}
 
+const stepsEl=$('steps');[['1','Dilini ve seviyeni seç','2-5 dil, A1\'den C2\'ye'],['2','Bildirimi aç','İzin ver, gerisini uygulama yapar'],['3','Kelimeler kendiliğinden gelsin','Kilit ekranında ve widget\'ta öğren']].forEach((s,i)=>{const d=document.createElement('div');d.style.cssText=`position:absolute;left:90px;right:90px;top:${560+i*290}px;height:240px;border-radius:44px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);padding:36px 40px 0 200px`;d.innerHTML=`<div style="position:absolute;left:40px;top:60px;width:110px;height:110px;border-radius:55px;background:linear-gradient(135deg,#FF5F6D,#FFC371);color:#2a0f1a;font-size:64px;font-weight:800;text-align:center;line-height:110px">${s[0]}</div><div style="font-size:50px;font-weight:800;line-height:1.15">${s[1]}</div><div style="font-size:34px;color:#e8cfc3;margin-top:14px">${s[2]}</div>`;stepsEl.appendChild(d)});
 function render(t){
- // S1
- lay($('s1'),t,0,4.7,.4);
- const ic=$('ic');const s=.6+.4*back((t-.1)/.8);ic.style.transform=`scale(${s})`;ic.style.opacity=ease(t/.5);
+ lay($('s1'),t,0,4.2,.4);
+ const ic=$('ic');ic.style.transform=`scale(${.6+.4*back((t-.1)/.8)})`;ic.style.opacity=ease(t/.5);
  $('t1').style.transform=`translateY(${(1-ease((t-.6)/.6))*40}px)`;$('t1').style.opacity=ease((t-.6)/.6);
  $('t1b').style.opacity=ease((t-1.4)/.7);
- // S2
- lay($('s2'),t,4.5,12.7);
- ['n1','n2','n3'].forEach((id,i)=>{const st=5.4+i*2.1;const e=ease((t-st)/.6);const el=$(id);
-  // her yeni bildirim üstte, eskiler aşağı kayar
-  const younger=[5.4,7.5,9.6].filter(x=>x>st&&t>x+.0).length;
-  const ty=younger*300;
-  el.style.opacity=e;el.style.transform=`translateY(${(1-e)*-60+ty}px)`;
-  el.style.transitionProperty='none';});
- // S3
- lay($('s3'),t,12.5,19.8);
- const ws=[['w1',12.9,15.0],['w2',14.6,17.0],['w3',16.6,19.9]];
- ws.forEach(([id,a,b],i)=>{const el=$(id);const inn=ease((t-a)/.5),out=i<2?ease((t-b+.5)/.5):0;el.style.opacity=clamp(inn-out);el.style.transform=`translateY(${(1-inn)*30-out*30}px)`});
- // S4
- lay($('s4'),t,19.6,26.3);
- const n=Math.round(7200*ease((t-20)/1.8));$('cnt').textContent=n.toLocaleString('tr-TR')+'+';
- [...chips.children].forEach((d,i)=>{const e=back((t-(20.8+i*.18))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.1)})`});
- [...langs.children].forEach((d,i)=>{const e=back((t-(23.3+i*.2))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.1)})`});
- // S5
- lay($('s5'),t,26.1,31.8);
- [...circ.children].forEach((d,i)=>{const e=back((t-(26.7+i*.15))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.1)})`});
- [...opts.children].forEach((d,i)=>{const e=back((t-(28.4+i*.3))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.05)})`});
- // S6
- lay($('s6'),t,31.6,37.5,.5);
- const pulse=1+.03*Math.sin(t*6);$('btn').style.transform=`scale(${t>33?pulse:1})`;
+ // adımlar 3.8-10.3
+ lay($('sx'),t,3.8,10.3);let u=t-3.8;
+ [...stepsEl.children].forEach((d,i)=>{const e=back((u-(.9+i*1.6))/.6);d.style.opacity=clamp(e);d.style.transform=`translateX(${(1-clamp(e))*-80}px) scale(${clamp(e,0,1.03)})`});
+ // bildirim 10.1-17.7
+ lay($('s2'),t,10.1,17.7);u=t-10.1;const ev=[.9,2.9,4.9];
+ ['n1','n2','n3'].forEach((id,i)=>{const e=ease((u-ev[i])/.6);const younger=ev.filter(x=>x>ev[i]&&u>x).length;const el=$(id);el.style.opacity=e;el.style.transform=`translateY(${(1-e)*-60+younger*300}px)`});
+ // widget 17.5-24
+ lay($('s3'),t,17.5,24.0);u=t-17.5;
+ [['w1',.4,2.6],['w2',2.2,4.6],['w3',4.2,7]].forEach(([id,a,b],i)=>{const el=$(id);const inn=ease((u-a)/.5),out=i<2?ease((u-b+.5)/.5):0;el.style.opacity=clamp(inn-out);el.style.transform=`translateY(${(1-inn)*30-out*30}px)`});
+ // içerik 23.8-29.6
+ lay($('s4'),t,23.8,29.6);u=t-23.8;
+ $('cnt').textContent=Math.round(7200*ease((u-.4)/1.5)).toLocaleString('tr-TR')+'+';
+ [...chips.children].forEach((d,i)=>{const e=back((u-(1.0+i*.15))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.1)})`});
+ [...langs.children].forEach((d,i)=>{const e=back((u-(3.2+i*.18))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.1)})`});
+ // özelleştirme 29.4-34.7
+ lay($('s5'),t,29.4,34.7);u=t-29.4;
+ [...circ.children].forEach((d,i)=>{const e=back((u-(.5+i*.12))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.1)})`});
+ [...opts.children].forEach((d,i)=>{const e=back((u-(2.0+i*.25))/.5);d.style.opacity=clamp(e);d.style.transform=`scale(${clamp(e,0,1.05)})`});
+ // CTA 34.5-40
+ $('s6').style.opacity=clamp((t-34.5)/.5);
+ $('btn').style.transform=`scale(${t>36.5?1+.03*Math.sin(t*6):1})`;
 }
 window.render=render;render(0);
 </script></body></html>
