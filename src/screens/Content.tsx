@@ -64,7 +64,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
       <Card icon="repeat" title="Döngü uzunluğu" hint="Her seviyede çok kelime var. Döngünün çok uzun sürmesini istemezsen her seviyeden yalnızca ilk kelimeler gelsin.">
         <Text style={s.label}>Her seviyeden kaç kelime döngüye girsin?</Text>
         <Row cols={4}>
-          {[{ l: '100', n: 100 }, { l: '200', n: 200 }, { l: '300', n: 300 }, { l: '500', n: 500 }, { l: 'Hepsi', n: 0 }].map((c) => (
+          {[{ l: '100', n: 100 }, { l: '200', n: 200 }, { l: '300', n: 300 }, { l: '400', n: 400 }, { l: '500', n: 500 }, { l: '700', n: 700 }, { l: 'Hepsi', n: 0 }].map((c) => (
             <Chip key={c.n} accent={t.accent} label={c.l} on={(st.levelLimit ?? 0) === c.n} onPress={() => update({ levelLimit: c.n })} />
           ))}
         </Row>
