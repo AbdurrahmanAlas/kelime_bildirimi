@@ -1,4 +1,4 @@
-export type Lang = 'tr' | 'en' | 'de' | 'es' | 'fr';
+export type Lang = 'tr' | 'en' | 'de' | 'es' | 'fr' | 'ar';
 
 export const LANGS: { code: Lang; name: string; flag: string }[] = [
   { code: 'tr', name: 'Türkçe', flag: '🇹🇷' },
@@ -6,6 +6,7 @@ export const LANGS: { code: Lang; name: string; flag: string }[] = [
   { code: 'de', name: 'Deutsch', flag: '🇩🇪' },
   { code: 'es', name: 'Español', flag: '🇪🇸' },
   { code: 'fr', name: 'Français', flag: '🇫🇷' },
+  { code: 'ar', name: 'العربية', flag: '🇸🇦' },
 ];
 
 import data from '../data/words.json';
@@ -35,8 +36,8 @@ export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
   { title: 'Konuşma', levels: ['DAILY'] },
 ];
 
-// es ve fr bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.
-export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; level: Level };
+// es, fr ve ar bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.
+export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; ar?: string; level: Level };
 
 /** Kelimenin seçili dildeki karşılığı (yoksa boş). */
 export const tx = (w: Word, l: Lang): string => w[l] ?? '';
@@ -62,7 +63,7 @@ export const hasAll = (w: Word, langs: Lang[]): boolean => langs.every((l) => !!
 
 export const WORDS = data as Word[];
 
-export type Example = { en: string; tr: string; de?: string; es?: string; fr?: string };
+export type Example = { en: string; tr: string; de?: string; es?: string; fr?: string; ar?: string };
 const EXAMPLES = examplesData as Record<string, Example>;
 
 /** Kelimenin örnek cümlesi (İngilizce + Türkçe). Yoksa null. */

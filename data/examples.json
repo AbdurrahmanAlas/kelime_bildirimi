@@ -4,1988 +4,2272 @@
   "tr": "Merhaba, nasılsın?",
   "de": "Hallo, wie geht es dir?",
   "es": "Hola, ¿cómo estás?",
-  "fr": "Bonjour, comment ça va ?"
+  "fr": "Bonjour, comment ça va ?",
+  "ar": "مرحبا، كيف حالك؟"
  },
  "goodbye": {
   "en": "Goodbye, see you tomorrow.",
   "tr": "Hoşça kal, yarın görüşürüz.",
   "de": "Auf Wiedersehen, bis morgen.",
   "es": "Adiós, hasta mañana.",
-  "fr": "Au revoir, à demain."
+  "fr": "Au revoir, à demain.",
+  "ar": "مع السلامة، أراك غدا."
  },
  "please": {
   "en": "Please sit down.",
   "tr": "Lütfen otur.",
   "de": "Bitte setz dich.",
   "es": "Por favor, siéntate.",
-  "fr": "Assieds-toi, s'il te plaît."
+  "fr": "Assieds-toi, s'il te plaît.",
+  "ar": "من فضلك، اجلس."
  },
  "thank you": {
   "en": "Thank you for your help.",
   "tr": "Yardımın için teşekkür ederim.",
   "de": "Danke für deine Hilfe.",
   "es": "Gracias por tu ayuda.",
-  "fr": "Merci pour ton aide."
+  "fr": "Merci pour ton aide.",
+  "ar": "شكرا على مساعدتك."
  },
  "yes": {
   "en": "Yes, I understand.",
   "tr": "Evet, anlıyorum.",
   "de": "Ja, ich verstehe.",
   "es": "Sí, entiendo.",
-  "fr": "Oui, je comprends."
+  "fr": "Oui, je comprends.",
+  "ar": "نعم، أنا أفهم."
  },
  "no": {
   "en": "No, I don't like it.",
   "tr": "Hayır, beğenmiyorum.",
   "de": "Nein, das gefällt mir nicht.",
   "es": "No, no me gusta.",
-  "fr": "Non, ça ne me plaît pas."
+  "fr": "Non, ça ne me plaît pas.",
+  "ar": "لا، لا أحبه."
  },
  "water": {
   "en": "I drink water every day.",
   "tr": "Her gün su içerim.",
   "de": "Ich trinke jeden Tag Wasser.",
   "es": "Bebo agua todos los días.",
-  "fr": "Je bois de l'eau tous les jours."
+  "fr": "Je bois de l'eau tous les jours.",
+  "ar": "أشرب الماء كل يوم."
  },
  "bread": {
   "en": "She buys fresh bread.",
   "tr": "O taze ekmek alır.",
   "de": "Sie kauft frisches Brot.",
   "es": "Ella compra pan fresco.",
-  "fr": "Elle achète du pain frais."
+  "fr": "Elle achète du pain frais.",
+  "ar": "هي تشتري خبزا طازجا."
  },
  "milk": {
   "en": "The baby drinks milk.",
   "tr": "Bebek süt içer.",
   "de": "Das Baby trinkt Milch.",
   "es": "El bebé bebe leche.",
-  "fr": "Le bébé boit du lait."
+  "fr": "Le bébé boit du lait.",
+  "ar": "الطفل يشرب الحليب."
  },
  "coffee": {
   "en": "I like coffee in the morning.",
   "tr": "Sabahları kahveyi severim.",
   "de": "Morgens mag ich Kaffee.",
   "es": "Por la mañana me gusta el café.",
-  "fr": "Le matin, j'aime le café."
+  "fr": "Le matin, j'aime le café.",
+  "ar": "أحب القهوة في الصباح."
  },
  "tea": {
   "en": "Would you like some tea?",
   "tr": "Biraz çay ister misin?",
   "de": "Möchtest du etwas Tee?",
   "es": "¿Quieres un poco de té?",
-  "fr": "Veux-tu du thé ?"
+  "fr": "Veux-tu du thé ?",
+  "ar": "هل تريد بعض الشاي؟"
  },
  "food": {
   "en": "The food is delicious.",
   "tr": "Yemek çok lezzetli.",
   "de": "Das Essen ist lecker.",
   "es": "La comida está deliciosa.",
-  "fr": "La nourriture est délicieuse."
+  "fr": "La nourriture est délicieuse.",
+  "ar": "الطعام لذيذ."
  },
  "apple": {
   "en": "He eats an apple.",
   "tr": "O bir elma yiyor.",
   "de": "Er isst einen Apfel.",
   "es": "Él come una manzana.",
-  "fr": "Il mange une pomme."
+  "fr": "Il mange une pomme.",
+  "ar": "هو يأكل تفاحة."
  },
  "cheese": {
   "en": "I want cheese on my bread.",
   "tr": "Ekmeğime peynir istiyorum.",
   "de": "Ich möchte Käse auf meinem Brot.",
   "es": "Quiero queso en mi pan.",
-  "fr": "Je veux du fromage sur mon pain."
+  "fr": "Je veux du fromage sur mon pain.",
+  "ar": "أريد جبنا على خبزي."
  },
  "meat": {
   "en": "We don't eat meat.",
   "tr": "Biz et yemeyiz.",
   "de": "Wir essen kein Fleisch.",
   "es": "No comemos carne.",
-  "fr": "Nous ne mangeons pas de viande."
+  "fr": "Nous ne mangeons pas de viande.",
+  "ar": "نحن لا نأكل اللحم."
  },
  "fish": {
   "en": "The fish is in the water.",
   "tr": "Balık suyun içinde.",
   "de": "Der Fisch ist im Wasser.",
   "es": "El pescado está en el agua.",
-  "fr": "Le poisson est dans l'eau."
+  "fr": "Le poisson est dans l'eau.",
+  "ar": "السمكة في الماء."
  },
  "egg": {
   "en": "I have an egg for breakfast.",
   "tr": "Kahvaltıda bir yumurta yerim.",
   "de": "Zum Frühstück esse ich ein Ei.",
   "es": "Para el desayuno como un huevo.",
-  "fr": "Au petit-déjeuner, je mange un œuf."
+  "fr": "Au petit-déjeuner, je mange un œuf.",
+  "ar": "آكل بيضة على الفطور."
  },
  "house": {
   "en": "Our house is big.",
   "tr": "Bizim evimiz büyük.",
   "de": "Unser Haus ist groß.",
   "es": "Nuestra casa es grande.",
-  "fr": "Notre maison est grande."
+  "fr": "Notre maison est grande.",
+  "ar": "بيتنا كبير."
  },
  "room": {
   "en": "My room is small.",
   "tr": "Odam küçük.",
   "de": "Mein Zimmer ist klein.",
   "es": "Mi habitación es pequeña.",
-  "fr": "Ma chambre est petite."
+  "fr": "Ma chambre est petite.",
+  "ar": "غرفتي صغيرة."
  },
  "door": {
   "en": "Please close the door.",
   "tr": "Lütfen kapıyı kapat.",
   "de": "Bitte schließ die Tür.",
   "es": "Por favor, cierra la puerta.",
-  "fr": "Ferme la porte, s'il te plaît."
+  "fr": "Ferme la porte, s'il te plaît.",
+  "ar": "من فضلك أغلق الباب."
  },
  "window": {
   "en": "Open the window, please.",
   "tr": "Pencereyi aç, lütfen.",
   "de": "Öffne bitte das Fenster.",
   "es": "Abre la ventana, por favor.",
-  "fr": "Ouvre la fenêtre, s'il te plaît."
+  "fr": "Ouvre la fenêtre, s'il te plaît.",
+  "ar": "افتح النافذة من فضلك."
  },
  "table": {
   "en": "The book is on the table.",
   "tr": "Kitap masanın üstünde.",
   "de": "Das Buch liegt auf dem Tisch.",
   "es": "El libro está sobre la mesa.",
-  "fr": "Le livre est sur la table."
+  "fr": "Le livre est sur la table.",
+  "ar": "الكتاب على الطاولة."
  },
  "chair": {
   "en": "Sit on the chair.",
   "tr": "Sandalyeye otur.",
   "de": "Setz dich auf den Stuhl.",
   "es": "Siéntate en la silla.",
-  "fr": "Assieds-toi sur la chaise."
+  "fr": "Assieds-toi sur la chaise.",
+  "ar": "اجلس على الكرسي."
  },
  "bed": {
   "en": "I go to bed early.",
   "tr": "Erken yatarım.",
   "de": "Ich gehe früh ins Bett.",
   "es": "Me voy temprano a la cama.",
-  "fr": "Je vais tôt au lit."
+  "fr": "Je vais tôt au lit.",
+  "ar": "أذهب إلى السرير مبكرا."
  },
  "mother": {
   "en": "My mother cooks well.",
   "tr": "Annem iyi yemek yapar.",
   "de": "Meine Mutter kocht gut.",
   "es": "Mi madre cocina bien.",
-  "fr": "Ma mère cuisine bien."
+  "fr": "Ma mère cuisine bien.",
+  "ar": "أمي تطبخ جيدا."
  },
  "father": {
   "en": "My father works here.",
   "tr": "Babam burada çalışır.",
   "de": "Mein Vater arbeitet hier.",
   "es": "Mi padre trabaja aquí.",
-  "fr": "Mon père travaille ici."
+  "fr": "Mon père travaille ici.",
+  "ar": "أبي يعمل هنا."
  },
  "sibling": {
   "en": "I have one sibling.",
   "tr": "Bir kardeşim var.",
   "de": "Ich habe ein Geschwisterchen.",
   "es": "Tengo un hermano.",
-  "fr": "J'ai un frère."
+  "fr": "J'ai un frère.",
+  "ar": "لدي أخ واحد."
  },
  "child": {
   "en": "The child is playing.",
   "tr": "Çocuk oynuyor.",
   "de": "Das Kind spielt.",
   "es": "El niño está jugando.",
-  "fr": "L'enfant joue."
+  "fr": "L'enfant joue.",
+  "ar": "الطفل يلعب."
  },
  "friend": {
   "en": "He is my best friend.",
   "tr": "O benim en iyi arkadaşım.",
   "de": "Er ist mein bester Freund.",
   "es": "Él es mi mejor amigo.",
-  "fr": "C'est mon meilleur ami."
+  "fr": "C'est mon meilleur ami.",
+  "ar": "هو أفضل صديق لي."
  },
  "man": {
   "en": "The man is tall.",
   "tr": "Adam uzun boylu.",
   "de": "Der Mann ist groß.",
   "es": "El hombre es alto.",
-  "fr": "L'homme est grand."
+  "fr": "L'homme est grand.",
+  "ar": "الرجل طويل."
  },
  "woman": {
   "en": "The woman is a doctor.",
   "tr": "Kadın bir doktor.",
   "de": "Die Frau ist Ärztin.",
   "es": "La mujer es médica.",
-  "fr": "La femme est médecin."
+  "fr": "La femme est médecin.",
+  "ar": "المرأة طبيبة."
  },
  "school": {
   "en": "I go to school by bus.",
   "tr": "Okula otobüsle giderim.",
   "de": "Ich fahre mit dem Bus zur Schule.",
   "es": "Voy a la escuela en autobús.",
-  "fr": "Je vais à l'école en bus."
+  "fr": "Je vais à l'école en bus.",
+  "ar": "أذهب إلى المدرسة بالحافلة."
  },
  "book": {
   "en": "I read a book every week.",
   "tr": "Her hafta bir kitap okurum.",
   "de": "Ich lese jede Woche ein Buch.",
   "es": "Leo un libro cada semana.",
-  "fr": "Je lis un livre chaque semaine."
+  "fr": "Je lis un livre chaque semaine.",
+  "ar": "أقرأ كتابا كل أسبوع."
  },
  "pen": {
   "en": "Do you have a pen?",
   "tr": "Kalemin var mı?",
   "de": "Hast du einen Stift?",
   "es": "¿Tienes un bolígrafo?",
-  "fr": "As-tu un stylo ?"
+  "fr": "As-tu un stylo ?",
+  "ar": "هل عندك قلم؟"
  },
  "teacher": {
   "en": "The teacher is kind.",
   "tr": "Öğretmen nazik.",
   "de": "Der Lehrer ist freundlich.",
   "es": "El profesor es amable.",
-  "fr": "Le professeur est gentil."
+  "fr": "Le professeur est gentil.",
+  "ar": "المعلم لطيف."
  },
  "work": {
   "en": "I work from home.",
   "tr": "Evden çalışıyorum.",
   "de": "Ich arbeite von zu Hause aus.",
   "es": "Trabajo desde casa.",
-  "fr": "Je travaille depuis chez moi."
+  "fr": "Je travaille depuis chez moi.",
+  "ar": "أعمل من البيت."
  },
  "money": {
   "en": "I need some money.",
   "tr": "Biraz paraya ihtiyacım var.",
   "de": "Ich brauche etwas Geld.",
   "es": "Necesito algo de dinero.",
-  "fr": "J'ai besoin d'argent."
+  "fr": "J'ai besoin d'argent.",
+  "ar": "أحتاج إلى بعض المال."
  },
  "city": {
   "en": "Istanbul is a big city.",
   "tr": "İstanbul büyük bir şehir.",
   "de": "Istanbul ist eine große Stadt.",
   "es": "Estambul es una ciudad grande.",
-  "fr": "Istanbul est une grande ville."
+  "fr": "Istanbul est une grande ville.",
+  "ar": "إسطنبول مدينة كبيرة."
  },
  "street": {
   "en": "The street is quiet.",
   "tr": "Sokak sessiz.",
   "de": "Die Straße ist ruhig.",
   "es": "La calle está tranquila.",
-  "fr": "La rue est calme."
+  "fr": "La rue est calme.",
+  "ar": "الشارع هادئ."
  },
  "car": {
   "en": "He drives a red car.",
   "tr": "O kırmızı bir araba sürüyor.",
   "de": "Er fährt ein rotes Auto.",
   "es": "Él conduce un coche rojo.",
-  "fr": "Il conduit une voiture rouge."
+  "fr": "Il conduit une voiture rouge.",
+  "ar": "هو يقود سيارة حمراء."
  },
  "bus": {
   "en": "The bus is late.",
   "tr": "Otobüs geç kaldı.",
   "de": "Der Bus hat Verspätung.",
   "es": "El autobús llega tarde.",
-  "fr": "Le bus est en retard."
+  "fr": "Le bus est en retard.",
+  "ar": "الحافلة متأخرة."
  },
  "train": {
   "en": "The train leaves at nine.",
   "tr": "Tren dokuzda kalkıyor.",
   "de": "Der Zug fährt um neun Uhr ab.",
   "es": "El tren sale a las nueve.",
-  "fr": "Le train part à neuf heures."
+  "fr": "Le train part à neuf heures.",
+  "ar": "القطار يغادر في التاسعة."
  },
  "airplane": {
   "en": "The airplane is very fast.",
   "tr": "Uçak çok hızlı.",
   "de": "Das Flugzeug ist sehr schnell.",
   "es": "El avión es muy rápido.",
-  "fr": "L'avion est très rapide."
+  "fr": "L'avion est très rapide.",
+  "ar": "الطائرة سريعة جدا."
  },
  "bicycle": {
   "en": "She rides a bicycle.",
   "tr": "O bisiklet sürüyor.",
   "de": "Sie fährt Fahrrad.",
   "es": "Ella monta en bicicleta.",
-  "fr": "Elle fait du vélo."
+  "fr": "Elle fait du vélo.",
+  "ar": "هي تركب دراجة."
  },
  "dog": {
   "en": "The dog is barking.",
   "tr": "Köpek havlıyor.",
   "de": "Der Hund bellt.",
   "es": "El perro está ladrando.",
-  "fr": "Le chien aboie."
+  "fr": "Le chien aboie.",
+  "ar": "الكلب ينبح."
  },
  "cat": {
   "en": "The cat sleeps on the sofa.",
   "tr": "Kedi kanepede uyuyor.",
   "de": "Die Katze schläft auf dem Sofa.",
   "es": "El gato duerme en el sofá.",
-  "fr": "Le chat dort sur le canapé."
+  "fr": "Le chat dort sur le canapé.",
+  "ar": "القطة تنام على الأريكة."
  },
  "bird": {
   "en": "A bird is singing.",
   "tr": "Bir kuş ötüyor.",
   "de": "Ein Vogel singt.",
   "es": "Un pájaro está cantando.",
-  "fr": "Un oiseau chante."
+  "fr": "Un oiseau chante.",
+  "ar": "طائر يغرد."
  },
  "horse": {
   "en": "The horse runs fast.",
   "tr": "At hızlı koşar.",
   "de": "Das Pferd läuft schnell.",
   "es": "El caballo corre rápido.",
-  "fr": "Le cheval court vite."
+  "fr": "Le cheval court vite.",
+  "ar": "الحصان يجري بسرعة."
  },
  "tree": {
   "en": "There is a tree in the garden.",
   "tr": "Bahçede bir ağaç var.",
   "de": "Im Garten steht ein Baum.",
   "es": "Hay un árbol en el jardín.",
-  "fr": "Il y a un arbre dans le jardin."
+  "fr": "Il y a un arbre dans le jardin.",
+  "ar": "توجد شجرة في الحديقة."
  },
  "flower": {
   "en": "She gave me a flower.",
   "tr": "Bana bir çiçek verdi.",
   "de": "Sie hat mir eine Blume geschenkt.",
   "es": "Ella me dio una flor.",
-  "fr": "Elle m'a offert une fleur."
+  "fr": "Elle m'a offert une fleur.",
+  "ar": "أعطتني زهرة."
  },
  "sun": {
   "en": "The sun is shining.",
   "tr": "Güneş parlıyor.",
   "de": "Die Sonne scheint.",
   "es": "El sol brilla.",
-  "fr": "Le soleil brille."
+  "fr": "Le soleil brille.",
+  "ar": "الشمس مشرقة."
  },
  "moon": {
   "en": "The moon is bright tonight.",
   "tr": "Ay bu gece parlak.",
   "de": "Der Mond ist heute Nacht hell.",
   "es": "La luna está brillante esta noche.",
-  "fr": "La lune est brillante ce soir."
+  "fr": "La lune est brillante ce soir.",
+  "ar": "القمر ساطع الليلة."
  },
  "star": {
   "en": "I can see a star.",
   "tr": "Bir yıldız görebiliyorum.",
   "de": "Ich sehe einen Stern.",
   "es": "Puedo ver una estrella.",
-  "fr": "Je vois une étoile."
+  "fr": "Je vois une étoile.",
+  "ar": "أستطيع أن أرى نجمة."
  },
  "rain": {
   "en": "It is raining today.",
   "tr": "Bugün yağmur yağıyor.",
   "de": "Heute fällt Regen.",
   "es": "Hoy cae lluvia.",
-  "fr": "Aujourd'hui, la pluie tombe."
+  "fr": "Aujourd'hui, la pluie tombe.",
+  "ar": "المطر يهطل اليوم."
  },
  "snow": {
   "en": "It snows in winter.",
   "tr": "Kışın kar yağar.",
   "de": "Im Winter schneit es.",
   "es": "En invierno nieva.",
-  "fr": "En hiver, il neige."
+  "fr": "En hiver, il neige.",
+  "ar": "يتساقط الثلج في الشتاء."
  },
  "wind": {
   "en": "The wind is strong.",
   "tr": "Rüzgar güçlü.",
   "de": "Der Wind ist stark.",
   "es": "El viento es fuerte.",
-  "fr": "Le vent est fort."
+  "fr": "Le vent est fort.",
+  "ar": "الريح قوية."
  },
  "sea": {
   "en": "We swim in the sea.",
   "tr": "Denizde yüzeriz.",
   "de": "Wir schwimmen im Meer.",
   "es": "Nadamos en el mar.",
-  "fr": "Nous nageons dans la mer."
+  "fr": "Nous nageons dans la mer.",
+  "ar": "نسبح في البحر."
  },
  "mountain": {
   "en": "The mountain is very high.",
   "tr": "Dağ çok yüksek.",
   "de": "Der Berg ist sehr hoch.",
   "es": "La montaña es muy alta.",
-  "fr": "La montagne est très haute."
+  "fr": "La montagne est très haute.",
+  "ar": "الجبل عال جدا."
  },
  "river": {
   "en": "The river is long.",
   "tr": "Nehir uzun.",
   "de": "Der Fluss ist lang.",
   "es": "El río es largo.",
-  "fr": "La rivière est longue."
+  "fr": "La rivière est longue.",
+  "ar": "النهر طويل."
  },
  "day": {
   "en": "Have a nice day!",
   "tr": "İyi günler!",
   "de": "Einen schönen Tag noch!",
   "es": "¡Que tengas un buen día!",
-  "fr": "Bonne journée !"
+  "fr": "Bonne journée !",
+  "ar": "أتمنى لك يوما سعيدا!"
  },
  "night": {
   "en": "Good night!",
   "tr": "İyi geceler!",
   "de": "Gute Nacht!",
   "es": "¡Buenas noches!",
-  "fr": "Bonne nuit !"
+  "fr": "Bonne nuit !",
+  "ar": "تصبح على خير!"
  },
  "morning": {
   "en": "I wake up early in the morning.",
   "tr": "Sabah erken kalkarım.",
   "de": "Morgens stehe ich früh auf.",
   "es": "Por la mañana me levanto temprano.",
-  "fr": "Le matin, je me lève tôt."
+  "fr": "Le matin, je me lève tôt.",
+  "ar": "أستيقظ مبكرا في الصباح."
  },
  "evening": {
   "en": "We watch TV in the evening.",
   "tr": "Akşamları televizyon izleriz.",
   "de": "Abends sehen wir fern.",
   "es": "Por la tarde vemos la televisión.",
-  "fr": "Le soir, nous regardons la télé."
+  "fr": "Le soir, nous regardons la télé.",
+  "ar": "نشاهد التلفاز في المساء."
  },
  "today": {
   "en": "Today is a beautiful day.",
   "tr": "Bugün güzel bir gün.",
   "de": "Heute ist ein schöner Tag.",
   "es": "Hoy es un día hermoso.",
-  "fr": "Aujourd'hui, c'est une belle journée."
+  "fr": "Aujourd'hui, c'est une belle journée.",
+  "ar": "اليوم يوم جميل."
  },
  "tomorrow": {
   "en": "See you tomorrow.",
   "tr": "Yarın görüşürüz.",
   "de": "Bis morgen.",
   "es": "Hasta mañana.",
-  "fr": "À demain."
+  "fr": "À demain.",
+  "ar": "أراك غدا."
  },
  "yesterday": {
   "en": "I was at home yesterday.",
   "tr": "Dün evdeydim.",
   "de": "Gestern war ich zu Hause.",
   "es": "Ayer estuve en casa.",
-  "fr": "Hier, j'étais à la maison."
+  "fr": "Hier, j'étais à la maison.",
+  "ar": "كنت في البيت أمس."
  },
  "week": {
   "en": "I work five days a week.",
   "tr": "Haftada beş gün çalışırım.",
   "de": "Ich arbeite fünf Tage in der Woche.",
   "es": "Trabajo cinco días a la semana.",
-  "fr": "Je travaille cinq jours par semaine."
+  "fr": "Je travaille cinq jours par semaine.",
+  "ar": "أعمل خمسة أيام في الأسبوع."
  },
  "month": {
   "en": "This month is very busy.",
   "tr": "Bu ay çok yoğun.",
   "de": "Dieser Monat ist sehr voll.",
   "es": "Este mes está muy ocupado.",
-  "fr": "Ce mois-ci est très chargé."
+  "fr": "Ce mois-ci est très chargé.",
+  "ar": "هذا الشهر مزدحم جدا."
  },
  "year": {
   "en": "This year I will learn German.",
   "tr": "Bu yıl Almanca öğreneceğim.",
   "de": "Dieses Jahr lerne ich Deutsch.",
   "es": "Este año aprenderé alemán.",
-  "fr": "Cette année, j'apprendrai l'allemand."
+  "fr": "Cette année, j'apprendrai l'allemand.",
+  "ar": "هذه السنة سأتعلم الألمانية."
  },
  "hour": {
   "en": "The film lasts two hours.",
   "tr": "Film iki saat sürüyor.",
   "de": "Der Film dauert zwei Stunden.",
   "es": "La película dura dos horas.",
-  "fr": "Le film dure deux heures."
+  "fr": "Le film dure deux heures.",
+  "ar": "الفيلم يستمر ساعتين."
  },
  "time": {
   "en": "What time is it?",
   "tr": "Saat kaç?",
   "de": "Wie spät ist es?",
   "es": "¿Qué hora es?",
-  "fr": "Quelle heure est-il ?"
+  "fr": "Quelle heure est-il ?",
+  "ar": "كم الساعة الآن؟"
  },
  "one": {
   "en": "I have one brother.",
   "tr": "Bir erkek kardeşim var.",
   "de": "Ich habe einen Bruder.",
   "es": "Tengo un hermano.",
-  "fr": "J'ai un frère."
+  "fr": "J'ai un frère.",
+  "ar": "لدي أخ واحد."
  },
  "two": {
   "en": "She has two cats.",
   "tr": "Onun iki kedisi var.",
   "de": "Sie hat zwei Katzen.",
   "es": "Ella tiene dos gatos.",
-  "fr": "Elle a deux chats."
+  "fr": "Elle a deux chats.",
+  "ar": "عندها قطتان."
  },
  "three": {
   "en": "There are three books.",
   "tr": "Üç kitap var.",
   "de": "Es gibt drei Bücher.",
   "es": "Hay tres libros.",
-  "fr": "Il y a trois livres."
+  "fr": "Il y a trois livres.",
+  "ar": "هناك ثلاثة كتب."
  },
  "four": {
   "en": "We are four people.",
   "tr": "Biz dört kişiyiz.",
   "de": "Wir sind zu viert.",
   "es": "Somos cuatro personas.",
-  "fr": "Nous sommes quatre."
+  "fr": "Nous sommes quatre.",
+  "ar": "نحن أربعة أشخاص."
  },
  "five": {
   "en": "It is five o'clock.",
   "tr": "Saat beş.",
   "de": "Es ist fünf Uhr.",
   "es": "Son las cinco.",
-  "fr": "Il est cinq heures."
+  "fr": "Il est cinq heures.",
+  "ar": "الساعة الخامسة."
  },
  "ten": {
   "en": "I count to ten.",
   "tr": "Ona kadar sayarım.",
   "de": "Ich zähle bis zehn.",
   "es": "Cuento hasta diez.",
-  "fr": "Je compte jusqu'à dix."
+  "fr": "Je compte jusqu'à dix.",
+  "ar": "أعد إلى عشرة."
  },
  "red": {
   "en": "The apple is red.",
   "tr": "Elma kırmızı.",
   "de": "Der Apfel ist rot.",
   "es": "La manzana es roja.",
-  "fr": "La pomme est rouge."
+  "fr": "La pomme est rouge.",
+  "ar": "التفاحة حمراء."
  },
  "blue": {
   "en": "The sky is blue.",
   "tr": "Gökyüzü mavi.",
   "de": "Der Himmel ist blau.",
   "es": "El cielo es azul.",
-  "fr": "Le ciel est bleu."
+  "fr": "Le ciel est bleu.",
+  "ar": "السماء زرقاء."
  },
  "green": {
   "en": "The grass is green.",
   "tr": "Çimen yeşil.",
   "de": "Das Gras ist grün.",
   "es": "La hierba es verde.",
-  "fr": "L'herbe est verte."
+  "fr": "L'herbe est verte.",
+  "ar": "العشب أخضر."
  },
  "yellow": {
   "en": "The sun is yellow.",
   "tr": "Güneş sarı.",
   "de": "Die Sonne ist gelb.",
   "es": "El sol es amarillo.",
-  "fr": "Le soleil est jaune."
+  "fr": "Le soleil est jaune.",
+  "ar": "الشمس صفراء."
  },
  "black": {
   "en": "I have a black cat.",
   "tr": "Siyah bir kedim var.",
   "de": "Ich habe eine schwarze Katze.",
   "es": "Tengo un gato negro.",
-  "fr": "J'ai un chat noir."
+  "fr": "J'ai un chat noir.",
+  "ar": "لدي قطة سوداء."
  },
  "white": {
   "en": "She wears a white dress.",
   "tr": "O beyaz bir elbise giyiyor.",
   "de": "Sie trägt ein weißes Kleid.",
   "es": "Ella lleva un vestido blanco.",
-  "fr": "Elle porte une robe blanche."
+  "fr": "Elle porte une robe blanche.",
+  "ar": "هي ترتدي فستانا أبيض."
  },
  "big": {
   "en": "It is a big house.",
   "tr": "Bu büyük bir ev.",
   "de": "Es ist ein großes Haus.",
   "es": "Es una casa grande.",
-  "fr": "C'est une grande maison."
+  "fr": "C'est une grande maison.",
+  "ar": "هذا بيت كبير."
  },
  "small": {
   "en": "I live in a small town.",
   "tr": "Küçük bir kasabada yaşıyorum.",
   "de": "Ich wohne in einer kleinen Stadt.",
   "es": "Vivo en un pueblo pequeño.",
-  "fr": "J'habite dans une petite ville."
+  "fr": "J'habite dans une petite ville.",
+  "ar": "أعيش في بلدة صغيرة."
  },
  "beautiful": {
   "en": "The garden is beautiful.",
   "tr": "Bahçe çok güzel.",
   "de": "Der Garten ist schön.",
   "es": "El jardín es hermoso.",
-  "fr": "Le jardin est beau."
+  "fr": "Le jardin est beau.",
+  "ar": "الحديقة جميلة."
  },
  "good": {
   "en": "This is a good book.",
   "tr": "Bu iyi bir kitap.",
   "de": "Das ist ein gutes Buch.",
   "es": "Este es un buen libro.",
-  "fr": "C'est un bon livre."
+  "fr": "C'est un bon livre.",
+  "ar": "هذا كتاب جيد."
  },
  "bad": {
   "en": "The weather is bad today.",
   "tr": "Bugün hava kötü.",
   "de": "Das Wetter ist heute schlecht.",
   "es": "El tiempo está malo hoy.",
-  "fr": "Le temps est mauvais aujourd'hui."
+  "fr": "Le temps est mauvais aujourd'hui.",
+  "ar": "الطقس سيئ اليوم."
  },
  "new": {
   "en": "I have a new phone.",
   "tr": "Yeni bir telefonum var.",
   "de": "Ich habe ein neues Handy.",
   "es": "Tengo un teléfono nuevo.",
-  "fr": "J'ai un nouveau téléphone."
+  "fr": "J'ai un nouveau téléphone.",
+  "ar": "لدي هاتف جديد."
  },
  "old": {
   "en": "My car is old.",
   "tr": "Arabam eski.",
   "de": "Mein Auto ist alt.",
   "es": "Mi coche es viejo.",
-  "fr": "Ma voiture est vieille."
+  "fr": "Ma voiture est vieille.",
+  "ar": "سيارتي قديمة."
  },
  "hot": {
   "en": "The tea is hot.",
   "tr": "Çay sıcak.",
   "de": "Der Tee ist heiß.",
   "es": "El té está caliente.",
-  "fr": "Le thé est chaud."
+  "fr": "Le thé est chaud.",
+  "ar": "الشاي حار."
  },
  "cold": {
   "en": "It is cold outside.",
   "tr": "Dışarısı soğuk.",
   "de": "Draußen ist es kalt.",
   "es": "Afuera hace frío.",
-  "fr": "Il fait froid dehors."
+  "fr": "Il fait froid dehors.",
+  "ar": "الجو بارد في الخارج."
  },
  "fast": {
   "en": "He runs very fast.",
   "tr": "O çok hızlı koşuyor.",
   "de": "Er läuft sehr schnell.",
   "es": "Él corre muy rápido.",
-  "fr": "Il court très vite."
+  "fr": "Il court très vite.",
+  "ar": "هو يجري بسرعة كبيرة."
  },
  "slow": {
   "en": "The bus is slow.",
   "tr": "Otobüs yavaş.",
   "de": "Der Bus ist langsam.",
   "es": "El autobús es lento.",
-  "fr": "Le bus est lent."
+  "fr": "Le bus est lent.",
+  "ar": "الحافلة بطيئة."
  },
  "happy": {
   "en": "I am happy today.",
   "tr": "Bugün mutluyum.",
   "de": "Ich bin heute glücklich.",
   "es": "Hoy estoy feliz.",
-  "fr": "Je suis heureux aujourd'hui."
+  "fr": "Je suis heureux aujourd'hui.",
+  "ar": "أنا سعيد اليوم."
  },
  "sad": {
   "en": "She looks sad.",
   "tr": "O üzgün görünüyor.",
   "de": "Sie sieht traurig aus.",
   "es": "Ella parece triste.",
-  "fr": "Elle a l'air triste."
+  "fr": "Elle a l'air triste.",
+  "ar": "تبدو حزينة."
  },
  "tired": {
   "en": "I am very tired.",
   "tr": "Çok yorgunum.",
   "de": "Ich bin sehr müde.",
   "es": "Estoy muy cansado.",
-  "fr": "Je suis très fatigué."
+  "fr": "Je suis très fatigué.",
+  "ar": "أنا متعب جدا."
  },
  "hungry": {
   "en": "Are you hungry?",
   "tr": "Aç mısın?",
   "de": "Hast du Hunger?",
   "es": "¿Tienes hambre?",
-  "fr": "As-tu faim ?"
+  "fr": "As-tu faim ?",
+  "ar": "هل أنت جائع؟"
  },
  "to be": {
   "en": "I want to be a doctor.",
   "tr": "Doktor olmak istiyorum.",
   "de": "Ich möchte Arzt sein.",
   "es": "Quiero ser médico.",
-  "fr": "Je veux être médecin."
+  "fr": "Je veux être médecin.",
+  "ar": "أريد أن أكون طبيبا."
  },
  "to have": {
   "en": "I have a big family.",
   "tr": "Büyük bir ailem var.",
   "de": "Ich habe eine große Familie.",
   "es": "Tengo una familia grande.",
-  "fr": "J'ai une grande famille."
+  "fr": "J'ai une grande famille.",
+  "ar": "لدي عائلة كبيرة."
  },
  "to do": {
   "en": "What do you do?",
   "tr": "Ne yapıyorsun?",
   "de": "Was machst du?",
   "es": "¿Qué haces?",
-  "fr": "Que fais-tu ?"
+  "fr": "Que fais-tu ?",
+  "ar": "ماذا تفعل؟"
  },
  "to go": {
   "en": "I go to work by car.",
   "tr": "İşe arabayla giderim.",
   "de": "Ich gehe mit dem Auto zur Arbeit.",
   "es": "Voy al trabajo en coche.",
-  "fr": "Je vais au travail en voiture."
+  "fr": "Je vais au travail en voiture.",
+  "ar": "أذهب إلى العمل بالسيارة."
  },
  "to come": {
   "en": "Please come here.",
   "tr": "Lütfen buraya gel.",
   "de": "Bitte komm her.",
   "es": "Por favor, ven aquí.",
-  "fr": "Viens ici, s'il te plaît."
+  "fr": "Viens ici, s'il te plaît.",
+  "ar": "من فضلك تعال إلى هنا."
  },
  "to see": {
   "en": "I can see the sea.",
   "tr": "Denizi görebiliyorum.",
   "de": "Ich kann das Meer sehen.",
   "es": "Puedo ver el mar.",
-  "fr": "Je peux voir la mer."
+  "fr": "Je peux voir la mer.",
+  "ar": "أستطيع أن أرى البحر."
  },
  "to eat": {
   "en": "We eat dinner at seven.",
   "tr": "Akşam yemeğini yedide yeriz.",
   "de": "Wir essen um sieben Uhr zu Abend.",
   "es": "Cenamos a las siete.",
-  "fr": "Nous dînons à sept heures."
+  "fr": "Nous dînons à sept heures.",
+  "ar": "نأكل العشاء في السابعة."
  },
  "to drink": {
   "en": "I drink tea every morning.",
   "tr": "Her sabah çay içerim.",
   "de": "Jeden Morgen trinke ich Tee.",
   "es": "Todas las mañanas bebo té.",
-  "fr": "Chaque matin, je bois du thé."
+  "fr": "Chaque matin, je bois du thé.",
+  "ar": "أشرب الشاي كل صباح."
  },
  "to sleep": {
   "en": "I sleep eight hours.",
   "tr": "Sekiz saat uyurum.",
   "de": "Ich schlafe acht Stunden.",
   "es": "Duermo ocho horas.",
-  "fr": "Je dors huit heures."
+  "fr": "Je dors huit heures.",
+  "ar": "أنام ثماني ساعات."
  },
  "to read": {
   "en": "I like to read books.",
   "tr": "Kitap okumayı severim.",
   "de": "Ich lese gern Bücher.",
   "es": "Me gusta leer libros.",
-  "fr": "J'aime lire des livres."
+  "fr": "J'aime lire des livres.",
+  "ar": "أحب أن أقرأ الكتب."
  },
  "to write": {
   "en": "She writes a letter.",
   "tr": "O bir mektup yazıyor.",
   "de": "Sie schreibt einen Brief.",
   "es": "Ella escribe una carta.",
-  "fr": "Elle écrit une lettre."
+  "fr": "Elle écrit une lettre.",
+  "ar": "هي تكتب رسالة."
  },
  "to speak": {
   "en": "Do you speak English?",
   "tr": "İngilizce konuşuyor musun?",
   "de": "Sprichst du Englisch?",
   "es": "¿Hablas inglés?",
-  "fr": "Parles-tu anglais ?"
+  "fr": "Parles-tu anglais ?",
+  "ar": "هل تتكلم الإنجليزية؟"
  },
  "to love": {
   "en": "I love my family.",
   "tr": "Ailemi seviyorum.",
   "de": "Ich liebe meine Familie.",
   "es": "Amo a mi familia.",
-  "fr": "J'aime ma famille."
+  "fr": "J'aime ma famille.",
+  "ar": "أحب عائلتي."
  },
  "to want": {
   "en": "I want some water.",
   "tr": "Biraz su istiyorum.",
   "de": "Ich will etwas Wasser.",
   "es": "Quiero un poco de agua.",
-  "fr": "Je veux de l'eau."
+  "fr": "Je veux de l'eau.",
+  "ar": "أريد بعض الماء."
  },
  "to know": {
   "en": "I know the answer.",
   "tr": "Cevabı biliyorum.",
   "de": "Ich weiß die Antwort.",
   "es": "Sé la respuesta.",
-  "fr": "Je sais la réponse."
+  "fr": "Je sais la réponse.",
+  "ar": "أعرف الجواب."
  },
  "to learn": {
   "en": "I learn new words every day.",
   "tr": "Her gün yeni kelimeler öğreniyorum.",
   "de": "Ich lerne jeden Tag neue Wörter.",
   "es": "Aprendo palabras nuevas todos los días.",
-  "fr": "J'apprends de nouveaux mots tous les jours."
+  "fr": "J'apprends de nouveaux mots tous les jours.",
+  "ar": "أتعلم كلمات جديدة كل يوم."
  },
  "to work": {
   "en": "I work in an office.",
   "tr": "Bir ofiste çalışıyorum.",
   "de": "Ich arbeite in einem Büro.",
   "es": "Trabajo en una oficina.",
-  "fr": "Je travaille dans un bureau."
+  "fr": "Je travaille dans un bureau.",
+  "ar": "أعمل في مكتب."
  },
  "help": {
   "en": "Can you help me?",
   "tr": "Bana yardım edebilir misin?",
   "de": "Kannst du mir helfen?",
   "es": "¿Puedes ayudarme?",
-  "fr": "Peux-tu m'aider ?"
+  "fr": "Peux-tu m'aider ?",
+  "ar": "هل تستطيع مساعدتي؟"
  },
  "love": {
   "en": "Love is important.",
   "tr": "Sevgi önemlidir.",
   "de": "Liebe ist wichtig.",
   "es": "El amor es importante.",
-  "fr": "L'amour est important."
+  "fr": "L'amour est important.",
+  "ar": "الحب مهم."
  },
  "life": {
   "en": "Life is beautiful.",
   "tr": "Hayat güzeldir.",
   "de": "Das Leben ist schön.",
   "es": "La vida es hermosa.",
-  "fr": "La vie est belle."
+  "fr": "La vie est belle.",
+  "ar": "الحياة جميلة."
  },
  "world": {
   "en": "The world is big.",
   "tr": "Dünya büyük.",
   "de": "Die Welt ist groß.",
   "es": "El mundo es grande.",
-  "fr": "Le monde est grand."
+  "fr": "Le monde est grand.",
+  "ar": "العالم كبير."
  },
  "shopping": {
   "en": "I love shopping on weekends.",
   "tr": "Hafta sonları alışveriş yapmayı severim.",
   "de": "Am Wochenende gehe ich gern einkaufen.",
   "es": "Me encanta ir de compras los fines de semana.",
-  "fr": "J'adore faire des achats le week-end."
+  "fr": "J'adore faire des achats le week-end.",
+  "ar": "أحب التسوق في عطلة الأسبوع."
  },
  "shop": {
   "en": "The shop closes at nine.",
   "tr": "Dükkan dokuzda kapanıyor.",
   "de": "Das Geschäft schließt um neun Uhr.",
   "es": "La tienda cierra a las nueve.",
-  "fr": "Le magasin ferme à neuf heures."
+  "fr": "Le magasin ferme à neuf heures.",
+  "ar": "المحل يغلق في التاسعة."
  },
  "market": {
   "en": "We buy vegetables at the market.",
   "tr": "Sebzeleri pazardan alırız.",
   "de": "Wir kaufen Gemüse auf dem Markt.",
   "es": "Compramos verdura en el mercado.",
-  "fr": "Nous achetons des légumes au marché."
+  "fr": "Nous achetons des légumes au marché.",
+  "ar": "نشتري الخضار من السوق."
  },
  "price": {
   "en": "The price is very high.",
   "tr": "Fiyat çok yüksek.",
   "de": "Der Preis ist sehr hoch.",
   "es": "El precio es muy alto.",
-  "fr": "Le prix est très élevé."
+  "fr": "Le prix est très élevé.",
+  "ar": "السعر مرتفع جدا."
  },
  "expensive": {
   "en": "This coat is too expensive.",
   "tr": "Bu palto çok pahalı.",
   "de": "Dieser Mantel ist zu teuer.",
   "es": "Este abrigo es demasiado caro.",
-  "fr": "Ce manteau est trop cher."
+  "fr": "Ce manteau est trop cher.",
+  "ar": "هذا المعطف غالي جدا."
  },
  "cheap": {
   "en": "The tickets are cheap.",
   "tr": "Biletler ucuz.",
   "de": "Die Fahrkarten sind billig.",
   "es": "Los billetes son baratos.",
-  "fr": "Les billets sont bon marché."
+  "fr": "Les billets sont bon marché.",
+  "ar": "التذاكر رخيصة."
  },
  "hospital": {
   "en": "He works at the hospital.",
   "tr": "O hastanede çalışıyor.",
   "de": "Er arbeitet im Krankenhaus.",
   "es": "Él trabaja en el hospital.",
-  "fr": "Il travaille à l'hôpital."
+  "fr": "Il travaille à l'hôpital.",
+  "ar": "هو يعمل في المستشفى."
  },
  "doctor": {
   "en": "I need to see a doctor.",
   "tr": "Bir doktora görünmem gerek.",
   "de": "Ich muss zum Arzt gehen.",
   "es": "Tengo que ver a un médico.",
-  "fr": "Je dois voir un médecin."
+  "fr": "Je dois voir un médecin.",
+  "ar": "أحتاج إلى زيارة طبيب."
  },
  "medicine": {
   "en": "Take this medicine twice a day.",
   "tr": "Bu ilacı günde iki kez al.",
   "de": "Nimm dieses Medikament zweimal am Tag.",
   "es": "Toma esta medicina dos veces al día.",
-  "fr": "Prends ce médicament deux fois par jour."
+  "fr": "Prends ce médicament deux fois par jour.",
+  "ar": "تناول هذا الدواء مرتين في اليوم."
  },
  "pain": {
   "en": "I have a pain in my back.",
   "tr": "Sırtımda ağrı var.",
   "de": "Ich habe Schmerzen im Rücken.",
   "es": "Tengo dolor de espalda.",
-  "fr": "J'ai mal au dos, une douleur vive."
+  "fr": "J'ai mal au dos, une douleur vive.",
+  "ar": "عندي ألم في ظهري."
  },
  "head": {
   "en": "My head hurts.",
   "tr": "Başım ağrıyor.",
   "de": "Mein Kopf tut weh.",
   "es": "Me duele la cabeza.",
-  "fr": "J'ai mal à la tête."
+  "fr": "J'ai mal à la tête.",
+  "ar": "رأسي يؤلمني."
  },
  "hand": {
   "en": "Wash your hands.",
   "tr": "Ellerini yıka.",
   "de": "Wasch dir die Hände.",
   "es": "Lávate las manos.",
-  "fr": "Lave-toi les mains."
+  "fr": "Lave-toi les mains.",
+  "ar": "اغسل يديك."
  },
  "foot": {
   "en": "My foot is cold.",
   "tr": "Ayağım üşüyor.",
   "de": "Mein Fuß ist kalt.",
   "es": "Mi pie está frío.",
-  "fr": "Mon pied est froid."
+  "fr": "Mon pied est froid.",
+  "ar": "قدمي باردة."
  },
  "eye": {
   "en": "She has blue eyes.",
   "tr": "Onun mavi gözleri var.",
   "de": "Sie hat blaue Augen.",
   "es": "Ella tiene ojos azules.",
-  "fr": "Elle a les yeux bleus."
+  "fr": "Elle a les yeux bleus.",
+  "ar": "عيناها زرقاوان."
  },
  "ear": {
   "en": "The dog has big ears.",
   "tr": "Köpeğin büyük kulakları var.",
   "de": "Der Hund hat große Ohren.",
   "es": "El perro tiene orejas grandes.",
-  "fr": "Le chien a de grandes oreilles."
+  "fr": "Le chien a de grandes oreilles.",
+  "ar": "للكلب أذنان كبيرتان."
  },
  "nose": {
   "en": "My nose is red.",
   "tr": "Burnum kırmızı.",
   "de": "Meine Nase ist rot.",
   "es": "Mi nariz está roja.",
-  "fr": "Mon nez est rouge."
+  "fr": "Mon nez est rouge.",
+  "ar": "أنفي أحمر."
  },
  "mouth": {
   "en": "Open your mouth.",
   "tr": "Ağzını aç.",
   "de": "Mach den Mund auf.",
   "es": "Abre la boca.",
-  "fr": "Ouvre la bouche."
+  "fr": "Ouvre la bouche.",
+  "ar": "افتح فمك."
  },
  "tooth": {
   "en": "I brush my teeth every day.",
   "tr": "Her gün dişlerimi fırçalarım.",
   "de": "Ich putze mir jeden Tag die Zähne.",
   "es": "Me cepillo los dientes todos los días.",
-  "fr": "Je me brosse les dents tous les jours."
+  "fr": "Je me brosse les dents tous les jours.",
+  "ar": "أنظف أسناني كل يوم."
  },
  "heart": {
   "en": "He has a kind heart.",
   "tr": "Onun iyi bir kalbi var.",
   "de": "Er hat ein gutes Herz.",
   "es": "Él tiene un buen corazón.",
-  "fr": "Il a bon cœur."
+  "fr": "Il a bon cœur.",
+  "ar": "عنده قلب طيب."
  },
  "health": {
   "en": "Health is more important than money.",
   "tr": "Sağlık paradan daha önemlidir.",
   "de": "Gesundheit ist wichtiger als Geld.",
   "es": "La salud es más importante que el dinero.",
-  "fr": "La santé est plus importante que l'argent."
+  "fr": "La santé est plus importante que l'argent.",
+  "ar": "الصحة أهم من المال."
  },
  "sick": {
   "en": "I feel sick today.",
   "tr": "Bugün kendimi hasta hissediyorum.",
   "de": "Heute fühle ich mich krank.",
   "es": "Hoy me siento enfermo.",
-  "fr": "Aujourd'hui, je me sens malade."
+  "fr": "Aujourd'hui, je me sens malade.",
+  "ar": "أشعر بأنني مريض اليوم."
  },
  "airport": {
   "en": "The airport is far from here.",
   "tr": "Havaalanı buradan uzak.",
   "de": "Der Flughafen ist weit von hier.",
   "es": "El aeropuerto está lejos de aquí.",
-  "fr": "L'aéroport est loin d'ici."
+  "fr": "L'aéroport est loin d'ici.",
+  "ar": "المطار بعيد من هنا."
  },
  "station": {
   "en": "The train station is near.",
   "tr": "Tren istasyonu yakın.",
   "de": "Der Bahnhof ist in der Nähe.",
   "es": "La estación de tren está cerca.",
-  "fr": "La gare est près d'ici."
+  "fr": "La gare est près d'ici.",
+  "ar": "محطة القطار قريبة."
  },
  "ticket": {
   "en": "I bought two tickets.",
   "tr": "İki bilet aldım.",
   "de": "Ich habe zwei Fahrkarten gekauft.",
   "es": "Compré dos billetes.",
-  "fr": "J'ai acheté deux billets."
+  "fr": "J'ai acheté deux billets.",
+  "ar": "اشتريت تذكرتين."
  },
  "suitcase": {
   "en": "My suitcase is heavy.",
   "tr": "Valizim ağır.",
   "de": "Mein Koffer ist schwer.",
   "es": "Mi maleta es pesada.",
-  "fr": "Ma valise est lourde."
+  "fr": "Ma valise est lourde.",
+  "ar": "حقيبة سفري ثقيلة."
  },
  "hotel": {
   "en": "We stay at a hotel.",
   "tr": "Bir otelde kalıyoruz.",
   "de": "Wir übernachten in einem Hotel.",
   "es": "Nos alojamos en un hotel.",
-  "fr": "Nous logeons dans un hôtel."
+  "fr": "Nous logeons dans un hôtel.",
+  "ar": "نقيم في فندق."
  },
  "reservation": {
   "en": "I have a reservation for two.",
   "tr": "İki kişilik rezervasyonum var.",
   "de": "Ich habe eine Reservierung für zwei Personen.",
   "es": "Tengo una reserva para dos.",
-  "fr": "J'ai une réservation pour deux."
+  "fr": "J'ai une réservation pour deux.",
+  "ar": "لدي حجز لشخصين."
  },
  "map": {
   "en": "I need a map of the city.",
   "tr": "Şehrin haritasına ihtiyacım var.",
   "de": "Ich brauche eine Karte der Stadt.",
   "es": "Necesito un mapa de la ciudad.",
-  "fr": "J'ai besoin d'une carte de la ville."
+  "fr": "J'ai besoin d'une carte de la ville.",
+  "ar": "أحتاج إلى خريطة المدينة."
  },
  "journey": {
   "en": "The journey takes three hours.",
   "tr": "Yolculuk üç saat sürüyor.",
   "de": "Die Reise dauert drei Stunden.",
   "es": "El viaje dura tres horas.",
-  "fr": "Le voyage dure trois heures."
+  "fr": "Le voyage dure trois heures.",
+  "ar": "الرحلة تستغرق ثلاث ساعات."
  },
  "holiday": {
   "en": "We go on holiday in July.",
   "tr": "Temmuzda tatile çıkıyoruz.",
   "de": "Im Juli machen wir Urlaub.",
   "es": "Nos vamos de vacaciones en julio.",
-  "fr": "Nous partons en vacances en juillet."
+  "fr": "Nous partons en vacances en juillet.",
+  "ar": "نذهب في عطلة في يوليو."
  },
  "beach": {
   "en": "The children play on the beach.",
   "tr": "Çocuklar plajda oynuyor.",
   "de": "Die Kinder spielen am Strand.",
   "es": "Los niños juegan en la playa.",
-  "fr": "Les enfants jouent sur la plage."
+  "fr": "Les enfants jouent sur la plage.",
+  "ar": "الأطفال يلعبون على الشاطئ."
  },
  "lake": {
   "en": "The lake is very calm.",
   "tr": "Göl çok sakin.",
   "de": "Der See ist sehr ruhig.",
   "es": "El lago está muy tranquilo.",
-  "fr": "Le lac est très calme."
+  "fr": "Le lac est très calme.",
+  "ar": "البحيرة هادئة جدا."
  },
  "forest": {
   "en": "We walk in the forest.",
   "tr": "Ormanda yürüyoruz.",
   "de": "Wir gehen im Wald spazieren.",
   "es": "Caminamos por el bosque.",
-  "fr": "Nous marchons dans la forêt."
+  "fr": "Nous marchons dans la forêt.",
+  "ar": "نمشي في الغابة."
  },
  "garden": {
   "en": "She works in the garden.",
   "tr": "O bahçede çalışıyor.",
   "de": "Sie arbeitet im Garten.",
   "es": "Ella trabaja en el jardín.",
-  "fr": "Elle travaille dans le jardin."
+  "fr": "Elle travaille dans le jardin.",
+  "ar": "هي تعمل في الحديقة."
  },
  "bridge": {
   "en": "The bridge is very old.",
   "tr": "Köprü çok eski.",
   "de": "Die Brücke ist sehr alt.",
   "es": "El puente es muy antiguo.",
-  "fr": "Le pont est très vieux."
+  "fr": "Le pont est très vieux.",
+  "ar": "الجسر قديم جدا."
  },
  "museum": {
   "en": "We visit the museum today.",
   "tr": "Bugün müzeyi geziyoruz.",
   "de": "Heute besuchen wir das Museum.",
   "es": "Hoy visitamos el museo.",
-  "fr": "Aujourd'hui, nous visitons le musée."
+  "fr": "Aujourd'hui, nous visitons le musée.",
+  "ar": "نزور المتحف اليوم."
  },
  "library": {
   "en": "I study at the library.",
   "tr": "Kütüphanede ders çalışıyorum.",
   "de": "Ich lerne in der Bibliothek.",
   "es": "Estudio en la biblioteca.",
-  "fr": "J'étudie à la bibliothèque."
+  "fr": "J'étudie à la bibliothèque.",
+  "ar": "أدرس في المكتبة."
  },
  "restaurant": {
   "en": "This restaurant is famous.",
   "tr": "Bu restoran ünlü.",
   "de": "Dieses Restaurant ist berühmt.",
   "es": "Este restaurante es famoso.",
-  "fr": "Ce restaurant est célèbre."
+  "fr": "Ce restaurant est célèbre.",
+  "ar": "هذا المطعم مشهور."
  },
  "bill": {
   "en": "Can we have the bill, please?",
   "tr": "Hesabı alabilir miyiz lütfen?",
   "de": "Können wir bitte die Rechnung haben?",
   "es": "¿Nos trae la cuenta, por favor?",
-  "fr": "L'addition, s'il vous plaît."
+  "fr": "L'addition, s'il vous plaît.",
+  "ar": "الفاتورة من فضلك."
  },
  "breakfast": {
   "en": "I eat breakfast at eight.",
   "tr": "Sekizde kahvaltı yaparım.",
   "de": "Ich frühstücke um acht Uhr.",
   "es": "Desayuno a las ocho.",
-  "fr": "Je prends mon petit-déjeuner à huit heures."
+  "fr": "Je prends mon petit-déjeuner à huit heures.",
+  "ar": "آكل الفطور في الثامنة."
  },
  "lunch": {
   "en": "We have lunch at noon.",
   "tr": "Öğle vakti öğle yemeği yeriz.",
   "de": "Das Mittagessen gibt es um zwölf Uhr.",
   "es": "El almuerzo es al mediodía.",
-  "fr": "Nous déjeunons à midi."
+  "fr": "Nous déjeunons à midi.",
+  "ar": "نتناول الغداء عند الظهر."
  },
  "dinner": {
   "en": "Dinner is ready.",
   "tr": "Akşam yemeği hazır.",
   "de": "Das Abendessen ist fertig.",
   "es": "La cena está lista.",
-  "fr": "Le dîner est prêt."
+  "fr": "Le dîner est prêt.",
+  "ar": "العشاء جاهز."
  },
  "dessert": {
   "en": "I want a dessert.",
   "tr": "Bir tatlı istiyorum.",
   "de": "Ich möchte einen Nachtisch.",
   "es": "Quiero un postre.",
-  "fr": "Je voudrais un dessert."
+  "fr": "Je voudrais un dessert.",
+  "ar": "أريد حلوى."
  },
  "fruit": {
   "en": "I eat fruit every day.",
   "tr": "Her gün meyve yerim.",
   "de": "Ich esse jeden Tag Obst.",
   "es": "Como fruta todos los días.",
-  "fr": "Je mange des fruits tous les jours."
+  "fr": "Je mange des fruits tous les jours.",
+  "ar": "آكل الفاكهة كل يوم."
  },
  "vegetable": {
   "en": "Eat more vegetables.",
   "tr": "Daha çok sebze ye.",
   "de": "Iss mehr Gemüse.",
   "es": "Come más verdura.",
-  "fr": "Mange plus de légumes."
+  "fr": "Mange plus de légumes.",
+  "ar": "كل المزيد من الخضار."
  },
  "potato": {
   "en": "I like fried potatoes.",
   "tr": "Patates kızartmasını severim.",
   "de": "Ich mag Bratkartoffeln.",
   "es": "Me gustan las patatas fritas.",
-  "fr": "J'aime les pommes de terre frites."
+  "fr": "J'aime les pommes de terre frites.",
+  "ar": "أحب البطاطس المقلية."
  },
  "tomato": {
   "en": "The tomato is red.",
   "tr": "Domates kırmızı.",
   "de": "Die Tomate ist rot.",
   "es": "El tomate es rojo.",
-  "fr": "La tomate est rouge."
+  "fr": "La tomate est rouge.",
+  "ar": "الطماطم حمراء."
  },
  "sugar": {
   "en": "No sugar in my tea, please.",
   "tr": "Çayıma şeker koyma, lütfen.",
   "de": "Bitte keinen Zucker in meinen Tee.",
   "es": "Sin azúcar en mi té, por favor.",
-  "fr": "Pas de sucre dans mon thé, s'il vous plaît."
+  "fr": "Pas de sucre dans mon thé, s'il vous plaît.",
+  "ar": "بدون سكر في الشاي من فضلك."
  },
  "salt": {
   "en": "Add a little salt.",
   "tr": "Biraz tuz ekle.",
   "de": "Gib ein wenig Salz dazu.",
   "es": "Añade un poco de sal.",
-  "fr": "Ajoute un peu de sel."
+  "fr": "Ajoute un peu de sel.",
+  "ar": "أضف قليلا من الملح."
  },
  "oil": {
   "en": "Use olive oil for the salad.",
   "tr": "Salata için zeytinyağı kullan.",
   "de": "Nimm Olivenöl für den Salat.",
   "es": "Usa aceite de oliva para la ensalada.",
-  "fr": "Utilise de l'huile d'olive pour la salade."
+  "fr": "Utilise de l'huile d'olive pour la salade.",
+  "ar": "استخدم زيت الزيتون للسلطة."
  },
  "rice": {
   "en": "We eat rice with chicken.",
   "tr": "Tavukla pilav yeriz.",
   "de": "Wir essen Reis mit Hähnchen.",
   "es": "Comemos arroz con pollo.",
-  "fr": "Nous mangeons du riz avec du poulet."
+  "fr": "Nous mangeons du riz avec du poulet.",
+  "ar": "نأكل الأرز مع الدجاج."
  },
  "soup": {
   "en": "The soup is hot.",
   "tr": "Çorba sıcak.",
   "de": "Die Suppe ist heiß.",
   "es": "La sopa está caliente.",
-  "fr": "La soupe est chaude."
+  "fr": "La soupe est chaude.",
+  "ar": "الشوربة ساخنة."
  },
  "knife": {
   "en": "Be careful with the knife.",
   "tr": "Bıçakla dikkatli ol.",
   "de": "Sei vorsichtig mit dem Messer.",
   "es": "Ten cuidado con el cuchillo.",
-  "fr": "Fais attention au couteau."
+  "fr": "Fais attention au couteau.",
+  "ar": "احذر من السكين."
  },
  "spoon": {
   "en": "I need a spoon.",
   "tr": "Bir kaşığa ihtiyacım var.",
   "de": "Ich brauche einen Löffel.",
   "es": "Necesito una cuchara.",
-  "fr": "J'ai besoin d'une cuillère."
+  "fr": "J'ai besoin d'une cuillère.",
+  "ar": "أحتاج إلى ملعقة."
  },
  "fork": {
   "en": "Where is my fork?",
   "tr": "Çatalım nerede?",
   "de": "Wo ist meine Gabel?",
   "es": "¿Dónde está mi tenedor?",
-  "fr": "Où est ma fourchette ?"
+  "fr": "Où est ma fourchette ?",
+  "ar": "أين شوكتي؟"
  },
  "plate": {
   "en": "Put the food on the plate.",
   "tr": "Yemeği tabağa koy.",
   "de": "Leg das Essen auf den Teller.",
   "es": "Pon la comida en el plato.",
-  "fr": "Mets la nourriture dans l'assiette."
+  "fr": "Mets la nourriture dans l'assiette.",
+  "ar": "ضع الطعام على الصحن."
  },
  "glass": {
   "en": "Give me a glass of water.",
   "tr": "Bana bir bardak su ver.",
   "de": "Gib mir ein Glas Wasser.",
   "es": "Dame un vaso de agua.",
-  "fr": "Donne-moi un verre d'eau."
+  "fr": "Donne-moi un verre d'eau.",
+  "ar": "أعطني كأس ماء."
  },
  "bottle": {
   "en": "I bought a bottle of water.",
   "tr": "Bir şişe su aldım.",
   "de": "Ich habe eine Flasche Wasser gekauft.",
   "es": "Compré una botella de agua.",
-  "fr": "J'ai acheté une bouteille d'eau."
+  "fr": "J'ai acheté une bouteille d'eau.",
+  "ar": "اشتريت زجاجة ماء."
  },
  "shirt": {
   "en": "He wears a white shirt.",
   "tr": "O beyaz bir gömlek giyiyor.",
   "de": "Er trägt ein weißes Hemd.",
   "es": "Él lleva una camisa blanca.",
-  "fr": "Il porte une chemise blanche."
+  "fr": "Il porte une chemise blanche.",
+  "ar": "هو يرتدي قميصا أبيض."
  },
  "trousers": {
   "en": "These trousers are too long.",
   "tr": "Bu pantolon çok uzun.",
   "de": "Diese Hose ist zu lang.",
   "es": "Este pantalón es demasiado largo.",
-  "fr": "Ce pantalon est trop long."
+  "fr": "Ce pantalon est trop long.",
+  "ar": "هذا البنطال طويل جدا."
  },
  "shoe": {
   "en": "I need new shoes.",
   "tr": "Yeni ayakkabılara ihtiyacım var.",
   "de": "Ich brauche neue Schuhe.",
   "es": "Necesito zapatos nuevos.",
-  "fr": "J'ai besoin de nouvelles chaussures."
+  "fr": "J'ai besoin de nouvelles chaussures.",
+  "ar": "أحتاج إلى حذاء جديد."
  },
  "hat": {
   "en": "She wears a red hat.",
   "tr": "O kırmızı bir şapka takıyor.",
   "de": "Sie trägt einen roten Hut.",
   "es": "Ella lleva un sombrero rojo.",
-  "fr": "Elle porte un chapeau rouge."
+  "fr": "Elle porte un chapeau rouge.",
+  "ar": "هي ترتدي قبعة حمراء."
  },
  "jacket": {
   "en": "Take your jacket with you.",
   "tr": "Ceketini yanına al.",
   "de": "Nimm deine Jacke mit.",
   "es": "Lleva tu chaqueta contigo.",
-  "fr": "Prends ta veste avec toi."
+  "fr": "Prends ta veste avec toi.",
+  "ar": "خذ سترتك معك."
  },
  "bag": {
   "en": "My bag is on the chair.",
   "tr": "Çantam sandalyenin üstünde.",
   "de": "Meine Tasche liegt auf dem Stuhl.",
   "es": "Mi bolso está sobre la silla.",
-  "fr": "Mon sac est sur la chaise."
+  "fr": "Mon sac est sur la chaise.",
+  "ar": "حقيبتي على الكرسي."
  },
  "key": {
   "en": "I lost my key.",
   "tr": "Anahtarımı kaybettim.",
   "de": "Ich habe meinen Schlüssel verloren.",
   "es": "Perdí mi llave.",
-  "fr": "J'ai perdu ma clé."
+  "fr": "J'ai perdu ma clé.",
+  "ar": "أضعت مفتاحي."
  },
  "telephone": {
   "en": "The telephone is ringing.",
   "tr": "Telefon çalıyor.",
   "de": "Das Telefon klingelt.",
   "es": "El teléfono está sonando.",
-  "fr": "Le téléphone sonne."
+  "fr": "Le téléphone sonne.",
+  "ar": "الهاتف يرن."
  },
  "computer": {
   "en": "I work on my computer.",
   "tr": "Bilgisayarımda çalışıyorum.",
   "de": "Ich arbeite an meinem Computer.",
   "es": "Trabajo en mi ordenador.",
-  "fr": "Je travaille sur mon ordinateur."
+  "fr": "Je travaille sur mon ordinateur.",
+  "ar": "أعمل على حاسوبي."
  },
  "television": {
   "en": "We watch television at night.",
   "tr": "Geceleri televizyon izleriz.",
   "de": "Abends sitzen wir vor dem Fernseher.",
   "es": "Por la noche vemos la televisión.",
-  "fr": "Le soir, nous regardons la télévision."
+  "fr": "Le soir, nous regardons la télévision.",
+  "ar": "نشاهد التلفاز في الليل."
  },
  "music": {
   "en": "I listen to music every day.",
   "tr": "Her gün müzik dinlerim.",
   "de": "Ich höre jeden Tag Musik.",
   "es": "Escucho música todos los días.",
-  "fr": "J'écoute de la musique tous les jours."
+  "fr": "J'écoute de la musique tous les jours.",
+  "ar": "أستمع إلى الموسيقى كل يوم."
  },
  "film": {
   "en": "We saw a good film.",
   "tr": "İyi bir film izledik.",
   "de": "Wir haben einen guten Film gesehen.",
   "es": "Vimos una buena película.",
-  "fr": "Nous avons vu un bon film."
+  "fr": "Nous avons vu un bon film.",
+  "ar": "شاهدنا فيلما جيدا."
  },
  "game": {
   "en": "Do you like this game?",
   "tr": "Bu oyunu beğeniyor musun?",
   "de": "Gefällt dir dieses Spiel?",
   "es": "¿Te gusta este juego?",
-  "fr": "Aimes-tu ce jeu ?"
+  "fr": "Aimes-tu ce jeu ?",
+  "ar": "هل تحب هذه اللعبة؟"
  },
  "sport": {
   "en": "Football is my favorite sport.",
   "tr": "Futbol en sevdiğim spordur.",
   "de": "Fußball ist mein Lieblingssport.",
   "es": "El fútbol es mi deporte favorito.",
-  "fr": "Le football est mon sport préféré."
+  "fr": "Le football est mon sport préféré.",
+  "ar": "كرة القدم رياضتي المفضلة."
  },
  "football": {
   "en": "They play football on Sunday.",
   "tr": "Pazar günü futbol oynuyorlar.",
   "de": "Am Sonntag spielen sie Fußball.",
   "es": "El domingo juegan al fútbol.",
-  "fr": "Le dimanche, ils jouent au football."
+  "fr": "Le dimanche, ils jouent au football.",
+  "ar": "يلعبون كرة القدم يوم الأحد."
  },
  "team": {
   "en": "Our team won the match.",
   "tr": "Takımımız maçı kazandı.",
   "de": "Unsere Mannschaft hat das Spiel gewonnen.",
   "es": "Nuestro equipo ganó el partido.",
-  "fr": "Notre équipe a gagné le match."
+  "fr": "Notre équipe a gagné le match.",
+  "ar": "فريقنا فاز بالمباراة."
  },
  "song": {
   "en": "I love this song.",
   "tr": "Bu şarkıyı seviyorum.",
   "de": "Ich liebe dieses Lied.",
   "es": "Me encanta esta canción.",
-  "fr": "J'adore cette chanson."
+  "fr": "J'adore cette chanson.",
+  "ar": "أحب هذه الأغنية."
  },
  "picture": {
   "en": "She draws a picture.",
   "tr": "O bir resim çiziyor.",
   "de": "Sie malt ein Bild.",
   "es": "Ella dibuja una imagen.",
-  "fr": "Elle dessine une image."
+  "fr": "Elle dessine une image.",
+  "ar": "هي ترسم صورة."
  },
  "photo": {
   "en": "Take a photo of us.",
   "tr": "Bizim fotoğrafımızı çek.",
   "de": "Mach ein Foto von uns.",
   "es": "Hazme una foto con nosotros.",
-  "fr": "Prends une photo de nous."
+  "fr": "Prends une photo de nous.",
+  "ar": "التقط لنا صورة."
  },
  "letter": {
   "en": "I wrote a letter to my friend.",
   "tr": "Arkadaşıma bir mektup yazdım.",
   "de": "Ich habe meinem Freund einen Brief geschrieben.",
   "es": "Escribí una carta a mi amigo.",
-  "fr": "J'ai écrit une lettre à mon ami."
+  "fr": "J'ai écrit une lettre à mon ami.",
+  "ar": "كتبت رسالة إلى صديقي."
  },
  "news": {
   "en": "Did you hear the news?",
   "tr": "Haberi duydun mu?",
   "de": "Hast du die Nachricht gehört?",
   "es": "¿Oíste la noticia?",
-  "fr": "As-tu entendu la nouvelle ?"
+  "fr": "As-tu entendu la nouvelle ?",
+  "ar": "هل سمعت الأخبار؟"
  },
  "question": {
   "en": "I have a question.",
   "tr": "Bir sorum var.",
   "de": "Ich habe eine Frage.",
   "es": "Tengo una pregunta.",
-  "fr": "J'ai une question."
+  "fr": "J'ai une question.",
+  "ar": "عندي سؤال."
  },
  "answer": {
   "en": "Please write your answer here.",
   "tr": "Lütfen cevabını buraya yaz.",
   "de": "Bitte schreib deine Antwort hier auf.",
   "es": "Por favor, escribe tu respuesta aquí.",
-  "fr": "Écris ta réponse ici, s'il te plaît."
+  "fr": "Écris ta réponse ici, s'il te plaît.",
+  "ar": "اكتب جوابك هنا من فضلك."
  },
  "problem": {
   "en": "We have a small problem.",
   "tr": "Küçük bir sorunumuz var.",
   "de": "Wir haben ein kleines Problem.",
   "es": "Tenemos un pequeño problema.",
-  "fr": "Nous avons un petit problème."
+  "fr": "Nous avons un petit problème.",
+  "ar": "عندنا مشكلة صغيرة."
  },
  "idea": {
   "en": "That is a good idea.",
   "tr": "Bu iyi bir fikir.",
   "de": "Das ist eine gute Idee.",
   "es": "Es una buena idea.",
-  "fr": "C'est une bonne idée."
+  "fr": "C'est une bonne idée.",
+  "ar": "هذه فكرة جيدة."
  },
  "reason": {
   "en": "What is the reason?",
   "tr": "Sebep nedir?",
   "de": "Was ist der Grund?",
   "es": "¿Cuál es la razón?",
-  "fr": "Quelle est la raison ?"
+  "fr": "Quelle est la raison ?",
+  "ar": "ما السبب؟"
  },
  "example": {
   "en": "Give me an example.",
   "tr": "Bana bir örnek ver.",
   "de": "Gib mir ein Beispiel.",
   "es": "Dame un ejemplo.",
-  "fr": "Donne-moi un exemple."
+  "fr": "Donne-moi un exemple.",
+  "ar": "أعطني مثالا."
  },
  "word": {
   "en": "I don't know this word.",
   "tr": "Bu kelimeyi bilmiyorum.",
   "de": "Ich kenne dieses Wort nicht.",
   "es": "No conozco esta palabra.",
-  "fr": "Je ne connais pas ce mot."
+  "fr": "Je ne connais pas ce mot.",
+  "ar": "لا أعرف هذه الكلمة."
  },
  "sentence": {
   "en": "Read the sentence again.",
   "tr": "Cümleyi tekrar oku.",
   "de": "Lies den Satz noch einmal.",
   "es": "Lee la frase otra vez.",
-  "fr": "Relis la phrase."
+  "fr": "Relis la phrase.",
+  "ar": "اقرأ الجملة مرة أخرى."
  },
  "language": {
   "en": "English is a global language.",
   "tr": "İngilizce küresel bir dildir.",
   "de": "Englisch ist eine Weltsprache.",
   "es": "El inglés es un idioma global.",
-  "fr": "L'anglais est une langue mondiale."
+  "fr": "L'anglais est une langue mondiale.",
+  "ar": "الإنجليزية لغة عالمية."
  },
  "country": {
   "en": "Turkey is a beautiful country.",
   "tr": "Türkiye güzel bir ülke.",
   "de": "Die Türkei ist ein schönes Land.",
   "es": "Turquía es un país hermoso.",
-  "fr": "La Turquie est un beau pays."
+  "fr": "La Turquie est un beau pays.",
+  "ar": "تركيا بلد جميل."
  },
  "village": {
   "en": "He lives in a small village.",
   "tr": "O küçük bir köyde yaşıyor.",
   "de": "Er wohnt in einem kleinen Dorf.",
   "es": "Él vive en un pueblo pequeño.",
-  "fr": "Il habite dans un petit village."
+  "fr": "Il habite dans un petit village.",
+  "ar": "هو يعيش في قرية صغيرة."
  },
  "neighbour": {
   "en": "My neighbour is very kind.",
   "tr": "Komşum çok nazik.",
   "de": "Mein Nachbar ist sehr nett.",
   "es": "Mi vecino es muy amable.",
-  "fr": "Mon voisin est très gentil."
+  "fr": "Mon voisin est très gentil.",
+  "ar": "جاري لطيف جدا."
  },
  "guest": {
   "en": "We have a guest tonight.",
   "tr": "Bu gece bir misafirimiz var.",
   "de": "Heute Abend haben wir einen Gast.",
   "es": "Esta noche tenemos un invitado.",
-  "fr": "Ce soir, nous avons un invité."
+  "fr": "Ce soir, nous avons un invité.",
+  "ar": "عندنا ضيف الليلة."
  },
  "birthday": {
   "en": "Today is my birthday.",
   "tr": "Bugün benim doğum günüm.",
   "de": "Heute ist mein Geburtstag.",
   "es": "Hoy es mi cumpleaños.",
-  "fr": "Aujourd'hui, c'est mon anniversaire."
+  "fr": "Aujourd'hui, c'est mon anniversaire.",
+  "ar": "اليوم عيد ميلادي."
  },
  "gift": {
   "en": "This gift is for you.",
   "tr": "Bu hediye senin için.",
   "de": "Dieses Geschenk ist für dich.",
   "es": "Este regalo es para ti.",
-  "fr": "Ce cadeau est pour toi."
+  "fr": "Ce cadeau est pour toi.",
+  "ar": "هذه الهدية لك."
  },
  "wedding": {
   "en": "We go to a wedding on Saturday.",
   "tr": "Cumartesi bir düğüne gidiyoruz.",
   "de": "Am Samstag gehen wir zu einer Hochzeit.",
   "es": "El sábado vamos a una boda.",
-  "fr": "Samedi, nous allons à un mariage."
+  "fr": "Samedi, nous allons à un mariage.",
+  "ar": "نذهب إلى زفاف يوم السبت."
  },
  "festival": {
   "en": "The festival starts tomorrow.",
   "tr": "Festival yarın başlıyor.",
   "de": "Das Fest beginnt morgen.",
   "es": "La fiesta comienza mañana.",
-  "fr": "La fête commence demain."
+  "fr": "La fête commence demain.",
+  "ar": "العيد يبدأ غدا."
  },
  "weather": {
   "en": "The weather is nice today.",
   "tr": "Bugün hava güzel.",
   "de": "Das Wetter ist heute schön.",
   "es": "El tiempo está bien hoy.",
-  "fr": "La météo est belle aujourd'hui."
+  "fr": "La météo est belle aujourd'hui.",
+  "ar": "الطقس جميل اليوم."
  },
  "cloud": {
   "en": "There is a dark cloud in the sky.",
   "tr": "Gökyüzünde karanlık bir bulut var.",
   "de": "Am Himmel ist eine dunkle Wolke.",
   "es": "Hay una nube oscura en el cielo.",
-  "fr": "Il y a un nuage sombre dans le ciel."
+  "fr": "Il y a un nuage sombre dans le ciel.",
+  "ar": "توجد سحابة داكنة في السماء."
  },
  "storm": {
   "en": "A storm is coming.",
   "tr": "Bir fırtına geliyor.",
   "de": "Ein Sturm zieht auf.",
   "es": "Se acerca una tormenta.",
-  "fr": "Une tempête arrive."
+  "fr": "Une tempête arrive.",
+  "ar": "عاصفة قادمة."
  },
  "temperature": {
   "en": "The temperature is ten degrees.",
   "tr": "Sıcaklık on derece.",
   "de": "Die Temperatur beträgt zehn Grad.",
   "es": "La temperatura es de diez grados.",
-  "fr": "La température est de dix degrés."
+  "fr": "La température est de dix degrés.",
+  "ar": "درجة الحرارة عشر درجات."
  },
  "spring": {
   "en": "Flowers bloom in spring.",
   "tr": "İlkbaharda çiçekler açar.",
   "de": "Im Frühling blühen die Blumen.",
   "es": "En primavera florecen las flores.",
-  "fr": "Au printemps, les fleurs s'ouvrent."
+  "fr": "Au printemps, les fleurs s'ouvrent.",
+  "ar": "الزهور تتفتح في الربيع."
  },
  "summer": {
   "en": "We swim in summer.",
   "tr": "Yazın yüzeriz.",
   "de": "Im Sommer schwimmen wir.",
   "es": "En verano nadamos.",
-  "fr": "En été, nous nageons."
+  "fr": "En été, nous nageons.",
+  "ar": "نسبح في الصيف."
  },
  "autumn": {
   "en": "Leaves fall in autumn.",
   "tr": "Sonbaharda yapraklar dökülür.",
   "de": "Im Herbst fallen die Blätter.",
   "es": "En otoño caen las hojas.",
-  "fr": "En automne, les feuilles tombent."
+  "fr": "En automne, les feuilles tombent.",
+  "ar": "الأوراق تتساقط في الخريف."
  },
  "winter": {
   "en": "Winter is very cold here.",
   "tr": "Kış burada çok soğuktur.",
   "de": "Der Winter ist hier sehr kalt.",
   "es": "El invierno es muy frío aquí.",
-  "fr": "L'hiver est très froid ici."
+  "fr": "L'hiver est très froid ici.",
+  "ar": "الشتاء بارد جدا هنا."
  },
  "monday": {
   "en": "I start work on Monday.",
   "tr": "Pazartesi günü işe başlıyorum.",
   "de": "Am Montag fange ich mit der Arbeit an.",
   "es": "El lunes empiezo a trabajar.",
-  "fr": "Lundi, je commence le travail."
+  "fr": "Lundi, je commence le travail.",
+  "ar": "أبدأ العمل يوم الاثنين."
  },
  "friday": {
   "en": "We go out on Friday.",
   "tr": "Cuma günü dışarı çıkıyoruz.",
   "de": "Am Freitag gehen wir aus.",
   "es": "El viernes salimos.",
-  "fr": "Vendredi, nous sortons."
+  "fr": "Vendredi, nous sortons.",
+  "ar": "نخرج يوم الجمعة."
  },
  "weekend": {
   "en": "Have a nice weekend!",
   "tr": "İyi hafta sonları!",
   "de": "Schönes Wochenende!",
   "es": "¡Feliz fin de semana!",
-  "fr": "Bon week-end !"
+  "fr": "Bon week-end !",
+  "ar": "أتمنى لك عطلة سعيدة!"
  },
  "minute": {
   "en": "Wait a minute, please.",
   "tr": "Bir dakika bekle, lütfen.",
   "de": "Warte bitte eine Minute.",
   "es": "Espera un minuto, por favor.",
-  "fr": "Attends une minute, s'il te plaît."
+  "fr": "Attends une minute, s'il te plaît.",
+  "ar": "انتظر دقيقة من فضلك."
  },
  "second": {
   "en": "Just a second!",
   "tr": "Bir saniye!",
   "de": "Nur eine Sekunde!",
   "es": "¡Solo un segundo!",
-  "fr": "Juste une seconde !"
+  "fr": "Juste une seconde !",
+  "ar": "لحظة واحدة!"
  },
  "always": {
   "en": "I always drink tea in the morning.",
   "tr": "Sabahları her zaman çay içerim.",
   "de": "Morgens trinke ich immer Tee.",
   "es": "Siempre bebo té por la mañana.",
-  "fr": "Le matin, je bois toujours du thé."
+  "fr": "Le matin, je bois toujours du thé.",
+  "ar": "أشرب الشاي دائما في الصباح."
  },
  "sometimes": {
   "en": "Sometimes we walk to school.",
   "tr": "Bazen okula yürüyoruz.",
   "de": "Manchmal gehen wir zu Fuß zur Schule.",
   "es": "A veces vamos a la escuela a pie.",
-  "fr": "Parfois, nous allons à l'école à pied."
+  "fr": "Parfois, nous allons à l'école à pied.",
+  "ar": "أحيانا نمشي إلى المدرسة."
  },
  "never": {
   "en": "I never eat meat.",
   "tr": "Asla et yemem.",
   "de": "Ich esse nie Fleisch.",
   "es": "Nunca como carne.",
-  "fr": "Je ne mange jamais de viande."
+  "fr": "Je ne mange jamais de viande.",
+  "ar": "لا آكل اللحم أبدا."
  },
  "very": {
   "en": "The soup is very hot.",
   "tr": "Çorba çok sıcak.",
   "de": "Die Suppe ist sehr heiß.",
   "es": "La sopa está muy caliente.",
-  "fr": "La soupe est très chaude."
+  "fr": "La soupe est très chaude.",
+  "ar": "الشوربة ساخنة جدا."
  },
  "a little": {
   "en": "I speak a little German.",
   "tr": "Biraz Almanca konuşurum.",
   "de": "Ich spreche ein bisschen Deutsch.",
   "es": "Hablo un poco de alemán.",
-  "fr": "Je parle un peu allemand."
+  "fr": "Je parle un peu allemand.",
+  "ar": "أتكلم الألمانية قليلا."
  },
  "maybe": {
   "en": "Maybe we can go tomorrow.",
   "tr": "Belki yarın gidebiliriz.",
   "de": "Vielleicht können wir morgen gehen.",
   "es": "Quizás podamos ir mañana.",
-  "fr": "Peut-être pouvons-nous y aller demain."
+  "fr": "Peut-être pouvons-nous y aller demain.",
+  "ar": "ربما نستطيع الذهاب غدا."
  },
  "now": {
   "en": "I am busy now.",
   "tr": "Şimdi meşgulüm.",
   "de": "Jetzt bin ich beschäftigt.",
   "es": "Ahora estoy ocupado.",
-  "fr": "Maintenant, je suis occupé."
+  "fr": "Maintenant, je suis occupé.",
+  "ar": "أنا مشغول الآن."
  },
  "later": {
   "en": "I will call you later.",
   "tr": "Seni sonra arayacağım.",
   "de": "Ich rufe dich später an.",
   "es": "Te llamaré luego.",
-  "fr": "Je t'appellerai plus tard."
+  "fr": "Je t'appellerai plus tard.",
+  "ar": "سأتصل بك لاحقا."
  },
  "before": {
   "en": "Wash your hands before eating.",
   "tr": "Yemekten önce ellerini yıka.",
   "de": "Wasch dir vor dem Essen die Hände.",
   "es": "Lávate las manos antes de comer.",
-  "fr": "Lave-toi les mains avant de manger."
+  "fr": "Lave-toi les mains avant de manger.",
+  "ar": "اغسل يديك قبل الأكل."
  },
  "here": {
   "en": "I live here.",
   "tr": "Ben burada yaşıyorum.",
   "de": "Ich wohne hier.",
   "es": "Yo vivo aquí.",
-  "fr": "J'habite ici."
+  "fr": "J'habite ici.",
+  "ar": "أعيش هنا."
  },
  "there": {
   "en": "The keys are over there.",
   "tr": "Anahtarlar orada.",
   "de": "Die Schlüssel sind dort drüben.",
   "es": "Las llaves están allí.",
-  "fr": "Les clés sont là-bas."
+  "fr": "Les clés sont là-bas.",
+  "ar": "المفاتيح هناك."
  },
  "near": {
   "en": "The shop is near my house.",
   "tr": "Dükkan evime yakın.",
   "de": "Das Geschäft ist nah bei meinem Haus.",
   "es": "La tienda está cerca de mi casa.",
-  "fr": "Le magasin est près de chez moi."
+  "fr": "Le magasin est près de chez moi.",
+  "ar": "المحل قريب من بيتي."
  },
  "far": {
   "en": "My school is far from here.",
   "tr": "Okulum buradan uzak.",
   "de": "Meine Schule ist weit von hier.",
   "es": "Mi escuela está lejos de aquí.",
-  "fr": "Mon école est loin d'ici."
+  "fr": "Mon école est loin d'ici.",
+  "ar": "مدرستي بعيدة من هنا."
  },
  "right": {
   "en": "Turn right at the corner.",
   "tr": "Köşeden sağa dön.",
   "de": "Biege an der Ecke rechts ab.",
   "es": "Gira a la derecha en la esquina.",
-  "fr": "Tourne à droite au coin."
+  "fr": "Tourne à droite au coin.",
+  "ar": "انعطف يمينا عند الزاوية."
  },
  "left": {
   "en": "Turn left here.",
   "tr": "Burada sola dön.",
   "de": "Biege hier links ab.",
   "es": "Gira a la izquierda aquí.",
-  "fr": "Tourne à gauche ici."
+  "fr": "Tourne à gauche ici.",
+  "ar": "انعطف يسارا هنا."
  },
  "up": {
   "en": "Look up at the sky.",
   "tr": "Gökyüzüne yukarı bak.",
   "de": "Schau nach oben zum Himmel.",
   "es": "Mira hacia arriba, al cielo.",
-  "fr": "Regarde en haut, vers le ciel."
+  "fr": "Regarde en haut, vers le ciel.",
+  "ar": "انظر إلى السماء."
  },
  "down": {
   "en": "Put the bag down.",
   "tr": "Çantayı aşağı bırak.",
   "de": "Stell die Tasche unten ab.",
   "es": "Deja el bolso abajo.",
-  "fr": "Pose le sac en bas."
+  "fr": "Pose le sac en bas.",
+  "ar": "ضع الحقيبة على الأرض."
  },
  "to open": {
   "en": "Open the door, please.",
   "tr": "Kapıyı aç, lütfen.",
   "de": "Öffne bitte die Tür.",
   "es": "Abre la puerta, por favor.",
-  "fr": "Ouvre la porte, s'il te plaît."
+  "fr": "Ouvre la porte, s'il te plaît.",
+  "ar": "افتح الباب من فضلك."
  },
  "to close": {
   "en": "Close the window.",
   "tr": "Pencereyi kapat.",
   "de": "Schließ das Fenster.",
   "es": "Cierra la ventana.",
-  "fr": "Ferme la fenêtre."
+  "fr": "Ferme la fenêtre.",
+  "ar": "أغلق النافذة."
  },
  "to buy": {
   "en": "I want to buy a new phone.",
   "tr": "Yeni bir telefon almak istiyorum.",
   "de": "Ich möchte ein neues Handy kaufen.",
   "es": "Quiero comprar un teléfono nuevo.",
-  "fr": "Je veux acheter un nouveau téléphone."
+  "fr": "Je veux acheter un nouveau téléphone.",
+  "ar": "أريد أن أشتري هاتفا جديدا."
  },
  "to sell": {
   "en": "They sell fresh fruit.",
   "tr": "Taze meyve satıyorlar.",
   "de": "Sie verkaufen frisches Obst.",
   "es": "Venden fruta fresca.",
-  "fr": "Ils vendent des fruits frais."
+  "fr": "Ils vendent des fruits frais.",
+  "ar": "هم يبيعون فاكهة طازجة."
  },
  "to pay": {
   "en": "I will pay by card.",
   "tr": "Kartla ödeyeceğim.",
   "de": "Ich zahle mit Karte.",
   "es": "Pagaré con tarjeta.",
-  "fr": "Je paie par carte."
+  "fr": "Je paie par carte.",
+  "ar": "سأدفع بالبطاقة."
  },
  "to wait": {
   "en": "Please wait here.",
   "tr": "Lütfen burada bekle.",
   "de": "Bitte warte hier.",
   "es": "Por favor, espera aquí.",
-  "fr": "Attends ici, s'il te plaît."
+  "fr": "Attends ici, s'il te plaît.",
+  "ar": "انتظر هنا من فضلك."
  },
  "to look for": {
   "en": "I am looking for my keys.",
   "tr": "Anahtarlarımı arıyorum.",
   "de": "Ich suche meine Schlüssel.",
   "es": "Estoy buscando mis llaves.",
-  "fr": "Je cherche mes clés."
+  "fr": "Je cherche mes clés.",
+  "ar": "أبحث عن مفاتيحي."
  },
  "to find": {
   "en": "I can't find my phone.",
   "tr": "Telefonumu bulamıyorum.",
   "de": "Ich kann mein Handy nicht finden.",
   "es": "No puedo encontrar mi teléfono.",
-  "fr": "Je n'arrive pas à trouver mon téléphone."
+  "fr": "Je n'arrive pas à trouver mon téléphone.",
+  "ar": "لا أستطيع أن أجد هاتفي."
  },
  "to give": {
   "en": "Give me the book.",
   "tr": "Bana kitabı ver.",
   "de": "Gib mir das Buch.",
   "es": "Dame el libro.",
-  "fr": "Donne-moi le livre."
+  "fr": "Donne-moi le livre.",
+  "ar": "أعطني الكتاب."
  },
  "to take": {
   "en": "Take your umbrella.",
   "tr": "Şemsiyeni al.",
   "de": "Nimm deinen Regenschirm.",
   "es": "Toma tu paraguas.",
-  "fr": "Prends ton parapluie."
+  "fr": "Prends ton parapluie.",
+  "ar": "خذ مظلتك."
  },
  "to start": {
   "en": "The film starts at eight.",
   "tr": "Film sekizde başlıyor.",
   "de": "Der Film fängt um acht Uhr an.",
   "es": "La película empieza a las ocho.",
-  "fr": "Le film commence à huit heures."
+  "fr": "Le film commence à huit heures.",
+  "ar": "الفيلم يبدأ في الثامنة."
  },
  "to finish": {
   "en": "I finish work at six.",
   "tr": "Altıda işi bitiririm.",
   "de": "Ich beende die Arbeit um sechs Uhr.",
   "es": "Termino el trabajo a las seis.",
-  "fr": "Je finis le travail à six heures."
+  "fr": "Je finis le travail à six heures.",
+  "ar": "أنهي العمل في السادسة."
  },
  "to walk": {
   "en": "I walk to school.",
   "tr": "Okula yürüyerek giderim.",
   "de": "Ich gehe zu Fuß zur Schule.",
   "es": "Camino a la escuela.",
-  "fr": "Je marche jusqu'à l'école."
+  "fr": "Je marche jusqu'à l'école.",
+  "ar": "أمشي إلى المدرسة."
  },
  "to run": {
   "en": "I run in the park.",
   "tr": "Parkta koşarım.",
   "de": "Ich laufe im Park.",
   "es": "Corro en el parque.",
-  "fr": "Je cours dans le parc."
+  "fr": "Je cours dans le parc.",
+  "ar": "أركض في الحديقة."
  },
  "to play": {
   "en": "The children play outside.",
   "tr": "Çocuklar dışarıda oynuyor.",
   "de": "Die Kinder spielen draußen.",
   "es": "Los niños juegan afuera.",
-  "fr": "Les enfants jouent dehors."
+  "fr": "Les enfants jouent dehors.",
+  "ar": "الأطفال يلعبون في الخارج."
  },
  "to sing": {
   "en": "She sings very well.",
   "tr": "O çok güzel şarkı söylüyor.",
   "de": "Sie singt sehr schön.",
   "es": "Ella canta muy bien.",
-  "fr": "Elle chante très bien."
+  "fr": "Elle chante très bien.",
+  "ar": "هي تغني جيدا جدا."
  },
  "to dance": {
   "en": "They dance at the wedding.",
   "tr": "Düğünde dans ediyorlar.",
   "de": "Sie tanzen auf der Hochzeit.",
   "es": "Bailan en la boda.",
-  "fr": "Ils dansent au mariage."
+  "fr": "Ils dansent au mariage.",
+  "ar": "هم يرقصون في الزفاف."
  },
  "to swim": {
   "en": "I can swim.",
   "tr": "Yüzebilirim.",
   "de": "Ich kann schwimmen.",
   "es": "Sé nadar.",
-  "fr": "Je sais nager."
+  "fr": "Je sais nager.",
+  "ar": "أستطيع أن أسبح."
  },
  "to cook": {
   "en": "My father cooks dinner.",
   "tr": "Babam akşam yemeği pişirir.",
   "de": "Mein Vater kocht das Abendessen.",
   "es": "Mi padre cocina la cena.",
-  "fr": "Mon père cuisine le dîner."
+  "fr": "Mon père cuisine le dîner.",
+  "ar": "أبي يطبخ العشاء."
  },
  "to clean": {
   "en": "I clean my room every week.",
   "tr": "Her hafta odamı temizlerim.",
   "de": "Ich putze jede Woche mein Zimmer.",
   "es": "Limpio mi habitación cada semana.",
-  "fr": "Je nettoie ma chambre chaque semaine."
+  "fr": "Je nettoie ma chambre chaque semaine.",
+  "ar": "أنظف غرفتي كل أسبوع."
  },
  "to wash": {
   "en": "Wash your face.",
   "tr": "Yüzünü yıka.",
   "de": "Wasch dir das Gesicht.",
   "es": "Lávate la cara.",
-  "fr": "Lave-toi le visage."
+  "fr": "Lave-toi le visage.",
+  "ar": "اغسل وجهك."
  },
  "to listen": {
   "en": "Listen to the teacher.",
   "tr": "Öğretmeni dinle.",
   "de": "Hör dem Lehrer zu.",
   "es": "Escucha al profesor.",
-  "fr": "Écoute le professeur."
+  "fr": "Écoute le professeur.",
+  "ar": "استمع إلى المعلم."
  },
  "to look": {
   "en": "Look at the picture.",
   "tr": "Resme bak.",
   "de": "Schau dir das Bild an.",
   "es": "Mira la imagen.",
-  "fr": "Regarde l'image."
+  "fr": "Regarde l'image.",
+  "ar": "انظر إلى الصورة."
  },
  "to fall": {
   "en": "Be careful, you may fall.",
   "tr": "Dikkat et, düşebilirsin.",
   "de": "Pass auf, du kannst hinfallen.",
   "es": "Ten cuidado, puedes caerte.",
-  "fr": "Fais attention, tu peux tomber."
+  "fr": "Fais attention, tu peux tomber.",
+  "ar": "احذر، قد تسقط."
  },
  "to laugh": {
   "en": "We laugh a lot together.",
   "tr": "Birlikte çok gülüyoruz.",
   "de": "Wir lachen viel zusammen.",
   "es": "Nos reímos mucho juntos.",
-  "fr": "Nous rions beaucoup ensemble."
+  "fr": "Nous rions beaucoup ensemble.",
+  "ar": "نضحك كثيرا معا."
  },
  "to cry": {
   "en": "The baby is crying.",
   "tr": "Bebek ağlıyor.",
   "de": "Das Baby weint.",
   "es": "El bebé está llorando.",
-  "fr": "Le bébé pleure."
+  "fr": "Le bébé pleure.",
+  "ar": "الرضيع يبكي."
  },
  "to ask": {
   "en": "Ask your teacher.",
   "tr": "Öğretmenine sor.",
   "de": "Frag deinen Lehrer.",
   "es": "Pregunta a tu profesor.",
-  "fr": "Demande à ton professeur."
+  "fr": "Demande à ton professeur.",
+  "ar": "اسأل معلمك."
  },
  "to answer": {
   "en": "Please answer the phone.",
   "tr": "Lütfen telefona cevap ver.",
   "de": "Bitte geh ans Telefon.",
   "es": "Por favor, contesta el teléfono.",
-  "fr": "Réponds au téléphone, s'il te plaît."
+  "fr": "Réponds au téléphone, s'il te plaît.",
+  "ar": "من فضلك أجب عن الهاتف."
  },
  "to use": {
   "en": "Can I use your pen?",
   "tr": "Kalemini kullanabilir miyim?",
   "de": "Kann ich deinen Stift benutzen?",
   "es": "¿Puedo usar tu bolígrafo?",
-  "fr": "Puis-je utiliser ton stylo ?"
+  "fr": "Puis-je utiliser ton stylo ?",
+  "ar": "هل أستطيع استعمال قلمك؟"
  },
  "to send": {
   "en": "I send a message to my mother.",
   "tr": "Anneme bir mesaj gönderiyorum.",
   "de": "Ich schicke meiner Mutter eine Nachricht.",
   "es": "Envío un mensaje a mi madre.",
-  "fr": "J'envoie un message à ma mère."
+  "fr": "J'envoie un message à ma mère.",
+  "ar": "أرسل رسالة إلى أمي."
  },
  "to bring": {
   "en": "Bring your book tomorrow.",
   "tr": "Yarın kitabını getir.",
   "de": "Bring morgen dein Buch mit.",
   "es": "Trae tu libro mañana.",
-  "fr": "Apporte ton livre demain."
+  "fr": "Apporte ton livre demain.",
+  "ar": "أحضر كتابك غدا."
  },
  "to stay": {
   "en": "We stay at home today.",
   "tr": "Bugün evde kalıyoruz.",
   "de": "Heute bleiben wir zu Hause.",
   "es": "Hoy nos quedamos en casa.",
-  "fr": "Aujourd'hui, nous restons à la maison."
+  "fr": "Aujourd'hui, nous restons à la maison.",
+  "ar": "نبقى في البيت اليوم."
  },
  "to live": {
   "en": "I live in Ankara.",
   "tr": "Ankara'da yaşıyorum.",
   "de": "Ich wohne in Ankara.",
   "es": "Vivo en Ankara.",
-  "fr": "J'habite à Ankara."
+  "fr": "J'habite à Ankara.",
+  "ar": "أعيش في أنقرة."
  },
  "to die": {
   "en": "Flowers die without water.",
   "tr": "Çiçekler susuz ölür.",
   "de": "Blumen sterben ohne Wasser.",
   "es": "Las flores mueren sin agua.",
-  "fr": "Les fleurs meurent sans eau."
+  "fr": "Les fleurs meurent sans eau.",
+  "ar": "الزهور تموت بلا ماء."
  },
  "to be born": {
   "en": "I was born in 1995.",
   "tr": "1995'te doğdum.",
   "de": "Ich wurde 1995 geboren.",
   "es": "Nací en 1995.",
-  "fr": "Je suis né en 1995."
+  "fr": "Je suis né en 1995.",
+  "ar": "ولدت عام ألف وتسعمئة وخمسة وتسعين."
  },
  "joy": {
   "en": "She jumps with joy.",
   "tr": "O sevinçten zıplıyor.",
   "de": "Sie hüpft vor Freude.",
   "es": "Ella salta de alegría.",
-  "fr": "Elle saute de joie."
+  "fr": "Elle saute de joie.",
+  "ar": "هي تقفز من الفرح."
  },
  "fear": {
   "en": "He has a fear of dogs.",
   "tr": "Köpeklerden korkusu var.",
   "de": "Er hat Angst vor Hunden.",
   "es": "Él tiene miedo a los perros.",
-  "fr": "Il a peur des chiens."
+  "fr": "Il a peur des chiens.",
+  "ar": "عنده خوف من الكلاب."
  },
  "anger": {
   "en": "He shouts in anger.",
   "tr": "O öfkeyle bağırıyor.",
   "de": "Er schreit vor Wut.",
   "es": "Él grita de ira.",
-  "fr": "Il crie de colère."
+  "fr": "Il crie de colère.",
+  "ar": "هو يصرخ من الغضب."
  },
  "surprise": {
   "en": "What a nice surprise!",
   "tr": "Ne güzel bir sürpriz!",
   "de": "Was für eine schöne Überraschung!",
   "es": "¡Qué linda sorpresa!",
-  "fr": "Quelle belle surprise !"
+  "fr": "Quelle belle surprise !",
+  "ar": "يا لها من مفاجأة جميلة!"
  },
  "to doze off": {
   "en": "I often doze off on the sofa.",
@@ -2006,77 +2290,88 @@
   "tr": "Dil öğrenmek çok çaba gerektirir.",
   "de": "Eine Sprache zu lernen erfordert viel Anstrengung.",
   "es": "Aprender un idioma requiere mucho esfuerzo.",
-  "fr": "Apprendre une langue demande beaucoup d'effort."
+  "fr": "Apprendre une langue demande beaucoup d'effort.",
+  "ar": "تعلم لغة يحتاج إلى جهد كبير."
  },
  "success": {
   "en": "Hard work leads to success.",
   "tr": "Sıkı çalışma başarıya götürür.",
   "de": "Harte Arbeit führt zum Erfolg.",
   "es": "El trabajo duro lleva al éxito.",
-  "fr": "Le travail acharné mène au succès."
+  "fr": "Le travail acharné mène au succès.",
+  "ar": "العمل الجاد يؤدي إلى النجاح."
  },
  "decision": {
   "en": "It was a difficult decision.",
   "tr": "Zor bir karardı.",
   "de": "Es war eine schwere Entscheidung.",
   "es": "Fue una decisión difícil.",
-  "fr": "C'était une décision difficile."
+  "fr": "C'était une décision difficile.",
+  "ar": "كان قرارا صعبا."
  },
  "relationship": {
   "en": "They have a good relationship.",
   "tr": "Aralarında iyi bir ilişki var.",
   "de": "Sie haben eine gute Beziehung.",
   "es": "Tienen una buena relación.",
-  "fr": "Ils ont une bonne relation."
+  "fr": "Ils ont une bonne relation.",
+  "ar": "بينهم علاقة جيدة."
  },
  "to improve": {
   "en": "I want to improve my English.",
   "tr": "İngilizcemi geliştirmek istiyorum.",
   "de": "Ich möchte mein Englisch verbessern.",
   "es": "Quiero mejorar mi inglés.",
-  "fr": "Je veux améliorer mon anglais."
+  "fr": "Je veux améliorer mon anglais.",
+  "ar": "أريد أن أحسن إنجليزيتي."
  },
  "freedom": {
   "en": "Freedom is very important to me.",
   "tr": "Özgürlük benim için çok önemli.",
   "de": "Freiheit ist mir sehr wichtig.",
   "es": "La libertad es muy importante para mí.",
-  "fr": "La liberté est très importante pour moi."
+  "fr": "La liberté est très importante pour moi.",
+  "ar": "الحرية مهمة جدا بالنسبة لي."
  },
  "experience": {
   "en": "She has ten years of experience.",
   "tr": "Onun on yıllık deneyimi var.",
   "de": "Sie hat zehn Jahre Erfahrung.",
   "es": "Ella tiene diez años de experiencia.",
-  "fr": "Elle a dix ans d'expérience."
+  "fr": "Elle a dix ans d'expérience.",
+  "ar": "عندها عشر سنوات من الخبرة."
  },
  "responsibility": {
   "en": "It is your responsibility.",
   "tr": "Bu senin sorumluluğun.",
   "de": "Das ist deine Verantwortung.",
   "es": "Es tu responsabilidad.",
-  "fr": "C'est ta responsabilité."
+  "fr": "C'est ta responsabilité.",
+  "ar": "هذه مسؤوليتك."
  },
  "habit": {
   "en": "Reading is a good habit.",
   "tr": "Kitap okumak iyi bir alışkanlıktır.",
   "de": "Lesen ist eine gute Gewohnheit.",
   "es": "Leer es un buen hábito.",
-  "fr": "Lire est une bonne habitude."
+  "fr": "Lire est une bonne habitude.",
+  "ar": "القراءة عادة جيدة."
  },
  "worry": {
   "en": "Don't worry about it.",
   "tr": "Bunun için endişelenme.",
   "de": "Mach dir deswegen keine Sorgen.",
   "es": "No te preocupes por eso.",
-  "fr": "Ne te fais pas de souci pour ça."
+  "fr": "Ne te fais pas de souci pour ça.",
+  "ar": "لا تقلق بشأن ذلك."
  },
  "opportunity": {
   "en": "This is a great opportunity.",
   "tr": "Bu harika bir fırsat.",
   "de": "Das ist eine große Gelegenheit.",
   "es": "Esta es una gran oportunidad.",
-  "fr": "C'est une belle occasion."
+  "fr": "C'est une belle occasion.",
+  "ar": "هذه فرصة عظيمة."
  },
  "to maintain": {
   "en": "It is hard to maintain a healthy life.",
@@ -2090,287 +2385,328 @@
   "tr": "Onun adını hatırlayamıyorum.",
   "de": "Ich kann mich nicht an seinen Namen erinnern.",
   "es": "No puedo recordar su nombre.",
-  "fr": "Je ne me souviens pas de son nom."
+  "fr": "Je ne me souviens pas de son nom.",
+  "ar": "لا أستطيع أن أتذكر اسمه."
  },
  "to forget": {
   "en": "Don't forget your keys.",
   "tr": "Anahtarlarını unutma.",
   "de": "Vergiss deine Schlüssel nicht.",
   "es": "No olvides tus llaves.",
-  "fr": "N'oublie pas tes clés."
+  "fr": "N'oublie pas tes clés.",
+  "ar": "لا تنس مفاتيحك."
  },
  "to understand": {
   "en": "I don't understand this word.",
   "tr": "Bu kelimeyi anlamıyorum.",
   "de": "Ich verstehe dieses Wort nicht.",
   "es": "No entiendo esta palabra.",
-  "fr": "Je ne comprends pas ce mot."
+  "fr": "Je ne comprends pas ce mot.",
+  "ar": "لا أفهم هذه الكلمة."
  },
  "to think": {
   "en": "I think it is a good idea.",
   "tr": "Bence bu iyi bir fikir.",
   "de": "Ich denke, es ist eine gute Idee.",
   "es": "Pienso que es una buena idea.",
-  "fr": "Je pense que c'est une bonne idée."
+  "fr": "Je pense que c'est une bonne idée.",
+  "ar": "أعتقد أنها فكرة جيدة."
  },
  "hope": {
   "en": "I have hope for the future.",
   "tr": "Gelecek için umudum var.",
   "de": "Ich habe Hoffnung für die Zukunft.",
   "es": "Tengo esperanza en el futuro.",
-  "fr": "J'ai de l'espoir pour l'avenir."
+  "fr": "J'ai de l'espoir pour l'avenir.",
+  "ar": "عندي أمل في المستقبل."
  },
  "trust": {
   "en": "Trust is important in friendship.",
   "tr": "Arkadaşlıkta güven önemlidir.",
   "de": "Vertrauen ist wichtig in einer Freundschaft.",
   "es": "La confianza es importante en la amistad.",
-  "fr": "La confiance est importante dans l'amitié."
+  "fr": "La confiance est importante dans l'amitié.",
+  "ar": "الثقة مهمة في الصداقة."
  },
  "progress": {
   "en": "You are making good progress.",
   "tr": "İyi ilerleme kaydediyorsun.",
   "de": "Du machst gute Fortschritte.",
   "es": "Estás haciendo buen progreso.",
-  "fr": "Tu fais de bons progrès."
+  "fr": "Tu fais de bons progrès.",
+  "ar": "أنت تحرز تقدما جيدا."
  },
  "future": {
   "en": "The future looks bright.",
   "tr": "Gelecek parlak görünüyor.",
   "de": "Die Zukunft sieht hell aus.",
   "es": "El futuro se ve brillante.",
-  "fr": "L'avenir semble radieux."
+  "fr": "L'avenir semble radieux.",
+  "ar": "المستقبل يبدو مشرقا."
  },
  "past": {
   "en": "I don't think about the past.",
   "tr": "Geçmişi düşünmüyorum.",
   "de": "Ich denke nicht an die Vergangenheit.",
   "es": "No pienso en el pasado.",
-  "fr": "Je ne pense pas au passé."
+  "fr": "Je ne pense pas au passé.",
+  "ar": "لا أفكر في الماضي."
  },
  "society": {
   "en": "Education is important for society.",
   "tr": "Eğitim toplum için önemlidir.",
   "de": "Bildung ist wichtig für die Gesellschaft.",
   "es": "La educación es importante para la sociedad.",
-  "fr": "L'éducation est importante pour la société."
+  "fr": "L'éducation est importante pour la société.",
+  "ar": "التعليم مهم للمجتمع."
  },
  "government": {
   "en": "The government announced a new plan.",
   "tr": "Hükümet yeni bir plan açıkladı.",
   "de": "Die Regierung hat einen neuen Plan angekündigt.",
   "es": "El gobierno anunció un nuevo plan.",
-  "fr": "Le gouvernement a annoncé un nouveau plan."
+  "fr": "Le gouvernement a annoncé un nouveau plan.",
+  "ar": "أعلنت الحكومة خطة جديدة."
  },
  "economy": {
   "en": "The economy is growing.",
   "tr": "Ekonomi büyüyor.",
   "de": "Die Wirtschaft wächst.",
   "es": "La economía está creciendo.",
-  "fr": "L'économie est en croissance."
+  "fr": "L'économie est en croissance.",
+  "ar": "الاقتصاد ينمو."
  },
  "education": {
   "en": "Education is free in this country.",
   "tr": "Bu ülkede eğitim ücretsiz.",
   "de": "Bildung ist in diesem Land kostenlos.",
   "es": "La educación es gratuita en este país.",
-  "fr": "L'éducation est gratuite dans ce pays."
+  "fr": "L'éducation est gratuite dans ce pays.",
+  "ar": "التعليم مجاني في هذا البلد."
  },
  "science": {
   "en": "I love science and history.",
   "tr": "Bilimi ve tarihi seviyorum.",
   "de": "Ich liebe Wissenschaft und Geschichte.",
   "es": "Me encantan la ciencia y la historia.",
-  "fr": "J'aime la science et l'histoire."
+  "fr": "J'aime la science et l'histoire.",
+  "ar": "أحب العلوم والتاريخ."
  },
  "technology": {
   "en": "Technology changes our lives.",
   "tr": "Teknoloji hayatımızı değiştiriyor.",
   "de": "Technologie verändert unser Leben.",
   "es": "La tecnología cambia nuestras vidas.",
-  "fr": "La technologie change nos vies."
+  "fr": "La technologie change nos vies.",
+  "ar": "التكنولوجيا تغير حياتنا."
  },
  "environment": {
   "en": "We must protect the environment.",
   "tr": "Çevreyi korumalıyız.",
   "de": "Wir müssen die Umwelt schützen.",
   "es": "Debemos proteger el medio ambiente.",
-  "fr": "Nous devons protéger l'environnement."
+  "fr": "Nous devons protéger l'environnement.",
+  "ar": "يجب أن نحمي البيئة."
  },
  "nature": {
   "en": "I love walking in nature.",
   "tr": "Doğada yürümeyi seviyorum.",
   "de": "Ich gehe gern in der Natur spazieren.",
   "es": "Me encanta caminar en la naturaleza.",
-  "fr": "J'aime me promener dans la nature."
+  "fr": "J'aime me promener dans la nature.",
+  "ar": "أحب المشي في الطبيعة."
  },
  "energy": {
   "en": "The sun gives us energy.",
   "tr": "Güneş bize enerji verir.",
   "de": "Die Sonne gibt uns Energie.",
   "es": "El sol nos da energía.",
-  "fr": "Le soleil nous donne de l'énergie."
+  "fr": "Le soleil nous donne de l'énergie.",
+  "ar": "الشمس تعطينا الطاقة."
  },
  "safety": {
   "en": "Safety comes first.",
   "tr": "Önce güvenlik gelir.",
   "de": "Sicherheit geht vor.",
   "es": "La seguridad es lo primero.",
-  "fr": "La sécurité passe avant tout."
+  "fr": "La sécurité passe avant tout.",
+  "ar": "الأمان أولا."
  },
  "healthy": {
   "en": "Fruit is healthy.",
   "tr": "Meyve sağlıklıdır.",
   "de": "Obst ist gesund.",
   "es": "La fruta es sana.",
-  "fr": "Les fruits sont sains."
+  "fr": "Les fruits sont sains.",
+  "ar": "الفاكهة صحية."
  },
  "dangerous": {
   "en": "This road is dangerous.",
   "tr": "Bu yol tehlikeli.",
   "de": "Diese Straße ist gefährlich.",
   "es": "Esta carretera es peligrosa.",
-  "fr": "Cette route est dangereuse."
+  "fr": "Cette route est dangereuse.",
+  "ar": "هذا الطريق خطير."
  },
  "important": {
   "en": "This meeting is very important.",
   "tr": "Bu toplantı çok önemli.",
   "de": "Diese Besprechung ist sehr wichtig.",
   "es": "Esta reunión es muy importante.",
-  "fr": "Cette réunion est très importante."
+  "fr": "Cette réunion est très importante.",
+  "ar": "هذا الاجتماع مهم جدا."
  },
  "necessary": {
   "en": "It is necessary to wear a helmet.",
   "tr": "Kask takmak gereklidir.",
   "de": "Es ist notwendig, einen Helm zu tragen.",
   "es": "Es necesario llevar casco.",
-  "fr": "Il est nécessaire de porter un casque."
+  "fr": "Il est nécessaire de porter un casque.",
+  "ar": "من الضروري ارتداء الخوذة."
  },
  "possible": {
   "en": "Is it possible to change the date?",
   "tr": "Tarihi değiştirmek mümkün mü?",
   "de": "Ist es möglich, das Datum zu ändern?",
   "es": "¿Es posible cambiar la fecha?",
-  "fr": "Est-il possible de changer la date ?"
+  "fr": "Est-il possible de changer la date ?",
+  "ar": "هل من الممكن تغيير الموعد؟"
  },
  "impossible": {
   "en": "It is impossible to finish today.",
   "tr": "Bugün bitirmek imkansız.",
   "de": "Es ist unmöglich, heute fertig zu werden.",
   "es": "Es imposible terminar hoy.",
-  "fr": "Il est impossible de finir aujourd'hui."
+  "fr": "Il est impossible de finir aujourd'hui.",
+  "ar": "من المستحيل أن ننتهي اليوم."
  },
  "difficult": {
   "en": "The exam was difficult.",
   "tr": "Sınav zordu.",
   "de": "Die Prüfung war schwierig.",
   "es": "El examen fue difícil.",
-  "fr": "L'examen était difficile."
+  "fr": "L'examen était difficile.",
+  "ar": "كان الامتحان صعبا."
  },
  "easy": {
   "en": "This exercise is easy.",
   "tr": "Bu alıştırma kolay.",
   "de": "Diese Übung ist einfach.",
   "es": "Este ejercicio es fácil.",
-  "fr": "Cet exercice est facile."
+  "fr": "Cet exercice est facile.",
+  "ar": "هذا التمرين سهل."
  },
  "interesting": {
   "en": "That is an interesting story.",
   "tr": "Bu ilginç bir hikaye.",
   "de": "Das ist eine interessante Geschichte.",
   "es": "Esa es una historia interesante.",
-  "fr": "C'est une histoire intéressante."
+  "fr": "C'est une histoire intéressante.",
+  "ar": "هذه قصة مثيرة للاهتمام."
  },
  "boring": {
   "en": "The film was boring.",
   "tr": "Film sıkıcıydı.",
   "de": "Der Film war langweilig.",
   "es": "La película fue aburrida.",
-  "fr": "Le film était ennuyeux."
+  "fr": "Le film était ennuyeux.",
+  "ar": "كان الفيلم مملا."
  },
  "funny": {
   "en": "He tells funny stories.",
   "tr": "O komik hikayeler anlatır.",
   "de": "Er erzählt lustige Geschichten.",
   "es": "Él cuenta historias graciosas.",
-  "fr": "Il raconte des histoires drôles."
+  "fr": "Il raconte des histoires drôles.",
+  "ar": "هو يحكي قصصا مضحكة."
  },
  "strange": {
   "en": "I heard a strange noise.",
   "tr": "Garip bir ses duydum.",
   "de": "Ich habe ein seltsames Geräusch gehört.",
   "es": "Oí un ruido extraño.",
-  "fr": "J'ai entendu un bruit étrange."
+  "fr": "J'ai entendu un bruit étrange.",
+  "ar": "سمعت صوتا غريبا."
  },
  "busy": {
   "en": "I am busy this week.",
   "tr": "Bu hafta meşgulüm.",
   "de": "Ich bin diese Woche beschäftigt.",
   "es": "Estoy ocupado esta semana.",
-  "fr": "Je suis occupé cette semaine."
+  "fr": "Je suis occupé cette semaine.",
+  "ar": "أنا مشغول هذا الأسبوع."
  },
  "worried": {
   "en": "She is worried about her exam.",
   "tr": "O, sınavı için endişeli.",
   "de": "Sie ist wegen ihrer Prüfung besorgt.",
   "es": "Ella está preocupada por su examen.",
-  "fr": "Elle est inquiète pour son examen."
+  "fr": "Elle est inquiète pour son examen.",
+  "ar": "هي قلقة بشأن امتحانها."
  },
  "proud": {
   "en": "I am proud of you.",
   "tr": "Seninle gurur duyuyorum.",
   "de": "Ich bin stolz auf dich.",
   "es": "Estoy orgulloso de ti.",
-  "fr": "Je suis fier de toi."
+  "fr": "Je suis fier de toi.",
+  "ar": "أنا فخور بك."
  },
  "shy": {
   "en": "He is shy with strangers.",
   "tr": "O, yabancılara karşı utangaçtır.",
   "de": "Er ist schüchtern gegenüber Fremden.",
   "es": "Él es tímido con los desconocidos.",
-  "fr": "Il est timide avec les inconnus."
+  "fr": "Il est timide avec les inconnus.",
+  "ar": "هو خجول مع الغرباء."
  },
  "generous": {
   "en": "She is a generous person.",
   "tr": "O cömert bir insandır.",
   "de": "Sie ist ein großzügiger Mensch.",
   "es": "Ella es una persona generosa.",
-  "fr": "Elle est une personne généreuse."
+  "fr": "Elle est une personne généreuse.",
+  "ar": "هي شخص كريم."
  },
  "patient": {
   "en": "Be patient, please.",
   "tr": "Lütfen sabırlı ol.",
   "de": "Sei bitte geduldig.",
   "es": "Sé paciente, por favor.",
-  "fr": "Sois patient, s'il te plaît."
+  "fr": "Sois patient, s'il te plaît.",
+  "ar": "كن صبورا من فضلك."
  },
  "honest": {
   "en": "He is an honest man.",
   "tr": "O dürüst bir adamdır.",
   "de": "Er ist ein ehrlicher Mann.",
   "es": "Él es un hombre honesto.",
-  "fr": "C'est un homme honnête."
+  "fr": "C'est un homme honnête.",
+  "ar": "هو رجل صادق."
  },
  "polite": {
   "en": "The waiter was very polite.",
   "tr": "Garson çok kibardı.",
   "de": "Der Kellner war sehr höflich.",
   "es": "El camarero fue muy educado.",
-  "fr": "Le serveur était très poli."
+  "fr": "Le serveur était très poli.",
+  "ar": "كان النادل مهذبا جدا."
  },
  "lonely": {
   "en": "He feels lonely in the city.",
   "tr": "O şehirde yalnız hissediyor.",
   "de": "Er fühlt sich in der Stadt einsam.",
   "es": "Él se siente solo en la ciudad.",
-  "fr": "Il se sent seul en ville."
+  "fr": "Il se sent seul en ville.",
+  "ar": "يشعر بالوحدة في المدينة."
  },
  "to miss": {
   "en": "I miss my family.",
   "tr": "Ailemi özlüyorum.",
   "de": "Ich vermisse meine Familie.",
   "es": "Extraño a mi familia.",
-  "fr": "Ma famille me manque."
+  "fr": "Ma famille me manque.",
+  "ar": "أشتاق إلى عائلتي."
  },
  "to envy": {
   "en": "I envy your free time.",
@@ -2384,63 +2720,72 @@
   "tr": "Lütfen beni affet.",
   "de": "Bitte vergib mir.",
   "es": "Por favor, perdóname.",
-  "fr": "Pardonne-moi, s'il te plaît."
+  "fr": "Pardonne-moi, s'il te plaît.",
+  "ar": "أرجوك سامحني."
  },
  "to apologize": {
   "en": "I apologize for being late.",
   "tr": "Geciktiğim için özür dilerim.",
   "de": "Ich entschuldige mich für die Verspätung.",
   "es": "Me disculpo por llegar tarde.",
-  "fr": "Je m'excuse d'être en retard."
+  "fr": "Je m'excuse d'être en retard.",
+  "ar": "أعتذر عن التأخر."
  },
  "to accept": {
   "en": "He accepted the job.",
   "tr": "O işi kabul etti.",
   "de": "Er hat den Job akzeptiert.",
   "es": "Él aceptó el trabajo.",
-  "fr": "Il a accepté le poste."
+  "fr": "Il a accepté le poste.",
+  "ar": "قبل الوظيفة."
  },
  "to refuse": {
   "en": "She refused the offer.",
   "tr": "O teklifi reddetti.",
   "de": "Sie hat das Angebot abgelehnt.",
   "es": "Ella rechazó la oferta.",
-  "fr": "Elle a refusé l'offre."
+  "fr": "Elle a refusé l'offre.",
+  "ar": "رفضت العرض."
  },
  "to join": {
   "en": "Would you like to join us?",
   "tr": "Bize katılmak ister misin?",
   "de": "Möchtest du bei uns teilnehmen?",
   "es": "¿Quieres unirte a nosotros?",
-  "fr": "Veux-tu nous rejoindre ?"
+  "fr": "Veux-tu nous rejoindre ?",
+  "ar": "هل تود أن تنضم إلينا؟"
  },
  "to share": {
   "en": "I share a room with my sister.",
   "tr": "Odamı kız kardeşimle paylaşıyorum.",
   "de": "Ich teile ein Zimmer mit meiner Schwester.",
   "es": "Comparto una habitación con mi hermana.",
-  "fr": "Je partage une chambre avec ma sœur."
+  "fr": "Je partage une chambre avec ma sœur.",
+  "ar": "أتشارك غرفة مع أختي."
  },
  "to suggest": {
   "en": "I suggest we go early.",
   "tr": "Erken gitmemizi öneririm.",
   "de": "Ich schlage vor, dass wir früh losgehen.",
   "es": "Sugiero que vayamos temprano.",
-  "fr": "Je suggère que nous partions tôt."
+  "fr": "Je suggère que nous partions tôt.",
+  "ar": "أقترح أن نذهب مبكرا."
  },
  "to discuss": {
   "en": "We need to discuss this problem.",
   "tr": "Bu sorunu tartışmamız gerekiyor.",
   "de": "Wir müssen dieses Problem diskutieren.",
   "es": "Tenemos que discutir este problema.",
-  "fr": "Nous devons discuter de ce problème."
+  "fr": "Nous devons discuter de ce problème.",
+  "ar": "يجب أن نناقش هذه المشكلة."
  },
  "to explain": {
   "en": "Can you explain this rule?",
   "tr": "Bu kuralı açıklayabilir misin?",
   "de": "Kannst du diese Regel erklären?",
   "es": "¿Puedes explicar esta regla?",
-  "fr": "Peux-tu expliquer cette règle ?"
+  "fr": "Peux-tu expliquer cette règle ?",
+  "ar": "هل تستطيع أن تشرح هذه القاعدة؟"
  },
  "to recognize": {
   "en": "I didn't recognize him.",
@@ -2454,119 +2799,136 @@
   "tr": "İki fiyatı karşılaştır.",
   "de": "Vergleiche die beiden Preise.",
   "es": "Compara los dos precios.",
-  "fr": "Compare les deux prix."
+  "fr": "Compare les deux prix.",
+  "ar": "قارن بين السعرين."
  },
  "to choose": {
   "en": "You can choose any color.",
   "tr": "İstediğin rengi seçebilirsin.",
   "de": "Du kannst jede Farbe wählen.",
   "es": "Puedes elegir cualquier color.",
-  "fr": "Tu peux choisir n'importe quelle couleur."
+  "fr": "Tu peux choisir n'importe quelle couleur.",
+  "ar": "تستطيع أن تختار أي لون."
  },
  "to plan": {
   "en": "We plan to travel in summer.",
   "tr": "Yazın seyahat etmeyi planlıyoruz.",
   "de": "Wir planen, im Sommer zu reisen.",
   "es": "Planeamos viajar en verano.",
-  "fr": "Nous prévoyons de voyager en été."
+  "fr": "Nous prévoyons de voyager en été.",
+  "ar": "نخطط للسفر في الصيف."
  },
  "to prepare": {
   "en": "I prepare dinner at six.",
   "tr": "Altıda akşam yemeğini hazırlıyorum.",
   "de": "Ich bereite um sechs Uhr das Abendessen vor.",
   "es": "Preparo la cena a las seis.",
-  "fr": "Je prépare le dîner à six heures."
+  "fr": "Je prépare le dîner à six heures.",
+  "ar": "أحضر العشاء في السادسة."
  },
  "to try": {
   "en": "Try this cake.",
   "tr": "Bu pastayı dene.",
   "de": "Probier diesen Kuchen.",
   "es": "Prueba este pastel.",
-  "fr": "Essaie ce gâteau."
+  "fr": "Essaie ce gâteau.",
+  "ar": "حاول مرة أخرى."
  },
  "to achieve": {
   "en": "He achieved his goal.",
   "tr": "O hedefine ulaştı.",
   "de": "Er hat sein Ziel erreicht.",
   "es": "Él logró su meta.",
-  "fr": "Il a atteint son objectif."
+  "fr": "Il a atteint son objectif.",
+  "ar": "حقق هدفه."
  },
  "to win": {
   "en": "Our team will win.",
   "tr": "Takımımız kazanacak.",
   "de": "Unsere Mannschaft wird gewinnen.",
   "es": "Nuestro equipo va a ganar.",
-  "fr": "Notre équipe va gagner."
+  "fr": "Notre équipe va gagner.",
+  "ar": "فريقنا سيفوز."
  },
  "to lose": {
   "en": "I don't want to lose.",
   "tr": "Kaybetmek istemiyorum.",
   "de": "Ich will nicht verlieren.",
   "es": "No quiero perder.",
-  "fr": "Je ne veux pas perdre."
+  "fr": "Je ne veux pas perdre.",
+  "ar": "لا أريد أن أخسر."
  },
  "to protect": {
   "en": "Protect your eyes from the sun.",
   "tr": "Gözlerini güneşten koru.",
   "de": "Schütze deine Augen vor der Sonne.",
   "es": "Protege tus ojos del sol.",
-  "fr": "Protège tes yeux du soleil."
+  "fr": "Protège tes yeux du soleil.",
+  "ar": "احم عينيك من الشمس."
  },
  "to change": {
   "en": "People change over time.",
   "tr": "İnsanlar zamanla değişir.",
   "de": "Menschen ändern sich mit der Zeit.",
   "es": "Las personas cambian con el tiempo.",
-  "fr": "Les gens changent avec le temps."
+  "fr": "Les gens changent avec le temps.",
+  "ar": "الناس يتغيرون مع الوقت."
  },
  "to grow": {
   "en": "Plants grow in spring.",
   "tr": "Bitkiler ilkbaharda büyür.",
   "de": "Pflanzen wachsen im Frühling.",
   "es": "Las plantas crecen en primavera.",
-  "fr": "Les plantes poussent au printemps."
+  "fr": "Les plantes poussent au printemps.",
+  "ar": "النباتات تنمو في الربيع."
  },
  "to develop": {
   "en": "They develop new software.",
   "tr": "Yeni yazılımlar geliştiriyorlar.",
   "de": "Sie entwickeln neue Software.",
   "es": "Desarrollan software nuevo.",
-  "fr": "Ils développent de nouveaux logiciels."
+  "fr": "Ils développent de nouveaux logiciels.",
+  "ar": "هم يطورون برامج جديدة."
  },
  "to create": {
   "en": "Artists create beautiful things.",
   "tr": "Sanatçılar güzel şeyler yaratır.",
   "de": "Künstler schaffen schöne Dinge.",
   "es": "Los artistas crean cosas hermosas.",
-  "fr": "Les artistes créent de belles choses."
+  "fr": "Les artistes créent de belles choses.",
+  "ar": "الفنانون يبدعون أشياء جميلة."
  },
  "to build": {
   "en": "They build a new bridge.",
   "tr": "Yeni bir köprü inşa ediyorlar.",
   "de": "Sie bauen eine neue Brücke.",
   "es": "Construyen un puente nuevo.",
-  "fr": "Ils construisent un nouveau pont."
+  "fr": "Ils construisent un nouveau pont.",
+  "ar": "هم يشيدون جسرا جديدا."
  },
  "to design": {
   "en": "She designs clothes.",
   "tr": "O kıyafet tasarlıyor.",
   "de": "Sie entwirft Kleidung.",
   "es": "Ella diseña ropa.",
-  "fr": "Elle conçoit des vêtements."
+  "fr": "Elle conçoit des vêtements.",
+  "ar": "هي تصمم الملابس."
  },
  "to visit": {
   "en": "I visit my grandmother on Sundays.",
   "tr": "Pazar günleri büyükannemi ziyaret ederim.",
   "de": "Sonntags besuche ich meine Großmutter.",
   "es": "Visito a mi abuela los domingos.",
-  "fr": "Je rends visite à ma grand-mère le dimanche."
+  "fr": "Je rends visite à ma grand-mère le dimanche.",
+  "ar": "أزور جدتي أيام الأحد."
  },
  "to return": {
   "en": "I return home at six.",
   "tr": "Altıda eve dönerim.",
   "de": "Ich kehre um sechs Uhr nach Hause zurück.",
   "es": "Vuelvo a casa a las seis.",
-  "fr": "Je rentre à la maison à six heures."
+  "fr": "Je rentre à la maison à six heures.",
+  "ar": "أعود إلى البيت في السادسة."
  },
  "to move house": {
   "en": "We are moving house next month.",
@@ -2587,105 +2949,120 @@
   "tr": "Yarın bir sınavım var.",
   "de": "Morgen habe ich eine Prüfung.",
   "es": "Mañana tengo un examen.",
-  "fr": "J'ai un examen demain."
+  "fr": "J'ai un examen demain.",
+  "ar": "عندي امتحان غدا."
  },
  "lesson": {
   "en": "The lesson starts at nine.",
   "tr": "Ders dokuzda başlıyor.",
   "de": "Der Unterricht beginnt um neun Uhr.",
   "es": "La lección empieza a las nueve.",
-  "fr": "La leçon commence à neuf heures."
+  "fr": "La leçon commence à neuf heures.",
+  "ar": "الدرس يبدأ في التاسعة."
  },
  "student": {
   "en": "He is a university student.",
   "tr": "O bir üniversite öğrencisi.",
   "de": "Er ist Student an der Universität.",
   "es": "Él es estudiante universitario.",
-  "fr": "C'est un étudiant universitaire."
+  "fr": "C'est un étudiant universitaire.",
+  "ar": "هو طالب جامعي."
  },
  "university": {
   "en": "She studies at a university in Ankara.",
   "tr": "O, Ankara'da bir üniversitede okuyor.",
   "de": "Sie studiert an einer Universität in Ankara.",
   "es": "Ella estudia en una universidad en Ankara.",
-  "fr": "Elle étudie dans une université à Ankara."
+  "fr": "Elle étudie dans une université à Ankara.",
+  "ar": "هي تدرس في جامعة في أنقرة."
  },
  "meeting": {
   "en": "We have a meeting at ten.",
   "tr": "Saat onda bir toplantımız var.",
   "de": "Um zehn Uhr haben wir eine Besprechung.",
   "es": "Tenemos una reunión a las diez.",
-  "fr": "Nous avons une réunion à dix heures."
+  "fr": "Nous avons une réunion à dix heures.",
+  "ar": "عندنا اجتماع في العاشرة."
  },
  "company": {
   "en": "He works for a big company.",
   "tr": "O büyük bir şirkette çalışıyor.",
   "de": "Er arbeitet bei einer großen Firma.",
   "es": "Él trabaja en una empresa grande.",
-  "fr": "Il travaille dans une grande entreprise."
+  "fr": "Il travaille dans une grande entreprise.",
+  "ar": "هو يعمل في شركة كبيرة."
  },
  "salary": {
   "en": "The salary is good.",
   "tr": "Maaş iyi.",
   "de": "Das Gehalt ist gut.",
   "es": "El salario es bueno.",
-  "fr": "Le salaire est bon."
+  "fr": "Le salaire est bon.",
+  "ar": "الراتب جيد."
  },
  "customer": {
   "en": "The customer is always right.",
   "tr": "Müşteri her zaman haklıdır.",
   "de": "Der Kunde hat immer recht.",
   "es": "El cliente siempre tiene la razón.",
-  "fr": "Le client a toujours raison."
+  "fr": "Le client a toujours raison.",
+  "ar": "الزبون دائما على حق."
  },
  "project": {
   "en": "We are working on a new project.",
   "tr": "Yeni bir proje üzerinde çalışıyoruz.",
   "de": "Wir arbeiten an einem neuen Projekt.",
   "es": "Estamos trabajando en un nuevo proyecto.",
-  "fr": "Nous travaillons sur un nouveau projet."
+  "fr": "Nous travaillons sur un nouveau projet.",
+  "ar": "نعمل على مشروع جديد."
  },
  "application": {
   "en": "I sent my job application.",
   "tr": "İş başvurumu gönderdim.",
   "de": "Ich habe meine Bewerbung abgeschickt.",
   "es": "Envié mi solicitud de trabajo.",
-  "fr": "J'ai envoyé ma candidature."
+  "fr": "J'ai envoyé ma candidature.",
+  "ar": "أرسلت طلب العمل."
  },
  "skill": {
   "en": "Speaking is an important skill.",
   "tr": "Konuşmak önemli bir beceridir.",
   "de": "Sprechen ist eine wichtige Fähigkeit.",
   "es": "Hablar es una habilidad importante.",
-  "fr": "Parler est une compétence importante."
+  "fr": "Parler est une compétence importante.",
+  "ar": "التحدث مهارة مهمة."
  },
  "goal": {
   "en": "My goal is to learn German.",
   "tr": "Hedefim Almanca öğrenmek.",
   "de": "Mein Ziel ist es, Deutsch zu lernen.",
   "es": "Mi objetivo es aprender alemán.",
-  "fr": "Mon objectif est d'apprendre l'allemand."
+  "fr": "Mon objectif est d'apprendre l'allemand.",
+  "ar": "هدفي أن أتعلم الألمانية."
  },
  "purpose": {
   "en": "What is the purpose of this trip?",
   "tr": "Bu gezinin amacı nedir?",
   "de": "Was ist der Zweck dieser Reise?",
   "es": "¿Cuál es el propósito de este viaje?",
-  "fr": "Quel est le but de ce voyage ?"
+  "fr": "Quel est le but de ce voyage ?",
+  "ar": "ما الغرض من هذه الرحلة؟"
  },
  "result": {
   "en": "The result was surprising.",
   "tr": "Sonuç şaşırtıcıydı.",
   "de": "Das Ergebnis war überraschend.",
   "es": "El resultado fue sorprendente.",
-  "fr": "Le résultat était surprenant."
+  "fr": "Le résultat était surprenant.",
+  "ar": "كانت النتيجة مفاجئة."
  },
  "difference": {
   "en": "What is the difference?",
   "tr": "Fark nedir?",
   "de": "Was ist der Unterschied?",
   "es": "¿Cuál es la diferencia?",
-  "fr": "Quelle est la différence ?"
+  "fr": "Quelle est la différence ?",
+  "ar": "ما الفرق؟"
  },
  "similarity": {
   "en": "There is a similarity between them.",
@@ -2699,147 +3076,168 @@
   "tr": "Tutar çok yüksek.",
   "de": "Die Menge ist zu hoch.",
   "es": "La cantidad es demasiado alta.",
-  "fr": "La quantité est trop élevée."
+  "fr": "La quantité est trop élevée.",
+  "ar": "المبلغ مرتفع جدا."
  },
  "number": {
   "en": "What is your phone number?",
   "tr": "Telefon numaran nedir?",
   "de": "Wie lautet deine Telefonnummer?",
   "es": "¿Cuál es tu número de teléfono?",
-  "fr": "Quel est ton numéro de téléphone ?"
+  "fr": "Quel est ton numéro de téléphone ?",
+  "ar": "ما رقم هاتفك؟"
  },
  "percent": {
   "en": "Fifty percent of the students passed.",
   "tr": "Öğrencilerin yüzde ellisi geçti.",
   "de": "Fünfzig Prozent der Schüler haben bestanden.",
   "es": "El cincuenta por ciento de los estudiantes aprobó.",
-  "fr": "Cinquante pour cent des élèves ont réussi."
+  "fr": "Cinquante pour cent des élèves ont réussi.",
+  "ar": "نجح خمسون بالمئة من الطلاب."
  },
  "whole": {
   "en": "I ate the whole cake.",
   "tr": "Pastanın hepsini yedim.",
   "de": "Ich habe den ganzen Kuchen gegessen.",
   "es": "Me comí el pastel entero.",
-  "fr": "J'ai mangé le gâteau entier."
+  "fr": "J'ai mangé le gâteau entier.",
+  "ar": "أكلت الكعكة كاملة."
  },
  "piece": {
   "en": "Would you like a piece of cake?",
   "tr": "Bir parça pasta ister misin?",
   "de": "Möchtest du ein Stück Kuchen?",
   "es": "¿Quieres una pieza de pastel?",
-  "fr": "Veux-tu un morceau de gâteau ?"
+  "fr": "Veux-tu un morceau de gâteau ?",
+  "ar": "هل تريد قطعة كعك؟"
  },
  "kind": {
   "en": "What kind of music do you like?",
   "tr": "Ne tür müzik seversin?",
   "de": "Welche Art von Musik magst du?",
   "es": "¿Qué tipo de música te gusta?",
-  "fr": "Quelle sorte de musique aimes-tu ?"
+  "fr": "Quelle sorte de musique aimes-tu ?",
+  "ar": "ما نوع الموسيقى التي تحبها؟"
  },
  "place": {
   "en": "This is a quiet place.",
   "tr": "Burası sakin bir yer.",
   "de": "Das ist ein ruhiger Ort.",
   "es": "Este es un lugar tranquilo.",
-  "fr": "C'est un lieu calme."
+  "fr": "C'est un lieu calme.",
+  "ar": "هذا مكان هادئ."
  },
  "border": {
   "en": "The border is closed at night.",
   "tr": "Sınır geceleri kapalı.",
   "de": "Die Grenze ist nachts geschlossen.",
   "es": "La frontera está cerrada por la noche.",
-  "fr": "La frontière est fermée la nuit."
+  "fr": "La frontière est fermée la nuit.",
+  "ar": "الحدود مغلقة في الليل."
  },
  "history": {
   "en": "I love reading about history.",
   "tr": "Tarih hakkında okumayı seviyorum.",
   "de": "Ich lese gern über Geschichte.",
   "es": "Me encanta leer sobre historia.",
-  "fr": "J'aime lire sur l'histoire."
+  "fr": "J'aime lire sur l'histoire.",
+  "ar": "أحب قراءة التاريخ."
  },
  "culture": {
   "en": "Every country has its own culture.",
   "tr": "Her ülkenin kendi kültürü vardır.",
   "de": "Jedes Land hat seine eigene Kultur.",
   "es": "Cada país tiene su propia cultura.",
-  "fr": "Chaque pays a sa propre culture."
+  "fr": "Chaque pays a sa propre culture.",
+  "ar": "لكل بلد ثقافته."
  },
  "tradition": {
   "en": "This is an old tradition.",
   "tr": "Bu eski bir gelenektir.",
   "de": "Das ist eine alte Tradition.",
   "es": "Esta es una tradición antigua.",
-  "fr": "C'est une vieille tradition."
+  "fr": "C'est une vieille tradition.",
+  "ar": "هذا تقليد قديم."
  },
  "religion": {
   "en": "Religion is important for many people.",
   "tr": "Din birçok insan için önemlidir.",
   "de": "Religion ist für viele Menschen wichtig.",
   "es": "La religión es importante para muchas personas.",
-  "fr": "La religion est importante pour beaucoup de gens."
+  "fr": "La religion est importante pour beaucoup de gens.",
+  "ar": "الدين مهم لكثير من الناس."
  },
  "art": {
   "en": "She studies art.",
   "tr": "O sanat okuyor.",
   "de": "Sie studiert Kunst.",
   "es": "Ella estudia arte.",
-  "fr": "Elle étudie l'art."
+  "fr": "Elle étudie l'art.",
+  "ar": "هي تدرس الفن."
  },
  "writer": {
   "en": "He is a famous writer.",
   "tr": "O ünlü bir yazar.",
   "de": "Er ist ein berühmter Schriftsteller.",
   "es": "Él es un escritor famoso.",
-  "fr": "C'est un écrivain célèbre."
+  "fr": "C'est un écrivain célèbre.",
+  "ar": "هو كاتب مشهور."
  },
  "novel": {
   "en": "I am reading a new novel.",
   "tr": "Yeni bir roman okuyorum.",
   "de": "Ich lese gerade einen neuen Roman.",
   "es": "Estoy leyendo una novela nueva.",
-  "fr": "Je lis un nouveau roman."
+  "fr": "Je lis un nouveau roman.",
+  "ar": "أقرأ رواية جديدة."
  },
  "poem": {
   "en": "She wrote a beautiful poem.",
   "tr": "O güzel bir şiir yazdı.",
   "de": "Sie hat ein schönes Gedicht geschrieben.",
   "es": "Ella escribió un poema hermoso.",
-  "fr": "Elle a écrit un beau poème."
+  "fr": "Elle a écrit un beau poème.",
+  "ar": "كتبت قصيدة جميلة."
  },
  "newspaper": {
   "en": "My father reads the newspaper.",
   "tr": "Babam gazete okur.",
   "de": "Mein Vater liest die Zeitung.",
   "es": "Mi padre lee el periódico.",
-  "fr": "Mon père lit le journal."
+  "fr": "Mon père lit le journal.",
+  "ar": "أبي يقرأ الجريدة."
  },
  "internet": {
   "en": "I use the internet every day.",
   "tr": "Her gün interneti kullanırım.",
   "de": "Ich benutze jeden Tag das Internet.",
   "es": "Uso internet todos los días.",
-  "fr": "J'utilise internet tous les jours."
+  "fr": "J'utilise internet tous les jours.",
+  "ar": "أستخدم الإنترنت كل يوم."
  },
  "message": {
   "en": "I got a message from him.",
   "tr": "Ondan bir mesaj aldım.",
   "de": "Ich habe eine Mitteilung von ihm bekommen.",
   "es": "Recibí un mensaje suyo.",
-  "fr": "J'ai reçu un message de lui."
+  "fr": "J'ai reçu un message de lui.",
+  "ar": "وصلتني رسالة منه."
  },
  "password": {
   "en": "I forgot my password.",
   "tr": "Şifremi unuttum.",
   "de": "Ich habe mein Passwort vergessen.",
   "es": "Olvidé mi contraseña.",
-  "fr": "J'ai oublié mon mot de passe."
+  "fr": "J'ai oublié mon mot de passe.",
+  "ar": "نسيت كلمة المرور."
  },
  "camera": {
   "en": "My phone has a good camera.",
   "tr": "Telefonumun iyi bir kamerası var.",
   "de": "Mein Handy hat eine gute Kamera.",
   "es": "Mi teléfono tiene una buena cámara.",
-  "fr": "Mon téléphone a une bonne caméra."
+  "fr": "Mon téléphone a une bonne caméra.",
+  "ar": "هاتفي فيه كاميرا جيدة."
  },
  "excellent": {
   "en": "Your work is excellent.",
@@ -34293,7 +34691,8 @@
  "clearly": {
   "en": "He speaks very clearly.",
   "tr": "O çok açık konuşuyor.",
-  "de": "Er spricht sehr deutlich."
+  "de": "Er spricht sehr deutlich.",
+  "ar": "هو يتكلم بوضوح تام."
  },
  "explain": {
   "en": "Can you explain this to me?",
@@ -34313,12 +34712,14 @@
  "address": {
   "en": "What is your address?",
   "tr": "Adresin nedir?",
-  "de": "Wie lautet deine Adresse?"
+  "de": "Wie lautet deine Adresse?",
+  "ar": "ما عنوانك؟"
  },
  "heavy": {
   "en": "This bag is very heavy.",
   "tr": "Bu çanta çok ağır.",
-  "de": "Diese Tasche ist sehr schwer."
+  "de": "Diese Tasche ist sehr schwer.",
+  "ar": "هذه الحقيبة ثقيلة جدا."
  },
  "agent": {
   "en": "He works as a travel agent.",
@@ -34380,7 +34781,8 @@
  "between": {
   "en": "The shop is between the bank and the school.",
   "tr": "Dükkan banka ile okulun arasında.",
-  "de": "Das Geschäft liegt zwischen der Bank und der Schule."
+  "de": "Das Geschäft liegt zwischen der Bank und der Schule.",
+  "ar": "المحل بين البنك والمدرسة."
  },
  "among": {
   "en": "She is among the best students.",
@@ -34395,7 +34797,8 @@
  "behind": {
   "en": "The dog is behind the door.",
   "tr": "Köpek kapının arkasında.",
-  "de": "Der Hund ist hinter der Tür."
+  "de": "Der Hund ist hinter der Tür.",
+  "ar": "الكلب خلف الباب."
  },
  "increase": {
   "en": "Prices increase every year.",
@@ -34420,12 +34823,14 @@
  "fire": {
   "en": "The fire is very hot.",
   "tr": "Ateş çok sıcak.",
-  "de": "Das Feuer ist sehr heiß."
+  "de": "Das Feuer ist sehr heiß.",
+  "ar": "النار حارة جدا."
  },
  "lawyer": {
   "en": "My uncle is a lawyer.",
   "tr": "Amcam bir avukat.",
-  "de": "Mein Onkel ist Anwalt."
+  "de": "Mein Onkel ist Anwalt.",
+  "ar": "عمي محام."
  },
  "attorney": {
   "en": "The attorney spoke to the judge.",
@@ -34440,7 +34845,8 @@
  "leave": {
   "en": "We leave at seven.",
   "tr": "Yedide yola çıkıyoruz.",
-  "de": "Wir verlassen das Haus um sieben Uhr."
+  "de": "Wir verlassen das Haus um sieben Uhr.",
+  "ar": "نغادر في السابعة."
  },
  "few": {
   "en": "I have a few friends here.",
@@ -34455,7 +34861,8 @@
  "leg": {
   "en": "My leg hurts.",
   "tr": "Bacağım ağrıyor.",
-  "de": "Mein Bein tut weh."
+  "de": "Mein Bein tut weh.",
+  "ar": "ساقي تؤلمني."
  },
  "care": {
   "en": "She takes care of her mother.",
@@ -34465,12 +34872,14 @@
  "look": {
   "en": "Look at this picture.",
   "tr": "Şu resme bak.",
-  "de": "Sieh dir dieses Bild an."
+  "de": "Sieh dir dieses Bild an.",
+  "ar": "انظر إلى هذه الصورة."
  },
  "bank": {
   "en": "I go to the bank on Monday.",
   "tr": "Pazartesi bankaya giderim.",
-  "de": "Am Montag gehe ich zur Bank."
+  "de": "Am Montag gehe ich zur Bank.",
+  "ar": "أذهب إلى البنك يوم الاثنين."
  },
  "bar": {
   "en": "We met at a bar.",
@@ -34495,14 +34904,16 @@
  "begin": {
   "en": "The lesson begins at nine.",
   "tr": "Ders dokuzda başlıyor.",
-  "de": "Der Unterricht beginnt um neun Uhr."
+  "de": "Der Unterricht beginnt um neun Uhr.",
+  "ar": "الدرس يبدأ في التاسعة."
  },
  "baby": {
   "en": "The baby is sleeping.",
   "tr": "Bebek uyuyor.",
   "de": "Das Baby schläft.",
   "es": "El bebé está durmiendo.",
-  "fr": "Le bébé dort."
+  "fr": "Le bébé dort.",
+  "ar": "الرضيع نائم."
  },
  "determine": {
   "en": "We must determine the cause.",
@@ -34562,7 +34973,8 @@
  "find": {
   "en": "I find this book very useful.",
   "tr": "Bu kitabı çok faydalı buluyorum.",
-  "de": "Ich finde dieses Buch sehr nützlich."
+  "de": "Ich finde dieses Buch sehr nützlich.",
+  "ar": "أجد هذا الكتاب مفيدا جدا."
  },
  "growth": {
   "en": "The growth of the city is fast.",
@@ -34609,7 +35021,8 @@
  "draw": {
   "en": "Can you draw a cat?",
   "tr": "Bir kedi çizebilir misin?",
-  "de": "Kannst du eine Katze zeichnen?"
+  "de": "Kannst du eine Katze zeichnen?",
+  "ar": "هل تستطيع أن ترسم قطة؟"
  },
  "kid": {
   "en": "The kid is playing in the garden.",
@@ -34691,7 +35104,8 @@
  "deep": {
   "en": "The lake is very deep.",
   "tr": "Göl çok derin.",
-  "de": "Der See ist sehr tief."
+  "de": "Der See ist sehr tief.",
+  "ar": "البحيرة عميقة جدا."
  },
  "course": {
   "en": "I take an English course.",
@@ -34731,7 +35145,8 @@
  "east": {
   "en": "The sun rises in the east.",
   "tr": "Güneş doğudan doğar.",
-  "de": "Die Sonne geht im Osten auf."
+  "de": "Die Sonne geht im Osten auf.",
+  "ar": "الشمس تشرق من الشرق."
  },
  "fill": {
   "en": "Fill the glass with water.",
@@ -34751,7 +35166,8 @@
  "hear": {
   "en": "I can't hear you.",
   "tr": "Seni duyamıyorum.",
-  "de": "Ich kann dich nicht hören."
+  "de": "Ich kann dich nicht hören.",
+  "ar": "لا أستطيع أن أسمعك."
  },
  "fall": {
   "en": "Don't fall from the chair.",
@@ -34815,19 +35231,22 @@
   "tr": "Erkek çocuk dokuz yaşında.",
   "de": "Der Junge ist neun Jahre alt.",
   "es": "El niño tiene nueve años.",
-  "fr": "Le garçon a neuf ans."
+  "fr": "Le garçon a neuf ans.",
+  "ar": "الولد عمره تسع سنوات."
  },
  "brother": {
   "en": "My brother lives in Germany.",
   "tr": "Kardeşim Almanya'da yaşıyor.",
   "de": "Mein Bruder wohnt in Deutschland.",
   "es": "Mi hermano vive en Alemania.",
-  "fr": "Mon frère habite en Allemagne."
+  "fr": "Mon frère habite en Allemagne.",
+  "ar": "أخي يعيش في ألمانيا."
  },
  "early": {
   "en": "I wake up early.",
   "tr": "Erken kalkarım.",
-  "de": "Ich stehe früh auf."
+  "de": "Ich stehe früh auf.",
+  "ar": "أستيقظ مبكرا."
  },
  "impact": {
   "en": "The film had a big impact on me.",
@@ -34844,12 +35263,14 @@
  "around": {
   "en": "They sit around the table.",
   "tr": "Masanın etrafında oturuyorlar.",
-  "de": "Sie sitzen um den Tisch."
+  "de": "Sie sitzen um den Tisch.",
+  "ar": "نمشي حول البحيرة."
  },
  "home": {
   "en": "I am at home now.",
   "tr": "Şu an evdeyim.",
-  "de": "Ich gehe jetzt heim."
+  "de": "Ich gehe jetzt heim.",
+  "ar": "أنا في المنزل الآن."
  },
  "marriage": {
   "en": "Their marriage is happy.",
@@ -34908,7 +35329,8 @@
   "tr": "Bir fincan kahve içerim.",
   "de": "Ich trinke eine Tasse Kaffee.",
   "es": "Bebo una taza de café.",
-  "fr": "Je bois une tasse de café."
+  "fr": "Je bois une tasse de café.",
+  "ar": "أشرب فنجان قهوة."
  },
  "firm": {
   "en": "He works for a law firm.",
@@ -34933,7 +35355,8 @@
  "late": {
   "en": "I am late for school.",
   "tr": "Okula geç kaldım.",
-  "de": "Ich komme zu spät zur Schule."
+  "de": "Ich komme zu spät zur Schule.",
+  "ar": "أنا متأخر عن المدرسة."
  },
  "development": {
   "en": "The development of the town is fast.",
@@ -34958,7 +35381,8 @@
  "large": {
   "en": "It is a large room.",
   "tr": "Bu geniş bir oda.",
-  "de": "Es ist ein großes Zimmer."
+  "de": "Es ist ein großes Zimmer.",
+  "ar": "هذه غرفة واسعة."
  },
  "fact": {
   "en": "That is a fact.",
@@ -34968,7 +35392,8 @@
  "back": {
   "en": "I will be back soon.",
   "tr": "Yakında geri döneceğim.",
-  "de": "Ich bin bald zurück."
+  "de": "Ich bin bald zurück.",
+  "ar": "ظهري يؤلمني."
  },
  "bring": {
   "en": "Bring your friend to the party.",
@@ -34983,7 +35408,8 @@
  "enter": {
   "en": "Please enter the room.",
   "tr": "Lütfen odaya girin.",
-  "de": "Bitte betritt den Raum."
+  "de": "Bitte betritt den Raum.",
+  "ar": "ادخل الغرفة من فضلك."
  },
  "go": {
   "en": "Let's go home.",
@@ -35008,32 +35434,38 @@
  "group": {
   "en": "We study in a group.",
   "tr": "Bir grup halinde çalışıyoruz.",
-  "de": "Wir lernen in einer Gruppe."
+  "de": "Wir lernen in einer Gruppe.",
+  "ar": "ندرس في مجموعة."
  },
  "laugh": {
   "en": "They laugh at his jokes.",
   "tr": "Onun fıkralarına gülüyorlar.",
-  "de": "Sie lachen über seine Witze."
+  "de": "Sie lachen über seine Witze.",
+  "ar": "هم يضحكون على نكاته."
  },
  "about": {
   "en": "This book is about animals.",
   "tr": "Bu kitap hayvanlar hakkında.",
-  "de": "Dieses Buch ist über Tiere."
+  "de": "Dieses Buch ist über Tiere.",
+  "ar": "هذا الكتاب عن الحيوانات."
  },
  "great": {
   "en": "That is a great idea.",
   "tr": "Bu harika bir fikir.",
-  "de": "Das ist eine großartige Idee."
+  "de": "Das ist eine großartige Idee.",
+  "ar": "هذه فكرة رائعة."
  },
  "disease": {
   "en": "This disease is dangerous.",
   "tr": "Bu hastalık tehlikeli.",
-  "de": "Diese Krankheit ist gefährlich."
+  "de": "Diese Krankheit ist gefährlich.",
+  "ar": "هذا المرض خطير."
  },
  "air": {
   "en": "The air is fresh here.",
   "tr": "Burada hava temiz.",
-  "de": "Die Luft ist hier frisch."
+  "de": "Die Luft ist hier frisch.",
+  "ar": "الهواء نقي هنا."
  },
  "imagine": {
   "en": "Imagine you are on a beach.",
@@ -35043,12 +35475,14 @@
  "animal": {
   "en": "The cat is a small animal.",
   "tr": "Kedi küçük bir hayvandır.",
-  "de": "Die Katze ist ein kleines Tier."
+  "de": "Die Katze ist ein kleines Tier.",
+  "ar": "القطة حيوان أليف."
  },
  "every": {
   "en": "I call my mother every day.",
   "tr": "Annemi her gün ararım.",
-  "de": "Ich rufe jeden Tag meine Mutter an."
+  "de": "Ich rufe jeden Tag meine Mutter an.",
+  "ar": "أتصل بأمي كل يوم."
  },
  "each": {
   "en": "Each student has a book.",
@@ -35118,7 +35552,8 @@
  "inside": {
   "en": "The cat is inside the house.",
   "tr": "Kedi evin içinde.",
-  "de": "Die Katze bleibt innen im Haus."
+  "de": "Die Katze bleibt innen im Haus.",
+  "ar": "القطة داخل البيت."
  },
  "into": {
   "en": "He walked into the room.",
@@ -35133,7 +35568,8 @@
  "light": {
   "en": "Turn on the light.",
   "tr": "Işığı aç.",
-  "de": "Mach das Licht an."
+  "de": "Mach das Licht an.",
+  "ar": "أشعل الضوء."
  },
  "let": {
   "en": "Let me help you.",
@@ -35175,7 +35611,8 @@
  "first": {
   "en": "This is my first visit.",
   "tr": "Bu benim ilk ziyaretim.",
-  "de": "Das ist mein erster Besuch."
+  "de": "Das ist mein erster Besuch.",
+  "ar": "هذه زيارتي الأولى."
  },
  "believe": {
   "en": "I believe you.",
@@ -35185,12 +35622,14 @@
  "human": {
   "en": "Every human needs water.",
   "tr": "Her insanın suya ihtiyacı var.",
-  "de": "Jeder Mensch braucht Wasser."
+  "de": "Jeder Mensch braucht Wasser.",
+  "ar": "كل إنسان يحتاج إلى الماء."
  },
  "build": {
   "en": "They build houses.",
   "tr": "Evler inşa ediyorlar.",
-  "de": "Sie bauen Häuser."
+  "de": "Sie bauen Häuser.",
+  "ar": "هم يبنون البيوت."
  },
  "business": {
   "en": "He has a small business.",
@@ -35210,7 +35649,8 @@
  "allow": {
   "en": "They don't allow dogs here.",
   "tr": "Burada köpeklere izin vermiyorlar.",
-  "de": "Hunde sind hier nicht erlaubt."
+  "de": "Hunde sind hier nicht erlaubt.",
+  "ar": "لا يسمحون بالكلاب هنا."
  },
  "ability": {
   "en": "She has the ability to learn fast.",
@@ -35237,7 +35677,8 @@
  "blood": {
   "en": "Blood is red.",
   "tr": "Kan kırmızıdır.",
-  "de": "Blut ist rot."
+  "de": "Blut ist rot.",
+  "ar": "الدم أحمر."
  },
  "cancer": {
   "en": "Cancer research is important.",
@@ -35247,7 +35688,8 @@
  "close": {
   "en": "Please close the door.",
   "tr": "Lütfen kapıyı kapat.",
-  "de": "Bitte schließ die Tür."
+  "de": "Bitte schließ die Tür.",
+  "ar": "أغلق الباب من فضلك."
  },
  "character": {
   "en": "He is a strong character.",
@@ -35257,7 +35699,8 @@
  "dark": {
   "en": "It is dark outside.",
   "tr": "Dışarısı karanlık.",
-  "de": "Draußen ist es dunkel."
+  "de": "Draußen ist es dunkel.",
+  "ar": "المكان مظلم في الخارج."
  },
  "decide": {
   "en": "I can't decide.",
@@ -35274,7 +35717,8 @@
  "against": {
   "en": "We played against them.",
   "tr": "Onlara karşı oynadık.",
-  "de": "Wir haben gegen sie gespielt."
+  "de": "Wir haben gegen sie gespielt.",
+  "ar": "نلعب ضد فريقهم."
  },
  "compare": {
   "en": "Compare these two books.",
@@ -35284,12 +35728,14 @@
  "across": {
   "en": "He lives across the street.",
   "tr": "O, sokağın karşısında yaşıyor.",
-  "de": "Er wohnt direkt gegenüber."
+  "de": "Er wohnt direkt gegenüber.",
+  "ar": "نعبر الجسر."
  },
  "card": {
   "en": "I paid by card.",
   "tr": "Kartla ödedim.",
-  "de": "Ich habe mit Karte bezahlt."
+  "de": "Ich habe mit Karte bezahlt.",
+  "ar": "دفعت بالبطاقة."
  },
  "join": {
   "en": "Join us for dinner.",
@@ -35299,12 +35745,14 @@
  "agree": {
   "en": "I agree with you.",
   "tr": "Seninle aynı fikirdeyim.",
-  "de": "Ich stimme dir zu."
+  "de": "Ich stimme dir zu.",
+  "ar": "أنا أوافقك."
  },
  "fight": {
   "en": "They fight all the time.",
   "tr": "Her zaman kavga ediyorlar.",
-  "de": "Sie streiten ständig."
+  "de": "Sie streiten ständig.",
+  "ar": "هم يتشاجرون طوال الوقت."
  },
  "lose": {
   "en": "Don't lose your keys.",
@@ -35349,7 +35797,8 @@
  "cut": {
   "en": "Cut the bread, please.",
   "tr": "Ekmeği kes, lütfen.",
-  "de": "Schneide bitte das Brot."
+  "de": "Schneide bitte das Brot.",
+  "ar": "اقطع الخبز من فضلك."
  },
  "discover": {
   "en": "Scientists discover new things.",
@@ -35359,31 +35808,36 @@
  "enjoy": {
   "en": "I enjoy my work.",
   "tr": "İşimden keyif alıyorum.",
-  "de": "Ich genieße meine Arbeit."
+  "de": "Ich genieße meine Arbeit.",
+  "ar": "أستمتع بعملي."
  },
  "break": {
   "en": "Don't break the glass.",
   "tr": "Bardağı kırma.",
-  "de": "Zerbrich das Glas nicht."
+  "de": "Zerbrich das Glas nicht.",
+  "ar": "لا تكسر الكأس."
  },
  "girl": {
   "en": "The girl is reading a book.",
   "tr": "Kız kitap okuyor.",
   "de": "Das Mädchen liest ein Buch.",
   "es": "La niña está leyendo un libro.",
-  "fr": "La fille lit un livre."
+  "fr": "La fille lit un livre.",
+  "ar": "البنت تقرأ كتابا."
  },
  "daughter": {
   "en": "Their daughter is five years old.",
   "tr": "Kızları beş yaşında.",
   "de": "Ihre Tochter ist fünf Jahre alt.",
   "es": "Su hija tiene cinco años.",
-  "fr": "Leur fille a cinq ans."
+  "fr": "Leur fille a cinq ans.",
+  "ar": "ابنتهم عمرها خمس سنوات."
  },
  "church": {
   "en": "The church is very old.",
   "tr": "Kilise çok eski.",
-  "de": "Die Kirche ist sehr alt."
+  "de": "Die Kirche ist sehr alt.",
+  "ar": "الكنيسة قديمة جدا."
  },
  "anyone": {
   "en": "Does anyone know the answer?",
@@ -35398,7 +35852,8 @@
  "huge": {
   "en": "It is a huge house.",
   "tr": "Bu kocaman bir ev.",
-  "de": "Es ist ein riesiges Haus."
+  "de": "Es ist ein riesiges Haus.",
+  "ar": "هذا بيت ضخم."
  },
  "coach": {
   "en": "The coach is very strict.",
@@ -35408,12 +35863,14 @@
  "arm": {
   "en": "My arm is broken.",
   "tr": "Kolum kırık.",
-  "de": "Mein Arm ist gebrochen."
+  "de": "Mein Arm ist gebrochen.",
+  "ar": "ذراعي مكسورة."
  },
  "college": {
   "en": "She goes to college.",
   "tr": "O koleje gidiyor.",
-  "de": "Sie geht auf die Hochschule."
+  "de": "Sie geht auf die Hochschule.",
+  "ar": "هو يدرس في الكلية."
  },
  "conference": {
   "en": "The conference starts at nine.",
@@ -35433,7 +35890,8 @@
  "check": {
   "en": "Please check your email.",
   "tr": "Lütfen e-postanı kontrol et.",
-  "de": "Bitte überprüfe deine E-Mails."
+  "de": "Bitte überprüfe deine E-Mails.",
+  "ar": "تحقق من بريدك الإلكتروني."
  },
  "matter": {
   "en": "This is a serious matter.",
@@ -35455,7 +35913,8 @@
   "tr": "Kutu boş.",
   "de": "Die Kiste ist leer.",
   "es": "La caja está vacía.",
-  "fr": "La boîte est vide."
+  "fr": "La boîte est vide.",
+  "ar": "الصندوق فارغ."
  },
  "force": {
   "en": "The wind has a strong force.",
@@ -35475,12 +35934,14 @@
  "leader": {
   "en": "He is a strong leader.",
   "tr": "O güçlü bir lider.",
-  "de": "Er ist ein starker Anführer."
+  "de": "Er ist ein starker Anführer.",
+  "ar": "هو قائد الفريق."
  },
  "list": {
   "en": "Make a shopping list.",
   "tr": "Bir alışveriş listesi yap.",
-  "de": "Mach eine Einkaufsliste."
+  "de": "Mach eine Einkaufsliste.",
+  "ar": "اكتب قائمة مشتريات."
  },
  "article": {
   "en": "I read an interesting article.",
@@ -35549,7 +36010,8 @@
   "tr": "O mutfakta.",
   "de": "Sie ist in der Küche.",
   "es": "Ella está en la cocina.",
-  "fr": "Elle est dans la cuisine."
+  "fr": "Elle est dans la cuisine.",
+  "ar": "هي في المطبخ."
  },
  "manager": {
   "en": "The manager is in a meeting.",
@@ -35576,7 +36038,8 @@
  "almost": {
   "en": "I am almost ready.",
   "tr": "Neredeyse hazırım.",
-  "de": "Ich bin fast fertig."
+  "de": "Ich bin fast fertig.",
+  "ar": "وصلنا تقريبا."
  },
  "april": {
   "en": "My birthday is in April.",
@@ -35663,7 +36126,8 @@
  "learn": {
   "en": "I want to learn German.",
   "tr": "Almanca öğrenmek istiyorum.",
-  "de": "Ich möchte Deutsch lernen."
+  "de": "Ich möchte Deutsch lernen.",
+  "ar": "أريد أن أتعلم الألمانية."
  },
  "kill": {
   "en": "Don't kill the spider.",
@@ -35673,7 +36137,8 @@
  "die": {
   "en": "Plants die without water.",
   "tr": "Bitkiler susuz ölür.",
-  "de": "Pflanzen sterben ohne Wasser."
+  "de": "Pflanzen sterben ohne Wasser.",
+  "ar": "النباتات تموت بلا ماء."
  },
  "dead": {
   "en": "The battery is dead.",
@@ -35683,12 +36148,14 @@
  "death": {
   "en": "Death is a part of life.",
   "tr": "Ölüm hayatın bir parçasıdır.",
-  "de": "Der Tod ist ein Teil des Lebens."
+  "de": "Der Tod ist ein Teil des Lebens.",
+  "ar": "الموت جزء من الحياة."
  },
  "front": {
   "en": "He sits in the front row.",
   "tr": "O ön sırada oturuyor.",
-  "de": "Er sitzt vorne in der ersten Reihe."
+  "de": "Er sitzt vorne in der ersten Reihe.",
+  "ar": "السيارة أمام البيت."
  },
  "ago": {
   "en": "I saw him two days ago.",
@@ -35733,7 +36200,8 @@
  "finger": {
   "en": "I cut my finger.",
   "tr": "Parmağımı kestim.",
-  "de": "Ich habe mir in den Finger geschnitten."
+  "de": "Ich habe mir in den Finger geschnitten.",
+  "ar": "جرحت إصبعي."
  },
  "all right": {
   "en": "Is it all right if I sit here?",
@@ -35753,7 +36221,8 @@
  "color": {
   "en": "What color is your car?",
   "tr": "Arabanın rengi ne?",
-  "de": "Welche Farbe hat dein Auto?"
+  "de": "Welche Farbe hat dein Auto?",
+  "ar": "ما لونك المفضل؟"
  },
  "interview": {
   "en": "I have a job interview tomorrow.",
@@ -35765,7 +36234,8 @@
  "hair": {
   "en": "She has long hair.",
   "tr": "Onun uzun saçı var.",
-  "de": "Sie hat lange Haare."
+  "de": "Sie hat lange Haare.",
+  "ar": "لديها شعر طويل."
  },
  "just": {
   "en": "I just arrived.",
@@ -35785,12 +36255,14 @@
  "artist": {
   "en": "He is a famous artist.",
   "tr": "O ünlü bir sanatçı.",
-  "de": "Er ist ein berühmter Künstler."
+  "de": "Er ist ein berühmter Künstler.",
+  "ar": "هو فنان موهوب."
  },
  "buy": {
   "en": "I want to buy a new bag.",
   "tr": "Yeni bir çanta almak istiyorum.",
-  "de": "Ich möchte eine neue Tasche kaufen."
+  "de": "Ich möchte eine neue Tasche kaufen.",
+  "ar": "أريد أن أشتري حقيبة جديدة."
  },
  "defense": {
   "en": "The defense of our team is strong.",
@@ -35815,7 +36287,8 @@
  "eight": {
   "en": "The class starts at eight.",
   "tr": "Ders sekizde başlıyor.",
-  "de": "Der Unterricht beginnt um acht."
+  "de": "Der Unterricht beginnt um acht.",
+  "ar": "ثمانية طلاب هنا."
  },
  "level": {
   "en": "My English level is good.",
@@ -35845,7 +36318,8 @@
  "during": {
   "en": "I sleep during the flight.",
   "tr": "Uçuş sırasında uyurum.",
-  "de": "Ich schlafe während des Fluges."
+  "de": "Ich schlafe während des Fluges.",
+  "ar": "أقرأ أثناء الرحلة."
  },
  "gun": {
   "en": "The police have a gun.",
@@ -35860,7 +36334,8 @@
  "end": {
   "en": "The end of the film was sad.",
   "tr": "Filmin sonu üzücüydü.",
-  "de": "Das Ende des Films war traurig."
+  "de": "Das Ende des Films war traurig.",
+  "ar": "نهاية الفيلم كانت حزينة."
  },
  "last": {
   "en": "This is my last day here.",
@@ -35870,12 +36345,14 @@
  "after": {
   "en": "Call me after dinner.",
   "tr": "Akşam yemeğinden sonra beni ara.",
-  "de": "Ruf mich nach dem Abendessen an."
+  "de": "Ruf mich nach dem Abendessen an.",
+  "ar": "اتصل بي بعد العمل."
  },
  "ask": {
   "en": "Ask the teacher.",
   "tr": "Öğretmene sor.",
-  "de": "Frag den Lehrer."
+  "de": "Frag den Lehrer.",
+  "ar": "اسأل المعلم."
  },
  "issue": {
   "en": "This is an important issue.",
@@ -35941,7 +36418,8 @@
   "tr": "Otobüs dolu.",
   "de": "Der Bus ist voll.",
   "es": "El autobús está lleno.",
-  "fr": "Le bus est plein."
+  "fr": "Le bus est plein.",
+  "ar": "الحافلة ممتلئة."
  },
  "entire": {
   "en": "I read the entire book.",
@@ -35991,12 +36469,14 @@
  "again": {
   "en": "Please say it again.",
   "tr": "Lütfen tekrar söyle.",
-  "de": "Bitte sag es noch einmal."
+  "de": "Bitte sag es noch einmal.",
+  "ar": "قل ذلك مرة أخرى."
  },
  "clear": {
   "en": "The sky is clear today.",
   "tr": "Bugün gökyüzü açık.",
-  "de": "Der Himmel ist heute klar."
+  "de": "Der Himmel ist heute klar.",
+  "ar": "الجواب واضح."
  },
  "commercial": {
   "en": "It is a commercial building.",
@@ -36008,7 +36488,8 @@
   "tr": "Çocuk topa vuruyor.",
   "de": "Das Kind tritt den Ball.",
   "es": "El niño patea la pelota.",
-  "fr": "L'enfant frappe le ballon."
+  "fr": "L'enfant frappe le ballon.",
+  "ar": "الطفل يركل الكرة."
  },
  "collection": {
   "en": "She has a large book collection.",
@@ -36023,12 +36504,14 @@
  "hold": {
   "en": "Hold my bag, please.",
   "tr": "Çantamı tut, lütfen.",
-  "de": "Halte bitte meine Tasche."
+  "de": "Halte bitte meine Tasche.",
+  "ar": "أمسك حقيبتي من فضلك."
  },
  "keep": {
   "en": "Keep the change.",
   "tr": "Para üstü sende kalsın.",
-  "de": "Behalte das Wechselgeld."
+  "de": "Behalte das Wechselgeld.",
+  "ar": "احتفظ بالباقي."
  },
  "consumer": {
   "en": "Consumers want lower prices.",
@@ -36040,7 +36523,8 @@
  "fly": {
   "en": "Birds fly in the sky.",
   "tr": "Kuşlar gökyüzünde uçar.",
-  "de": "Vögel fliegen am Himmel."
+  "de": "Vögel fliegen am Himmel.",
+  "ar": "الطيور تطير في السماء."
  },
  "international": {
   "en": "It is an international airport.",
@@ -36070,7 +36554,8 @@
  "away": {
   "en": "He is away on a trip.",
   "tr": "O, seyahatte.",
-  "de": "Er ist gerade weg."
+  "de": "Er ist gerade weg.",
+  "ar": "هو بعيد في رحلة."
  },
  "expert": {
   "en": "She is an expert on history.",
@@ -36080,12 +36565,14 @@
  "long": {
   "en": "It is a long road.",
   "tr": "Bu uzun bir yol.",
-  "de": "Es ist eine lange Straße."
+  "de": "Es ist eine lange Straße.",
+  "ar": "هذا طريق طويل."
  },
  "free": {
   "en": "The entrance is free.",
   "tr": "Giriş ücretsiz.",
-  "de": "Der Eintritt ist frei."
+  "de": "Der Eintritt ist frei.",
+  "ar": "الدخول مجاني."
  },
  "base": {
   "en": "The base of the mountain is wide.",
@@ -36120,12 +36607,14 @@
  "give": {
   "en": "Give me a glass of water.",
   "tr": "Bana bir bardak su ver.",
-  "de": "Gib mir ein Glas Wasser."
+  "de": "Gib mir ein Glas Wasser.",
+  "ar": "أعطني كوب ماء."
  },
  "body": {
   "en": "Exercise is good for the body.",
   "tr": "Egzersiz vücut için iyidir.",
-  "de": "Sport ist gut für den Körper."
+  "de": "Sport ist gut für den Körper.",
+  "ar": "الرياضة مفيدة للجسم."
  },
  "either": {
   "en": "You can take either one.",
@@ -36137,7 +36626,8 @@
   "tr": "O bir yabancı dil konuşuyor.",
   "de": "Sie spricht eine ausländische Sprache.",
   "es": "Ella habla un idioma extranjero.",
-  "fr": "Elle parle une langue étrangère."
+  "fr": "Elle parle une langue étrangère.",
+  "ar": "هي تتكلم لغة أجنبية."
  },
  "catch": {
   "en": "Catch the ball!",
@@ -36154,17 +36644,20 @@
  "lie": {
   "en": "Don't tell a lie.",
   "tr": "Yalan söyleme.",
-  "de": "Erzähl keine Lüge."
+  "de": "Erzähl keine Lüge.",
+  "ar": "لا تقل كذبة."
  },
  "alone": {
   "en": "I live alone.",
   "tr": "Yalnız yaşıyorum.",
-  "de": "Ich wohne allein."
+  "de": "Ich wohne allein.",
+  "ar": "أعيش وحدي."
  },
  "can": {
   "en": "I can swim.",
   "tr": "Yüzebilirim.",
-  "de": "Ich kann schwimmen."
+  "de": "Ich kann schwimmen.",
+  "ar": "أستطيع السباحة."
  },
  "able": {
   "en": "He is able to speak three languages.",
@@ -36179,7 +36672,8 @@
  "make": {
   "en": "I make tea every morning.",
   "tr": "Her sabah çay yaparım.",
-  "de": "Jeden Morgen mache ich Tee."
+  "de": "Jeden Morgen mache ich Tee.",
+  "ar": "أصنع الشاي كل صباح."
  },
  "benefit": {
   "en": "Exercise has many benefits.",
@@ -36196,7 +36690,8 @@
  "half": {
   "en": "Half of the cake is gone.",
   "tr": "Pastanın yarısı bitti.",
-  "de": "Die Hälfte des Kuchens ist weg."
+  "de": "Die Hälfte des Kuchens ist weg.",
+  "ar": "ذهب نصف الكعكة."
  },
  "legal": {
   "en": "Is it legal to park here?",
@@ -36208,7 +36703,8 @@
   "tr": "Yaşın kaç?",
   "de": "Wie ist dein Alter?",
   "es": "¿Cuál es tu edad?",
-  "fr": "Quel âge as-tu ?"
+  "fr": "Quel âge as-tu ?",
+  "ar": "كم عمرك؟"
  },
  "lay": {
   "en": "Lay the baby in the bed.",
@@ -36218,7 +36714,8 @@
  "author": {
   "en": "The author wrote ten books.",
   "tr": "Yazar on kitap yazdı.",
-  "de": "Der Autor hat zehn Bücher geschrieben."
+  "de": "Der Autor hat zehn Bücher geschrieben.",
+  "ar": "المؤلف مشهور."
  },
  "board": {
   "en": "Write it on the board.",
@@ -36233,7 +36730,8 @@
  "local": {
   "en": "I buy local food.",
   "tr": "Yerel yiyecekler alırım.",
-  "de": "Ich kaufe lokale Lebensmittel."
+  "de": "Ich kaufe lokale Lebensmittel.",
+  "ar": "نأكل طعاما محليا."
  },
  "instead": {
   "en": "Drink water instead of juice.",
@@ -36243,12 +36741,14 @@
  "enough": {
   "en": "I have enough money.",
   "tr": "Yeterli param var.",
-  "de": "Ich habe genug Geld."
+  "de": "Ich habe genug Geld.",
+  "ar": "عندي مال كاف."
  },
  "adult": {
   "en": "Adults must pay for the ticket.",
   "tr": "Yetişkinler bilet için ödeme yapmalı.",
-  "de": "Erwachsene müssen für die Fahrkarte bezahlen."
+  "de": "Erwachsene müssen für die Fahrkarte bezahlen.",
+  "ar": "هذا فيلم للبالغين."
  },
  "authority": {
   "en": "The police have authority.",
@@ -36288,17 +36788,20 @@
  "above": {
   "en": "The picture is above the sofa.",
   "tr": "Resim kanepenin yukarısında.",
-  "de": "Das Bild hängt oben über dem Sofa."
+  "de": "Das Bild hängt oben über dem Sofa.",
+  "ar": "الصورة فوق السرير."
  },
  "high": {
   "en": "The wall is very high.",
   "tr": "Duvar çok yüksek.",
-  "de": "Die Mauer ist sehr hoch."
+  "de": "Die Mauer ist sehr hoch.",
+  "ar": "الجدار مرتفع جدا."
  },
  "face": {
   "en": "Wash your face.",
   "tr": "Yüzünü yıka.",
-  "de": "Wasch dir das Gesicht."
+  "de": "Wasch dir das Gesicht.",
+  "ar": "اغسل وجهك."
  },
  "hundred": {
   "en": "There are a hundred people here.",
@@ -36308,27 +36811,32 @@
  "century": {
   "en": "This house is a century old.",
   "tr": "Bu ev bir yüzyıllık.",
-  "de": "Dieses Haus ist ein Jahrhundert alt."
+  "de": "Dieses Haus ist ein Jahrhundert alt.",
+  "ar": "نحن في القرن الحادي والعشرين."
  },
  "already": {
   "en": "I already ate.",
   "tr": "Ben zaten yedim.",
-  "de": "Ich habe bereits gegessen."
+  "de": "Ich habe bereits gegessen.",
+  "ar": "أنهيت بالفعل."
  },
  "floor": {
   "en": "The floor is clean.",
   "tr": "Zemin temiz.",
-  "de": "Der Boden ist sauber."
+  "de": "Der Boden ist sauber.",
+  "ar": "الأرضية نظيفة."
  },
  "ground": {
   "en": "The ball is on the ground.",
   "tr": "Top yerde.",
-  "de": "Der Ball liegt auf dem Boden."
+  "de": "Der Ball liegt auf dem Boden.",
+  "ar": "الأولاد يجلسون على الأرض."
  },
  "hard": {
   "en": "This exercise is hard.",
   "tr": "Bu alıştırma zor.",
-  "de": "Diese Übung ist hart."
+  "de": "Diese Übung ist hart.",
+  "ar": "هذا التمرين صعب."
  },
  "unit": {
   "en": "This unit has ten lessons.",
@@ -36353,17 +36861,20 @@
  "single": {
   "en": "I am a single child.",
   "tr": "Ben tek çocuğum.",
-  "de": "Ich bin ein einzelnes Kind."
+  "de": "Ich bin ein einzelnes Kind.",
+  "ar": "هو أعزب."
  },
  "sing": {
   "en": "I like to sing in the shower.",
   "tr": "Duşta şarkı söylemeyi severim.",
-  "de": "Ich singe gern unter der Dusche."
+  "de": "Ich singe gern unter der Dusche.",
+  "ar": "أحب أن أغني."
  },
  "moment": {
   "en": "Wait a moment, please.",
   "tr": "Bir an bekle, lütfen.",
-  "de": "Warte bitte einen Moment."
+  "de": "Warte bitte einen Moment.",
+  "ar": "انتظر لحظة."
  },
  "yarn": {
   "en": "She knits with red yarn.",
@@ -36403,7 +36914,8 @@
  "why": {
   "en": "Why are you late?",
   "tr": "Neden geç kaldın?",
-  "de": "Warum kommst du zu spät?"
+  "de": "Warum kommst du zu spät?",
+  "ar": "لماذا أنت متأخر؟"
  },
  "throughout": {
   "en": "It rained throughout the day.",
@@ -36423,7 +36935,8 @@
  "record": {
   "en": "I record my voice.",
   "tr": "Sesimi kaydediyorum.",
-  "de": "Ich zeichne meine Stimme auf."
+  "de": "Ich zeichne meine Stimme auf.",
+  "ar": "هذا تسجيل جيد."
  },
  "option": {
   "en": "You have two options.",
@@ -36433,7 +36946,8 @@
  "system": {
   "en": "The system is very simple.",
   "tr": "Sistem çok basit.",
-  "de": "Das System ist sehr einfach."
+  "de": "Das System ist sehr einfach.",
+  "ar": "هذا نظام جديد."
  },
  "property": {
   "en": "He owns a lot of property.",
@@ -36473,7 +36987,8 @@
  "okay": {
   "en": "Is it okay if I open the window?",
   "tr": "Pencereyi açsam olur mu?",
-  "de": "Ist es okay, wenn ich das Fenster öffne?"
+  "de": "Ist es okay, wenn ich das Fenster öffne?",
+  "ar": "هل يناسبك أن أفتح النافذة؟"
  },
  "require": {
   "en": "This job requires patience.",
@@ -36483,7 +36998,8 @@
  "worker": {
   "en": "The worker is very tired.",
   "tr": "İşçi çok yorgun.",
-  "de": "Der Arbeiter ist sehr müde."
+  "de": "Der Arbeiter ist sehr müde.",
+  "ar": "العامل متعب."
  },
  "response": {
   "en": "I am waiting for your response.",
@@ -36503,7 +37019,8 @@
  "safe": {
   "en": "The city is very safe.",
   "tr": "Şehir çok güvenli.",
-  "de": "Die Stadt ist sehr sicher."
+  "de": "Die Stadt ist sehr sicher.",
+  "ar": "هذا المكان آمن."
  },
  "off": {
   "en": "Turn off the light.",
@@ -36513,7 +37030,8 @@
  "style": {
   "en": "I like your style.",
   "tr": "Tarzını beğeniyorum.",
-  "de": "Mir gefällt dein Stil."
+  "de": "Mir gefällt dein Stil.",
+  "ar": "أحب أسلوبها."
  },
  "subject": {
   "en": "My favorite subject is history.",
@@ -36538,7 +37056,8 @@
  "strong": {
   "en": "He is very strong.",
   "tr": "O çok güçlü.",
-  "de": "Er ist sehr stark."
+  "de": "Er ist sehr stark.",
+  "ar": "هو رجل قوي."
  },
  "toward": {
   "en": "She walks toward the door.",
@@ -36568,7 +37087,8 @@
  "visit": {
   "en": "I will visit my aunt.",
   "tr": "Teyzemi ziyaret edeceğim.",
-  "de": "Ich werde meine Tante besuchen."
+  "de": "Ich werde meine Tante besuchen.",
+  "ar": "زيارتك أسعدتنا."
  },
  "recently": {
   "en": "I recently moved here.",
@@ -36583,7 +37103,8 @@
  "south": {
   "en": "The weather is warm in the south.",
   "tr": "Güneyde hava ılıktır.",
-  "de": "Im Süden ist das Wetter warm."
+  "de": "Im Süden ist das Wetter warm.",
+  "ar": "نسافر إلى الجنوب في الشتاء."
  },
  "prove": {
   "en": "You must prove it.",
@@ -36608,17 +37129,20 @@
  "plant": {
   "en": "Water the plant every day.",
   "tr": "Bitkiyi her gün sula.",
-  "de": "Gieß die Pflanze jeden Tag."
+  "de": "Gieß die Pflanze jeden Tag.",
+  "ar": "أسقي النبات كل يوم."
  },
  "pass": {
   "en": "Did you pass the exam?",
   "tr": "Sınavı geçtin mi?",
-  "de": "Hast du die Prüfung bestanden?"
+  "de": "Hast du die Prüfung bestanden?",
+  "ar": "اجتاز الامتحان."
  },
  "party": {
   "en": "We have a party on Saturday.",
   "tr": "Cumartesi bir partimiz var.",
-  "de": "Am Samstag haben wir eine Party."
+  "de": "Am Samstag haben wir eine Party.",
+  "ar": "نذهب إلى حفلة الليلة."
  },
  "sort": {
   "en": "What sort of music do you like?",
@@ -36640,7 +37164,8 @@
  "miss": {
   "en": "I miss my friends.",
   "tr": "Arkadaşlarımı özlüyorum.",
-  "de": "Ich vermisse meine Freunde."
+  "de": "Ich vermisse meine Freunde.",
+  "ar": "أشتاق إلى أصدقائي."
  },
  "mission": {
   "en": "The mission was successful.",
@@ -36665,17 +37190,20 @@
  "really": {
   "en": "I really like this song.",
   "tr": "Bu şarkıyı gerçekten seviyorum.",
-  "de": "Ich mag dieses Lied wirklich."
+  "de": "Ich mag dieses Lied wirklich.",
+  "ar": "أنا حقا متعب."
  },
  "season": {
   "en": "Summer is my favorite season.",
   "tr": "Yaz en sevdiğim mevsim.",
-  "de": "Der Sommer ist meine Lieblingsjahreszeit."
+  "de": "Der Sommer ist meine Lieblingsjahreszeit.",
+  "ar": "الصيف فصل حار."
  },
  "say": {
   "en": "What did you say?",
   "tr": "Ne dedin?",
-  "de": "Was hast du gesagt?"
+  "de": "Was hast du gesagt?",
+  "ar": "ماذا قلت؟"
  },
  "seek": {
   "en": "They seek help.",
@@ -36710,12 +37238,14 @@
  "travel": {
   "en": "I love to travel.",
   "tr": "Seyahat etmeyi severim.",
-  "de": "Ich reise gern."
+  "de": "Ich reise gern.",
+  "ar": "أحب أن أسافر."
  },
  "without": {
   "en": "I drink tea without sugar.",
   "tr": "Çayı şekersiz içerim.",
-  "de": "Ich trinke Tee ohne Zucker."
+  "de": "Ich trinke Tee ohne Zucker.",
+  "ar": "أشرب القهوة بدون سكر."
  },
  "much": {
   "en": "I don't have much time.",
@@ -36740,44 +37270,52 @@
  "wear": {
   "en": "I wear a coat in winter.",
   "tr": "Kışın mont giyerim.",
-  "de": "Im Winter trage ich einen Mantel."
+  "de": "Im Winter trage ich einen Mantel.",
+  "ar": "هي تلبس معطفا أسود."
  },
  "watch": {
   "en": "I watch a film at night.",
   "tr": "Geceleri bir film izlerim.",
   "de": "Abends schaue ich mir einen Film an.",
   "es": "Veo una película por la noche.",
-  "fr": "Je regarde un film le soir."
+  "fr": "Je regarde un film le soir.",
+  "ar": "أشاهد فيلما في الليل."
  },
  "soon": {
   "en": "I will be home soon.",
   "tr": "Yakında evde olacağım.",
-  "de": "Ich bin bald zu Hause."
+  "de": "Ich bin bald zu Hause.",
+  "ar": "سنصل قريبا."
  },
  "step": {
   "en": "Take one step forward.",
   "tr": "Bir adım ileri at.",
-  "de": "Mach einen Schritt nach vorn."
+  "de": "Mach einen Schritt nach vorn.",
+  "ar": "خذ خطوة إلى الأمام."
  },
  "wall": {
   "en": "There is a picture on the wall.",
   "tr": "Duvarda bir resim var.",
-  "de": "An der Wand hängt ein Bild."
+  "de": "An der Wand hängt ein Bild.",
+  "ar": "الصورة على الجدار."
  },
  "rock": {
   "en": "The rock is very heavy.",
   "tr": "Kaya çok ağır.",
-  "de": "Der Felsen ist sehr schwer."
+  "de": "Der Felsen ist sehr schwer.",
+  "ar": "الطفل يرمي الحجر."
  },
  "thank": {
   "en": "I thank you for your help.",
   "tr": "Yardımın için sana teşekkür ederim.",
-  "de": "Ich danke dir für deine Hilfe."
+  "de": "Ich danke dir für deine Hilfe.",
+  "ar": "أشكرك على هديتك."
  },
  "true": {
   "en": "That is true.",
   "tr": "Bu doğru.",
-  "de": "Das ist wahr."
+  "de": "Das ist wahr.",
+  "ar": "هذا صحيح."
  },
  "operation": {
   "en": "The operation was successful.",
@@ -36807,7 +37345,8 @@
  "meet": {
   "en": "Nice to meet you.",
   "tr": "Tanıştığıma memnun oldum.",
-  "de": "Schön, dich zu treffen."
+  "de": "Schön, dich zu treffen.",
+  "ar": "تشرفت بلقائك."
  },
  "probably": {
   "en": "He is probably at home.",
@@ -36824,7 +37363,8 @@
   "tr": "Film çok kısa.",
   "de": "Der Film ist sehr kurz.",
   "es": "La película es muy corta.",
-  "fr": "Le film est très court."
+  "fr": "Le film est très court.",
+  "ar": "الفيلم قصير جدا."
  },
  "measure": {
   "en": "Measure the table, please.",
@@ -36834,12 +37374,14 @@
  "mean": {
   "en": "What does this word mean?",
   "tr": "Bu kelime ne anlama geliyor?",
-  "de": "Was bedeutet dieses Wort?"
+  "de": "Was bedeutet dieses Wort?",
+  "ar": "ماذا تعني هذه الكلمة؟"
  },
  "people": {
   "en": "Many people live here.",
   "tr": "Burada çok insan yaşıyor.",
-  "de": "Hier wohnen viele Menschen."
+  "de": "Hier wohnen viele Menschen.",
+  "ar": "الناس هنا لطفاء."
  },
  "special": {
   "en": "Today is a special day.",
@@ -36889,7 +37431,8 @@
  "side": {
   "en": "He sits on my left side.",
   "tr": "O, benim sol tarafımda oturuyor.",
-  "de": "Er sitzt auf meiner linken Seite."
+  "de": "Er sitzt auf meiner linken Seite.",
+  "ar": "اجلس بجانبي."
  },
  "stage": {
   "en": "The singer is on the stage.",
@@ -36944,7 +37487,8 @@
  "wrong": {
   "en": "That answer is wrong.",
   "tr": "O cevap yanlış.",
-  "de": "Diese Antwort ist falsch."
+  "de": "Diese Antwort ist falsch.",
+  "ar": "هذا الجواب خطأ."
  },
  "network": {
   "en": "The network is very slow.",
@@ -37013,7 +37557,8 @@
   "tr": "Adın ne?",
   "de": "Wie lautet dein Name?",
   "es": "¿Cuál es tu nombre?",
-  "fr": "Quel est ton nom ?"
+  "fr": "Quel est ton nom ?",
+  "ar": "ما اسمك؟"
  },
  "structure": {
   "en": "The structure of the bridge is strong.",
@@ -37033,7 +37578,8 @@
  "mind": {
   "en": "A healthy mind needs rest.",
   "tr": "Sağlıklı bir zihin dinlenmeye ihtiyaç duyar.",
-  "de": "Ein gesunder Geist braucht Ruhe."
+  "de": "Ein gesunder Geist braucht Ruhe.",
+  "ar": "العقل السليم يحتاج إلى راحة."
  },
  "painting": {
   "en": "The painting is beautiful.",
@@ -37048,7 +37594,8 @@
  "speak": {
   "en": "Do you speak English?",
   "tr": "İngilizce konuşuyor musun?",
-  "de": "Sprichst du Englisch?"
+  "de": "Sprichst du Englisch?",
+  "ar": "أتحدث ثلاث لغات."
  },
  "my": {
   "en": "This is my bag.",
@@ -37093,7 +37640,8 @@
  "six": {
   "en": "I wake up at six.",
   "tr": "Altıda uyanırım.",
-  "de": "Ich stehe um sechs Uhr auf."
+  "de": "Ich stehe um sechs Uhr auf.",
+  "ar": "أستيقظ في السادسة."
  },
  "process": {
   "en": "Learning is a slow process.",
@@ -37112,12 +37660,14 @@
   "tr": "Bir kağıda ihtiyacım var.",
   "de": "Ich brauche ein Blatt Papier.",
   "es": "Necesito una hoja de papel.",
-  "fr": "J'ai besoin d'une feuille de papier."
+  "fr": "J'ai besoin d'une feuille de papier.",
+  "ar": "أحتاج إلى ورقة."
  },
  "more": {
   "en": "I want more water.",
   "tr": "Daha fazla su istiyorum.",
-  "de": "Ich möchte mehr Wasser."
+  "de": "Ich möchte mehr Wasser.",
+  "ar": "أريد مزيدا من الماء."
  },
  "zoology": {
   "en": "She studies zoology.",
@@ -37137,7 +37687,8 @@
  "size": {
   "en": "What size are your shoes?",
   "tr": "Ayakkabı numaran kaç?",
-  "de": "Welche Größe haben deine Schuhe?"
+  "de": "Welche Größe haben deine Schuhe?",
+  "ar": "ما مقاس حذائك؟"
  },
  "some": {
   "en": "I need some water.",
@@ -37147,12 +37698,14 @@
  "space": {
   "en": "There is no space in the car.",
   "tr": "Arabada yer yok.",
-  "de": "Im Auto ist kein Platz."
+  "de": "Im Auto ist kein Platz.",
+  "ar": "رواد الفضاء في الفضاء."
  },
  "sound": {
   "en": "I heard a strange sound.",
   "tr": "Garip bir ses duydum.",
-  "de": "Ich habe ein seltsames Geräusch gehört."
+  "de": "Ich habe ein seltsames Geräusch gehört.",
+  "ar": "سمعت صوتا غريبا."
  },
  "most": {
   "en": "Most people like music.",
@@ -37162,7 +37715,8 @@
  "seven": {
   "en": "I have seven cousins.",
   "tr": "Yedi kuzenim var.",
-  "de": "Ich habe sieben Cousins."
+  "de": "Ich habe sieben Cousins.",
+  "ar": "الأسبوع سبعة أيام."
  },
  "nearly": {
   "en": "It is nearly midnight.",
@@ -37187,7 +37741,8 @@
  "pull": {
   "en": "Pull the door, don't push.",
   "tr": "Kapıyı çek, itme.",
-  "de": "Zieh an der Tür, drück nicht."
+  "de": "Zieh an der Tür, drück nicht.",
+  "ar": "اسحب الباب."
  },
  "quite": {
   "en": "It is quite cold today.",
@@ -37197,17 +37752,20 @@
  "open": {
   "en": "The shop is open.",
   "tr": "Dükkan açık.",
-  "de": "Das Geschäft ist offen."
+  "de": "Das Geschäft ist offen.",
+  "ar": "المحل مفتوح."
  },
  "rich": {
   "en": "He is a rich man.",
   "tr": "O zengin bir adam.",
-  "de": "Er ist ein reicher Mann."
+  "de": "Er ist ein reicher Mann.",
+  "ar": "هو رجل غني."
  },
  "radio": {
   "en": "I listen to the radio in the car.",
   "tr": "Arabada radyo dinlerim.",
-  "de": "Im Auto höre ich Radio."
+  "de": "Im Auto höre ich Radio.",
+  "ar": "أستمع إلى الراديو في السيارة."
  },
  "professional": {
   "en": "She is a professional singer.",
@@ -37217,7 +37775,8 @@
  "type": {
   "en": "What type of music do you like?",
   "tr": "Ne tür müzik seversin?",
-  "de": "Welchen Typ Musik hörst du gern?"
+  "de": "Welchen Typ Musik hörst du gern?",
+  "ar": "أي نوع تفضل؟"
  },
  "quality": {
   "en": "The quality of this shirt is good.",
@@ -37227,7 +37786,8 @@
  "voice": {
   "en": "She has a beautiful voice.",
   "tr": "Onun güzel bir sesi var.",
-  "de": "Sie hat eine schöne Stimme."
+  "de": "Sie hat eine schöne Stimme.",
+  "ar": "صوتها جميل."
  },
  "occur": {
   "en": "Accidents occur every day.",
@@ -37247,17 +37807,20 @@
  "thing": {
   "en": "What is that thing?",
   "tr": "O şey nedir?",
-  "de": "Was ist dieses Ding?"
+  "de": "Was ist dieses Ding?",
+  "ar": "ما هذا الشيء؟"
  },
  "parent": {
   "en": "Every parent loves their child.",
   "tr": "Her ebeveyn çocuğunu sever.",
-  "de": "Jeder Elternteil liebt sein Kind."
+  "de": "Jeder Elternteil liebt sein Kind.",
+  "ar": "والداي يعيشان في إزمير."
  },
  "note": {
   "en": "Take a note, please.",
   "tr": "Bir not al, lütfen.",
-  "de": "Mach dir bitte eine Notiz."
+  "de": "Mach dir bitte eine Notiz.",
+  "ar": "دون ملاحظة من فضلك."
  },
  "production": {
   "en": "The production of cars is growing.",
@@ -37267,7 +37830,8 @@
  "skin": {
   "en": "She has soft skin.",
   "tr": "Onun yumuşak bir cildi var.",
-  "de": "Sie hat weiche Haut."
+  "de": "Sie hat weiche Haut.",
+  "ar": "بشرتي جافة."
  },
  "sense": {
   "en": "I have no sense of direction.",
@@ -37292,7 +37856,8 @@
  "pick": {
   "en": "Pick a card.",
   "tr": "Bir kart seç.",
-  "de": "Wähle eine Karte aus."
+  "de": "Wähle eine Karte aus.",
+  "ar": "التقط تفاحة من الشجرة."
  },
  "though": {
   "en": "Though it was late, we kept talking.",
@@ -37307,12 +37872,14 @@
  "tell": {
   "en": "Tell me a story.",
   "tr": "Bana bir hikaye anlat.",
-  "de": "Erzähl mir eine Geschichte."
+  "de": "Erzähl mir eine Geschichte.",
+  "ar": "أخبرني من فضلك."
  },
  "until": {
   "en": "Wait until five.",
   "tr": "Beşe kadar bekle.",
-  "de": "Warte bis fünf."
+  "de": "Warte bis fünf.",
+  "ar": "انتظر حتى الغد."
  },
  "yourself": {
   "en": "Believe in yourself.",
@@ -37327,7 +37894,8 @@
  "while": {
   "en": "I read while I wait.",
   "tr": "Beklerken okurum.",
-  "de": "Ich lese, während ich warte."
+  "de": "Ich lese, während ich warte.",
+  "ar": "أستمع إلى الموسيقى بينما أعمل."
  },
  "simply": {
   "en": "Simply add water.",
@@ -37347,32 +37915,38 @@
  "throw": {
   "en": "Throw the ball to me.",
   "tr": "Topu bana at.",
-  "de": "Wirf mir den Ball zu."
+  "de": "Wirf mir den Ball zu.",
+  "ar": "لا ترم الورق على الأرض."
  },
  "ready": {
   "en": "Are you ready?",
   "tr": "Hazır mısın?",
-  "de": "Bist du bereit?"
+  "de": "Bist du bereit?",
+  "ar": "هل أنت جاهز؟"
  },
  "sit": {
   "en": "Please sit down.",
   "tr": "Lütfen otur.",
-  "de": "Bitte sitz still."
+  "de": "Bitte sitz still.",
+  "ar": "تفضل بالجلوس."
  },
  "next": {
   "en": "See you next week.",
   "tr": "Gelecek hafta görüşürüz.",
-  "de": "Bis nächste Woche."
+  "de": "Bis nächste Woche.",
+  "ar": "أراك الأسبوع القادم."
  },
  "same": {
   "en": "We have the same bag.",
   "tr": "Aynı çantamız var.",
-  "de": "Wir haben dieselbe Tasche."
+  "de": "Wir haben dieselbe Tasche.",
+  "ar": "نحن في نفس المدرسة."
  },
  "save": {
   "en": "Save your work.",
   "tr": "Çalışmanı kaydet.",
-  "de": "Speichere deine Arbeit."
+  "de": "Speichere deine Arbeit.",
+  "ar": "أوفر المال كل شهر."
  },
  "media": {
   "en": "The media reports the news.",
@@ -37382,27 +37956,32 @@
  "play": {
   "en": "The children play in the garden.",
   "tr": "Çocuklar bahçede oynuyor.",
-  "de": "Die Kinder spielen im Garten."
+  "de": "Die Kinder spielen im Garten.",
+  "ar": "نلعب كرة القدم."
  },
  "police": {
   "en": "Call the police.",
   "tr": "Polisi ara.",
-  "de": "Ruf die Polizei."
+  "de": "Ruf die Polizei.",
+  "ar": "اتصل بالشرطة."
  },
  "reach": {
   "en": "I can't reach the shelf.",
   "tr": "Rafa ulaşamıyorum.",
-  "de": "Ich kann das Regal nicht erreichen."
+  "de": "Ich kann das Regal nicht erreichen.",
+  "ar": "وصلنا إلى المحطة."
  },
  "town": {
   "en": "He lives in a small town.",
   "tr": "O küçük bir kasabada yaşıyor.",
-  "de": "Er wohnt in einer Kleinstadt."
+  "de": "Er wohnt in einer Kleinstadt.",
+  "ar": "هذه بلدة هادئة."
  },
  "move": {
   "en": "Don't move.",
   "tr": "Hareket etme.",
-  "de": "Beweg dich nicht."
+  "de": "Beweg dich nicht.",
+  "ar": "لا تتحرك."
  },
  "which": {
   "en": "Which color do you like?",
@@ -37427,17 +38006,20 @@
  "owner": {
   "en": "The owner of the shop is kind.",
   "tr": "Dükkanın sahibi nazik.",
-  "de": "Der Eigentümer des Geschäfts ist nett."
+  "de": "Der Eigentümer des Geschäfts ist nett.",
+  "ar": "مالك المطعم هنا."
  },
  "who": {
   "en": "Who is that man?",
   "tr": "O adam kim?",
-  "de": "Wer ist dieser Mann?"
+  "de": "Wer ist dieser Mann?",
+  "ar": "من ذلك الرجل؟"
  },
  "truth": {
   "en": "Tell me the truth.",
   "tr": "Bana doğruyu söyle.",
-  "de": "Sag mir die Wahrheit."
+  "de": "Sag mir die Wahrheit.",
+  "ar": "قل لي الحقيقة."
  },
  "source": {
   "en": "The river is a source of water.",
@@ -37464,22 +38046,26 @@
  "staff": {
   "en": "The hotel staff is friendly.",
   "tr": "Otelin personeli samimi.",
-  "de": "Das Personal des Hotels ist freundlich."
+  "de": "Das Personal des Hotels ist freundlich.",
+  "ar": "الموظفون لطفاء."
  },
  "use": {
   "en": "Can I use your phone?",
   "tr": "Telefonunu kullanabilir miyim?",
-  "de": "Kann ich dein Handy verwenden?"
+  "de": "Kann ich dein Handy verwenden?",
+  "ar": "هل أستطيع استخدام هاتفك؟"
  },
  "wait": {
   "en": "Wait for me here.",
   "tr": "Beni burada bekle.",
-  "de": "Warte hier auf mich."
+  "de": "Warte hier auf mich.",
+  "ar": "انتظرني هنا."
  },
  "walk": {
   "en": "I walk to school.",
   "tr": "Okula yürürüm.",
-  "de": "Ich gehe zu Fuß zur Schule."
+  "de": "Ich gehe zu Fuß zur Schule.",
+  "ar": "نمشي في الحديقة."
  },
  "senior": {
   "en": "He is a senior manager.",
@@ -37489,7 +38075,8 @@
  "need": {
   "en": "I need your help.",
   "tr": "Yardımına ihtiyacım var.",
-  "de": "Ich brauche deine Hilfe."
+  "de": "Ich brauche deine Hilfe.",
+  "ar": "أحتاج إلى مساعدتك."
  },
  "your": {
   "en": "Is this your bag?",
@@ -37499,12 +38086,14 @@
  "modern": {
   "en": "It is a modern building.",
   "tr": "Bu modern bir bina.",
-  "de": "Das ist ein modernes Gebäude."
+  "de": "Das ist ein modernes Gebäude.",
+  "ar": "هذا مبنى حديث."
  },
  "push": {
   "en": "Push the door.",
   "tr": "Kapıyı it.",
-  "de": "Drück die Tür."
+  "de": "Drück die Tür.",
+  "ar": "ادفع الباب."
  },
  "their": {
   "en": "This is their house.",
@@ -37539,12 +38128,14 @@
  "road": {
   "en": "The road is very long.",
   "tr": "Yol çok uzun.",
-  "de": "Die Straße ist sehr lang."
+  "de": "Die Straße ist sehr lang.",
+  "ar": "الطريق مغلق."
  },
  "north": {
   "en": "It is cold in the north.",
   "tr": "Kuzeyde hava soğuktur.",
-  "de": "Im Norden ist es kalt."
+  "de": "Im Norden ist es kalt.",
+  "ar": "الجو بارد في الشمال."
  },
  "way": {
   "en": "Which way is the station?",
@@ -37554,12 +38145,14 @@
  "send": {
   "en": "Send me a message.",
   "tr": "Bana bir mesaj gönder.",
-  "de": "Schick mir eine Nachricht."
+  "de": "Schick mir eine Nachricht.",
+  "ar": "سأرسل لك الصورة."
  },
  "rest": {
   "en": "You need to rest.",
   "tr": "Dinlenmen gerekiyor.",
-  "de": "Du musst dich ausruhen."
+  "de": "Du musst dich ausruhen.",
+  "ar": "أحتاج إلى بعض الراحة."
  },
  "top": {
   "en": "There is snow on the top of the mountain.",
@@ -37574,7 +38167,8 @@
  "read": {
   "en": "I read the newspaper every morning.",
   "tr": "Her sabah gazete okurum.",
-  "de": "Jeden Morgen lese ich die Zeitung."
+  "de": "Jeden Morgen lese ich die Zeitung.",
+  "ar": "أقرأ الجريدة كل يوم."
  },
  "something": {
   "en": "I want to eat something.",
@@ -37604,7 +38198,8 @@
  "story": {
   "en": "She told a funny story.",
   "tr": "O komik bir hikaye anlattı.",
-  "de": "Sie erzählte eine lustige Geschichte."
+  "de": "Sie erzählte eine lustige Geschichte.",
+  "ar": "أحكي لك قصة."
  },
  "where": {
   "en": "Where do you live?",
@@ -37614,7 +38209,8 @@
  "wife": {
   "en": "His wife is a teacher.",
   "tr": "Onun karısı bir öğretmen.",
-  "de": "Seine Ehefrau ist Lehrerin."
+  "de": "Seine Ehefrau ist Lehrerin.",
+  "ar": "زوجته معلمة."
  },
  "prepare": {
   "en": "I prepare dinner at six.",
@@ -37664,7 +38260,8 @@
  "win": {
   "en": "Our team wants to win.",
   "tr": "Takımımız kazanmak istiyor.",
-  "de": "Unsere Mannschaft will gewinnen."
+  "de": "Unsere Mannschaft will gewinnen.",
+  "ar": "فريقنا يريد أن يفوز."
  },
  "plan": {
   "en": "We have a plan for the weekend.",
@@ -37716,7 +38313,8 @@
  "write": {
   "en": "I write a letter every month.",
   "tr": "Her ay bir mektup yazarım.",
-  "de": "Jeden Monat schreibe ich einen Brief."
+  "de": "Jeden Monat schreibe ich einen Brief.",
+  "ar": "اكتب اسمك هنا."
  },
  "whose": {
   "en": "Whose bag is this?",
@@ -37726,7 +38324,8 @@
  "wide": {
   "en": "The river is very wide.",
   "tr": "Nehir çok geniş.",
-  "de": "Der Fluss ist sehr breit."
+  "de": "Der Fluss ist sehr breit.",
+  "ar": "الشارع عريض."
  },
  "or": {
   "en": "Do you want tea or coffee?",
@@ -37743,7 +38342,8 @@
   "tr": "Kız kardeşim hemşire.",
   "de": "Meine Schwester ist Krankenschwester.",
   "es": "Mi hermana es enfermera.",
-  "fr": "Ma sœur est infirmière."
+  "fr": "Ma sœur est infirmière.",
+  "ar": "أختي ممرضة."
  },
  "onto": {
   "en": "The cat jumped onto the table.",
@@ -37773,12 +38373,14 @@
  "weight": {
   "en": "What is your weight?",
   "tr": "Kilon kaç?",
-  "de": "Wie viel ist dein Gewicht?"
+  "de": "Wie viel ist dein Gewicht?",
+  "ar": "ما وزنك؟"
  },
  "teach": {
   "en": "She teaches English.",
   "tr": "O İngilizce öğretiyor.",
-  "de": "Sie unterrichtet Englisch."
+  "de": "Sie unterrichtet Englisch.",
+  "ar": "هو يعلم الإنجليزية."
  },
  "model": {
   "en": "He is a fashion model.",
@@ -37823,19 +38425,22 @@
  "pay": {
   "en": "I pay by card.",
   "tr": "Kartla öderim.",
-  "de": "Ich zahle mit Karte."
+  "de": "Ich zahle mit Karte.",
+  "ar": "أدفع بالبطاقة."
  },
  "real": {
   "en": "Is this real gold?",
   "tr": "Bu gerçek altın mı?",
-  "de": "Ist das echtes Gold?"
+  "de": "Ist das echtes Gold?",
+  "ar": "هذا ذهب حقيقي."
  },
  "phone": {
   "en": "My phone is on the table.",
   "tr": "Telefonum masanın üstünde.",
   "de": "Mein Telefon liegt auf dem Tisch.",
   "es": "Mi teléfono está sobre la mesa.",
-  "fr": "Mon téléphone est sur la table."
+  "fr": "Mon téléphone est sur la table.",
+  "ar": "هاتفي على الطاولة."
  },
  "period": {
   "en": "The period of the course is three months.",
@@ -37845,7 +38450,8 @@
  "stay": {
   "en": "We stay at a hotel.",
   "tr": "Bir otelde kalıyoruz.",
-  "de": "Wir bleiben in einem Hotel."
+  "de": "Wir bleiben in einem Hotel.",
+  "ar": "سأمكث هنا أسبوعا."
  },
  "standard": {
   "en": "This is the standard price.",
@@ -37857,7 +38463,8 @@
  "start": {
   "en": "The lesson starts at nine.",
   "tr": "Ders dokuzda başlıyor.",
-  "de": "Der Unterricht startet um neun Uhr."
+  "de": "Der Unterricht startet um neun Uhr.",
+  "ar": "نبدأ غدا."
  },
  "trade": {
   "en": "The country has strong trade.",
@@ -37872,7 +38479,8 @@
  "with": {
   "en": "I live with my family.",
   "tr": "Ailemle yaşıyorum.",
-  "de": "Ich wohne mit meiner Familie."
+  "de": "Ich wohne mit meiner Familie.",
+  "ar": "أخرج مع أصدقائي."
  },
  "tonight": {
   "en": "What are you doing tonight?",
@@ -37889,7 +38497,8 @@
   "tr": "Bir geziye çıktık.",
   "de": "Wir haben eine Reise gemacht.",
   "es": "Hicimos un viaje.",
-  "fr": "Nous avons fait un voyage."
+  "fr": "Nous avons fait un voyage.",
+  "ar": "نقوم برحلة إلى البحر."
  },
  "trouble": {
   "en": "I am in trouble.",
@@ -37899,7 +38508,8 @@
  "member": {
   "en": "He is a member of the club.",
   "tr": "O kulübün bir üyesi.",
-  "de": "Er ist ein Mitglied des Vereins."
+  "de": "Er ist ein Mitglied des Vereins.",
+  "ar": "هو عضو في النادي."
  },
  "stock": {
   "en": "The shop has a lot of stock.",
@@ -37914,17 +38524,20 @@
  "under": {
   "en": "The cat is under the table.",
   "tr": "Kedi masanın altında.",
-  "de": "Die Katze ist unter dem Tisch."
+  "de": "Die Katze ist unter dem Tisch.",
+  "ar": "القطة تحت الطاولة."
  },
  "zoo": {
   "en": "We visited the zoo.",
   "tr": "Hayvanat bahçesini gezdik.",
-  "de": "Wir haben den Zoo besucht."
+  "de": "Wir haben den Zoo besucht.",
+  "ar": "زرنا حديقة الحيوان."
  },
  "study": {
   "en": "I study at the library.",
   "tr": "Kütüphanede ders çalışıyorum.",
-  "de": "Ich lerne in der Bibliothek."
+  "de": "Ich lerne in der Bibliothek.",
+  "ar": "أدرس في المساء."
  },
  "upon": {
   "en": "He put his hand upon the table.",
@@ -37934,7 +38547,8 @@
  "middle": {
   "en": "He is in the middle of the room.",
   "tr": "O odanın ortasında.",
-  "de": "Er steht in der Mitte des Raumes."
+  "de": "Er steht in der Mitte des Raumes.",
+  "ar": "هو في وسط الغرفة."
  },
  "reflect": {
   "en": "The mirror reflects the light.",
@@ -37964,7 +38578,8 @@
  "west": {
   "en": "The sun sets in the west.",
   "tr": "Güneş batıda batar.",
-  "de": "Die Sonne geht im Westen unter."
+  "de": "Die Sonne geht im Westen unter.",
+  "ar": "الشمس تغرب في الغرب."
  },
  "zipper": {
   "en": "The zipper on my bag is broken.",
@@ -37994,7 +38609,8 @@
  "nice": {
   "en": "She is a nice person.",
   "tr": "O iyi bir insan.",
-  "de": "Sie ist ein netter Mensch."
+  "de": "Sie ist ein netter Mensch.",
+  "ar": "هي شخص لطيف."
  },
  "view": {
   "en": "The view from the hotel is great.",
@@ -38106,7 +38722,8 @@
  "run": {
   "en": "I run every morning.",
   "tr": "Her sabah koşarım.",
-  "de": "Jeden Morgen laufe ich."
+  "de": "Jeden Morgen laufe ich.",
+  "ar": "أجري كل صباح."
  },
  "we": {
   "en": "We are friends.",
@@ -38126,14 +38743,16 @@
  "try": {
   "en": "Try this cake.",
   "tr": "Bu pastayı dene.",
-  "de": "Versuch diesen Kuchen."
+  "de": "Versuch diesen Kuchen.",
+  "ar": "جرب هذه الكعكة."
  },
  "son": {
   "en": "Their son is ten years old.",
   "tr": "Onların oğlu on yaşında.",
   "de": "Ihr Sohn ist zehn Jahre alt.",
   "es": "Su hijo tiene diez años.",
-  "fr": "Leur fils a dix ans."
+  "fr": "Leur fils a dix ans.",
+  "ar": "ابنهم عمره عشر سنوات."
  },
  "page": {
   "en": "Open the book on page ten.",

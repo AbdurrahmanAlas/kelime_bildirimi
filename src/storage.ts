@@ -101,7 +101,7 @@ export async function loadSettings(): Promise<Settings> {
   // Widget süresi sonradan eklendi: mevcut kullanıcıda bildirim süresiyle aynı başlar
   if (JSON.parse(raw).widgetIntervalMin === undefined) saved.widgetIntervalMin = saved.intervalMin;
   // Widget kelime sayısı sonradan ayrıldı: mevcut kullanıcıda eski ortak değerle başlar
-  if (JSON.parse(raw).widgetVisibleCount === undefined) saved.widgetVisibleCount = Math.max(1, saved.visibleCount);
+  if (JSON.parse(raw).widgetVisibleCount === undefined) saved.widgetVisibleCount = 1;
   // Sihirbaz eklenmeden önce kurulum yapmış kullanıcılara gösterilmez
   if (JSON.parse(raw).onboarded === undefined) saved.onboarded = true;
   if (!saved.seed) {

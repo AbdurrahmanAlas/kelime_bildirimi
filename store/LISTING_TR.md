@@ -4,12 +4,12 @@
 Kelime Pop: Dil Öğren
 
 **Kısa açıklama (en fazla 80 karakter):**
-Ana ekranına ve bildirimlerine her gün yeni kelime. 5 dil, örnek cümleli.
+Ana ekranına ve bildirimlerine her gün yeni kelime. 6 dil, örnek cümleli.
 
 **Tam açıklama:**
 Yabancı dil kelimelerini farkında olmadan öğren. Kelime Pop, seçtiğin sıklıkta telefonuna yeni bir kelime gönderir ve ana ekranda büyük, okunaklı bir widget olarak gösterir. İngilizce kelime, Almanca kelime ve daha fazlasını örnek cümlelerle öğren.
 
-✔ 5 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca
+✔ 6 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Arapça
 ✔ İstediğin dil çiftini seç, ana dili belirle
 ✔ 4800'den fazla kelime ve cümle; her birinin Türkçe, İngilizce ve Almanca örnek cümlesi var (İspanyolca ve Fransızca: günlük konuşmanın tamamı ve A1-B2'de 650'den fazla kelime)
 ✔ Sadece kelime ya da kelime + cümle: sen seç

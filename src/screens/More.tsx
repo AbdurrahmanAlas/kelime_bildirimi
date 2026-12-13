@@ -150,7 +150,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
             </Pressable>
           </View>
         )}
-        <Text style={s.small}>{WORDS.length} kelime · 5 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca)</Text>
+        <Text style={s.small}>{WORDS.length} kelime · 6 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Arapça)</Text>
         <Text style={s.small}>Kelimeler bildirim ve widget ile gün içinde sana gelir. İnternet gerekmez, hesap gerekmez.</Text>
         <Pressable onPress={() => Linking.openURL('mailto:yazilimci.alas@gmail.com')}>
           <Text style={[s.small, { color: t.accent, fontWeight: '700' }]}>İletişim: yazilimci.alas@gmail.com</Text>

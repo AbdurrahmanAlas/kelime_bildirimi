@@ -19,7 +19,7 @@ for w in words:
     for f in ('tr', 'en', 'de'):
         if not str(w.get(f, '')).strip(): errors.append(f"boş {f}: {w['en']}")
     if bool(w.get('es')) != bool(w.get('fr')): errors.append(f"es/fr tutarsız: {w['en']}")
-    for f in ('tr', 'en', 'de', 'es', 'fr'):
+    for f in ('tr', 'en', 'de', 'es', 'fr', 'ar'):
         v = w.get(f)
         if v and (v != v.strip() or '  ' in v or '|' in v or '{{' in v): errors.append(f"bozuk metin ({f}): {w['en']} -> {v!r}")
 
@@ -30,7 +30,7 @@ for k in ex:
 for w in words:
     e = ex.get(w['en'].lower())
     if not e: errors.append(f"cümle yok: {w['en']}"); continue
-    need = ['en', 'tr', 'de'] + (['es', 'fr'] if w.get('es') else [])
+    need = ['en', 'tr', 'de'] + (['es', 'fr'] if w.get('es') else []) + (['ar'] if w.get('ar') else [])
     for l in need:
         s = (e.get(l) or '').strip()
         if not s: errors.append(f"cümle eksik ({l}): {w['en']}"); continue

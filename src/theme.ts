@@ -43,4 +43,5 @@ export const LANG_COLORS: Record<string, string> = {
   de: '#7DD3FC',
   es: '#FF8FAB',
   fr: '#C4B5FD',
+  ar: '#6EE7B7',
 };

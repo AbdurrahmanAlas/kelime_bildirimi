@@ -36,6 +36,16 @@ for f in sorted(glob.glob('data/examples_i18n_*.txt')):
             if val.strip():
                 ex[k][lang] = val.strip()
 
+for f in sorted(glob.glob('data/arex_*.txt')):
+    for line in open(f, encoding='utf-8'):
+        line = line.strip()
+        if not line: continue
+        p = line.split('|')
+        assert len(p) == 2, (f, line)
+        k = p[0].strip().lower()
+        assert k in ex, ('anahtar yok', f, k)
+        ex[k]['ar'] = p[1].strip()
+
 json.dump(ex, open('data/examples.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 words = json.load(open('data/words.json', encoding='utf-8'))
@@ -43,13 +53,13 @@ cov = {}
 bad = []
 for w in words:
     e = ex.get(w['en'].lower())
-    for lang in ('en', 'tr', 'de', 'es', 'fr'):
+    for lang in ('en', 'tr', 'de', 'es', 'fr', 'ar'):
         has_word = bool(w.get(lang))
         has_ex = bool(e and e.get(lang))
         c = cov.setdefault(lang, {'cümle': 0, 'kelime': 0})
         c['kelime'] += has_word
         c['cümle'] += has_ex
-        if has_ex and has_word and lang in ('de', 'es', 'fr'):
+        if has_ex and has_word and lang in ('de', 'es', 'fr', 'ar'):
             word = norm(re.sub(r"\(.*?\)", "", w[lang]))
             # fiil mastarı / çok sözcüklü: ilk kelimenin kökü
             first = word.replace('to ', '').split()[0] if word.split() else word
