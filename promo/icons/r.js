@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1024,height:1024}});await p.goto('file://'+process.cwd()+'/icons.html');for(const i of 'abc'){await (await p.$('#'+i)).screenshot({path:`ikon_${i}.png`});}await b.close()})()
