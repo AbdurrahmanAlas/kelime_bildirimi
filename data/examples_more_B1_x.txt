@@ -1,0 +1,301 @@
+absence|His absence was noticed.|Yokluğu fark edildi.
+absolute|I have absolute trust in her.|Ona mutlak güvenim var.
+accuse|They accuse him of lying.|Onu yalan söylemekle suçlarlar.
+admire|I admire her courage.|Cesaretine hayranım.
+adopt|They adopt a new plan.|Yeni bir plan benimserler.
+advance|Technology advances quickly.|Teknoloji hızla ilerler.
+affair|It is a private affair.|Bu özel bir mesele.
+aged|The aged man sat down.|Yaşlı adam oturdu.
+aggressive|The dog is aggressive.|Köpek saldırgan.
+album|I buy a new album.|Yeni bir albüm alırım.
+alert|Stay alert.|Tetikte ol.
+alien|The film is about an alien.|Film bir uzaylı hakkında.
+amaze|The show amazes me.|Gösteri beni şaşırtır.
+angle|Look at it from another angle.|Ona başka bir açıdan bak.
+announce|They announce the news.|Haberi duyururlar.
+annoy|The noise annoys me.|Gürültü beni sinirlendirir.
+annual|The annual meeting is in May.|Yıllık toplantı mayısta.
+apart|They live apart.|Ayrı yaşarlar.
+apologise|I apologise for the delay.|Gecikme için özür dilerim.
+applaud|The crowd applauds.|Kalabalık alkışlar.
+appoint|They appoint a new manager.|Yeni bir müdür atarlar.
+approve|The boss approves the plan.|Patron planı onaylar.
+attract|The festival attracts tourists.|Festival turistleri çeker.
+automatic|The door is automatic.|Kapı otomatik.
+award|She wins an award.|Bir ödül kazanır.
+backward|Take a step backward.|Bir adım geri at.
+basic|This is basic knowledge.|Bu temel bilgidir.
+bay|The boats are in the bay.|Tekneler koyda.
+beneath|The key is beneath the mat.|Anahtar paspasın altında.
+bend|Do not bend the wire.|Teli bükme.
+bid|I bid fifty lira.|Elli lira teklif veririm.
+blend|Blend the fruit.|Meyveyi karıştır.
+bless|God bless you.|Allah sana nimet versin.
+bloom|The roses bloom in May.|Güller mayısta açar.
+blur|The photo is a blur.|Fotoğraf bulanık.
+boast|He boasts about his car.|Arabasıyla övünür.
+bold|It was a bold decision.|Cesur bir karardı.
+bounce|The ball bounces.|Top zıplar.
+bureau|He works at a travel bureau.|Bir seyahat bürosunda çalışır.
+cabinet|The plates are in the cabinet.|Tabaklar dolapta.
+capture|They capture the thief.|Hırsızı yakalarlar.
+casual|I wear casual clothes.|Günlük kıyafetler giyerim.
+ceiling|The ceiling is high.|Tavan yüksek.
+chamber|The chamber is quiet.|Oda sessiz.
+championship|The championship starts today.|Şampiyona bugün başlıyor.
+chaos|The room is in chaos.|Oda kaos içinde.
+charm|He has a lot of charm.|Çok çekici biri.
+chase|The dog chases the cat.|Köpek kediyi kovalar.
+chief|The chief gives orders.|Şef emir verir.
+client|The lawyer meets a client.|Avukat bir müvekkille görüşür.
+cling|The child clings to his mother.|Çocuk annesine sarılır.
+clinical|It is a clinical study.|Bu klinik bir çalışma.
+clone|Scientists make a clone.|Bilim insanları bir klon yapar.
+cluster|A cluster of stars.|Bir yıldız kümesi.
+coincidence|What a coincidence!|Ne tesadüf!
+column|Read the first column.|İlk sütunu oku.
+comedy|We watch a comedy.|Bir komedi izleriz.
+compose|He composes music.|Müzik besteler.
+concrete|The wall is made of concrete.|Duvar betondan yapılmış.
+confess|He confesses the truth.|Gerçeği itiraf eder.
+congratulate|I congratulate you.|Seni tebrik ederim.
+conscious|He is conscious of the risk.|Riskin farkında.
+conservative|He is a conservative man.|Muhafazakar bir adam.
+correct|The teacher corrects the test.|Öğretmen sınavı düzeltir.
+corrupt|The official is corrupt.|Yetkili yozlaşmış.
+courtesy|He treats us with courtesy.|Bize nezaketle davranır.
+crew|The crew is ready.|Mürettebat hazır.
+critic|The critic likes the film.|Eleştirmen filmi beğenir.
+cruel|The king is cruel.|Kral zalim.
+cruise|We go on a cruise.|Gemi turuna çıkarız.
+cunning|The fox is cunning.|Tilki kurnaz.
+curve|The road has a curve.|Yolda bir viraj var.
+decay|The tooth decay is bad.|Diş çürüğü kötü.
+declare|They declare independence.|Bağımsızlıklarını ilan ederler.
+defeat|Our team defeats them.|Takımımız onları yener.
+defend|They defend the city.|Şehri savunurlar.
+definite|I need a definite answer.|Kesin bir cevaba ihtiyacım var.
+delicate|The glass is delicate.|Cam narin.
+delight|The gift is a delight.|Hediye büyük bir mutluluk.
+depress|The news depresses me.|Haber beni bunaltır.
+descend|They descend the stairs.|Merdivenden inerler.
+desperate|He is desperate for help.|Yardım için çaresiz.
+diagram|Look at the diagram.|Şemaya bak.
+diameter|The diameter is ten centimeters.|Çap on santimetre.
+diplomat|The diplomat speaks five languages.|Diplomat beş dil konuşur.
+directory|Check the phone directory.|Telefon rehberine bak.
+dose|Take a double dose.|Çift doz al.
+dread|I feel dread.|Korku hissediyorum.
+drift|The boat drifts away.|Tekne sürüklenir.
+drill|I use a drill.|Matkap kullanırım.
+ease|He does it with ease.|Bunu kolaylıkla yapar.
+edition|This is the new edition.|Bu yeni baskı.
+efficient|The machine is efficient.|Makine verimli.
+elect|They elect a new leader.|Yeni bir lider seçerler.
+electronic|I buy electronic goods.|Elektronik eşya alırım.
+elegant|She wears an elegant dress.|Zarif bir elbise giyer.
+embrace|They embrace each other.|Birbirlerini kucaklarlar.
+encourage|The teacher encourages us.|Öğretmen bizi cesaretlendirir.
+endure|I cannot endure this noise.|Bu gürültüye katlanamam.
+entitle|This ticket entitles you to a drink.|Bu bilet sana bir içecek hakkı verir.
+episode|I watch the new episode.|Yeni bölümü izlerim.
+era|It is a new era.|Bu yeni bir çağ.
+excel|She excels at maths.|Matematikte üstündür.
+excess|There is an excess of salt.|Tuz fazlalığı var.
+explode|The bomb explodes.|Bomba patlar.
+extreme|It is extreme heat.|Aşırı sıcak.
+fabulous|The party is fabulous.|Parti muhteşem.
+faculty|He works at the faculty.|Fakültede çalışır.
+fade|The colours fade.|Renkler solar.
+faint|I feel faint.|Bayılacak gibiyim.
+fairly|The test is fairly easy.|Sınav oldukça kolay.
+fellow|He is a fellow student.|O bir okul arkadaşı.
+fit|The shoes fit well.|Ayakkabılar iyi oturuyor.
+flavour|I like this flavour.|Bu tadı severim.
+flaw|The plan has a flaw.|Planın bir kusuru var.
+flee|The people flee the city.|İnsanlar şehirden kaçar.
+fond|I am fond of cats.|Kedilere düşkünüm.
+fortunate|We are fortunate to be here.|Burada olduğumuz için şanslıyız.
+frank|Let me be frank.|Açık konuşayım.
+fraud|He is guilty of fraud.|Dolandırıcılıktan suçlu.
+frequent|He is a frequent visitor.|Sık gelen bir ziyaretçi.
+frustrate|Delays frustrate me.|Gecikmeler beni bunaltır.
+fulfil|I fulfil my promise.|Sözümü yerine getiririm.
+gamble|Do not gamble.|Kumar oynama.
+genius|He is a genius.|O bir dahi.
+glance|Take a glance at this.|Şuna bir göz at.
+govern|They govern the country.|Ülkeyi yönetirler.
+grief|She feels deep grief.|Derin bir yas hisseder.
+grin|He grins at me.|Bana sırıtır.
+grip|Hold it with a firm grip.|Sıkı tut.
+halt|The train comes to a halt.|Tren durur.
+handy|The tool is handy.|Alet kullanışlı.
+hardly|I can hardly see.|Zor görüyorum.
+harsh|The winter is harsh.|Kış sert.
+hollow|The tree is hollow.|Ağaç içi boş.
+honour|It is an honour to meet you.|Tanışmak bir onur.
+horror|The film is full of horror.|Film dehşet dolu.
+humble|He is a humble man.|Alçakgönüllü bir adam.
+humid|The air is humid.|Hava nemli.
+humour|He has a good sense of humour.|İyi bir mizah anlayışı var.
+imitate|Children imitate adults.|Çocuklar büyükleri taklit eder.
+impress|Her work impresses me.|Çalışması beni etkiler.
+incident|There is an incident.|Bir olay var.
+incline|I incline to agree.|Katılmaya meyilliyim.
+infant|The infant sleeps.|Bebek uyur.
+infect|The virus infects many people.|Virüs birçok kişiye bulaşır.
+inhabit|Birds inhabit the island.|Adada kuşlar yaşar.
+inherit|She inherits a house.|Bir ev miras alır.
+inject|The nurse injects the medicine.|Hemşire ilacı enjekte eder.
+instant|I drink instant coffee.|Hazır kahve içerim.
+interrupt|Do not interrupt me.|Sözümü kesme.
+invade|The army invades the country.|Ordu ülkeyi işgal eder.
+invisible|The ghost is invisible.|Hayalet görünmez.
+irritate|The smoke irritates my eyes.|Duman gözlerimi rahatsız eder.
+jealousy|Jealousy is bad.|Kıskançlık kötüdür.
+judgment|The judge gives his judgment.|Yargıç kararını verir.
+junction|Turn left at the junction.|Kavşakta sola dön.
+kidnap|They kidnap a child.|Bir çocuğu kaçırırlar.
+lasting|It is a lasting peace.|Kalıcı bir barış.
+layout|I like the layout of the page.|Sayfanın düzenini beğendim.
+legacy|He leaves a great legacy.|Büyük bir miras bırakır.
+limitation|Every tool has a limitation.|Her aracın bir sınırı vardır.
+linear|It is a linear story.|Doğrusal bir hikaye.
+loyalty|The dog shows loyalty.|Köpek bağlılık gösterir.
+magnificent|The palace is magnificent.|Saray görkemli.
+mainstream|It is mainstream music.|Ana akım müzik.
+manual|Read the manual.|El kitabını oku.
+meanwhile|Meanwhile, I cook dinner.|Bu arada akşam yemeği pişiririm.
+medieval|We visit a medieval castle.|Ortaçağ kalesini ziyaret ederiz.
+merchant|The merchant sells silk.|Tüccar ipek satar.
+mercy|Show some mercy.|Biraz merhamet göster.
+merely|It is merely a game.|Bu sadece bir oyun.
+miracle|It is a miracle.|Bu bir mucize.
+mislead|The sign misleads people.|Tabela insanları yanıltır.
+moisture|The wall has moisture.|Duvarda nem var.
+motion|The train is in motion.|Tren hareket halinde.
+motivate|The coach motivates the team.|Antrenör takımı motive eder.
+mount|He mounts the horse.|Ata biner.
+multiply|Multiply three by four.|Üçü dörtle çarp.
+navigate|I navigate with a map.|Haritayla yön bulurum.
+negative|He has a negative attitude.|Olumsuz bir tavrı var.
+nonsense|That is nonsense.|Bu saçmalık.
+obligation|I have an obligation.|Bir yükümlülüğüm var.
+observe|I observe the birds.|Kuşları gözlemlerim.
+occasion|It is a special occasion.|Bu özel bir vesile.
+offensive|The joke is offensive.|Şaka rahatsız edici.
+omit|Do not omit any word.|Hiçbir kelimeyi atlama.
+opponent|Our opponent is strong.|Rakibimiz güçlü.
+oppose|They oppose the plan.|Plana karşı çıkarlar.
+optimistic|She is optimistic.|O iyimser.
+orbit|The moon is in orbit.|Ay yörüngede.
+origin|What is the origin of this word?|Bu kelimenin kökeni nedir?
+outlook|He has a positive outlook.|Olumlu bir bakış açısı var.
+overlook|I overlook a mistake.|Bir hatayı gözden kaçırırım.
+oversee|She oversees the project.|Projeyi gözetir.
+overwhelm|The news overwhelms me.|Haber beni bunaltır.
+parallel|The roads are parallel.|Yollar paralel.
+patrol|The police are on patrol.|Polis devriyede.
+peasant|The peasant works in the field.|Köylü tarlada çalışır.
+penalty|The penalty is high.|Ceza yüksek.
+perception|Our perception is different.|Algımız farklı.
+permission|I ask for permission.|İzin isterim.
+personality|She has a strong personality.|Güçlü bir kişiliği var.
+pioneer|He is a pioneer in science.|Bilimde bir öncü.
+plot|The plot is exciting.|Olay örgüsü heyecanlı.
+pose|She poses for a photo.|Fotoğraf için poz verir.
+preach|The priest preaches.|Papaz vaaz verir.
+precise|I need a precise answer.|Kesin bir cevaba ihtiyacım var.
+premium|You pay a premium.|Ek ücret ödersin.
+prescribe|The doctor prescribes medicine.|Doktor ilaç yazar.
+preserve|We preserve the old house.|Eski evi koruruz.
+prior|I have a prior engagement.|Önceden bir randevum var.
+privilege|It is a privilege to be here.|Burada olmak bir ayrıcalık.
+probable|It is probable that it rains.|Yağmur yağması olası.
+profession|Teaching is a noble profession.|Öğretmenlik asil bir meslektir.
+profile|I update my profile.|Profilimi güncellerim.
+prosper|The town prospers.|Kasaba gelişir.
+publicity|The film gets a lot of publicity.|Film çok tanıtım alır.
+punctual|He is always punctual.|O her zaman dakik.
+qualify|Our team qualifies for the final.|Takımımız finale kalır.
+quantity|The quantity is small.|Miktar az.
+quest|He goes on a quest.|Bir arayışa çıkar.
+reaction|Her reaction is calm.|Tepkisi sakin.
+realm|It is a realm of magic.|Burası bir büyü alemi.
+recall|I recall her name.|Adını hatırlıyorum.
+reckon|I reckon it is true.|Sanırım doğru.
+recruit|They recruit new staff.|Yeni personel alırlar.
+reign|The king reigns for forty years.|Kral kırk yıl hüküm sürer.
+relief|What a relief!|Ne rahatlama!
+renowned|He is a renowned doctor.|Ünlü bir doktor.
+replace|I replace the battery.|Pili değiştiririm.
+resemble|She resembles her mother.|Annesine benzer.
+reserve|I reserve a table.|Bir masa ayırtırım.
+resign|He resigns from his job.|İşinden istifa eder.
+resist|I cannot resist chocolate.|Çikolataya direnemem.
+retreat|The army retreats.|Ordu geri çekilir.
+ritual|It is a morning ritual.|Bu bir sabah ritüeli.
+rival|He is my rival.|O benim rakibim.
+robust|The table is robust.|Masa sağlam.
+routine|I have a daily routine.|Günlük bir rutinim var.
+sacrifice|She makes a sacrifice.|Bir fedakarlık yapar.
+scatter|Scatter the seeds.|Tohumları saç.
+senate|The senate meets today.|Senato bugün toplanır.
+sentiment|The sentiment is strong.|Duygu güçlü.
+session|The session starts at ten.|Oturum onda başlar.
+simultaneous|There are simultaneous events.|Eşzamanlı etkinlikler var.
+slogan|The slogan is simple.|Slogan basit.
+sober|He is sober.|O ayık.
+sophisticated|It is a sophisticated machine.|Gelişmiş bir makine.
+span|The life span of a dog is short.|Köpeğin ömrü kısadır.
+spectacular|The view is spectacular.|Manzara muhteşem.
+spiritual|It is a spiritual place.|Burası manevi bir yer.
+stance|His stance is clear.|Duruşu net.
+strengthen|Exercise strengthens muscles.|Egzersiz kasları güçlendirir.
+substance|It is a dangerous substance.|Tehlikeli bir madde.
+summit|We reach the summit.|Zirveye ulaşırız.
+superb|The food is superb.|Yemek mükemmel.
+superior|His skills are superior.|Becerileri üstün.
+surrender|The soldiers surrender.|Askerler teslim olur.
+suspect|I suspect a mistake.|Bir hatadan şüphelenirim.
+sympathy|I have sympathy for him.|Ona sempati duyarım.
+symptom|A cough is a symptom of flu.|Öksürük grip belirtisidir.
+tactic|It is a smart tactic.|Akıllıca bir taktik.
+temper|He has a bad temper.|Huysuz biri.
+terminal|The bus terminal is big.|Otobüs terminali büyük.
+terrain|The terrain is rough.|Arazi engebeli.
+terrify|The storm terrifies me.|Fırtına beni dehşete düşürür.
+testify|He testifies in court.|Mahkemede tanıklık eder.
+texture|I like the texture of the cloth.|Kumaşın dokusunu beğendim.
+therapy|She goes to therapy.|Terapiye gider.
+threshold|He stands at the threshold.|Eşikte durur.
+toll|We pay a toll.|Geçiş ücreti öderiz.
+trait|Honesty is a good trait.|Dürüstlük iyi bir özelliktir.
+transaction|The transaction is complete.|İşlem tamamlandı.
+trauma|He has a trauma.|Bir travması var.
+tremendous|The show is a tremendous success.|Gösteri muazzam bir başarı.
+tribe|The tribe lives in the forest.|Kabile ormanda yaşar.
+tribute|They pay tribute to him.|Ona saygılarını sunarlar.
+triumph|It is a triumph for us.|Bu bizim için bir zafer.
+underline|Underline the key word.|Anahtar kelimenin altını çiz.
+universal|Music is universal.|Müzik evrenseldir.
+unveil|They unveil the statue.|Heykelin perdesini açarlar.
+update|I install the update.|Güncellemeyi kurarım.
+upgrade|I upgrade my phone.|Telefonumu yükseltirim.
+utter|It is utter nonsense.|Bu tamamen saçmalık.
+vacant|The seat is vacant.|Koltuk boş.
+valuable|The ring is valuable.|Yüzük değerli.
+variable|The weather is variable.|Hava değişken.
+variety|The shop has a variety of fruit.|Dükkanda çeşit çeşit meyve var.
+venture|It is a risky venture.|Riskli bir girişim.
+verdict|The jury gives its verdict.|Jüri kararını verir.
+vessel|The vessel is in port.|Gemi limanda.
+veteran|The veteran tells stories.|Gazi hikayeler anlatır.
+vibrant|The city is vibrant.|Şehir canlı.
+vice|Smoking is a vice.|Sigara kötü bir alışkanlıktır.
+violation|It is a violation of the rules.|Bu kuralların ihlalidir.
+virtue|Patience is a virtue.|Sabır bir erdemdir.
+vivid|She has vivid dreams.|Canlı rüyalar görür.
+witness|He is a witness.|O bir tanık.
+worship|They worship at the temple.|Tapınakta ibadet ederler.
+zeal|She works with zeal.|Şevkle çalışır.

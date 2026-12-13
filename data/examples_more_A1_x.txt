@@ -1,0 +1,181 @@
+elbow|He hit his elbow.|Dirseğini çarptı.
+thumb|She hurt her thumb.|Başparmağını incitti.
+neck|His neck is long.|Boynu uzun.
+stomach|My stomach is full.|Midem dolu.
+tongue|Show me your tongue.|Bana dilini göster.
+brain|The brain is important.|Beyin önemlidir.
+bone|The dog has a bone.|Köpeğin bir kemiği var.
+T-shirt|This T-shirt is blue.|Bu tişört mavi.
+dress|She wears a red dress.|Kırmızı bir elbise giyer.
+skirt|The skirt is short.|Etek kısa.
+jeans|I like these jeans.|Bu kot pantolonu severim.
+coat|Take your coat.|Paltonu al.
+sweater|I need a sweater.|Bir kazağa ihtiyacım var.
+boot|These boots are warm.|Bu botlar sıcak.
+cap|I wear a cap.|Kasket takarım.
+scarf|The scarf is warm.|Atkı sıcak.
+glove|I lost my glove.|Eldivenimi kaybettim.
+glasses|She wears glasses.|Gözlük takar.
+umbrella|Take an umbrella.|Bir şemsiye al.
+pocket|The key is in my pocket.|Anahtar cebimde.
+wallet|My wallet is empty.|Cüzdanım boş.
+pencil|The pencil is short.|Kurşun kalem kısa.
+rubber|Give me the rubber.|Bana silgiyi ver.
+ruler|I have a ruler.|Bir cetvelim var.
+notebook|Open your notebook.|Defterini aç.
+colour|What colour is it?|Hangi renk?
+grey|The sky is grey.|Gökyüzü gri.
+pink|She likes pink.|Pembeyi sever.
+purple|I have a purple bag.|Mor bir çantam var.
+orange|The cat is orange.|Kedi turuncu.
+brown|The table is brown.|Masa kahverengi.
+butter|I like butter.|Tereyağını severim.
+pasta|I love pasta.|Makarnayı severim.
+salad|I eat a salad.|Salata yerim.
+chicken|I like chicken.|Tavuğu severim.
+onion|I cut an onion.|Bir soğan keserim.
+carrot|Rabbits like carrots.|Tavşanlar havucu sever.
+cucumber|I eat a cucumber.|Salatalık yerim.
+lemon|The lemon is yellow.|Limon sarı.
+grape|The grapes are sweet.|Üzümler tatlı.
+strawberry|I love strawberries.|Çileği çok severim.
+cherry|The cherry is small.|Kiraz küçük.
+peach|This peach is sweet.|Bu şeftali tatlı.
+watermelon|We eat watermelon in summer.|Yazın karpuz yeriz.
+honey|I like honey.|Balı severim.
+jam|I put jam on bread.|Ekmeğe reçel sürerim.
+chocolate|I love chocolate.|Çikolatayı severim.
+cake|The cake is sweet.|Pasta tatlı.
+biscuit|I eat a biscuit.|Bisküvi yerim.
+ice cream|I want an ice cream.|Dondurma istiyorum.
+juice|I drink orange juice.|Portakal suyu içerim.
+bowl|I need a bowl.|Bir kaseye ihtiyacım var.
+pan|The pan is hot.|Tava sıcak.
+pot|The pot is big.|Tencere büyük.
+oven|The oven is hot.|Fırın sıcak.
+fridge|The milk is in the fridge.|Süt buzdolabında.
+sofa|The sofa is soft.|Kanepe yumuşak.
+armchair|He sits in the armchair.|Koltukta oturur.
+bedroom|My bedroom is small.|Yatak odam küçük.
+bathroom|The bathroom is clean.|Banyo temiz.
+living room|We watch TV in the living room.|Oturma odasında TV izleriz.
+roof|The cat is on the roof.|Kedi çatıda.
+stairs|The stairs are steep.|Merdiven dik.
+lamp|Turn on the lamp.|Lambayı aç.
+mirror|Look in the mirror.|Aynaya bak.
+cupboard|The cup is in the cupboard.|Fincan dolapta.
+towel|I need a towel.|Bir havluya ihtiyacım var.
+soap|Use soap.|Sabun kullan.
+toilet|Where is the toilet?|Tuvalet nerede?
+shower|I take a shower.|Duş alırım.
+blanket|I need a blanket.|Bir battaniyeye ihtiyacım var.
+pillow|The pillow is soft.|Yastık yumuşak.
+curtain|Close the curtain.|Perdeyi kapat.
+post office|The post office is here.|Postane burada.
+cafe|Let's go to the cafe.|Kafeye gidelim.
+cinema|We go to the cinema.|Sinemaya gideriz.
+park|The park is green.|Park yeşil.
+mosque|The mosque is beautiful.|Cami güzel.
+plane|The plane is big.|Uçak büyük.
+ship|The ship is white.|Gemi beyaz.
+boat|We have a small boat.|Küçük bir teknemiz var.
+motorbike|He has a motorbike.|Motosikleti var.
+taxi|We take a taxi.|Taksiye bineriz.
+truck|The truck is big.|Kamyon büyük.
+driver|The driver is kind.|Şoför nazik.
+nurse|She is a nurse.|O bir hemşire.
+farmer|The farmer has a cow.|Çiftçinin bir ineği var.
+cook|He is a cook.|O bir aşçı.
+waiter|The waiter is polite.|Garson kibar.
+policeman|The policeman helps us.|Polis bize yardım eder.
+singer|She is a singer.|O bir şarkıcı.
+baker|The baker makes bread.|Fırıncı ekmek yapar.
+boss|My boss is nice.|Patronum iyi biri.
+factory|The factory is big.|Fabrika büyük.
+grandmother|My grandmother is kind.|Büyükannem nazik.
+grandfather|My grandfather is old.|Büyükbabam yaşlı.
+aunt|My aunt lives here.|Teyzem burada yaşar.
+cousin|My cousin is ten.|Kuzenim on yaşında.
+cow|The cow gives milk.|İnek süt verir.
+sheep|The sheep is white.|Koyun beyaz.
+rabbit|The rabbit is fast.|Tavşan hızlı.
+mouse|A mouse is in the house.|Evde bir fare var.
+monkey|The monkey eats a banana.|Maymun muz yer.
+lion|The lion is strong.|Aslan güçlü.
+tiger|The tiger is big.|Kaplan büyük.
+bear|The bear is big.|Ayı büyük.
+snake|I am afraid of snakes.|Yılanlardan korkarım.
+frog|The frog is green.|Kurbağa yeşil.
+duck|The duck swims.|Ördek yüzer.
+hen|The hen has an egg.|Tavuğun bir yumurtası var.
+insect|An insect is on the wall.|Duvarda bir böcek var.
+bee|The bee makes honey.|Arı bal yapar.
+spider|A spider is on the wall.|Duvarda bir örümcek var.
+grass|The grass is green.|Çimen yeşil.
+leaf|The leaf is yellow.|Yaprak sarı.
+sand|The sand is hot.|Kum sıcak.
+island|The island is small.|Ada küçük.
+sky|The sky is blue.|Gökyüzü mavi.
+Tuesday|I work on Tuesday.|Salı günü çalışırım.
+Wednesday|Wednesday is free.|Çarşamba boş.
+Thursday|Thursday is cold.|Perşembe soğuk.
+Saturday|We rest on Saturday.|Cumartesi dinleniriz.
+Sunday|Sunday is quiet.|Pazar sessiz.
+January|January is cold.|Ocak soğuk.
+February|February is short.|Şubat kısa.
+March|March is windy.|Mart rüzgarlı.
+June|June is sunny.|Haziran güneşli.
+July|July is hot.|Temmuz sıcak.
+August|August is hot.|Ağustos sıcak.
+September|School starts in September.|Okul eylülde başlar.
+October|October is cool.|Ekim serin.
+November|November is rainy.|Kasım yağmurlu.
+December|December is cold.|Aralık soğuk.
+eleven|I have eleven books.|On bir kitabım var.
+twelve|There are twelve months.|On iki ay var.
+thirteen|He is thirteen.|O on üç yaşında.
+fourteen|She is fourteen.|O on dört yaşında.
+fifteen|I have fifteen minutes.|On beş dakikam var.
+sixteen|He is sixteen.|O on altı yaşında.
+seventeen|She is seventeen.|O on yedi yaşında.
+eighteen|I am eighteen.|Ben on sekiz yaşındayım.
+nineteen|He is nineteen.|O on dokuz yaşında.
+twenty|I have twenty euros.|Yirmi avrom var.
+thirty|I am thirty.|Ben otuz yaşındayım.
+forty|He is forty.|O kırk yaşında.
+fifty|It costs fifty lira.|Elli lira.
+sixty|One hour is sixty minutes.|Bir saat altmış dakikadır.
+seventy|My grandfather is seventy.|Büyükbabam yetmiş yaşında.
+eighty|The bus has eighty seats.|Otobüste seksen koltuk var.
+ninety|He is ninety.|O doksan yaşında.
+clean|The room is clean.|Oda temiz.
+dirty|My shoes are dirty.|Ayakkabılarım kirli.
+empty|The glass is empty.|Bardak boş.
+closed|The shop is closed.|Dükkan kapalı.
+thirsty|I am thirsty.|Susadım.
+wake up|I wake up at seven.|Yedide uyanırım.
+sleep|I sleep at eleven.|On birde uyurum.
+wash|I wash my hands.|Ellerimi yıkarım.
+brush|I brush my teeth.|Dişlerimi fırçalarım.
+cook|I cook dinner.|Akşam yemeği pişiririm.
+drink|I drink water.|Su içerim.
+open (verb)|Open the door.|Kapıyı aç.
+stop (verb)|The bus stops here.|Otobüs burada durur.
+answer (verb)|Answer the question.|Soruyu cevapla.
+watch (verb)|I watch TV.|TV izlerim.
+love (verb)|I love my mother.|Annemi severim.
+hate|I hate noise.|Gürültüden nefret ederim.
+jump|The cat jumps.|Kedi zıplar.
+swim|I swim in the sea.|Denizde yüzerim.
+ride|I ride a bicycle.|Bisiklete binerim.
+dance|We dance together.|Birlikte dans ederiz.
+paint|He paints a picture.|Bir resim yapar.
+cry|The baby cries.|Bebek ağlar.
+clean (verb)|I clean the room.|Odayı temizlerim.
+stand up|Stand up, please.|Lütfen ayağa kalk.
+invite|I invite my friends.|Arkadaşlarımı davet ederim.
+count|Count to ten.|Ona kadar say.
+hurry|Hurry up!|Acele et!
+thanks|Thanks a lot.|Çok teşekkürler.
+welcome|You are welcome.|Rica ederim.
+straight|Go straight.|Düz git.

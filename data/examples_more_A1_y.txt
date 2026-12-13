@@ -1,0 +1,217 @@
+apricot|The apricot is sweet.|Kayısı tatlı.
+plum|I eat a plum.|Bir erik yerim.
+pineapple|I like pineapple.|Ananası severim.
+coconut|The coconut is hard.|Hindistan cevizi sert.
+pomegranate|The pomegranate is red.|Nar kırmızı.
+fig|I eat a fig.|Bir incir yerim.
+kiwi|The kiwi is green.|Kivi yeşil.
+mango|I like mango.|Mangoyu severim.
+pea|The pea is small.|Bezelye küçük.
+bean|We eat beans.|Fasulye yeriz.
+corn|I eat corn.|Mısır yerim.
+spinach|Spinach is healthy.|Ispanak sağlıklıdır.
+lettuce|I buy lettuce.|Marul alırım.
+cabbage|The cabbage is big.|Lahana büyük.
+pumpkin|The pumpkin is orange.|Balkabağı turuncu.
+eggplant|I cook an eggplant.|Patlıcan pişiririm.
+ginger|I like ginger tea.|Zencefilli çayı severim.
+olive|I eat olives for breakfast.|Kahvaltıda zeytin yerim.
+peanut|He likes peanuts.|Yer fıstığını sever.
+walnut|The walnut is hard.|Ceviz sert.
+almond|I eat almonds.|Badem yerim.
+yogurt|I eat yogurt.|Yoğurt yerim.
+cream|I like cream.|Kremayı severim.
+milkshake|I want a milkshake.|Milkshake istiyorum.
+lemonade|The lemonade is cold.|Limonata soğuk.
+soda|I drink soda.|Gazoz içerim.
+beer|He drinks beer.|Bira içer.
+wine|She likes red wine.|Kırmızı şarabı sever.
+pancake|I eat a pancake.|Krep yerim.
+toast|I want toast.|Tost istiyorum.
+cereal|I eat cereal.|Gevrek yerim.
+pie|The pie is warm.|Börek sıcak.
+cookie|I eat a cookie.|Kurabiye yerim.
+candy|Children love candy.|Çocuklar şekeri sever.
+sauce|The sauce is hot.|Sos acı.
+vinegar|Add some vinegar.|Biraz sirke ekle.
+spice|I like spice.|Baharatı severim.
+kettle|The kettle is hot.|Çaydanlık sıcak.
+teapot|The teapot is full.|Demlik dolu.
+toaster|The toaster is new.|Ekmek kızartma makinesi yeni.
+blender|I use the blender.|Blender kullanırım.
+microwave|The microwave is small.|Mikrodalga küçük.
+dishwasher|The dishwasher is full.|Bulaşık makinesi dolu.
+washing machine|The washing machine is on.|Çamaşır makinesi çalışıyor.
+vacuum cleaner|I use the vacuum cleaner.|Elektrikli süpürge kullanırım.
+iron|The iron is hot.|Ütü sıcak.
+broom|I need a broom.|Bir süpürgeye ihtiyacım var.
+mop|Take the mop.|Paspası al.
+trash can|Put it in the trash can.|Çöp kutusuna at.
+sink|The sink is clean.|Lavabo temiz.
+tap|Turn off the tap.|Musluğu kapat.
+bathtub|The bathtub is full.|Küvet dolu.
+toilet paper|We need toilet paper.|Tuvalet kağıdına ihtiyacımız var.
+toothpaste|I need toothpaste.|Diş macununa ihtiyacım var.
+shampoo|This shampoo smells good.|Bu şampuan güzel kokuyor.
+comb|Where is my comb?|Tarağım nerede?
+razor|He has a new razor.|Yeni bir tıraş bıçağı var.
+perfume|She likes this perfume.|Bu parfümü sever.
+mat|The mat is at the door.|Paspas kapıda.
+rug|The rug is soft.|Halı yumuşak.
+hanger|I need a hanger.|Bir askıya ihtiyacım var.
+couch|The couch is big.|Kanepe büyük.
+stool|Sit on the stool.|Tabureye otur.
+bench|We sit on the bench.|Bankta otururuz.
+door handle|The door handle is broken.|Kapı kolu kırık.
+doorbell|The doorbell rings.|Kapı zili çalar.
+attic|The attic is dusty.|Çatı katı tozlu.
+basement|The basement is cold.|Bodrum soğuk.
+apartment|My apartment is small.|Dairem küçük.
+palace|The palace is big.|Saray büyük.
+temple|The temple is old.|Tapınak eski.
+cabin|We stay in a cabin.|Bir kulübede kalırız.
+farmhouse|The farmhouse is old.|Çiftlik evi eski.
+barn|The cows are in the barn.|İnekler ahırda.
+playground|Children are at the playground.|Çocuklar oyun parkında.
+swimming pool|The swimming pool is open.|Yüzme havuzu açık.
+beach ball|The beach ball is blue.|Plaj topu mavi.
+kite|The kite is high.|Uçurtma yüksekte.
+doll|She has a doll.|Bir oyuncak bebeği var.
+toy|The toy is new.|Oyuncak yeni.
+puzzle|I like puzzles.|Yapbozları severim.
+board game|We play a board game.|Kutu oyunu oynarız.
+cards|We play cards.|Kağıt oynarız.
+chess|I play chess.|Satranç oynarım.
+drum|He plays the drum.|Davul çalar.
+guitar|I play the guitar.|Gitar çalarım.
+piano|She plays the piano.|Piyano çalar.
+violin|He plays the violin.|Keman çalar.
+flute|She plays the flute.|Flüt çalar.
+trumpet|The trumpet is loud.|Trompet gürültülü.
+band|My brother has a band.|Kardeşimin bir müzik grubu var.
+concert|We go to a concert.|Konsere gideriz.
+theatre|The theatre is full.|Tiyatro dolu.
+reception|The reception is open.|Resepsiyon açık.
+swimsuit|I need a swimsuit.|Bir mayoya ihtiyacım var.
+sunglasses|I wear sunglasses.|Güneş gözlüğü takarım.
+sandals|These sandals are comfortable.|Bu sandaletler rahat.
+slippers|Put on your slippers.|Terliklerini giy.
+pajamas|I wear pajamas at night.|Geceleri pijama giyerim.
+underwear|I buy underwear.|İç çamaşırı alırım.
+tie|He wears a tie.|Kravat takar.
+sneakers|My sneakers are white.|Spor ayakkabılarım beyaz.
+high heels|She wears high heels.|Topuklu ayakkabı giyer.
+earring|She has gold earrings.|Altın küpeleri var.
+bracelet|The bracelet is nice.|Bilezik güzel.
+purse|Her purse is red.|El çantası kırmızı.
+handbag|I like your handbag.|El çantanı beğendim.
+silk|The scarf is silk.|Eşarp ipek.
+cotton|This shirt is cotton.|Bu gömlek pamuk.
+leather|My bag is leather.|Çantam deri.
+zip|The zip is broken.|Fermuar bozuk.
+thread|I need thread.|İpliğe ihtiyacım var.
+needle|The needle is sharp.|İğne keskin.
+pin|I need a pin.|Bir toplu iğneye ihtiyacım var.
+sock|I lost a sock.|Bir çorabımı kaybettim.
+bandage|I need a bandage.|Bir sargı bezine ihtiyacım var.
+pill|Take a pill.|Bir hap al.
+thermometer|The thermometer says thirty.|Termometre otuz gösteriyor.
+injection|The injection hurts.|İğne acıtır.
+ambulance|The ambulance is fast.|Ambulans hızlı.
+cough|I have a cough.|Öksürüğüm var.
+headache|I have a headache.|Başım ağrıyor.
+toothache|He has a toothache.|Dişi ağrıyor.
+stomachache|I have a stomachache.|Karnım ağrıyor.
+flu|I have the flu.|Gripim.
+wound|The wound is small.|Yara küçük.
+pharmacist|The pharmacist is kind.|Eczacı nazik.
+electrician|The electrician is here.|Elektrikçi burada.
+plumber|Call the plumber.|Tesisatçıyı ara.
+carpenter|The carpenter makes tables.|Marangoz masa yapar.
+butcher|The butcher sells meat.|Kasap et satar.
+fisherman|The fisherman has a boat.|Balıkçının bir teknesi var.
+sailor|The sailor is strong.|Denizci güçlü.
+judge|The judge is fair.|Yargıç adil.
+journalist|She is a journalist.|O bir gazeteci.
+photographer|The photographer takes photos.|Fotoğrafçı fotoğraf çeker.
+dancer|She is a dancer.|O bir dansçı.
+musician|He is a musician.|O bir müzisyen.
+secretary|The secretary is busy.|Sekreter meşgul.
+cleaner|The cleaner comes at six.|Temizlikçi altıda gelir.
+shopkeeper|The shopkeeper is polite.|Dükkancı kibar.
+cashier|The cashier is young.|Kasiyer genç.
+salesman|The salesman is helpful.|Satıcı yardımsever.
+hairdresser|I go to the hairdresser.|Kuaföre giderim.
+tailor|The tailor makes suits.|Terzi takım elbise diker.
+builder|The builder is tired.|İnşaatçı yorgun.
+programmer|He is a programmer.|O bir programcı.
+designer|She is a designer.|O bir tasarımcı.
+chef|The chef cooks well.|Şef iyi yemek yapar.
+gardener|The gardener has flowers.|Bahçıvanın çiçekleri var.
+postman|The postman is here.|Postacı burada.
+astronaut|He is an astronaut.|O bir astronot.
+princess|The princess is kind.|Prenses nazik.
+ghost|I am afraid of ghosts.|Hayaletlerden korkarım.
+monster|The monster is big.|Canavar büyük.
+dragon|The dragon is red.|Ejderha kırmızı.
+fairy|The fairy is small.|Peri küçük.
+thief|The thief runs away.|Hırsız kaçar.
+police officer|The police officer helps me.|Polis memuru bana yardım eder.
+prison|He is in prison.|Hapishanede.
+sword|The sword is old.|Kılıç eski.
+banknote|I have a banknote.|Bir banknotum var.
+credit card|I pay by credit card.|Kredi kartıyla öderim.
+shopping bag|My shopping bag is full.|Alışveriş poşetim dolu.
+trolley|Take a trolley.|Bir alışveriş arabası al.
+aisle|The milk is in this aisle.|Süt bu koridorda.
+queue|The queue is long.|Kuyruk uzun.
+greengrocer|The greengrocer is open.|Manav açık.
+kiosk|I buy water at the kiosk.|Büfeden su alırım.
+mall|We go to the mall.|Alışveriş merkezine gideriz.
+barber|I go to the barber.|Berbere giderim.
+petrol station|The petrol station is near.|Benzin istasyonu yakın.
+parking|There is no parking.|Park yeri yok.
+traffic light|The traffic light is red.|Trafik ışığı kırmızı.
+crossing|Use the crossing.|Yaya geçidini kullan.
+pavement|Walk on the pavement.|Kaldırımda yürü.
+fountain|The fountain is old.|Çeşme eski.
+statue|The statue is tall.|Heykel uzun.
+harbour|The boats are in the harbour.|Tekneler limanda.
+port|The port is busy.|Liman yoğun.
+lighthouse|The lighthouse is white.|Deniz feneri beyaz.
+tunnel|The tunnel is long.|Tünel uzun.
+motorway|The motorway is fast.|Otoyol hızlı.
+roundabout|Turn at the roundabout.|Kavşakta dön.
+tram|I take the tram.|Tramvaya binerim.
+metro|The metro is fast.|Metro hızlı.
+van|The van is white.|Minibüs beyaz.
+fire engine|The fire engine is red.|İtfaiye aracı kırmızı.
+seatbelt|Wear your seatbelt.|Emniyet kemerini tak.
+helmet|Wear a helmet.|Kask tak.
+pedal|The pedal is broken.|Pedal kırık.
+tyre|The tyre is flat.|Lastik patlak.
+petrol|Petrol is expensive.|Benzin pahalı.
+compass|I have a compass.|Bir pusulam var.
+picnic|We have a picnic.|Piknik yaparız.
+camping|We love camping.|Kampı severiz.
+skiing|I like skiing.|Kayak yapmayı severim.
+skating|She likes skating.|Paten yapmayı sever.
+surfing|He loves surfing.|Sörfü çok sever.
+diving|Diving is fun.|Dalış eğlencelidir.
+sailing|We go sailing.|Yelkene gideriz.
+cycling|Cycling is healthy.|Bisiklet sağlıklıdır.
+jogging|I go jogging.|Koşuya çıkarım.
+yoga|I do yoga.|Yoga yaparım.
+basketball|I play basketball.|Basketbol oynarım.
+tennis|He plays tennis.|Tenis oynar.
+volleyball|We play volleyball.|Voleybol oynarız.
+baseball|He plays baseball.|Beyzbol oynar.
+golf|My father plays golf.|Babam golf oynar.
+boxing|He likes boxing.|Boksu sever.
+wrestling|Wrestling is popular.|Güreş popülerdir.
+swimming|Swimming is fun.|Yüzmek eğlencelidir.
+match|The match is today.|Maç bugün.
+winner|He is the winner.|O kazanan.
+loser|The loser is sad.|Kaybeden üzgün.
+referee|The referee is fair.|Hakem adil.
+medal|She wins a medal.|Bir madalya kazanır.

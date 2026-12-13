@@ -1,0 +1,217 @@
+apricot|kayısı|Aprikose|The apricot is sweet.|Kayısı tatlı.|Die Aprikose ist süß.
+plum|erik|Pflaume|I eat a plum.|Bir erik yerim.|Ich esse eine Pflaume.
+pineapple|ananas|Ananas|I like pineapple.|Ananası severim.|Ich mag Ananas.
+coconut|hindistan cevizi|Kokosnuss|The coconut is hard.|Hindistan cevizi sert.|Die Kokosnuss ist hart.
+pomegranate|nar|Granatapfel|The pomegranate is red.|Nar kırmızı.|Der Granatapfel ist rot.
+fig|incir|Feige|I eat a fig.|Bir incir yerim.|Ich esse eine Feige.
+kiwi|kivi|Kiwi|The kiwi is green.|Kivi yeşil.|Die Kiwi ist grün.
+mango|mango|Mango|I like mango.|Mangoyu severim.|Ich mag Mango.
+pea|bezelye|Erbse|The pea is small.|Bezelye küçük.|Die Erbse ist klein.
+bean|fasulye|Bohne|We eat beans.|Fasulye yeriz.|Wir essen Bohnen.
+corn|mısır|Mais|I eat corn.|Mısır yerim.|Ich esse Mais.
+spinach|ıspanak|Spinat|Spinach is healthy.|Ispanak sağlıklıdır.|Spinat ist gesund.
+lettuce|marul|Salat (Kopfsalat)|I buy lettuce.|Marul alırım.|Ich kaufe Kopfsalat.
+cabbage|lahana|Kohl|The cabbage is big.|Lahana büyük.|Der Kohl ist groß.
+pumpkin|balkabağı|Kürbis|The pumpkin is orange.|Balkabağı turuncu.|Der Kürbis ist orange.
+eggplant|patlıcan|Aubergine|I cook an eggplant.|Patlıcan pişiririm.|Ich koche eine Aubergine.
+ginger|zencefil|Ingwer|I like ginger tea.|Zencefilli çayı severim.|Ich mag Ingwertee.
+olive|zeytin|Olive|I eat olives for breakfast.|Kahvaltıda zeytin yerim.|Ich esse Oliven zum Frühstück.
+peanut|yer fıstığı|Erdnuss|He likes peanuts.|Yer fıstığını sever.|Er mag Erdnüsse.
+walnut|ceviz|Walnuss|The walnut is hard.|Ceviz sert.|Die Walnuss ist hart.
+almond|badem|Mandel|I eat almonds.|Badem yerim.|Ich esse Mandeln.
+yogurt|yoğurt|Joghurt|I eat yogurt.|Yoğurt yerim.|Ich esse Joghurt.
+cream|krema|Sahne|I like cream.|Kremayı severim.|Ich mag Sahne.
+milkshake|milkshake|Milchshake|I want a milkshake.|Milkshake istiyorum.|Ich möchte einen Milchshake.
+lemonade|limonata|Limonade|The lemonade is cold.|Limonata soğuk.|Die Limonade ist kalt.
+soda|gazoz|Limo|I drink soda.|Gazoz içerim.|Ich trinke Limo.
+beer|bira|Bier|He drinks beer.|Bira içer.|Er trinkt Bier.
+wine|şarap|Wein|She likes red wine.|Kırmızı şarabı sever.|Sie mag Rotwein.
+pancake|krep|Pfannkuchen|I eat a pancake.|Krep yerim.|Ich esse einen Pfannkuchen.
+toast|tost|Toast|I want toast.|Tost istiyorum.|Ich möchte Toast.
+cereal|mısır gevreği|Müsli|I eat cereal.|Gevrek yerim.|Ich esse Müsli.
+pie|börek|Torte|The pie is warm.|Börek sıcak.|Die Torte ist warm.
+cookie|kurabiye|Plätzchen|I eat a cookie.|Kurabiye yerim.|Ich esse ein Plätzchen.
+candy|şeker (tatlı)|Bonbon|Children love candy.|Çocuklar şekeri sever.|Kinder lieben Bonbons.
+sauce|sos|Soße|The sauce is hot.|Sos acı.|Die Soße ist scharf.
+vinegar|sirke|Essig|Add some vinegar.|Biraz sirke ekle.|Gib etwas Essig dazu.
+spice|baharat|Gewürz|I like spice.|Baharatı severim.|Ich mag Gewürze.
+kettle|çaydanlık|Wasserkocher|The kettle is hot.|Çaydanlık sıcak.|Der Wasserkocher ist heiß.
+teapot|demlik|Teekanne|The teapot is full.|Demlik dolu.|Die Teekanne ist voll.
+toaster|ekmek kızartma makinesi|Toaster|The toaster is new.|Ekmek kızartma makinesi yeni.|Der Toaster ist neu.
+blender|blender|Mixer|I use the blender.|Blender kullanırım.|Ich benutze den Mixer.
+microwave|mikrodalga|Mikrowelle|The microwave is small.|Mikrodalga küçük.|Die Mikrowelle ist klein.
+dishwasher|bulaşık makinesi|Geschirrspüler|The dishwasher is full.|Bulaşık makinesi dolu.|Der Geschirrspüler ist voll.
+washing machine|çamaşır makinesi|Waschmaschine|The washing machine is on.|Çamaşır makinesi çalışıyor.|Die Waschmaschine läuft.
+vacuum cleaner|elektrikli süpürge|Staubsauger|I use the vacuum cleaner.|Elektrikli süpürge kullanırım.|Ich benutze den Staubsauger.
+iron|ütü|Bügeleisen|The iron is hot.|Ütü sıcak.|Das Bügeleisen ist heiß.
+broom|süpürge|Besen|I need a broom.|Bir süpürgeye ihtiyacım var.|Ich brauche einen Besen.
+mop|paspas|Mopp|Take the mop.|Paspası al.|Nimm den Mopp.
+trash can|çöp kutusu|Mülleimer|Put it in the trash can.|Çöp kutusuna at.|Wirf es in den Mülleimer.
+sink|lavabo|Waschbecken|The sink is clean.|Lavabo temiz.|Das Waschbecken ist sauber.
+tap|musluk|Wasserhahn|Turn off the tap.|Musluğu kapat.|Dreh den Wasserhahn zu.
+bathtub|küvet|Badewanne|The bathtub is full.|Küvet dolu.|Die Badewanne ist voll.
+toilet paper|tuvalet kağıdı|Toilettenpapier|We need toilet paper.|Tuvalet kağıdına ihtiyacımız var.|Wir brauchen Toilettenpapier.
+toothpaste|diş macunu|Zahnpasta|I need toothpaste.|Diş macununa ihtiyacım var.|Ich brauche Zahnpasta.
+shampoo|şampuan|Shampoo|This shampoo smells good.|Bu şampuan güzel kokuyor.|Dieses Shampoo riecht gut.
+comb|tarak|Kamm|Where is my comb?|Tarağım nerede?|Wo ist mein Kamm?
+razor|tıraş bıçağı|Rasierer|He has a new razor.|Yeni bir tıraş bıçağı var.|Er hat einen neuen Rasierer.
+perfume|parfüm|Parfüm|She likes this perfume.|Bu parfümü sever.|Sie mag dieses Parfüm.
+mat|paspas (kapı önü)|Matte|The mat is at the door.|Paspas kapıda.|Die Matte liegt an der Tür.
+rug|halı (küçük)|Teppich (klein)|The rug is soft.|Halı yumuşak.|Der Teppich ist weich.
+hanger|elbise askısı|Kleiderbügel|I need a hanger.|Bir askıya ihtiyacım var.|Ich brauche einen Kleiderbügel.
+couch|kanepe|Couch|The couch is big.|Kanepe büyük.|Die Couch ist groß.
+stool|tabure|Hocker|Sit on the stool.|Tabureye otur.|Setz dich auf den Hocker.
+bench|bank (oturak)|Bank (Sitzbank)|We sit on the bench.|Bankta otururuz.|Wir sitzen auf der Bank.
+door handle|kapı kolu|Türgriff|The door handle is broken.|Kapı kolu kırık.|Der Türgriff ist kaputt.
+doorbell|kapı zili|Türklingel|The doorbell rings.|Kapı zili çalar.|Die Türklingel klingelt.
+attic|çatı katı|Dachboden|The attic is dusty.|Çatı katı tozlu.|Der Dachboden ist staubig.
+basement|bodrum|Keller|The basement is cold.|Bodrum soğuk.|Der Keller ist kalt.
+apartment|apartman dairesi|Wohnung|My apartment is small.|Dairem küçük.|Meine Wohnung ist klein.
+palace|saray|Palast|The palace is big.|Saray büyük.|Der Palast ist groß.
+temple|tapınak|Tempel|The temple is old.|Tapınak eski.|Der Tempel ist alt.
+cabin|kulübe|Hütte|We stay in a cabin.|Bir kulübede kalırız.|Wir wohnen in einer Hütte.
+farmhouse|çiftlik evi|Bauernhaus|The farmhouse is old.|Çiftlik evi eski.|Das Bauernhaus ist alt.
+barn|ahır|Scheune|The cows are in the barn.|İnekler ahırda.|Die Kühe sind in der Scheune.
+playground|oyun parkı|Spielplatz|Children are at the playground.|Çocuklar oyun parkında.|Die Kinder sind auf dem Spielplatz.
+swimming pool|yüzme havuzu|Schwimmbad|The swimming pool is open.|Yüzme havuzu açık.|Das Schwimmbad ist geöffnet.
+beach ball|plaj topu|Wasserball|The beach ball is blue.|Plaj topu mavi.|Der Wasserball ist blau.
+kite|uçurtma|Drachen|The kite is high.|Uçurtma yüksekte.|Der Drachen fliegt hoch.
+doll|oyuncak bebek|Puppe|She has a doll.|Bir oyuncak bebeği var.|Sie hat eine Puppe.
+toy|oyuncak|Spielzeug|The toy is new.|Oyuncak yeni.|Das Spielzeug ist neu.
+puzzle|yapboz|Puzzle|I like puzzles.|Yapbozları severim.|Ich mag Puzzles.
+board game|kutu oyunu|Brettspiel|We play a board game.|Kutu oyunu oynarız.|Wir spielen ein Brettspiel.
+cards|iskambil kağıtları|Karten|We play cards.|Kağıt oynarız.|Wir spielen Karten.
+chess|satranç|Schach|I play chess.|Satranç oynarım.|Ich spiele Schach.
+drum|davul|Trommel|He plays the drum.|Davul çalar.|Er spielt die Trommel.
+guitar|gitar|Gitarre|I play the guitar.|Gitar çalarım.|Ich spiele Gitarre.
+piano|piyano|Klavier|She plays the piano.|Piyano çalar.|Sie spielt Klavier.
+violin|keman|Geige|He plays the violin.|Keman çalar.|Er spielt Geige.
+flute|flüt|Flöte|She plays the flute.|Flüt çalar.|Sie spielt Flöte.
+trumpet|trompet|Trompete|The trumpet is loud.|Trompet gürültülü.|Die Trompete ist laut.
+band|müzik grubu|Band|My brother has a band.|Kardeşimin bir müzik grubu var.|Mein Bruder hat eine Band.
+concert|konser|Konzert|We go to a concert.|Konsere gideriz.|Wir gehen zu einem Konzert.
+theatre|tiyatro|Theater|The theatre is full.|Tiyatro dolu.|Das Theater ist voll.
+reception|resepsiyon|Rezeption|The reception is open.|Resepsiyon açık.|Die Rezeption ist geöffnet.
+swimsuit|mayo|Badeanzug|I need a swimsuit.|Bir mayoya ihtiyacım var.|Ich brauche einen Badeanzug.
+sunglasses|güneş gözlüğü|Sonnenbrille|I wear sunglasses.|Güneş gözlüğü takarım.|Ich trage eine Sonnenbrille.
+sandals|sandalet|Sandalen|These sandals are comfortable.|Bu sandaletler rahat.|Diese Sandalen sind bequem.
+slippers|terlik|Hausschuhe|Put on your slippers.|Terliklerini giy.|Zieh deine Hausschuhe an.
+pajamas|pijama|Schlafanzug|I wear pajamas at night.|Geceleri pijama giyerim.|Nachts trage ich einen Schlafanzug.
+underwear|iç çamaşırı|Unterwäsche|I buy underwear.|İç çamaşırı alırım.|Ich kaufe Unterwäsche.
+tie|kravat|Krawatte|He wears a tie.|Kravat takar.|Er trägt eine Krawatte.
+sneakers|spor ayakkabı|Turnschuhe|My sneakers are white.|Spor ayakkabılarım beyaz.|Meine Turnschuhe sind weiß.
+high heels|topuklu ayakkabı|High Heels|She wears high heels.|Topuklu ayakkabı giyer.|Sie trägt High Heels.
+earring|küpe|Ohrring|She has gold earrings.|Altın küpeleri var.|Sie hat goldene Ohrringe.
+bracelet|bilezik|Armband|The bracelet is nice.|Bilezik güzel.|Das Armband ist schön.
+purse|el çantası|Handtasche|Her purse is red.|El çantası kırmızı.|Ihre Handtasche ist rot.
+handbag|el çantası (büyük)|Handtasche (groß)|I like your handbag.|El çantanı beğendim.|Ich mag deine Handtasche.
+silk|ipek|Seide|The scarf is silk.|Eşarp ipek.|Der Schal ist aus Seide.
+cotton|pamuk|Baumwolle|This shirt is cotton.|Bu gömlek pamuk.|Dieses Hemd ist aus Baumwolle.
+leather|deri|Leder|My bag is leather.|Çantam deri.|Meine Tasche ist aus Leder.
+zip|fermuar|Reißverschluss|The zip is broken.|Fermuar bozuk.|Der Reißverschluss ist kaputt.
+thread|iplik|Faden|I need thread.|İpliğe ihtiyacım var.|Ich brauche Faden.
+needle|iğne|Nadel|The needle is sharp.|İğne keskin.|Die Nadel ist spitz.
+pin|toplu iğne|Stecknadel|I need a pin.|Bir toplu iğneye ihtiyacım var.|Ich brauche eine Stecknadel.
+sock|çorap|Socke|I lost a sock.|Bir çorabımı kaybettim.|Ich habe eine Socke verloren.
+bandage|sargı bezi|Verband|I need a bandage.|Bir sargı bezine ihtiyacım var.|Ich brauche einen Verband.
+pill|hap|Tablette|Take a pill.|Bir hap al.|Nimm eine Tablette.
+thermometer|termometre|Thermometer|The thermometer says thirty.|Termometre otuz gösteriyor.|Das Thermometer zeigt dreißig.
+injection|iğne (tıbbi)|Spritze|The injection hurts.|İğne acıtır.|Die Spritze tut weh.
+ambulance|ambulans|Krankenwagen|The ambulance is fast.|Ambulans hızlı.|Der Krankenwagen ist schnell.
+cough|öksürük|Husten|I have a cough.|Öksürüğüm var.|Ich habe Husten.
+headache|baş ağrısı|Kopfschmerzen|I have a headache.|Başım ağrıyor.|Ich habe Kopfschmerzen.
+toothache|diş ağrısı|Zahnschmerzen|He has a toothache.|Dişi ağrıyor.|Er hat Zahnschmerzen.
+stomachache|karın ağrısı|Bauchschmerzen|I have a stomachache.|Karnım ağrıyor.|Ich habe Bauchschmerzen.
+flu|grip|Grippe|I have the flu.|Gripim.|Ich habe die Grippe.
+wound|yara|Wunde|The wound is small.|Yara küçük.|Die Wunde ist klein.
+pharmacist|eczacı|Apotheker|The pharmacist is kind.|Eczacı nazik.|Der Apotheker ist nett.
+electrician|elektrikçi|Elektriker|The electrician is here.|Elektrikçi burada.|Der Elektriker ist hier.
+plumber|tesisatçı|Klempner|Call the plumber.|Tesisatçıyı ara.|Ruf den Klempner an.
+carpenter|marangoz|Tischler|The carpenter makes tables.|Marangoz masa yapar.|Der Tischler macht Tische.
+butcher|kasap|Metzger|The butcher sells meat.|Kasap et satar.|Der Metzger verkauft Fleisch.
+fisherman|balıkçı|Fischer|The fisherman has a boat.|Balıkçının bir teknesi var.|Der Fischer hat ein Boot.
+sailor|denizci|Matrose|The sailor is strong.|Denizci güçlü.|Der Matrose ist stark.
+judge|yargıç|Richter|The judge is fair.|Yargıç adil.|Der Richter ist gerecht.
+journalist|gazeteci|Journalist|She is a journalist.|O bir gazeteci.|Sie ist Journalistin.
+photographer|fotoğrafçı|Fotograf|The photographer takes photos.|Fotoğrafçı fotoğraf çeker.|Der Fotograf macht Fotos.
+dancer|dansçı|Tänzer|She is a dancer.|O bir dansçı.|Sie ist Tänzerin.
+musician|müzisyen|Musiker|He is a musician.|O bir müzisyen.|Er ist Musiker.
+secretary|sekreter|Sekretärin|The secretary is busy.|Sekreter meşgul.|Die Sekretärin ist beschäftigt.
+cleaner|temizlikçi|Reinigungskraft|The cleaner comes at six.|Temizlikçi altıda gelir.|Die Reinigungskraft kommt um sechs.
+shopkeeper|dükkancı|Ladenbesitzer|The shopkeeper is polite.|Dükkancı kibar.|Der Ladenbesitzer ist höflich.
+cashier|kasiyer|Kassierer|The cashier is young.|Kasiyer genç.|Der Kassierer ist jung.
+salesman|satıcı|Verkäufer|The salesman is helpful.|Satıcı yardımsever.|Der Verkäufer ist hilfsbereit.
+hairdresser|kuaför|Friseur|I go to the hairdresser.|Kuaföre giderim.|Ich gehe zum Friseur.
+tailor|terzi|Schneider|The tailor makes suits.|Terzi takım elbise diker.|Der Schneider näht Anzüge.
+builder|inşaatçı|Bauarbeiter|The builder is tired.|İnşaatçı yorgun.|Der Bauarbeiter ist müde.
+programmer|programcı|Programmierer|He is a programmer.|O bir programcı.|Er ist Programmierer.
+designer|tasarımcı|Designer|She is a designer.|O bir tasarımcı.|Sie ist Designerin.
+chef|şef|Küchenchef|The chef cooks well.|Şef iyi yemek yapar.|Der Küchenchef kocht gut.
+gardener|bahçıvan|Gärtner|The gardener has flowers.|Bahçıvanın çiçekleri var.|Der Gärtner hat Blumen.
+postman|postacı|Briefträger|The postman is here.|Postacı burada.|Der Briefträger ist hier.
+astronaut|astronot|Astronaut|He is an astronaut.|O bir astronot.|Er ist Astronaut.
+princess|prenses|Prinzessin|The princess is kind.|Prenses nazik.|Die Prinzessin ist nett.
+ghost|hayalet|Geist|I am afraid of ghosts.|Hayaletlerden korkarım.|Ich habe Angst vor Geistern.
+monster|canavar|Monster|The monster is big.|Canavar büyük.|Das Monster ist groß.
+dragon|ejderha|Drache|The dragon is red.|Ejderha kırmızı.|Der Drache ist rot.
+fairy|peri|Fee|The fairy is small.|Peri küçük.|Die Fee ist klein.
+thief|hırsız|Dieb|The thief runs away.|Hırsız kaçar.|Der Dieb rennt weg.
+police officer|polis memuru|Polizeibeamter|The police officer helps me.|Polis memuru bana yardım eder.|Der Polizeibeamte hilft mir.
+prison|hapishane|Gefängnis|He is in prison.|Hapishanede.|Er ist im Gefängnis.
+sword|kılıç|Schwert|The sword is old.|Kılıç eski.|Das Schwert ist alt.
+banknote|banknot|Geldschein|I have a banknote.|Bir banknotum var.|Ich habe einen Geldschein.
+credit card|kredi kartı|Kreditkarte|I pay by credit card.|Kredi kartıyla öderim.|Ich zahle mit Kreditkarte.
+shopping bag|alışveriş poşeti|Einkaufstasche|My shopping bag is full.|Alışveriş poşetim dolu.|Meine Einkaufstasche ist voll.
+trolley|alışveriş arabası|Einkaufswagen|Take a trolley.|Bir alışveriş arabası al.|Nimm einen Einkaufswagen.
+aisle|koridor (market)|Gang|The milk is in this aisle.|Süt bu koridorda.|Die Milch ist in diesem Gang.
+queue|kuyruk|Schlange (Warteschlange)|The queue is long.|Kuyruk uzun.|Die Schlange ist lang.
+greengrocer|manav|Gemüsehändler|The greengrocer is open.|Manav açık.|Der Gemüsehändler ist geöffnet.
+kiosk|büfe|Kiosk|I buy water at the kiosk.|Büfeden su alırım.|Ich kaufe Wasser am Kiosk.
+mall|alışveriş merkezi|Einkaufszentrum|We go to the mall.|Alışveriş merkezine gideriz.|Wir gehen ins Einkaufszentrum.
+barber|berber|Herrenfriseur|I go to the barber.|Berbere giderim.|Ich gehe zum Herrenfriseur.
+petrol station|benzin istasyonu|Tankstelle|The petrol station is near.|Benzin istasyonu yakın.|Die Tankstelle ist nah.
+parking|park yeri|Parkplatz|There is no parking.|Park yeri yok.|Es gibt keinen Parkplatz.
+traffic light|trafik ışığı|Ampel|The traffic light is red.|Trafik ışığı kırmızı.|Die Ampel ist rot.
+crossing|yaya geçidi|Übergang|Use the crossing.|Yaya geçidini kullan.|Benutze den Übergang.
+pavement|kaldırım|Bürgersteig|Walk on the pavement.|Kaldırımda yürü.|Geh auf dem Bürgersteig.
+fountain|çeşme|Brunnen|The fountain is old.|Çeşme eski.|Der Brunnen ist alt.
+statue|heykel|Statue|The statue is tall.|Heykel uzun.|Die Statue ist hoch.
+harbour|liman|Hafen|The boats are in the harbour.|Tekneler limanda.|Die Boote sind im Hafen.
+port|liman (büyük)|Hafen (groß)|The port is busy.|Liman yoğun.|Der Hafen ist voll.
+lighthouse|deniz feneri|Leuchtturm|The lighthouse is white.|Deniz feneri beyaz.|Der Leuchtturm ist weiß.
+tunnel|tünel|Tunnel|The tunnel is long.|Tünel uzun.|Der Tunnel ist lang.
+motorway|otoyol|Autobahn|The motorway is fast.|Otoyol hızlı.|Die Autobahn ist schnell.
+roundabout|ada kavşak|Kreisverkehr|Turn at the roundabout.|Kavşakta dön.|Biege am Kreisverkehr ab.
+tram|tramvay|Straßenbahn|I take the tram.|Tramvaya binerim.|Ich nehme die Straßenbahn.
+metro|metro|U-Bahn|The metro is fast.|Metro hızlı.|Die U-Bahn ist schnell.
+van|minibüs|Lieferwagen|The van is white.|Minibüs beyaz.|Der Lieferwagen ist weiß.
+fire engine|itfaiye aracı|Feuerwehrauto|The fire engine is red.|İtfaiye aracı kırmızı.|Das Feuerwehrauto ist rot.
+seatbelt|emniyet kemeri|Sicherheitsgurt|Wear your seatbelt.|Emniyet kemerini tak.|Leg den Sicherheitsgurt an.
+helmet|kask|Helm|Wear a helmet.|Kask tak.|Trag einen Helm.
+pedal|pedal|Pedal|The pedal is broken.|Pedal kırık.|Das Pedal ist kaputt.
+tyre|lastik|Reifen|The tyre is flat.|Lastik patlak.|Der Reifen ist platt.
+petrol|benzin|Benzin|Petrol is expensive.|Benzin pahalı.|Benzin ist teuer.
+compass|pusula|Kompass|I have a compass.|Bir pusulam var.|Ich habe einen Kompass.
+picnic|piknik|Picknick|We have a picnic.|Piknik yaparız.|Wir machen ein Picknick.
+camping|kamp yapmak|Camping|We love camping.|Kampı severiz.|Wir lieben Camping.
+skiing|kayak|Skifahren|I like skiing.|Kayak yapmayı severim.|Ich mag Skifahren.
+skating|paten|Schlittschuhlaufen|She likes skating.|Paten yapmayı sever.|Sie mag Schlittschuhlaufen.
+surfing|sörf|Surfen|He loves surfing.|Sörfü çok sever.|Er liebt Surfen.
+diving|dalış|Tauchen|Diving is fun.|Dalış eğlencelidir.|Tauchen macht Spaß.
+sailing|yelken|Segeln|We go sailing.|Yelkene gideriz.|Wir gehen segeln.
+cycling|bisiklet sürme|Radfahren|Cycling is healthy.|Bisiklet sağlıklıdır.|Radfahren ist gesund.
+jogging|koşu (hafif)|Joggen|I go jogging.|Koşuya çıkarım.|Ich gehe joggen.
+yoga|yoga|Yoga|I do yoga.|Yoga yaparım.|Ich mache Yoga.
+basketball|basketbol|Basketball|I play basketball.|Basketbol oynarım.|Ich spiele Basketball.
+tennis|tenis|Tennis|He plays tennis.|Tenis oynar.|Er spielt Tennis.
+volleyball|voleybol|Volleyball|We play volleyball.|Voleybol oynarız.|Wir spielen Volleyball.
+baseball|beyzbol|Baseball|He plays baseball.|Beyzbol oynar.|Er spielt Baseball.
+golf|golf|Golf|My father plays golf.|Babam golf oynar.|Mein Vater spielt Golf.
+boxing|boks|Boxen|He likes boxing.|Boksu sever.|Er mag Boxen.
+wrestling|güreş|Ringen|Wrestling is popular.|Güreş popülerdir.|Ringen ist beliebt.
+swimming|yüzme|Schwimmen|Swimming is fun.|Yüzmek eğlencelidir.|Schwimmen macht Spaß.
+match|maç|Spiel|The match is today.|Maç bugün.|Das Spiel ist heute.
+winner|kazanan|Gewinner|He is the winner.|O kazanan.|Er ist der Gewinner.
+loser|kaybeden|Verlierer|The loser is sad.|Kaybeden üzgün.|Der Verlierer ist traurig.
+referee|hakem|Schiedsrichter|The referee is fair.|Hakem adil.|Der Schiedsrichter ist fair.
+medal|madalya|Medaille|She wins a medal.|Bir madalya kazanır.|Sie gewinnt eine Medaille.

@@ -1,12 +1,12 @@
 import { Level, WORDS, Word } from './words';
 
 /**
- * Ücretsiz paket (reklamlı): A1'den ilk N1 ve A2'den ilk N2 kelime. Varsayılan A1 = 150, A2 = 70.
+ * Ücretsiz paket (reklamlı): A1'den ilk N1 ve A2'den ilk N2 kelime. Varsayılan A1 = 150, A2 = 100.
  * Yönetici bu sayıları uzak ayar dosyasından (docs/config.json) ya da yönetici modundan değiştirebilir.
  * Pro: tüm seviyeler, günlük konuşma ve reklamsız.
  */
 export type FreeLevel = 'A1' | 'A2';
-export const DEFAULT_FREE: Record<FreeLevel, number> = { A1: 150, A2: 70 };
+export const DEFAULT_FREE: Record<FreeLevel, number> = { A1: 150, A2: 100 };
 const free: Record<FreeLevel, number> = { ...DEFAULT_FREE };
 export const getFree = (lv: FreeLevel) => free[lv];
 export function setFree(lv: FreeLevel, n: number) {

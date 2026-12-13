@@ -1,0 +1,217 @@
+apricot|Die Aprikose ist süß.||
+plum|Ich esse eine Pflaume.||
+pineapple|Ich mag Ananas.||
+coconut|Die Kokosnuss ist hart.||
+pomegranate|Der Granatapfel ist rot.||
+fig|Ich esse eine Feige.||
+kiwi|Die Kiwi ist grün.||
+mango|Ich mag Mango.||
+pea|Die Erbse ist klein.||
+bean|Wir essen Bohnen.||
+corn|Ich esse Mais.||
+spinach|Spinat ist gesund.||
+lettuce|Ich kaufe Kopfsalat.||
+cabbage|Der Kohl ist groß.||
+pumpkin|Der Kürbis ist orange.||
+eggplant|Ich koche eine Aubergine.||
+ginger|Ich mag Ingwertee.||
+olive|Ich esse Oliven zum Frühstück.||
+peanut|Er mag Erdnüsse.||
+walnut|Die Walnuss ist hart.||
+almond|Ich esse Mandeln.||
+yogurt|Ich esse Joghurt.||
+cream|Ich mag Sahne.||
+milkshake|Ich möchte einen Milchshake.||
+lemonade|Die Limonade ist kalt.||
+soda|Ich trinke Limo.||
+beer|Er trinkt Bier.||
+wine|Sie mag Rotwein.||
+pancake|Ich esse einen Pfannkuchen.||
+toast|Ich möchte Toast.||
+cereal|Ich esse Müsli.||
+pie|Die Torte ist warm.||
+cookie|Ich esse ein Plätzchen.||
+candy|Kinder lieben Bonbons.||
+sauce|Die Soße ist scharf.||
+vinegar|Gib etwas Essig dazu.||
+spice|Ich mag Gewürze.||
+kettle|Der Wasserkocher ist heiß.||
+teapot|Die Teekanne ist voll.||
+toaster|Der Toaster ist neu.||
+blender|Ich benutze den Mixer.||
+microwave|Die Mikrowelle ist klein.||
+dishwasher|Der Geschirrspüler ist voll.||
+washing machine|Die Waschmaschine läuft.||
+vacuum cleaner|Ich benutze den Staubsauger.||
+iron|Das Bügeleisen ist heiß.||
+broom|Ich brauche einen Besen.||
+mop|Nimm den Mopp.||
+trash can|Wirf es in den Mülleimer.||
+sink|Das Waschbecken ist sauber.||
+tap|Dreh den Wasserhahn zu.||
+bathtub|Die Badewanne ist voll.||
+toilet paper|Wir brauchen Toilettenpapier.||
+toothpaste|Ich brauche Zahnpasta.||
+shampoo|Dieses Shampoo riecht gut.||
+comb|Wo ist mein Kamm?||
+razor|Er hat einen neuen Rasierer.||
+perfume|Sie mag dieses Parfüm.||
+mat|Die Matte liegt an der Tür.||
+rug|Der Teppich ist weich.||
+hanger|Ich brauche einen Kleiderbügel.||
+couch|Die Couch ist groß.||
+stool|Setz dich auf den Hocker.||
+bench|Wir sitzen auf der Bank.||
+door handle|Der Türgriff ist kaputt.||
+doorbell|Die Türklingel klingelt.||
+attic|Der Dachboden ist staubig.||
+basement|Der Keller ist kalt.||
+apartment|Meine Wohnung ist klein.||
+palace|Der Palast ist groß.||
+temple|Der Tempel ist alt.||
+cabin|Wir wohnen in einer Hütte.||
+farmhouse|Das Bauernhaus ist alt.||
+barn|Die Kühe sind in der Scheune.||
+playground|Die Kinder sind auf dem Spielplatz.||
+swimming pool|Das Schwimmbad ist geöffnet.||
+beach ball|Der Wasserball ist blau.||
+kite|Der Drachen fliegt hoch.||
+doll|Sie hat eine Puppe.||
+toy|Das Spielzeug ist neu.||
+puzzle|Ich mag Puzzles.||
+board game|Wir spielen ein Brettspiel.||
+cards|Wir spielen Karten.||
+chess|Ich spiele Schach.||
+drum|Er spielt die Trommel.||
+guitar|Ich spiele Gitarre.||
+piano|Sie spielt Klavier.||
+violin|Er spielt Geige.||
+flute|Sie spielt Flöte.||
+trumpet|Die Trompete ist laut.||
+band|Mein Bruder hat eine Band.||
+concert|Wir gehen zu einem Konzert.||
+theatre|Das Theater ist voll.||
+reception|Die Rezeption ist geöffnet.||
+swimsuit|Ich brauche einen Badeanzug.||
+sunglasses|Ich trage eine Sonnenbrille.||
+sandals|Diese Sandalen sind bequem.||
+slippers|Zieh deine Hausschuhe an.||
+pajamas|Nachts trage ich einen Schlafanzug.||
+underwear|Ich kaufe Unterwäsche.||
+tie|Er trägt eine Krawatte.||
+sneakers|Meine Turnschuhe sind weiß.||
+high heels|Sie trägt High Heels.||
+earring|Sie hat goldene Ohrringe.||
+bracelet|Das Armband ist schön.||
+purse|Ihre Handtasche ist rot.||
+handbag|Ich mag deine Handtasche.||
+silk|Der Schal ist aus Seide.||
+cotton|Dieses Hemd ist aus Baumwolle.||
+leather|Meine Tasche ist aus Leder.||
+zip|Der Reißverschluss ist kaputt.||
+thread|Ich brauche Faden.||
+needle|Die Nadel ist spitz.||
+pin|Ich brauche eine Stecknadel.||
+sock|Ich habe eine Socke verloren.||
+bandage|Ich brauche einen Verband.||
+pill|Nimm eine Tablette.||
+thermometer|Das Thermometer zeigt dreißig.||
+injection|Die Spritze tut weh.||
+ambulance|Der Krankenwagen ist schnell.||
+cough|Ich habe Husten.||
+headache|Ich habe Kopfschmerzen.||
+toothache|Er hat Zahnschmerzen.||
+stomachache|Ich habe Bauchschmerzen.||
+flu|Ich habe die Grippe.||
+wound|Die Wunde ist klein.||
+pharmacist|Der Apotheker ist nett.||
+electrician|Der Elektriker ist hier.||
+plumber|Ruf den Klempner an.||
+carpenter|Der Tischler macht Tische.||
+butcher|Der Metzger verkauft Fleisch.||
+fisherman|Der Fischer hat ein Boot.||
+sailor|Der Matrose ist stark.||
+judge|Der Richter ist gerecht.||
+journalist|Sie ist Journalistin.||
+photographer|Der Fotograf macht Fotos.||
+dancer|Sie ist Tänzerin.||
+musician|Er ist Musiker.||
+secretary|Die Sekretärin ist beschäftigt.||
+cleaner|Die Reinigungskraft kommt um sechs.||
+shopkeeper|Der Ladenbesitzer ist höflich.||
+cashier|Der Kassierer ist jung.||
+salesman|Der Verkäufer ist hilfsbereit.||
+hairdresser|Ich gehe zum Friseur.||
+tailor|Der Schneider näht Anzüge.||
+builder|Der Bauarbeiter ist müde.||
+programmer|Er ist Programmierer.||
+designer|Sie ist Designerin.||
+chef|Der Küchenchef kocht gut.||
+gardener|Der Gärtner hat Blumen.||
+postman|Der Briefträger ist hier.||
+astronaut|Er ist Astronaut.||
+princess|Die Prinzessin ist nett.||
+ghost|Ich habe Angst vor Geistern.||
+monster|Das Monster ist groß.||
+dragon|Der Drache ist rot.||
+fairy|Die Fee ist klein.||
+thief|Der Dieb rennt weg.||
+police officer|Der Polizeibeamte hilft mir.||
+prison|Er ist im Gefängnis.||
+sword|Das Schwert ist alt.||
+banknote|Ich habe einen Geldschein.||
+credit card|Ich zahle mit Kreditkarte.||
+shopping bag|Meine Einkaufstasche ist voll.||
+trolley|Nimm einen Einkaufswagen.||
+aisle|Die Milch ist in diesem Gang.||
+queue|Die Schlange ist lang.||
+greengrocer|Der Gemüsehändler ist geöffnet.||
+kiosk|Ich kaufe Wasser am Kiosk.||
+mall|Wir gehen ins Einkaufszentrum.||
+barber|Ich gehe zum Herrenfriseur.||
+petrol station|Die Tankstelle ist nah.||
+parking|Es gibt keinen Parkplatz.||
+traffic light|Die Ampel ist rot.||
+crossing|Benutze den Übergang.||
+pavement|Geh auf dem Bürgersteig.||
+fountain|Der Brunnen ist alt.||
+statue|Die Statue ist hoch.||
+harbour|Die Boote sind im Hafen.||
+port|Der Hafen ist voll.||
+lighthouse|Der Leuchtturm ist weiß.||
+tunnel|Der Tunnel ist lang.||
+motorway|Die Autobahn ist schnell.||
+roundabout|Biege am Kreisverkehr ab.||
+tram|Ich nehme die Straßenbahn.||
+metro|Die U-Bahn ist schnell.||
+van|Der Lieferwagen ist weiß.||
+fire engine|Das Feuerwehrauto ist rot.||
+seatbelt|Leg den Sicherheitsgurt an.||
+helmet|Trag einen Helm.||
+pedal|Das Pedal ist kaputt.||
+tyre|Der Reifen ist platt.||
+petrol|Benzin ist teuer.||
+compass|Ich habe einen Kompass.||
+picnic|Wir machen ein Picknick.||
+camping|Wir lieben Camping.||
+skiing|Ich mag Skifahren.||
+skating|Sie mag Schlittschuhlaufen.||
+surfing|Er liebt Surfen.||
+diving|Tauchen macht Spaß.||
+sailing|Wir gehen segeln.||
+cycling|Radfahren ist gesund.||
+jogging|Ich gehe joggen.||
+yoga|Ich mache Yoga.||
+basketball|Ich spiele Basketball.||
+tennis|Er spielt Tennis.||
+volleyball|Wir spielen Volleyball.||
+baseball|Er spielt Baseball.||
+golf|Mein Vater spielt Golf.||
+boxing|Er mag Boxen.||
+wrestling|Ringen ist beliebt.||
+swimming|Schwimmen macht Spaß.||
+match|Das Spiel ist heute.||
+winner|Er ist der Gewinner.||
+loser|Der Verlierer ist traurig.||
+referee|Der Schiedsrichter ist fair.||
+medal|Sie gewinnt eine Medaille.||

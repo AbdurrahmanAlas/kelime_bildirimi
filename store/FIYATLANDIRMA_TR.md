@@ -24,7 +24,7 @@ gösterdiği fiyatı kendisi çeker. Fiyatı değiştirmek için **yeni derleme 
 - Kendi satın alma testlerin için Play Console → Ayarlar → Lisans testi bölümüne Gmail adreslerini ekle: satın almalar sana ücretsiz olur.
 
 ## Ücretsiz kelime sayıları (yönetici)
-- Ücretsiz pakette **A1'den ilk 150** ve **A2'den ilk 70** kelime açık (toplam 220). Gerisi Pro.
-- **Herkes için değiştirmek:** GitHub → `docs/config.json` → `{ "freeA1Words": 150, "freeA2Words": 70 }` sayılarını değiştir → Commit. Kullanıcılar uygulamayı açtıklarında en geç 6 saat içinde alır; yeni derleme gerekmez. (İstersen bana söyle, ben değiştirip gönderirim.)
+- Ücretsiz pakette **A1'den ilk 150** ve **A2'den ilk 100** kelime açık (toplam 250). Gerisi Pro.
+- **Herkes için değiştirmek:** GitHub → `docs/config.json` → `{ "freeA1Words": 150, "freeA2Words": 100 }` sayılarını değiştir → Commit. Kullanıcılar uygulamayı açtıklarında en geç 6 saat içinde alır; yeni derleme gerekmez. (İstersen bana söyle, ben değiştirip gönderirim.)
 - **Yalnızca kendi telefonunda denemek:** Ayarlar → "Sürüm"e 7 dokun → yönetici kodu → İçerik ya da Ayarlar'daki kutuya A1 ve A2 sayısını yaz → Uygula. Yönetici modunu kapatınca ücretsiz kullanıcının görüşünü bu sayılarla görürsün.
 - Sayıları azaltmak mevcut kullanıcıları kızdırabilir; ilk yayında sıkı başla, sonra artır.

@@ -1,0 +1,179 @@
+army|ordu|Armee|He joins the army.|Orduya katılır.|Er geht zur Armee.
+arrest|tutuklamak|verhaften|The police arrest the thief.|Polis hırsızı tutuklar.|Die Polizei verhaftet den Dieb.
+attend|katılmak|besuchen|I attend a class.|Bir derse katılırım.|Ich besuche einen Kurs.
+bake|fırında pişirmek|backen|I bake a cake.|Pasta pişiririm.|Ich backe einen Kuchen.
+bark|havlamak|bellen|The dog barks.|Köpek havlar.|Der Hund bellt.
+battle|savaş (muharebe)|Schlacht|The battle is long.|Savaş uzun sürer.|Die Schlacht ist lang.
+bedtime|yatma zamanı|Schlafenszeit|It is bedtime.|Yatma zamanı.|Es ist Schlafenszeit.
+belong|ait olmak|gehören|This book belongs to me.|Bu kitap bana ait.|Dieses Buch gehört mir.
+below|aşağısında|unter|The shop is below.|Dükkan aşağıda.|Der Laden ist unten.
+beside|yanında|neben|Sit beside me.|Yanıma otur.|Setz dich neben mich.
+besides|ayrıca|außerdem|Besides, I am tired.|Ayrıca yorgunum.|Außerdem bin ich müde.
+bin|çöp kutusu|Mülleimer|Throw it in the bin.|Çöp kutusuna at.|Wirf es in den Mülleimer.
+bite|ısırmak|beißen|The dog bites.|Köpek ısırır.|Der Hund beißt.
+blame|suçlamak|beschuldigen|Do not blame me.|Beni suçlama.|Beschuldige mich nicht.
+blow|üflemek|blasen|Blow out the candle.|Mumu üfle.|Puste die Kerze aus.
+boil|kaynatmak|kochen (Wasser)|Boil the water.|Suyu kaynat.|Koche das Wasser.
+borrow|ödünç almak|ausleihen|Can I borrow a pen?|Bir kalem ödünç alabilir miyim?|Kann ich einen Stift ausleihen?
+bother|rahatsız etmek|stören|Sorry to bother you.|Rahatsız ettiğim için özür dilerim.|Entschuldigung für die Störung.
+brake|fren|Bremse|The brake is broken.|Fren bozuk.|Die Bremse ist kaputt.
+bubble|baloncuk|Blase|There is a bubble in the water.|Suda bir baloncuk var.|Im Wasser ist eine Blase.
+burn|yanmak|brennen|The wood burns.|Odun yanar.|Das Holz brennt.
+bury|gömmek|begraben|Dogs bury bones.|Köpekler kemik gömer.|Hunde begraben Knochen.
+calendar|takvim|Kalender|Look at the calendar.|Takvime bak.|Schau auf den Kalender.
+canal|kanal|Kanal|The canal is long.|Kanal uzun.|Der Kanal ist lang.
+cancel|iptal etmek|absagen|I cancel the meeting.|Toplantıyı iptal ederim.|Ich sage das Treffen ab.
+captain|kaptan|Kapitän|The captain is on the ship.|Kaptan gemide.|Der Kapitän ist auf dem Schiff.
+celebrate|kutlamak|feiern|We celebrate his birthday.|Doğum gününü kutlarız.|Wir feiern seinen Geburtstag.
+chain|zincir|Kette|The chain is heavy.|Zincir ağır.|Die Kette ist schwer.
+chat|sohbet etmek|plaudern|We chat every day.|Her gün sohbet ederiz.|Wir plaudern jeden Tag.
+cheer|alkışlamak|jubeln|The fans cheer.|Taraftarlar tezahürat yapar.|Die Fans jubeln.
+chest|göğüs|Brust|My chest hurts.|Göğsüm ağrıyor.|Meine Brust tut weh.
+chew|çiğnemek|kauen|Chew your food.|Yemeğini çiğne.|Kau dein Essen.
+chin|çene|Kinn|He has a small chin.|Küçük bir çenesi var.|Er hat ein kleines Kinn.
+chip|cips|Chip|I eat a chip.|Bir cips yerim.|Ich esse einen Chip.
+choir|koro|Chor|She sings in a choir.|Bir koroda şarkı söyler.|Sie singt in einem Chor.
+chop|doğramak|hacken|Chop the onion.|Soğanı doğra.|Hacke die Zwiebel.
+cigarette|sigara|Zigarette|He smokes a cigarette.|Bir sigara içer.|Er raucht eine Zigarette.
+clap|alkışlamak|klatschen|Everyone claps.|Herkes alkışlar.|Alle klatschen.
+clay|kil|Ton|The pot is made of clay.|Tencere kilden yapılmış.|Der Topf ist aus Ton.
+climb|tırmanmak|klettern|We climb the mountain.|Dağa tırmanırız.|Wir besteigen den Berg.
+cloth|kumaş|Stoff|The cloth is soft.|Kumaş yumuşak.|Der Stoff ist weich.
+coal|kömür|Kohle|We burn coal.|Kömür yakarız.|Wir verbrennen Kohle.
+complain|şikayet etmek|sich beschweren|He complains about the food.|Yemekten şikayet eder.|Er beschwert sich über das Essen.
+complete|tamamlamak|vervollständigen|Complete the form.|Formu tamamla.|Vervollständige das Formular.
+connect|bağlamak|verbinden|Connect the cable.|Kabloyu bağla.|Verbinde das Kabel.
+cord|ip (kalın)|Schnur|I need a cord.|Bir ipe ihtiyacım var.|Ich brauche eine Schnur.
+costume|kostüm|Kostüm|She wears a costume.|Kostüm giyer.|Sie trägt ein Kostüm.
+crack|çatlak|Riss|There is a crack in the wall.|Duvarda bir çatlak var.|In der Wand ist ein Riss.
+craft|el sanatı|Handwerk|I like crafts.|El sanatlarını severim.|Ich mag Handwerk.
+crash|çarpışma|Unfall (Zusammenstoß)|There is a car crash.|Bir araba çarpışması var.|Es gibt einen Autounfall.
+crawl|sürünmek|krabbeln|The baby crawls.|Bebek emekler.|Das Baby krabbelt.
+crazy|çılgın|verrückt|This idea is crazy.|Bu fikir çılgınca.|Diese Idee ist verrückt.
+cross|karşıdan karşıya geçmek|überqueren|Cross the street.|Caddeyi geç.|Überquere die Straße.
+crush|ezmek|zerdrücken|Crush the garlic.|Sarımsağı ez.|Zerdrücke den Knoblauch.
+cure|tedavi|Heilmittel|There is a cure for this.|Bunun bir tedavisi var.|Dafür gibt es ein Heilmittel.
+curly|kıvırcık|lockig|She has curly hair.|Kıvırcık saçları var.|Sie hat lockiges Haar.
+cushion|minder|Kissen (Sofa)|The cushion is soft.|Minder yumuşak.|Das Kissen ist weich.
+dare|cesaret etmek|wagen|I dare not go.|Gitmeye cesaret edemem.|Ich wage es nicht zu gehen.
+deaf|sağır|taub|He is deaf.|O sağır.|Er ist taub.
+dear|sevgili|lieb|Dear friend, come in.|Sevgili arkadaşım, içeri gir.|Lieber Freund, komm herein.
+decorate|süslemek|dekorieren|We decorate the room.|Odayı süsleriz.|Wir dekorieren das Zimmer.
+deliver|teslim etmek|liefern|They deliver pizza.|Pizza teslim ederler.|Sie liefern Pizza.
+deserve|hak etmek|verdienen|You deserve a rest.|Dinlenmeyi hak ediyorsun.|Du verdienst eine Pause.
+destroy|yok etmek|zerstören|The storm destroys the house.|Fırtına evi yok eder.|Der Sturm zerstört das Haus.
+dial|çevirmek (numara)|wählen|Dial this number.|Bu numarayı çevir.|Wähle diese Nummer.
+dig|kazmak|graben|Dogs dig holes.|Köpekler çukur kazar.|Hunde graben Löcher.
+dirt|kir|Dreck|There is dirt on my shoes.|Ayakkabılarımda kir var.|An meinen Schuhen ist Dreck.
+disappear|kaybolmak|verschwinden|The cat disappears.|Kedi kaybolur.|Die Katze verschwindet.
+dive|dalmak|tauchen|I dive into the sea.|Denize dalarım.|Ich tauche ins Meer.
+dizzy|başı dönen|schwindelig|I feel dizzy.|Başım dönüyor.|Mir ist schwindelig.
+donate|bağışlamak|spenden|I donate clothes.|Kıyafet bağışlarım.|Ich spende Kleidung.
+doubt|şüphe|Zweifel|I have a doubt.|Bir şüphem var.|Ich habe einen Zweifel.
+dozen|düzine|Dutzend|A dozen eggs, please.|Bir düzine yumurta lütfen.|Ein Dutzend Eier, bitte.
+drag|sürüklemek|ziehen (schleifen)|Drag the box.|Kutuyu sürükle.|Zieh die Kiste.
+drain|süzmek|abgießen|Drain the pasta.|Makarnayı süz.|Gieße die Nudeln ab.
+dressing|salata sosu|Dressing|I like this dressing.|Bu salata sosunu severim.|Ich mag dieses Dressing.
+drip|damlamak|tropfen|The tap drips.|Musluk damlıyor.|Der Wasserhahn tropft.
+drown|boğulmak|ertrinken|He almost drowns.|Neredeyse boğulacaktı.|Er ertrinkt fast.
+drunk|sarhoş|betrunken|He is drunk.|O sarhoş.|Er ist betrunken.
+dull|donuk|stumpf|The knife is dull.|Bıçak künt.|Das Messer ist stumpf.
+dump|çöplük|Müllhalde|The dump is far.|Çöplük uzak.|Die Müllhalde ist weit.
+earn|kazanmak (para)|verdienen (Geld)|I earn money.|Para kazanırım.|Ich verdiene Geld.
+entertain|eğlendirmek|unterhalten|The clown entertains children.|Palyaço çocukları eğlendirir.|Der Clown unterhält die Kinder.
+escape|kaçmak|fliehen|The bird escapes.|Kuş kaçar.|Der Vogel flieht.
+explore|keşfetmek|erkunden|We explore the city.|Şehri keşfederiz.|Wir erkunden die Stadt.
+express|ifade etmek|ausdrücken|I express my ideas.|Fikirlerimi ifade ederim.|Ich drücke meine Ideen aus.
+extra|ekstra|extra|I need extra time.|Ekstra zamana ihtiyacım var.|Ich brauche extra Zeit.
+fabric|kumaş|Stoff|I like this fabric.|Bu kumaşı beğendim.|Ich mag diesen Stoff.
+fake|sahte|gefälscht|This bag is fake.|Bu çanta sahte.|Diese Tasche ist gefälscht.
+false|yanlış (doğru değil)|falsch|The answer is false.|Cevap yanlış.|Die Antwort ist falsch.
+feast|ziyafet|Festmahl|We have a feast.|Bir ziyafet çekeriz.|Wir haben ein Festmahl.
+female|dişi|weiblich|The cat is female.|Kedi dişi.|Die Katze ist weiblich.
+fetch|gidip getirmek|holen|Fetch the ball.|Topu getir.|Hol den Ball.
+fix|onarmak|reparieren|I fix the bike.|Bisikleti onarırım.|Ich repariere das Fahrrad.
+flame|alev|Flamme|The flame is small.|Alev küçük.|Die Flamme ist klein.
+flash|flaş|Blitz (Kamera)|Turn on the flash.|Flaşı aç.|Schalte den Blitz an.
+flavor|lezzet|Geschmack|I like this flavor.|Bu lezzeti severim.|Ich mag diesen Geschmack.
+float|yüzmek (su üstünde)|schweben|The boat floats.|Tekne su üstünde durur.|Das Boot schwimmt.
+fold|katlamak|falten|Fold the paper.|Kağıdı katla.|Falte das Papier.
+fool|aptal|Narr|Do not be a fool.|Aptal olma.|Sei kein Narr.
+forbid|yasaklamak|verbieten|They forbid smoking.|Sigarayı yasaklarlar.|Sie verbieten das Rauchen.
+forever|sonsuza dek|für immer|I love you forever.|Seni sonsuza dek severim.|Ich liebe dich für immer.
+forgive|affetmek|verzeihen|Please forgive me.|Lütfen beni affet.|Bitte verzeih mir.
+frame|çerçeve|Rahmen|The frame is gold.|Çerçeve altın renkli.|Der Rahmen ist golden.
+freeze|donmak|einfrieren|The water freezes.|Su donar.|Das Wasser friert.
+frighten|korkutmak|erschrecken|The dog frightens me.|Köpek beni korkutur.|Der Hund erschreckt mich.
+frozen|donmuş|gefroren|The lake is frozen.|Göl donmuş.|Der See ist gefroren.
+fun|eğlence|Spaß|We have fun.|Eğleniriz.|Wir haben Spaß.
+funeral|cenaze|Beerdigung|The funeral is today.|Cenaze bugün.|Die Beerdigung ist heute.
+garbage|çöp|Müll|Take out the garbage.|Çöpü çıkar.|Bring den Müll raus.
+gather|toplamak|sammeln|We gather wood.|Odun toplarız.|Wir sammeln Holz.
+gear|vites|Gang|I change gear.|Vites değiştiririm.|Ich schalte den Gang.
+grab|kapmak|schnappen|Grab your bag.|Çantanı kap.|Schnapp dir deine Tasche.
+granny|nine|Oma|My granny cooks well.|Ninem iyi yemek yapar.|Meine Oma kocht gut.
+greet|selamlamak|begrüßen|I greet my neighbor.|Komşumu selamlarım.|Ich begrüße meinen Nachbarn.
+grocery|bakkal ürünü|Lebensmittel|I buy groceries.|Market alışverişi yaparım.|Ich kaufe Lebensmittel.
+hammer|çekiç|Hammer|I need a hammer.|Bir çekice ihtiyacım var.|Ich brauche einen Hammer.
+heal|iyileşmek|heilen|The wound heals.|Yara iyileşir.|Die Wunde heilt.
+heap|yığın|Haufen|There is a heap of books.|Bir yığın kitap var.|Da ist ein Haufen Bücher.
+heel|topuk|Ferse|My heel hurts.|Topuğum ağrıyor.|Meine Ferse tut weh.
+hide|saklanmak|sich verstecken|The cat hides.|Kedi saklanır.|Die Katze versteckt sich.
+hike|doğa yürüyüşü|Wanderung|We go on a hike.|Doğa yürüyüşüne gideriz.|Wir machen eine Wanderung.
+hire|kiralamak|mieten|We hire a car.|Araba kiralarız.|Wir mieten ein Auto.
+hook|kanca|Haken|Hang it on the hook.|Kancaya as.|Häng es an den Haken.
+hug|sarılmak|umarmen|I hug my mother.|Annemi kucaklarım.|Ich umarme meine Mutter.
+hunt|avlanmak|jagen|Cats hunt mice.|Kediler fare avlar.|Katzen jagen Mäuse.
+hurt|acıtmak|wehtun|My leg hurts.|Bacağım acıyor.|Mein Bein tut weh.
+ill|hasta|krank|He is ill.|O hasta.|Er ist krank.
+inch|inç|Zoll|It is one inch long.|Bir inç uzunluğunda.|Es ist einen Zoll lang.
+insult|hakaret|Beleidigung|That is an insult.|Bu bir hakaret.|Das ist eine Beleidigung.
+invent|icat etmek|erfinden|He invents machines.|Makineler icat eder.|Er erfindet Maschinen.
+jail|cezaevi|Gefängnis|The thief is in jail.|Hırsız cezaevinde.|Der Dieb ist im Gefängnis.
+jar|kavanoz|Glas (Einmachglas)|The jar is full.|Kavanoz dolu.|Das Glas ist voll.
+jaw|çene (kemik)|Kiefer|My jaw hurts.|Çenem ağrıyor.|Mein Kiefer tut weh.
+jelly|jöle|Wackelpudding|I eat jelly.|Jöle yerim.|Ich esse Wackelpudding.
+kidney|böbrek|Niere|The kidney is an organ.|Böbrek bir organdır.|Die Niere ist ein Organ.
+knot|düğüm|Knoten|I tie a knot.|Bir düğüm atarım.|Ich mache einen Knoten.
+lane|şerit|Spur|Drive in the left lane.|Sol şeritte git.|Fahre auf der linken Spur.
+lap|kucak|Schoß|The cat is on my lap.|Kedi kucağımda.|Die Katze liegt auf meinem Schoß.
+lawn|çimenlik|Rasen|Do not walk on the lawn.|Çimenlikte yürüme.|Betritt den Rasen nicht.
+leak|sızıntı|Leck|There is a leak in the roof.|Çatıda bir sızıntı var.|Im Dach ist ein Leck.
+lean|yaslanmak|sich lehnen|Lean on the wall.|Duvara yaslan.|Lehn dich an die Wand.
+lend|ödünç vermek|leihen|Can you lend me money?|Bana para ödünç verir misin?|Kannst du mir Geld leihen?
+lens|mercek|Linse|The lens is dirty.|Mercek kirli.|Die Linse ist schmutzig.
+liar|yalancı|Lügner|He is a liar.|O bir yalancı.|Er ist ein Lügner.
+lid|kapak|Deckel|Put the lid on.|Kapağı kapat.|Setz den Deckel auf.
+lift|kaldırmak|heben|Lift the box.|Kutuyu kaldır.|Hebe die Kiste.
+liquid|sıvı|Flüssigkeit|Water is a liquid.|Su bir sıvıdır.|Wasser ist eine Flüssigkeit.
+litter|çöp (yerde)|Müll (auf der Straße)|Do not drop litter.|Yere çöp atma.|Wirf keinen Müll weg.
+load|yük|Ladung|The load is heavy.|Yük ağır.|Die Ladung ist schwer.
+loaf|somun|Laib|I buy a loaf of bread.|Bir somun ekmek alırım.|Ich kaufe einen Laib Brot.
+loose|gevşek|locker|My shirt is loose.|Gömleğim bol.|Mein Hemd ist locker.
+lorry|kamyon|Lastwagen|The lorry is big.|Kamyon büyük.|Der Lastwagen ist groß.
+loyal|sadık|treu|The dog is loyal.|Köpek sadıktır.|Der Hund ist treu.
+mail|posta|Post|I check my mail.|Postamı kontrol ederim.|Ich sehe meine Post nach.
+male|erkek (cinsiyet)|männlich|The cat is male.|Kedi erkek.|Der Kater ist männlich.
+manner|davranış|Benehmen|He has good manners.|Terbiyeli biri.|Er hat gute Manieren.
+marry|evlenmek|heiraten|They marry in June.|Haziranda evlenirler.|Sie heiraten im Juni.
+mask|maske|Maske|Wear a mask.|Maske tak.|Trag eine Maske.
+master|usta|Meister|He is a master.|O bir usta.|Er ist ein Meister.
+melt|erimek|schmelzen|The ice melts.|Buz erir.|Das Eis schmilzt.
+mend|yamamak|flicken|I mend my socks.|Çoraplarımı yamarım.|Ich flicke meine Socken.
+mess|dağınıklık|Chaos|The room is a mess.|Oda dağınık.|Das Zimmer ist ein Chaos.
+minister|bakan|Minister|The minister speaks.|Bakan konuşur.|Der Minister spricht.
+minus|eksi|minus|Ten minus two is eight.|On eksi iki sekiz eder.|Zehn minus zwei ist acht.
+mix (noun)|karışım|Mischung|This is a nice mix.|Bu güzel bir karışım.|Das ist eine schöne Mischung.
+moist|nemli|feucht|The cake is moist.|Pasta nemli.|Der Kuchen ist feucht.
+motor|motor|Motor|The motor is loud.|Motor gürültülü.|Der Motor ist laut.
+mug|kupa|Becher|I use a big mug.|Büyük bir kupa kullanırım.|Ich benutze einen großen Becher.
+murder|cinayet|Mord|The murder is a mystery.|Cinayet bir gizem.|Der Mord ist ein Rätsel.
+muscle|kas|Muskel|My muscles hurt.|Kaslarım ağrıyor.|Meine Muskeln tun weh.
+mystery|gizem|Rätsel|It is a mystery.|Bu bir gizem.|Es ist ein Rätsel.
+nail|çivi|Nagel|I need a nail.|Bir çiviye ihtiyacım var.|Ich brauche einen Nagel.
+napkin|peçete|Serviette|Give me a napkin.|Bana bir peçete ver.|Gib mir eine Serviette.
+navy|donanma|Marine|He is in the navy.|Donanmada.|Er ist bei der Marine.
+nerve|sinir|Nerv|It is a nerve in my arm.|Koldaki bir sinir.|Es ist ein Nerv in meinem Arm.
+net|ağ|Netz|The fisherman has a net.|Balıkçının bir ağı var.|Der Fischer hat ein Netz.
+nickname|takma ad|Spitzname|His nickname is Tiny.|Takma adı Tiny.|Sein Spitzname ist Tiny.
+nowhere|hiçbir yerde|nirgends|I go nowhere.|Hiçbir yere gitmem.|Ich gehe nirgendwohin.

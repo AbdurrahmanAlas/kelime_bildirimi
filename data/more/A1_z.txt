@@ -1,0 +1,140 @@
+grandson|erkek torun|Enkel|My grandson is five.|Torunum beş yaşında.|Mein Enkel ist fünf.
+granddaughter|kız torun|Enkelin|My granddaughter is nice.|Kız torunum tatlı.|Meine Enkelin ist nett.
+nephew|yeğen (erkek)|Neffe|My nephew is ten.|Yeğenim on yaşında.|Mein Neffe ist zehn.
+niece|yeğen (kız)|Nichte|My niece is funny.|Yeğenim komik.|Meine Nichte ist lustig.
+parents|ebeveynler|Eltern|My parents are at home.|Ebeveynlerim evde.|Meine Eltern sind zu Hause.
+relative|akraba|Verwandter|He is my relative.|O benim akrabam.|Er ist mein Verwandter.
+twin|ikiz|Zwilling|She is my twin.|O benim ikizim.|Sie ist meine Zwillingsschwester.
+classmate|sınıf arkadaşı|Mitschüler|My classmate is kind.|Sınıf arkadaşım nazik.|Mein Mitschüler ist nett.
+boyfriend|erkek arkadaş|Freund (Partner)|She has a boyfriend.|Bir erkek arkadaşı var.|Sie hat einen Freund.
+girlfriend|kız arkadaş|Freundin (Partnerin)|He has a girlfriend.|Bir kız arkadaşı var.|Er hat eine Freundin.
+lady|hanım|Dame|The lady is kind.|Hanım nazik.|Die Dame ist nett.
+gentleman|bey|Herr|The gentleman is polite.|Bey kibar.|Der Herr ist höflich.
+classroom|sınıf|Klassenzimmer|The classroom is big.|Sınıf büyük.|Das Klassenzimmer ist groß.
+school bag|okul çantası|Schultasche|My school bag is heavy.|Okul çantam ağır.|Meine Schultasche ist schwer.
+blackboard|kara tahta|Tafel (schwarz)|Write on the blackboard.|Kara tahtaya yaz.|Schreibe an die Tafel.
+chalk|tebeşir|Kreide|I need chalk.|Tebeşire ihtiyacım var.|Ich brauche Kreide.
+marker|keçeli kalem|Filzstift|I have a red marker.|Kırmızı bir keçeli kalemim var.|Ich habe einen roten Filzstift.
+sharpener|kalemtıraş|Spitzer|I need a sharpener.|Bir kalemtıraşa ihtiyacım var.|Ich brauche einen Spitzer.
+calculator|hesap makinesi|Taschenrechner|Use a calculator.|Hesap makinesi kullan.|Benutze einen Taschenrechner.
+dictionary|sözlük|Wörterbuch|I use a dictionary.|Sözlük kullanırım.|Ich benutze ein Wörterbuch.
+exercise book|alıştırma defteri|Übungsheft|Open your exercise book.|Alıştırma defterini aç.|Öffne dein Übungsheft.
+bell|zil|Glocke|The bell rings.|Zil çalar.|Die Glocke läutet.
+maths|matematik|Mathe|I like maths.|Matematiği severim.|Ich mag Mathe.
+alphabet|alfabe|Alphabet|I learn the alphabet.|Alfabeyi öğrenirim.|Ich lerne das Alphabet.
+spelling|yazım|Rechtschreibung|My spelling is good.|Yazımım iyi.|Meine Rechtschreibung ist gut.
+pronunciation|telaffuz|Aussprache|Your pronunciation is good.|Telaffuzun iyi.|Deine Aussprache ist gut.
+grammar|dilbilgisi|Grammatik|Grammar is not easy.|Dilbilgisi kolay değil.|Grammatik ist nicht leicht.
+tale|masal|Märchen|I read a tale to my son.|Oğluma masal okurum.|Ich lese meinem Sohn ein Märchen vor.
+comic|çizgi roman|Comic|He reads a comic.|Çizgi roman okur.|Er liest einen Comic.
+cartoon|çizgi film|Zeichentrickfilm|Children love cartoons.|Çocuklar çizgi filmleri sever.|Kinder lieben Zeichentrickfilme.
+title|başlık|Titel|The title is long.|Başlık uzun.|Der Titel ist lang.
+poster|afiş|Plakat|There is a poster on the wall.|Duvarda bir afiş var.|An der Wand hängt ein Plakat.
+logo|logo|Logo|I like this logo.|Bu logoyu beğendim.|Ich mag dieses Logo.
+folder|klasör|Ordner|Open the folder.|Klasörü aç.|Öffne den Ordner.
+printer|yazıcı|Drucker|The printer is broken.|Yazıcı bozuk.|Der Drucker ist kaputt.
+speaker|hoparlör|Lautsprecher|The speaker is loud.|Hoparlör gürültülü.|Der Lautsprecher ist laut.
+headphones|kulaklık|Kopfhörer|I use headphones.|Kulaklık kullanırım.|Ich benutze Kopfhörer.
+microphone|mikrofon|Mikrofon|The microphone is on.|Mikrofon açık.|Das Mikrofon ist an.
+charger|şarj aleti|Ladegerät|Where is my charger?|Şarj aletim nerede?|Wo ist mein Ladegerät?
+cable|kablo|Kabel|I need a cable.|Bir kabloya ihtiyacım var.|Ich brauche ein Kabel.
+plug|fiş|Stecker|Pull the plug.|Fişi çek.|Zieh den Stecker.
+socket|priz|Steckdose|The socket is here.|Priz burada.|Die Steckdose ist hier.
+switch|anahtar (elektrik)|Schalter|Press the switch.|Düğmeye bas.|Drücke den Schalter.
+remote control|kumanda|Fernbedienung|Where is the remote control?|Kumanda nerede?|Wo ist die Fernbedienung?
+app|uygulama|App|I use this app.|Bu uygulamayı kullanırım.|Ich benutze diese App.
+video|video|Video|I watch a video.|Bir video izlerim.|Ich sehe ein Video.
+selfie|selfie|Selfie|I take a selfie.|Selfie çekerim.|Ich mache ein Selfie.
+text message|kısa mesaj|SMS|I send a text message.|Kısa mesaj gönderirim.|Ich schicke eine SMS.
+signal|sinyal|Signal|There is no signal.|Sinyal yok.|Es gibt kein Signal.
+wifi|kablosuz internet|WLAN|The wifi is slow.|Kablosuz internet yavaş.|Das WLAN ist langsam.
+online|çevrimiçi|online|I am online.|Çevrimiçiyim.|Ich bin online.
+click|tıklamak|klicken|Click here.|Buraya tıkla.|Klicke hier.
+print|yazdırmak|drucken|Print the page.|Sayfayı yazdır.|Drucke die Seite.
+delete|silmek|löschen|Delete the file.|Dosyayı sil.|Lösche die Datei.
+search|aramak (internette)|suchen|I search online.|İnternette ararım.|Ich suche online.
+sunrise|gün doğumu|Sonnenaufgang|The sunrise is beautiful.|Gün doğumu güzel.|Der Sonnenaufgang ist schön.
+sunset|gün batımı|Sonnenuntergang|We watch the sunset.|Gün batımını izleriz.|Wir sehen den Sonnenuntergang.
+rainbow|gökkuşağı|Regenbogen|I see a rainbow.|Bir gökkuşağı görürüm.|Ich sehe einen Regenbogen.
+thunder|gök gürültüsü|Donner|I hear thunder.|Gök gürültüsü duyarım.|Ich höre Donner.
+lightning|şimşek|Blitz|The lightning is bright.|Şimşek parlak.|Der Blitz ist hell.
+frost|don|Frost|There is frost today.|Bugün don var.|Heute gibt es Frost.
+breeze|esinti|Brise|The breeze is cool.|Esinti serin.|Die Brise ist kühl.
+rainy|yağmurlu|regnerisch|It is a rainy day.|Yağmurlu bir gün.|Es ist ein regnerischer Tag.
+windy|rüzgarlı|windig|It is windy today.|Bugün rüzgarlı.|Heute ist es windig.
+snowy|karlı|verschneit|The mountain is snowy.|Dağ karlı.|Der Berg ist verschneit.
+foggy|sisli|neblig|It is foggy.|Hava sisli.|Es ist neblig.
+rocket|roket|Rakete|The rocket is fast.|Roket hızlı.|Die Rakete ist schnell.
+continent|kıta|Kontinent|Asia is a continent.|Asya bir kıtadır.|Asien ist ein Kontinent.
+coast|kıyı|Küste|We live near the coast.|Kıyıya yakın yaşarız.|Wir wohnen nah an der Küste.
+cliff|uçurum|Klippe|The cliff is high.|Uçurum yüksek.|Die Klippe ist hoch.
+valley|vadi|Tal|The valley is green.|Vadi yeşil.|Das Tal ist grün.
+jungle|orman (tropik)|Dschungel|The jungle is hot.|Orman sıcak.|Der Dschungel ist heiß.
+pond|gölet|Teich|The ducks are in the pond.|Ördekler gölette.|Die Enten sind im Teich.
+stream|dere|Bach|The stream is cold.|Dere soğuk.|Der Bach ist kalt.
+path|patika|Pfad|The path is narrow.|Patika dar.|Der Pfad ist schmal.
+meadow|çayır|Wiese|The cows are in the meadow.|İnekler çayırda.|Die Kühe sind auf der Wiese.
+orchard|meyve bahçesi|Obstgarten|The orchard is big.|Meyve bahçesi büyük.|Der Obstgarten ist groß.
+tractor|traktör|Traktor|The farmer has a tractor.|Çiftçinin bir traktörü var.|Der Bauer hat einen Traktor.
+seed|tohum|Samen|I plant a seed.|Bir tohum ekerim.|Ich pflanze einen Samen.
+root|kök|Wurzel|The tree has deep roots.|Ağacın derin kökleri var.|Der Baum hat tiefe Wurzeln.
+branch|dal|Ast|The bird is on the branch.|Kuş dalda.|Der Vogel ist auf dem Ast.
+bush|çalı|Busch|The cat is under the bush.|Kedi çalının altında.|Die Katze ist unter dem Busch.
+cactus|kaktüs|Kaktus|The cactus is green.|Kaktüs yeşil.|Der Kaktus ist grün.
+rose|gül|Rose|The rose is red.|Gül kırmızı.|Die Rose ist rot.
+tulip|lale|Tulpe|The tulip is yellow.|Lale sarı.|Die Tulpe ist gelb.
+daisy|papatya|Gänseblümchen|I pick a daisy.|Bir papatya toplarım.|Ich pflücke ein Gänseblümchen.
+sunflower|ayçiçeği|Sonnenblume|The sunflower is tall.|Ayçiçeği uzun.|Die Sonnenblume ist hoch.
+palm|palmiye|Palme|The palm is on the beach.|Palmiye plajda.|Die Palme steht am Strand.
+pine|çam|Kiefer|The pine is green.|Çam yeşil.|Die Kiefer ist grün.
+oak|meşe|Eiche|The oak is old.|Meşe eski.|Die Eiche ist alt.
+mud|çamur|Schlamm|My shoes are in the mud.|Ayakkabılarım çamurda.|Meine Schuhe sind im Schlamm.
+dust|toz|Staub|There is dust on the table.|Masada toz var.|Auf dem Tisch ist Staub.
+pebble|çakıl taşı|Kieselstein|I find a pebble.|Bir çakıl taşı bulurum.|Ich finde einen Kieselstein.
+shell|deniz kabuğu|Muschel|I find a shell.|Bir deniz kabuğu bulurum.|Ich finde eine Muschel.
+fin|yüzgeç|Flosse|The fish has a fin.|Balığın bir yüzgeci var.|Der Fisch hat eine Flosse.
+tail|kuyruk|Schwanz|The dog has a long tail.|Köpeğin uzun bir kuyruğu var.|Der Hund hat einen langen Schwanz.
+wing|kanat|Flügel|The bird has two wings.|Kuşun iki kanadı var.|Der Vogel hat zwei Flügel.
+claw|pençe|Kralle|The cat has sharp claws.|Kedinin keskin pençeleri var.|Die Katze hat scharfe Krallen.
+paw|pati|Pfote|The dog has a big paw.|Köpeğin büyük bir patisi var.|Der Hund hat eine große Pfote.
+beak|gaga|Schnabel|The bird has a red beak.|Kuşun kırmızı bir gagası var.|Der Vogel hat einen roten Schnabel.
+nest|yuva|Nest|The bird has a nest.|Kuşun bir yuvası var.|Der Vogel hat ein Nest.
+cage|kafes|Käfig|The bird is in the cage.|Kuş kafeste.|Der Vogel ist im Käfig.
+pet|evcil hayvan|Haustier|I have a pet.|Bir evcil hayvanım var.|Ich habe ein Haustier.
+puppy|köpek yavrusu|Welpe|The puppy is cute.|Köpek yavrusu çok tatlı.|Der Welpe ist süß.
+kitten|kedi yavrusu|Kätzchen|The kitten is small.|Kedi yavrusu küçük.|Das Kätzchen ist klein.
+calf|buzağı|Kalb|The calf is with the cow.|Buzağı ineğin yanında.|Das Kalb ist bei der Kuh.
+chick|civciv|Küken|The chick is yellow.|Civciv sarı.|Das Küken ist gelb.
+donkey|eşek|Esel|The donkey is slow.|Eşek yavaş.|Der Esel ist langsam.
+camel|deve|Kamel|The camel is in the desert.|Deve çölde.|Das Kamel ist in der Wüste.
+giraffe|zürafa|Giraffe|The giraffe is tall.|Zürafa uzun.|Die Giraffe ist groß.
+hippo|su aygırı|Nilpferd|The hippo is big.|Su aygırı büyük.|Das Nilpferd ist groß.
+rhino|gergedan|Nashorn|The rhino is strong.|Gergedan güçlü.|Das Nashorn ist stark.
+kangaroo|kanguru|Känguru|The kangaroo jumps.|Kanguru zıplar.|Das Känguru springt.
+panda|panda|Panda|The panda eats bamboo.|Panda bambu yer.|Der Panda isst Bambus.
+penguin|penguen|Pinguin|The penguin is cute.|Penguen sevimli.|Der Pinguin ist süß.
+seal|fok|Robbe|The seal swims.|Fok yüzer.|Die Robbe schwimmt.
+octopus|ahtapot|Krake|The octopus has eight arms.|Ahtapotun sekiz kolu var.|Der Krake hat acht Arme.
+crab|yengeç|Krabbe|The crab is on the sand.|Yengeç kumda.|Die Krabbe ist im Sand.
+jellyfish|denizanası|Qualle|The jellyfish is in the sea.|Denizanası denizde.|Die Qualle ist im Meer.
+lobster|ıstakoz|Hummer|The lobster is red.|Istakoz kırmızı.|Der Hummer ist rot.
+squid|mürekkep balığı|Tintenfisch|I eat squid.|Mürekkep balığı yerim.|Ich esse Tintenfisch.
+salmon|somon|Lachs|I like salmon.|Somonu severim.|Ich mag Lachs.
+tuna|ton balığı|Thunfisch|I eat tuna.|Ton balığı yerim.|Ich esse Thunfisch.
+swan|kuğu|Schwan|The swan is white.|Kuğu beyaz.|Der Schwan ist weiß.
+pigeon|güvercin|Taube|A pigeon is on the roof.|Çatıda bir güvercin var.|Eine Taube sitzt auf dem Dach.
+crow|karga|Krähe|The crow is black.|Karga siyah.|Die Krähe ist schwarz.
+sparrow|serçe|Spatz|The sparrow is small.|Serçe küçük.|Der Spatz ist klein.
+seagull|martı|Möwe|The seagull is on the beach.|Martı plajda.|Die Möwe ist am Strand.
+peacock|tavus kuşu|Pfau|The peacock is beautiful.|Tavus kuşu güzel.|Der Pfau ist schön.
+turkey|hindi|Truthahn|The turkey is big.|Hindi büyük.|Der Truthahn ist groß.
+goose|kaz|Gans|The goose is white.|Kaz beyaz.|Die Gans ist weiß.
+bat|yarasa|Fledermaus|The bat flies at night.|Yarasa geceleri uçar.|Die Fledermaus fliegt nachts.
+squirrel|sincap|Eichhörnchen|The squirrel eats nuts.|Sincap fındık yer.|Das Eichhörnchen frisst Nüsse.
+hedgehog|kirpi|Igel|The hedgehog is small.|Kirpi küçük.|Der Igel ist klein.
+ladybug|uğur böceği|Marienkäfer|The ladybug is red.|Uğur böceği kırmızı.|Der Marienkäfer ist rot.
+mosquito|sivrisinek|Mücke|A mosquito bites me.|Bir sivrisinek beni ısırır.|Eine Mücke sticht mich.
+worm|solucan|Wurm|The bird eats a worm.|Kuş bir solucan yer.|Der Vogel frisst einen Wurm.
+snail|salyangoz|Schnecke|The snail is slow.|Salyangoz yavaş.|Die Schnecke ist langsam.
+wasp|eşek arısı|Wespe|A wasp is here.|Burada bir eşek arısı var.|Eine Wespe ist hier.
+dinosaur|dinozor|Dinosaurier|The dinosaur is big.|Dinozor büyük.|Der Dinosaurier ist groß.

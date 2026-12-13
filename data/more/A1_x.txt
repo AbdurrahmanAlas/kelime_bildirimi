@@ -1,0 +1,475 @@
+shoulder|omuz|Schulter|My shoulder hurts.|Omzum ağrıyor.|Meine Schulter tut weh.
+elbow|dirsek|Ellbogen|He hit his elbow.|Dirseğini çarptı.|Er hat sich den Ellbogen gestoßen.
+finger|parmak|Finger|I cut my finger.|Parmağımı kestim.|Ich habe mir in den Finger geschnitten.
+thumb|başparmak|Daumen|She hurt her thumb.|Başparmağını incitti.|Sie hat sich den Daumen verletzt.
+neck|boyun|Hals|His neck is long.|Boynu uzun.|Sein Hals ist lang.
+back|sırt|Rücken|My back is sore.|Sırtım ağrıyor.|Mein Rücken tut weh.
+stomach|mide|Magen|My stomach is full.|Midem dolu.|Mein Magen ist voll.
+tooth|diş|Zahn|I brush my tooth.|Dişimi fırçalarım.|Ich putze meinen Zahn.
+lip|dudak|Lippe|She has red lips.|Kırmızı dudakları var.|Sie hat rote Lippen.
+tongue|dil (organ)|Zunge|Show me your tongue.|Bana dilini göster.|Zeig mir deine Zunge.
+hair|saç|Haar|She has long hair.|Uzun saçları var.|Sie hat lange Haare.
+skin|cilt|Haut|My skin is dry.|Cildim kuru.|Meine Haut ist trocken.
+heart|kalp|Herz|My heart is strong.|Kalbim güçlü.|Mein Herz ist stark.
+brain|beyin|Gehirn|The brain is important.|Beyin önemlidir.|Das Gehirn ist wichtig.
+blood|kan|Blut|There is blood on my hand.|Elimde kan var.|Es ist Blut an meiner Hand.
+bone|kemik|Knochen|The dog has a bone.|Köpeğin bir kemiği var.|Der Hund hat einen Knochen.
+shirt|gömlek|Hemd|I wear a white shirt.|Beyaz bir gömlek giyerim.|Ich trage ein weißes Hemd.
+T-shirt|tişört|T-Shirt|This T-shirt is blue.|Bu tişört mavi.|Dieses T-Shirt ist blau.
+dress|elbise|Kleid|She wears a red dress.|Kırmızı bir elbise giyer.|Sie trägt ein rotes Kleid.
+skirt|etek|Rock|The skirt is short.|Etek kısa.|Der Rock ist kurz.
+trousers|pantolon|Hose|My trousers are black.|Pantolonum siyah.|Meine Hose ist schwarz.
+jeans|kot pantolon|Jeans|I like these jeans.|Bu kot pantolonu severim.|Ich mag diese Jeans.
+coat|palto|Mantel|Take your coat.|Paltonu al.|Nimm deinen Mantel.
+jacket|ceket|Jacke|He wears a jacket.|Ceket giyer.|Er trägt eine Jacke.
+sweater|kazak|Pullover|I need a sweater.|Bir kazağa ihtiyacım var.|Ich brauche einen Pullover.
+shoe|ayakkabı|Schuh|My shoe is old.|Ayakkabım eski.|Mein Schuh ist alt.
+boot|bot|Stiefel|These boots are warm.|Bu botlar sıcak.|Diese Stiefel sind warm.
+hat|şapka|Hut|He has a big hat.|Büyük bir şapkası var.|Er hat einen großen Hut.
+cap|kasket|Mütze|I wear a cap.|Kasket takarım.|Ich trage eine Mütze.
+scarf|atkı|Schal|The scarf is warm.|Atkı sıcak.|Der Schal ist warm.
+glove|eldiven|Handschuh|I lost my glove.|Eldivenimi kaybettim.|Ich habe meinen Handschuh verloren.
+glasses|gözlük|Brille|She wears glasses.|Gözlük takar.|Sie trägt eine Brille.
+watch|kol saati|Armbanduhr|My watch is new.|Kol saatim yeni.|Meine Armbanduhr ist neu.
+umbrella|şemsiye|Regenschirm|Take an umbrella.|Bir şemsiye al.|Nimm einen Regenschirm.
+pocket|cep|Tasche (Hosentasche)|The key is in my pocket.|Anahtar cebimde.|Der Schlüssel ist in meiner Tasche.
+bag|çanta|Tasche|My bag is heavy.|Çantam ağır.|Meine Tasche ist schwer.
+wallet|cüzdan|Geldbeutel|My wallet is empty.|Cüzdanım boş.|Mein Geldbeutel ist leer.
+key|anahtar|Schlüssel|Where is my key?|Anahtarım nerede?|Wo ist mein Schlüssel?
+phone|telefon|Telefon|My phone is new.|Telefonum yeni.|Mein Telefon ist neu.
+computer|bilgisayar|Computer|I have a computer.|Bir bilgisayarım var.|Ich habe einen Computer.
+television|televizyon|Fernseher|The television is on.|Televizyon açık.|Der Fernseher ist an.
+radio|radyo|Radio|He listens to the radio.|Radyo dinler.|Er hört Radio.
+camera|kamera|Kamera|I have a small camera.|Küçük bir kameram var.|Ich habe eine kleine Kamera.
+picture|resim|Bild|The picture is nice.|Resim güzel.|Das Bild ist schön.
+photo|fotoğraf|Foto|I take a photo.|Fotoğraf çekerim.|Ich mache ein Foto.
+map|harita|Karte|Look at the map.|Haritaya bak.|Schau auf die Karte.
+letter|mektup|Brief|I write a letter.|Mektup yazarım.|Ich schreibe einen Brief.
+newspaper|gazete|Zeitung|He reads the newspaper.|Gazete okur.|Er liest die Zeitung.
+magazine|dergi|Zeitschrift|I buy a magazine.|Bir dergi alırım.|Ich kaufe eine Zeitschrift.
+pen|kalem|Stift|I need a pen.|Bir kaleme ihtiyacım var.|Ich brauche einen Stift.
+pencil|kurşun kalem|Bleistift|The pencil is short.|Kurşun kalem kısa.|Der Bleistift ist kurz.
+rubber|silgi|Radiergummi|Give me the rubber.|Bana silgiyi ver.|Gib mir den Radiergummi.
+ruler|cetvel|Lineal|I have a ruler.|Bir cetvelim var.|Ich habe ein Lineal.
+notebook|defter|Heft|Open your notebook.|Defterini aç.|Öffne dein Heft.
+paper|kağıt|Papier|I need some paper.|Biraz kağıda ihtiyacım var.|Ich brauche etwas Papier.
+board|tahta|Tafel|Write on the board.|Tahtaya yaz.|Schreibe an die Tafel.
+lesson|ders|Unterricht|The lesson is easy.|Ders kolay.|Der Unterricht ist leicht.
+homework|ev ödevi|Hausaufgabe|I do my homework.|Ödevimi yaparım.|Ich mache meine Hausaufgabe.
+test|sınav|Test|We have a test today.|Bugün sınavımız var.|Wir haben heute einen Test.
+question|soru|Frage|I have a question.|Bir sorum var.|Ich habe eine Frage.
+answer|cevap|Antwort|Do you know the answer?|Cevabı biliyor musun?|Kennst du die Antwort?
+word|kelime|Wort|I learn a new word.|Yeni bir kelime öğrenirim.|Ich lerne ein neues Wort.
+sentence|cümle|Satz|Read the sentence.|Cümleyi oku.|Lies den Satz.
+page|sayfa|Seite|Open page ten.|Onuncu sayfayı aç.|Öffne Seite zehn.
+number|sayı|Zahl|I like this number.|Bu sayıyı severim.|Ich mag diese Zahl.
+colour|renk|Farbe|What colour is it?|Hangi renk?|Welche Farbe ist es?
+grey|gri|grau|The sky is grey.|Gökyüzü gri.|Der Himmel ist grau.
+pink|pembe|rosa|She likes pink.|Pembeyi sever.|Sie mag Rosa.
+purple|mor|lila|I have a purple bag.|Mor bir çantam var.|Ich habe eine lila Tasche.
+orange|turuncu|orange|The cat is orange.|Kedi turuncu.|Die Katze ist orange.
+brown|kahverengi|braun|The table is brown.|Masa kahverengi.|Der Tisch ist braun.
+gold|altın|Gold|The ring is gold.|Yüzük altın.|Der Ring ist aus Gold.
+silver|gümüş|Silber|He has a silver watch.|Gümüş bir saati var.|Er hat eine silberne Uhr.
+bread|ekmek|Brot|I eat bread.|Ekmek yerim.|Ich esse Brot.
+butter|tereyağı|Butter|I like butter.|Tereyağını severim.|Ich mag Butter.
+cheese|peynir|Käse|I eat cheese.|Peynir yerim.|Ich esse Käse.
+rice|pirinç|Reis|We eat rice today.|Bugün pirinç yeriz.|Wir essen heute Reis.
+pasta|makarna|Nudeln|I love pasta.|Makarnayı severim.|Ich liebe Nudeln.
+soup|çorba|Suppe|The soup is hot.|Çorba sıcak.|Die Suppe ist heiß.
+salad|salata|Salat|I eat a salad.|Salata yerim.|Ich esse einen Salat.
+meat|et|Fleisch|He does not eat meat.|Et yemez.|Er isst kein Fleisch.
+chicken|tavuk|Hähnchen|I like chicken.|Tavuğu severim.|Ich mag Hähnchen.
+fish|balık|Fisch|We eat fish on Friday.|Cuma günü balık yeriz.|Wir essen freitags Fisch.
+potato|patates|Kartoffel|I want a potato.|Bir patates istiyorum.|Ich möchte eine Kartoffel.
+tomato|domates|Tomate|The tomato is red.|Domates kırmızı.|Die Tomate ist rot.
+onion|soğan|Zwiebel|I cut an onion.|Bir soğan keserim.|Ich schneide eine Zwiebel.
+carrot|havuç|Karotte|Rabbits like carrots.|Tavşanlar havucu sever.|Hasen mögen Karotten.
+cucumber|salatalık|Gurke|I eat a cucumber.|Salatalık yerim.|Ich esse eine Gurke.
+lemon|limon|Zitrone|The lemon is yellow.|Limon sarı.|Die Zitrone ist gelb.
+grape|üzüm|Traube|The grapes are sweet.|Üzümler tatlı.|Die Trauben sind süß.
+strawberry|çilek|Erdbeere|I love strawberries.|Çileği çok severim.|Ich liebe Erdbeeren.
+cherry|kiraz|Kirsche|The cherry is small.|Kiraz küçük.|Die Kirsche ist klein.
+peach|şeftali|Pfirsich|This peach is sweet.|Bu şeftali tatlı.|Dieser Pfirsich ist süß.
+watermelon|karpuz|Wassermelone|We eat watermelon in summer.|Yazın karpuz yeriz.|Im Sommer essen wir Wassermelone.
+sugar|şeker|Zucker|I take sugar in my tea.|Çayıma şeker koyarım.|Ich nehme Zucker im Tee.
+salt|tuz|Salz|Pass me the salt.|Bana tuzu uzat.|Gib mir das Salz.
+honey|bal|Honig|I like honey.|Balı severim.|Ich mag Honig.
+jam|reçel|Marmelade|I put jam on bread.|Ekmeğe reçel sürerim.|Ich tue Marmelade aufs Brot.
+chocolate|çikolata|Schokolade|I love chocolate.|Çikolatayı severim.|Ich liebe Schokolade.
+cake|pasta (tatlı)|Kuchen|The cake is sweet.|Pasta tatlı.|Der Kuchen ist süß.
+biscuit|bisküvi|Keks|I eat a biscuit.|Bisküvi yerim.|Ich esse einen Keks.
+ice cream|dondurma|Eis|I want an ice cream.|Dondurma istiyorum.|Ich möchte ein Eis.
+coffee|kahve|Kaffee|I drink coffee.|Kahve içerim.|Ich trinke Kaffee.
+tea|çay|Tee|Tea, please.|Çay lütfen.|Tee, bitte.
+juice|meyve suyu|Saft|I drink orange juice.|Portakal suyu içerim.|Ich trinke Orangensaft.
+water|su|Wasser|I drink water.|Su içerim.|Ich trinke Wasser.
+plate|tabak|Teller|The plate is clean.|Tabak temiz.|Der Teller ist sauber.
+bowl|kase|Schüssel|I need a bowl.|Bir kaseye ihtiyacım var.|Ich brauche eine Schüssel.
+cup|fincan|Tasse|The cup is hot.|Fincan sıcak.|Die Tasse ist heiß.
+glass|bardak|Glas|A glass of water, please.|Bir bardak su lütfen.|Ein Glas Wasser, bitte.
+bottle|şişe|Flasche|The bottle is empty.|Şişe boş.|Die Flasche ist leer.
+fork|çatal|Gabel|I need a fork.|Bir çatala ihtiyacım var.|Ich brauche eine Gabel.
+knife|bıçak|Messer|The knife is sharp.|Bıçak keskin.|Das Messer ist scharf.
+spoon|kaşık|Löffel|Give me a spoon.|Bana bir kaşık ver.|Gib mir einen Löffel.
+pan|tava|Pfanne|The pan is hot.|Tava sıcak.|Die Pfanne ist heiß.
+pot|tencere|Topf|The pot is big.|Tencere büyük.|Der Topf ist groß.
+oven|fırın|Ofen|The oven is hot.|Fırın sıcak.|Der Ofen ist heiß.
+fridge|buzdolabı|Kühlschrank|The milk is in the fridge.|Süt buzdolabında.|Die Milch ist im Kühlschrank.
+sofa|kanepe|Sofa|The sofa is soft.|Kanepe yumuşak.|Das Sofa ist weich.
+armchair|koltuk|Sessel|He sits in the armchair.|Koltukta oturur.|Er sitzt im Sessel.
+bed|yatak|Bett|My bed is big.|Yatağım büyük.|Mein Bett ist groß.
+bedroom|yatak odası|Schlafzimmer|My bedroom is small.|Yatak odam küçük.|Mein Schlafzimmer ist klein.
+bathroom|banyo|Badezimmer|The bathroom is clean.|Banyo temiz.|Das Badezimmer ist sauber.
+living room|oturma odası|Wohnzimmer|We watch TV in the living room.|Oturma odasında TV izleriz.|Wir sehen im Wohnzimmer fern.
+garden|bahçe|Garten|The garden is green.|Bahçe yeşil.|Der Garten ist grün.
+roof|çatı|Dach|The cat is on the roof.|Kedi çatıda.|Die Katze ist auf dem Dach.
+wall|duvar|Wand|The wall is white.|Duvar beyaz.|Die Wand ist weiß.
+floor|zemin|Boden|The floor is wet.|Zemin ıslak.|Der Boden ist nass.
+stairs|merdiven|Treppe|The stairs are steep.|Merdiven dik.|Die Treppe ist steil.
+lamp|lamba|Lampe|Turn on the lamp.|Lambayı aç.|Schalte die Lampe an.
+mirror|ayna|Spiegel|Look in the mirror.|Aynaya bak.|Schau in den Spiegel.
+shelf|raf|Regal|The book is on the shelf.|Kitap rafta.|Das Buch steht im Regal.
+cupboard|dolap|Schrank|The cup is in the cupboard.|Fincan dolapta.|Die Tasse ist im Schrank.
+towel|havlu|Handtuch|I need a towel.|Bir havluya ihtiyacım var.|Ich brauche ein Handtuch.
+soap|sabun|Seife|Use soap.|Sabun kullan.|Benutze Seife.
+toilet|tuvalet|Toilette|Where is the toilet?|Tuvalet nerede?|Wo ist die Toilette?
+shower|duş|Dusche|I take a shower.|Duş alırım.|Ich nehme eine Dusche.
+blanket|battaniye|Decke|I need a blanket.|Bir battaniyeye ihtiyacım var.|Ich brauche eine Decke.
+pillow|yastık|Kissen|The pillow is soft.|Yastık yumuşak.|Das Kissen ist weich.
+curtain|perde|Vorhang|Close the curtain.|Perdeyi kapat.|Schließe den Vorhang.
+village|köy|Dorf|I live in a small village.|Küçük bir köyde yaşarım.|Ich wohne in einem kleinen Dorf.
+town|kasaba|Kleinstadt|My town is quiet.|Kasabam sessiz.|Meine Kleinstadt ist ruhig.
+city|şehir|Stadt|Istanbul is a big city.|İstanbul büyük bir şehir.|Istanbul ist eine große Stadt.
+country|ülke|Land|Turkey is a country.|Türkiye bir ülkedir.|Die Türkei ist ein Land.
+street|sokak|Straße|The street is long.|Sokak uzun.|Die Straße ist lang.
+road|yol|Straße (Landstraße)|The road is busy.|Yol kalabalık.|Die Straße ist voll.
+bridge|köprü|Brücke|The bridge is old.|Köprü eski.|Die Brücke ist alt.
+shop|dükkan|Laden|The shop is open.|Dükkan açık.|Der Laden ist offen.
+market|pazar|Markt|I go to the market.|Pazara giderim.|Ich gehe auf den Markt.
+supermarket|süpermarket|Supermarkt|The supermarket is near.|Süpermarket yakın.|Der Supermarkt ist nah.
+bank|banka|Bank|The bank is closed.|Banka kapalı.|Die Bank ist geschlossen.
+post office|postane|Post|The post office is here.|Postane burada.|Die Post ist hier.
+hospital|hastane|Krankenhaus|He is in hospital.|Hastanede.|Er ist im Krankenhaus.
+pharmacy|eczane|Apotheke|The pharmacy is open.|Eczane açık.|Die Apotheke ist geöffnet.
+restaurant|restoran|Restaurant|We eat at a restaurant.|Bir restoranda yemek yeriz.|Wir essen in einem Restaurant.
+cafe|kafe|Café|Let's go to the cafe.|Kafeye gidelim.|Lass uns ins Café gehen.
+hotel|otel|Hotel|The hotel is big.|Otel büyük.|Das Hotel ist groß.
+museum|müze|Museum|The museum is free.|Müze ücretsiz.|Das Museum ist kostenlos.
+cinema|sinema|Kino|We go to the cinema.|Sinemaya gideriz.|Wir gehen ins Kino.
+park|park|Park|The park is green.|Park yeşil.|Der Park ist grün.
+library|kütüphane|Bibliothek|I read in the library.|Kütüphanede okurum.|Ich lese in der Bibliothek.
+church|kilise|Kirche|The church is old.|Kilise eski.|Die Kirche ist alt.
+mosque|cami|Moschee|The mosque is beautiful.|Cami güzel.|Die Moschee ist schön.
+station|istasyon|Bahnhof|The station is near.|İstasyon yakın.|Der Bahnhof ist nah.
+airport|havalimanı|Flughafen|The airport is far.|Havalimanı uzak.|Der Flughafen ist weit.
+stop|durak|Haltestelle|The bus stop is here.|Otobüs durağı burada.|Die Bushaltestelle ist hier.
+train|tren|Zug|The train is fast.|Tren hızlı.|Der Zug ist schnell.
+plane|uçak|Flugzeug|The plane is big.|Uçak büyük.|Das Flugzeug ist groß.
+ship|gemi|Schiff|The ship is white.|Gemi beyaz.|Das Schiff ist weiß.
+boat|tekne|Boot|We have a small boat.|Küçük bir teknemiz var.|Wir haben ein kleines Boot.
+bicycle|bisiklet|Fahrrad|I ride a bicycle.|Bisiklete binerim.|Ich fahre Fahrrad.
+motorbike|motosiklet|Motorrad|He has a motorbike.|Motosikleti var.|Er hat ein Motorrad.
+taxi|taksi|Taxi|We take a taxi.|Taksiye bineriz.|Wir nehmen ein Taxi.
+truck|kamyon|Lastwagen|The truck is big.|Kamyon büyük.|Der Lastwagen ist groß.
+ticket|bilet|Fahrkarte|I buy a ticket.|Bilet alırım.|Ich kaufe eine Fahrkarte.
+driver|şoför|Fahrer|The driver is kind.|Şoför nazik.|Der Fahrer ist nett.
+teacher|öğretmen|Lehrer|My teacher is kind.|Öğretmenim nazik.|Mein Lehrer ist nett.
+student|öğrenci|Schüler|I am a student.|Ben bir öğrenciyim.|Ich bin ein Schüler.
+doctor|doktor|Arzt|The doctor is here.|Doktor burada.|Der Arzt ist hier.
+nurse|hemşire|Krankenschwester|She is a nurse.|O bir hemşire.|Sie ist Krankenschwester.
+farmer|çiftçi|Bauer|The farmer has a cow.|Çiftçinin bir ineği var.|Der Bauer hat eine Kuh.
+cook|aşçı|Koch|He is a cook.|O bir aşçı.|Er ist Koch.
+waiter|garson|Kellner|The waiter is polite.|Garson kibar.|Der Kellner ist höflich.
+policeman|polis|Polizist|The policeman helps us.|Polis bize yardım eder.|Der Polizist hilft uns.
+singer|şarkıcı|Sänger|She is a singer.|O bir şarkıcı.|Sie ist Sängerin.
+artist|sanatçı|Künstler|He is an artist.|O bir sanatçı.|Er ist Künstler.
+worker|işçi|Arbeiter|The worker is tired.|İşçi yorgun.|Der Arbeiter ist müde.
+baker|fırıncı|Bäcker|The baker makes bread.|Fırıncı ekmek yapar.|Der Bäcker macht Brot.
+boss|patron|Chef|My boss is nice.|Patronum iyi biri.|Mein Chef ist nett.
+job|iş|Arbeit|I have a new job.|Yeni bir işim var.|Ich habe eine neue Arbeit.
+office|ofis|Büro|I am in the office.|Ofisteyim.|Ich bin im Büro.
+factory|fabrika|Fabrik|The factory is big.|Fabrika büyük.|Die Fabrik ist groß.
+grandmother|büyükanne|Großmutter|My grandmother is kind.|Büyükannem nazik.|Meine Großmutter ist nett.
+grandfather|büyükbaba|Großvater|My grandfather is old.|Büyükbabam yaşlı.|Mein Großvater ist alt.
+aunt|teyze|Tante|My aunt lives here.|Teyzem burada yaşar.|Meine Tante wohnt hier.
+cousin|kuzen|Cousin|My cousin is ten.|Kuzenim on yaşında.|Mein Cousin ist zehn.
+husband|koca|Ehemann|Her husband is a doctor.|Kocası doktor.|Ihr Ehemann ist Arzt.
+wife|karı|Ehefrau|His wife is a teacher.|Karısı öğretmen.|Seine Ehefrau ist Lehrerin.
+son|oğul|Sohn|I have a son.|Bir oğlum var.|Ich habe einen Sohn.
+daughter|kız evlat|Tochter|I have a daughter.|Bir kızım var.|Ich habe eine Tochter.
+baby|bebek|Baby|The baby is asleep.|Bebek uyuyor.|Das Baby schläft.
+child|çocuk|Kind|The child is happy.|Çocuk mutlu.|Das Kind ist glücklich.
+boy|erkek çocuk|Junge|The boy is tall.|Erkek çocuk uzun.|Der Junge ist groß.
+man|adam|Mann|The man is old.|Adam yaşlı.|Der Mann ist alt.
+woman|kadın|Frau|The woman is kind.|Kadın nazik.|Die Frau ist nett.
+people|insanlar|Leute|Many people are here.|Burada çok insan var.|Viele Leute sind hier.
+family|aile|Familie|I love my family.|Ailemi severim.|Ich liebe meine Familie.
+guest|misafir|Gast|We have a guest today.|Bugün bir misafirimiz var.|Wir haben heute einen Gast.
+cat|kedi|Katze|The cat is small.|Kedi küçük.|Die Katze ist klein.
+horse|at|Pferd|The horse is fast.|At hızlı.|Das Pferd ist schnell.
+cow|inek|Kuh|The cow gives milk.|İnek süt verir.|Die Kuh gibt Milch.
+sheep|koyun|Schaf|The sheep is white.|Koyun beyaz.|Das Schaf ist weiß.
+bird|kuş|Vogel|The bird sings.|Kuş öter.|Der Vogel singt.
+rabbit|tavşan|Hase|The rabbit is fast.|Tavşan hızlı.|Der Hase ist schnell.
+mouse|fare|Maus|A mouse is in the house.|Evde bir fare var.|Eine Maus ist im Haus.
+monkey|maymun|Affe|The monkey eats a banana.|Maymun muz yer.|Der Affe isst eine Banane.
+lion|aslan|Löwe|The lion is strong.|Aslan güçlü.|Der Löwe ist stark.
+tiger|kaplan|Tiger|The tiger is big.|Kaplan büyük.|Der Tiger ist groß.
+bear|ayı|Bär|The bear is big.|Ayı büyük.|Der Bär ist groß.
+snake|yılan|Schlange|I am afraid of snakes.|Yılanlardan korkarım.|Ich habe Angst vor Schlangen.
+frog|kurbağa|Frosch|The frog is green.|Kurbağa yeşil.|Der Frosch ist grün.
+duck|ördek|Ente|The duck swims.|Ördek yüzer.|Die Ente schwimmt.
+hen|tavuk (dişi)|Henne|The hen has an egg.|Tavuğun bir yumurtası var.|Die Henne hat ein Ei.
+insect|böcek|Insekt|An insect is on the wall.|Duvarda bir böcek var.|Ein Insekt ist an der Wand.
+bee|arı|Biene|The bee makes honey.|Arı bal yapar.|Die Biene macht Honig.
+spider|örümcek|Spinne|A spider is on the wall.|Duvarda bir örümcek var.|Eine Spinne ist an der Wand.
+flower|çiçek|Blume|The flower is red.|Çiçek kırmızı.|Die Blume ist rot.
+grass|çimen|Gras|The grass is green.|Çimen yeşil.|Das Gras ist grün.
+leaf|yaprak|Blatt|The leaf is yellow.|Yaprak sarı.|Das Blatt ist gelb.
+forest|orman|Wald|The forest is big.|Orman büyük.|Der Wald ist groß.
+mountain|dağ|Berg|The mountain is high.|Dağ yüksek.|Der Berg ist hoch.
+river|nehir|Fluss|The river is long.|Nehir uzun.|Der Fluss ist lang.
+lake|göl|See|The lake is blue.|Göl mavi.|Der See ist blau.
+beach|plaj|Strand|We go to the beach.|Plaja gideriz.|Wir gehen zum Strand.
+sand|kum|Sand|The sand is hot.|Kum sıcak.|Der Sand ist heiß.
+island|ada|Insel|The island is small.|Ada küçük.|Die Insel ist klein.
+rock|kaya|Fels|The rock is big.|Kaya büyük.|Der Fels ist groß.
+field|tarla|Feld|The field is green.|Tarla yeşil.|Das Feld ist grün.
+sun|güneş|Sonne|The sun is hot.|Güneş sıcak.|Die Sonne ist heiß.
+moon|ay|Mond|The moon is bright.|Ay parlak.|Der Mond ist hell.
+sky|gökyüzü|Himmel|The sky is blue.|Gökyüzü mavi.|Der Himmel ist blau.
+cloud|bulut|Wolke|There is a cloud.|Bir bulut var.|Da ist eine Wolke.
+rain|yağmur|Regen|I like the rain.|Yağmuru severim.|Ich mag den Regen.
+snow|kar|Schnee|The snow is white.|Kar beyaz.|Der Schnee ist weiß.
+wind|rüzgar|Wind|The wind is cold.|Rüzgar soğuk.|Der Wind ist kalt.
+storm|fırtına|Sturm|The storm is strong.|Fırtına şiddetli.|Der Sturm ist stark.
+weather|hava durumu|Wetter|The weather is nice.|Hava güzel.|Das Wetter ist schön.
+winter|kış|Winter|Winter is cold.|Kış soğuktur.|Der Winter ist kalt.
+summer|yaz|Sommer|Summer is hot.|Yaz sıcaktır.|Der Sommer ist heiß.
+spring|ilkbahar|Frühling|Spring is beautiful.|İlkbahar güzeldir.|Der Frühling ist schön.
+autumn|sonbahar|Herbst|Autumn is cool.|Sonbahar serindir.|Der Herbst ist kühl.
+season|mevsim|Jahreszeit|Summer is my season.|Yaz benim mevsimim.|Der Sommer ist meine Jahreszeit.
+Monday|pazartesi|Montag|Monday is busy.|Pazartesi yoğun.|Montag ist stressig.
+Tuesday|salı|Dienstag|I work on Tuesday.|Salı günü çalışırım.|Am Dienstag arbeite ich.
+Wednesday|çarşamba|Mittwoch|Wednesday is free.|Çarşamba boş.|Mittwoch ist frei.
+Thursday|perşembe|Donnerstag|Thursday is cold.|Perşembe soğuk.|Donnerstag ist kalt.
+Friday|cuma|Freitag|Friday is my day.|Cuma benim günüm.|Freitag ist mein Tag.
+Saturday|cumartesi|Samstag|We rest on Saturday.|Cumartesi dinleniriz.|Am Samstag ruhen wir uns aus.
+Sunday|pazar (gün)|Sonntag|Sunday is quiet.|Pazar sessiz.|Sonntag ist ruhig.
+January|ocak|Januar|January is cold.|Ocak soğuk.|Der Januar ist kalt.
+February|şubat|Februar|February is short.|Şubat kısa.|Der Februar ist kurz.
+March|mart|März|March is windy.|Mart rüzgarlı.|Der März ist windig.
+April|nisan|April|April is rainy.|Nisan yağmurlu.|Der April ist regnerisch.
+May|mayıs|Mai|May is warm.|Mayıs sıcak.|Der Mai ist warm.
+June|haziran|Juni|June is sunny.|Haziran güneşli.|Der Juni ist sonnig.
+July|temmuz|Juli|July is hot.|Temmuz sıcak.|Der Juli ist heiß.
+August|ağustos|August|August is hot.|Ağustos sıcak.|Der August ist heiß.
+September|eylül|September|School starts in September.|Okul eylülde başlar.|Die Schule beginnt im September.
+October|ekim|Oktober|October is cool.|Ekim serin.|Der Oktober ist kühl.
+November|kasım|November|November is rainy.|Kasım yağmurlu.|Der November ist regnerisch.
+December|aralık|Dezember|December is cold.|Aralık soğuk.|Der Dezember ist kalt.
+morning|sabah|Morgen|Good morning!|Günaydın!|Guten Morgen!
+afternoon|öğleden sonra|Nachmittag|I rest in the afternoon.|Öğleden sonra dinlenirim.|Am Nachmittag ruhe ich mich aus.
+evening|akşam|Abend|Good evening!|İyi akşamlar!|Guten Abend!
+today|bugün|heute|Today is Monday.|Bugün pazartesi.|Heute ist Montag.
+yesterday|dün|gestern|I was home yesterday.|Dün evdeydim.|Gestern war ich zu Hause.
+week|hafta|Woche|A week has seven days.|Bir haftada yedi gün var.|Eine Woche hat sieben Tage.
+month|ay (zaman)|Monat|A month has thirty days.|Bir ayda otuz gün var.|Ein Monat hat dreißig Tage.
+hour|saat (süre)|Stunde|One hour is sixty minutes.|Bir saat altmış dakikadır.|Eine Stunde hat sechzig Minuten.
+minute|dakika|Minute|Wait one minute.|Bir dakika bekle.|Warte eine Minute.
+second|saniye|Sekunde|Wait a second.|Bir saniye bekle.|Warte eine Sekunde.
+now|şimdi|jetzt|I am busy now.|Şimdi meşgulüm.|Ich bin jetzt beschäftigt.
+soon|yakında|bald|See you soon.|Yakında görüşürüz.|Bis bald.
+early|erken|früh|I get up early.|Erken kalkarım.|Ich stehe früh auf.
+late|geç|spät|I am late.|Geç kaldım.|Ich bin spät.
+always|her zaman|immer|I always drink tea.|Her zaman çay içerim.|Ich trinke immer Tee.
+never|asla|nie|I never eat fish.|Asla balık yemem.|Ich esse nie Fisch.
+sometimes|bazen|manchmal|Sometimes I walk.|Bazen yürürüm.|Manchmal gehe ich zu Fuß.
+often|sık sık|oft|I often read.|Sık sık okurum.|Ich lese oft.
+usually|genellikle|normalerweise|I usually wake up at seven.|Genellikle yedide uyanırım.|Normalerweise wache ich um sieben auf.
+eleven|on bir|elf|I have eleven books.|On bir kitabım var.|Ich habe elf Bücher.
+twelve|on iki|zwölf|There are twelve months.|On iki ay var.|Es gibt zwölf Monate.
+thirteen|on üç|dreizehn|He is thirteen.|O on üç yaşında.|Er ist dreizehn.
+fourteen|on dört|vierzehn|She is fourteen.|O on dört yaşında.|Sie ist vierzehn.
+fifteen|on beş|fünfzehn|I have fifteen minutes.|On beş dakikam var.|Ich habe fünfzehn Minuten.
+sixteen|on altı|sechzehn|He is sixteen.|O on altı yaşında.|Er ist sechzehn.
+seventeen|on yedi|siebzehn|She is seventeen.|O on yedi yaşında.|Sie ist siebzehn.
+eighteen|on sekiz|achtzehn|I am eighteen.|Ben on sekiz yaşındayım.|Ich bin achtzehn.
+nineteen|on dokuz|neunzehn|He is nineteen.|O on dokuz yaşında.|Er ist neunzehn.
+twenty|yirmi|zwanzig|I have twenty euros.|Yirmi avrom var.|Ich habe zwanzig Euro.
+thirty|otuz|dreißig|I am thirty.|Ben otuz yaşındayım.|Ich bin dreißig.
+forty|kırk|vierzig|He is forty.|O kırk yaşında.|Er ist vierzig.
+fifty|elli|fünfzig|It costs fifty lira.|Elli lira.|Es kostet fünfzig Lira.
+sixty|altmış|sechzig|One hour is sixty minutes.|Bir saat altmış dakikadır.|Eine Stunde hat sechzig Minuten.
+seventy|yetmiş|siebzig|My grandfather is seventy.|Büyükbabam yetmiş yaşında.|Mein Großvater ist siebzig.
+eighty|seksen|achtzig|The bus has eighty seats.|Otobüste seksen koltuk var.|Der Bus hat achtzig Sitze.
+ninety|doksan|neunzig|He is ninety.|O doksan yaşında.|Er ist neunzig.
+hundred|yüz|hundert|I have one hundred lira.|Yüz liram var.|Ich habe hundert Lira.
+thousand|bin|tausend|It costs one thousand lira.|Bin lira.|Es kostet tausend Lira.
+first|birinci|erste|This is my first day.|Bu benim ilk günüm.|Das ist mein erster Tag.
+last|son|letzte|This is the last page.|Bu son sayfa.|Das ist die letzte Seite.
+next|sonraki|nächste|The next bus is at ten.|Sonraki otobüs onda.|Der nächste Bus fährt um zehn.
+half|yarım|halb|I eat half an apple.|Yarım elma yerim.|Ich esse einen halben Apfel.
+beautiful|güzel|schön|The garden is beautiful.|Bahçe güzel.|Der Garten ist schön.
+ugly|çirkin|hässlich|The house is ugly.|Ev çirkin.|Das Haus ist hässlich.
+clean|temiz|sauber|The room is clean.|Oda temiz.|Das Zimmer ist sauber.
+dirty|kirli|schmutzig|My shoes are dirty.|Ayakkabılarım kirli.|Meine Schuhe sind schmutzig.
+easy|kolay|leicht|The test is easy.|Sınav kolay.|Der Test ist leicht.
+difficult|zor|schwer|The question is difficult.|Soru zor.|Die Frage ist schwer.
+cheap|ucuz|billig|The bag is cheap.|Çanta ucuz.|Die Tasche ist billig.
+expensive|pahalı|teuer|The car is expensive.|Araba pahalı.|Das Auto ist teuer.
+rich|zengin|reich|He is rich.|O zengin.|Er ist reich.
+poor|fakir|arm|The man is poor.|Adam fakir.|Der Mann ist arm.
+strong|güçlü|stark|He is strong.|O güçlü.|Er ist stark.
+weak|zayıf|schwach|I feel weak.|Kendimi zayıf hissediyorum.|Ich fühle mich schwach.
+heavy|ağır|schwer (Gewicht)|The box is heavy.|Kutu ağır.|Die Kiste ist schwer.
+light|hafif|leicht (Gewicht)|The bag is light.|Çanta hafif.|Die Tasche ist leicht.
+hot|sıcak|heiß|The tea is hot.|Çay sıcak.|Der Tee ist heiß.
+cold|soğuk|kalt|The water is cold.|Su soğuk.|Das Wasser ist kalt.
+warm|ılık|warm|The room is warm.|Oda ılık.|Das Zimmer ist warm.
+cool|serin|kühl|The evening is cool.|Akşam serin.|Der Abend ist kühl.
+wet|ıslak|nass|The towel is wet.|Havlu ıslak.|Das Handtuch ist nass.
+dry|kuru|trocken|The bread is dry.|Ekmek kuru.|Das Brot ist trocken.
+loud|gürültülü|laut|The music is loud.|Müzik gürültülü.|Die Musik ist laut.
+quiet|sessiz|leise|The room is quiet.|Oda sessiz.|Das Zimmer ist leise.
+empty|boş|leer|The glass is empty.|Bardak boş.|Das Glas ist leer.
+open|açık|offen|The door is open.|Kapı açık.|Die Tür ist offen.
+closed|kapalı|geschlossen|The shop is closed.|Dükkan kapalı.|Der Laden ist geschlossen.
+sick|hasta|krank|I am sick.|Hastayım.|Ich bin krank.
+healthy|sağlıklı|gesund|Fruit is healthy.|Meyve sağlıklıdır.|Obst ist gesund.
+hungry|aç|hungrig|I am hungry.|Açım.|Ich bin hungrig.
+thirsty|susamış|durstig|I am thirsty.|Susadım.|Ich bin durstig.
+angry|kızgın|wütend|He is angry.|O kızgın.|Er ist wütend.
+sad|üzgün|traurig|She is sad.|O üzgün.|Sie ist traurig.
+afraid|korkmuş|ängstlich|I am afraid.|Korkuyorum.|Ich habe Angst.
+busy|meşgul|beschäftigt|I am busy today.|Bugün meşgulüm.|Ich bin heute beschäftigt.
+free|serbest|frei|I am free now.|Şimdi boşum.|Ich bin jetzt frei.
+ready|hazır|bereit|I am ready.|Hazırım.|Ich bin bereit.
+sure|emin|sicher|I am sure.|Eminim.|Ich bin sicher.
+wrong|yanlış|falsch|This answer is wrong.|Bu cevap yanlış.|Diese Antwort ist falsch.
+right|doğru|richtig|You are right.|Haklısın.|Du hast recht.
+same|aynı|gleich|We have the same bag.|Aynı çantamız var.|Wir haben dieselbe Tasche.
+different|farklı|anders|This one is different.|Bu farklı.|Dieser ist anders.
+near|yakın|nah|The shop is near.|Dükkan yakın.|Der Laden ist nah.
+far|uzak|weit|The school is far.|Okul uzak.|Die Schule ist weit.
+high|yüksek|hoch|The wall is high.|Duvar yüksek.|Die Wand ist hoch.
+low|alçak|niedrig|The table is low.|Masa alçak.|Der Tisch ist niedrig.
+wide|geniş|breit|The road is wide.|Yol geniş.|Die Straße ist breit.
+narrow|dar|schmal|The street is narrow.|Sokak dar.|Die Straße ist schmal.
+thin|ince|dünn|The book is thin.|Kitap ince.|Das Buch ist dünn.
+thick|kalın|dick|The wall is thick.|Duvar kalın.|Die Wand ist dick.
+deep|derin|tief|The lake is deep.|Göl derin.|Der See ist tief.
+sweet|tatlı|süß|The tea is sweet.|Çay tatlı.|Der Tee ist süß.
+sour|ekşi|sauer|The lemon is sour.|Limon ekşi.|Die Zitrone ist sauer.
+delicious|lezzetli|lecker|The soup is delicious.|Çorba lezzetli.|Die Suppe ist lecker.
+funny|komik|lustig|The film is funny.|Film komik.|Der Film ist lustig.
+boring|sıkıcı|langweilig|The lesson is boring.|Ders sıkıcı.|Der Unterricht ist langweilig.
+interesting|ilginç|interessant|The book is interesting.|Kitap ilginç.|Das Buch ist interessant.
+important|önemli|wichtig|This is important.|Bu önemli.|Das ist wichtig.
+famous|ünlü|berühmt|He is famous.|O ünlü.|Er ist berühmt.
+kind|nazik|freundlich|She is kind.|O nazik.|Sie ist freundlich.
+polite|kibar|höflich|The boy is polite.|Çocuk kibar.|Der Junge ist höflich.
+shy|utangaç|schüchtern|She is shy.|O utangaç.|Sie ist schüchtern.
+clever|akıllı|klug|My son is clever.|Oğlum akıllı.|Mein Sohn ist klug.
+lazy|tembel|faul|The cat is lazy.|Kedi tembel.|Die Katze ist faul.
+young|genç|jung|My teacher is young.|Öğretmenim genç.|Mein Lehrer ist jung.
+slow|yavaş|langsam|The bus is slow.|Otobüs yavaş.|Der Bus ist langsam.
+wake up|uyanmak|aufwachen|I wake up at seven.|Yedide uyanırım.|Ich wache um sieben auf.
+get up|kalkmak|aufstehen|I get up early.|Erken kalkarım.|Ich stehe früh auf.
+sleep|uyumak|schlafen|I sleep at eleven.|On birde uyurum.|Ich schlafe um elf.
+wash|yıkamak|waschen|I wash my hands.|Ellerimi yıkarım.|Ich wasche meine Hände.
+brush|fırçalamak|bürsten|I brush my teeth.|Dişlerimi fırçalarım.|Ich putze mir die Zähne.
+cook|yemek pişirmek|kochen|I cook dinner.|Akşam yemeği pişiririm.|Ich koche das Abendessen.
+drink|içmek|trinken|I drink water.|Su içerim.|Ich trinke Wasser.
+buy|satın almak|kaufen|I buy bread.|Ekmek alırım.|Ich kaufe Brot.
+sell|satmak|verkaufen|He sells fruit.|Meyve satar.|Er verkauft Obst.
+pay|ödemek|bezahlen|I pay with cash.|Nakit öderim.|Ich bezahle bar.
+open (verb)|açmak|öffnen|Open the door.|Kapıyı aç.|Öffne die Tür.
+close|kapatmak|schließen|Close the window.|Pencereyi kapat.|Schließe das Fenster.
+start|başlamak|anfangen|The lesson starts at nine.|Ders dokuzda başlar.|Der Unterricht fängt um neun an.
+finish|bitirmek|beenden|I finish work at five.|İşi beşte bitiririm.|Ich beende die Arbeit um fünf.
+stop (verb)|durmak|anhalten|The bus stops here.|Otobüs burada durur.|Der Bus hält hier an.
+wait|beklemek|warten|Wait for me.|Beni bekle.|Warte auf mich.
+help|yardım etmek|helfen|Can you help me?|Bana yardım edebilir misin?|Kannst du mir helfen?
+ask|sormak|fragen|I ask a question.|Bir soru sorarım.|Ich stelle eine Frage.
+answer (verb)|cevaplamak|antworten|Answer the question.|Soruyu cevapla.|Beantworte die Frage.
+speak|konuşmak|sprechen|I speak English.|İngilizce konuşurum.|Ich spreche Englisch.
+talk|konuşmak (sohbet)|reden|We talk every day.|Her gün konuşuruz.|Wir reden jeden Tag.
+listen|dinlemek|zuhören|Listen to me.|Beni dinle.|Hör mir zu.
+hear|duymak|hören|I hear a noise.|Bir ses duyarım.|Ich höre ein Geräusch.
+see|görmek|sehen|I see a bird.|Bir kuş görürüm.|Ich sehe einen Vogel.
+look|bakmak|schauen|Look at the sky.|Gökyüzüne bak.|Schau in den Himmel.
+watch (verb)|izlemek|zuschauen|I watch TV.|TV izlerim.|Ich sehe fern.
+read|okumak|lesen|I read a book.|Kitap okurum.|Ich lese ein Buch.
+learn|öğrenmek|lernen|I learn English.|İngilizce öğrenirim.|Ich lerne Englisch.
+teach|öğretmek|unterrichten|She teaches English.|İngilizce öğretir.|Sie unterrichtet Englisch.
+study|ders çalışmak|lernen (studieren)|I study every day.|Her gün ders çalışırım.|Ich lerne jeden Tag.
+remember|hatırlamak|sich erinnern|I remember his name.|Adını hatırlıyorum.|Ich erinnere mich an seinen Namen.
+forget|unutmak|vergessen|I forget my key.|Anahtarımı unuturum.|Ich vergesse meinen Schlüssel.
+understand|anlamak|verstehen|I understand you.|Seni anlıyorum.|Ich verstehe dich.
+think|düşünmek|denken|I think it is good.|Bence iyi.|Ich denke, es ist gut.
+like|sevmek (hoşlanmak)|mögen|I like tea.|Çayı severim.|Ich mag Tee.
+want|istemek|wollen|I want water.|Su istiyorum.|Ich will Wasser.
+need|ihtiyaç duymak|brauchen|I need help.|Yardıma ihtiyacım var.|Ich brauche Hilfe.
+love (verb)|sevmek (aşk)|lieben|I love my mother.|Annemi severim.|Ich liebe meine Mutter.
+hate|nefret etmek|hassen|I hate noise.|Gürültüden nefret ederim.|Ich hasse Lärm.
+walk|yürümek|gehen (zu Fuß)|I walk to school.|Okula yürürüm.|Ich gehe zu Fuß zur Schule.
+run|koşmak|rennen|I run in the park.|Parkta koşarım.|Ich renne im Park.
+jump|zıplamak|springen|The cat jumps.|Kedi zıplar.|Die Katze springt.
+swim|yüzmek|schwimmen|I swim in the sea.|Denizde yüzerim.|Ich schwimme im Meer.
+fly|uçmak|fliegen|Birds fly.|Kuşlar uçar.|Vögel fliegen.
+drive|araba sürmek|fahren|I drive to work.|İşe arabayla giderim.|Ich fahre zur Arbeit.
+ride|binmek|reiten/fahren|I ride a bicycle.|Bisiklete binerim.|Ich fahre Fahrrad.
+travel|seyahat etmek|reisen|I travel by train.|Trenle seyahat ederim.|Ich reise mit dem Zug.
+arrive|varmak|ankommen|We arrive at six.|Altıda varırız.|Wir kommen um sechs an.
+leave|ayrılmak|verlassen|I leave at eight.|Sekizde ayrılırım.|Ich gehe um acht.
+stay|kalmak|bleiben|I stay at home.|Evde kalırım.|Ich bleibe zu Hause.
+live|yaşamak|wohnen|I live in Ankara.|Ankara'da yaşarım.|Ich wohne in Ankara.
+work|çalışmak|arbeiten|I work in a bank.|Bankada çalışırım.|Ich arbeite in einer Bank.
+play|oynamak|spielen|Children play in the park.|Çocuklar parkta oynar.|Kinder spielen im Park.
+sing|şarkı söylemek|singen|She sings well.|İyi şarkı söyler.|Sie singt gut.
+dance|dans etmek|tanzen|We dance together.|Birlikte dans ederiz.|Wir tanzen zusammen.
+draw|çizmek|zeichnen|I draw a house.|Bir ev çizerim.|Ich zeichne ein Haus.
+paint|boyamak|malen|He paints a picture.|Bir resim yapar.|Er malt ein Bild.
+laugh|gülmek|lachen|We laugh a lot.|Çok güleriz.|Wir lachen viel.
+cry|ağlamak|weinen|The baby cries.|Bebek ağlar.|Das Baby weint.
+smile|gülümsemek|lächeln|She smiles at me.|Bana gülümser.|Sie lächelt mich an.
+send|göndermek|schicken|I send a letter.|Mektup gönderirim.|Ich schicke einen Brief.
+bring|getirmek|bringen|Bring your book.|Kitabını getir.|Bring dein Buch mit.
+carry|taşımak|tragen|I carry the bag.|Çantayı taşırım.|Ich trage die Tasche.
+take|almak|nehmen|Take a seat.|Otur.|Nimm Platz.
+make|yapmak|machen|I make tea.|Çay yaparım.|Ich mache Tee.
+build|inşa etmek|bauen|They build a house.|Bir ev inşa ederler.|Sie bauen ein Haus.
+break|kırmak|brechen|Do not break the glass.|Bardağı kırma.|Zerbrich das Glas nicht.
+clean (verb)|temizlemek|putzen|I clean the room.|Odayı temizlerim.|Ich putze das Zimmer.
+turn on|açmak (cihaz)|anschalten|Turn on the light.|Işığı aç.|Schalte das Licht an.
+turn off|kapatmak (cihaz)|ausschalten|Turn off the TV.|TV'yi kapat.|Schalte den Fernseher aus.
+sit down|oturmak|sich hinsetzen|Please sit down.|Lütfen otur.|Bitte setz dich hin.
+stand up|ayağa kalkmak|aufstehen|Stand up, please.|Lütfen ayağa kalk.|Steh bitte auf.
+meet|tanışmak|treffen|Nice to meet you.|Tanıştığımıza memnun oldum.|Schön, dich zu treffen.
+visit|ziyaret etmek|besuchen|I visit my aunt.|Teyzemi ziyaret ederim.|Ich besuche meine Tante.
+invite|davet etmek|einladen|I invite my friends.|Arkadaşlarımı davet ederim.|Ich lade meine Freunde ein.
+share|paylaşmak|teilen|We share the cake.|Pastayı paylaşırız.|Wir teilen den Kuchen.
+choose|seçmek|wählen|Choose a colour.|Bir renk seç.|Wähle eine Farbe.
+count|saymak|zählen|Count to ten.|Ona kadar say.|Zähle bis zehn.
+hurry|acele etmek|sich beeilen|Hurry up!|Acele et!|Beeil dich!
+rest|dinlenmek|ausruhen|I rest after work.|İşten sonra dinlenirim.|Ich ruhe mich nach der Arbeit aus.
+sorry|özür dilerim|Entschuldigung|Sorry, I am late.|Özür dilerim, geç kaldım.|Entschuldigung, ich bin spät.
+please|lütfen|bitte|Please sit down.|Lütfen otur.|Bitte setz dich.
+thanks|teşekkürler|danke|Thanks a lot.|Çok teşekkürler.|Vielen Dank.
+welcome|hoş geldin|willkommen|You are welcome.|Rica ederim.|Gern geschehen.
+goodbye|hoşça kal|auf Wiedersehen|Goodbye, my friend.|Hoşça kal arkadaşım.|Auf Wiedersehen, mein Freund.
+maybe|belki|vielleicht|Maybe tomorrow.|Belki yarın.|Vielleicht morgen.
+together|birlikte|zusammen|We play together.|Birlikte oynarız.|Wir spielen zusammen.
+alone|yalnız|allein|I am alone.|Yalnızım.|Ich bin allein.
+here|burada|hier|I am here.|Buradayım.|Ich bin hier.
+there|orada|dort|The book is there.|Kitap orada.|Das Buch ist dort.
+left|sol|links|Turn left.|Sola dön.|Biege links ab.
+straight|düz|geradeaus|Go straight.|Düz git.|Geh geradeaus.
+behind|arkasında|hinter|The cat is behind the door.|Kedi kapının arkasında.|Die Katze ist hinter der Tür.
+between|arasında|zwischen|The shop is between two banks.|Dükkan iki bankanın arasında.|Der Laden ist zwischen zwei Banken.
+under|altında|unter|The cat is under the table.|Kedi masanın altında.|Die Katze ist unter dem Tisch.
+over|üstünde|über|The lamp is over the table.|Lamba masanın üstünde.|Die Lampe ist über dem Tisch.
+inside|içinde|drinnen|The cat is inside.|Kedi içeride.|Die Katze ist drinnen.
+outside|dışarıda|draußen|The children are outside.|Çocuklar dışarıda.|Die Kinder sind draußen.

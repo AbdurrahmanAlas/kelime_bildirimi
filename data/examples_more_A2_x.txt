@@ -1,0 +1,179 @@
+army|He joins the army.|Orduya katılır.
+arrest|The police arrest the thief.|Polis hırsızı tutuklar.
+attend|I attend a class.|Bir derse katılırım.
+bake|I bake a cake.|Pasta pişiririm.
+bark|The dog barks.|Köpek havlar.
+battle|The battle is long.|Savaş uzun sürer.
+bedtime|It is bedtime.|Yatma zamanı.
+belong|This book belongs to me.|Bu kitap bana ait.
+below|The shop is below.|Dükkan aşağıda.
+beside|Sit beside me.|Yanıma otur.
+besides|Besides, I am tired.|Ayrıca yorgunum.
+bin|Throw it in the bin.|Çöp kutusuna at.
+bite|The dog bites.|Köpek ısırır.
+blame|Do not blame me.|Beni suçlama.
+blow|Blow out the candle.|Mumu üfle.
+boil|Boil the water.|Suyu kaynat.
+borrow|Can I borrow a pen?|Bir kalem ödünç alabilir miyim?
+bother|Sorry to bother you.|Rahatsız ettiğim için özür dilerim.
+brake|The brake is broken.|Fren bozuk.
+bubble|There is a bubble in the water.|Suda bir baloncuk var.
+burn|The wood burns.|Odun yanar.
+bury|Dogs bury bones.|Köpekler kemik gömer.
+calendar|Look at the calendar.|Takvime bak.
+canal|The canal is long.|Kanal uzun.
+cancel|I cancel the meeting.|Toplantıyı iptal ederim.
+captain|The captain is on the ship.|Kaptan gemide.
+celebrate|We celebrate his birthday.|Doğum gününü kutlarız.
+chain|The chain is heavy.|Zincir ağır.
+chat|We chat every day.|Her gün sohbet ederiz.
+cheer|The fans cheer.|Taraftarlar tezahürat yapar.
+chest|My chest hurts.|Göğsüm ağrıyor.
+chew|Chew your food.|Yemeğini çiğne.
+chin|He has a small chin.|Küçük bir çenesi var.
+chip|I eat a chip.|Bir cips yerim.
+choir|She sings in a choir.|Bir koroda şarkı söyler.
+chop|Chop the onion.|Soğanı doğra.
+cigarette|He smokes a cigarette.|Bir sigara içer.
+clap|Everyone claps.|Herkes alkışlar.
+clay|The pot is made of clay.|Tencere kilden yapılmış.
+climb|We climb the mountain.|Dağa tırmanırız.
+cloth|The cloth is soft.|Kumaş yumuşak.
+coal|We burn coal.|Kömür yakarız.
+complain|He complains about the food.|Yemekten şikayet eder.
+complete|Complete the form.|Formu tamamla.
+connect|Connect the cable.|Kabloyu bağla.
+cord|I need a cord.|Bir ipe ihtiyacım var.
+costume|She wears a costume.|Kostüm giyer.
+crack|There is a crack in the wall.|Duvarda bir çatlak var.
+craft|I like crafts.|El sanatlarını severim.
+crash|There is a car crash.|Bir araba çarpışması var.
+crawl|The baby crawls.|Bebek emekler.
+crazy|This idea is crazy.|Bu fikir çılgınca.
+cross|Cross the street.|Caddeyi geç.
+crush|Crush the garlic.|Sarımsağı ez.
+cure|There is a cure for this.|Bunun bir tedavisi var.
+curly|She has curly hair.|Kıvırcık saçları var.
+cushion|The cushion is soft.|Minder yumuşak.
+dare|I dare not go.|Gitmeye cesaret edemem.
+deaf|He is deaf.|O sağır.
+dear|Dear friend, come in.|Sevgili arkadaşım, içeri gir.
+decorate|We decorate the room.|Odayı süsleriz.
+deliver|They deliver pizza.|Pizza teslim ederler.
+deserve|You deserve a rest.|Dinlenmeyi hak ediyorsun.
+destroy|The storm destroys the house.|Fırtına evi yok eder.
+dial|Dial this number.|Bu numarayı çevir.
+dig|Dogs dig holes.|Köpekler çukur kazar.
+dirt|There is dirt on my shoes.|Ayakkabılarımda kir var.
+disappear|The cat disappears.|Kedi kaybolur.
+dive|I dive into the sea.|Denize dalarım.
+dizzy|I feel dizzy.|Başım dönüyor.
+donate|I donate clothes.|Kıyafet bağışlarım.
+doubt|I have a doubt.|Bir şüphem var.
+dozen|A dozen eggs, please.|Bir düzine yumurta lütfen.
+drag|Drag the box.|Kutuyu sürükle.
+drain|Drain the pasta.|Makarnayı süz.
+dressing|I like this dressing.|Bu salata sosunu severim.
+drip|The tap drips.|Musluk damlıyor.
+drown|He almost drowns.|Neredeyse boğulacaktı.
+drunk|He is drunk.|O sarhoş.
+dull|The knife is dull.|Bıçak künt.
+dump|The dump is far.|Çöplük uzak.
+earn|I earn money.|Para kazanırım.
+entertain|The clown entertains children.|Palyaço çocukları eğlendirir.
+escape|The bird escapes.|Kuş kaçar.
+explore|We explore the city.|Şehri keşfederiz.
+express|I express my ideas.|Fikirlerimi ifade ederim.
+extra|I need extra time.|Ekstra zamana ihtiyacım var.
+fabric|I like this fabric.|Bu kumaşı beğendim.
+fake|This bag is fake.|Bu çanta sahte.
+false|The answer is false.|Cevap yanlış.
+feast|We have a feast.|Bir ziyafet çekeriz.
+female|The cat is female.|Kedi dişi.
+fetch|Fetch the ball.|Topu getir.
+fix|I fix the bike.|Bisikleti onarırım.
+flame|The flame is small.|Alev küçük.
+flash|Turn on the flash.|Flaşı aç.
+flavor|I like this flavor.|Bu lezzeti severim.
+float|The boat floats.|Tekne su üstünde durur.
+fold|Fold the paper.|Kağıdı katla.
+fool|Do not be a fool.|Aptal olma.
+forbid|They forbid smoking.|Sigarayı yasaklarlar.
+forever|I love you forever.|Seni sonsuza dek severim.
+forgive|Please forgive me.|Lütfen beni affet.
+frame|The frame is gold.|Çerçeve altın renkli.
+freeze|The water freezes.|Su donar.
+frighten|The dog frightens me.|Köpek beni korkutur.
+frozen|The lake is frozen.|Göl donmuş.
+fun|We have fun.|Eğleniriz.
+funeral|The funeral is today.|Cenaze bugün.
+garbage|Take out the garbage.|Çöpü çıkar.
+gather|We gather wood.|Odun toplarız.
+gear|I change gear.|Vites değiştiririm.
+grab|Grab your bag.|Çantanı kap.
+granny|My granny cooks well.|Ninem iyi yemek yapar.
+greet|I greet my neighbor.|Komşumu selamlarım.
+grocery|I buy groceries.|Market alışverişi yaparım.
+hammer|I need a hammer.|Bir çekice ihtiyacım var.
+heal|The wound heals.|Yara iyileşir.
+heap|There is a heap of books.|Bir yığın kitap var.
+heel|My heel hurts.|Topuğum ağrıyor.
+hide|The cat hides.|Kedi saklanır.
+hike|We go on a hike.|Doğa yürüyüşüne gideriz.
+hire|We hire a car.|Araba kiralarız.
+hook|Hang it on the hook.|Kancaya as.
+hug|I hug my mother.|Annemi kucaklarım.
+hunt|Cats hunt mice.|Kediler fare avlar.
+hurt|My leg hurts.|Bacağım acıyor.
+ill|He is ill.|O hasta.
+inch|It is one inch long.|Bir inç uzunluğunda.
+insult|That is an insult.|Bu bir hakaret.
+invent|He invents machines.|Makineler icat eder.
+jail|The thief is in jail.|Hırsız cezaevinde.
+jar|The jar is full.|Kavanoz dolu.
+jaw|My jaw hurts.|Çenem ağrıyor.
+jelly|I eat jelly.|Jöle yerim.
+kidney|The kidney is an organ.|Böbrek bir organdır.
+knot|I tie a knot.|Bir düğüm atarım.
+lane|Drive in the left lane.|Sol şeritte git.
+lap|The cat is on my lap.|Kedi kucağımda.
+lawn|Do not walk on the lawn.|Çimenlikte yürüme.
+leak|There is a leak in the roof.|Çatıda bir sızıntı var.
+lean|Lean on the wall.|Duvara yaslan.
+lend|Can you lend me money?|Bana para ödünç verir misin?
+lens|The lens is dirty.|Mercek kirli.
+liar|He is a liar.|O bir yalancı.
+lid|Put the lid on.|Kapağı kapat.
+lift|Lift the box.|Kutuyu kaldır.
+liquid|Water is a liquid.|Su bir sıvıdır.
+litter|Do not drop litter.|Yere çöp atma.
+load|The load is heavy.|Yük ağır.
+loaf|I buy a loaf of bread.|Bir somun ekmek alırım.
+loose|My shirt is loose.|Gömleğim bol.
+lorry|The lorry is big.|Kamyon büyük.
+loyal|The dog is loyal.|Köpek sadıktır.
+mail|I check my mail.|Postamı kontrol ederim.
+male|The cat is male.|Kedi erkek.
+manner|He has good manners.|Terbiyeli biri.
+marry|They marry in June.|Haziranda evlenirler.
+mask|Wear a mask.|Maske tak.
+master|He is a master.|O bir usta.
+melt|The ice melts.|Buz erir.
+mend|I mend my socks.|Çoraplarımı yamarım.
+mess|The room is a mess.|Oda dağınık.
+minister|The minister speaks.|Bakan konuşur.
+minus|Ten minus two is eight.|On eksi iki sekiz eder.
+mix (noun)|This is a nice mix.|Bu güzel bir karışım.
+moist|The cake is moist.|Pasta nemli.
+motor|The motor is loud.|Motor gürültülü.
+mug|I use a big mug.|Büyük bir kupa kullanırım.
+murder|The murder is a mystery.|Cinayet bir gizem.
+muscle|My muscles hurt.|Kaslarım ağrıyor.
+mystery|It is a mystery.|Bu bir gizem.
+nail|I need a nail.|Bir çiviye ihtiyacım var.
+napkin|Give me a napkin.|Bana bir peçete ver.
+navy|He is in the navy.|Donanmada.
+nerve|It is a nerve in my arm.|Koldaki bir sinir.
+net|The fisherman has a net.|Balıkçının bir ağı var.
+nickname|His nickname is Tiny.|Takma adı Tiny.
+nowhere|I go nowhere.|Hiçbir yere gitmem.

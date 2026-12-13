@@ -54,7 +54,7 @@ export function AdminFreeCount({ accent, onChange }: { accent: string; onChange:
         </View>
         <View style={s.field}>
           <Text style={s.label}>A2</Text>
-          <TextInput value={a2} onChangeText={setA2} keyboardType="number-pad" maxLength={3} placeholder="70" placeholderTextColor="rgba(255,255,255,0.4)" style={s.input} />
+          <TextInput value={a2} onChangeText={setA2} keyboardType="number-pad" maxLength={3} placeholder="100" placeholderTextColor="rgba(255,255,255,0.4)" style={s.input} />
         </View>
       </View>
       <View style={s.row}>

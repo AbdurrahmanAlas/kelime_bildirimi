@@ -61,6 +61,15 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         {admin && <AdminFreeCount accent={t.accent} onChange={onAdminChange} />}
       </Card>
 
+      <Card icon="repeat" title="Döngü uzunluğu" hint="Her seviyede çok kelime var. Döngünün çok uzun sürmesini istemezsen her seviyeden yalnızca ilk kelimeler gelsin.">
+        <Text style={s.label}>Her seviyeden kaç kelime döngüye girsin?</Text>
+        <Row cols={4}>
+          {[{ l: '100', n: 100 }, { l: '200', n: 200 }, { l: '300', n: 300 }, { l: '500', n: 500 }, { l: 'Hepsi', n: 0 }].map((c) => (
+            <Chip key={c.n} accent={t.accent} label={c.l} on={(st.levelLimit ?? 0) === c.n} onPress={() => update({ levelLimit: c.n })} />
+          ))}
+        </Row>
+      </Card>
+
       <Card icon="apps" title="Widget için ayrı seviye"
         hint={pro ? 'Bildirimde bir seviye, widget\'ta başka bir seviye gelsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.' : 'Pro ile bildirim ve widget için ayrı seviye seçebilirsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.'}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -100,7 +109,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         </Text>
 
         <View style={s.block}>
-          <Text style={s.label}>Ekranda aynı anda kaç kelime kalsın?</Text>
+          <Text style={s.label}>Bildirimde aynı anda kaç kelime kalsın?</Text>
           <Row cols={4}>
             {COUNTS.map((c) => (
               <Chip key={c.n} accent={t.accent} label={c.label} on={count === c.n} onPress={() => update({ visibleCount: c.n })} />
@@ -108,9 +117,19 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
           </Row>
           <Text style={s.hint}>
             {count > 0
-              ? `Bildirim panelinde ve widget'ta en yeni ${count} kelime kalır. Yenisi gelince en eskisi silinir.`
+              ? `Bildirim panelinde en yeni ${count} kelime kalır. Yenisi gelince en eskisi silinir.`
               : 'Sınırsız: bildirimler sen silene kadar birikir.'}
           </Text>
+        </View>
+
+        <View style={s.block}>
+          <Text style={s.label}>Widget'ta aynı anda kaç kelime görünsün?</Text>
+          <Row cols={4}>
+            {COUNTS.filter((c) => c.n > 0 && c.n <= 5).map((c) => (
+              <Chip key={c.n} accent={t.accent} label={c.label} on={(st.widgetVisibleCount ?? 1) === c.n} onPress={() => update({ widgetVisibleCount: c.n })} />
+            ))}
+          </Row>
+          <Text style={s.hint}>Widget küçükse 1 kelime en rahat okunur.</Text>
         </View>
 
         {st.showExamples && (

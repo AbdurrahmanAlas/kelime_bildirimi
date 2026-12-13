@@ -21,8 +21,8 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   const free = poolFor(s0);
   ok(free.length >= 100, `ücretsiz pakette en az 100 kelime var (${free.length})`);
   ok(free.every((w) => ent.isFreeWord(w)) && free.length === ent.freeTotal(), 'ücretsiz havuzda sadece ücretsiz kelimeler var');
-  ok(free.filter((w) => w.level === 'A1').length === 150 && free.filter((w) => w.level === 'A2').length === 70, 'ücretsiz: A1\'den 150 ve A2\'den 70 kelime');
-  ok(free.length === 220, 'ücretsiz toplam 220 kelime');
+  ok(free.filter((w) => w.level === 'A1').length === 150 && free.filter((w) => w.level === 'A2').length === 100, 'ücretsiz: A1\'den 150 ve A2\'den 70 kelime');
+  ok(free.length === 250, 'ücretsiz toplam 250 kelime');
   ok(poolFor({ ...s0, levels: ['YDS', 'IELTS'] }).length === free.length, 'ücretsizde kilitli seviye seçili olsa bile ücretsiz havuza düşer');
   ok(poolFor({ ...s0, levels: ['B2', 'A1'] }).every((w) => w.level === 'A1'), 'karışık seçimde yalnızca açık seviye kalır');
   ent.setProFlag(true);
@@ -42,7 +42,7 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
 
 // ---- bildirim ve widget için ayrı seviye (Pro)
 {
-  const base2 = { ...DEFAULTS, levels: ['A1', 'A2'], langs: ['en', 'tr'], widgetIntervalMin: 10, visibleCount: 3, seed: 9 };
+  const base2 = { ...DEFAULTS, levels: ['A1', 'A2'], langs: ['en', 'tr'], widgetIntervalMin: 10, visibleCount: 3, widgetVisibleCount: 3, seed: 9 };
   const now = new Date(2026, 11, 1, 12, 0, 0);
   ent.setProFlag(true);
   const sep = { ...base2, widgetSeparate: true, widgetLevels: ['YDS', 'IELTS'] };
@@ -97,7 +97,7 @@ ok(shortGloss('kısa') === 'kısa' && shortGloss('a, b') === 'a, b', 'shortGloss
 ok(shortGloss('abcdefghijklmnopqrstuvwxyz1234') === 'abcdefghijklmnopqrstuvwxyz1234', 'shortGloss virgülsüz uzun metni bozmuyor');
 
 // ---- karıştırma: her tur havuzun tamamı, ardışık tekrar yok
-const base = { ...DEFAULTS, intervalMin: 10, startHour: 0, endHour: 24, seed: 987654, visibleCount: 3, exampleCount: 2 };
+const base = { ...DEFAULTS, intervalMin: 10, startHour: 0, endHour: 24, seed: 987654, visibleCount: 3, widgetVisibleCount: 3, exampleCount: 2 };
 const tz = new Date().getTimezoneOffset() * 60000;
 const at = (slot) => new Date(slot * 600000 + tz);
 for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en', 'tr', 'de']], [LEVELS, ['en', 'tr']], [['A1', 'B2'], ['de', 'es', 'fr']], [['C2'], ['tr', 'en']]]) {
@@ -150,18 +150,18 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
 
 // ---- widget için son N kelime + ok navigasyonu
 {
-  const s = { ...base, levels: ['B1'], langs: ['en', 'tr'], widgetIntervalMin: 10, visibleCount: 3 };
+  const s = { ...base, levels: ['B1'], langs: ['en', 'tr'], widgetIntervalMin: 10, visibleCount: 3, widgetVisibleCount: 3 };
   const now = new Date(2026, 11, 1, 12, 0, 0);
   const r = recentWords(s, now);
   ok(r.length === 3 && new Set(r.map((w) => w.en)).size === 3, 'recentWords 3 farklı kelime');
   ok(recentWords(s, now, 1)[0].en === wordAt(new Date(now.getTime() + 600000), { ...s, intervalMin: 10 }).en, 'ok ileri: bir sonraki zamanın kelimesi');
   ok(recentWords(s, now, 1)[1].en === r[0].en, 'ok ileri: eski en yeni artık ikinci sırada');
-  ok(recentWords({ ...s, visibleCount: 0 }, now).length === 1, 'sınırsız (0) iken widget en az 1 kelime gösterir');
+  ok(recentWords({ ...s, visibleCount: 0, widgetVisibleCount: 0 }, now).length === 1, 'sınırsız (0) iken widget en az 1 kelime gösterir');
 }
 
 // ---- yerleşim planı ve widget ağacı
 {
-  const s = { ...base, levels: ['B1'], langs: ['en', 'tr'], showExamples: true, exampleCount: 2, visibleCount: 5, layout: 'row' };
+  const s = { ...base, levels: ['B1'], langs: ['en', 'tr'], showExamples: true, exampleCount: 2, visibleCount: 5, widgetVisibleCount: 5, layout: 'row' };
   const words = recentWords(s, new Date(2026, 11, 1, 12, 0, 0));
   const small = planLayout(words, s, 200, 90);
   ok(small.length >= 1 && small[0].example === null, 'alçak widget: en az 1 kelime, cümle yok');
@@ -179,7 +179,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
   }
   ent.setProFlag(true);
   for (const layout of ['row', 'column']) for (const showArrows of [true, false]) for (const h of [90, 180, 320]) for (const wd of [160, 320]) {
-    const ss = { ...s, levels: ['DAILY'], langs: ['en', 'tr', 'de'], layout, showArrows, widgetBg: 'color', visibleCount: 5 };
+    const ss = { ...s, levels: ['DAILY'], langs: ['en', 'tr', 'de'], layout, showArrows, widgetBg: 'color', visibleCount: 5, widgetVisibleCount: 5 };
     const ws = recentWords(ss, new Date(2026, 11, 1, 9, 0, 0));
     runs++;
     try { buildWidgetTree(React.createElement(WordWidget, { words: ws, settings: ss, widthDp: wd, heightDp: h })); } catch (e) { bad++; if (bad < 3) console.log('  hata:', e.message); }
@@ -211,7 +211,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     for (const k of Object.keys(mem)) delete mem[k];
     ent.setFree('A1', 100); ent.setFree('A2', 50);
     ok(ent.freeTotal() === 150, 'ücretsiz sayılar değişince ücretsiz havuz değişir');
-    ent.setFree('A1', 150); ent.setFree('A2', 70);
+    ent.setFree('A1', 150); ent.setFree('A2', 100);
     const resp = (v) => async () => ({ ok: true, json: async () => v });
     global.fetch = resp({ freeA1Words: 200, freeA2Words: 90 });
     ok((await rc.fetchRemoteConfig(true)) === true && ent.getFree('A1') === 200 && ent.getFree('A2') === 90, 'uzak ayar indirilir ve uygulanır');
@@ -225,11 +225,11 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     await rc.setAdminFree({ A1: 300, A2: 400 });
     ok(ent.getFree('A1') === 300 && ent.getFree('A2') === 400 && (await rc.hasAdminOverride()), 'yönetici yerel değeri uzak değerin önüne geçer');
     await rc.setAdminFree(null);
-    ent.setFree('A1', 150); ent.setFree('A2', 70); await rc.loadCachedConfig();
+    ent.setFree('A1', 150); ent.setFree('A2', 100); await rc.loadCachedConfig();
     ok(ent.getFree('A1') === 200 && ent.getFree('A2') === 120 && !(await rc.hasAdminOverride()), 'yerel değer silinince uzak değere dönülür');
     for (const k of Object.keys(mem)) delete mem[k];
     await rc.loadCachedConfig();
-    ok(ent.getFree('A1') === 150 && ent.getFree('A2') === 70, 'hiç ayar yoksa varsayılan A1 150, A2 70');
+    ok(ent.getFree('A1') === 150 && ent.getFree('A2') === 100, 'hiç ayar yoksa varsayılan A1 150, A2 100');
   }
 
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);

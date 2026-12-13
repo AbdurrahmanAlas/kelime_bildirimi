@@ -5,7 +5,14 @@ import { allowedLevels, isFreeWord, isPro } from './entitlement';
 export function poolFor(s: Settings): Word[] {
   const lv = allowedLevels(s.levels);
   const free = !isPro();
-  return WORDS.filter((w) => lv.includes(w.level) && (!free || isFreeWord(w)) && hasAll(w, s.langs));
+  const lim = s.levelLimit > 0 ? s.levelLimit : Infinity;
+  const used: Record<string, number> = {};
+  // Kullanıcı "her seviyeden N kelime" seçtiyse, her seviyenin ilk N kelimesi döngüye girer
+  return WORDS.filter((w) => {
+    if (!lv.includes(w.level) || (free && !isFreeWord(w)) || !hasAll(w, s.langs)) return false;
+    used[w.level] = (used[w.level] ?? 0) + 1;
+    return used[w.level] <= lim;
+  });
 }
 
 // Tohumlu rastgele sayı üreteci: aynı tohum her zaman aynı sırayı verir.
@@ -87,7 +94,7 @@ export function recentWords(s: Settings, now = new Date(), offset = 0): Word[] {
   // Pro: widget kendi seviyelerini kullanabilir (bildirimden bağımsız)
   const own = s.widgetSeparate && isPro() && s.widgetLevels?.length;
   const sw: Settings = { ...s, intervalMin: iv, levels: own ? s.widgetLevels : s.levels };
-  const n = Math.max(1, s.visibleCount);
+  const n = Math.max(1, s.widgetVisibleCount ?? s.visibleCount);
   const out: Word[] = [];
   for (let k = 0; k < n; k++) {
     const w = wordAt(new Date(now.getTime() + (offset - k) * iv * 60000), sw);

@@ -1,0 +1,181 @@
+elbow|Er hat sich den Ellbogen gestoßen.||
+thumb|Sie hat sich den Daumen verletzt.||
+neck|Sein Hals ist lang.||
+stomach|Mein Magen ist voll.||
+tongue|Zeig mir deine Zunge.||
+brain|Das Gehirn ist wichtig.||
+bone|Der Hund hat einen Knochen.||
+T-shirt|Dieses T-Shirt ist blau.||
+dress|Sie trägt ein rotes Kleid.||
+skirt|Der Rock ist kurz.||
+jeans|Ich mag diese Jeans.||
+coat|Nimm deinen Mantel.||
+sweater|Ich brauche einen Pullover.||
+boot|Diese Stiefel sind warm.||
+cap|Ich trage eine Mütze.||
+scarf|Der Schal ist warm.||
+glove|Ich habe meinen Handschuh verloren.||
+glasses|Sie trägt eine Brille.||
+umbrella|Nimm einen Regenschirm.||
+pocket|Der Schlüssel ist in meiner Tasche.||
+wallet|Mein Geldbeutel ist leer.||
+pencil|Der Bleistift ist kurz.||
+rubber|Gib mir den Radiergummi.||
+ruler|Ich habe ein Lineal.||
+notebook|Öffne dein Heft.||
+colour|Welche Farbe ist es?||
+grey|Der Himmel ist grau.||
+pink|Sie mag Rosa.||
+purple|Ich habe eine lila Tasche.||
+orange|Die Katze ist orange.||
+brown|Der Tisch ist braun.||
+butter|Ich mag Butter.||
+pasta|Ich liebe Nudeln.||
+salad|Ich esse einen Salat.||
+chicken|Ich mag Hähnchen.||
+onion|Ich schneide eine Zwiebel.||
+carrot|Hasen mögen Karotten.||
+cucumber|Ich esse eine Gurke.||
+lemon|Die Zitrone ist gelb.||
+grape|Die Trauben sind süß.||
+strawberry|Ich liebe Erdbeeren.||
+cherry|Die Kirsche ist klein.||
+peach|Dieser Pfirsich ist süß.||
+watermelon|Im Sommer essen wir Wassermelone.||
+honey|Ich mag Honig.||
+jam|Ich tue Marmelade aufs Brot.||
+chocolate|Ich liebe Schokolade.||
+cake|Der Kuchen ist süß.||
+biscuit|Ich esse einen Keks.||
+ice cream|Ich möchte ein Eis.||
+juice|Ich trinke Orangensaft.||
+bowl|Ich brauche eine Schüssel.||
+pan|Die Pfanne ist heiß.||
+pot|Der Topf ist groß.||
+oven|Der Ofen ist heiß.||
+fridge|Die Milch ist im Kühlschrank.||
+sofa|Das Sofa ist weich.||
+armchair|Er sitzt im Sessel.||
+bedroom|Mein Schlafzimmer ist klein.||
+bathroom|Das Badezimmer ist sauber.||
+living room|Wir sehen im Wohnzimmer fern.||
+roof|Die Katze ist auf dem Dach.||
+stairs|Die Treppe ist steil.||
+lamp|Schalte die Lampe an.||
+mirror|Schau in den Spiegel.||
+cupboard|Die Tasse ist im Schrank.||
+towel|Ich brauche ein Handtuch.||
+soap|Benutze Seife.||
+toilet|Wo ist die Toilette?||
+shower|Ich nehme eine Dusche.||
+blanket|Ich brauche eine Decke.||
+pillow|Das Kissen ist weich.||
+curtain|Schließe den Vorhang.||
+post office|Die Post ist hier.||
+cafe|Lass uns ins Café gehen.||
+cinema|Wir gehen ins Kino.||
+park|Der Park ist grün.||
+mosque|Die Moschee ist schön.||
+plane|Das Flugzeug ist groß.||
+ship|Das Schiff ist weiß.||
+boat|Wir haben ein kleines Boot.||
+motorbike|Er hat ein Motorrad.||
+taxi|Wir nehmen ein Taxi.||
+truck|Der Lastwagen ist groß.||
+driver|Der Fahrer ist nett.||
+nurse|Sie ist Krankenschwester.||
+farmer|Der Bauer hat eine Kuh.||
+cook|Er ist Koch.||
+waiter|Der Kellner ist höflich.||
+policeman|Der Polizist hilft uns.||
+singer|Sie ist Sängerin.||
+baker|Der Bäcker macht Brot.||
+boss|Mein Chef ist nett.||
+factory|Die Fabrik ist groß.||
+grandmother|Meine Großmutter ist nett.||
+grandfather|Mein Großvater ist alt.||
+aunt|Meine Tante wohnt hier.||
+cousin|Mein Cousin ist zehn.||
+cow|Die Kuh gibt Milch.||
+sheep|Das Schaf ist weiß.||
+rabbit|Der Hase ist schnell.||
+mouse|Eine Maus ist im Haus.||
+monkey|Der Affe isst eine Banane.||
+lion|Der Löwe ist stark.||
+tiger|Der Tiger ist groß.||
+bear|Der Bär ist groß.||
+snake|Ich habe Angst vor Schlangen.||
+frog|Der Frosch ist grün.||
+duck|Die Ente schwimmt.||
+hen|Die Henne hat ein Ei.||
+insect|Ein Insekt ist an der Wand.||
+bee|Die Biene macht Honig.||
+spider|Eine Spinne ist an der Wand.||
+grass|Das Gras ist grün.||
+leaf|Das Blatt ist gelb.||
+sand|Der Sand ist heiß.||
+island|Die Insel ist klein.||
+sky|Der Himmel ist blau.||
+Tuesday|Am Dienstag arbeite ich.||
+Wednesday|Mittwoch ist frei.||
+Thursday|Donnerstag ist kalt.||
+Saturday|Am Samstag ruhen wir uns aus.||
+Sunday|Sonntag ist ruhig.||
+January|Der Januar ist kalt.||
+February|Der Februar ist kurz.||
+March|Der März ist windig.||
+June|Der Juni ist sonnig.||
+July|Der Juli ist heiß.||
+August|Der August ist heiß.||
+September|Die Schule beginnt im September.||
+October|Der Oktober ist kühl.||
+November|Der November ist regnerisch.||
+December|Der Dezember ist kalt.||
+eleven|Ich habe elf Bücher.||
+twelve|Es gibt zwölf Monate.||
+thirteen|Er ist dreizehn.||
+fourteen|Sie ist vierzehn.||
+fifteen|Ich habe fünfzehn Minuten.||
+sixteen|Er ist sechzehn.||
+seventeen|Sie ist siebzehn.||
+eighteen|Ich bin achtzehn.||
+nineteen|Er ist neunzehn.||
+twenty|Ich habe zwanzig Euro.||
+thirty|Ich bin dreißig.||
+forty|Er ist vierzig.||
+fifty|Es kostet fünfzig Lira.||
+sixty|Eine Stunde hat sechzig Minuten.||
+seventy|Mein Großvater ist siebzig.||
+eighty|Der Bus hat achtzig Sitze.||
+ninety|Er ist neunzig.||
+clean|Das Zimmer ist sauber.||
+dirty|Meine Schuhe sind schmutzig.||
+empty|Das Glas ist leer.||
+closed|Der Laden ist geschlossen.||
+thirsty|Ich bin durstig.||
+wake up|Ich wache um sieben auf.||
+sleep|Ich schlafe um elf.||
+wash|Ich wasche meine Hände.||
+brush|Ich putze mir die Zähne.||
+cook|Ich koche das Abendessen.||
+drink|Ich trinke Wasser.||
+open (verb)|Öffne die Tür.||
+stop (verb)|Der Bus hält hier an.||
+answer (verb)|Beantworte die Frage.||
+watch (verb)|Ich sehe fern.||
+love (verb)|Ich liebe meine Mutter.||
+hate|Ich hasse Lärm.||
+jump|Die Katze springt.||
+swim|Ich schwimme im Meer.||
+ride|Ich fahre Fahrrad.||
+dance|Wir tanzen zusammen.||
+paint|Er malt ein Bild.||
+cry|Das Baby weint.||
+clean (verb)|Ich putze das Zimmer.||
+stand up|Steh bitte auf.||
+invite|Ich lade meine Freunde ein.||
+count|Zähle bis zehn.||
+hurry|Beeil dich!||
+thanks|Vielen Dank.||
+welcome|Gern geschehen.||
+straight|Geh geradeaus.||

@@ -15,6 +15,8 @@ export type Settings = {
   widgetLevels: Level[];  // widget'ın seviyeleri (widgetSeparate açıkken)
   theme: ThemeId;         // renk teması
   enabled: boolean;       // bildirimler açık mı
+  widgetVisibleCount: number; // widget'ta aynı anda görünen kelime sayısı
+  levelLimit: number;     // her seviyeden döngüye girecek kelime sayısı (0 = hepsi)
   visibleCount: number;   // ekranda aynı anda kalacak kelime sayısı (0 = sınırsız)
   // Görünüm (uygulama içinden ayarlanır, yeniden derleme gerekmez)
   fontScale: number;      // yazı boyutu çarpanı (0.6 - 2.0)
@@ -36,8 +38,8 @@ export type Settings = {
 
 export const DEFAULTS: Settings = {
   langs: ['en', 'tr'],
-  intervalMin: 60,
-  widgetIntervalMin: 10,
+  intervalMin: 5,
+  widgetIntervalMin: 5,
   startHour: 9,
   endHour: 23,
   levels: ['A1', 'A2'],
@@ -45,8 +47,10 @@ export const DEFAULTS: Settings = {
   widgetLevels: ['A1', 'A2'],
   theme: 'sunset',
   enabled: false,
-  visibleCount: 3,
-  fontScale: 1,
+  visibleCount: 2,
+  levelLimit: 0,
+  widgetVisibleCount: 1,
+  fontScale: 0.9,
   widgetBg: 'dark',
   widgetOpacity: 90,
   widgetSolid: '#111827',
@@ -96,6 +100,8 @@ export async function loadSettings(): Promise<Settings> {
   const saved = { ...DEFAULTS, ...JSON.parse(raw) } as Settings;
   // Widget süresi sonradan eklendi: mevcut kullanıcıda bildirim süresiyle aynı başlar
   if (JSON.parse(raw).widgetIntervalMin === undefined) saved.widgetIntervalMin = saved.intervalMin;
+  // Widget kelime sayısı sonradan ayrıldı: mevcut kullanıcıda eski ortak değerle başlar
+  if (JSON.parse(raw).widgetVisibleCount === undefined) saved.widgetVisibleCount = Math.max(1, saved.visibleCount);
   // Sihirbaz eklenmeden önce kurulum yapmış kullanıcılara gösterilmez
   if (JSON.parse(raw).onboarded === undefined) saved.onboarded = true;
   if (!saved.seed) {

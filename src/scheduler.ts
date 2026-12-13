@@ -123,7 +123,7 @@ export async function rescheduleAll(s: Settings) {
 /** Bildirimleri etkileyen ayarlar değişti mi? (Yazı boyutu, yerleşim gibi ayarlar bildirimi etkilemez.) */
 export function needsReschedule(a: Settings, b: Settings): boolean {
   const key = (x: Settings) =>
-    JSON.stringify([x.enabled, x.langs, x.intervalMin, x.startHour, x.endHour, x.levels, x.theme, x.visibleCount, x.seed]);
+    JSON.stringify([x.enabled, x.langs, x.intervalMin, x.startHour, x.endHour, x.levels, x.theme, x.visibleCount, x.levelLimit, x.seed]);
   return key(a) !== key(b);
 }
 

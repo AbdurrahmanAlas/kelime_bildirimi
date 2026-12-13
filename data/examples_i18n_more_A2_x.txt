@@ -1,0 +1,179 @@
+army|Er geht zur Armee.||
+arrest|Die Polizei verhaftet den Dieb.||
+attend|Ich besuche einen Kurs.||
+bake|Ich backe einen Kuchen.||
+bark|Der Hund bellt.||
+battle|Die Schlacht ist lang.||
+bedtime|Es ist Schlafenszeit.||
+belong|Dieses Buch gehört mir.||
+below|Der Laden ist unten.||
+beside|Setz dich neben mich.||
+besides|Außerdem bin ich müde.||
+bin|Wirf es in den Mülleimer.||
+bite|Der Hund beißt.||
+blame|Beschuldige mich nicht.||
+blow|Puste die Kerze aus.||
+boil|Koche das Wasser.||
+borrow|Kann ich einen Stift ausleihen?||
+bother|Entschuldigung für die Störung.||
+brake|Die Bremse ist kaputt.||
+bubble|Im Wasser ist eine Blase.||
+burn|Das Holz brennt.||
+bury|Hunde begraben Knochen.||
+calendar|Schau auf den Kalender.||
+canal|Der Kanal ist lang.||
+cancel|Ich sage das Treffen ab.||
+captain|Der Kapitän ist auf dem Schiff.||
+celebrate|Wir feiern seinen Geburtstag.||
+chain|Die Kette ist schwer.||
+chat|Wir plaudern jeden Tag.||
+cheer|Die Fans jubeln.||
+chest|Meine Brust tut weh.||
+chew|Kau dein Essen.||
+chin|Er hat ein kleines Kinn.||
+chip|Ich esse einen Chip.||
+choir|Sie singt in einem Chor.||
+chop|Hacke die Zwiebel.||
+cigarette|Er raucht eine Zigarette.||
+clap|Alle klatschen.||
+clay|Der Topf ist aus Ton.||
+climb|Wir besteigen den Berg.||
+cloth|Der Stoff ist weich.||
+coal|Wir verbrennen Kohle.||
+complain|Er beschwert sich über das Essen.||
+complete|Vervollständige das Formular.||
+connect|Verbinde das Kabel.||
+cord|Ich brauche eine Schnur.||
+costume|Sie trägt ein Kostüm.||
+crack|In der Wand ist ein Riss.||
+craft|Ich mag Handwerk.||
+crash|Es gibt einen Autounfall.||
+crawl|Das Baby krabbelt.||
+crazy|Diese Idee ist verrückt.||
+cross|Überquere die Straße.||
+crush|Zerdrücke den Knoblauch.||
+cure|Dafür gibt es ein Heilmittel.||
+curly|Sie hat lockiges Haar.||
+cushion|Das Kissen ist weich.||
+dare|Ich wage es nicht zu gehen.||
+deaf|Er ist taub.||
+dear|Lieber Freund, komm herein.||
+decorate|Wir dekorieren das Zimmer.||
+deliver|Sie liefern Pizza.||
+deserve|Du verdienst eine Pause.||
+destroy|Der Sturm zerstört das Haus.||
+dial|Wähle diese Nummer.||
+dig|Hunde graben Löcher.||
+dirt|An meinen Schuhen ist Dreck.||
+disappear|Die Katze verschwindet.||
+dive|Ich tauche ins Meer.||
+dizzy|Mir ist schwindelig.||
+donate|Ich spende Kleidung.||
+doubt|Ich habe einen Zweifel.||
+dozen|Ein Dutzend Eier, bitte.||
+drag|Zieh die Kiste.||
+drain|Gieße die Nudeln ab.||
+dressing|Ich mag dieses Dressing.||
+drip|Der Wasserhahn tropft.||
+drown|Er ertrinkt fast.||
+drunk|Er ist betrunken.||
+dull|Das Messer ist stumpf.||
+dump|Die Müllhalde ist weit.||
+earn|Ich verdiene Geld.||
+entertain|Der Clown unterhält die Kinder.||
+escape|Der Vogel flieht.||
+explore|Wir erkunden die Stadt.||
+express|Ich drücke meine Ideen aus.||
+extra|Ich brauche extra Zeit.||
+fabric|Ich mag diesen Stoff.||
+fake|Diese Tasche ist gefälscht.||
+false|Die Antwort ist falsch.||
+feast|Wir haben ein Festmahl.||
+female|Die Katze ist weiblich.||
+fetch|Hol den Ball.||
+fix|Ich repariere das Fahrrad.||
+flame|Die Flamme ist klein.||
+flash|Schalte den Blitz an.||
+flavor|Ich mag diesen Geschmack.||
+float|Das Boot schwimmt.||
+fold|Falte das Papier.||
+fool|Sei kein Narr.||
+forbid|Sie verbieten das Rauchen.||
+forever|Ich liebe dich für immer.||
+forgive|Bitte verzeih mir.||
+frame|Der Rahmen ist golden.||
+freeze|Das Wasser friert.||
+frighten|Der Hund erschreckt mich.||
+frozen|Der See ist gefroren.||
+fun|Wir haben Spaß.||
+funeral|Die Beerdigung ist heute.||
+garbage|Bring den Müll raus.||
+gather|Wir sammeln Holz.||
+gear|Ich schalte den Gang.||
+grab|Schnapp dir deine Tasche.||
+granny|Meine Oma kocht gut.||
+greet|Ich begrüße meinen Nachbarn.||
+grocery|Ich kaufe Lebensmittel.||
+hammer|Ich brauche einen Hammer.||
+heal|Die Wunde heilt.||
+heap|Da ist ein Haufen Bücher.||
+heel|Meine Ferse tut weh.||
+hide|Die Katze versteckt sich.||
+hike|Wir machen eine Wanderung.||
+hire|Wir mieten ein Auto.||
+hook|Häng es an den Haken.||
+hug|Ich umarme meine Mutter.||
+hunt|Katzen jagen Mäuse.||
+hurt|Mein Bein tut weh.||
+ill|Er ist krank.||
+inch|Es ist einen Zoll lang.||
+insult|Das ist eine Beleidigung.||
+invent|Er erfindet Maschinen.||
+jail|Der Dieb ist im Gefängnis.||
+jar|Das Glas ist voll.||
+jaw|Mein Kiefer tut weh.||
+jelly|Ich esse Wackelpudding.||
+kidney|Die Niere ist ein Organ.||
+knot|Ich mache einen Knoten.||
+lane|Fahre auf der linken Spur.||
+lap|Die Katze liegt auf meinem Schoß.||
+lawn|Betritt den Rasen nicht.||
+leak|Im Dach ist ein Leck.||
+lean|Lehn dich an die Wand.||
+lend|Kannst du mir Geld leihen?||
+lens|Die Linse ist schmutzig.||
+liar|Er ist ein Lügner.||
+lid|Setz den Deckel auf.||
+lift|Hebe die Kiste.||
+liquid|Wasser ist eine Flüssigkeit.||
+litter|Wirf keinen Müll weg.||
+load|Die Ladung ist schwer.||
+loaf|Ich kaufe einen Laib Brot.||
+loose|Mein Hemd ist locker.||
+lorry|Der Lastwagen ist groß.||
+loyal|Der Hund ist treu.||
+mail|Ich sehe meine Post nach.||
+male|Der Kater ist männlich.||
+manner|Er hat gute Manieren.||
+marry|Sie heiraten im Juni.||
+mask|Trag eine Maske.||
+master|Er ist ein Meister.||
+melt|Das Eis schmilzt.||
+mend|Ich flicke meine Socken.||
+mess|Das Zimmer ist ein Chaos.||
+minister|Der Minister spricht.||
+minus|Zehn minus zwei ist acht.||
+mix (noun)|Das ist eine schöne Mischung.||
+moist|Der Kuchen ist feucht.||
+motor|Der Motor ist laut.||
+mug|Ich benutze einen großen Becher.||
+murder|Der Mord ist ein Rätsel.||
+muscle|Meine Muskeln tun weh.||
+mystery|Es ist ein Rätsel.||
+nail|Ich brauche einen Nagel.||
+napkin|Gib mir eine Serviette.||
+navy|Er ist bei der Marine.||
+nerve|Es ist ein Nerv in meinem Arm.||
+net|Der Fischer hat ein Netz.||
+nickname|Sein Spitzname ist Tiny.||
+nowhere|Ich gehe nirgendwohin.||

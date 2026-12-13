@@ -1,0 +1,140 @@
+grandson|Mein Enkel ist fünf.||
+granddaughter|Meine Enkelin ist nett.||
+nephew|Mein Neffe ist zehn.||
+niece|Meine Nichte ist lustig.||
+parents|Meine Eltern sind zu Hause.||
+relative|Er ist mein Verwandter.||
+twin|Sie ist meine Zwillingsschwester.||
+classmate|Mein Mitschüler ist nett.||
+boyfriend|Sie hat einen Freund.||
+girlfriend|Er hat eine Freundin.||
+lady|Die Dame ist nett.||
+gentleman|Der Herr ist höflich.||
+classroom|Das Klassenzimmer ist groß.||
+school bag|Meine Schultasche ist schwer.||
+blackboard|Schreibe an die Tafel.||
+chalk|Ich brauche Kreide.||
+marker|Ich habe einen roten Filzstift.||
+sharpener|Ich brauche einen Spitzer.||
+calculator|Benutze einen Taschenrechner.||
+dictionary|Ich benutze ein Wörterbuch.||
+exercise book|Öffne dein Übungsheft.||
+bell|Die Glocke läutet.||
+maths|Ich mag Mathe.||
+alphabet|Ich lerne das Alphabet.||
+spelling|Meine Rechtschreibung ist gut.||
+pronunciation|Deine Aussprache ist gut.||
+grammar|Grammatik ist nicht leicht.||
+tale|Ich lese meinem Sohn ein Märchen vor.||
+comic|Er liest einen Comic.||
+cartoon|Kinder lieben Zeichentrickfilme.||
+title|Der Titel ist lang.||
+poster|An der Wand hängt ein Plakat.||
+logo|Ich mag dieses Logo.||
+folder|Öffne den Ordner.||
+printer|Der Drucker ist kaputt.||
+speaker|Der Lautsprecher ist laut.||
+headphones|Ich benutze Kopfhörer.||
+microphone|Das Mikrofon ist an.||
+charger|Wo ist mein Ladegerät?||
+cable|Ich brauche ein Kabel.||
+plug|Zieh den Stecker.||
+socket|Die Steckdose ist hier.||
+switch|Drücke den Schalter.||
+remote control|Wo ist die Fernbedienung?||
+app|Ich benutze diese App.||
+video|Ich sehe ein Video.||
+selfie|Ich mache ein Selfie.||
+text message|Ich schicke eine SMS.||
+signal|Es gibt kein Signal.||
+wifi|Das WLAN ist langsam.||
+online|Ich bin online.||
+click|Klicke hier.||
+print|Drucke die Seite.||
+delete|Lösche die Datei.||
+search|Ich suche online.||
+sunrise|Der Sonnenaufgang ist schön.||
+sunset|Wir sehen den Sonnenuntergang.||
+rainbow|Ich sehe einen Regenbogen.||
+thunder|Ich höre Donner.||
+lightning|Der Blitz ist hell.||
+frost|Heute gibt es Frost.||
+breeze|Die Brise ist kühl.||
+rainy|Es ist ein regnerischer Tag.||
+windy|Heute ist es windig.||
+snowy|Der Berg ist verschneit.||
+foggy|Es ist neblig.||
+rocket|Die Rakete ist schnell.||
+continent|Asien ist ein Kontinent.||
+coast|Wir wohnen nah an der Küste.||
+cliff|Die Klippe ist hoch.||
+valley|Das Tal ist grün.||
+jungle|Der Dschungel ist heiß.||
+pond|Die Enten sind im Teich.||
+stream|Der Bach ist kalt.||
+path|Der Pfad ist schmal.||
+meadow|Die Kühe sind auf der Wiese.||
+orchard|Der Obstgarten ist groß.||
+tractor|Der Bauer hat einen Traktor.||
+seed|Ich pflanze einen Samen.||
+root|Der Baum hat tiefe Wurzeln.||
+branch|Der Vogel ist auf dem Ast.||
+bush|Die Katze ist unter dem Busch.||
+cactus|Der Kaktus ist grün.||
+rose|Die Rose ist rot.||
+tulip|Die Tulpe ist gelb.||
+daisy|Ich pflücke ein Gänseblümchen.||
+sunflower|Die Sonnenblume ist hoch.||
+palm|Die Palme steht am Strand.||
+pine|Die Kiefer ist grün.||
+oak|Die Eiche ist alt.||
+mud|Meine Schuhe sind im Schlamm.||
+dust|Auf dem Tisch ist Staub.||
+pebble|Ich finde einen Kieselstein.||
+shell|Ich finde eine Muschel.||
+fin|Der Fisch hat eine Flosse.||
+tail|Der Hund hat einen langen Schwanz.||
+wing|Der Vogel hat zwei Flügel.||
+claw|Die Katze hat scharfe Krallen.||
+paw|Der Hund hat eine große Pfote.||
+beak|Der Vogel hat einen roten Schnabel.||
+nest|Der Vogel hat ein Nest.||
+cage|Der Vogel ist im Käfig.||
+pet|Ich habe ein Haustier.||
+puppy|Der Welpe ist süß.||
+kitten|Das Kätzchen ist klein.||
+calf|Das Kalb ist bei der Kuh.||
+chick|Das Küken ist gelb.||
+donkey|Der Esel ist langsam.||
+camel|Das Kamel ist in der Wüste.||
+giraffe|Die Giraffe ist groß.||
+hippo|Das Nilpferd ist groß.||
+rhino|Das Nashorn ist stark.||
+kangaroo|Das Känguru springt.||
+panda|Der Panda isst Bambus.||
+penguin|Der Pinguin ist süß.||
+seal|Die Robbe schwimmt.||
+octopus|Der Krake hat acht Arme.||
+crab|Die Krabbe ist im Sand.||
+jellyfish|Die Qualle ist im Meer.||
+lobster|Der Hummer ist rot.||
+squid|Ich esse Tintenfisch.||
+salmon|Ich mag Lachs.||
+tuna|Ich esse Thunfisch.||
+swan|Der Schwan ist weiß.||
+pigeon|Eine Taube sitzt auf dem Dach.||
+crow|Die Krähe ist schwarz.||
+sparrow|Der Spatz ist klein.||
+seagull|Die Möwe ist am Strand.||
+peacock|Der Pfau ist schön.||
+turkey|Der Truthahn ist groß.||
+goose|Die Gans ist weiß.||
+bat|Die Fledermaus fliegt nachts.||
+squirrel|Das Eichhörnchen frisst Nüsse.||
+hedgehog|Der Igel ist klein.||
+ladybug|Der Marienkäfer ist rot.||
+mosquito|Eine Mücke sticht mich.||
+worm|Der Vogel frisst einen Wurm.||
+snail|Die Schnecke ist langsam.||
+wasp|Eine Wespe ist hier.||
+dinosaur|Der Dinosaurier ist groß.||

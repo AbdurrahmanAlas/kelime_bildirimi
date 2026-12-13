@@ -1,0 +1,301 @@
+absence|Seine Abwesenheit wurde bemerkt.||
+absolute|Ich vertraue ihr absolut.||
+accuse|Sie beschuldigen ihn zu lügen.||
+admire|Ich bewundere ihren Mut.||
+adopt|Sie übernehmen einen neuen Plan.||
+advance|Die Technik schreitet schnell voran.||
+affair|Das ist eine private Angelegenheit.||
+aged|Der betagte Mann setzte sich.||
+aggressive|Der Hund ist aggressiv.||
+album|Ich kaufe ein neues Album.||
+alert|Bleib wachsam.||
+alien|Der Film handelt von einem Außerirdischen.||
+amaze|Die Show erstaunt mich.||
+angle|Sieh es aus einem anderen Winkel an.||
+announce|Sie kündigen die Neuigkeit an.||
+annoy|Der Lärm ärgert mich.||
+annual|Das jährliche Treffen ist im Mai.||
+apart|Sie leben getrennt.||
+apologise|Ich entschuldige mich für die Verspätung.||
+applaud|Die Menge applaudiert.||
+appoint|Sie ernennen einen neuen Manager.||
+approve|Der Chef genehmigt den Plan.||
+attract|Das Festival zieht Touristen an.||
+automatic|Die Tür ist automatisch.||
+award|Sie gewinnt eine Auszeichnung.||
+backward|Mach einen Schritt rückwärts.||
+basic|Das ist Grundwissen.||
+bay|Die Boote sind in der Bucht.||
+beneath|Der Schlüssel liegt unter der Matte.||
+bend|Biege den Draht nicht.||
+bid|Ich biete fünfzig Lira.||
+blend|Vermische das Obst.||
+bless|Gott segne dich.||
+bloom|Die Rosen blühen im Mai.||
+blur|Das Foto ist unscharf.||
+boast|Er prahlt mit seinem Auto.||
+bold|Es war eine mutige Entscheidung.||
+bounce|Der Ball springt auf.||
+bureau|Er arbeitet in einem Reisebüro.||
+cabinet|Die Teller sind im Schrank.||
+capture|Sie fangen den Dieb.||
+casual|Ich trage lässige Kleidung.||
+ceiling|Die Decke ist hoch.||
+chamber|Die Kammer ist still.||
+championship|Die Meisterschaft beginnt heute.||
+chaos|Das Zimmer ist im Chaos.||
+charm|Er hat viel Charme.||
+chase|Der Hund jagt die Katze.||
+chief|Der Leiter gibt Anweisungen.||
+client|Der Anwalt trifft einen Klienten.||
+cling|Das Kind klammert sich an seine Mutter.||
+clinical|Es ist eine klinische Studie.||
+clone|Wissenschaftler erzeugen einen Klon.||
+cluster|Ein Haufen von Sternen.||
+coincidence|Was für ein Zufall!||
+column|Lies die erste Spalte.||
+comedy|Wir sehen eine Komödie.||
+compose|Er komponiert Musik.||
+concrete|Die Wand ist aus Beton.||
+confess|Er gesteht die Wahrheit.||
+congratulate|Ich gratuliere dir.||
+conscious|Er ist sich des Risikos bewusst.||
+conservative|Er ist ein konservativer Mann.||
+correct|Der Lehrer korrigiert den Test.||
+corrupt|Der Beamte ist korrupt.||
+courtesy|Er behandelt uns mit Höflichkeit.||
+crew|Die Besatzung ist bereit.||
+critic|Der Kritiker mag den Film.||
+cruel|Der König ist grausam.||
+cruise|Wir machen eine Kreuzfahrt.||
+cunning|Der Fuchs ist listig.||
+curve|Die Straße hat eine Kurve.||
+decay|Der Zahnverfall ist schlimm.||
+declare|Sie erklären die Unabhängigkeit.||
+defeat|Unser Team besiegt sie.||
+defend|Sie verteidigen die Stadt.||
+definite|Ich brauche eine definitive Antwort.||
+delicate|Das Glas ist zerbrechlich.||
+delight|Das Geschenk ist eine Freude.||
+depress|Die Nachricht deprimiert mich.||
+descend|Sie steigen die Treppe hinab.||
+desperate|Er ist verzweifelt auf Hilfe angewiesen.||
+diagram|Schau dir das Diagramm an.||
+diameter|Der Durchmesser beträgt zehn Zentimeter.||
+diplomat|Der Diplomat spricht fünf Sprachen.||
+directory|Sieh im Telefonverzeichnis nach.||
+dose|Nimm eine doppelte Dosis.||
+dread|Ich spüre Furcht.||
+drift|Das Boot treibt davon.||
+drill|Ich benutze einen Bohrer.||
+ease|Er macht es mit Leichtigkeit.||
+edition|Das ist die neue Ausgabe.||
+efficient|Die Maschine ist effizient.||
+elect|Sie wählen einen neuen Anführer.||
+electronic|Ich kaufe elektronische Geräte.||
+elegant|Sie trägt ein elegantes Kleid.||
+embrace|Sie umarmen sich.||
+encourage|Der Lehrer ermutigt uns.||
+endure|Ich kann diesen Lärm nicht ertragen.||
+entitle|Diese Karte berechtigt dich zu einem Getränk.||
+episode|Ich sehe die neue Folge.||
+era|Es ist eine neue Ära.||
+excel|Sie ist in Mathe hervorragend.||
+excess|Es gibt einen Überschuss an Salz.||
+explode|Die Bombe explodiert.||
+extreme|Es ist extreme Hitze.||
+fabulous|Die Party ist fabelhaft.||
+faculty|Er arbeitet an der Fakultät.||
+fade|Die Farben verblassen.||
+faint|Mir ist schwindelig.||
+fairly|Der Test ist ziemlich leicht.||
+fellow|Er ist ein Mitstudent.||
+fit|Die Schuhe passen gut.||
+flavour|Ich mag diesen Geschmack.||
+flaw|Der Plan hat einen Mangel.||
+flee|Die Menschen fliehen aus der Stadt.||
+fond|Ich mag Katzen sehr.||
+fortunate|Wir haben Glück, hier zu sein.||
+frank|Lass mich offen sein.||
+fraud|Er ist des Betrugs schuldig.||
+frequent|Er ist ein häufiger Besucher.||
+frustrate|Verspätungen frustrieren mich.||
+fulfil|Ich erfülle mein Versprechen.||
+gamble|Spiel nicht um Geld.||
+genius|Er ist ein Genie.||
+glance|Wirf einen Blick darauf.||
+govern|Sie regieren das Land.||
+grief|Sie empfindet tiefe Trauer.||
+grin|Er grinst mich an.||
+grip|Halte es mit festem Griff.||
+halt|Der Zug kommt zum Stehen.||
+handy|Das Werkzeug ist praktisch.||
+hardly|Ich kann kaum sehen.||
+harsh|Der Winter ist hart.||
+hollow|Der Baum ist hohl.||
+honour|Es ist mir eine Ehre, dich zu treffen.||
+horror|Der Film ist voller Schrecken.||
+humble|Er ist ein bescheidener Mann.||
+humid|Die Luft ist feucht.||
+humour|Er hat einen guten Sinn für Humor.||
+imitate|Kinder ahmen Erwachsene nach.||
+impress|Ihre Arbeit beeindruckt mich.||
+incident|Es gibt einen Vorfall.||
+incline|Ich neige dazu zuzustimmen.||
+infant|Der Säugling schläft.||
+infect|Das Virus steckt viele Menschen an.||
+inhabit|Vögel bewohnen die Insel.||
+inherit|Sie erbt ein Haus.||
+inject|Die Krankenschwester spritzt das Medikament.||
+instant|Ich trinke Instantkaffee.||
+interrupt|Unterbrich mich nicht.||
+invade|Die Armee fällt in das Land ein.||
+invisible|Der Geist ist unsichtbar.||
+irritate|Der Rauch reizt meine Augen.||
+jealousy|Eifersucht ist schlecht.||
+judgment|Der Richter fällt sein Urteil.||
+junction|Biege an der Kreuzung links ab.||
+kidnap|Sie entführen ein Kind.||
+lasting|Es ist ein dauerhafter Frieden.||
+layout|Mir gefällt der Aufbau der Seite.||
+legacy|Er hinterlässt ein großes Erbe.||
+limitation|Jedes Werkzeug hat eine Einschränkung.||
+linear|Es ist eine lineare Geschichte.||
+loyalty|Der Hund zeigt Treue.||
+magnificent|Der Palast ist prächtig.||
+mainstream|Es ist Mainstream-Musik.||
+manual|Lies das Handbuch.||
+meanwhile|Inzwischen koche ich das Abendessen.||
+medieval|Wir besuchen eine mittelalterliche Burg.||
+merchant|Der Händler verkauft Seide.||
+mercy|Zeige etwas Gnade.||
+merely|Es ist lediglich ein Spiel.||
+miracle|Es ist ein Wunder.||
+mislead|Das Schild führt die Leute in die Irre.||
+moisture|Die Wand hat Feuchtigkeit.||
+motion|Der Zug ist in Bewegung.||
+motivate|Der Trainer motiviert das Team.||
+mount|Er besteigt das Pferd.||
+multiply|Multipliziere drei mit vier.||
+navigate|Ich navigiere mit einer Karte.||
+negative|Er hat eine negative Einstellung.||
+nonsense|Das ist Unsinn.||
+obligation|Ich habe eine Verpflichtung.||
+observe|Ich beobachte die Vögel.||
+occasion|Es ist ein besonderer Anlass.||
+offensive|Der Witz ist beleidigend.||
+omit|Lass kein Wort aus.||
+opponent|Unser Gegner ist stark.||
+oppose|Sie widersetzen sich dem Plan.||
+optimistic|Sie ist optimistisch.||
+orbit|Der Mond ist in der Umlaufbahn.||
+origin|Was ist der Ursprung dieses Wortes?||
+outlook|Er hat eine positive Einstellung.||
+overlook|Ich übersehe einen Fehler.||
+oversee|Sie beaufsichtigt das Projekt.||
+overwhelm|Die Nachricht überwältigt mich.||
+parallel|Die Straßen sind parallel.||
+patrol|Die Polizei ist auf Streife.||
+peasant|Der Bauer arbeitet auf dem Feld.||
+penalty|Die Strafe ist hoch.||
+perception|Unsere Wahrnehmung ist anders.||
+permission|Ich bitte um Erlaubnis.||
+personality|Sie hat eine starke Persönlichkeit.||
+pioneer|Er ist ein Pionier der Wissenschaft.||
+plot|Die Handlung ist spannend.||
+pose|Sie posiert für ein Foto.||
+preach|Der Priester predigt.||
+precise|Ich brauche eine präzise Antwort.||
+premium|Du zahlst eine Prämie.||
+prescribe|Der Arzt verschreibt Medikamente.||
+preserve|Wir bewahren das alte Haus.||
+prior|Ich habe einen früheren Termin.||
+privilege|Es ist ein Privileg, hier zu sein.||
+probable|Es ist wahrscheinlich, dass es regnet.||
+profession|Lehrer ist ein edler Beruf.||
+profile|Ich aktualisiere mein Profil.||
+prosper|Die Stadt gedeiht.||
+publicity|Der Film bekommt viel Publicity.||
+punctual|Er ist immer pünktlich.||
+qualify|Unser Team qualifiziert sich für das Finale.||
+quantity|Die Menge ist klein.||
+quest|Er geht auf eine Suche.||
+reaction|Ihre Reaktion ist ruhig.||
+realm|Es ist ein Reich der Magie.||
+recall|Ich erinnere mich an ihren Namen.||
+reckon|Ich schätze, es ist wahr.||
+recruit|Sie stellen neues Personal ein.||
+reign|Der König herrscht vierzig Jahre.||
+relief|Was für eine Erleichterung!||
+renowned|Er ist ein berühmter Arzt.||
+replace|Ich ersetze die Batterie.||
+resemble|Sie ähnelt ihrer Mutter.||
+reserve|Ich reserviere einen Tisch.||
+resign|Er tritt von seinem Amt zurück.||
+resist|Ich kann Schokolade nicht widerstehen.||
+retreat|Die Armee zieht sich zurück.||
+ritual|Es ist ein Morgenritual.||
+rival|Er ist mein Rivale.||
+robust|Der Tisch ist robust.||
+routine|Ich habe eine tägliche Routine.||
+sacrifice|Sie bringt ein Opfer.||
+scatter|Streue die Samen aus.||
+senate|Der Senat tagt heute.||
+sentiment|Das Gefühl ist stark.||
+session|Die Sitzung beginnt um zehn.||
+simultaneous|Es gibt gleichzeitige Veranstaltungen.||
+slogan|Der Slogan ist einfach.||
+sober|Er ist nüchtern.||
+sophisticated|Es ist eine ausgeklügelte Maschine.||
+span|Die Lebensspanne eines Hundes ist kurz.||
+spectacular|Die Aussicht ist spektakulär.||
+spiritual|Es ist ein spiritueller Ort.||
+stance|Seine Haltung ist klar.||
+strengthen|Training stärkt die Muskeln.||
+substance|Es ist eine gefährliche Substanz.||
+summit|Wir erreichen den Gipfel.||
+superb|Das Essen ist großartig.||
+superior|Seine Fähigkeiten sind überlegen.||
+surrender|Die Soldaten ergeben sich.||
+suspect|Ich vermute einen Fehler.||
+sympathy|Ich habe Mitgefühl mit ihm.||
+symptom|Husten ist ein Symptom der Grippe.||
+tactic|Es ist eine kluge Taktik.||
+temper|Er hat ein schlechtes Temperament.||
+terminal|Das Busterminal ist groß.||
+terrain|Das Gelände ist uneben.||
+terrify|Der Sturm macht mir große Angst.||
+testify|Er sagt vor Gericht aus.||
+texture|Mir gefällt die Beschaffenheit des Stoffes.||
+therapy|Sie geht zur Therapie.||
+threshold|Er steht an der Schwelle.||
+toll|Wir zahlen Maut.||
+trait|Ehrlichkeit ist eine gute Eigenschaft.||
+transaction|Die Transaktion ist abgeschlossen.||
+trauma|Er hat ein Trauma.||
+tremendous|Die Show ist ein gewaltiger Erfolg.||
+tribe|Der Stamm lebt im Wald.||
+tribute|Sie zollen ihm Tribut.||
+triumph|Es ist ein Triumph für uns.||
+underline|Unterstreiche das Schlüsselwort.||
+universal|Musik ist universell.||
+unveil|Sie enthüllen die Statue.||
+update|Ich installiere die Aktualisierung.||
+upgrade|Ich rüste mein Handy auf.||
+utter|Das ist völliger Unsinn.||
+vacant|Der Platz ist frei.||
+valuable|Der Ring ist wertvoll.||
+variable|Das Wetter ist veränderlich.||
+variety|Der Laden hat eine Vielfalt an Obst.||
+venture|Es ist eine riskante Unternehmung.||
+verdict|Die Jury verkündet ihr Urteil.||
+vessel|Das Schiff ist im Hafen.||
+veteran|Der Veteran erzählt Geschichten.||
+vibrant|Die Stadt ist lebhaft.||
+vice|Rauchen ist ein Laster.||
+violation|Es ist ein Verstoß gegen die Regeln.||
+virtue|Geduld ist eine Tugend.||
+vivid|Sie hat lebhafte Träume.||
+witness|Er ist ein Zeuge.||
+worship|Sie beten im Tempel an.||
+zeal|Sie arbeitet mit Eifer.||
