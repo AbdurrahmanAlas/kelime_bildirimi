@@ -1,5 +1,5 @@
 import { Settings } from './storage';
-import { LANG_COLORS, themeOf } from './theme';
+import { themeOf } from './theme';
 import { Lang } from './words';
 
 export const PALETTE = [
@@ -13,7 +13,8 @@ export const REST_SIZE = 26;
 export const ROW_MAIN_SIZE = 30;
 export const ROW_REST_SIZE = 26;
 
-export const langColor = (s: Settings, l: Lang): string => s.langColors[l] ?? LANG_COLORS[l];
+/** Kullanıcı renk seçmediyse: ana dil (ilk sıradaki) sarı, diğerleri beyaz. */
+export const langColor = (s: Settings, l: Lang): string => s.langColors[l] ?? (s.langs[0] === l ? '#FFD60A' : '#FFFFFF');
 
 export function alphaHex(pct: number): string {
   const v = Math.max(0, Math.min(100, pct));
