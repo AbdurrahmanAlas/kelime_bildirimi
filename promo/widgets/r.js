@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:1000}});await p.goto('file://'+process.cwd()+'/w.html');await p.screenshot({path:'widget-modelleri.png',fullPage:true});await b.close()})()
