@@ -1,7 +1,7 @@
 import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
-import { Example, Word, exampleLangs, tx, txs } from '../words';
+import { Example, Word, emojiPrefix, exampleLangs, tx, txs } from '../words';
 import { ROW_MIN_FIT, ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
 import { exampleSize, isPhrase, phraseLines, planLayout } from '../layoutPlan';
 
@@ -60,7 +60,7 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
     const sep = lines ? 1 : 0;
     const gap = (14 + sep) * Math.max(0, langs.length - 1);
     const fit = fitScale(
-      langs.map((l, idx) => ({ text: txs(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
+      langs.map((l, idx) => ({ text: (idx === 0 ? emojiPrefix(word, settings.showEmoji) : '') + txs(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
       k, room, gap,
     );
     // Satırda yazılar çok küçülecekse (uzun kelime) bu kelimeyi alt alta yaz: daha büyük ve okunaklı kalır.
@@ -75,7 +75,7 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
             const text = (
               <TextWidget
                 key={l}
-                text={txs(word, l)}
+                text={(idx === 0 ? emojiPrefix(word, settings.showEmoji) : '') + txs(word, l)}
                 maxLines={1}
                 truncate="END"
                 style={{
@@ -93,14 +93,14 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
         </FlexWidget>
       );
     }
-    const colFit = (l: string, size: number) => fitScale([{ text: txs(word, l as any), size: size * scale }], k, room);
+    const colFit = (l: string, size: number) => fitScale([{ text: (l === main ? emojiPrefix(word, settings.showEmoji) : '') + txs(word, l as any), size: size * scale }], k, room);
     return (
       <FlexWidget
         key={word.en}
         style={{ flexDirection: 'column', alignItems: align === 'center' ? 'center' : 'flex-start', marginTop: newest ? 0 : 8 }}
       >
         <TextWidget
-          text={txs(word, main)}
+          text={emojiPrefix(word, settings.showEmoji) + txs(word, main)}
           maxLines={newest ? 2 : 1}
           style={{ fontSize: Math.round(MAIN_SIZE * k * scale * colFit(main, MAIN_SIZE)), fontWeight: 'bold', textAlign: align, color: color(main), ...shadow }}
         />

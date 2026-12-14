@@ -37,7 +37,10 @@ export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
 ];
 
 // es, fr ve ar bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.
-export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; ar?: string; level: Level };
+export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; ar?: string; emoji?: string; level: Level };
+
+/** Kelimenin emojisi (varsa ve açıksa), önüne boşlukla eklenecek biçimde. */
+export const emojiPrefix = (w: Word, on: boolean | undefined): string => (on !== false && w.emoji ? `${w.emoji} ` : '');
 
 /** Kelimenin seçili dildeki karşılığı (yoksa boş). */
 export const tx = (w: Word, l: Lang): string => w[l] ?? '';

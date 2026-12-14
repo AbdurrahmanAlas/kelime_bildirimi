@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
-import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx } from '../words';
+import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx, emojiPrefix } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
 import { Card, ScreenHeader, Segmented } from '../ui';
@@ -54,7 +54,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
         <React.Fragment key={w.en + i}>
           <Card>
             {st.langs.map((l, idx) => (
-              <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{tx(w, l)}</Text>
+              <Text key={l} style={[idx === 0 ? s.main : s.rest, { color: langColor(st, l) }]}>{idx === 0 ? emojiPrefix(w, st.showEmoji) : ''}{tx(w, l)}</Text>
             ))}
             {st.showExamples && exampleFor(w) ? (
               <View style={s.examples}>

@@ -1,7 +1,7 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import { Settings } from './storage';
-import { Word, exampleFor, exampleLangs, txs } from './words';
+import { Word, emojiPrefix, exampleFor, exampleLangs, txs } from './words';
 import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
 
@@ -58,7 +58,7 @@ export function formatWord(w: Word, s: Settings) {
   if (w.level === 'DAILY') {
     return { title: txs(w, s.langs[0], 80), body: s.langs.slice(1).map((l) => txs(w, l, 80)).join('\n') };
   }
-  const title = s.langs.map((l) => txs(w, l, 28)).join(SEP);
+  const title = emojiPrefix(w, s.showEmoji) + s.langs.map((l) => txs(w, l, 28)).join(SEP);
   let body = '';
   if (s.showExamples) {
     const ex = exampleFor(w);
@@ -123,7 +123,7 @@ export async function rescheduleAll(s: Settings) {
 /** Bildirimleri etkileyen ayarlar değişti mi? (Yazı boyutu, yerleşim gibi ayarlar bildirimi etkilemez.) */
 export function needsReschedule(a: Settings, b: Settings): boolean {
   const key = (x: Settings) =>
-    JSON.stringify([x.enabled, x.langs, x.intervalMin, x.startHour, x.endHour, x.levels, x.theme, x.visibleCount, x.levelLimit, x.seed]);
+    JSON.stringify([x.enabled, x.langs, x.intervalMin, x.startHour, x.endHour, x.levels, x.theme, x.visibleCount, x.levelLimit, x.showEmoji, x.seed]);
   return key(a) !== key(b);
 }
 

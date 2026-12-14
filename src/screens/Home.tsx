@@ -6,7 +6,7 @@ import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome } from '../widget/pin';
 import { AdBanner } from '../ads';
-import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx } from '../words';
+import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx, emojiPrefix } from '../words';
 import { C } from '../theme';
 import { wordAt } from '../wordPicker';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
@@ -67,7 +67,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
           <View style={h.heroDot} />
           <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
         </View>
-        <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{w ? tx(w, st.langs[0]) : '—'}</Text>
+        <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{w ? emojiPrefix(w, st.showEmoji) + tx(w, st.langs[0]) : '—'}</Text>
         {st.langs.slice(1).map((l) => (
           <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
         ))}

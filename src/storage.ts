@@ -30,6 +30,7 @@ export type Settings = {
   showExamples: boolean;  // örnek cümleler (kapalıysa sadece kelime)
   exampleCount: number;   // kaç kelimenin altında cümle görünsün (1 - kelime sayısı)
   showLines: boolean;     // tablo çizgileri
+  showEmoji: boolean;     // kelimenin başında emoji (varsa)
   align: 'left' | 'center';
   dataVersion?: number;   // veri/ayar geçişleri için
   seed?: number;          // cihaza özel karıştırma tohumu
@@ -61,6 +62,7 @@ export const DEFAULTS: Settings = {
   showExamples: true,
   exampleCount: 1,
   showLines: true,
+  showEmoji: true,
   align: 'center',
   dataVersion: 4,
   onboarded: false,

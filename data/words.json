@@ -60,7 +60,8 @@
   "es": "agua",
   "fr": "eau",
   "level": "A1",
-  "ar": "ماء"
+  "ar": "ماء",
+  "emoji": "💧"
  },
  {
   "tr": "ekmek",
@@ -69,7 +70,8 @@
   "es": "pan",
   "fr": "pain",
   "level": "A1",
-  "ar": "خبز"
+  "ar": "خبز",
+  "emoji": "🍞"
  },
  {
   "tr": "süt",
@@ -78,7 +80,8 @@
   "es": "leche",
   "fr": "lait",
   "level": "A1",
-  "ar": "حليب"
+  "ar": "حليب",
+  "emoji": "🥛"
  },
  {
   "tr": "kahve",
@@ -87,7 +90,8 @@
   "es": "café",
   "fr": "café",
   "level": "A1",
-  "ar": "قهوة"
+  "ar": "قهوة",
+  "emoji": "☕"
  },
  {
   "tr": "çay",
@@ -96,7 +100,8 @@
   "es": "té",
   "fr": "thé",
   "level": "A1",
-  "ar": "شاي"
+  "ar": "شاي",
+  "emoji": "🍵"
  },
  {
   "tr": "yemek",
@@ -105,7 +110,8 @@
   "es": "comida",
   "fr": "nourriture",
   "level": "A1",
-  "ar": "طعام"
+  "ar": "طعام",
+  "emoji": "🍽️"
  },
  {
   "tr": "elma",
@@ -114,7 +120,8 @@
   "es": "manzana",
   "fr": "pomme",
   "level": "A1",
-  "ar": "تفاحة"
+  "ar": "تفاحة",
+  "emoji": "🍎"
  },
  {
   "tr": "peynir",
@@ -123,7 +130,8 @@
   "es": "queso",
   "fr": "fromage",
   "level": "A1",
-  "ar": "جبن"
+  "ar": "جبن",
+  "emoji": "🧀"
  },
  {
   "tr": "et",
@@ -132,7 +140,8 @@
   "es": "carne",
   "fr": "viande",
   "level": "A1",
-  "ar": "لحم"
+  "ar": "لحم",
+  "emoji": "🥩"
  },
  {
   "tr": "balık",
@@ -141,7 +150,8 @@
   "es": "pescado",
   "fr": "poisson",
   "level": "A1",
-  "ar": "سمكة"
+  "ar": "سمكة",
+  "emoji": "🐟"
  },
  {
   "tr": "yumurta",
@@ -150,7 +160,8 @@
   "es": "huevo",
   "fr": "œuf",
   "level": "A1",
-  "ar": "بيضة"
+  "ar": "بيضة",
+  "emoji": "🥚"
  },
  {
   "tr": "ev",
@@ -159,7 +170,8 @@
   "es": "casa",
   "fr": "maison",
   "level": "A1",
-  "ar": "بيت"
+  "ar": "بيت",
+  "emoji": "🏠"
  },
  {
   "tr": "oda",
@@ -177,7 +189,8 @@
   "es": "puerta",
   "fr": "porte",
   "level": "A1",
-  "ar": "باب"
+  "ar": "باب",
+  "emoji": "🚪"
  },
  {
   "tr": "pencere",
@@ -186,7 +199,8 @@
   "es": "ventana",
   "fr": "fenêtre",
   "level": "A1",
-  "ar": "نافذة"
+  "ar": "نافذة",
+  "emoji": "🪟"
  },
  {
   "tr": "masa",
@@ -213,7 +227,8 @@
   "es": "cama",
   "fr": "lit",
   "level": "A1",
-  "ar": "سرير"
+  "ar": "سرير",
+  "emoji": "🛏️"
  },
  {
   "tr": "anne",
@@ -222,7 +237,8 @@
   "es": "madre",
   "fr": "mère",
   "level": "A1",
-  "ar": "أم"
+  "ar": "أم",
+  "emoji": "👩"
  },
  {
   "tr": "baba",
@@ -231,7 +247,8 @@
   "es": "padre",
   "fr": "père",
   "level": "A1",
-  "ar": "أب"
+  "ar": "أب",
+  "emoji": "👨"
  },
  {
   "tr": "kardeş",
@@ -249,7 +266,8 @@
   "es": "niño",
   "fr": "enfant",
   "level": "A1",
-  "ar": "طفل"
+  "ar": "طفل",
+  "emoji": "🧒"
  },
  {
   "tr": "arkadaş",
@@ -285,7 +303,8 @@
   "es": "escuela",
   "fr": "école",
   "level": "A1",
-  "ar": "مدرسة"
+  "ar": "مدرسة",
+  "emoji": "🏫"
  },
  {
   "tr": "kitap",
@@ -294,7 +313,8 @@
   "es": "libro",
   "fr": "livre",
   "level": "A1",
-  "ar": "كتاب"
+  "ar": "كتاب",
+  "emoji": "📖"
  },
  {
   "tr": "kalem",
@@ -303,7 +323,8 @@
   "es": "bolígrafo",
   "fr": "stylo",
   "level": "A1",
-  "ar": "قلم"
+  "ar": "قلم",
+  "emoji": "🖊️"
  },
  {
   "tr": "öğretmen",
@@ -312,7 +333,8 @@
   "es": "profesor",
   "fr": "professeur",
   "level": "A1",
-  "ar": "معلم"
+  "ar": "معلم",
+  "emoji": "🧑‍🏫"
  },
  {
   "tr": "iş",
@@ -330,7 +352,8 @@
   "es": "dinero",
   "fr": "argent",
   "level": "A1",
-  "ar": "مال"
+  "ar": "مال",
+  "emoji": "💰"
  },
  {
   "tr": "şehir",
@@ -339,7 +362,8 @@
   "es": "ciudad",
   "fr": "ville",
   "level": "A1",
-  "ar": "مدينة"
+  "ar": "مدينة",
+  "emoji": "🏙️"
  },
  {
   "tr": "sokak",
@@ -357,7 +381,8 @@
   "es": "coche",
   "fr": "voiture",
   "level": "A1",
-  "ar": "سيارة"
+  "ar": "سيارة",
+  "emoji": "🚗"
  },
  {
   "tr": "otobüs",
@@ -366,7 +391,8 @@
   "es": "autobús",
   "fr": "bus",
   "level": "A1",
-  "ar": "حافلة"
+  "ar": "حافلة",
+  "emoji": "🚌"
  },
  {
   "tr": "tren",
@@ -375,7 +401,8 @@
   "es": "tren",
   "fr": "train",
   "level": "A1",
-  "ar": "قطار"
+  "ar": "قطار",
+  "emoji": "🚆"
  },
  {
   "tr": "uçak",
@@ -384,7 +411,8 @@
   "es": "avión",
   "fr": "avion",
   "level": "A1",
-  "ar": "طائرة"
+  "ar": "طائرة",
+  "emoji": "✈️"
  },
  {
   "tr": "bisiklet",
@@ -393,7 +421,8 @@
   "es": "bicicleta",
   "fr": "vélo",
   "level": "A1",
-  "ar": "دراجة"
+  "ar": "دراجة",
+  "emoji": "🚲"
  },
  {
   "tr": "köpek",
@@ -402,7 +431,8 @@
   "es": "perro",
   "fr": "chien",
   "level": "A1",
-  "ar": "كلب"
+  "ar": "كلب",
+  "emoji": "🐕"
  },
  {
   "tr": "kedi",
@@ -411,7 +441,8 @@
   "es": "gato",
   "fr": "chat",
   "level": "A1",
-  "ar": "قطة"
+  "ar": "قطة",
+  "emoji": "🐈"
  },
  {
   "tr": "kuş",
@@ -420,7 +451,8 @@
   "es": "pájaro",
   "fr": "oiseau",
   "level": "A1",
-  "ar": "طائر"
+  "ar": "طائر",
+  "emoji": "🐦"
  },
  {
   "tr": "at",
@@ -429,7 +461,8 @@
   "es": "caballo",
   "fr": "cheval",
   "level": "A1",
-  "ar": "حصان"
+  "ar": "حصان",
+  "emoji": "🐎"
  },
  {
   "tr": "ağaç",
@@ -438,7 +471,8 @@
   "es": "árbol",
   "fr": "arbre",
   "level": "A1",
-  "ar": "شجرة"
+  "ar": "شجرة",
+  "emoji": "🌳"
  },
  {
   "tr": "çiçek",
@@ -447,7 +481,8 @@
   "es": "flor",
   "fr": "fleur",
   "level": "A1",
-  "ar": "زهرة"
+  "ar": "زهرة",
+  "emoji": "🌸"
  },
  {
   "tr": "güneş",
@@ -456,7 +491,8 @@
   "es": "sol",
   "fr": "soleil",
   "level": "A1",
-  "ar": "شمس"
+  "ar": "شمس",
+  "emoji": "☀️"
  },
  {
   "tr": "ay",
@@ -465,7 +501,8 @@
   "es": "luna",
   "fr": "lune",
   "level": "A1",
-  "ar": "قمر"
+  "ar": "قمر",
+  "emoji": "🌙"
  },
  {
   "tr": "yıldız",
@@ -474,7 +511,8 @@
   "es": "estrella",
   "fr": "étoile",
   "level": "A1",
-  "ar": "نجمة"
+  "ar": "نجمة",
+  "emoji": "⭐"
  },
  {
   "tr": "yağmur",
@@ -483,7 +521,8 @@
   "es": "lluvia",
   "fr": "pluie",
   "level": "A1",
-  "ar": "مطر"
+  "ar": "مطر",
+  "emoji": "🌧️"
  },
  {
   "tr": "kar",
@@ -492,7 +531,8 @@
   "es": "nieve",
   "fr": "neige",
   "level": "A1",
-  "ar": "ثلج"
+  "ar": "ثلج",
+  "emoji": "❄️"
  },
  {
   "tr": "rüzgar",
@@ -501,7 +541,8 @@
   "es": "viento",
   "fr": "vent",
   "level": "A1",
-  "ar": "ريح"
+  "ar": "ريح",
+  "emoji": "💨"
  },
  {
   "tr": "deniz",
@@ -510,7 +551,8 @@
   "es": "mar",
   "fr": "mer",
   "level": "A1",
-  "ar": "بحر"
+  "ar": "بحر",
+  "emoji": "🌊"
  },
  {
   "tr": "dağ",
@@ -519,7 +561,8 @@
   "es": "montaña",
   "fr": "montagne",
   "level": "A1",
-  "ar": "جبل"
+  "ar": "جبل",
+  "emoji": "⛰️"
  },
  {
   "tr": "nehir",
@@ -528,7 +571,8 @@
   "es": "río",
   "fr": "rivière",
   "level": "A1",
-  "ar": "نهر"
+  "ar": "نهر",
+  "emoji": "🏞️"
  },
  {
   "tr": "gün",
@@ -546,7 +590,8 @@
   "es": "noche",
   "fr": "nuit",
   "level": "A1",
-  "ar": "ليل"
+  "ar": "ليل",
+  "emoji": "🌃"
  },
  {
   "tr": "sabah",
@@ -555,7 +600,8 @@
   "es": "mañana",
   "fr": "matin",
   "level": "A1",
-  "ar": "صباح"
+  "ar": "صباح",
+  "emoji": "🌅"
  },
  {
   "tr": "akşam",
@@ -564,7 +610,8 @@
   "es": "tarde",
   "fr": "soir",
   "level": "A1",
-  "ar": "مساء"
+  "ar": "مساء",
+  "emoji": "🌆"
  },
  {
   "tr": "bugün",
@@ -699,7 +746,8 @@
   "es": "rojo",
   "fr": "rouge",
   "level": "A1",
-  "ar": "أحمر"
+  "ar": "أحمر",
+  "emoji": "🔴"
  },
  {
   "tr": "mavi",
@@ -708,7 +756,8 @@
   "es": "azul",
   "fr": "bleu",
   "level": "A1",
-  "ar": "أزرق"
+  "ar": "أزرق",
+  "emoji": "🔵"
  },
  {
   "tr": "yeşil",
@@ -717,7 +766,8 @@
   "es": "verde",
   "fr": "vert",
   "level": "A1",
-  "ar": "أخضر"
+  "ar": "أخضر",
+  "emoji": "🟢"
  },
  {
   "tr": "sarı",
@@ -726,7 +776,8 @@
   "es": "amarillo",
   "fr": "jaune",
   "level": "A1",
-  "ar": "أصفر"
+  "ar": "أصفر",
+  "emoji": "🟡"
  },
  {
   "tr": "siyah",
@@ -735,7 +786,8 @@
   "es": "negro",
   "fr": "noir",
   "level": "A1",
-  "ar": "أسود"
+  "ar": "أسود",
+  "emoji": "⚫"
  },
  {
   "tr": "beyaz",
@@ -744,7 +796,8 @@
   "es": "blanco",
   "fr": "blanc",
   "level": "A1",
-  "ar": "أبيض"
+  "ar": "أبيض",
+  "emoji": "⚪"
  },
  {
   "tr": "büyük",
@@ -852,7 +905,8 @@
   "es": "feliz",
   "fr": "heureux",
   "level": "A1",
-  "ar": "سعيد"
+  "ar": "سعيد",
+  "emoji": "😊"
  },
  {
   "tr": "üzgün",
@@ -861,7 +915,8 @@
   "es": "triste",
   "fr": "triste",
   "level": "A1",
-  "ar": "حزين"
+  "ar": "حزين",
+  "emoji": "😢"
  },
  {
   "tr": "yorgun",
@@ -870,7 +925,8 @@
   "es": "cansado",
   "fr": "fatigué",
   "level": "A1",
-  "ar": "متعب"
+  "ar": "متعب",
+  "emoji": "😴"
  },
  {
   "tr": "aç",
@@ -879,7 +935,8 @@
   "es": "hambriento",
   "fr": "affamé",
   "level": "A1",
-  "ar": "جائع"
+  "ar": "جائع",
+  "emoji": "🍴"
  },
  {
   "tr": "olmak",
@@ -942,7 +999,8 @@
   "es": "comer",
   "fr": "manger",
   "level": "A1",
-  "ar": "يأكل"
+  "ar": "يأكل",
+  "emoji": "🍽️"
  },
  {
   "tr": "içmek",
@@ -951,7 +1009,8 @@
   "es": "beber",
   "fr": "boire",
   "level": "A1",
-  "ar": "يشرب"
+  "ar": "يشرب",
+  "emoji": "🥤"
  },
  {
   "tr": "uyumak",
@@ -960,7 +1019,8 @@
   "es": "dormir",
   "fr": "dormir",
   "level": "A1",
-  "ar": "ينام"
+  "ar": "ينام",
+  "emoji": "😴"
  },
  {
   "tr": "okumak",
@@ -969,7 +1029,8 @@
   "es": "leer",
   "fr": "lire",
   "level": "A1",
-  "ar": "يقرأ"
+  "ar": "يقرأ",
+  "emoji": "📖"
  },
  {
   "tr": "yazmak",
@@ -978,7 +1039,8 @@
   "es": "escribir",
   "fr": "écrire",
   "level": "A1",
-  "ar": "يكتب"
+  "ar": "يكتب",
+  "emoji": "✍️"
  },
  {
   "tr": "konuşmak",
@@ -987,7 +1049,8 @@
   "es": "hablar",
   "fr": "parler",
   "level": "A1",
-  "ar": "يتكلم"
+  "ar": "يتكلم",
+  "emoji": "🗣️"
  },
  {
   "tr": "sevmek",
@@ -996,7 +1059,8 @@
   "es": "amar",
   "fr": "aimer",
   "level": "A1",
-  "ar": "يحب"
+  "ar": "يحب",
+  "emoji": "❤️"
  },
  {
   "tr": "istemek",
@@ -1050,7 +1114,8 @@
   "es": "amor",
   "fr": "amour",
   "level": "A1",
-  "ar": "حب"
+  "ar": "حب",
+  "emoji": "❤️"
  },
  {
   "tr": "hayat",
@@ -1068,7 +1133,8 @@
   "es": "mundo",
   "fr": "monde",
   "level": "A1",
-  "ar": "عالم"
+  "ar": "عالم",
+  "emoji": "🌍"
  },
  {
   "tr": "uyuklamak",
@@ -4607,7 +4673,8 @@
   "en": "fire",
   "de": "Feuer",
   "level": "A1",
-  "ar": "نار"
+  "ar": "نار",
+  "emoji": "🔥"
  },
  {
   "tr": "avukat",
@@ -4652,7 +4719,8 @@
   "en": "leg",
   "de": "Bein",
   "level": "A1",
-  "ar": "ساق"
+  "ar": "ساق",
+  "emoji": "🦵"
  },
  {
   "tr": "bakım",
@@ -4712,7 +4780,8 @@
   "level": "A1",
   "es": "bebé",
   "fr": "bébé",
-  "ar": "رضيع"
+  "ar": "رضيع",
+  "emoji": "👶"
  },
  {
   "tr": "belirlemek",
@@ -5207,7 +5276,8 @@
   "level": "A1",
   "es": "taza",
   "fr": "tasse",
-  "ar": "فنجان"
+  "ar": "فنجان",
+  "emoji": "☕"
  },
  {
   "tr": "firma",
@@ -5839,7 +5909,8 @@
   "en": "arm",
   "de": "Arm",
   "level": "A1",
-  "ar": "ذراع"
+  "ar": "ذراع",
+  "emoji": "💪"
  },
  {
   "tr": "kolej",
@@ -6013,7 +6084,8 @@
   "level": "A1",
   "es": "cocina",
   "fr": "cuisine",
-  "ar": "مطبخ"
+  "ar": "مطبخ",
+  "emoji": "🍳"
  },
  {
   "tr": "müdür, yönetici",
@@ -6279,7 +6351,8 @@
   "en": "hair",
   "de": "Haar",
   "level": "A1",
-  "ar": "شعر"
+  "ar": "شعر",
+  "emoji": "💇"
  },
  {
   "tr": "sadece",
@@ -6580,7 +6653,8 @@
   "level": "A1",
   "es": "pelota",
   "fr": "ballon",
-  "ar": "كرة"
+  "ar": "كرة",
+  "emoji": "⚽"
  },
  {
   "tr": "koleksiyon, toplama",
@@ -7968,7 +8042,8 @@
   "level": "A1",
   "es": "papel",
   "fr": "papier",
-  "ar": "ورق"
+  "ar": "ورق",
+  "emoji": "📄"
  },
  {
   "tr": "daha",
@@ -8890,7 +8965,8 @@
   "level": "A1",
   "es": "teléfono",
   "fr": "téléphone",
-  "ar": "هاتف"
+  "ar": "هاتف",
+  "emoji": "📱"
  },
  {
   "tr": "periyot, dönem",
@@ -8997,7 +9073,8 @@
   "en": "zoo",
   "de": "Zoo",
   "level": "A1",
-  "ar": "حديقة حيوان"
+  "ar": "حديقة حيوان",
+  "emoji": "🦁"
  },
  {
   "tr": "ders çalışma",
@@ -11416,7 +11493,8 @@
   "de": "Hähnchen",
   "level": "A1",
   "es": "pollo",
-  "fr": "poulet"
+  "fr": "poulet",
+  "emoji": "🍗"
  },
  {
   "tr": "salata",
@@ -11424,7 +11502,8 @@
   "de": "Salat",
   "level": "A1",
   "es": "ensalada",
-  "fr": "salade"
+  "fr": "salade",
+  "emoji": "🥗"
  },
  {
   "tr": "meyve suyu",
@@ -11432,7 +11511,8 @@
   "de": "Saft",
   "level": "A1",
   "es": "zumo",
-  "fr": "jus"
+  "fr": "jus",
+  "emoji": "🧃"
  },
  {
   "tr": "muz",
@@ -11440,7 +11520,8 @@
   "de": "Banane",
   "level": "A1",
   "es": "plátano",
-  "fr": "banane"
+  "fr": "banane",
+  "emoji": "🍌"
  },
  {
   "tr": "portakal",
@@ -11448,7 +11529,8 @@
   "de": "Orange",
   "level": "A1",
   "es": "naranja",
-  "fr": "orange"
+  "fr": "orange",
+  "emoji": "🍊"
  },
  {
   "tr": "banyo",
@@ -11456,7 +11538,8 @@
   "de": "Badezimmer",
   "level": "A1",
   "es": "baño",
-  "fr": "salle de bains"
+  "fr": "salle de bains",
+  "emoji": "🛁"
  },
  {
   "tr": "büyükanne, nine",
@@ -11464,7 +11547,8 @@
   "de": "Großmutter",
   "level": "A1",
   "es": "abuela",
-  "fr": "grand-mère"
+  "fr": "grand-mère",
+  "emoji": "👵"
  },
  {
   "tr": "komşu",
@@ -11472,7 +11556,8 @@
   "de": "Nachbar",
   "level": "A1",
   "es": "vecino",
-  "fr": "voisin"
+  "fr": "voisin",
+  "emoji": "🏘️"
  },
  {
   "tr": "hoşlanmak, sevmek",
@@ -11504,7 +11589,8 @@
   "de": "groß",
   "level": "A1",
   "es": "alto",
-  "fr": "grand"
+  "fr": "grand",
+  "emoji": "📏"
  },
  {
   "tr": "temiz",
@@ -11512,7 +11598,8 @@
   "de": "sauber",
   "level": "A1",
   "es": "limpio",
-  "fr": "propre"
+  "fr": "propre",
+  "emoji": "✨"
  },
  {
   "tr": "kirli",
@@ -11528,7 +11615,8 @@
   "de": "leer",
   "level": "A1",
   "es": "vacío",
-  "fr": "vide"
+  "fr": "vide",
+  "emoji": "🫙"
  },
  {
   "tr": "tavsiye, öğüt",
@@ -13246,7 +13334,8 @@
   "de": "Onkel",
   "level": "A1",
   "es": "tío",
-  "fr": "oncle"
+  "fr": "oncle",
+  "emoji": "👨"
  },
  {
   "tr": "teyze, hala",
@@ -13254,7 +13343,8 @@
   "de": "Tante",
   "level": "A1",
   "es": "tía",
-  "fr": "tante"
+  "fr": "tante",
+  "emoji": "👩"
  },
  {
   "tr": "kahvaltı sofrası",
@@ -13270,7 +13360,8 @@
   "de": "Regenschirm",
   "level": "A1",
   "es": "paraguas",
-  "fr": "parapluie"
+  "fr": "parapluie",
+  "emoji": "☂️"
  },
  {
   "tr": "duvar saati",
@@ -13278,7 +13369,8 @@
   "de": "Uhr",
   "level": "A1",
   "es": "reloj de pared",
-  "fr": "horloge"
+  "fr": "horloge",
+  "emoji": "🕐"
  },
  {
   "tr": "pazar (gün)",
@@ -19848,169 +19940,197 @@
   "tr": "inek",
   "en": "cow",
   "de": "Kuh",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐄"
  },
  {
   "tr": "koyun",
   "en": "sheep",
   "de": "Schaf",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐑"
  },
  {
   "tr": "keçi",
   "en": "goat",
   "de": "Ziege",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐐"
  },
  {
   "tr": "ördek",
   "en": "duck",
   "de": "Ente",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦆"
  },
  {
   "tr": "tavşan",
   "en": "rabbit",
   "de": "Kaninchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐇"
  },
  {
   "tr": "fare",
   "en": "mouse",
   "de": "Maus",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐁"
  },
  {
   "tr": "domuz",
   "en": "pig",
   "de": "Schwein",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐖"
  },
  {
   "tr": "aslan",
   "en": "lion",
   "de": "Löwe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦁"
  },
  {
   "tr": "kaplan",
   "en": "tiger",
   "de": "Tiger",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐅"
  },
  {
   "tr": "ayı",
   "en": "bear",
   "de": "Bär",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐻"
  },
  {
   "tr": "fil",
   "en": "elephant",
   "de": "Elefant",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐘"
  },
  {
   "tr": "maymun",
   "en": "monkey",
   "de": "Affe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐒"
  },
  {
   "tr": "yılan",
   "en": "snake",
   "de": "Schlange",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐍"
  },
  {
   "tr": "kurbağa",
   "en": "frog",
   "de": "Frosch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐸"
  },
  {
   "tr": "kelebek",
   "en": "butterfly",
   "de": "Schmetterling",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦋"
  },
  {
   "tr": "arı",
   "en": "bee",
   "de": "Biene",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐝"
  },
  {
   "tr": "karınca",
   "en": "ant",
   "de": "Ameise",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐜"
  },
  {
   "tr": "örümcek",
   "en": "spider",
   "de": "Spinne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🕷️"
  },
  {
   "tr": "kurt",
   "en": "wolf",
   "de": "Wolf",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐺"
  },
  {
   "tr": "tilki",
   "en": "fox",
   "de": "Fuchs",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦊"
  },
  {
   "tr": "geyik",
   "en": "deer",
   "de": "Hirsch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦌"
  },
  {
   "tr": "kaplumbağa",
   "en": "turtle",
   "de": "Schildkröte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐢"
  },
  {
   "tr": "yunus",
   "en": "dolphin",
   "de": "Delfin",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐬"
  },
  {
   "tr": "balina",
   "en": "whale",
   "de": "Wal",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐋"
  },
  {
   "tr": "köpekbalığı",
   "en": "shark",
   "de": "Hai",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦈"
  },
  {
   "tr": "papağan",
   "en": "parrot",
   "de": "Papagei",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦜"
  },
  {
   "tr": "kartal",
   "en": "eagle",
   "de": "Adler",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦅"
  },
  {
   "tr": "baykuş",
   "en": "owl",
   "de": "Eule",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦉"
  },
  {
   "tr": "boyun",
@@ -20028,49 +20148,57 @@
   "tr": "diz",
   "en": "knee",
   "de": "Knie",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦵"
  },
  {
   "tr": "palto, mont",
   "en": "coat",
   "de": "Mantel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧥"
  },
  {
   "tr": "elbise",
   "en": "dress",
   "de": "Kleid",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👗"
  },
  {
   "tr": "etek",
   "en": "skirt",
   "de": "Rock",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👗"
  },
  {
   "tr": "çorap",
   "en": "socks",
   "de": "Socken",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧦"
  },
  {
   "tr": "atkı, eşarp",
   "en": "scarf",
   "de": "Schal",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧣"
  },
  {
   "tr": "eldiven",
   "en": "gloves",
   "de": "Handschuhe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧤"
  },
  {
   "tr": "bot, çizme",
   "en": "boots",
   "de": "Stiefel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥾"
  },
  {
   "tr": "kemer",
@@ -20088,43 +20216,50 @@
   "tr": "düğme",
   "en": "button",
   "de": "Knopf",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔘"
  },
  {
   "tr": "kanepe",
   "en": "sofa",
   "de": "Sofa",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛋️"
  },
  {
   "tr": "halı",
   "en": "carpet",
   "de": "Teppich",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧶"
  },
  {
   "tr": "perde",
   "en": "curtain",
   "de": "Vorhang",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪟"
  },
  {
   "tr": "ayna",
   "en": "mirror",
   "de": "Spiegel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪞"
  },
  {
   "tr": "lamba",
   "en": "lamp",
   "de": "Lampe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💡"
  },
  {
   "tr": "kitaplık",
   "en": "bookshelf",
   "de": "Bücherregal",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📚"
  },
  {
   "tr": "gardırop",
@@ -20136,55 +20271,64 @@
   "tr": "buzdolabı",
   "en": "fridge",
   "de": "Kühlschrank",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧊"
  },
  {
   "tr": "fırın",
   "en": "oven",
   "de": "Backofen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔥"
  },
  {
   "tr": "ocak",
   "en": "stove",
   "de": "Herd",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍳"
  },
  {
   "tr": "yemek, tabak",
   "en": "dish",
   "de": "Gericht",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍽️"
  },
  {
   "tr": "kase",
   "en": "bowl",
   "de": "Schüssel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥣"
  },
  {
   "tr": "sepet",
   "en": "basket",
   "de": "Korb",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧺"
  },
  {
   "tr": "kova",
   "en": "bucket",
   "de": "Eimer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪣"
  },
  {
   "tr": "fırça",
   "en": "brush",
   "de": "Bürste",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🖌️"
  },
  {
   "tr": "sabun",
   "en": "soap",
   "de": "Seife",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧼"
  },
  {
   "tr": "havlu",
@@ -20196,43 +20340,50 @@
   "tr": "diş fırçası",
   "en": "toothbrush",
   "de": "Zahnbürste",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪥"
  },
  {
   "tr": "yastık",
   "en": "pillow",
   "de": "Kissen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛏️"
  },
  {
   "tr": "battaniye",
   "en": "blanket",
   "de": "Decke",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛌"
  },
  {
   "tr": "çatı",
   "en": "roof",
   "de": "Dach",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏠"
  },
  {
   "tr": "merdiven",
   "en": "stairs",
   "de": "Treppe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪜"
  },
  {
   "tr": "balkon",
   "en": "balcony",
   "de": "Balkon",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏢"
  },
  {
   "tr": "yatak odası",
   "en": "bedroom",
   "de": "Schlafzimmer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛏️"
  },
  {
   "tr": "oturma odası",
@@ -20244,19 +20395,22 @@
   "tr": "garaj",
   "en": "garage",
   "de": "Garage",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚗"
  },
  {
   "tr": "çit",
   "en": "fence",
   "de": "Zaun",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚧"
  },
  {
   "tr": "çiftlik",
   "en": "farm",
   "de": "Bauernhof",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚜"
  },
  {
   "tr": "köşe",
@@ -20274,379 +20428,442 @@
   "tr": "park",
   "en": "park",
   "de": "Park",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌳"
  },
  {
   "tr": "ada",
   "en": "island",
   "de": "Insel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏝️"
  },
  {
   "tr": "tepe",
   "en": "hill",
   "de": "Hügel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛰️"
  },
  {
   "tr": "gökyüzü",
   "en": "sky",
   "de": "Himmel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "☁️"
  },
  {
   "tr": "sis",
   "en": "fog",
   "de": "Nebel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌫️"
  },
  {
   "tr": "buz",
   "en": "ice",
   "de": "Eis",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧊"
  },
  {
   "tr": "dünya, toprak",
   "en": "earth",
   "de": "Erde",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌍"
  },
  {
   "tr": "taş",
   "en": "stone",
   "de": "Stein",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪨"
  },
  {
   "tr": "kum",
   "en": "sand",
   "de": "Sand",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏖️"
  },
  {
   "tr": "çimen, ot",
   "en": "grass",
   "de": "Gras",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌱"
  },
  {
   "tr": "yaprak",
   "en": "leaf",
   "de": "Blatt",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍃"
  },
  {
   "tr": "havuç",
   "en": "carrot",
   "de": "Karotte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥕"
  },
  {
   "tr": "soğan",
   "en": "onion",
   "de": "Zwiebel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧅"
  },
  {
   "tr": "sarımsak",
   "en": "garlic",
   "de": "Knoblauch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧄"
  },
  {
   "tr": "limon",
   "en": "lemon",
   "de": "Zitrone",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍋"
  },
  {
   "tr": "üzüm",
   "en": "grape",
   "de": "Traube",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍇"
  },
  {
   "tr": "çilek",
   "en": "strawberry",
   "de": "Erdbeere",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍓"
  },
  {
   "tr": "kiraz",
   "en": "cherry",
   "de": "Kirsche",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍒"
  },
  {
   "tr": "şeftali",
   "en": "peach",
   "de": "Pfirsich",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍑"
  },
  {
   "tr": "armut",
   "en": "pear",
   "de": "Birne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍐"
  },
  {
   "tr": "kavun",
   "en": "melon",
   "de": "Melone",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍈"
  },
  {
   "tr": "salatalık",
   "en": "cucumber",
   "de": "Gurke",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥒"
  },
  {
   "tr": "biber",
   "en": "pepper",
   "de": "Paprika",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌶️"
  },
  {
   "tr": "mantar",
   "en": "mushroom",
   "de": "Pilz",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍄"
  },
  {
   "tr": "fındık, ceviz, kuruyemiş",
   "en": "nut",
   "de": "Nuss",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥜"
  },
  {
   "tr": "bal",
   "en": "honey",
   "de": "Honig",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍯"
  },
  {
   "tr": "tereyağı",
   "en": "butter",
   "de": "Butter",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧈"
  },
  {
   "tr": "reçel",
   "en": "jam",
   "de": "Marmelade",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍓"
  },
  {
   "tr": "kek, pasta",
   "en": "cake",
   "de": "Kuchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍰"
  },
  {
   "tr": "bisküvi",
   "en": "biscuit",
   "de": "Keks",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍪"
  },
  {
   "tr": "çikolata",
   "en": "chocolate",
   "de": "Schokolade",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍫"
  },
  {
   "tr": "dondurma",
   "en": "ice cream",
   "de": "Eis",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍦"
  },
  {
   "tr": "pizza",
   "en": "pizza",
   "de": "Pizza",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍕"
  },
  {
   "tr": "sandviç",
   "en": "sandwich",
   "de": "Sandwich",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥪"
  },
  {
   "tr": "hamburger",
   "en": "hamburger",
   "de": "Hamburger",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍔"
  },
  {
   "tr": "erişte, noodle",
   "en": "noodles",
   "de": "Nudeln",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍜"
  },
  {
   "tr": "makarna",
   "en": "pasta",
   "de": "Pasta",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍝"
  },
  {
   "tr": "un",
   "en": "flour",
   "de": "Mehl",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌾"
  },
  {
   "tr": "dana eti",
   "en": "beef",
   "de": "Rindfleisch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥩"
  },
  {
   "tr": "kuzu eti, kuzu",
   "en": "lamb",
   "de": "Lamm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍖"
  },
  {
   "tr": "sosis",
   "en": "sausage",
   "de": "Wurst",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌭"
  },
  {
   "tr": "karides",
   "en": "shrimp",
   "de": "Garnele",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍤"
  },
  {
   "tr": "atıştırmalık",
   "en": "snack",
   "de": "Snack",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍿"
  },
  {
   "tr": "menü",
   "en": "menu",
   "de": "Speisekarte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📋"
  },
  {
   "tr": "garson",
   "en": "waiter",
   "de": "Kellner",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤵"
  },
  {
   "tr": "kafe",
   "en": "cafe",
   "de": "Café",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "☕"
  },
  {
   "tr": "fırın, unlu mamuller dükkânı",
   "en": "bakery",
   "de": "Bäckerei",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥐"
  },
  {
   "tr": "postane",
   "en": "post office",
   "de": "Post",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📮"
  },
  {
   "tr": "sinema",
   "en": "cinema",
   "de": "Kino",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎬"
  },
  {
   "tr": "tiyatro",
   "en": "theater",
   "de": "Theater",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎭"
  },
  {
   "tr": "stadyum",
   "en": "stadium",
   "de": "Stadion",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏟️"
  },
  {
   "tr": "cami",
   "en": "mosque",
   "de": "Moschee",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🕌"
  },
  {
   "tr": "fabrika",
   "en": "factory",
   "de": "Fabrik",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏭"
  },
  {
   "tr": "itfaiyeci",
   "en": "firefighter",
   "de": "Feuerwehrmann",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧑‍🚒"
  },
  {
   "tr": "hemşire",
   "en": "nurse",
   "de": "Krankenschwester",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👩‍⚕️"
  },
  {
   "tr": "çiftçi",
   "en": "farmer",
   "de": "Bauer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧑‍🌾"
  },
  {
   "tr": "şoför, sürücü",
   "en": "driver",
   "de": "Fahrer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚖"
  },
  {
   "tr": "aşçı",
   "en": "cook",
   "de": "Koch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧑‍🍳"
  },
  {
   "tr": "şarkıcı",
   "en": "singer",
   "de": "Sänger",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎤"
  },
  {
   "tr": "aktör, oyuncu",
   "en": "actor",
   "de": "Schauspieler",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎭"
  },
  {
   "tr": "ressam, boyacı",
   "en": "painter",
   "de": "Maler",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎨"
  },
  {
   "tr": "mühendis",
   "en": "engineer",
   "de": "Ingenieur",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👷"
  },
  {
   "tr": "pilot",
   "en": "pilot",
   "de": "Pilot",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧑‍✈️"
  },
  {
   "tr": "patron, müdür",
@@ -20664,145 +20881,169 @@
   "tr": "kral",
   "en": "king",
   "de": "König",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤴"
  },
  {
   "tr": "kraliçe",
   "en": "queen",
   "de": "Königin",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👸"
  },
  {
   "tr": "prens",
   "en": "prince",
   "de": "Prinz",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤴"
  },
  {
   "tr": "tatil",
   "en": "vacation",
   "de": "Ferien",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏖️"
  },
  {
   "tr": "pasaport",
   "en": "passport",
   "de": "Reisepass",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛂"
  },
  {
   "tr": "bagaj",
   "en": "luggage",
   "de": "Gepäck",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧳"
  },
  {
   "tr": "taksi",
   "en": "taxi",
   "de": "Taxi",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚕"
  },
  {
   "tr": "motosiklet",
   "en": "motorcycle",
   "de": "Motorrad",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏍️"
  },
  {
   "tr": "kamyon",
   "en": "truck",
   "de": "Lastwagen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚚"
  },
  {
   "tr": "gemi",
   "en": "ship",
   "de": "Schiff",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚢"
  },
  {
   "tr": "tekne, kayık",
   "en": "boat",
   "de": "Boot",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛵"
  },
  {
   "tr": "helikopter",
   "en": "helicopter",
   "de": "Hubschrauber",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚁"
  },
  {
   "tr": "metro",
   "en": "subway",
   "de": "U-Bahn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚇"
  },
  {
   "tr": "tur, gezi",
   "en": "tour",
   "de": "Tour",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🗺️"
  },
  {
   "tr": "klavye",
   "en": "keyboard",
   "de": "Tastatur",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⌨️"
  },
  {
   "tr": "ekran",
   "en": "screen",
   "de": "Bildschirm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🖥️"
  },
  {
   "tr": "pil, batarya",
   "en": "battery",
   "de": "Batterie",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔋"
  },
  {
   "tr": "e-posta",
   "en": "email",
   "de": "E-Mail",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📧"
  },
  {
   "tr": "web sitesi",
   "en": "website",
   "de": "Webseite",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌐"
  },
  {
   "tr": "defter",
   "en": "notebook",
   "de": "Heft",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📓"
  },
  {
   "tr": "kurşun kalem",
   "en": "pencil",
   "de": "Bleistift",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "✏️"
  },
  {
   "tr": "silgi",
   "en": "eraser",
   "de": "Radiergummi",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧽"
  },
  {
   "tr": "cetvel",
   "en": "ruler",
   "de": "Lineal",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📏"
  },
  {
   "tr": "makas",
   "en": "scissors",
   "de": "Schere",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "✂️"
  },
  {
   "tr": "yapıştırıcı",
@@ -20814,31 +21055,36 @@
   "tr": "sırt çantası",
   "en": "backpack",
   "de": "Rucksack",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎒"
  },
  {
   "tr": "cüzdan",
   "en": "wallet",
   "de": "Brieftasche",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👛"
  },
  {
   "tr": "gözlük",
   "en": "glasses",
   "de": "Brille",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👓"
  },
  {
   "tr": "yüzük",
   "en": "ring",
   "de": "Ring",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💍"
  },
  {
   "tr": "kolye",
   "en": "necklace",
   "de": "Halskette",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📿"
  },
  {
   "tr": "on bir",
@@ -20874,7 +21120,8 @@
   "tr": "sıfır",
   "en": "zero",
   "de": "null",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "0️⃣"
  },
  {
   "tr": "ocak",
@@ -32108,61 +32355,71 @@
   "tr": "başparmak",
   "en": "thumb",
   "de": "Daumen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👍"
  },
  {
   "tr": "dil (organ)",
   "en": "tongue",
   "de": "Zunge",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👅"
  },
  {
   "tr": "beyin",
   "en": "brain",
   "de": "Gehirn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧠"
  },
  {
   "tr": "kemik",
   "en": "bone",
   "de": "Knochen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦴"
  },
  {
   "tr": "tişört",
   "en": "T-shirt",
   "de": "T-Shirt",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👕"
  },
  {
   "tr": "kot pantolon",
   "en": "jeans",
   "de": "Jeans",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👖"
  },
  {
   "tr": "kazak",
   "en": "sweater",
   "de": "Pullover",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧶"
  },
  {
   "tr": "bot",
   "en": "boot",
   "de": "Stiefel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥾"
  },
  {
   "tr": "kasket",
   "en": "cap",
   "de": "Mütze",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧢"
  },
  {
   "tr": "eldiven",
   "en": "glove",
   "de": "Handschuh",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧤"
  },
  {
   "tr": "silgi",
@@ -32186,43 +32443,50 @@
   "tr": "pembe",
   "en": "pink",
   "de": "rosa",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🩷"
  },
  {
   "tr": "mor",
   "en": "purple",
   "de": "lila",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🟣"
  },
  {
   "tr": "kahverengi",
   "en": "brown",
   "de": "braun",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🟤"
  },
  {
   "tr": "karpuz",
   "en": "watermelon",
   "de": "Wassermelone",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍉"
  },
  {
   "tr": "tava",
   "en": "pan",
   "de": "Pfanne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍳"
  },
  {
   "tr": "tencere",
   "en": "pot",
   "de": "Topf",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍲"
  },
  {
   "tr": "koltuk",
   "en": "armchair",
   "de": "Sessel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪑"
  },
  {
   "tr": "dolap",
@@ -32234,43 +32498,50 @@
   "tr": "tuvalet",
   "en": "toilet",
   "de": "Toilette",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚽"
  },
  {
   "tr": "duş",
   "en": "shower",
   "de": "Dusche",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚿"
  },
  {
   "tr": "uçak",
   "en": "plane",
   "de": "Flugzeug",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "✈️"
  },
  {
   "tr": "motosiklet",
   "en": "motorbike",
   "de": "Motorrad",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏍️"
  },
  {
   "tr": "polis",
   "en": "policeman",
   "de": "Polizist",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👮"
  },
  {
   "tr": "fırıncı",
   "en": "baker",
   "de": "Bäcker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥖"
  },
  {
   "tr": "büyükbaba",
   "en": "grandfather",
   "de": "Großvater",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👴"
  },
  {
   "tr": "kuzen",
@@ -32282,13 +32553,15 @@
   "tr": "tavuk (dişi)",
   "en": "hen",
   "de": "Henne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐔"
  },
  {
   "tr": "böcek",
   "en": "insect",
   "de": "Insekt",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐛"
  },
  {
   "tr": "on üç",
@@ -32378,7 +32651,8 @@
   "tr": "uyanmak",
   "en": "wake up",
   "de": "aufwachen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⏰"
  },
  {
   "tr": "uyumak",
@@ -32438,37 +32712,43 @@
   "tr": "zıplamak",
   "en": "jump",
   "de": "springen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦘"
  },
  {
   "tr": "yüzmek",
   "en": "swim",
   "de": "schwimmen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏊"
  },
  {
   "tr": "binmek",
   "en": "ride",
   "de": "reiten/fahren",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚴"
  },
  {
   "tr": "dans etmek",
   "en": "dance",
   "de": "tanzen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💃"
  },
  {
   "tr": "boyamak",
   "en": "paint",
   "de": "malen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎨"
  },
  {
   "tr": "ağlamak",
   "en": "cry",
   "de": "weinen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "😭"
  },
  {
   "tr": "temizlemek",
@@ -32522,25 +32802,29 @@
   "tr": "kayısı",
   "en": "apricot",
   "de": "Aprikose",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍑"
  },
  {
   "tr": "erik",
   "en": "plum",
   "de": "Pflaume",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫐"
  },
  {
   "tr": "ananas",
   "en": "pineapple",
   "de": "Ananas",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍍"
  },
  {
   "tr": "hindistan cevizi",
   "en": "coconut",
   "de": "Kokosnuss",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥥"
  },
  {
   "tr": "nar",
@@ -32558,31 +32842,36 @@
   "tr": "kivi",
   "en": "kiwi",
   "de": "Kiwi",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥝"
  },
  {
   "tr": "mango",
   "en": "mango",
   "de": "Mango",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥭"
  },
  {
   "tr": "bezelye",
   "en": "pea",
   "de": "Erbse",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫛"
  },
  {
   "tr": "fasulye",
   "en": "bean",
   "de": "Bohne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫘"
  },
  {
   "tr": "mısır",
   "en": "corn",
   "de": "Mais",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌽"
  },
  {
   "tr": "ıspanak",
@@ -32594,67 +32883,78 @@
   "tr": "marul",
   "en": "lettuce",
   "de": "Salat (Kopfsalat)",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥬"
  },
  {
   "tr": "lahana",
   "en": "cabbage",
   "de": "Kohl",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥬"
  },
  {
   "tr": "balkabağı",
   "en": "pumpkin",
   "de": "Kürbis",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎃"
  },
  {
   "tr": "patlıcan",
   "en": "eggplant",
   "de": "Aubergine",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍆"
  },
  {
   "tr": "zencefil",
   "en": "ginger",
   "de": "Ingwer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫚"
  },
  {
   "tr": "zeytin",
   "en": "olive",
   "de": "Olive",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫒"
  },
  {
   "tr": "yer fıstığı",
   "en": "peanut",
   "de": "Erdnuss",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥜"
  },
  {
   "tr": "ceviz",
   "en": "walnut",
   "de": "Walnuss",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌰"
  },
  {
   "tr": "badem",
   "en": "almond",
   "de": "Mandel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥜"
  },
  {
   "tr": "yoğurt",
   "en": "yogurt",
   "de": "Joghurt",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥛"
  },
  {
   "tr": "krema",
   "en": "cream",
   "de": "Sahne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍦"
  },
  {
   "tr": "milkshake",
@@ -32666,61 +32966,71 @@
   "tr": "limonata",
   "en": "lemonade",
   "de": "Limonade",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍋"
  },
  {
   "tr": "gazoz",
   "en": "soda",
   "de": "Limo",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥤"
  },
  {
   "tr": "bira",
   "en": "beer",
   "de": "Bier",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍺"
  },
  {
   "tr": "şarap",
   "en": "wine",
   "de": "Wein",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍷"
  },
  {
   "tr": "krep",
   "en": "pancake",
   "de": "Pfannkuchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥞"
  },
  {
   "tr": "tost",
   "en": "toast",
   "de": "Toast",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍞"
  },
  {
   "tr": "mısır gevreği",
   "en": "cereal",
   "de": "Müsli",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥣"
  },
  {
   "tr": "börek",
   "en": "pie",
   "de": "Torte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥧"
  },
  {
   "tr": "kurabiye",
   "en": "cookie",
   "de": "Plätzchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍪"
  },
  {
   "tr": "şeker (tatlı)",
   "en": "candy",
   "de": "Bonbon",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍬"
  },
  {
   "tr": "sos",
@@ -32744,19 +33054,22 @@
   "tr": "çaydanlık",
   "en": "kettle",
   "de": "Wasserkocher",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫖"
  },
  {
   "tr": "demlik",
   "en": "teapot",
   "de": "Teekanne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫖"
  },
  {
   "tr": "ekmek kızartma makinesi",
   "en": "toaster",
   "de": "Toaster",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍞"
  },
  {
   "tr": "blender",
@@ -32774,19 +33087,22 @@
   "tr": "bulaşık makinesi",
   "en": "dishwasher",
   "de": "Geschirrspüler",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🍽️"
  },
  {
   "tr": "çamaşır makinesi",
   "en": "washing machine",
   "de": "Waschmaschine",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧺"
  },
  {
   "tr": "elektrikli süpürge",
   "en": "vacuum cleaner",
   "de": "Staubsauger",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧹"
  },
  {
   "tr": "ütü",
@@ -32798,13 +33114,15 @@
   "tr": "süpürge",
   "en": "broom",
   "de": "Besen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧹"
  },
  {
   "tr": "paspas",
   "en": "mop",
   "de": "Mopp",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧹"
  },
  {
   "tr": "çöp kutusu",
@@ -32816,19 +33134,22 @@
   "tr": "lavabo",
   "en": "sink",
   "de": "Waschbecken",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚰"
  },
  {
   "tr": "musluk",
   "en": "tap",
   "de": "Wasserhahn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚰"
  },
  {
   "tr": "küvet",
   "en": "bathtub",
   "de": "Badewanne",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛁"
  },
  {
   "tr": "tuvalet kağıdı",
@@ -32840,13 +33161,15 @@
   "tr": "diş macunu",
   "en": "toothpaste",
   "de": "Zahnpasta",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪥"
  },
  {
   "tr": "şampuan",
   "en": "shampoo",
   "de": "Shampoo",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧴"
  },
  {
   "tr": "tarak",
@@ -32858,13 +33181,15 @@
   "tr": "tıraş bıçağı",
   "en": "razor",
   "de": "Rasierer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪒"
  },
  {
   "tr": "parfüm",
   "en": "perfume",
   "de": "Parfüm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌸"
  },
  {
   "tr": "paspas (kapı önü)",
@@ -32888,19 +33213,22 @@
   "tr": "kanepe",
   "en": "couch",
   "de": "Couch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛋️"
  },
  {
   "tr": "tabure",
   "en": "stool",
   "de": "Hocker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪑"
  },
  {
   "tr": "bank (oturak)",
   "en": "bench",
   "de": "Bank (Sitzbank)",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪑"
  },
  {
   "tr": "kapı kolu",
@@ -32930,25 +33258,29 @@
   "tr": "apartman dairesi",
   "en": "apartment",
   "de": "Wohnung",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏢"
  },
  {
   "tr": "saray",
   "en": "palace",
   "de": "Palast",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏰"
  },
  {
   "tr": "tapınak",
   "en": "temple",
   "de": "Tempel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛕"
  },
  {
   "tr": "kulübe",
   "en": "cabin",
   "de": "Hütte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛖"
  },
  {
   "tr": "çiftlik evi",
@@ -32966,13 +33298,15 @@
   "tr": "oyun parkı",
   "en": "playground",
   "de": "Spielplatz",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛝"
  },
  {
   "tr": "yüzme havuzu",
   "en": "swimming pool",
   "de": "Schwimmbad",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏊"
  },
  {
   "tr": "plaj topu",
@@ -32984,25 +33318,29 @@
   "tr": "uçurtma",
   "en": "kite",
   "de": "Drachen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪁"
  },
  {
   "tr": "oyuncak bebek",
   "en": "doll",
   "de": "Puppe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪆"
  },
  {
   "tr": "oyuncak",
   "en": "toy",
   "de": "Spielzeug",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧸"
  },
  {
   "tr": "yapboz",
   "en": "puzzle",
   "de": "Puzzle",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧩"
  },
  {
   "tr": "kutu oyunu",
@@ -33020,43 +33358,50 @@
   "tr": "satranç",
   "en": "chess",
   "de": "Schach",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "♟️"
  },
  {
   "tr": "davul",
   "en": "drum",
   "de": "Trommel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥁"
  },
  {
   "tr": "gitar",
   "en": "guitar",
   "de": "Gitarre",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎸"
  },
  {
   "tr": "piyano",
   "en": "piano",
   "de": "Klavier",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎹"
  },
  {
   "tr": "keman",
   "en": "violin",
   "de": "Geige",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎻"
  },
  {
   "tr": "flüt",
   "en": "flute",
   "de": "Flöte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪈"
  },
  {
   "tr": "trompet",
   "en": "trumpet",
   "de": "Trompete",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎺"
  },
  {
   "tr": "müzik grubu",
@@ -33068,7 +33413,8 @@
   "tr": "konser",
   "en": "concert",
   "de": "Konzert",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎶"
  },
  {
   "tr": "tiyatro",
@@ -33092,25 +33438,29 @@
   "tr": "güneş gözlüğü",
   "en": "sunglasses",
   "de": "Sonnenbrille",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🕶️"
  },
  {
   "tr": "sandalet",
   "en": "sandals",
   "de": "Sandalen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🩴"
  },
  {
   "tr": "terlik",
   "en": "slippers",
   "de": "Hausschuhe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥿"
  },
  {
   "tr": "pijama",
   "en": "pajamas",
   "de": "Schlafanzug",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛌"
  },
  {
   "tr": "iç çamaşırı",
@@ -33122,19 +33472,22 @@
   "tr": "kravat",
   "en": "tie",
   "de": "Krawatte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👔"
  },
  {
   "tr": "spor ayakkabı",
   "en": "sneakers",
   "de": "Turnschuhe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👟"
  },
  {
   "tr": "topuklu ayakkabı",
   "en": "high heels",
   "de": "High Heels",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👠"
  },
  {
   "tr": "küpe",
@@ -33152,13 +33505,15 @@
   "tr": "el çantası",
   "en": "purse",
   "de": "Handtasche",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👛"
  },
  {
   "tr": "el çantası (büyük)",
   "en": "handbag",
   "de": "Handtasche (groß)",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👜"
  },
  {
   "tr": "ipek",
@@ -33194,7 +33549,8 @@
   "tr": "iğne",
   "en": "needle",
   "de": "Nadel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪡"
  },
  {
   "tr": "toplu iğne",
@@ -33212,43 +33568,50 @@
   "tr": "sargı bezi",
   "en": "bandage",
   "de": "Verband",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🩹"
  },
  {
   "tr": "hap",
   "en": "pill",
   "de": "Tablette",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💊"
  },
  {
   "tr": "termometre",
   "en": "thermometer",
   "de": "Thermometer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌡️"
  },
  {
   "tr": "iğne (tıbbi)",
   "en": "injection",
   "de": "Spritze",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💉"
  },
  {
   "tr": "ambulans",
   "en": "ambulance",
   "de": "Krankenwagen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚑"
  },
  {
   "tr": "öksürük",
   "en": "cough",
   "de": "Husten",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤧"
  },
  {
   "tr": "baş ağrısı",
   "en": "headache",
   "de": "Kopfschmerzen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤕"
  },
  {
   "tr": "diş ağrısı",
@@ -33266,85 +33629,99 @@
   "tr": "grip",
   "en": "flu",
   "de": "Grippe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤒"
  },
  {
   "tr": "yara",
   "en": "wound",
   "de": "Wunde",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🩹"
  },
  {
   "tr": "eczacı",
   "en": "pharmacist",
   "de": "Apotheker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💊"
  },
  {
   "tr": "elektrikçi",
   "en": "electrician",
   "de": "Elektriker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⚡"
  },
  {
   "tr": "tesisatçı",
   "en": "plumber",
   "de": "Klempner",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔧"
  },
  {
   "tr": "marangoz",
   "en": "carpenter",
   "de": "Tischler",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪚"
  },
  {
   "tr": "kasap",
   "en": "butcher",
   "de": "Metzger",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥩"
  },
  {
   "tr": "balıkçı",
   "en": "fisherman",
   "de": "Fischer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎣"
  },
  {
   "tr": "denizci",
   "en": "sailor",
   "de": "Matrose",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⚓"
  },
  {
   "tr": "yargıç",
   "en": "judge",
   "de": "Richter",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⚖️"
  },
  {
   "tr": "gazeteci",
   "en": "journalist",
   "de": "Journalist",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📰"
  },
  {
   "tr": "fotoğrafçı",
   "en": "photographer",
   "de": "Fotograf",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📷"
  },
  {
   "tr": "dansçı",
   "en": "dancer",
   "de": "Tänzer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💃"
  },
  {
   "tr": "müzisyen",
   "en": "musician",
   "de": "Musiker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎵"
  },
  {
   "tr": "sekreter",
@@ -33410,103 +33787,120 @@
   "tr": "şef",
   "en": "chef",
   "de": "Küchenchef",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👨‍🍳"
  },
  {
   "tr": "bahçıvan",
   "en": "gardener",
   "de": "Gärtner",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪴"
  },
  {
   "tr": "postacı",
   "en": "postman",
   "de": "Briefträger",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📮"
  },
  {
   "tr": "astronot",
   "en": "astronaut",
   "de": "Astronaut",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧑‍🚀"
  },
  {
   "tr": "prenses",
   "en": "princess",
   "de": "Prinzessin",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👸"
  },
  {
   "tr": "hayalet",
   "en": "ghost",
   "de": "Geist",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👻"
  },
  {
   "tr": "canavar",
   "en": "monster",
   "de": "Monster",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👹"
  },
  {
   "tr": "ejderha",
   "en": "dragon",
   "de": "Drache",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐉"
  },
  {
   "tr": "peri",
   "en": "fairy",
   "de": "Fee",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧚"
  },
  {
   "tr": "hırsız",
   "en": "thief",
   "de": "Dieb",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥷"
  },
  {
   "tr": "polis memuru",
   "en": "police officer",
   "de": "Polizeibeamter",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👮"
  },
  {
   "tr": "hapishane",
   "en": "prison",
   "de": "Gefängnis",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛓️"
  },
  {
   "tr": "kılıç",
   "en": "sword",
   "de": "Schwert",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⚔️"
  },
  {
   "tr": "banknot",
   "en": "banknote",
   "de": "Geldschein",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💵"
  },
  {
   "tr": "kredi kartı",
   "en": "credit card",
   "de": "Kreditkarte",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "💳"
  },
  {
   "tr": "alışveriş poşeti",
   "en": "shopping bag",
   "de": "Einkaufstasche",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛍️"
  },
  {
   "tr": "alışveriş arabası",
   "en": "trolley",
   "de": "Einkaufswagen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🛒"
  },
  {
   "tr": "koridor (market)",
@@ -33560,7 +33954,8 @@
   "tr": "trafik ışığı",
   "en": "traffic light",
   "de": "Ampel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚦"
  },
  {
   "tr": "yaya geçidi",
@@ -33578,13 +33973,15 @@
   "tr": "çeşme",
   "en": "fountain",
   "de": "Brunnen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛲"
  },
  {
   "tr": "heykel",
   "en": "statue",
   "de": "Statue",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🗿"
  },
  {
   "tr": "liman",
@@ -33602,7 +33999,8 @@
   "tr": "deniz feneri",
   "en": "lighthouse",
   "de": "Leuchtturm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🗼"
  },
  {
   "tr": "tünel",
@@ -33626,25 +34024,29 @@
   "tr": "tramvay",
   "en": "tram",
   "de": "Straßenbahn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚋"
  },
  {
   "tr": "metro",
   "en": "metro",
   "de": "U-Bahn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚇"
  },
  {
   "tr": "minibüs",
   "en": "van",
   "de": "Lieferwagen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚐"
  },
  {
   "tr": "itfaiye aracı",
   "en": "fire engine",
   "de": "Feuerwehrauto",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚒"
  },
  {
   "tr": "emniyet kemeri",
@@ -33656,7 +34058,8 @@
   "tr": "kask",
   "en": "helmet",
   "de": "Helm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛑️"
  },
  {
   "tr": "pedal",
@@ -33680,115 +34083,134 @@
   "tr": "pusula",
   "en": "compass",
   "de": "Kompass",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧭"
  },
  {
   "tr": "piknik",
   "en": "picnic",
   "de": "Picknick",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧺"
  },
  {
   "tr": "kamp yapmak",
   "en": "camping",
   "de": "Camping",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛺"
  },
  {
   "tr": "kayak",
   "en": "skiing",
   "de": "Skifahren",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛷️"
  },
  {
   "tr": "paten",
   "en": "skating",
   "de": "Schlittschuhlaufen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛸️"
  },
  {
   "tr": "sörf",
   "en": "surfing",
   "de": "Surfen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏄"
  },
  {
   "tr": "dalış",
   "en": "diving",
   "de": "Tauchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤿"
  },
  {
   "tr": "yelken",
   "en": "sailing",
   "de": "Segeln",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛵"
  },
  {
   "tr": "bisiklet sürme",
   "en": "cycling",
   "de": "Radfahren",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚴"
  },
  {
   "tr": "koşu (hafif)",
   "en": "jogging",
   "de": "Joggen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏃"
  },
  {
   "tr": "yoga",
   "en": "yoga",
   "de": "Yoga",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧘"
  },
  {
   "tr": "basketbol",
   "en": "basketball",
   "de": "Basketball",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏀"
  },
  {
   "tr": "tenis",
   "en": "tennis",
   "de": "Tennis",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎾"
  },
  {
   "tr": "voleybol",
   "en": "volleyball",
   "de": "Volleyball",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏐"
  },
  {
   "tr": "beyzbol",
   "en": "baseball",
   "de": "Baseball",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⚾"
  },
  {
   "tr": "golf",
   "en": "golf",
   "de": "Golf",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛳"
  },
  {
   "tr": "boks",
   "en": "boxing",
   "de": "Boxen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🥊"
  },
  {
   "tr": "güreş",
   "en": "wrestling",
   "de": "Ringen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤼"
  },
  {
   "tr": "yüzme",
   "en": "swimming",
   "de": "Schwimmen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏊"
  },
  {
   "tr": "maç",
@@ -33818,7 +34240,8 @@
   "tr": "madalya",
   "en": "medal",
   "de": "Medaille",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏅"
  },
  {
   "tr": "erkek torun",
@@ -33860,7 +34283,8 @@
   "tr": "ikiz",
   "en": "twin",
   "de": "Zwilling",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "👯"
  },
  {
   "tr": "sınıf arkadaşı",
@@ -33896,19 +34320,22 @@
   "tr": "sınıf",
   "en": "classroom",
   "de": "Klassenzimmer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🏫"
  },
  {
   "tr": "okul çantası",
   "en": "school bag",
   "de": "Schultasche",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎒"
  },
  {
   "tr": "kara tahta",
   "en": "blackboard",
   "de": "Tafel (schwarz)",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧑‍🏫"
  },
  {
   "tr": "tebeşir",
@@ -33932,13 +34359,15 @@
   "tr": "hesap makinesi",
   "en": "calculator",
   "de": "Taschenrechner",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🧮"
  },
  {
   "tr": "sözlük",
   "en": "dictionary",
   "de": "Wörterbuch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📚"
  },
  {
   "tr": "alıştırma defteri",
@@ -33950,13 +34379,15 @@
   "tr": "zil",
   "en": "bell",
   "de": "Glocke",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔔"
  },
  {
   "tr": "matematik",
   "en": "maths",
   "de": "Mathe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "➗"
  },
  {
   "tr": "alfabe",
@@ -33998,7 +34429,8 @@
   "tr": "çizgi film",
   "en": "cartoon",
   "de": "Zeichentrickfilm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📺"
  },
  {
   "tr": "başlık",
@@ -34028,7 +34460,8 @@
   "tr": "yazıcı",
   "en": "printer",
   "de": "Drucker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🖨️"
  },
  {
   "tr": "hoparlör",
@@ -34040,31 +34473,36 @@
   "tr": "kulaklık",
   "en": "headphones",
   "de": "Kopfhörer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎧"
  },
  {
   "tr": "mikrofon",
   "en": "microphone",
   "de": "Mikrofon",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎙️"
  },
  {
   "tr": "şarj aleti",
   "en": "charger",
   "de": "Ladegerät",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔌"
  },
  {
   "tr": "kablo",
   "en": "cable",
   "de": "Kabel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔌"
  },
  {
   "tr": "fiş",
   "en": "plug",
   "de": "Stecker",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🔌"
  },
  {
   "tr": "priz",
@@ -34082,7 +34520,8 @@
   "tr": "kumanda",
   "en": "remote control",
   "de": "Fernbedienung",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📺"
  },
  {
   "tr": "uygulama",
@@ -34094,13 +34533,15 @@
   "tr": "video",
   "en": "video",
   "de": "Video",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🎥"
  },
  {
   "tr": "selfie",
   "en": "selfie",
   "de": "Selfie",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🤳"
  },
  {
   "tr": "kısa mesaj",
@@ -34118,7 +34559,8 @@
   "tr": "kablosuz internet",
   "en": "wifi",
   "de": "WLAN",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "📶"
  },
  {
   "tr": "çevrimiçi",
@@ -34154,31 +34596,36 @@
   "tr": "gün doğumu",
   "en": "sunrise",
   "de": "Sonnenaufgang",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌅"
  },
  {
   "tr": "gün batımı",
   "en": "sunset",
   "de": "Sonnenuntergang",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌇"
  },
  {
   "tr": "gökkuşağı",
   "en": "rainbow",
   "de": "Regenbogen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌈"
  },
  {
   "tr": "gök gürültüsü",
   "en": "thunder",
   "de": "Donner",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⛈️"
  },
  {
   "tr": "şimşek",
   "en": "lightning",
   "de": "Blitz",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "⚡"
  },
  {
   "tr": "don",
@@ -34220,7 +34667,8 @@
   "tr": "roket",
   "en": "rocket",
   "de": "Rakete",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚀"
  },
  {
   "tr": "kıta",
@@ -34250,7 +34698,8 @@
   "tr": "orman (tropik)",
   "en": "jungle",
   "de": "Dschungel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌴"
  },
  {
   "tr": "gölet",
@@ -34286,13 +34735,15 @@
   "tr": "traktör",
   "en": "tractor",
   "de": "Traktor",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🚜"
  },
  {
   "tr": "tohum",
   "en": "seed",
   "de": "Samen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌱"
  },
  {
   "tr": "kök",
@@ -34316,19 +34767,22 @@
   "tr": "kaktüs",
   "en": "cactus",
   "de": "Kaktus",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌵"
  },
  {
   "tr": "gül",
   "en": "rose",
   "de": "Rose",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌹"
  },
  {
   "tr": "lale",
   "en": "tulip",
   "de": "Tulpe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌷"
  },
  {
   "tr": "papatya",
@@ -34340,19 +34794,22 @@
   "tr": "ayçiçeği",
   "en": "sunflower",
   "de": "Sonnenblume",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌻"
  },
  {
   "tr": "palmiye",
   "en": "palm",
   "de": "Palme",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌴"
  },
  {
   "tr": "çam",
   "en": "pine",
   "de": "Kiefer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🌲"
  },
  {
   "tr": "meşe",
@@ -34382,7 +34839,8 @@
   "tr": "deniz kabuğu",
   "en": "shell",
   "de": "Muschel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐚"
  },
  {
   "tr": "yüzgeç",
@@ -34400,7 +34858,8 @@
   "tr": "kanat",
   "en": "wing",
   "de": "Flügel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪽"
  },
  {
   "tr": "pençe",
@@ -34424,7 +34883,8 @@
   "tr": "yuva",
   "en": "nest",
   "de": "Nest",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪺"
  },
  {
   "tr": "kafes",
@@ -34442,13 +34902,15 @@
   "tr": "köpek yavrusu",
   "en": "puppy",
   "de": "Welpe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐶"
  },
  {
   "tr": "kedi yavrusu",
   "en": "kitten",
   "de": "Kätzchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐱"
  },
  {
   "tr": "buzağı",
@@ -34460,121 +34922,141 @@
   "tr": "civciv",
   "en": "chick",
   "de": "Küken",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐤"
  },
  {
   "tr": "eşek",
   "en": "donkey",
   "de": "Esel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🫏"
  },
  {
   "tr": "deve",
   "en": "camel",
   "de": "Kamel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐪"
  },
  {
   "tr": "zürafa",
   "en": "giraffe",
   "de": "Giraffe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦒"
  },
  {
   "tr": "su aygırı",
   "en": "hippo",
   "de": "Nilpferd",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦛"
  },
  {
   "tr": "gergedan",
   "en": "rhino",
   "de": "Nashorn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦏"
  },
  {
   "tr": "kanguru",
   "en": "kangaroo",
   "de": "Känguru",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦘"
  },
  {
   "tr": "panda",
   "en": "panda",
   "de": "Panda",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐼"
  },
  {
   "tr": "penguen",
   "en": "penguin",
   "de": "Pinguin",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐧"
  },
  {
   "tr": "fok",
   "en": "seal",
   "de": "Robbe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦭"
  },
  {
   "tr": "ahtapot",
   "en": "octopus",
   "de": "Krake",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐙"
  },
  {
   "tr": "yengeç",
   "en": "crab",
   "de": "Krabbe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦀"
  },
  {
   "tr": "denizanası",
   "en": "jellyfish",
   "de": "Qualle",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪼"
  },
  {
   "tr": "ıstakoz",
   "en": "lobster",
   "de": "Hummer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦞"
  },
  {
   "tr": "mürekkep balığı",
   "en": "squid",
   "de": "Tintenfisch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦑"
  },
  {
   "tr": "somon",
   "en": "salmon",
   "de": "Lachs",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐟"
  },
  {
   "tr": "ton balığı",
   "en": "tuna",
   "de": "Thunfisch",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐟"
  },
  {
   "tr": "kuğu",
   "en": "swan",
   "de": "Schwan",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦢"
  },
  {
   "tr": "güvercin",
   "en": "pigeon",
   "de": "Taube",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🕊️"
  },
  {
   "tr": "karga",
   "en": "crow",
   "de": "Krähe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐦‍⬛"
  },
  {
   "tr": "serçe",
@@ -34586,79 +35068,92 @@
   "tr": "martı",
   "en": "seagull",
   "de": "Möwe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🕊️"
  },
  {
   "tr": "tavus kuşu",
   "en": "peacock",
   "de": "Pfau",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦚"
  },
  {
   "tr": "hindi",
   "en": "turkey",
   "de": "Truthahn",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦃"
  },
  {
   "tr": "kaz",
   "en": "goose",
   "de": "Gans",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪿"
  },
  {
   "tr": "yarasa",
   "en": "bat",
   "de": "Fledermaus",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦇"
  },
  {
   "tr": "sincap",
   "en": "squirrel",
   "de": "Eichhörnchen",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐿️"
  },
  {
   "tr": "kirpi",
   "en": "hedgehog",
   "de": "Igel",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦔"
  },
  {
   "tr": "uğur böceği",
   "en": "ladybug",
   "de": "Marienkäfer",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐞"
  },
  {
   "tr": "sivrisinek",
   "en": "mosquito",
   "de": "Mücke",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦟"
  },
  {
   "tr": "solucan",
   "en": "worm",
   "de": "Wurm",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🪱"
  },
  {
   "tr": "salyangoz",
   "en": "snail",
   "de": "Schnecke",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐌"
  },
  {
   "tr": "eşek arısı",
   "en": "wasp",
   "de": "Wespe",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🐝"
  },
  {
   "tr": "dinozor",
   "en": "dinosaur",
   "de": "Dinosaurier",
-  "level": "A1"
+  "level": "A1",
+  "emoji": "🦖"
  },
  {
   "tr": "ordu",

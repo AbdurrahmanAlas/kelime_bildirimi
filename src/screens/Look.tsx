@@ -84,6 +84,11 @@ export function Look({ st, t, update, pro }: ScreenProps) {
           <Chip accent={t.accent} label="Çizgiler açık" on={st.showLines} onPress={() => update({ showLines: true })} />
           <Chip accent={t.accent} label="Çizgiler kapalı" on={!st.showLines} onPress={() => update({ showLines: false })} />
         </Row>
+        <View style={{ height: 12 }} />
+        <Row cols={2}>
+          <Chip accent={t.accent} label="Emoji açık 😀" on={st.showEmoji !== false} onPress={() => update({ showEmoji: true })} />
+          <Chip accent={t.accent} label="Emoji kapalı" on={st.showEmoji === false} onPress={() => update({ showEmoji: false })} />
+        </Row>
         <Text style={[l.label, { marginTop: 10 }]}>‹ › oklarına dokununca önceki / sıradaki kelime gelir. Cümleler yalnızca widget yeterince yüksekse görünür: widget'ı uzun basıp yukarı doğru büyüt. Cümle ve kelime sayısı İçerik sekmesinde.</Text>
       </Card>
 
