@@ -101,7 +101,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
           <View style={[s.dot, { backgroundColor: granted ? C.success : C.danger }]} />
           <Text style={s.statusText}>{granted ? 'Bildirim izni verildi' : 'Bildirim izni yok'}</Text>
         </View>
-        <Text style={s.small}>{st.enabled ? `${count} bildirim planlandı` : 'Bildirimler kapalı (Bugün sekmesinden aç)'}</Text>
+        <Text style={s.small}>{st.enabled ? (count > 0 ? 'Bildirimler açık ve planlandı' : 'Bildirimler açık, henüz planlanmadı') : 'Bildirimler kapalı (Bugün sekmesinden aç)'}</Text>
         <Text style={s.small}>
           Widget son yenileme: {widgetStamp ? new Date(widgetStamp).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : 'henüz yok'}
         </Text>

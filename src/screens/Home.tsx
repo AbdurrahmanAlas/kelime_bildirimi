@@ -85,7 +85,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         <View style={h.rowBetween}>
           <View style={{ flex: 1, paddingRight: 12 }}>
             <Text style={h.rowTitle}>Bildirim</Text>
-            <Text style={h.rowHint}>{st.enabled ? `Açık · ${count} bildirim planlandı` : 'Kapalı'}</Text>
+            <Text style={h.rowHint}>{st.enabled ? count > 0 ? `Açık · ${interval}'de bir · ${String(st.startHour).padStart(2, '0')}:00-${String(st.endHour % 24).padStart(2, '0')}:00` : 'Açık · henüz planlanmadı' : 'Kapalı'}</Text>
           </View>
           <Switch value={st.enabled} onValueChange={(enabled) => update({ enabled })}
             trackColor={{ true: t.accent, false: 'rgba(255,255,255,0.2)' }} thumbColor="#fff" />
