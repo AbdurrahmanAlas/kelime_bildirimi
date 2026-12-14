@@ -1,6 +1,6 @@
 import { Settings } from './storage';
-import { Example, Lang, Word, exampleFor, exampleLangs, tx } from './words';
-import { MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE } from './appearance';
+import { Example, Lang, Word, exampleFor, exampleLangs, tx, txs } from './words';
+import { MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, ROW_MIN_FIT, fitScale } from './appearance';
 
 export const EX_SIZE = 15;      // örnek cümle yazı boyutu
 const EX_CHAR_W = 0.52;         // normal yazıda ortalama karakter genişliği
@@ -43,7 +43,13 @@ export function planLayout(words: Word[], s: Settings, room: number, heightDp: n
   const items: PlanItem[] = [];
   let used = 0;
   for (let i = 0; i < words.length; i++) {
-    const wh = i === 0 ? newestH : olderH;
+    // Uzun kelime satıra sığmıyorsa widget onu alt alta yazar; yüksekliği ona göre hesapla.
+    const sc = i === 0 ? 1 : 0.6;
+    const asRow = row && fitScale(
+      s.langs.map((l, idx) => ({ text: txs(words[i], l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * sc })),
+      k, room, 15 * Math.max(0, s.langs.length - 1),
+    ) >= ROW_MIN_FIT;
+    const wh = asRow ? (i === 0 ? newestH : olderH) : (i === 0 ? full : full * 0.6 + 8);
     if (i > 0 && used + wh > hRoom) break;
     let example: Example | null = null;
     let exH = 0;

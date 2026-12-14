@@ -2,7 +2,7 @@ import React from 'react';
 import { FlexWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
 import { Example, Word, exampleLangs, tx, txs } from '../words';
-import { ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
+import { ROW_MIN_FIT, ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
 import { exampleSize, isPhrase, phraseLines, planLayout } from '../layoutPlan';
 
 type Hex = `#${string}`;
@@ -57,13 +57,14 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
     const fade = newest ? '' : i === 1 ? 'CC' : '99';
     const color = (l: string) => `${langColor(settings, l as any)}${fade}` as Hex;
 
-    if (row) {
-      const sep = lines ? 1 : 0;
-      const gap = (14 + sep) * Math.max(0, langs.length - 1);
-      const fit = fitScale(
-        langs.map((l, idx) => ({ text: txs(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
-        k, room, gap,
-      );
+    const sep = lines ? 1 : 0;
+    const gap = (14 + sep) * Math.max(0, langs.length - 1);
+    const fit = fitScale(
+      langs.map((l, idx) => ({ text: txs(word, l), size: (idx === 0 ? ROW_MAIN_SIZE : ROW_REST_SIZE) * scale })),
+      k, room, gap,
+    );
+    // Satırda yazılar çok küçülecekse (uzun kelime) bu kelimeyi alt alta yaz: daha büyük ve okunaklı kalır.
+    if (row && fit >= ROW_MIN_FIT) {
       const h = Math.round(ROW_MAIN_SIZE * k * scale * fit * 1.1);
       return (
         <FlexWidget

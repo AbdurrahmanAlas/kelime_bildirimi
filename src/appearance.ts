@@ -51,8 +51,11 @@ export function textRoom(widthDp: number, showArrows: boolean): number {
 }
 
 /** Satırdaki yazıların toplam tahmini genişliği, mevcut alana göre en fazla 1, en az 0.45 çarpan döner. */
+/** Satır düzeninde bundan fazla küçülmesi gerekiyorsa kelime alt alta yazılır. */
+export const ROW_MIN_FIT = 0.6;
+
 export function fitScale(parts: { text: string; size: number }[], k: number, room: number, gap = 0): number {
   const need = parts.reduce((a, x) => a + CHAR_W * x.size * k * x.text.length, 0);
   const avail = Math.max(30, room - gap);
-  return Math.max(0.45, Math.min(1, avail / Math.max(need, 1)));
+  return Math.max(0.35, Math.min(1, avail / Math.max(need, 1)));
 }
