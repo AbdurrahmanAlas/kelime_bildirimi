@@ -29,6 +29,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
     Animated.spring(anim, { toValue: 1, friction: 7, tension: 60, useNativeDriver: true }).start();
   }, [w?.en, anim]);
 
+  const [hideSaver, setHideSaver] = useState(false);
   const [widgetCount, setWidgetCount] = useState(0);
   const loadWidgets = useCallback(async () => {
     if (Platform.OS !== 'android') return;
@@ -56,20 +57,6 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
     <>
       <ScreenHeader emoji="🌞" title={greeting} subtitle="Bugünün kelimeleri hazır" />
 
-      {lowPower && Platform.OS === 'android' && (
-        <View style={h.warn}>
-          <Text style={h.warnTitle}>🔋 Pil tasarrufu açık</Text>
-          <Text style={h.warnText}>Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelime Pop'a izin ver.</Text>
-          <View style={[h.rowBetween, { marginTop: 10, gap: 10 }]}>
-            <Pressable style={[h.pill, { backgroundColor: t.accent }]} onPress={() => openBatterySaverSettings()}>
-              <Text style={h.pillText}>Pil tasarrufunu kapat</Text>
-            </Pressable>
-            <Pressable style={[h.pill, { backgroundColor: 'rgba(255,255,255,0.14)' }]} onPress={() => openBatterySettings()}>
-              <Text style={h.pillText}>Uygulamaya izin ver</Text>
-            </Pressable>
-          </View>
-        </View>
-      )}
 
       <Animated.View style={{ opacity: anim, transform: [{ scale: anim.interpolate({ inputRange: [0, 1], outputRange: [0.95, 1] }) }] }}>
       <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
@@ -147,6 +134,21 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
           </Pressable>
         </View>
       </Card>
+
+      {lowPower && !hideSaver && Platform.OS === 'android' && (
+        <View style={h.warn}>
+          <View style={h.rowBetween}><Text style={h.warnTitle}>🔋 Pil tasarrufu açık</Text><Pressable onPress={() => setHideSaver(true)} hitSlop={12}><Text style={h.warnText}>Gizle ✕</Text></Pressable></View>
+          <Text style={h.warnText}>Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelime Pop'a izin ver.</Text>
+          <View style={[h.rowBetween, { marginTop: 10, gap: 10 }]}>
+            <Pressable style={[h.pill, { backgroundColor: t.accent }]} onPress={() => openBatterySaverSettings()}>
+              <Text style={h.pillText}>Pil tasarrufunu kapat</Text>
+            </Pressable>
+            <Pressable style={[h.pill, { backgroundColor: 'rgba(255,255,255,0.14)' }]} onPress={() => openBatterySettings()}>
+              <Text style={h.pillText}>Uygulamaya izin ver</Text>
+            </Pressable>
+          </View>
+        </View>
+      )}
 
       {!pro && (
         <Pressable onPress={onBuy}>
