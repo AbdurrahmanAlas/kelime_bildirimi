@@ -59,7 +59,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
 
 
       <Animated.View style={{ opacity: anim, transform: [{ scale: anim.interpolate({ inputRange: [0, 1], outputRange: [0.95, 1] }) }] }}>
-      <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
+      <LinearGradient colors={['#4B5B8C', '#2B2F55', '#7A4A66']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.hero}>
         <View style={h.heroOrb} />
         <View style={h.heroOrb2} />
         <Animated.Text style={[h.heroEmoji, { transform: [{ translateY: anim.interpolate({ inputRange: [0, 1], outputRange: [10, 0] }) }, { rotate: '-8deg' }] }]}>{st.levels.includes('DAILY') ? '💬' : '📖'}</Animated.Text>
