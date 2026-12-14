@@ -3,6 +3,7 @@ import { Alert, Switch, Text, View } from 'react-native';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { levelsPatch } from '../levelChange';
+import { poolFor } from '../wordPicker';
 import { getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
 import { Card, Chip, Row, ScreenHeader, Segmented, Stepper } from '../ui';
@@ -27,7 +28,9 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
     const has = st.langs.includes(code);
     if (has && st.langs.length <= 2) return Alert.alert('En az 2 dil seçmelisin');
     if (!has && st.langs.length >= 5) return Alert.alert('En fazla 5 dil seçebilirsin');
-    update({ langs: has ? st.langs.filter((l) => l !== code) : [...st.langs, code] });
+    const langs = has ? st.langs.filter((l) => l !== code) : [...st.langs, code];
+    if (poolFor({ ...st, langs }).length === 0) return Alert.alert('Kelime kalmıyor', 'Bu dil kombinasyonunda seçili seviyelerde hiç kelime yok (İspanyolca, Fransızca ve Arapça her seviyede bulunmaz). Önce A1, A2 veya B1 seviyesini seç.');
+    update({ langs });
   };
   const setPrimary = (code: Lang) => update({ langs: [code, ...st.langs.filter((l) => l !== code)] });
 
@@ -57,7 +60,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr' || l === 'ar')
           ? 'İspanyolca, Fransızca ve Arapça seçiliyken yalnızca çevirisi hazır olanlar gelir. Arapça şimdilik A1-B1 seviyelerinin yaygın kelimelerinde var; diğerleri zamanla eklenir.'
           : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : `Ücretsiz pakette A1'den ${getFree('A1')}, A2'den ${getFree('A2')} kelime açık. 🔒 ve kısmen kilitli seviyeler Pro ile tamamen açılır.`}>
-        <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
+        <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); if (poolFor({ ...st, ...r.patch }).length === 0) { Alert.alert('Kelime kalmıyor', 'Seçili dillerde bu seviyelerde kelime yok. Arapça, İspanyolca ve Fransızca için A1-B1 seviyelerini seç ya da bu dilleri kapat.'); return; } update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
         {admin && <AdminFreeCount accent={t.accent} onChange={onAdminChange} />}
       </Card>
 
