@@ -27,7 +27,7 @@ STY = {
     'Y': ((255, 238, 100), (255, 178, 0), (205, 120, 0), (170, 10, 80)),
     'B': ((190, 235, 255), (90, 190, 250), (30, 120, 200), (10, 60, 140)),
 }
-ITEMS = [('E', 350, 350, 400, -5, 0, 'W'), ('U', 685, 375, 390, 5, 1, 'Y'), ('D', 520, 655, 395, -2, 0, 'B')]
+ITEMS = [('E', 395, 370, 400, -5, 0, 'W'), ('U', 645, 385, 390, 5, 1, 'Y'), ('D', 520, 660, 395, -2, 0, 'B')]
 FSZ = 0.74
 
 def bubble(ch, w, rot, style, flip):
@@ -81,25 +81,41 @@ def fit(img, target, mode='RGBA'):
     out.paste(im, (int(S / 2 - cx), int(S / 2 - cy)))
     return out
 
+import numpy as np
+_a = np.argwhere(np.array(SHP) > 127)[:, ::-1].astype(float)  # x,y
+_c = _a.mean(0)
+for _i in range(300):  # kucuk cevreleyen daire merkezi (Badoiu-Clarkson)
+    _far = _a[np.argmax(((_a - _c) ** 2).sum(1))]
+    _c = _c + (_far - _c) / (_i + 2)
+RAD = float(np.sqrt(((_a - _c) ** 2).sum(1).max()))
+
+def fitc(img, radius, mode='RGBA'):
+    """cluster'in en uzak noktasi merkezden 'radius' px olacak sekilde ortalar"""
+    s = radius / RAD
+    im = img.resize((int(C * s), int(C * s)), Image.LANCZOS)
+    out = Image.new(mode, (S, S), (0, 0, 0, 0) if mode == 'RGBA' else 0)
+    out.paste(im, (int(S / 2 - _c[0] * s), int(S / 2 - _c[1] * s)))
+    return out
+
 def mono(target):
     a = ImageChops.subtract(SHP, TXT.point(lambda v: 255 if v > 60 else 0))
-    return fit(a, target, 'L')
+    return fitc(a, target, 'L')
 
 bg = grad((S, S))
 def with_bg(target):
     full = bg.convert('RGBA')
     sparkle(full, 880, 130, 52); sparkle(full, 935, 210, 24); sparkle(full, 110, 905, 40)
-    full.alpha_composite(fit(LAY, target))
+    full.alpha_composite(fitc(LAY, target))
     return full
 
-full = with_bg(790)
+full = with_bg(400)
 full.convert('RGB').save('assets/icon.png')
 bg.save('assets/android-icon-background.png')
-fit(LAY, 560).save('assets/android-icon-foreground.png')
-m = Image.new('RGBA', (S, S), (0, 0, 0, 255)); m.putalpha(mono(560)); m.save('assets/android-icon-monochrome.png')
-fit(LAY, 820).save('assets/splash-icon.png')
+fitc(LAY, 305).save('assets/android-icon-foreground.png')
+m = Image.new('RGBA', (S, S), (0, 0, 0, 255)); m.putalpha(mono(305)); m.save('assets/android-icon-monochrome.png')
+fitc(LAY, 420).save('assets/splash-icon.png')
 full.convert('RGB').resize((48, 48), Image.LANCZOS).save('assets/favicon.png')
-na = mono(1000).resize((96, 96), Image.LANCZOS)
+na = mono(470).resize((96, 96), Image.LANCZOS)
 n = Image.new('RGBA', (96, 96), (255, 255, 255, 255)); n.putalpha(na); n.save('assets/notification-icon.png')
 full.convert('RGB').resize((512, 512), Image.LANCZOS).save('store/play-icon-512.png')
 # feature graphic
