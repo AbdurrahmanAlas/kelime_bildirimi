@@ -1,7 +1,7 @@
 import React from 'react';
 import type { WidgetTaskHandlerProps } from 'react-native-android-widget';
 import { bumpOffset, getOffset, loadSettings, setWidgetStamp } from '../storage';
-import { loadPro } from '../proStore';
+import { loadAccess } from '../trial';
 import { setProFlag } from '../entitlement';
 import { loadCachedConfig } from '../remoteConfig';
 import { recentWords } from '../wordPicker';
@@ -18,7 +18,7 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
     else return;
   }
 
-  setProFlag(await loadPro());
+  setProFlag(await loadAccess());
   await loadCachedConfig();
   const settings = await loadSettings();
   const offset = await getOffset();

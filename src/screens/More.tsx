@@ -11,6 +11,7 @@ import { Card, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
 import { AdBanner } from '../ads';
+import { useTrialLeft } from '../trial';
 import appJson from '../../app.json';
 
 const PRIVACY = `Gizlilik Politikası
@@ -28,6 +29,8 @@ Kelime Pop, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
 export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
+  const trialLeft = useTrialLeft();
+  const realPro = pro && trialLeft === 0;
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [taps, setTaps] = useState(0);
   const [keepOn, setKeepOn] = useState(keepAliveIsOn());
@@ -42,9 +45,9 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
     <>
       <ScreenHeader emoji="⚙️" title="Ayarlar" subtitle="Bildirim durumu, satın alma ve uygulama bilgisi" />
 
-      <Card icon="diamond" title={pro ? 'Kelime Pro · Aktif' : 'Kelime Pro'}
-        hint={pro ? 'Desteğin için teşekkürler! Tüm seviyeler açık, reklam yok.' : (prices.yearly ? 'Ömür boyu tek seferlik ödeme ya da yıllık abonelik. Seçimi sen yaparsın.' : 'Tek seferlik ödeme, abonelik yok. Kalıcı olarak açılır.')}>
-        {!pro && (
+      <Card icon="diamond" title={realPro ? 'Kelime Pro · Aktif' : 'Kelime Pro'}
+        hint={realPro ? 'Desteğin için teşekkürler! Tüm seviyeler açık, reklam yok.' : (prices.yearly ? 'Ömür boyu tek seferlik ödeme ya da yıllık abonelik. Seçimi sen yaparsın.' : 'Tek seferlik ödeme, abonelik yok. Kalıcı olarak açılır.')}>
+        {!realPro && (
           <View style={s.perks}>
             <Text style={s.perk}>✓ Tüm {WORDS.length} kelime ve cümle, örnek cümleleriyle</Text>
             <Text style={s.perk}>✓ A1 ve A2'nin tamamı, B1, B2, C1, C2, YDS, IELTS</Text>
@@ -54,7 +57,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
             <Text style={s.perkFree}>Ücretsiz paket: A1'den {getFree('A1')} ve A2'den {getFree('A2')} kelime (toplam {freeTotal()}), reklamlı.</Text>
           </View>
         )}
-        {!pro && (
+        {!realPro && (
           <View style={s.btnRow}>
             <Pressable style={[s.btnPrimary, { backgroundColor: t.accent }]} onPress={onBuyLifetime}>
               <Text style={s.btnPrimaryText}>{prices.lifetime ? `Ömür boyu Pro · ${prices.lifetime}` : "Ömür boyu Pro"}</Text>

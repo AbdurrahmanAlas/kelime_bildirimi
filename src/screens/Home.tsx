@@ -6,6 +6,7 @@ import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome } from '../widget/pin';
 import { AdBanner, RewardCard } from '../ads';
+import { useTrialLeft } from '../trial';
 import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx, emojiPrefix } from '../words';
 import { C } from '../theme';
 import { wordAt } from '../wordPicker';
@@ -17,6 +18,8 @@ export type Tab = 'home' | 'content' | 'look' | 'words' | 'more';
 
 /** "Bugün" ekranı: şu anki kelime + bildirim/widget anahtarları. Ayarlar İçerik ve Görünüm sekmelerinde. */
 export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: ScreenProps & { count: number; goTo: (tab: Tab) => void; lowPower: boolean }) {
+  const trialLeft = useTrialLeft();
+  const realPro = pro && trialLeft === 0;
   const w = wordAt(new Date(), st);
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const hour = new Date().getHours();
@@ -150,7 +153,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </View>
       )}
 
-      {!pro && (
+      {!realPro && (
         <Pressable onPress={onBuy}>
           <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.proCard}>
             <Text style={h.proTitle}>💎 Kelime Pro</Text>

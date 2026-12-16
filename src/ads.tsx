@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { Alert, Pressable, Text, View } from 'react-native';
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ADMIN_ENABLED } from './admin';
 import mobileAds, { AdEventType, AdsConsent, BannerAd, BannerAdSize, RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
 import { ADMOB_BANNER_ID, ADMOB_REWARDED_ID, USE_TEST_ADS } from './config';
 import { C } from './theme';
+import { HOUR, MAX_HOURS, REWARD_HOURS, grantTrial, useTrialLeft } from './trial';
 
 let initPromise: Promise<boolean> | null = null;
 
@@ -22,33 +22,6 @@ export function initAds(): Promise<boolean> {
     })();
   }
   return initPromise;
-}
-
-// ── Ödüllü reklam: izleyen kullanıcıya 1 saat reklamsız kullanım ─────────────
-const AD_FREE_KEY = 'adFreeUntil';
-const HOUR = 3600000;
-const MAX_AHEAD = 3 * HOUR; // üst üste en fazla 3 saat biriktirilebilir
-let adFreeUntil = 0;
-const listeners = new Set<() => void>();
-const notify = () => listeners.forEach((f) => f());
-AsyncStorage.getItem(AD_FREE_KEY).then((v) => { adFreeUntil = parseInt(v ?? '0', 10) || 0; notify(); }).catch(() => {});
-
-/** Reklamsız sürenin kalan milisaniyesi (0 = reklamlar açık). Süre dolunca kendiliğinden güncellenir. */
-export function useAdFreeLeft(): number {
-  const [, force] = useState(0);
-  useEffect(() => {
-    const f = () => force((n) => n + 1);
-    listeners.add(f);
-    const id = setInterval(f, 20000);
-    return () => { listeners.delete(f); clearInterval(id); };
-  }, []);
-  return Math.max(0, adFreeUntil - Date.now());
-}
-
-async function grantAdFree() {
-  adFreeUntil = Math.min(Math.max(Date.now(), adFreeUntil) + HOUR, Date.now() + MAX_AHEAD);
-  try { await AsyncStorage.setItem(AD_FREE_KEY, String(adFreeUntil)); } catch {}
-  notify();
 }
 
 /** Ödüllü reklamı yükler ve gösterir. İzleme tamamlanırsa true döner. */
@@ -71,27 +44,30 @@ function showRewarded(): Promise<boolean> {
   });
 }
 
-/** "Reklam izle, 1 saat reklamsız" kartı. Pro kullanıcıya görünmez. */
+/** "Reklam izle, 8 saat tüm seviyeler + reklamsız" kartı. Gerçek Pro kullanıcıya görünmez. */
 export function RewardCard({ pro }: { pro: boolean }) {
-  const left = useAdFreeLeft();
+  const left = useTrialLeft();
   const [busy, setBusy] = useState(false);
-  if (pro) return null;
-  const mins = Math.ceil(left / 60000);
+  if (pro && left === 0) return null; // gerçek Pro
+  const hrs = Math.floor(left / HOUR), mins = Math.floor((left % HOUR) / 60000);
+  const full = left >= (MAX_HOURS - 0.05) * HOUR;
   const onPress = async () => {
-    if (busy) return;
+    if (busy || full) return;
     setBusy(true);
     const ok = await showRewarded();
     setBusy(false);
-    if (ok) { await grantAdFree(); Alert.alert('Teşekkürler 🎉', '1 saat boyunca reklam görmeyeceksin.'); }
+    if (ok) { await grantTrial(); Alert.alert('Teşekkürler 🎉', `${REWARD_HOURS} saat boyunca tüm seviyeler açık, reklam yok.`); }
     else Alert.alert('Reklam hazır değil', 'Şu an gösterilecek reklam bulunamadı. Biraz sonra tekrar dene.');
   };
   return (
-    <Pressable onPress={onPress} disabled={busy} style={{ backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, borderRadius: 18, padding: 14, marginBottom: 14, opacity: busy ? 0.6 : 1 }}>
+    <Pressable onPress={onPress} disabled={busy || full} style={{ backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, borderRadius: 18, padding: 14, marginBottom: 14, opacity: busy ? 0.6 : 1 }}>
       <Text style={{ color: C.text, fontSize: 15, fontWeight: '800' }}>
-        {left > 0 ? `✨ Reklamsızsın · ${mins} dk kaldı` : '▶️ Reklam izle, 1 saat reklamsız kullan'}
+        {left > 0 ? `🔓 Tüm seviyeler açık · ${hrs} sa ${mins} dk kaldı` : `▶️ Reklam izle, ${REWARD_HOURS} saat tüm seviyeler açık`}
       </Text>
       <Text style={{ color: C.muted, fontSize: 13, marginTop: 4 }}>
-        {left > 0 ? 'Süre dolmadan bir reklam daha izleyip süreyi uzatabilirsin.' : busy ? 'Reklam yükleniyor...' : 'Kısa bir reklam izle, 1 saat boyunca uygulamada reklam çıkmasın.'}
+        {full ? 'En fazla süredesin. Süre azalınca tekrar izleyebilirsin.'
+          : left > 0 ? `Bir reklam daha izle, ${REWARD_HOURS} saat daha ekle (en fazla ${MAX_HOURS} saat).`
+          : busy ? 'Reklam yükleniyor...' : 'B1-C2, YDS, IELTS ve günlük konuşma açılır, reklam çıkmaz. Bildirim ve widget da yeni kelimelerle gelir.'}
       </Text>
     </Pressable>
   );
@@ -102,13 +78,12 @@ export function AdBanner({ pro }: { pro: boolean }) {
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
   const [err, setErr] = useState('');
-  const adFreeLeft = useAdFreeLeft();
 
   useEffect(() => {
     if (!pro) initAds().then(setReady);
   }, [pro]);
 
-  if (pro || adFreeLeft > 0) return null;
+  if (pro) return null;
   // Test APK'sında (yönetici modu açık derleme) reklam yüklenemezse nedenini göster.
   if (ADMIN_ENABLED && (failed)) return <Text style={{ color: '#ffb4a8', fontSize: 12, textAlign: 'center', marginVertical: 8 }}>Reklam yüklenemedi: {err}</Text>;
   if (!ready || failed) return null;

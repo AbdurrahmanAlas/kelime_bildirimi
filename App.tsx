@@ -16,6 +16,7 @@ import { loadAdmin, setAdmin } from './src/proStore';
 import * as Battery from 'expo-battery';
 import { fetchRemoteConfig, loadCachedConfig } from './src/remoteConfig';
 import { setProFlag } from './src/entitlement';
+import { loadAccess, subscribeTrial, trialActive } from './src/trial';
 import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
 import { Look } from './src/screens/Look';
@@ -113,7 +114,7 @@ function Main() {
     (async () => {
       // Pro durumu, kelime seçiminden önce bilinmeli (ilk bildirim planı doğru havuzdan yapılsın).
       setAdminState(await loadAdmin());
-      const p = await loadPro();
+      const p = await loadAccess();
       proRef.current = p;
       setProFlag(p);
       setPro(p);
@@ -132,11 +133,16 @@ function Main() {
     const sub = AppState.addEventListener('change', (a) => {
       if (a !== 'active') return;
       refreshStatus();
+      recheck();
       // Uygulama açılınca widget da güncel kelimeyle yenilenir
       if (readyRef.current) { refreshWidgets(stRef.current); applyRemote(); }
     });
+    // Ödüllü reklamla verilen süreli erişim: verilince ya da dolunca kelime havuzu yenilenir
+    const recheck = async () => { if (readyRef.current) applyPro(await loadAccess()); };
+    const unTrial = subscribeTrial(recheck);
+    const trialTimer = setInterval(recheck, 60000);
     let cleanup = () => {};
-    initBilling(async () => { applyPro(await loadPro()); }).then((b) => { setPrices(b.prices); cleanup = b.cleanup; });
+    initBilling(async () => { applyPro(await loadAccess()); }).then((b) => { setPrices(b.prices); cleanup = b.cleanup; });
     // Pil tasarrufu: açılıp kapanınca uyarı gösterilir; kapanınca widget ve bildirimler hemen toparlanır
     let lowSub: { remove: () => void } | null = null;
     Battery.isLowPowerModeEnabledAsync().then(setLowPower).catch(() => {});
@@ -146,7 +152,7 @@ function Main() {
         if (!lowPowerMode && readyRef.current) { refreshWidgets(stRef.current); rescheduleAll(stRef.current); }
       });
     } catch {}
-    return () => { sub.remove(); cleanup(); lowSub?.remove(); };
+    return () => { sub.remove(); cleanup(); lowSub?.remove(); unTrial(); clearInterval(trialTimer); };
   }, [refreshStatus, applyPro, applyRemote]);
 
   const update = useCallback(async (patch: Partial<Settings>) => {
@@ -197,11 +203,11 @@ function Main() {
   const onAdmin = async (on: boolean) => {
     await setAdmin(on);
     setAdminState(on);
-    await applyPro(await loadPro());
+    await applyPro(await loadAccess());
   };
   const onRestore = async () => {
     const ok = await restorePro();
-    await applyPro(ok);
+    await applyPro(ok || trialActive());
     Alert.alert(ok ? 'Satın alımın geri yüklendi' : 'Geri yüklenecek satın alım bulunamadı');
   };
 
