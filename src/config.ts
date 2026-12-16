@@ -10,6 +10,9 @@ export const USE_TEST_ADS = process.env.EXPO_PUBLIC_TEST_ADS === '1';
 /** AdMob'daki gerçek banner reklam birimi kimliği (örn. ca-app-pub-XXXX/YYYY). */
 export const ADMOB_BANNER_ID = 'ca-app-pub-1392122152642745/7892040563';
 
+/** AdMob'daki ödüllü reklam birimi kimliği (reklam izle, 1 saat reklamsız). */
+export const ADMOB_REWARDED_ID = 'ca-app-pub-1392122152642745/1093061440';
+
 /** Play Console'da oluşturacağın tek seferlik ürünün kimliği ("Kelime Pro": tüm seviyeler + reklamsız). */
 export const PRO_SKU = 'kelime_pro';
 

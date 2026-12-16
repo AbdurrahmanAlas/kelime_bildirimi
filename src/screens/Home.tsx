@@ -5,7 +5,7 @@ import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, T
 import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome } from '../widget/pin';
-import { AdBanner } from '../ads';
+import { AdBanner, RewardCard } from '../ads';
 import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx, emojiPrefix } from '../words';
 import { C } from '../theme';
 import { wordAt } from '../wordPicker';
@@ -159,6 +159,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </Pressable>
       )}
 
+      <RewardCard pro={pro} />
       <AdBanner pro={pro} />
     </>
   );
