@@ -1,0 +1,180 @@
+desertification|Desertification threatens farmland.|Çölleşme tarım arazilerini tehdit ediyor.
+ozone layer|The ozone layer protects us from the sun.|Ozon tabakası bizi güneşten korur.
+recycling bin|Put the bottles in the recycling bin.|Şişeleri geri dönüşüm kutusuna at.
+water shortage|The region suffers from water shortage.|Bölge su sıkıntısı çekiyor.
+nuclear power|Some countries rely on nuclear power.|Bazı ülkeler nükleer enerjiye dayanır.
+geothermal|Geothermal energy comes from the earth.|Jeotermal enerji yerin altından gelir.
+biofuel|Biofuel is made from plants.|Biyoyakıt bitkilerden yapılır.
+oil spill|The oil spill harmed the birds.|Petrol sızıntısı kuşlara zarar verdi.
+acid rain|Acid rain damages forests.|Asit yağmuru ormanlara zarar verir.
+smog|Smog covers the city in winter.|Kışın duman sis şehri kaplar.
+overfishing|Overfishing reduces fish stocks.|Aşırı avlanma balık stoklarını azaltır.
+poaching|Poaching threatens elephants.|Kaçak avcılık filleri tehdit ediyor.
+reforestation|Reforestation helps the climate.|Yeniden ağaçlandırma iklime yardımcı olur.
+flood defense|The city built a flood defense.|Şehir bir taşkın koruması yaptı.
+volcanic eruption|The volcanic eruption closed airports.|Yanardağ patlaması havalimanlarını kapattı.
+heatwave|A heatwave hit the country.|Ülkeyi bir sıcak hava dalgası vurdu.
+cold snap|A cold snap is expected tonight.|Bu gece ani soğuma bekleniyor.
+barometer|The barometer is falling.|Barometre düşüyor.
+contagious|The flu is very contagious.|Grip çok bulaşıcıdır.
+physiotherapy|She goes to physiotherapy twice a week.|Haftada iki kez fizik tedaviye gidiyor.
+mental health|Mental health matters.|Ruh sağlığı önemlidir.
+anxiety disorder|He is treated for an anxiety disorder.|Anksiyete bozukluğu için tedavi görüyor.
+withdrawal|Withdrawal can be painful.|Yoksunluk acı verici olabilir.
+side effect|The drug has a side effect.|İlacın bir yan etkisi var.
+dosage|Follow the correct dosage.|Doğru dozu uygula.
+overdose|An overdose can kill.|Aşırı doz öldürebilir.
+placebo|Half the group received a placebo.|Grubun yarısına plasebo verildi.
+clinical trial|The vaccine is in a clinical trial.|Aşı klinik deney aşamasında.
+death rate|The death rate has fallen.|Ölüm oranı düştü.
+health insurance|Do you have health insurance?|Sağlık sigortan var mı?
+waiting list|The waiting list is long.|Bekleme listesi uzun.
+general practitioner|See your general practitioner first.|Önce aile hekimine görün.
+specialist|The specialist examined him.|Uzman doktor onu muayene etti.
+ward|The ward is on the second floor.|Koğuş ikinci katta.
+intensive care|He is in intensive care.|Yoğun bakımda.
+blood donor|She is a regular blood donor.|Düzenli bir kan bağışçısı.
+organ transplant|He needs an organ transplant.|Organ nakline ihtiyacı var.
+stem cell|Stem cells can become any cell.|Kök hücreler her hücreye dönüşebilir.
+DNA|DNA carries genetic information.|DNA genetik bilgiyi taşır.
+mutation|The virus has a new mutation.|Virüsün yeni bir mutasyonu var.
+antibody|The body makes antibodies.|Vücut antikor üretir.
+virus strain|A new virus strain appeared.|Yeni bir virüs türü ortaya çıktı.
+disinfectant|Use a disinfectant on the table.|Masada dezenfektan kullan.
+sterile|The tools must be sterile.|Aletler steril olmalı.
+machine learning|Machine learning improves search results.|Makine öğrenmesi arama sonuçlarını iyileştirir.
+robotics|She studies robotics.|Robotik okuyor.
+virtual reality|We tried a virtual reality game.|Bir sanal gerçeklik oyunu denedik.
+augmented reality|Augmented reality adds images to the world.|Artırılmış gerçeklik dünyaya görüntü ekler.
+blockchain|Blockchain records transactions safely.|Blok zinciri işlemleri güvenle kaydeder.
+cryptocurrency|He invested in cryptocurrency.|Kripto paraya yatırım yaptı.
+data mining|Data mining finds patterns.|Veri madenciliği örüntüleri bulur.
+digital footprint|Your digital footprint lasts forever.|Dijital ayak izin sonsuza kadar kalır.
+online banking|I use online banking daily.|Her gün internet bankacılığı kullanıyorum.
+streaming|Streaming replaced DVDs.|Akış DVD'lerin yerini aldı.
+podcast|I listen to a podcast on the bus.|Otobüste bir podcast dinliyorum.
+wearable|The wearable tracks my steps.|Giyilebilir cihaz adımlarımı sayar.
+3D printing|3D printing makes custom parts.|3D baskı özel parçalar üretir.
+nanotechnology|Nanotechnology works on a tiny scale.|Nanoteknoloji çok küçük ölçekte çalışır.
+biotechnology|Biotechnology creates new medicines.|Biyoteknoloji yeni ilaçlar üretir.
+GPS|The GPS shows the way.|GPS yolu gösterir.
+microchip|The pet has a microchip.|Evcil hayvanda mikroçip var.
+semiconductor|Semiconductors power phones.|Yarı iletkenler telefonlara güç verir.
+fiber optic|Fiber optic cables carry fast internet.|Fiber optik kablolar hızlı internet taşır.
+cloud computing|Cloud computing lowers costs.|Bulut bilişim maliyeti düşürür.
+open source|The code is open source.|Kod açık kaynaklı.
+app store|Download it from the app store.|Uygulama mağazasından indir.
+software update|A software update is available.|Bir yazılım güncellemesi var.
+backup|Make a backup of your files.|Dosyalarının yedeğini al.
+upload|Upload the photo to the site.|Fotoğrafı siteye yükle.
+phishing|Phishing emails steal passwords.|Oltalama e-postaları şifre çalar.
+spam|My inbox is full of spam.|Gelen kutum spamla dolu.
+identity theft|Identity theft is rising.|Kimlik hırsızlığı artıyor.
+cyberbullying|Cyberbullying hurts teenagers.|Siber zorbalık gençleri yaralar.
+screen time|Limit your screen time.|Ekran süreni sınırla.
+curriculum vitae|Attach your curriculum vitae.|Özgeçmişini ekle.
+job interview|I have a job interview tomorrow.|Yarın bir iş görüşmem var.
+work experience|She has five years of work experience.|Beş yıllık iş deneyimi var.
+career ladder|He climbed the career ladder fast.|Kariyer merdiveninde hızla yükseldi.
+job security|Teachers have job security.|Öğretmenlerin iş güvencesi var.
+working hours|Working hours are nine to five.|Çalışma saatleri dokuzdan beşe.
+freelancer|The freelancer works from home.|Serbest çalışan evden çalışıyor.
+startup|She runs a tech startup.|Bir teknoloji girişimi yönetiyor.
+business plan|Write a business plan first.|Önce bir iş planı yaz.
+venture capital|The startup raised venture capital.|Girişim risk sermayesi topladı.
+market share|The firm has a large market share.|Şirketin büyük bir pazar payı var.
+merger|The merger created a giant.|Birleşme bir dev yarattı.
+takeover|The takeover was announced today.|Devralma bugün duyuruldu.
+redundancy|Redundancy hit many workers.|İşten çıkarmalar birçok işçiyi etkiledi.
+severance pay|He received severance pay.|Kıdem tazminatı aldı.
+picket line|Workers formed a picket line.|İşçiler grev nöbeti tuttu.
+collective bargaining|Collective bargaining raised wages.|Toplu pazarlık ücretleri artırdı.
+labor market|The labor market is strong.|İşgücü piyasası güçlü.
+skilled worker|Skilled workers are in demand.|Nitelikli işçilere talep var.
+unskilled labor|Unskilled labor is poorly paid.|Niteliksiz işgücü düşük ücret alır.
+burnout|Overwork can cause burnout.|Aşırı çalışma tükenmişliğe yol açabilir.
+stress management|Stress management is a useful skill.|Stres yönetimi yararlı bir beceridir.
+job satisfaction|Job satisfaction affects health.|İş tatmini sağlığı etkiler.
+promotion prospects|The job has good promotion prospects.|İşin iyi terfi olanakları var.
+pay rise|I asked for a pay rise.|Maaş zammı istedim.
+sick leave|He is on sick leave.|Hastalık izninde.
+maternity leave|She is on maternity leave.|Doğum izninde.
+retirement age|The retirement age is rising.|Emeklilik yaşı yükseliyor.
+primary school|My son is in primary school.|Oğlum ilkokulda.
+secondary school|She enters secondary school next year.|Gelecek yıl ortaokula başlıyor.
+tuition fees|Tuition fees are very high.|Öğrenim ücretleri çok yüksek.
+student loan|He pays back his student loan.|Öğrenci kredisini geri ödüyor.
+postgraduate|She is a postgraduate student.|Yüksek lisans öğrencisi.
+doctorate|He earned a doctorate in physics.|Fizikte doktora yaptı.
+supervisor|My supervisor reads my drafts.|Danışmanım taslaklarımı okuyor.
+research paper|He published a research paper.|Bir araştırma makalesi yayımladı.
+peer review|The paper passed peer review.|Makale hakem değerlendirmesinden geçti.
+literature review|Start with a literature review.|Literatür taramasıyla başla.
+bibliography|Add the book to the bibliography.|Kitabı kaynakçaya ekle.
+citation|Each claim needs a citation.|Her iddia bir alıntı gösterimi ister.
+footnote|See the footnote on page ten.|Onuncu sayfadaki dipnota bak.
+methodology|The methodology is clear.|Yöntem açık.
+sample size|The sample size was small.|Örneklem büyüklüğü küçüktü.
+interviewee|The interviewee answered calmly.|Görüşülen kişi sakin yanıtladı.
+respondent|Most respondents agreed.|Ankete katılanların çoğu katıldı.
+bar chart|The bar chart shows sales.|Çubuk grafik satışları gösteriyor.
+pie chart|The pie chart shows the budget.|Pasta grafik bütçeyi gösteriyor.
+line graph|The line graph shows a rise.|Çizgi grafik bir artış gösteriyor.
+trend line|The trend line goes upward.|Eğilim çizgisi yukarı gidiyor.
+correlation|There is a strong correlation.|Güçlü bir ilinti var.
+causation|Correlation is not causation.|İlinti nedensellik değildir.
+control group|The control group got no treatment.|Kontrol grubu tedavi görmedi.
+margin of error|The margin of error is three percent.|Hata payı yüzde üç.
+juvenile delinquency|Juvenile delinquency worries parents.|Suça yönelen gençlik ebeveynleri endişelendiriyor.
+shoplifting|Shoplifting is a common crime.|Mağaza hırsızlığı yaygın bir suçtur.
+vandalism|Vandalism damaged the bus stop.|Vandalizm otobüs durağına zarar verdi.
+pickpocket|Beware of pickpockets.|Yankesicilere dikkat et.
+mugging|He was a victim of a mugging.|Bir gasp mağduru oldu.
+burglary|The burglary happened at night.|Ev soygunu geceleyin oldu.
+robbery|The robbery took five minutes.|Soygun beş dakika sürdü.
+kidnapping|The kidnapping shocked the town.|Adam kaçırma kasabayı şoke etti.
+arson|Police suspect arson.|Polis kundakçılıktan şüpheleniyor.
+smuggling|Smuggling is a serious crime.|Kaçakçılık ciddi bir suçtur.
+money laundering|He was charged with money laundering.|Kara para aklamakla suçlandı.
+hostage|The hostages were released.|Rehineler serbest bırakıldı.
+witness protection|He entered witness protection.|Tanık koruma programına girdi.
+police station|Report it at the police station.|Bunu polis karakoluna bildir.
+patrol car|A patrol car stopped nearby.|Yakında bir devriye aracı durdu.
+handcuffs|The police put handcuffs on him.|Polis ona kelepçe taktı.
+fingerprint|They found his fingerprint.|Parmak izini buldular.
+DNA evidence|DNA evidence proved his guilt.|DNA kanıtı suçluluğunu kanıtladı.
+surveillance camera|A surveillance camera filmed him.|Bir güvenlik kamerası onu görüntüledi.
+security guard|The security guard checked my bag.|Güvenlik görevlisi çantama baktı.
+alarm system|We installed an alarm system.|Bir alarm sistemi taktırdık.
+neighborhood watch|The neighborhood watch patrols at night.|Mahalle nöbeti geceleri devriye gezer.
+probation|He is on probation for a year.|Bir yıl denetimli serbestlikte.
+life sentence|He got a life sentence.|Müebbet hapis aldı.
+death penalty|Many countries ended the death penalty.|Birçok ülke idam cezasını kaldırdı.
+prison cell|The prison cell was small.|Hapishane hücresi küçüktü.
+inmate|The inmate read a book.|Mahkum bir kitap okudu.
+warden|The warden spoke to the press.|Gardiyan başı basına konuştu.
+rehabilitation program|The prison runs a rehabilitation program.|Cezaevi bir rehabilitasyon programı yürütüyor.
+reoffend|Many prisoners reoffend.|Birçok mahkum yeniden suç işler.
+editorial|The editorial criticized the plan.|Başyazı planı eleştirdi.
+columnist|The columnist writes every Sunday.|Köşe yazarı her pazar yazıyor.
+tabloid|The tabloid ran a false story.|Magazin gazetesi yalan bir haber yaptı.
+anchor|The news anchor read the report.|Haber spikeri raporu okudu.
+reality show|She hates reality shows.|Yarışma programlarından nefret ediyor.
+sitcom|We watch a sitcom every night.|Her akşam bir durum komedisi izliyoruz.
+soap opera|My aunt loves soap operas.|Teyzem pembe dizileri çok sever.
+billboard ad|A billboard ad caught my eye.|Bir reklam panosu ilanı dikkatimi çekti.
+censorship|Censorship limits free speech.|Sansür ifade özgürlüğünü sınırlar.
+press freedom|Press freedom is essential.|Basın özgürlüğü şarttır.
+fake news|Do not share fake news.|Sahte haberleri paylaşma.
+misinformation|Misinformation spreads fast online.|Yanlış bilgi internette hızla yayılır.
+clickbait|That headline is clickbait.|O başlık bir tık tuzağı.
+influencer|The influencer has a million followers.|Fenomenin bir milyon takipçisi var.
+follower|She gained new followers.|Yeni takipçiler kazandı.
+viral|The video went viral.|Video viral oldu.
+hashtag|Use this hashtag in your post.|Bu etiketi gönderinde kullan.
+trending|The topic is trending today.|Konu bugün gündemde.
+subscriber|The channel has many subscribers.|Kanalın çok abonesi var.
+audience rating|The show has a high audience rating.|Programın izlenme oranı yüksek.
+prime time|The show airs at prime time.|Program en çok izlenen saatte yayınlanıyor.
+live broadcast|We watched the live broadcast.|Canlı yayını izledik.
+press conference|The minister held a press conference.|Bakan bir basın toplantısı yaptı.

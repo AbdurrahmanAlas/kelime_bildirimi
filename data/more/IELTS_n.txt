@@ -1,0 +1,180 @@
+desertification|çölleşme|Wüstenbildung|Desertification threatens farmland.|Çölleşme tarım arazilerini tehdit ediyor.|Die Wüstenbildung bedroht Ackerland.
+ozone layer|ozon tabakası|Ozonschicht|The ozone layer protects us from the sun.|Ozon tabakası bizi güneşten korur.|Die Ozonschicht schützt uns vor der Sonne.
+recycling bin|geri dönüşüm kutusu|Recyclingtonne|Put the bottles in the recycling bin.|Şişeleri geri dönüşüm kutusuna at.|Wirf die Flaschen in die Recyclingtonne.
+water shortage|su sıkıntısı|Wasserknappheit|The region suffers from water shortage.|Bölge su sıkıntısı çekiyor.|Die Region leidet unter Wasserknappheit.
+nuclear power|nükleer enerji|Atomkraft|Some countries rely on nuclear power.|Bazı ülkeler nükleer enerjiye dayanır.|Einige Länder setzen auf Atomkraft.
+geothermal|jeotermal|geothermisch|Geothermal energy comes from the earth.|Jeotermal enerji yerin altından gelir.|Geothermische Energie kommt aus der Erde.
+biofuel|biyoyakıt|Biokraftstoff|Biofuel is made from plants.|Biyoyakıt bitkilerden yapılır.|Biokraftstoff wird aus Pflanzen hergestellt.
+oil spill|petrol sızıntısı|Ölpest|The oil spill harmed the birds.|Petrol sızıntısı kuşlara zarar verdi.|Die Ölpest schadete den Vögeln.
+acid rain|asit yağmuru|saurer Regen|Acid rain damages forests.|Asit yağmuru ormanlara zarar verir.|Saurer Regen schädigt Wälder.
+smog|duman sis|Smog|Smog covers the city in winter.|Kışın duman sis şehri kaplar.|Im Winter liegt Smog über der Stadt.
+overfishing|aşırı avlanma|Überfischung|Overfishing reduces fish stocks.|Aşırı avlanma balık stoklarını azaltır.|Überfischung verringert die Fischbestände.
+poaching|kaçak avcılık|Wilderei|Poaching threatens elephants.|Kaçak avcılık filleri tehdit ediyor.|Wilderei bedroht Elefanten.
+reforestation|yeniden ağaçlandırma|Wiederaufforstung|Reforestation helps the climate.|Yeniden ağaçlandırma iklime yardımcı olur.|Wiederaufforstung hilft dem Klima.
+flood defense|taşkın koruması|Hochwasserschutz|The city built a flood defense.|Şehir bir taşkın koruması yaptı.|Die Stadt baute einen Hochwasserschutz.
+volcanic eruption|yanardağ patlaması|Vulkanausbruch|The volcanic eruption closed airports.|Yanardağ patlaması havalimanlarını kapattı.|Der Vulkanausbruch legte Flughäfen lahm.
+heatwave|sıcak hava dalgası|Hitzewelle|A heatwave hit the country.|Ülkeyi bir sıcak hava dalgası vurdu.|Eine Hitzewelle traf das Land.
+cold snap|ani soğuma|Kälteeinbruch|A cold snap is expected tonight.|Bu gece ani soğuma bekleniyor.|Heute Nacht wird ein Kälteeinbruch erwartet.
+barometer|barometre|Barometer|The barometer is falling.|Barometre düşüyor.|Das Barometer fällt.
+contagious|bulaşıcı|ansteckend|The flu is very contagious.|Grip çok bulaşıcıdır.|Die Grippe ist sehr ansteckend.
+physiotherapy|fizik tedavi|Physiotherapie|She goes to physiotherapy twice a week.|Haftada iki kez fizik tedaviye gidiyor.|Sie geht zweimal pro Woche zur Physiotherapie.
+mental health|ruh sağlığı|psychische Gesundheit|Mental health matters.|Ruh sağlığı önemlidir.|Psychische Gesundheit ist wichtig.
+anxiety disorder|anksiyete bozukluğu|Angststörung|He is treated for an anxiety disorder.|Anksiyete bozukluğu için tedavi görüyor.|Er wird wegen einer Angststörung behandelt.
+withdrawal|yoksunluk|Entzug|Withdrawal can be painful.|Yoksunluk acı verici olabilir.|Ein Entzug kann schmerzhaft sein.
+side effect|yan etki|Nebenwirkung|The drug has a side effect.|İlacın bir yan etkisi var.|Das Medikament hat eine Nebenwirkung.
+dosage|doz|Dosierung|Follow the correct dosage.|Doğru dozu uygula.|Halte die richtige Dosierung ein.
+overdose|aşırı doz|Überdosis|An overdose can kill.|Aşırı doz öldürebilir.|Eine Überdosis kann tödlich sein.
+placebo|plasebo|Placebo|Half the group received a placebo.|Grubun yarısına plasebo verildi.|Die Hälfte der Gruppe bekam ein Placebo.
+clinical trial|klinik deney|klinische Studie|The vaccine is in a clinical trial.|Aşı klinik deney aşamasında.|Der Impfstoff befindet sich in einer klinischen Studie.
+death rate|ölüm oranı|Sterblichkeitsrate|The death rate has fallen.|Ölüm oranı düştü.|Die Sterblichkeitsrate ist gesunken.
+health insurance|sağlık sigortası|Krankenversicherung|Do you have health insurance?|Sağlık sigortan var mı?|Hast du eine Krankenversicherung?
+waiting list|bekleme listesi|Warteliste|The waiting list is long.|Bekleme listesi uzun.|Die Warteliste ist lang.
+general practitioner|aile hekimi|Hausarzt|See your general practitioner first.|Önce aile hekimine görün.|Geh zuerst zu deinem Hausarzt.
+specialist|uzman doktor|Facharzt|The specialist examined him.|Uzman doktor onu muayene etti.|Der Facharzt untersuchte ihn.
+ward|hastane koğuşu|Station|The ward is on the second floor.|Koğuş ikinci katta.|Die Station ist im zweiten Stock.
+intensive care|yoğun bakım|Intensivstation|He is in intensive care.|Yoğun bakımda.|Er liegt auf der Intensivstation.
+blood donor|kan bağışçısı|Blutspender|She is a regular blood donor.|Düzenli bir kan bağışçısı.|Sie ist eine regelmäßige Blutspenderin.
+organ transplant|organ nakli|Organtransplantation|He needs an organ transplant.|Organ nakline ihtiyacı var.|Er braucht eine Organtransplantation.
+stem cell|kök hücre|Stammzelle|Stem cells can become any cell.|Kök hücreler her hücreye dönüşebilir.|Stammzellen können jede Zelle werden.
+DNA|DNA|DNA|DNA carries genetic information.|DNA genetik bilgiyi taşır.|DNA trägt genetische Informationen.
+mutation|mutasyon|Mutation|The virus has a new mutation.|Virüsün yeni bir mutasyonu var.|Das Virus hat eine neue Mutation.
+antibody|antikor|Antikörper|The body makes antibodies.|Vücut antikor üretir.|Der Körper bildet Antikörper.
+virus strain|virüs türü|Virusstamm|A new virus strain appeared.|Yeni bir virüs türü ortaya çıktı.|Ein neuer Virusstamm ist aufgetaucht.
+disinfectant|dezenfektan|Desinfektionsmittel|Use a disinfectant on the table.|Masada dezenfektan kullan.|Benutze ein Desinfektionsmittel auf dem Tisch.
+sterile|steril|steril|The tools must be sterile.|Aletler steril olmalı.|Die Instrumente müssen steril sein.
+machine learning|makine öğrenmesi|maschinelles Lernen|Machine learning improves search results.|Makine öğrenmesi arama sonuçlarını iyileştirir.|Maschinelles Lernen verbessert Suchergebnisse.
+robotics|robotik|Robotik|She studies robotics.|Robotik okuyor.|Sie studiert Robotik.
+virtual reality|sanal gerçeklik|virtuelle Realität|We tried a virtual reality game.|Bir sanal gerçeklik oyunu denedik.|Wir probierten ein Virtual-Reality-Spiel aus.
+augmented reality|artırılmış gerçeklik|erweiterte Realität|Augmented reality adds images to the world.|Artırılmış gerçeklik dünyaya görüntü ekler.|Erweiterte Realität fügt der Welt Bilder hinzu.
+blockchain|blok zinciri|Blockchain|Blockchain records transactions safely.|Blok zinciri işlemleri güvenle kaydeder.|Blockchain speichert Transaktionen sicher.
+cryptocurrency|kripto para|Kryptowährung|He invested in cryptocurrency.|Kripto paraya yatırım yaptı.|Er investierte in Kryptowährung.
+data mining|veri madenciliği|Data-Mining|Data mining finds patterns.|Veri madenciliği örüntüleri bulur.|Data-Mining findet Muster.
+digital footprint|dijital ayak izi|digitaler Fußabdruck|Your digital footprint lasts forever.|Dijital ayak izin sonsuza kadar kalır.|Dein digitaler Fußabdruck bleibt für immer.
+online banking|internet bankacılığı|Online-Banking|I use online banking daily.|Her gün internet bankacılığı kullanıyorum.|Ich nutze täglich Online-Banking.
+streaming|akış (yayın)|Streaming|Streaming replaced DVDs.|Akış DVD'lerin yerini aldı.|Streaming hat DVDs ersetzt.
+podcast|podcast|Podcast|I listen to a podcast on the bus.|Otobüste bir podcast dinliyorum.|Ich höre im Bus einen Podcast.
+wearable|giyilebilir cihaz|Wearable|The wearable tracks my steps.|Giyilebilir cihaz adımlarımı sayar.|Das Wearable zählt meine Schritte.
+3D printing|3D baskı|3D-Druck|3D printing makes custom parts.|3D baskı özel parçalar üretir.|3D-Druck stellt individuelle Teile her.
+nanotechnology|nanoteknoloji|Nanotechnologie|Nanotechnology works on a tiny scale.|Nanoteknoloji çok küçük ölçekte çalışır.|Nanotechnologie arbeitet im winzigen Maßstab.
+biotechnology|biyoteknoloji|Biotechnologie|Biotechnology creates new medicines.|Biyoteknoloji yeni ilaçlar üretir.|Biotechnologie schafft neue Medikamente.
+GPS|GPS|GPS|The GPS shows the way.|GPS yolu gösterir.|Das GPS zeigt den Weg.
+microchip|mikroçip|Mikrochip|The pet has a microchip.|Evcil hayvanda mikroçip var.|Das Haustier hat einen Mikrochip.
+semiconductor|yarı iletken|Halbleiter|Semiconductors power phones.|Yarı iletkenler telefonlara güç verir.|Halbleiter treiben Handys an.
+fiber optic|fiber optik|Glasfaser|Fiber optic cables carry fast internet.|Fiber optik kablolar hızlı internet taşır.|Glasfaserkabel liefern schnelles Internet.
+cloud computing|bulut bilişim|Cloud-Computing|Cloud computing lowers costs.|Bulut bilişim maliyeti düşürür.|Cloud-Computing senkt die Kosten.
+open source|açık kaynak|Open Source|The code is open source.|Kod açık kaynaklı.|Der Code ist Open Source.
+app store|uygulama mağazası|App-Store|Download it from the app store.|Uygulama mağazasından indir.|Lade es im App-Store herunter.
+software update|yazılım güncellemesi|Software-Update|A software update is available.|Bir yazılım güncellemesi var.|Ein Software-Update ist verfügbar.
+backup|yedek|Sicherung|Make a backup of your files.|Dosyalarının yedeğini al.|Mach eine Sicherung deiner Dateien.
+upload|yüklemek (dosya)|hochladen|Upload the photo to the site.|Fotoğrafı siteye yükle.|Lade das Foto auf die Seite hoch.
+phishing|oltalama|Phishing|Phishing emails steal passwords.|Oltalama e-postaları şifre çalar.|Phishing-Mails stehlen Passwörter.
+spam|istenmeyen posta|Spam|My inbox is full of spam.|Gelen kutum spamla dolu.|Mein Posteingang ist voller Spam.
+identity theft|kimlik hırsızlığı|Identitätsdiebstahl|Identity theft is rising.|Kimlik hırsızlığı artıyor.|Identitätsdiebstahl nimmt zu.
+cyberbullying|siber zorbalık|Cybermobbing|Cyberbullying hurts teenagers.|Siber zorbalık gençleri yaralar.|Cybermobbing verletzt Jugendliche.
+screen time|ekran süresi|Bildschirmzeit|Limit your screen time.|Ekran süreni sınırla.|Begrenze deine Bildschirmzeit.
+curriculum vitae|özgeçmiş (CV)|Lebenslauf|Attach your curriculum vitae.|Özgeçmişini ekle.|Füge deinen Lebenslauf bei.
+job interview|iş görüşmesi|Vorstellungsgespräch|I have a job interview tomorrow.|Yarın bir iş görüşmem var.|Ich habe morgen ein Vorstellungsgespräch.
+work experience|iş deneyimi|Berufserfahrung|She has five years of work experience.|Beş yıllık iş deneyimi var.|Sie hat fünf Jahre Berufserfahrung.
+career ladder|kariyer merdiveni|Karriereleiter|He climbed the career ladder fast.|Kariyer merdiveninde hızla yükseldi.|Er stieg schnell die Karriereleiter hinauf.
+job security|iş güvencesi|Arbeitsplatzsicherheit|Teachers have job security.|Öğretmenlerin iş güvencesi var.|Lehrer haben Arbeitsplatzsicherheit.
+working hours|çalışma saatleri|Arbeitszeit|Working hours are nine to five.|Çalışma saatleri dokuzdan beşe.|Die Arbeitszeit ist von neun bis fünf.
+freelancer|serbest çalışan|Freiberufler|The freelancer works from home.|Serbest çalışan evden çalışıyor.|Der Freiberufler arbeitet von zu Hause.
+startup|girişim (yeni şirket)|Start-up|She runs a tech startup.|Bir teknoloji girişimi yönetiyor.|Sie leitet ein Tech-Start-up.
+business plan|iş planı|Geschäftsplan|Write a business plan first.|Önce bir iş planı yaz.|Schreibe zuerst einen Geschäftsplan.
+venture capital|risk sermayesi|Risikokapital|The startup raised venture capital.|Girişim risk sermayesi topladı.|Das Start-up sammelte Risikokapital ein.
+market share|pazar payı|Marktanteil|The firm has a large market share.|Şirketin büyük bir pazar payı var.|Die Firma hat einen großen Marktanteil.
+merger|birleşme|Fusion|The merger created a giant.|Birleşme bir dev yarattı.|Die Fusion schuf einen Riesen.
+takeover|devralma|Übernahme|The takeover was announced today.|Devralma bugün duyuruldu.|Die Übernahme wurde heute angekündigt.
+redundancy|işten çıkarma (fazlalık)|Entlassung|Redundancy hit many workers.|İşten çıkarmalar birçok işçiyi etkiledi.|Entlassungen trafen viele Arbeiter.
+severance pay|kıdem tazminatı|Abfindung|He received severance pay.|Kıdem tazminatı aldı.|Er erhielt eine Abfindung.
+picket line|grev nöbeti|Streikposten|Workers formed a picket line.|İşçiler grev nöbeti tuttu.|Arbeiter bildeten eine Streikpostenkette.
+collective bargaining|toplu pazarlık|Tarifverhandlung|Collective bargaining raised wages.|Toplu pazarlık ücretleri artırdı.|Tarifverhandlungen erhöhten die Löhne.
+labor market|işgücü piyasası|Arbeitsmarkt|The labor market is strong.|İşgücü piyasası güçlü.|Der Arbeitsmarkt ist stark.
+skilled worker|nitelikli işçi|Fachkraft|Skilled workers are in demand.|Nitelikli işçilere talep var.|Fachkräfte sind gefragt.
+unskilled labor|niteliksiz işgücü|ungelernte Arbeit|Unskilled labor is poorly paid.|Niteliksiz işgücü düşük ücret alır.|Ungelernte Arbeit wird schlecht bezahlt.
+burnout|tükenmişlik|Burnout|Overwork can cause burnout.|Aşırı çalışma tükenmişliğe yol açabilir.|Überarbeitung kann zu Burnout führen.
+stress management|stres yönetimi|Stressbewältigung|Stress management is a useful skill.|Stres yönetimi yararlı bir beceridir.|Stressbewältigung ist eine nützliche Fähigkeit.
+job satisfaction|iş tatmini|Arbeitszufriedenheit|Job satisfaction affects health.|İş tatmini sağlığı etkiler.|Arbeitszufriedenheit beeinflusst die Gesundheit.
+promotion prospects|terfi olanakları|Aufstiegschancen|The job has good promotion prospects.|İşin iyi terfi olanakları var.|Der Job hat gute Aufstiegschancen.
+pay rise|zam (maaş)|Gehaltserhöhung|I asked for a pay rise.|Maaş zammı istedim.|Ich bat um eine Gehaltserhöhung.
+sick leave|hastalık izni|Krankschreibung|He is on sick leave.|Hastalık izninde.|Er ist krankgeschrieben.
+maternity leave|doğum izni|Mutterschaftsurlaub|She is on maternity leave.|Doğum izninde.|Sie ist im Mutterschaftsurlaub.
+retirement age|emeklilik yaşı|Rentenalter|The retirement age is rising.|Emeklilik yaşı yükseliyor.|Das Rentenalter steigt.
+primary school|ilkokul|Grundschule|My son is in primary school.|Oğlum ilkokulda.|Mein Sohn geht in die Grundschule.
+secondary school|ortaokul/lise|weiterführende Schule|She enters secondary school next year.|Gelecek yıl ortaokula başlıyor.|Sie kommt nächstes Jahr auf die weiterführende Schule.
+tuition fees|öğrenim ücreti|Studiengebühren|Tuition fees are very high.|Öğrenim ücretleri çok yüksek.|Die Studiengebühren sind sehr hoch.
+student loan|öğrenci kredisi|Studienkredit|He pays back his student loan.|Öğrenci kredisini geri ödüyor.|Er zahlt seinen Studienkredit zurück.
+postgraduate|yüksek lisans öğrencisi|Postgraduierter|She is a postgraduate student.|Yüksek lisans öğrencisi.|Sie ist Postgraduierte.
+doctorate|doktora|Doktortitel|He earned a doctorate in physics.|Fizikte doktora yaptı.|Er erwarb einen Doktortitel in Physik.
+supervisor|tez danışmanı|Betreuer|My supervisor reads my drafts.|Danışmanım taslaklarımı okuyor.|Mein Betreuer liest meine Entwürfe.
+research paper|araştırma makalesi|Forschungsarbeit|He published a research paper.|Bir araştırma makalesi yayımladı.|Er veröffentlichte eine Forschungsarbeit.
+peer review|hakem değerlendirmesi|Begutachtung|The paper passed peer review.|Makale hakem değerlendirmesinden geçti.|Die Arbeit bestand die Begutachtung.
+literature review|literatür taraması|Literaturübersicht|Start with a literature review.|Literatür taramasıyla başla.|Beginne mit einer Literaturübersicht.
+bibliography|kaynakça|Literaturverzeichnis|Add the book to the bibliography.|Kitabı kaynakçaya ekle.|Füge das Buch dem Literaturverzeichnis hinzu.
+citation|alıntı gösterimi|Zitat (Beleg)|Each claim needs a citation.|Her iddia bir alıntı gösterimi ister.|Jede Behauptung braucht einen Beleg.
+footnote|dipnot|Fußnote|See the footnote on page ten.|Onuncu sayfadaki dipnota bak.|Siehe die Fußnote auf Seite zehn.
+methodology|yöntem bilimi|Methodik|The methodology is clear.|Yöntem açık.|Die Methodik ist klar.
+sample size|örneklem büyüklüğü|Stichprobengröße|The sample size was small.|Örneklem büyüklüğü küçüktü.|Die Stichprobengröße war klein.
+interviewee|görüşülen kişi|Befragter|The interviewee answered calmly.|Görüşülen kişi sakin yanıtladı.|Der Befragte antwortete ruhig.
+respondent|ankete katılan|Teilnehmer (Umfrage)|Most respondents agreed.|Ankete katılanların çoğu katıldı.|Die meisten Teilnehmer stimmten zu.
+bar chart|çubuk grafik|Balkendiagramm|The bar chart shows sales.|Çubuk grafik satışları gösteriyor.|Das Balkendiagramm zeigt die Verkäufe.
+pie chart|pasta grafik|Kreisdiagramm|The pie chart shows the budget.|Pasta grafik bütçeyi gösteriyor.|Das Kreisdiagramm zeigt das Budget.
+line graph|çizgi grafik|Liniendiagramm|The line graph shows a rise.|Çizgi grafik bir artış gösteriyor.|Das Liniendiagramm zeigt einen Anstieg.
+trend line|eğilim çizgisi|Trendlinie|The trend line goes upward.|Eğilim çizgisi yukarı gidiyor.|Die Trendlinie geht nach oben.
+correlation|ilinti|Korrelation|There is a strong correlation.|Güçlü bir ilinti var.|Es gibt eine starke Korrelation.
+causation|nedensellik|Kausalität|Correlation is not causation.|İlinti nedensellik değildir.|Korrelation ist keine Kausalität.
+control group|kontrol grubu|Kontrollgruppe|The control group got no treatment.|Kontrol grubu tedavi görmedi.|Die Kontrollgruppe erhielt keine Behandlung.
+margin of error|hata payı|Fehlerspanne|The margin of error is three percent.|Hata payı yüzde üç.|Die Fehlerspanne beträgt drei Prozent.
+juvenile delinquency|suça yönelen gençlik|Jugendkriminalität|Juvenile delinquency worries parents.|Suça yönelen gençlik ebeveynleri endişelendiriyor.|Jugendkriminalität beunruhigt Eltern.
+shoplifting|mağaza hırsızlığı|Ladendiebstahl|Shoplifting is a common crime.|Mağaza hırsızlığı yaygın bir suçtur.|Ladendiebstahl ist ein häufiges Delikt.
+vandalism|vandalizm|Vandalismus|Vandalism damaged the bus stop.|Vandalizm otobüs durağına zarar verdi.|Vandalismus beschädigte die Bushaltestelle.
+pickpocket|yankesici|Taschendieb|Beware of pickpockets.|Yankesicilere dikkat et.|Vorsicht vor Taschendieben.
+mugging|gasp (sokakta)|Raubüberfall|He was a victim of a mugging.|Bir gasp mağduru oldu.|Er wurde Opfer eines Raubüberfalls.
+burglary|ev soygunu|Einbruch|The burglary happened at night.|Ev soygunu geceleyin oldu.|Der Einbruch geschah nachts.
+robbery|soygun|Raub|The robbery took five minutes.|Soygun beş dakika sürdü.|Der Raub dauerte fünf Minuten.
+kidnapping|adam kaçırma|Entführung|The kidnapping shocked the town.|Adam kaçırma kasabayı şoke etti.|Die Entführung schockierte die Stadt.
+arson|kundakçılık|Brandstiftung|Police suspect arson.|Polis kundakçılıktan şüpheleniyor.|Die Polizei vermutet Brandstiftung.
+smuggling|kaçakçılık|Schmuggel|Smuggling is a serious crime.|Kaçakçılık ciddi bir suçtur.|Schmuggel ist ein schweres Verbrechen.
+money laundering|kara para aklama|Geldwäsche|He was charged with money laundering.|Kara para aklamakla suçlandı.|Er wurde wegen Geldwäsche angeklagt.
+hostage|rehine|Geisel|The hostages were released.|Rehineler serbest bırakıldı.|Die Geiseln wurden freigelassen.
+witness protection|tanık koruma|Zeugenschutz|He entered witness protection.|Tanık koruma programına girdi.|Er kam in den Zeugenschutz.
+police station|polis karakolu|Polizeiwache|Report it at the police station.|Bunu polis karakoluna bildir.|Melde es auf der Polizeiwache.
+patrol car|devriye aracı|Streifenwagen|A patrol car stopped nearby.|Yakında bir devriye aracı durdu.|Ein Streifenwagen hielt in der Nähe.
+handcuffs|kelepçe|Handschellen|The police put handcuffs on him.|Polis ona kelepçe taktı.|Die Polizei legte ihm Handschellen an.
+fingerprint|parmak izi|Fingerabdruck|They found his fingerprint.|Parmak izini buldular.|Sie fanden seinen Fingerabdruck.
+DNA evidence|DNA kanıtı|DNA-Beweis|DNA evidence proved his guilt.|DNA kanıtı suçluluğunu kanıtladı.|Der DNA-Beweis bewies seine Schuld.
+surveillance camera|güvenlik kamerası|Überwachungskamera|A surveillance camera filmed him.|Bir güvenlik kamerası onu görüntüledi.|Eine Überwachungskamera filmte ihn.
+security guard|güvenlik görevlisi|Wachmann|The security guard checked my bag.|Güvenlik görevlisi çantama baktı.|Der Wachmann kontrollierte meine Tasche.
+alarm system|alarm sistemi|Alarmanlage|We installed an alarm system.|Bir alarm sistemi taktırdık.|Wir ließen eine Alarmanlage einbauen.
+neighborhood watch|mahalle nöbeti|Nachbarschaftswache|The neighborhood watch patrols at night.|Mahalle nöbeti geceleri devriye gezer.|Die Nachbarschaftswache patrouilliert nachts.
+probation|denetimli serbestlik|Bewährung|He is on probation for a year.|Bir yıl denetimli serbestlikte.|Er hat ein Jahr Bewährung.
+life sentence|müebbet|lebenslange Haft|He got a life sentence.|Müebbet hapis aldı.|Er erhielt lebenslange Haft.
+death penalty|idam cezası|Todesstrafe|Many countries ended the death penalty.|Birçok ülke idam cezasını kaldırdı.|Viele Länder haben die Todesstrafe abgeschafft.
+prison cell|hapishane hücresi|Gefängniszelle|The prison cell was small.|Hapishane hücresi küçüktü.|Die Gefängniszelle war klein.
+inmate|mahkum|Häftling|The inmate read a book.|Mahkum bir kitap okudu.|Der Häftling las ein Buch.
+warden|gardiyan başı|Gefängnisdirektor|The warden spoke to the press.|Gardiyan başı basına konuştu.|Der Gefängnisdirektor sprach mit der Presse.
+rehabilitation program|rehabilitasyon programı|Resozialisierungsprogramm|The prison runs a rehabilitation program.|Cezaevi bir rehabilitasyon programı yürütüyor.|Das Gefängnis führt ein Resozialisierungsprogramm.
+reoffend|yeniden suç işlemek|rückfällig werden|Many prisoners reoffend.|Birçok mahkum yeniden suç işler.|Viele Häftlinge werden rückfällig.
+editorial|başyazı|Leitartikel|The editorial criticized the plan.|Başyazı planı eleştirdi.|Der Leitartikel kritisierte den Plan.
+columnist|köşe yazarı|Kolumnist|The columnist writes every Sunday.|Köşe yazarı her pazar yazıyor.|Der Kolumnist schreibt jeden Sonntag.
+tabloid|magazin gazetesi|Boulevardzeitung|The tabloid ran a false story.|Magazin gazetesi yalan bir haber yaptı.|Die Boulevardzeitung brachte eine falsche Geschichte.
+anchor|haber spikeri|Moderator|The news anchor read the report.|Haber spikeri raporu okudu.|Der Moderator las den Bericht vor.
+reality show|yarışma programı|Reality-Show|She hates reality shows.|Yarışma programlarından nefret ediyor.|Sie hasst Reality-Shows.
+sitcom|durum komedisi|Sitcom|We watch a sitcom every night.|Her akşam bir durum komedisi izliyoruz.|Wir sehen jeden Abend eine Sitcom.
+soap opera|pembe dizi|Seifenoper|My aunt loves soap operas.|Teyzem pembe dizileri çok sever.|Meine Tante liebt Seifenopern.
+billboard ad|reklam panosu ilanı|Plakatwerbung|A billboard ad caught my eye.|Bir reklam panosu ilanı dikkatimi çekti.|Eine Plakatwerbung fiel mir auf.
+censorship|sansür|Zensur|Censorship limits free speech.|Sansür ifade özgürlüğünü sınırlar.|Zensur schränkt die Meinungsfreiheit ein.
+press freedom|basın özgürlüğü|Pressefreiheit|Press freedom is essential.|Basın özgürlüğü şarttır.|Pressefreiheit ist unerlässlich.
+fake news|sahte haber|Fake News|Do not share fake news.|Sahte haberleri paylaşma.|Teile keine Fake News.
+misinformation|yanlış bilgilendirme|Falschinformation|Misinformation spreads fast online.|Yanlış bilgi internette hızla yayılır.|Falschinformationen verbreiten sich schnell online.
+clickbait|tık tuzağı|Clickbait|That headline is clickbait.|O başlık bir tık tuzağı.|Diese Schlagzeile ist Clickbait.
+influencer|fenomen|Influencer|The influencer has a million followers.|Fenomenin bir milyon takipçisi var.|Die Influencerin hat eine Million Follower.
+follower|takipçi|Follower|She gained new followers.|Yeni takipçiler kazandı.|Sie gewann neue Follower.
+viral|viral|viral|The video went viral.|Video viral oldu.|Das Video wurde viral.
+hashtag|etiket (#)|Hashtag|Use this hashtag in your post.|Bu etiketi gönderinde kullan.|Benutze diesen Hashtag in deinem Beitrag.
+trending|gündemde|im Trend|The topic is trending today.|Konu bugün gündemde.|Das Thema ist heute im Trend.
+subscriber|abone|Abonnent|The channel has many subscribers.|Kanalın çok abonesi var.|Der Kanal hat viele Abonnenten.
+audience rating|izlenme oranı|Einschaltquote|The show has a high audience rating.|Programın izlenme oranı yüksek.|Die Sendung hat eine hohe Einschaltquote.
+prime time|en çok izlenen saat|Hauptsendezeit|The show airs at prime time.|Program en çok izlenen saatte yayınlanıyor.|Die Sendung läuft zur Hauptsendezeit.
+live broadcast|canlı yayın|Live-Übertragung|We watched the live broadcast.|Canlı yayını izledik.|Wir sahen die Live-Übertragung.
+press conference|basın toplantısı|Pressekonferenz|The minister held a press conference.|Bakan bir basın toplantısı yaptı.|Der Minister hielt eine Pressekonferenz ab.

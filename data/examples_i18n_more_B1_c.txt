@@ -1,0 +1,67 @@
+Africa|Afrika ist ein riesiger Kontinent.||
+Asia|Asien ist der größte Kontinent.||
+Europe|Europa hat viele Länder.||
+North America|Nordamerika umfasst Kanada.||
+South America|Südamerika hat den Amazonas.||
+Antarctica|Die Antarktis ist sehr kalt.||
+Oceania|Ozeanien hat viele Inseln.||
+Mediterranean|Wir schwimmen im Mittelmeer.||
+Black Sea|Das Schwarze Meer liegt nördlich der Türkei.||
+Aegean Sea|Die Ägäis ist im Sommer ruhig.||
+Atlantic Ocean|Das Schiff überquerte den Atlantik.||
+Pacific Ocean|Der Pazifik ist riesig.||
+Indian Ocean|Der Indische Ozean ist warm.||
+Arctic|Die Arktis schmilzt.||
+Sahara|Die Sahara ist eine riesige Wüste.||
+Alps|Wir fahren in den Alpen Ski.||
+Himalayas|Der Himalaya ist das höchste Gebirge.||
+Andes|Die Anden verlaufen entlang der Küste.||
+Amazon|Der Amazonas ist ein langer Fluss.||
+Nile|Der Nil fließt durch Ägypten.||
+Danube|Die Donau fließt durch viele Hauptstädte.||
+Euphrates|Der Euphrat beginnt in der Türkei.||
+Tigris|Der Tigris fließt durch Diyarbakir.||
+Bosphorus|Fähren überqueren den Bosporus.||
+Anatolia|Anatolien ist reich an Geschichte.||
+Istanbul|Istanbul liegt auf zwei Kontinenten.||
+Ankara|Ankara ist die Hauptstadt der Türkei.||
+Izmir|Izmir liegt an der Ägäisküste.||
+London|London hat einen berühmten Uhrturm.||
+Paris|Paris wird die Stadt der Liebe genannt.||
+Berlin|Berlin ist die Hauptstadt von Deutschland.||
+Madrid|Madrid ist im Sommer heiß.||
+Rome|Rom hat das Kolosseum.||
+Moscow|Moskau ist im Winter sehr kalt.||
+Tokyo|Tokio ist eine belebte Stadt.||
+Beijing|Peking ist die Hauptstadt von China.||
+Cairo|Kairo liegt nahe den Pyramiden.||
+New York|New York schläft nie.||
+Washington|Washington ist die Hauptstadt der USA.||
+Vienna|Wien ist für Musik berühmt.||
+Athens|Athen hat die Akropolis.||
+Amsterdam|Amsterdam hat viele Grachten.||
+Brussels|Brüssel ist die Hauptstadt von Belgien.||
+Prague|Prag ist eine schöne alte Stadt.||
+Warsaw|Warschau ist die Hauptstadt von Polen.||
+Lisbon|Lissabon liegt an der Atlantikküste.||
+Dubai|Dubai hat sehr hohe Gebäude.||
+northeast|Der Wind kommt aus Nordosten.||
+southwest|Das Dorf liegt im Südwesten.||
+latitude|Prüfe den Breitengrad auf der Karte.||
+hemisphere|Australien liegt auf der Südhalbkugel.||
+tropic|Die Insel liegt in den Tropen.||
+polar|Eisbären leben in der Arktis.||
+archipelago|Griechenland hat einen großen Archipel.||
+gulf|Das Schiff fuhr in den Golf ein.||
+strait|Die Meerenge ist schmal.||
+delta|Der Fluss bildet ein Delta.||
+canyon|Wir wanderten durch den Canyon.||
+steppe|Die Steppe ist weit und flach.||
+tundra|In der Tundra wächst nichts Hohes.||
+savanna|Löwen leben in der Savanne.||
+geyser|Der Geysir spritzt heißes Wasser.||
+atoll|Das Atoll hat klares Wasser.||
+fjord|Das Schiff fuhr in den Fjord.||
+isthmus|Die Stadt liegt auf einer schmalen Landenge.||
+basin|Das Flussbecken ist fruchtbar.||
+ridge|Wir gingen am Grat entlang.||

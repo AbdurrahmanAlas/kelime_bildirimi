@@ -51797,5 +51797,2675 @@
   "en": "Sleep tight.",
   "de": "Schlaf gut.",
   "level": "DAILY"
+ },
+ {
+  "tr": "Afganistan",
+  "en": "Afghanistan",
+  "de": "Afghanistan",
+  "level": "A2"
+ },
+ {
+  "tr": "Arnavutluk",
+  "en": "Albania",
+  "de": "Albanien",
+  "level": "A2"
+ },
+ {
+  "tr": "Cezayir",
+  "en": "Algeria",
+  "de": "Algerien",
+  "level": "A2"
+ },
+ {
+  "tr": "Arjantin",
+  "en": "Argentina",
+  "de": "Argentinien",
+  "level": "A2"
+ },
+ {
+  "tr": "Ermenistan",
+  "en": "Armenia",
+  "de": "Armenien",
+  "level": "A2"
+ },
+ {
+  "tr": "Avustralya",
+  "en": "Australia",
+  "de": "Australien",
+  "level": "A2"
+ },
+ {
+  "tr": "Avusturya",
+  "en": "Austria",
+  "de": "Österreich",
+  "level": "A2"
+ },
+ {
+  "tr": "Azerbaycan",
+  "en": "Azerbaijan",
+  "de": "Aserbaidschan",
+  "level": "A2"
+ },
+ {
+  "tr": "Bangladeş",
+  "en": "Bangladesh",
+  "de": "Bangladesch",
+  "level": "A2"
+ },
+ {
+  "tr": "Belarus",
+  "en": "Belarus",
+  "de": "Weißrussland",
+  "level": "A2"
+ },
+ {
+  "tr": "Belçika",
+  "en": "Belgium",
+  "de": "Belgien",
+  "level": "A2"
+ },
+ {
+  "tr": "Bolivya",
+  "en": "Bolivia",
+  "de": "Bolivien",
+  "level": "A2"
+ },
+ {
+  "tr": "Bosna",
+  "en": "Bosnia",
+  "de": "Bosnien",
+  "level": "A2"
+ },
+ {
+  "tr": "Brezilya",
+  "en": "Brazil",
+  "de": "Brasilien",
+  "level": "A2"
+ },
+ {
+  "tr": "Bulgaristan",
+  "en": "Bulgaria",
+  "de": "Bulgarien",
+  "level": "A2"
+ },
+ {
+  "tr": "Kamboçya",
+  "en": "Cambodia",
+  "de": "Kambodscha",
+  "level": "A2"
+ },
+ {
+  "tr": "Kamerun",
+  "en": "Cameroon",
+  "de": "Kamerun",
+  "level": "A2"
+ },
+ {
+  "tr": "Kanada",
+  "en": "Canada",
+  "de": "Kanada",
+  "level": "A2"
+ },
+ {
+  "tr": "Şili",
+  "en": "Chile",
+  "de": "Chile",
+  "level": "A2"
+ },
+ {
+  "tr": "Çin",
+  "en": "China",
+  "de": "China",
+  "level": "A2"
+ },
+ {
+  "tr": "Kolombiya",
+  "en": "Colombia",
+  "de": "Kolumbien",
+  "level": "A2"
+ },
+ {
+  "tr": "Hırvatistan",
+  "en": "Croatia",
+  "de": "Kroatien",
+  "level": "A2"
+ },
+ {
+  "tr": "Küba",
+  "en": "Cuba",
+  "de": "Kuba",
+  "level": "A2"
+ },
+ {
+  "tr": "Kıbrıs",
+  "en": "Cyprus",
+  "de": "Zypern",
+  "level": "A2"
+ },
+ {
+  "tr": "Çekya",
+  "en": "Czech Republic",
+  "de": "Tschechien",
+  "level": "A2"
+ },
+ {
+  "tr": "Danimarka",
+  "en": "Denmark",
+  "de": "Dänemark",
+  "level": "A2"
+ },
+ {
+  "tr": "Ekvador",
+  "en": "Ecuador",
+  "de": "Ecuador",
+  "level": "A2"
+ },
+ {
+  "tr": "Mısır",
+  "en": "Egypt",
+  "de": "Ägypten",
+  "level": "A2"
+ },
+ {
+  "tr": "Estonya",
+  "en": "Estonia",
+  "de": "Estland",
+  "level": "A2"
+ },
+ {
+  "tr": "Etiyopya",
+  "en": "Ethiopia",
+  "de": "Äthiopien",
+  "level": "A2"
+ },
+ {
+  "tr": "Finlandiya",
+  "en": "Finland",
+  "de": "Finnland",
+  "level": "A2"
+ },
+ {
+  "tr": "Fransa",
+  "en": "France",
+  "de": "Frankreich",
+  "level": "A2"
+ },
+ {
+  "tr": "Gürcistan",
+  "en": "Georgia",
+  "de": "Georgien",
+  "level": "A2"
+ },
+ {
+  "tr": "Almanya",
+  "en": "Germany",
+  "de": "Deutschland",
+  "level": "A2"
+ },
+ {
+  "tr": "Gana",
+  "en": "Ghana",
+  "de": "Ghana",
+  "level": "A2"
+ },
+ {
+  "tr": "Yunanistan",
+  "en": "Greece",
+  "de": "Griechenland",
+  "level": "A2"
+ },
+ {
+  "tr": "Macaristan",
+  "en": "Hungary",
+  "de": "Ungarn",
+  "level": "A2"
+ },
+ {
+  "tr": "İzlanda",
+  "en": "Iceland",
+  "de": "Island",
+  "level": "A2"
+ },
+ {
+  "tr": "Hindistan",
+  "en": "India",
+  "de": "Indien",
+  "level": "A2"
+ },
+ {
+  "tr": "Endonezya",
+  "en": "Indonesia",
+  "de": "Indonesien",
+  "level": "A2"
+ },
+ {
+  "tr": "İran",
+  "en": "Iran",
+  "de": "Iran",
+  "level": "A2"
+ },
+ {
+  "tr": "Irak",
+  "en": "Iraq",
+  "de": "Irak",
+  "level": "A2"
+ },
+ {
+  "tr": "İrlanda",
+  "en": "Ireland",
+  "de": "Irland",
+  "level": "A2"
+ },
+ {
+  "tr": "İsrail",
+  "en": "Israel",
+  "de": "Israel",
+  "level": "A2"
+ },
+ {
+  "tr": "İtalya",
+  "en": "Italy",
+  "de": "Italien",
+  "level": "A2"
+ },
+ {
+  "tr": "Japonya",
+  "en": "Japan",
+  "de": "Japan",
+  "level": "A2"
+ },
+ {
+  "tr": "Ürdün",
+  "en": "Jordan",
+  "de": "Jordanien",
+  "level": "A2"
+ },
+ {
+  "tr": "Kazakistan",
+  "en": "Kazakhstan",
+  "de": "Kasachstan",
+  "level": "A2"
+ },
+ {
+  "tr": "Kenya",
+  "en": "Kenya",
+  "de": "Kenia",
+  "level": "A2"
+ },
+ {
+  "tr": "Kore",
+  "en": "Korea",
+  "de": "Korea",
+  "level": "A2"
+ },
+ {
+  "tr": "Kuveyt",
+  "en": "Kuwait",
+  "de": "Kuwait",
+  "level": "A2"
+ },
+ {
+  "tr": "Letonya",
+  "en": "Latvia",
+  "de": "Lettland",
+  "level": "A2"
+ },
+ {
+  "tr": "Lübnan",
+  "en": "Lebanon",
+  "de": "Libanon",
+  "level": "A2"
+ },
+ {
+  "tr": "Libya",
+  "en": "Libya",
+  "de": "Libyen",
+  "level": "A2"
+ },
+ {
+  "tr": "Litvanya",
+  "en": "Lithuania",
+  "de": "Litauen",
+  "level": "A2"
+ },
+ {
+  "tr": "Lüksemburg",
+  "en": "Luxembourg",
+  "de": "Luxemburg",
+  "level": "A2"
+ },
+ {
+  "tr": "Malezya",
+  "en": "Malaysia",
+  "de": "Malaysia",
+  "level": "A2"
+ },
+ {
+  "tr": "Meksika",
+  "en": "Mexico",
+  "de": "Mexiko",
+  "level": "A2"
+ },
+ {
+  "tr": "Moldova",
+  "en": "Moldova",
+  "de": "Moldawien",
+  "level": "A2"
+ },
+ {
+  "tr": "Moğolistan",
+  "en": "Mongolia",
+  "de": "Mongolei",
+  "level": "A2"
+ },
+ {
+  "tr": "Fas",
+  "en": "Morocco",
+  "de": "Marokko",
+  "level": "A2"
+ },
+ {
+  "tr": "Nepal",
+  "en": "Nepal",
+  "de": "Nepal",
+  "level": "A2"
+ },
+ {
+  "tr": "Hollanda",
+  "en": "Netherlands",
+  "de": "Niederlande",
+  "level": "A2"
+ },
+ {
+  "tr": "Yeni Zelanda",
+  "en": "New Zealand",
+  "de": "Neuseeland",
+  "level": "A2"
+ },
+ {
+  "tr": "Nijerya",
+  "en": "Nigeria",
+  "de": "Nigeria",
+  "level": "A2"
+ },
+ {
+  "tr": "Norveç",
+  "en": "Norway",
+  "de": "Norwegen",
+  "level": "A2"
+ },
+ {
+  "tr": "Pakistan",
+  "en": "Pakistan",
+  "de": "Pakistan",
+  "level": "A2"
+ },
+ {
+  "tr": "Filistin",
+  "en": "Palestine",
+  "de": "Palästina",
+  "level": "A2"
+ },
+ {
+  "tr": "Peru",
+  "en": "Peru",
+  "de": "Peru",
+  "level": "A2"
+ },
+ {
+  "tr": "Filipinler",
+  "en": "Philippines",
+  "de": "Philippinen",
+  "level": "A2"
+ },
+ {
+  "tr": "Polonya",
+  "en": "Poland",
+  "de": "Polen",
+  "level": "A2"
+ },
+ {
+  "tr": "Portekiz",
+  "en": "Portugal",
+  "de": "Portugal",
+  "level": "A2"
+ },
+ {
+  "tr": "Katar",
+  "en": "Qatar",
+  "de": "Katar",
+  "level": "A2"
+ },
+ {
+  "tr": "Romanya",
+  "en": "Romania",
+  "de": "Rumänien",
+  "level": "A2"
+ },
+ {
+  "tr": "Rusya",
+  "en": "Russia",
+  "de": "Russland",
+  "level": "A2"
+ },
+ {
+  "tr": "Suudi Arabistan",
+  "en": "Saudi Arabia",
+  "de": "Saudi-Arabien",
+  "level": "A2"
+ },
+ {
+  "tr": "Sırbistan",
+  "en": "Serbia",
+  "de": "Serbien",
+  "level": "A2"
+ },
+ {
+  "tr": "Singapur",
+  "en": "Singapore",
+  "de": "Singapur",
+  "level": "A2"
+ },
+ {
+  "tr": "Slovakya",
+  "en": "Slovakia",
+  "de": "Slowakei",
+  "level": "A2"
+ },
+ {
+  "tr": "Slovenya",
+  "en": "Slovenia",
+  "de": "Slowenien",
+  "level": "A2"
+ },
+ {
+  "tr": "Somali",
+  "en": "Somalia",
+  "de": "Somalia",
+  "level": "A2"
+ },
+ {
+  "tr": "Güney Afrika",
+  "en": "South Africa",
+  "de": "Südafrika",
+  "level": "A2"
+ },
+ {
+  "tr": "İspanya",
+  "en": "Spain",
+  "de": "Spanien",
+  "level": "A2"
+ },
+ {
+  "tr": "İsveç",
+  "en": "Sweden",
+  "de": "Schweden",
+  "level": "A2"
+ },
+ {
+  "tr": "İsviçre",
+  "en": "Switzerland",
+  "de": "Schweiz",
+  "level": "A2"
+ },
+ {
+  "tr": "Suriye",
+  "en": "Syria",
+  "de": "Syrien",
+  "level": "A2"
+ },
+ {
+  "tr": "Tayland",
+  "en": "Thailand",
+  "de": "Thailand",
+  "level": "A2"
+ },
+ {
+  "tr": "Tunus",
+  "en": "Tunisia",
+  "de": "Tunesien",
+  "level": "A2"
+ },
+ {
+  "tr": "Ukrayna",
+  "en": "Ukraine",
+  "de": "Ukraine",
+  "level": "A2"
+ },
+ {
+  "tr": "Birleşik Krallık",
+  "en": "United Kingdom",
+  "de": "Vereinigtes Königreich",
+  "level": "A2"
+ },
+ {
+  "tr": "Amerika Birleşik Devletleri",
+  "en": "United States",
+  "de": "Vereinigte Staaten",
+  "level": "A2"
+ },
+ {
+  "tr": "Uruguay",
+  "en": "Uruguay",
+  "de": "Uruguay",
+  "level": "A2"
+ },
+ {
+  "tr": "Özbekistan",
+  "en": "Uzbekistan",
+  "de": "Usbekistan",
+  "level": "A2"
+ },
+ {
+  "tr": "Venezuela",
+  "en": "Venezuela",
+  "de": "Venezuela",
+  "level": "A2"
+ },
+ {
+  "tr": "Vietnam",
+  "en": "Vietnam",
+  "de": "Vietnam",
+  "level": "A2"
+ },
+ {
+  "tr": "Yemen",
+  "en": "Yemen",
+  "de": "Jemen",
+  "level": "A2"
+ },
+ {
+  "tr": "Türkçe (dil)",
+  "en": "Turkish",
+  "de": "Türkisch",
+  "level": "A2"
+ },
+ {
+  "tr": "İngilizce (dil)",
+  "en": "English",
+  "de": "Englisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Almanca (dil)",
+  "en": "German",
+  "de": "Deutsch (Sprache)",
+  "level": "A2"
+ },
+ {
+  "tr": "Fransızca (dil)",
+  "en": "French",
+  "de": "Französisch",
+  "level": "A2"
+ },
+ {
+  "tr": "İspanyolca (dil)",
+  "en": "Spanish",
+  "de": "Spanisch",
+  "level": "A2"
+ },
+ {
+  "tr": "İtalyanca (dil)",
+  "en": "Italian",
+  "de": "Italienisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Rusça (dil)",
+  "en": "Russian",
+  "de": "Russisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Çince (dil)",
+  "en": "Chinese",
+  "de": "Chinesisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Japonca (dil)",
+  "en": "Japanese",
+  "de": "Japanisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Korece (dil)",
+  "en": "Korean",
+  "de": "Koreanisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Arapça (dil)",
+  "en": "Arabic",
+  "de": "Arabisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Yunanca (dil)",
+  "en": "Greek",
+  "de": "Griechisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Felemenkçe (dil)",
+  "en": "Dutch",
+  "de": "Niederländisch",
+  "level": "A2"
+ },
+ {
+  "tr": "İsveççe (dil)",
+  "en": "Swedish",
+  "de": "Schwedisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Portekizce (dil)",
+  "en": "Portuguese",
+  "de": "Portugiesisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Farsça (dil)",
+  "en": "Persian",
+  "de": "Persisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Hintçe (dil)",
+  "en": "Hindi",
+  "de": "Hindi",
+  "level": "A2"
+ },
+ {
+  "tr": "İbranice (dil)",
+  "en": "Hebrew",
+  "de": "Hebräisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Norveççe (dil)",
+  "en": "Norwegian",
+  "de": "Norwegisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Danca (dil)",
+  "en": "Danish",
+  "de": "Dänisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Fince (dil)",
+  "en": "Finnish",
+  "de": "Finnisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Macarca (dil)",
+  "en": "Hungarian",
+  "de": "Ungarisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Çekçe (dil)",
+  "en": "Czech",
+  "de": "Tschechisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Romence (dil)",
+  "en": "Romanian",
+  "de": "Rumänisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Bulgarca (dil)",
+  "en": "Bulgarian",
+  "de": "Bulgarisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Ukraynaca (dil)",
+  "en": "Ukrainian",
+  "de": "Ukrainisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Arnavutça (dil)",
+  "en": "Albanian",
+  "de": "Albanisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Kürtçe (dil)",
+  "en": "Kurdish",
+  "de": "Kurdisch",
+  "level": "A2"
+ },
+ {
+  "tr": "Afrika",
+  "en": "Africa",
+  "de": "Afrika",
+  "level": "B1"
+ },
+ {
+  "tr": "Asya",
+  "en": "Asia",
+  "de": "Asien",
+  "level": "B1"
+ },
+ {
+  "tr": "Avrupa",
+  "en": "Europe",
+  "de": "Europa",
+  "level": "B1"
+ },
+ {
+  "tr": "Kuzey Amerika",
+  "en": "North America",
+  "de": "Nordamerika",
+  "level": "B1"
+ },
+ {
+  "tr": "Güney Amerika",
+  "en": "South America",
+  "de": "Südamerika",
+  "level": "B1"
+ },
+ {
+  "tr": "Antarktika",
+  "en": "Antarctica",
+  "de": "Antarktis",
+  "level": "B1"
+ },
+ {
+  "tr": "Okyanusya",
+  "en": "Oceania",
+  "de": "Ozeanien",
+  "level": "B1"
+ },
+ {
+  "tr": "Akdeniz",
+  "en": "Mediterranean",
+  "de": "Mittelmeer",
+  "level": "B1"
+ },
+ {
+  "tr": "Karadeniz",
+  "en": "Black Sea",
+  "de": "Schwarzes Meer",
+  "level": "B1"
+ },
+ {
+  "tr": "Ege Denizi",
+  "en": "Aegean Sea",
+  "de": "Ägäis",
+  "level": "B1"
+ },
+ {
+  "tr": "Atlas Okyanusu",
+  "en": "Atlantic Ocean",
+  "de": "Atlantik",
+  "level": "B1"
+ },
+ {
+  "tr": "Pasifik Okyanusu",
+  "en": "Pacific Ocean",
+  "de": "Pazifik",
+  "level": "B1"
+ },
+ {
+  "tr": "Hint Okyanusu",
+  "en": "Indian Ocean",
+  "de": "Indischer Ozean",
+  "level": "B1"
+ },
+ {
+  "tr": "Arktik",
+  "en": "Arctic",
+  "de": "Arktis",
+  "level": "B1"
+ },
+ {
+  "tr": "Sahra",
+  "en": "Sahara",
+  "de": "Sahara",
+  "level": "B1"
+ },
+ {
+  "tr": "Alpler",
+  "en": "Alps",
+  "de": "Alpen",
+  "level": "B1"
+ },
+ {
+  "tr": "Himalayalar",
+  "en": "Himalayas",
+  "de": "Himalaya",
+  "level": "B1"
+ },
+ {
+  "tr": "And Dağları",
+  "en": "Andes",
+  "de": "Anden",
+  "level": "B1"
+ },
+ {
+  "tr": "Amazon",
+  "en": "Amazon",
+  "de": "Amazonas",
+  "level": "B1"
+ },
+ {
+  "tr": "Nil",
+  "en": "Nile",
+  "de": "Nil",
+  "level": "B1"
+ },
+ {
+  "tr": "Tuna",
+  "en": "Danube",
+  "de": "Donau",
+  "level": "B1"
+ },
+ {
+  "tr": "Fırat",
+  "en": "Euphrates",
+  "de": "Euphrat",
+  "level": "B1"
+ },
+ {
+  "tr": "Dicle",
+  "en": "Tigris",
+  "de": "Tigris",
+  "level": "B1"
+ },
+ {
+  "tr": "Boğaziçi",
+  "en": "Bosphorus",
+  "de": "Bosporus",
+  "level": "B1"
+ },
+ {
+  "tr": "Anadolu",
+  "en": "Anatolia",
+  "de": "Anatolien",
+  "level": "B1"
+ },
+ {
+  "tr": "İstanbul",
+  "en": "Istanbul",
+  "de": "Istanbul",
+  "level": "B1"
+ },
+ {
+  "tr": "Ankara",
+  "en": "Ankara",
+  "de": "Ankara",
+  "level": "B1"
+ },
+ {
+  "tr": "İzmir",
+  "en": "Izmir",
+  "de": "Izmir",
+  "level": "B1"
+ },
+ {
+  "tr": "Londra",
+  "en": "London",
+  "de": "London",
+  "level": "B1"
+ },
+ {
+  "tr": "Paris",
+  "en": "Paris",
+  "de": "Paris",
+  "level": "B1"
+ },
+ {
+  "tr": "Berlin",
+  "en": "Berlin",
+  "de": "Berlin",
+  "level": "B1"
+ },
+ {
+  "tr": "Madrid",
+  "en": "Madrid",
+  "de": "Madrid",
+  "level": "B1"
+ },
+ {
+  "tr": "Roma",
+  "en": "Rome",
+  "de": "Rom",
+  "level": "B1"
+ },
+ {
+  "tr": "Moskova",
+  "en": "Moscow",
+  "de": "Moskau",
+  "level": "B1"
+ },
+ {
+  "tr": "Tokyo",
+  "en": "Tokyo",
+  "de": "Tokio",
+  "level": "B1"
+ },
+ {
+  "tr": "Pekin",
+  "en": "Beijing",
+  "de": "Peking",
+  "level": "B1"
+ },
+ {
+  "tr": "Kahire",
+  "en": "Cairo",
+  "de": "Kairo",
+  "level": "B1"
+ },
+ {
+  "tr": "New York",
+  "en": "New York",
+  "de": "New York",
+  "level": "B1"
+ },
+ {
+  "tr": "Vaşington",
+  "en": "Washington",
+  "de": "Washington",
+  "level": "B1"
+ },
+ {
+  "tr": "Viyana",
+  "en": "Vienna",
+  "de": "Wien",
+  "level": "B1"
+ },
+ {
+  "tr": "Atina",
+  "en": "Athens",
+  "de": "Athen",
+  "level": "B1"
+ },
+ {
+  "tr": "Amsterdam",
+  "en": "Amsterdam",
+  "de": "Amsterdam",
+  "level": "B1"
+ },
+ {
+  "tr": "Brüksel",
+  "en": "Brussels",
+  "de": "Brüssel",
+  "level": "B1"
+ },
+ {
+  "tr": "Prag",
+  "en": "Prague",
+  "de": "Prag",
+  "level": "B1"
+ },
+ {
+  "tr": "Varşova",
+  "en": "Warsaw",
+  "de": "Warschau",
+  "level": "B1"
+ },
+ {
+  "tr": "Lizbon",
+  "en": "Lisbon",
+  "de": "Lissabon",
+  "level": "B1"
+ },
+ {
+  "tr": "Dubai",
+  "en": "Dubai",
+  "de": "Dubai",
+  "level": "B1"
+ },
+ {
+  "tr": "kuzeydoğu",
+  "en": "northeast",
+  "de": "Nordosten",
+  "level": "B1"
+ },
+ {
+  "tr": "güneybatı",
+  "en": "southwest",
+  "de": "Südwesten",
+  "level": "B1"
+ },
+ {
+  "tr": "enlem",
+  "en": "latitude",
+  "de": "Breitengrad",
+  "level": "B1"
+ },
+ {
+  "tr": "yarımküre",
+  "en": "hemisphere",
+  "de": "Halbkugel",
+  "level": "B1"
+ },
+ {
+  "tr": "dönence",
+  "en": "tropic",
+  "de": "Wendekreis",
+  "level": "B1"
+ },
+ {
+  "tr": "kutupsal",
+  "en": "polar",
+  "de": "polar",
+  "level": "B1"
+ },
+ {
+  "tr": "takımada",
+  "en": "archipelago",
+  "de": "Archipel",
+  "level": "B1"
+ },
+ {
+  "tr": "körfez",
+  "en": "gulf",
+  "de": "Golf",
+  "level": "B1"
+ },
+ {
+  "tr": "boğaz",
+  "en": "strait",
+  "de": "Meerenge",
+  "level": "B1"
+ },
+ {
+  "tr": "delta",
+  "en": "delta",
+  "de": "Delta",
+  "level": "B1"
+ },
+ {
+  "tr": "kanyon",
+  "en": "canyon",
+  "de": "Schlucht (Canyon)",
+  "level": "B1"
+ },
+ {
+  "tr": "bozkır",
+  "en": "steppe",
+  "de": "Steppe",
+  "level": "B1"
+ },
+ {
+  "tr": "tundra",
+  "en": "tundra",
+  "de": "Tundra",
+  "level": "B1"
+ },
+ {
+  "tr": "savan",
+  "en": "savanna",
+  "de": "Savanne",
+  "level": "B1"
+ },
+ {
+  "tr": "gayzer",
+  "en": "geyser",
+  "de": "Geysir",
+  "level": "B1"
+ },
+ {
+  "tr": "mercan adası",
+  "en": "atoll",
+  "de": "Atoll",
+  "level": "B1"
+ },
+ {
+  "tr": "fiyort",
+  "en": "fjord",
+  "de": "Fjord",
+  "level": "B1"
+ },
+ {
+  "tr": "kıstak",
+  "en": "isthmus",
+  "de": "Landenge",
+  "level": "B1"
+ },
+ {
+  "tr": "havza",
+  "en": "basin",
+  "de": "Becken (Geografie)",
+  "level": "B1"
+ },
+ {
+  "tr": "sırt (dağ)",
+  "en": "ridge",
+  "de": "Grat",
+  "level": "B1"
+ },
+ {
+  "tr": "hizalamak",
+  "en": "align",
+  "de": "ausrichten",
+  "level": "B2"
+ },
+ {
+  "tr": "analiz etmek",
+  "en": "analyze",
+  "de": "analysieren",
+  "level": "B2"
+ },
+ {
+  "tr": "davranmak",
+  "en": "behave",
+  "de": "sich verhalten",
+  "level": "B2"
+ },
+ {
+  "tr": "bahse girmek",
+  "en": "bet",
+  "de": "wetten",
+  "level": "B2"
+ },
+ {
+  "tr": "bağlamak",
+  "en": "bind",
+  "de": "binden",
+  "level": "B2"
+ },
+ {
+  "tr": "kanamak",
+  "en": "bleed",
+  "de": "bluten",
+  "level": "B2"
+ },
+ {
+  "tr": "göz kırpmak",
+  "en": "blink",
+  "de": "blinzeln",
+  "level": "B2"
+ },
+ {
+  "tr": "eğilmek (selam)",
+  "en": "bow",
+  "de": "sich verbeugen",
+  "level": "B2"
+ },
+ {
+  "tr": "demlemek",
+  "en": "brew",
+  "de": "brauen",
+  "level": "B2"
+ },
+ {
+  "tr": "çarpmak",
+  "en": "bump",
+  "de": "stoßen",
+  "level": "B2"
+ },
+ {
+  "tr": "onaylamak (belgelemek)",
+  "en": "certify",
+  "de": "bescheinigen",
+  "level": "B2"
+ },
+ {
+  "tr": "nitelendirmek",
+  "en": "characterize",
+  "de": "charakterisieren",
+  "level": "B2"
+ },
+ {
+  "tr": "sınıflandırmak",
+  "en": "classify",
+  "de": "klassifizieren",
+  "level": "B2"
+ },
+ {
+  "tr": "karmaşıklaştırmak",
+  "en": "complicate",
+  "de": "komplizieren",
+  "level": "B2"
+ },
+ {
+  "tr": "kavramak",
+  "en": "comprehend",
+  "de": "begreifen",
+  "level": "B2"
+ },
+ {
+  "tr": "eleştirmek",
+  "en": "criticize",
+  "de": "kritisieren",
+  "level": "B2"
+ },
+ {
+  "tr": "küfretmek",
+  "en": "curse",
+  "de": "fluchen",
+  "level": "B2"
+ },
+ {
+  "tr": "ayrılmak (yolculuk)",
+  "en": "depart",
+  "de": "abfahren",
+  "level": "B2"
+ },
+ {
+  "tr": "devre dışı bırakmak",
+  "en": "disable",
+  "de": "deaktivieren",
+  "level": "B2"
+ },
+ {
+  "tr": "hoşlanmamak",
+  "en": "dislike",
+  "de": "nicht mögen",
+  "level": "B2"
+ },
+ {
+  "tr": "yankılanmak",
+  "en": "echo",
+  "de": "widerhallen",
+  "level": "B2"
+ },
+ {
+  "tr": "yükseltmek",
+  "en": "elevate",
+  "de": "erhöhen",
+  "level": "B2"
+ },
+ {
+  "tr": "güçlendirmek",
+  "en": "empower",
+  "de": "befähigen",
+  "level": "B2"
+ },
+ {
+  "tr": "içine almak",
+  "en": "enclose",
+  "de": "beifügen",
+  "level": "B2"
+ },
+ {
+  "tr": "büyütmek",
+  "en": "enlarge",
+  "de": "vergrößern",
+  "level": "B2"
+ },
+ {
+  "tr": "kaydolmak",
+  "en": "enroll",
+  "de": "sich einschreiben",
+  "level": "B2"
+ },
+ {
+  "tr": "donatmak",
+  "en": "equip",
+  "de": "ausstatten",
+  "level": "B2"
+ },
+ {
+  "tr": "silmek",
+  "en": "erase",
+  "de": "löschen",
+  "level": "B2"
+ },
+ {
+  "tr": "buharlaşmak",
+  "en": "evaporate",
+  "de": "verdunsten",
+  "level": "B2"
+ },
+ {
+  "tr": "büyülemek",
+  "en": "fascinate",
+  "de": "faszinieren",
+  "level": "B2"
+ },
+ {
+  "tr": "sıkıca bağlamak",
+  "en": "fasten",
+  "de": "befestigen",
+  "level": "B2"
+ },
+ {
+  "tr": "kurcalamak",
+  "en": "fiddle",
+  "de": "herumspielen",
+  "level": "B2"
+ },
+ {
+  "tr": "kurmak (şirket)",
+  "en": "found",
+  "de": "gründen",
+  "level": "B2"
+ },
+ {
+  "tr": "yerleştirmek",
+  "en": "insert",
+  "de": "einfügen",
+  "level": "B2"
+ },
+ {
+  "tr": "yasa çıkarmak",
+  "en": "legislate",
+  "de": "Gesetze erlassen",
+  "level": "B2"
+ },
+ {
+  "tr": "büyütmek (mercek)",
+  "en": "magnify",
+  "de": "vergrößern",
+  "level": "B2"
+ },
+ {
+  "tr": "aday göstermek",
+  "en": "nominate",
+  "de": "nominieren",
+  "level": "B2"
+ },
+ {
+  "tr": "özetlemek",
+  "en": "outline",
+  "de": "skizzieren",
+  "level": "B2"
+ },
+ {
+  "tr": "izin vermek",
+  "en": "permit",
+  "de": "erlauben",
+  "level": "B2"
+ },
+ {
+  "tr": "sahip olmak",
+  "en": "possess",
+  "de": "besitzen",
+  "level": "B2"
+ },
+ {
+  "tr": "sıralamak",
+  "en": "rank",
+  "de": "einstufen",
+  "level": "B2"
+ },
+ {
+  "tr": "geri kazanmak",
+  "en": "regain",
+  "de": "zurückgewinnen",
+  "level": "B2"
+ },
+ {
+  "tr": "hafifletmek",
+  "en": "relieve",
+  "de": "lindern",
+  "level": "B2"
+ },
+ {
+  "tr": "çoğalmak",
+  "en": "reproduce",
+  "de": "sich fortpflanzen",
+  "level": "B2"
+ },
+ {
+  "tr": "etrafında dönmek",
+  "en": "revolve",
+  "de": "sich drehen",
+  "level": "B2"
+ },
+ {
+  "tr": "taramak",
+  "en": "scan",
+  "de": "scannen",
+  "level": "B2"
+ },
+ {
+  "tr": "ayırmak",
+  "en": "segregate",
+  "de": "trennen",
+  "level": "B2"
+ },
+ {
+  "tr": "dengelemek",
+  "en": "stabilize",
+  "de": "stabilisieren",
+  "level": "B2"
+ },
+ {
+  "tr": "çıkarmak (matematik)",
+  "en": "subtract",
+  "de": "subtrahieren",
+  "level": "B2"
+ },
+ {
+  "tr": "özetlemek",
+  "en": "summarize",
+  "de": "zusammenfassen",
+  "level": "B2"
+ },
+ {
+  "tr": "doğrulamak",
+  "en": "validate",
+  "de": "bestätigen",
+  "level": "B2"
+ },
+ {
+  "tr": "ileri düzey",
+  "en": "advanced",
+  "de": "fortgeschritten",
+  "level": "B2"
+ },
+ {
+  "tr": "karşılaştırılabilir",
+  "en": "comparable",
+  "de": "vergleichbar",
+  "level": "B2"
+ },
+ {
+  "tr": "temel",
+  "en": "elementary",
+  "de": "elementar",
+  "level": "B2"
+ },
+ {
+  "tr": "özel (kapalı)",
+  "en": "exclusive",
+  "de": "exklusiv",
+  "level": "B2"
+ },
+ {
+  "tr": "ideal",
+  "en": "ideal",
+  "de": "ideal",
+  "level": "B2"
+ },
+ {
+  "tr": "yasadışı",
+  "en": "illegal",
+  "de": "illegal",
+  "level": "B2"
+ },
+ {
+  "tr": "inanılmaz",
+  "en": "incredible",
+  "de": "unglaublich",
+  "level": "B2"
+ },
+ {
+  "tr": "endüstriyel",
+  "en": "industrial",
+  "de": "industriell",
+  "level": "B2"
+ },
+ {
+  "tr": "resmi olmayan",
+  "en": "informal",
+  "de": "informell",
+  "level": "B2"
+ },
+ {
+  "tr": "mantıklı",
+  "en": "logical",
+  "de": "logisch",
+  "level": "B2"
+ },
+ {
+  "tr": "çok sayıda",
+  "en": "numerous",
+  "de": "zahlreich",
+  "level": "B2"
+ },
+ {
+  "tr": "ara sıra olan",
+  "en": "occasional",
+  "de": "gelegentlich",
+  "level": "B2"
+ },
+ {
+  "tr": "isteğe bağlı",
+  "en": "optional",
+  "de": "optional",
+  "level": "B2"
+ },
+ {
+  "tr": "olağanüstü",
+  "en": "outstanding",
+  "de": "hervorragend",
+  "level": "B2"
+ },
+ {
+  "tr": "kısmi",
+  "en": "partial",
+  "de": "teilweise",
+  "level": "B2"
+ },
+ {
+  "tr": "tuhaf",
+  "en": "peculiar",
+  "de": "seltsam",
+  "level": "B2"
+ },
+ {
+  "tr": "makul",
+  "en": "reasonable",
+  "de": "vernünftig",
+  "level": "B2"
+ },
+ {
+  "tr": "dikkate değer",
+  "en": "remarkable",
+  "de": "bemerkenswert",
+  "level": "B2"
+ },
+ {
+  "tr": "ilgili (kendine ait)",
+  "en": "respective",
+  "de": "jeweilig",
+  "level": "B2"
+ },
+ {
+  "tr": "şüpheci",
+  "en": "sceptical",
+  "de": "skeptisch",
+  "level": "B2"
+ },
+ {
+  "tr": "seçici",
+  "en": "selective",
+  "de": "wählerisch",
+  "level": "B2"
+ },
+ {
+  "tr": "hassas",
+  "en": "sensitive",
+  "de": "empfindlich",
+  "level": "B2"
+ },
+ {
+  "tr": "kuramsal",
+  "en": "theoretical",
+  "de": "theoretisch",
+  "level": "B2"
+ },
+ {
+  "tr": "çölleşme",
+  "en": "desertification",
+  "de": "Wüstenbildung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ozon tabakası",
+  "en": "ozone layer",
+  "de": "Ozonschicht",
+  "level": "IELTS"
+ },
+ {
+  "tr": "geri dönüşüm kutusu",
+  "en": "recycling bin",
+  "de": "Recyclingtonne",
+  "level": "IELTS"
+ },
+ {
+  "tr": "su sıkıntısı",
+  "en": "water shortage",
+  "de": "Wasserknappheit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "nükleer enerji",
+  "en": "nuclear power",
+  "de": "Atomkraft",
+  "level": "IELTS"
+ },
+ {
+  "tr": "jeotermal",
+  "en": "geothermal",
+  "de": "geothermisch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "biyoyakıt",
+  "en": "biofuel",
+  "de": "Biokraftstoff",
+  "level": "IELTS"
+ },
+ {
+  "tr": "petrol sızıntısı",
+  "en": "oil spill",
+  "de": "Ölpest",
+  "level": "IELTS"
+ },
+ {
+  "tr": "asit yağmuru",
+  "en": "acid rain",
+  "de": "saurer Regen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "duman sis",
+  "en": "smog",
+  "de": "Smog",
+  "level": "IELTS"
+ },
+ {
+  "tr": "aşırı avlanma",
+  "en": "overfishing",
+  "de": "Überfischung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kaçak avcılık",
+  "en": "poaching",
+  "de": "Wilderei",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yeniden ağaçlandırma",
+  "en": "reforestation",
+  "de": "Wiederaufforstung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "taşkın koruması",
+  "en": "flood defense",
+  "de": "Hochwasserschutz",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yanardağ patlaması",
+  "en": "volcanic eruption",
+  "de": "Vulkanausbruch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sıcak hava dalgası",
+  "en": "heatwave",
+  "de": "Hitzewelle",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ani soğuma",
+  "en": "cold snap",
+  "de": "Kälteeinbruch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "barometre",
+  "en": "barometer",
+  "de": "Barometer",
+  "level": "IELTS"
+ },
+ {
+  "tr": "bulaşıcı",
+  "en": "contagious",
+  "de": "ansteckend",
+  "level": "IELTS"
+ },
+ {
+  "tr": "fizik tedavi",
+  "en": "physiotherapy",
+  "de": "Physiotherapie",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ruh sağlığı",
+  "en": "mental health",
+  "de": "psychische Gesundheit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "anksiyete bozukluğu",
+  "en": "anxiety disorder",
+  "de": "Angststörung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yoksunluk",
+  "en": "withdrawal",
+  "de": "Entzug",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yan etki",
+  "en": "side effect",
+  "de": "Nebenwirkung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "doz",
+  "en": "dosage",
+  "de": "Dosierung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "aşırı doz",
+  "en": "overdose",
+  "de": "Überdosis",
+  "level": "IELTS"
+ },
+ {
+  "tr": "plasebo",
+  "en": "placebo",
+  "de": "Placebo",
+  "level": "IELTS"
+ },
+ {
+  "tr": "klinik deney",
+  "en": "clinical trial",
+  "de": "klinische Studie",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ölüm oranı",
+  "en": "death rate",
+  "de": "Sterblichkeitsrate",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sağlık sigortası",
+  "en": "health insurance",
+  "de": "Krankenversicherung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "bekleme listesi",
+  "en": "waiting list",
+  "de": "Warteliste",
+  "level": "IELTS"
+ },
+ {
+  "tr": "aile hekimi",
+  "en": "general practitioner",
+  "de": "Hausarzt",
+  "level": "IELTS"
+ },
+ {
+  "tr": "uzman doktor",
+  "en": "specialist",
+  "de": "Facharzt",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hastane koğuşu",
+  "en": "ward",
+  "de": "Station",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yoğun bakım",
+  "en": "intensive care",
+  "de": "Intensivstation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kan bağışçısı",
+  "en": "blood donor",
+  "de": "Blutspender",
+  "level": "IELTS"
+ },
+ {
+  "tr": "organ nakli",
+  "en": "organ transplant",
+  "de": "Organtransplantation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kök hücre",
+  "en": "stem cell",
+  "de": "Stammzelle",
+  "level": "IELTS"
+ },
+ {
+  "tr": "DNA",
+  "en": "DNA",
+  "de": "DNA",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mutasyon",
+  "en": "mutation",
+  "de": "Mutation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "antikor",
+  "en": "antibody",
+  "de": "Antikörper",
+  "level": "IELTS"
+ },
+ {
+  "tr": "virüs türü",
+  "en": "virus strain",
+  "de": "Virusstamm",
+  "level": "IELTS"
+ },
+ {
+  "tr": "dezenfektan",
+  "en": "disinfectant",
+  "de": "Desinfektionsmittel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "steril",
+  "en": "sterile",
+  "de": "steril",
+  "level": "IELTS"
+ },
+ {
+  "tr": "makine öğrenmesi",
+  "en": "machine learning",
+  "de": "maschinelles Lernen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "robotik",
+  "en": "robotics",
+  "de": "Robotik",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sanal gerçeklik",
+  "en": "virtual reality",
+  "de": "virtuelle Realität",
+  "level": "IELTS"
+ },
+ {
+  "tr": "artırılmış gerçeklik",
+  "en": "augmented reality",
+  "de": "erweiterte Realität",
+  "level": "IELTS"
+ },
+ {
+  "tr": "blok zinciri",
+  "en": "blockchain",
+  "de": "Blockchain",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kripto para",
+  "en": "cryptocurrency",
+  "de": "Kryptowährung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "veri madenciliği",
+  "en": "data mining",
+  "de": "Data-Mining",
+  "level": "IELTS"
+ },
+ {
+  "tr": "dijital ayak izi",
+  "en": "digital footprint",
+  "de": "digitaler Fußabdruck",
+  "level": "IELTS"
+ },
+ {
+  "tr": "internet bankacılığı",
+  "en": "online banking",
+  "de": "Online-Banking",
+  "level": "IELTS"
+ },
+ {
+  "tr": "akış (yayın)",
+  "en": "streaming",
+  "de": "Streaming",
+  "level": "IELTS"
+ },
+ {
+  "tr": "podcast",
+  "en": "podcast",
+  "de": "Podcast",
+  "level": "IELTS"
+ },
+ {
+  "tr": "giyilebilir cihaz",
+  "en": "wearable",
+  "de": "Wearable",
+  "level": "IELTS"
+ },
+ {
+  "tr": "3D baskı",
+  "en": "3D printing",
+  "de": "3D-Druck",
+  "level": "IELTS"
+ },
+ {
+  "tr": "nanoteknoloji",
+  "en": "nanotechnology",
+  "de": "Nanotechnologie",
+  "level": "IELTS"
+ },
+ {
+  "tr": "biyoteknoloji",
+  "en": "biotechnology",
+  "de": "Biotechnologie",
+  "level": "IELTS"
+ },
+ {
+  "tr": "GPS",
+  "en": "GPS",
+  "de": "GPS",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mikroçip",
+  "en": "microchip",
+  "de": "Mikrochip",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yarı iletken",
+  "en": "semiconductor",
+  "de": "Halbleiter",
+  "level": "IELTS"
+ },
+ {
+  "tr": "fiber optik",
+  "en": "fiber optic",
+  "de": "Glasfaser",
+  "level": "IELTS"
+ },
+ {
+  "tr": "bulut bilişim",
+  "en": "cloud computing",
+  "de": "Cloud-Computing",
+  "level": "IELTS"
+ },
+ {
+  "tr": "açık kaynak",
+  "en": "open source",
+  "de": "Open Source",
+  "level": "IELTS"
+ },
+ {
+  "tr": "uygulama mağazası",
+  "en": "app store",
+  "de": "App-Store",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yazılım güncellemesi",
+  "en": "software update",
+  "de": "Software-Update",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yedek",
+  "en": "backup",
+  "de": "Sicherung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yüklemek (dosya)",
+  "en": "upload",
+  "de": "hochladen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "oltalama",
+  "en": "phishing",
+  "de": "Phishing",
+  "level": "IELTS"
+ },
+ {
+  "tr": "istenmeyen posta",
+  "en": "spam",
+  "de": "Spam",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kimlik hırsızlığı",
+  "en": "identity theft",
+  "de": "Identitätsdiebstahl",
+  "level": "IELTS"
+ },
+ {
+  "tr": "siber zorbalık",
+  "en": "cyberbullying",
+  "de": "Cybermobbing",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ekran süresi",
+  "en": "screen time",
+  "de": "Bildschirmzeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "özgeçmiş (CV)",
+  "en": "curriculum vitae",
+  "de": "Lebenslauf",
+  "level": "IELTS"
+ },
+ {
+  "tr": "iş görüşmesi",
+  "en": "job interview",
+  "de": "Vorstellungsgespräch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "iş deneyimi",
+  "en": "work experience",
+  "de": "Berufserfahrung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kariyer merdiveni",
+  "en": "career ladder",
+  "de": "Karriereleiter",
+  "level": "IELTS"
+ },
+ {
+  "tr": "iş güvencesi",
+  "en": "job security",
+  "de": "Arbeitsplatzsicherheit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "çalışma saatleri",
+  "en": "working hours",
+  "de": "Arbeitszeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "serbest çalışan",
+  "en": "freelancer",
+  "de": "Freiberufler",
+  "level": "IELTS"
+ },
+ {
+  "tr": "girişim (yeni şirket)",
+  "en": "startup",
+  "de": "Start-up",
+  "level": "IELTS"
+ },
+ {
+  "tr": "iş planı",
+  "en": "business plan",
+  "de": "Geschäftsplan",
+  "level": "IELTS"
+ },
+ {
+  "tr": "risk sermayesi",
+  "en": "venture capital",
+  "de": "Risikokapital",
+  "level": "IELTS"
+ },
+ {
+  "tr": "pazar payı",
+  "en": "market share",
+  "de": "Marktanteil",
+  "level": "IELTS"
+ },
+ {
+  "tr": "birleşme",
+  "en": "merger",
+  "de": "Fusion",
+  "level": "IELTS"
+ },
+ {
+  "tr": "devralma",
+  "en": "takeover",
+  "de": "Übernahme",
+  "level": "IELTS"
+ },
+ {
+  "tr": "işten çıkarma (fazlalık)",
+  "en": "redundancy",
+  "de": "Entlassung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kıdem tazminatı",
+  "en": "severance pay",
+  "de": "Abfindung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "grev nöbeti",
+  "en": "picket line",
+  "de": "Streikposten",
+  "level": "IELTS"
+ },
+ {
+  "tr": "toplu pazarlık",
+  "en": "collective bargaining",
+  "de": "Tarifverhandlung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "işgücü piyasası",
+  "en": "labor market",
+  "de": "Arbeitsmarkt",
+  "level": "IELTS"
+ },
+ {
+  "tr": "nitelikli işçi",
+  "en": "skilled worker",
+  "de": "Fachkraft",
+  "level": "IELTS"
+ },
+ {
+  "tr": "niteliksiz işgücü",
+  "en": "unskilled labor",
+  "de": "ungelernte Arbeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tükenmişlik",
+  "en": "burnout",
+  "de": "Burnout",
+  "level": "IELTS"
+ },
+ {
+  "tr": "stres yönetimi",
+  "en": "stress management",
+  "de": "Stressbewältigung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "iş tatmini",
+  "en": "job satisfaction",
+  "de": "Arbeitszufriedenheit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "terfi olanakları",
+  "en": "promotion prospects",
+  "de": "Aufstiegschancen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "zam (maaş)",
+  "en": "pay rise",
+  "de": "Gehaltserhöhung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hastalık izni",
+  "en": "sick leave",
+  "de": "Krankschreibung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "doğum izni",
+  "en": "maternity leave",
+  "de": "Mutterschaftsurlaub",
+  "level": "IELTS"
+ },
+ {
+  "tr": "emeklilik yaşı",
+  "en": "retirement age",
+  "de": "Rentenalter",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ilkokul",
+  "en": "primary school",
+  "de": "Grundschule",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ortaokul/lise",
+  "en": "secondary school",
+  "de": "weiterführende Schule",
+  "level": "IELTS"
+ },
+ {
+  "tr": "öğrenim ücreti",
+  "en": "tuition fees",
+  "de": "Studiengebühren",
+  "level": "IELTS"
+ },
+ {
+  "tr": "öğrenci kredisi",
+  "en": "student loan",
+  "de": "Studienkredit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yüksek lisans öğrencisi",
+  "en": "postgraduate",
+  "de": "Postgraduierter",
+  "level": "IELTS"
+ },
+ {
+  "tr": "doktora",
+  "en": "doctorate",
+  "de": "Doktortitel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tez danışmanı",
+  "en": "supervisor",
+  "de": "Betreuer",
+  "level": "IELTS"
+ },
+ {
+  "tr": "araştırma makalesi",
+  "en": "research paper",
+  "de": "Forschungsarbeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hakem değerlendirmesi",
+  "en": "peer review",
+  "de": "Begutachtung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "literatür taraması",
+  "en": "literature review",
+  "de": "Literaturübersicht",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kaynakça",
+  "en": "bibliography",
+  "de": "Literaturverzeichnis",
+  "level": "IELTS"
+ },
+ {
+  "tr": "alıntı gösterimi",
+  "en": "citation",
+  "de": "Zitat (Beleg)",
+  "level": "IELTS"
+ },
+ {
+  "tr": "dipnot",
+  "en": "footnote",
+  "de": "Fußnote",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yöntem bilimi",
+  "en": "methodology",
+  "de": "Methodik",
+  "level": "IELTS"
+ },
+ {
+  "tr": "örneklem büyüklüğü",
+  "en": "sample size",
+  "de": "Stichprobengröße",
+  "level": "IELTS"
+ },
+ {
+  "tr": "görüşülen kişi",
+  "en": "interviewee",
+  "de": "Befragter",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ankete katılan",
+  "en": "respondent",
+  "de": "Teilnehmer (Umfrage)",
+  "level": "IELTS"
+ },
+ {
+  "tr": "çubuk grafik",
+  "en": "bar chart",
+  "de": "Balkendiagramm",
+  "level": "IELTS"
+ },
+ {
+  "tr": "pasta grafik",
+  "en": "pie chart",
+  "de": "Kreisdiagramm",
+  "level": "IELTS"
+ },
+ {
+  "tr": "çizgi grafik",
+  "en": "line graph",
+  "de": "Liniendiagramm",
+  "level": "IELTS"
+ },
+ {
+  "tr": "eğilim çizgisi",
+  "en": "trend line",
+  "de": "Trendlinie",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ilinti",
+  "en": "correlation",
+  "de": "Korrelation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "nedensellik",
+  "en": "causation",
+  "de": "Kausalität",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kontrol grubu",
+  "en": "control group",
+  "de": "Kontrollgruppe",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hata payı",
+  "en": "margin of error",
+  "de": "Fehlerspanne",
+  "level": "IELTS"
+ },
+ {
+  "tr": "suça yönelen gençlik",
+  "en": "juvenile delinquency",
+  "de": "Jugendkriminalität",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mağaza hırsızlığı",
+  "en": "shoplifting",
+  "de": "Ladendiebstahl",
+  "level": "IELTS"
+ },
+ {
+  "tr": "vandalizm",
+  "en": "vandalism",
+  "de": "Vandalismus",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yankesici",
+  "en": "pickpocket",
+  "de": "Taschendieb",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gasp (sokakta)",
+  "en": "mugging",
+  "de": "Raubüberfall",
+  "level": "IELTS"
+ },
+ {
+  "tr": "ev soygunu",
+  "en": "burglary",
+  "de": "Einbruch",
+  "level": "IELTS"
+ },
+ {
+  "tr": "soygun",
+  "en": "robbery",
+  "de": "Raub",
+  "level": "IELTS"
+ },
+ {
+  "tr": "adam kaçırma",
+  "en": "kidnapping",
+  "de": "Entführung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kundakçılık",
+  "en": "arson",
+  "de": "Brandstiftung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kaçakçılık",
+  "en": "smuggling",
+  "de": "Schmuggel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kara para aklama",
+  "en": "money laundering",
+  "de": "Geldwäsche",
+  "level": "IELTS"
+ },
+ {
+  "tr": "rehine",
+  "en": "hostage",
+  "de": "Geisel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tanık koruma",
+  "en": "witness protection",
+  "de": "Zeugenschutz",
+  "level": "IELTS"
+ },
+ {
+  "tr": "polis karakolu",
+  "en": "police station",
+  "de": "Polizeiwache",
+  "level": "IELTS"
+ },
+ {
+  "tr": "devriye aracı",
+  "en": "patrol car",
+  "de": "Streifenwagen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "kelepçe",
+  "en": "handcuffs",
+  "de": "Handschellen",
+  "level": "IELTS"
+ },
+ {
+  "tr": "parmak izi",
+  "en": "fingerprint",
+  "de": "Fingerabdruck",
+  "level": "IELTS"
+ },
+ {
+  "tr": "DNA kanıtı",
+  "en": "DNA evidence",
+  "de": "DNA-Beweis",
+  "level": "IELTS"
+ },
+ {
+  "tr": "güvenlik kamerası",
+  "en": "surveillance camera",
+  "de": "Überwachungskamera",
+  "level": "IELTS"
+ },
+ {
+  "tr": "güvenlik görevlisi",
+  "en": "security guard",
+  "de": "Wachmann",
+  "level": "IELTS"
+ },
+ {
+  "tr": "alarm sistemi",
+  "en": "alarm system",
+  "de": "Alarmanlage",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mahalle nöbeti",
+  "en": "neighborhood watch",
+  "de": "Nachbarschaftswache",
+  "level": "IELTS"
+ },
+ {
+  "tr": "denetimli serbestlik",
+  "en": "probation",
+  "de": "Bewährung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "müebbet",
+  "en": "life sentence",
+  "de": "lebenslange Haft",
+  "level": "IELTS"
+ },
+ {
+  "tr": "idam cezası",
+  "en": "death penalty",
+  "de": "Todesstrafe",
+  "level": "IELTS"
+ },
+ {
+  "tr": "hapishane hücresi",
+  "en": "prison cell",
+  "de": "Gefängniszelle",
+  "level": "IELTS"
+ },
+ {
+  "tr": "mahkum",
+  "en": "inmate",
+  "de": "Häftling",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gardiyan başı",
+  "en": "warden",
+  "de": "Gefängnisdirektor",
+  "level": "IELTS"
+ },
+ {
+  "tr": "rehabilitasyon programı",
+  "en": "rehabilitation program",
+  "de": "Resozialisierungsprogramm",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yeniden suç işlemek",
+  "en": "reoffend",
+  "de": "rückfällig werden",
+  "level": "IELTS"
+ },
+ {
+  "tr": "başyazı",
+  "en": "editorial",
+  "de": "Leitartikel",
+  "level": "IELTS"
+ },
+ {
+  "tr": "köşe yazarı",
+  "en": "columnist",
+  "de": "Kolumnist",
+  "level": "IELTS"
+ },
+ {
+  "tr": "magazin gazetesi",
+  "en": "tabloid",
+  "de": "Boulevardzeitung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "haber spikeri",
+  "en": "anchor",
+  "de": "Moderator",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yarışma programı",
+  "en": "reality show",
+  "de": "Reality-Show",
+  "level": "IELTS"
+ },
+ {
+  "tr": "durum komedisi",
+  "en": "sitcom",
+  "de": "Sitcom",
+  "level": "IELTS"
+ },
+ {
+  "tr": "pembe dizi",
+  "en": "soap opera",
+  "de": "Seifenoper",
+  "level": "IELTS"
+ },
+ {
+  "tr": "reklam panosu ilanı",
+  "en": "billboard ad",
+  "de": "Plakatwerbung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sansür",
+  "en": "censorship",
+  "de": "Zensur",
+  "level": "IELTS"
+ },
+ {
+  "tr": "basın özgürlüğü",
+  "en": "press freedom",
+  "de": "Pressefreiheit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "sahte haber",
+  "en": "fake news",
+  "de": "Fake News",
+  "level": "IELTS"
+ },
+ {
+  "tr": "yanlış bilgilendirme",
+  "en": "misinformation",
+  "de": "Falschinformation",
+  "level": "IELTS"
+ },
+ {
+  "tr": "tık tuzağı",
+  "en": "clickbait",
+  "de": "Clickbait",
+  "level": "IELTS"
+ },
+ {
+  "tr": "fenomen",
+  "en": "influencer",
+  "de": "Influencer",
+  "level": "IELTS"
+ },
+ {
+  "tr": "takipçi",
+  "en": "follower",
+  "de": "Follower",
+  "level": "IELTS"
+ },
+ {
+  "tr": "viral",
+  "en": "viral",
+  "de": "viral",
+  "level": "IELTS"
+ },
+ {
+  "tr": "etiket (#)",
+  "en": "hashtag",
+  "de": "Hashtag",
+  "level": "IELTS"
+ },
+ {
+  "tr": "gündemde",
+  "en": "trending",
+  "de": "im Trend",
+  "level": "IELTS"
+ },
+ {
+  "tr": "abone",
+  "en": "subscriber",
+  "de": "Abonnent",
+  "level": "IELTS"
+ },
+ {
+  "tr": "izlenme oranı",
+  "en": "audience rating",
+  "de": "Einschaltquote",
+  "level": "IELTS"
+ },
+ {
+  "tr": "en çok izlenen saat",
+  "en": "prime time",
+  "de": "Hauptsendezeit",
+  "level": "IELTS"
+ },
+ {
+  "tr": "canlı yayın",
+  "en": "live broadcast",
+  "de": "Live-Übertragung",
+  "level": "IELTS"
+ },
+ {
+  "tr": "basın toplantısı",
+  "en": "press conference",
+  "de": "Pressekonferenz",
+  "level": "IELTS"
  }
 ]

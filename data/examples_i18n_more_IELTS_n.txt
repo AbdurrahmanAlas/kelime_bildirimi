@@ -1,0 +1,180 @@
+desertification|Die Wüstenbildung bedroht Ackerland.||
+ozone layer|Die Ozonschicht schützt uns vor der Sonne.||
+recycling bin|Wirf die Flaschen in die Recyclingtonne.||
+water shortage|Die Region leidet unter Wasserknappheit.||
+nuclear power|Einige Länder setzen auf Atomkraft.||
+geothermal|Geothermische Energie kommt aus der Erde.||
+biofuel|Biokraftstoff wird aus Pflanzen hergestellt.||
+oil spill|Die Ölpest schadete den Vögeln.||
+acid rain|Saurer Regen schädigt Wälder.||
+smog|Im Winter liegt Smog über der Stadt.||
+overfishing|Überfischung verringert die Fischbestände.||
+poaching|Wilderei bedroht Elefanten.||
+reforestation|Wiederaufforstung hilft dem Klima.||
+flood defense|Die Stadt baute einen Hochwasserschutz.||
+volcanic eruption|Der Vulkanausbruch legte Flughäfen lahm.||
+heatwave|Eine Hitzewelle traf das Land.||
+cold snap|Heute Nacht wird ein Kälteeinbruch erwartet.||
+barometer|Das Barometer fällt.||
+contagious|Die Grippe ist sehr ansteckend.||
+physiotherapy|Sie geht zweimal pro Woche zur Physiotherapie.||
+mental health|Psychische Gesundheit ist wichtig.||
+anxiety disorder|Er wird wegen einer Angststörung behandelt.||
+withdrawal|Ein Entzug kann schmerzhaft sein.||
+side effect|Das Medikament hat eine Nebenwirkung.||
+dosage|Halte die richtige Dosierung ein.||
+overdose|Eine Überdosis kann tödlich sein.||
+placebo|Die Hälfte der Gruppe bekam ein Placebo.||
+clinical trial|Der Impfstoff befindet sich in einer klinischen Studie.||
+death rate|Die Sterblichkeitsrate ist gesunken.||
+health insurance|Hast du eine Krankenversicherung?||
+waiting list|Die Warteliste ist lang.||
+general practitioner|Geh zuerst zu deinem Hausarzt.||
+specialist|Der Facharzt untersuchte ihn.||
+ward|Die Station ist im zweiten Stock.||
+intensive care|Er liegt auf der Intensivstation.||
+blood donor|Sie ist eine regelmäßige Blutspenderin.||
+organ transplant|Er braucht eine Organtransplantation.||
+stem cell|Stammzellen können jede Zelle werden.||
+DNA|DNA trägt genetische Informationen.||
+mutation|Das Virus hat eine neue Mutation.||
+antibody|Der Körper bildet Antikörper.||
+virus strain|Ein neuer Virusstamm ist aufgetaucht.||
+disinfectant|Benutze ein Desinfektionsmittel auf dem Tisch.||
+sterile|Die Instrumente müssen steril sein.||
+machine learning|Maschinelles Lernen verbessert Suchergebnisse.||
+robotics|Sie studiert Robotik.||
+virtual reality|Wir probierten ein Virtual-Reality-Spiel aus.||
+augmented reality|Erweiterte Realität fügt der Welt Bilder hinzu.||
+blockchain|Blockchain speichert Transaktionen sicher.||
+cryptocurrency|Er investierte in Kryptowährung.||
+data mining|Data-Mining findet Muster.||
+digital footprint|Dein digitaler Fußabdruck bleibt für immer.||
+online banking|Ich nutze täglich Online-Banking.||
+streaming|Streaming hat DVDs ersetzt.||
+podcast|Ich höre im Bus einen Podcast.||
+wearable|Das Wearable zählt meine Schritte.||
+3D printing|3D-Druck stellt individuelle Teile her.||
+nanotechnology|Nanotechnologie arbeitet im winzigen Maßstab.||
+biotechnology|Biotechnologie schafft neue Medikamente.||
+GPS|Das GPS zeigt den Weg.||
+microchip|Das Haustier hat einen Mikrochip.||
+semiconductor|Halbleiter treiben Handys an.||
+fiber optic|Glasfaserkabel liefern schnelles Internet.||
+cloud computing|Cloud-Computing senkt die Kosten.||
+open source|Der Code ist Open Source.||
+app store|Lade es im App-Store herunter.||
+software update|Ein Software-Update ist verfügbar.||
+backup|Mach eine Sicherung deiner Dateien.||
+upload|Lade das Foto auf die Seite hoch.||
+phishing|Phishing-Mails stehlen Passwörter.||
+spam|Mein Posteingang ist voller Spam.||
+identity theft|Identitätsdiebstahl nimmt zu.||
+cyberbullying|Cybermobbing verletzt Jugendliche.||
+screen time|Begrenze deine Bildschirmzeit.||
+curriculum vitae|Füge deinen Lebenslauf bei.||
+job interview|Ich habe morgen ein Vorstellungsgespräch.||
+work experience|Sie hat fünf Jahre Berufserfahrung.||
+career ladder|Er stieg schnell die Karriereleiter hinauf.||
+job security|Lehrer haben Arbeitsplatzsicherheit.||
+working hours|Die Arbeitszeit ist von neun bis fünf.||
+freelancer|Der Freiberufler arbeitet von zu Hause.||
+startup|Sie leitet ein Tech-Start-up.||
+business plan|Schreibe zuerst einen Geschäftsplan.||
+venture capital|Das Start-up sammelte Risikokapital ein.||
+market share|Die Firma hat einen großen Marktanteil.||
+merger|Die Fusion schuf einen Riesen.||
+takeover|Die Übernahme wurde heute angekündigt.||
+redundancy|Entlassungen trafen viele Arbeiter.||
+severance pay|Er erhielt eine Abfindung.||
+picket line|Arbeiter bildeten eine Streikpostenkette.||
+collective bargaining|Tarifverhandlungen erhöhten die Löhne.||
+labor market|Der Arbeitsmarkt ist stark.||
+skilled worker|Fachkräfte sind gefragt.||
+unskilled labor|Ungelernte Arbeit wird schlecht bezahlt.||
+burnout|Überarbeitung kann zu Burnout führen.||
+stress management|Stressbewältigung ist eine nützliche Fähigkeit.||
+job satisfaction|Arbeitszufriedenheit beeinflusst die Gesundheit.||
+promotion prospects|Der Job hat gute Aufstiegschancen.||
+pay rise|Ich bat um eine Gehaltserhöhung.||
+sick leave|Er ist krankgeschrieben.||
+maternity leave|Sie ist im Mutterschaftsurlaub.||
+retirement age|Das Rentenalter steigt.||
+primary school|Mein Sohn geht in die Grundschule.||
+secondary school|Sie kommt nächstes Jahr auf die weiterführende Schule.||
+tuition fees|Die Studiengebühren sind sehr hoch.||
+student loan|Er zahlt seinen Studienkredit zurück.||
+postgraduate|Sie ist Postgraduierte.||
+doctorate|Er erwarb einen Doktortitel in Physik.||
+supervisor|Mein Betreuer liest meine Entwürfe.||
+research paper|Er veröffentlichte eine Forschungsarbeit.||
+peer review|Die Arbeit bestand die Begutachtung.||
+literature review|Beginne mit einer Literaturübersicht.||
+bibliography|Füge das Buch dem Literaturverzeichnis hinzu.||
+citation|Jede Behauptung braucht einen Beleg.||
+footnote|Siehe die Fußnote auf Seite zehn.||
+methodology|Die Methodik ist klar.||
+sample size|Die Stichprobengröße war klein.||
+interviewee|Der Befragte antwortete ruhig.||
+respondent|Die meisten Teilnehmer stimmten zu.||
+bar chart|Das Balkendiagramm zeigt die Verkäufe.||
+pie chart|Das Kreisdiagramm zeigt das Budget.||
+line graph|Das Liniendiagramm zeigt einen Anstieg.||
+trend line|Die Trendlinie geht nach oben.||
+correlation|Es gibt eine starke Korrelation.||
+causation|Korrelation ist keine Kausalität.||
+control group|Die Kontrollgruppe erhielt keine Behandlung.||
+margin of error|Die Fehlerspanne beträgt drei Prozent.||
+juvenile delinquency|Jugendkriminalität beunruhigt Eltern.||
+shoplifting|Ladendiebstahl ist ein häufiges Delikt.||
+vandalism|Vandalismus beschädigte die Bushaltestelle.||
+pickpocket|Vorsicht vor Taschendieben.||
+mugging|Er wurde Opfer eines Raubüberfalls.||
+burglary|Der Einbruch geschah nachts.||
+robbery|Der Raub dauerte fünf Minuten.||
+kidnapping|Die Entführung schockierte die Stadt.||
+arson|Die Polizei vermutet Brandstiftung.||
+smuggling|Schmuggel ist ein schweres Verbrechen.||
+money laundering|Er wurde wegen Geldwäsche angeklagt.||
+hostage|Die Geiseln wurden freigelassen.||
+witness protection|Er kam in den Zeugenschutz.||
+police station|Melde es auf der Polizeiwache.||
+patrol car|Ein Streifenwagen hielt in der Nähe.||
+handcuffs|Die Polizei legte ihm Handschellen an.||
+fingerprint|Sie fanden seinen Fingerabdruck.||
+DNA evidence|Der DNA-Beweis bewies seine Schuld.||
+surveillance camera|Eine Überwachungskamera filmte ihn.||
+security guard|Der Wachmann kontrollierte meine Tasche.||
+alarm system|Wir ließen eine Alarmanlage einbauen.||
+neighborhood watch|Die Nachbarschaftswache patrouilliert nachts.||
+probation|Er hat ein Jahr Bewährung.||
+life sentence|Er erhielt lebenslange Haft.||
+death penalty|Viele Länder haben die Todesstrafe abgeschafft.||
+prison cell|Die Gefängniszelle war klein.||
+inmate|Der Häftling las ein Buch.||
+warden|Der Gefängnisdirektor sprach mit der Presse.||
+rehabilitation program|Das Gefängnis führt ein Resozialisierungsprogramm.||
+reoffend|Viele Häftlinge werden rückfällig.||
+editorial|Der Leitartikel kritisierte den Plan.||
+columnist|Der Kolumnist schreibt jeden Sonntag.||
+tabloid|Die Boulevardzeitung brachte eine falsche Geschichte.||
+anchor|Der Moderator las den Bericht vor.||
+reality show|Sie hasst Reality-Shows.||
+sitcom|Wir sehen jeden Abend eine Sitcom.||
+soap opera|Meine Tante liebt Seifenopern.||
+billboard ad|Eine Plakatwerbung fiel mir auf.||
+censorship|Zensur schränkt die Meinungsfreiheit ein.||
+press freedom|Pressefreiheit ist unerlässlich.||
+fake news|Teile keine Fake News.||
+misinformation|Falschinformationen verbreiten sich schnell online.||
+clickbait|Diese Schlagzeile ist Clickbait.||
+influencer|Die Influencerin hat eine Million Follower.||
+follower|Sie gewann neue Follower.||
+viral|Das Video wurde viral.||
+hashtag|Benutze diesen Hashtag in deinem Beitrag.||
+trending|Das Thema ist heute im Trend.||
+subscriber|Der Kanal hat viele Abonnenten.||
+audience rating|Die Sendung hat eine hohe Einschaltquote.||
+prime time|Die Sendung läuft zur Hauptsendezeit.||
+live broadcast|Wir sahen die Live-Übertragung.||
+press conference|Der Minister hielt eine Pressekonferenz ab.||

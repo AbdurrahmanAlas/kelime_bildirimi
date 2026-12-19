@@ -1,0 +1,124 @@
+Afghanistan|Afganistan|Afghanistan|Afghanistan has high mountains.|Afganistan'ın yüksek dağları var.|Afghanistan hat hohe Berge.
+Albania|Arnavutluk|Albanien|Albania is on the Adriatic Sea.|Arnavutluk Adriyatik Denizi kıyısında.|Albanien liegt an der Adria.
+Algeria|Cezayir|Algerien|Algeria is a big African country.|Cezayir büyük bir Afrika ülkesi.|Algerien ist ein großes afrikanisches Land.
+Argentina|Arjantin|Argentinien|Argentina is famous for football.|Arjantin futbolla ünlüdür.|Argentinien ist für Fußball berühmt.
+Armenia|Ermenistan|Armenien|Armenia is a small country.|Ermenistan küçük bir ülke.|Armenien ist ein kleines Land.
+Australia|Avustralya|Australien|Australia has many kangaroos.|Avustralya'da çok kanguru var.|In Australien gibt es viele Kängurus.
+Austria|Avusturya|Österreich|Austria is known for its mountains.|Avusturya dağlarıyla bilinir.|Österreich ist für seine Berge bekannt.
+Azerbaijan|Azerbaycan|Aserbaidschan|Azerbaijan is a neighbor of Turkey.|Azerbaycan Türkiye'nin komşusu.|Aserbaidschan ist ein Nachbar der Türkei.
+Bangladesh|Bangladeş|Bangladesch|Bangladesh has many rivers.|Bangladeş'te çok nehir var.|Bangladesch hat viele Flüsse.
+Belarus|Belarus|Weißrussland|Belarus is in Eastern Europe.|Belarus Doğu Avrupa'da.|Weißrussland liegt in Osteuropa.
+Belgium|Belçika|Belgien|Belgium is famous for chocolate.|Belçika çikolatasıyla ünlüdür.|Belgien ist für Schokolade berühmt.
+Bolivia|Bolivya|Bolivien|Bolivia has a high capital city.|Bolivya'nın yüksek bir başkenti var.|Bolivien hat eine hoch gelegene Hauptstadt.
+Bosnia|Bosna|Bosnien|Bosnia has beautiful rivers.|Bosna'nın güzel nehirleri var.|Bosnien hat schöne Flüsse.
+Brazil|Brezilya|Brasilien|Brazil is the biggest country in South America.|Brezilya Güney Amerika'nın en büyük ülkesi.|Brasilien ist das größte Land Südamerikas.
+Bulgaria|Bulgaristan|Bulgarien|Bulgaria is our neighbor.|Bulgaristan bizim komşumuz.|Bulgarien ist unser Nachbar.
+Cambodia|Kamboçya|Kambodscha|Cambodia has old temples.|Kamboçya'da eski tapınaklar var.|Kambodscha hat alte Tempel.
+Cameroon|Kamerun|Kamerun|Cameroon is in Central Africa.|Kamerun Orta Afrika'da.|Kamerun liegt in Zentralafrika.
+Canada|Kanada|Kanada|Canada is very cold in winter.|Kanada kışın çok soğuktur.|Kanada ist im Winter sehr kalt.
+Chile|Şili|Chile|Chile is long and thin.|Şili uzun ve dardır.|Chile ist lang und schmal.
+China|Çin|China|China has a very large population.|Çin'in nüfusu çok büyük.|China hat eine sehr große Bevölkerung.
+Colombia|Kolombiya|Kolumbien|Colombia grows good coffee.|Kolombiya güzel kahve yetiştirir.|Kolumbien baut guten Kaffee an.
+Croatia|Hırvatistan|Kroatien|Croatia has a beautiful coast.|Hırvatistan'ın güzel bir kıyısı var.|Kroatien hat eine schöne Küste.
+Cuba|Küba|Kuba|Cuba is an island in the Caribbean.|Küba Karayipler'de bir ada.|Kuba ist eine Insel in der Karibik.
+Cyprus|Kıbrıs|Zypern|Cyprus is an island in the Mediterranean.|Kıbrıs Akdeniz'de bir ada.|Zypern ist eine Insel im Mittelmeer.
+Czech Republic|Çekya|Tschechien|Prague is in the Czech Republic.|Prag Çekya'dadır.|Prag liegt in Tschechien.
+Denmark|Danimarka|Dänemark|Denmark is a small country.|Danimarka küçük bir ülke.|Dänemark ist ein kleines Land.
+Ecuador|Ekvador|Ecuador|Ecuador is on the equator.|Ekvador ekvatorun üzerinde.|Ecuador liegt am Äquator.
+Egypt|Mısır|Ägypten|Egypt has old pyramids.|Mısır'da eski piramitler var.|Ägypten hat alte Pyramiden.
+Estonia|Estonya|Estland|Estonia is in Northern Europe.|Estonya Kuzey Avrupa'da.|Estland liegt in Nordeuropa.
+Ethiopia|Etiyopya|Äthiopien|Ethiopia is famous for coffee.|Etiyopya kahvesiyle ünlüdür.|Äthiopien ist für Kaffee berühmt.
+Finland|Finlandiya|Finnland|Finland has thousands of lakes.|Finlandiya'da binlerce göl var.|Finnland hat Tausende Seen.
+France|Fransa|Frankreich|France is famous for its food.|Fransa yemekleriyle ünlüdür.|Frankreich ist für sein Essen berühmt.
+Georgia|Gürcistan|Georgien|Georgia is next to Turkey.|Gürcistan Türkiye'nin yanında.|Georgien liegt neben der Türkei.
+Germany|Almanya|Deutschland|Germany is in the middle of Europe.|Almanya Avrupa'nın ortasında.|Deutschland liegt in der Mitte Europas.
+Ghana|Gana|Ghana|Ghana is a country in West Africa.|Gana Batı Afrika'da bir ülke.|Ghana ist ein Land in Westafrika.
+Greece|Yunanistan|Griechenland|Greece has many islands.|Yunanistan'da çok ada var.|Griechenland hat viele Inseln.
+Hungary|Macaristan|Ungarn|Budapest is the capital of Hungary.|Budapeşte Macaristan'ın başkentidir.|Budapest ist die Hauptstadt von Ungarn.
+Iceland|İzlanda|Island|Iceland has many volcanoes.|İzlanda'da çok yanardağ var.|Island hat viele Vulkane.
+India|Hindistan|Indien|India has a huge population.|Hindistan'ın nüfusu çok büyük.|Indien hat eine riesige Bevölkerung.
+Indonesia|Endonezya|Indonesien|Indonesia has thousands of islands.|Endonezya'da binlerce ada var.|Indonesien hat Tausende Inseln.
+Iran|İran|Iran|Iran is east of Turkey.|İran Türkiye'nin doğusunda.|Der Iran liegt östlich der Türkei.
+Iraq|Irak|Irak|Iraq has two big rivers.|Irak'ın iki büyük nehri var.|Der Irak hat zwei große Flüsse.
+Ireland|İrlanda|Irland|Ireland is very green.|İrlanda çok yeşildir.|Irland ist sehr grün.
+Israel|İsrail|Israel|Israel is on the Mediterranean coast.|İsrail Akdeniz kıyısında.|Israel liegt an der Mittelmeerküste.
+Italy|İtalya|Italien|Italy is shaped like a boot.|İtalya çizme şeklindedir.|Italien hat die Form eines Stiefels.
+Japan|Japonya|Japan|Japan has fast trains.|Japonya'nın hızlı trenleri var.|Japan hat schnelle Züge.
+Jordan|Ürdün|Jordanien|Jordan has the ancient city of Petra.|Ürdün'de antik Petra şehri var.|Jordanien hat die antike Stadt Petra.
+Kazakhstan|Kazakistan|Kasachstan|Kazakhstan is a huge country.|Kazakistan kocaman bir ülke.|Kasachstan ist ein riesiges Land.
+Kenya|Kenya|Kenia|Kenya has famous safaris.|Kenya'nın ünlü safarileri var.|Kenia hat berühmte Safaris.
+Korea|Kore|Korea|Korea has a rich culture.|Kore'nin zengin bir kültürü var.|Korea hat eine reiche Kultur.
+Kuwait|Kuveyt|Kuwait|Kuwait is a small rich country.|Kuveyt küçük, zengin bir ülke.|Kuwait ist ein kleines, reiches Land.
+Latvia|Letonya|Lettland|Latvia is on the Baltic Sea.|Letonya Baltık Denizi kıyısında.|Lettland liegt an der Ostsee.
+Lebanon|Lübnan|Libanon|Lebanon has cedar trees.|Lübnan'da sedir ağaçları var.|Der Libanon hat Zedern.
+Libya|Libya|Libyen|Libya is in North Africa.|Libya Kuzey Afrika'da.|Libyen liegt in Nordafrika.
+Lithuania|Litvanya|Litauen|Lithuania is a Baltic country.|Litvanya bir Baltık ülkesi.|Litauen ist ein baltisches Land.
+Luxembourg|Lüksemburg|Luxemburg|Luxembourg is very small.|Lüksemburg çok küçük.|Luxemburg ist sehr klein.
+Malaysia|Malezya|Malaysia|Malaysia has tall towers.|Malezya'nın yüksek kuleleri var.|Malaysia hat hohe Türme.
+Mexico|Meksika|Mexiko|Mexico has spicy food.|Meksika'nın acılı yemekleri var.|Mexiko hat scharfes Essen.
+Moldova|Moldova|Moldawien|Moldova is a small country.|Moldova küçük bir ülke.|Moldawien ist ein kleines Land.
+Mongolia|Moğolistan|Mongolei|Mongolia has wide grasslands.|Moğolistan'ın geniş çayırları var.|Die Mongolei hat weite Graslandschaften.
+Morocco|Fas|Marokko|Morocco is in North Africa.|Fas Kuzey Afrika'dadır.|Marokko liegt in Nordafrika.
+Nepal|Nepal|Nepal|Nepal has Mount Everest.|Nepal'de Everest Dağı var.|Nepal hat den Mount Everest.
+Netherlands|Hollanda|Niederlande|The Netherlands has many bicycles.|Hollanda'da çok bisiklet var.|Die Niederlande haben viele Fahrräder.
+New Zealand|Yeni Zelanda|Neuseeland|New Zealand has many sheep.|Yeni Zelanda'da çok koyun var.|Neuseeland hat viele Schafe.
+Nigeria|Nijerya|Nigeria|Nigeria has a large population.|Nijerya'nın nüfusu büyük.|Nigeria hat eine große Bevölkerung.
+Norway|Norveç|Norwegen|Norway has deep fjords.|Norveç'in derin fiyortları var.|Norwegen hat tiefe Fjorde.
+Pakistan|Pakistan|Pakistan|Pakistan is in South Asia.|Pakistan Güney Asya'da.|Pakistan liegt in Südasien.
+Palestine|Filistin|Palästina|Palestine is a Middle Eastern land.|Filistin bir Orta Doğu toprağıdır.|Palästina ist ein Land im Nahen Osten.
+Peru|Peru|Peru|Peru has Machu Picchu.|Peru'da Machu Picchu var.|Peru hat Machu Picchu.
+Philippines|Filipinler|Philippinen|The Philippines has many islands.|Filipinler'de çok ada var.|Die Philippinen haben viele Inseln.
+Poland|Polonya|Polen|Warsaw is the capital of Poland.|Varşova Polonya'nın başkentidir.|Warschau ist die Hauptstadt von Polen.
+Portugal|Portekiz|Portugal|Portugal is in the west of Europe.|Portekiz Avrupa'nın batısında.|Portugal liegt im Westen Europas.
+Qatar|Katar|Katar|Qatar hosted the World Cup.|Katar Dünya Kupası'na ev sahipliği yaptı.|Katar war Gastgeber der Weltmeisterschaft.
+Romania|Romanya|Rumänien|Romania is north of Bulgaria.|Romanya Bulgaristan'ın kuzeyinde.|Rumänien liegt nördlich von Bulgarien.
+Russia|Rusya|Russland|Russia is the largest country.|Rusya en büyük ülkedir.|Russland ist das größte Land.
+Saudi Arabia|Suudi Arabistan|Saudi-Arabien|Saudi Arabia has a lot of oil.|Suudi Arabistan'da çok petrol var.|Saudi-Arabien hat viel Öl.
+Serbia|Sırbistan|Serbien|Belgrade is in Serbia.|Belgrad Sırbistan'dadır.|Belgrad liegt in Serbien.
+Singapore|Singapur|Singapur|Singapore is a clean city.|Singapur temiz bir şehir.|Singapur ist eine saubere Stadt.
+Slovakia|Slovakya|Slowakei|Slovakia is in Central Europe.|Slovakya Orta Avrupa'da.|Die Slowakei liegt in Mitteleuropa.
+Slovenia|Slovenya|Slowenien|Slovenia has a beautiful lake.|Slovenya'nın güzel bir gölü var.|Slowenien hat einen schönen See.
+Somalia|Somali|Somalia|Somalia is in East Africa.|Somali Doğu Afrika'da.|Somalia liegt in Ostafrika.
+South Africa|Güney Afrika|Südafrika|South Africa has many languages.|Güney Afrika'da çok dil konuşulur.|In Südafrika werden viele Sprachen gesprochen.
+Spain|İspanya|Spanien|Spain is famous for its beaches.|İspanya plajlarıyla ünlüdür.|Spanien ist für seine Strände berühmt.
+Sweden|İsveç|Schweden|Sweden has long winters.|İsveç'te kışlar uzundur.|Schweden hat lange Winter.
+Switzerland|İsviçre|Schweiz|Switzerland is known for watches.|İsviçre saatleriyle bilinir.|Die Schweiz ist für ihre Uhren bekannt.
+Syria|Suriye|Syrien|Syria is south of Turkey.|Suriye Türkiye'nin güneyinde.|Syrien liegt südlich der Türkei.
+Thailand|Tayland|Thailand|Thailand has lovely beaches.|Tayland'ın güzel plajları var.|Thailand hat schöne Strände.
+Tunisia|Tunus|Tunesien|Tunisia is in North Africa.|Tunus Kuzey Afrika'da.|Tunesien liegt in Nordafrika.
+Ukraine|Ukrayna|Ukraine|Ukraine is north of the Black Sea.|Ukrayna Karadeniz'in kuzeyinde.|Die Ukraine liegt nördlich des Schwarzen Meeres.
+United Kingdom|Birleşik Krallık|Vereinigtes Königreich|London is in the United Kingdom.|Londra Birleşik Krallık'tadır.|London liegt im Vereinigten Königreich.
+United States|Amerika Birleşik Devletleri|Vereinigte Staaten|The United States is very big.|Amerika Birleşik Devletleri çok büyük.|Die Vereinigten Staaten sind sehr groß.
+Uruguay|Uruguay|Uruguay|Uruguay is in South America.|Uruguay Güney Amerika'da.|Uruguay liegt in Südamerika.
+Uzbekistan|Özbekistan|Usbekistan|Uzbekistan has old Silk Road cities.|Özbekistan'da eski İpek Yolu şehirleri var.|Usbekistan hat alte Städte an der Seidenstraße.
+Venezuela|Venezuela|Venezuela|Venezuela has big waterfalls.|Venezuela'nın büyük şelaleleri var.|Venezuela hat große Wasserfälle.
+Vietnam|Vietnam|Vietnam|Vietnam has long coasts.|Vietnam'ın uzun kıyıları var.|Vietnam hat lange Küsten.
+Yemen|Yemen|Jemen|Yemen is on the Arabian Peninsula.|Yemen Arap Yarımadası'nda.|Der Jemen liegt auf der Arabischen Halbinsel.
+Turkish|Türkçe (dil)|Türkisch|I speak Turkish.|Türkçe konuşuyorum.|Ich spreche Türkisch.
+English|İngilizce (dil)|Englisch|She teaches English.|İngilizce öğretiyor.|Sie unterrichtet Englisch.
+German|Almanca (dil)|Deutsch (Sprache)|He is learning German.|Almanca öğreniyor.|Er lernt Deutsch.
+French|Fransızca (dil)|Französisch|We study French at school.|Okulda Fransızca okuyoruz.|Wir lernen Französisch in der Schule.
+Spanish|İspanyolca (dil)|Spanisch|Do you speak Spanish?|İspanyolca konuşuyor musun?|Sprichst du Spanisch?
+Italian|İtalyanca (dil)|Italienisch|Italian sounds like music.|İtalyanca müzik gibi gelir.|Italienisch klingt wie Musik.
+Russian|Rusça (dil)|Russisch|Russian is a hard language.|Rusça zor bir dildir.|Russisch ist eine schwere Sprache.
+Chinese|Çince (dil)|Chinesisch|He studies Chinese.|Çince okuyor.|Er lernt Chinesisch.
+Japanese|Japonca (dil)|Japanisch|She speaks Japanese well.|İyi Japonca konuşuyor.|Sie spricht gut Japanisch.
+Korean|Korece (dil)|Koreanisch|I learn Korean online.|İnternetten Korece öğreniyorum.|Ich lerne Koreanisch online.
+Arabic|Arapça (dil)|Arabisch|Arabic is written from right to left.|Arapça sağdan sola yazılır.|Arabisch wird von rechts nach links geschrieben.
+Greek|Yunanca (dil)|Griechisch|He reads ancient Greek.|Antik Yunanca okuyor.|Er liest Altgriechisch.
+Dutch|Felemenkçe (dil)|Niederländisch|Dutch is similar to German.|Felemenkçe Almancaya benzer.|Niederländisch ist dem Deutschen ähnlich.
+Swedish|İsveççe (dil)|Schwedisch|She speaks Swedish at home.|Evde İsveççe konuşuyor.|Sie spricht zu Hause Schwedisch.
+Portuguese|Portekizce (dil)|Portugiesisch|Portuguese is spoken in Brazil.|Brezilya'da Portekizce konuşulur.|In Brasilien spricht man Portugiesisch.
+Persian|Farsça (dil)|Persisch|Persian poetry is famous.|Fars şiiri ünlüdür.|Persische Poesie ist berühmt.
+Hindi|Hintçe (dil)|Hindi|Hindi is spoken in India.|Hindistan'da Hintçe konuşulur.|In Indien spricht man Hindi.
+Hebrew|İbranice (dil)|Hebräisch|Hebrew is an old language.|İbranice eski bir dildir.|Hebräisch ist eine alte Sprache.
+Norwegian|Norveççe (dil)|Norwegisch|He learns Norwegian.|Norveççe öğreniyor.|Er lernt Norwegisch.
+Danish|Danca (dil)|Dänisch|Danish is hard to pronounce.|Danca telaffuz etmesi zor.|Dänisch ist schwer auszusprechen.
+Finnish|Fince (dil)|Finnisch|Finnish has many cases.|Fincede çok hal vardır.|Finnisch hat viele Fälle.
+Hungarian|Macarca (dil)|Ungarisch|Hungarian is unlike its neighbors.|Macarca komşularına benzemez.|Ungarisch ist anders als seine Nachbarn.
+Czech|Çekçe (dil)|Tschechisch|She speaks Czech and Slovak.|Çekçe ve Slovakça konuşuyor.|Sie spricht Tschechisch und Slowakisch.
+Romanian|Romence (dil)|Rumänisch|Romanian comes from Latin.|Romence Latinceden gelir.|Rumänisch stammt aus dem Lateinischen.
+Bulgarian|Bulgarca (dil)|Bulgarisch|Bulgarian uses the Cyrillic alphabet.|Bulgarca Kiril alfabesi kullanır.|Bulgarisch benutzt das kyrillische Alphabet.
+Ukrainian|Ukraynaca (dil)|Ukrainisch|He speaks Ukrainian.|Ukraynaca konuşuyor.|Er spricht Ukrainisch.
+Albanian|Arnavutça (dil)|Albanisch|Albanian is a unique language.|Arnavutça benzersiz bir dildir.|Albanisch ist eine einzigartige Sprache.
+Kurdish|Kürtçe (dil)|Kurdisch|Kurdish is spoken in several countries.|Kürtçe birkaç ülkede konuşulur.|Kurdisch wird in mehreren Ländern gesprochen.

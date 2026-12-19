@@ -1,0 +1,67 @@
+Africa|Afrika|Afrika|Africa is a huge continent.|Afrika kocaman bir kıtadır.|Afrika ist ein riesiger Kontinent.
+Asia|Asya|Asien|Asia is the largest continent.|Asya en büyük kıtadır.|Asien ist der größte Kontinent.
+Europe|Avrupa|Europa|Europe has many countries.|Avrupa'da çok ülke var.|Europa hat viele Länder.
+North America|Kuzey Amerika|Nordamerika|North America includes Canada.|Kuzey Amerika Kanada'yı içerir.|Nordamerika umfasst Kanada.
+South America|Güney Amerika|Südamerika|South America has the Amazon.|Güney Amerika'da Amazon var.|Südamerika hat den Amazonas.
+Antarctica|Antarktika|Antarktis|Antarctica is very cold.|Antarktika çok soğuktur.|Die Antarktis ist sehr kalt.
+Oceania|Okyanusya|Ozeanien|Oceania has many islands.|Okyanusya'da çok ada var.|Ozeanien hat viele Inseln.
+Mediterranean|Akdeniz|Mittelmeer|We swim in the Mediterranean.|Akdeniz'de yüzüyoruz.|Wir schwimmen im Mittelmeer.
+Black Sea|Karadeniz|Schwarzes Meer|The Black Sea is north of Turkey.|Karadeniz Türkiye'nin kuzeyinde.|Das Schwarze Meer liegt nördlich der Türkei.
+Aegean Sea|Ege Denizi|Ägäis|The Aegean Sea is calm in summer.|Ege Denizi yazın sakindir.|Die Ägäis ist im Sommer ruhig.
+Atlantic Ocean|Atlas Okyanusu|Atlantik|The ship crossed the Atlantic Ocean.|Gemi Atlas Okyanusu'nu geçti.|Das Schiff überquerte den Atlantik.
+Pacific Ocean|Pasifik Okyanusu|Pazifik|The Pacific Ocean is huge.|Pasifik Okyanusu kocamandır.|Der Pazifik ist riesig.
+Indian Ocean|Hint Okyanusu|Indischer Ozean|The Indian Ocean is warm.|Hint Okyanusu ılıktır.|Der Indische Ozean ist warm.
+Arctic|Arktik|Arktis|The Arctic is melting.|Arktik eriyor.|Die Arktis schmilzt.
+Sahara|Sahra|Sahara|The Sahara is a huge desert.|Sahra kocaman bir çöldür.|Die Sahara ist eine riesige Wüste.
+Alps|Alpler|Alpen|We ski in the Alps.|Alpler'de kayak yapıyoruz.|Wir fahren in den Alpen Ski.
+Himalayas|Himalayalar|Himalaya|The Himalayas are the highest mountains.|Himalayalar en yüksek dağlardır.|Der Himalaya ist das höchste Gebirge.
+Andes|And Dağları|Anden|The Andes run along the coast.|And Dağları kıyı boyunca uzanır.|Die Anden verlaufen entlang der Küste.
+Amazon|Amazon|Amazonas|The Amazon is a long river.|Amazon uzun bir nehirdir.|Der Amazonas ist ein langer Fluss.
+Nile|Nil|Nil|The Nile flows through Egypt.|Nil Mısır'dan akar.|Der Nil fließt durch Ägypten.
+Danube|Tuna|Donau|The Danube passes many capitals.|Tuna birçok başkentten geçer.|Die Donau fließt durch viele Hauptstädte.
+Euphrates|Fırat|Euphrat|The Euphrates begins in Turkey.|Fırat Türkiye'de başlar.|Der Euphrat beginnt in der Türkei.
+Tigris|Dicle|Tigris|The Tigris flows through Diyarbakir.|Dicle Diyarbakır'dan akar.|Der Tigris fließt durch Diyarbakir.
+Bosphorus|Boğaziçi|Bosporus|Ferries cross the Bosphorus.|Vapurlar Boğaz'ı geçer.|Fähren überqueren den Bosporus.
+Anatolia|Anadolu|Anatolien|Anatolia is rich in history.|Anadolu tarih bakımından zengindir.|Anatolien ist reich an Geschichte.
+Istanbul|İstanbul|Istanbul|Istanbul is on two continents.|İstanbul iki kıtada yer alır.|Istanbul liegt auf zwei Kontinenten.
+Ankara|Ankara|Ankara|Ankara is the capital of Turkey.|Ankara Türkiye'nin başkentidir.|Ankara ist die Hauptstadt der Türkei.
+Izmir|İzmir|Izmir|Izmir is on the Aegean coast.|İzmir Ege kıyısında.|Izmir liegt an der Ägäisküste.
+London|Londra|London|London has a famous clock tower.|Londra'nın ünlü bir saat kulesi var.|London hat einen berühmten Uhrturm.
+Paris|Paris|Paris|Paris is called the city of love.|Paris aşk şehri diye anılır.|Paris wird die Stadt der Liebe genannt.
+Berlin|Berlin|Berlin|Berlin is the capital of Germany.|Berlin Almanya'nın başkentidir.|Berlin ist die Hauptstadt von Deutschland.
+Madrid|Madrid|Madrid|Madrid is hot in summer.|Madrid yazın sıcaktır.|Madrid ist im Sommer heiß.
+Rome|Roma|Rom|Rome has the Colosseum.|Roma'da Kolezyum var.|Rom hat das Kolosseum.
+Moscow|Moskova|Moskau|Moscow is very cold in winter.|Moskova kışın çok soğuktur.|Moskau ist im Winter sehr kalt.
+Tokyo|Tokyo|Tokio|Tokyo is a busy city.|Tokyo yoğun bir şehirdir.|Tokio ist eine belebte Stadt.
+Beijing|Pekin|Peking|Beijing is the capital of China.|Pekin Çin'in başkentidir.|Peking ist die Hauptstadt von China.
+Cairo|Kahire|Kairo|Cairo is near the pyramids.|Kahire piramitlere yakındır.|Kairo liegt nahe den Pyramiden.
+New York|New York|New York|New York never sleeps.|New York hiç uyumaz.|New York schläft nie.
+Washington|Vaşington|Washington|Washington is the US capital.|Vaşington ABD'nin başkentidir.|Washington ist die Hauptstadt der USA.
+Vienna|Viyana|Wien|Vienna is famous for music.|Viyana müziğiyle ünlüdür.|Wien ist für Musik berühmt.
+Athens|Atina|Athen|Athens has the Acropolis.|Atina'da Akropolis var.|Athen hat die Akropolis.
+Amsterdam|Amsterdam|Amsterdam|Amsterdam has many canals.|Amsterdam'da çok kanal var.|Amsterdam hat viele Grachten.
+Brussels|Brüksel|Brüssel|Brussels is the capital of Belgium.|Brüksel Belçika'nın başkentidir.|Brüssel ist die Hauptstadt von Belgien.
+Prague|Prag|Prag|Prague is a beautiful old city.|Prag güzel, eski bir şehirdir.|Prag ist eine schöne alte Stadt.
+Warsaw|Varşova|Warschau|Warsaw is the capital of Poland.|Varşova Polonya'nın başkentidir.|Warschau ist die Hauptstadt von Polen.
+Lisbon|Lizbon|Lissabon|Lisbon is on the Atlantic coast.|Lizbon Atlas kıyısındadır.|Lissabon liegt an der Atlantikküste.
+Dubai|Dubai|Dubai|Dubai has very tall buildings.|Dubai'de çok yüksek binalar var.|Dubai hat sehr hohe Gebäude.
+northeast|kuzeydoğu|Nordosten|The wind comes from the northeast.|Rüzgar kuzeydoğudan geliyor.|Der Wind kommt aus Nordosten.
+southwest|güneybatı|Südwesten|The village is in the southwest.|Köy güneybatıda.|Das Dorf liegt im Südwesten.
+latitude|enlem|Breitengrad|Check the latitude on the map.|Enlemi haritadan kontrol et.|Prüfe den Breitengrad auf der Karte.
+hemisphere|yarımküre|Halbkugel|Australia is in the southern hemisphere.|Avustralya güney yarımkürededir.|Australien liegt auf der Südhalbkugel.
+tropic|dönence|Wendekreis|The island lies in the tropics.|Ada dönenceler arasında.|Die Insel liegt in den Tropen.
+polar|kutupsal|polar|Polar bears live in the Arctic.|Kutup ayıları Arktik'te yaşar.|Eisbären leben in der Arktis.
+archipelago|takımada|Archipel|Greece has a large archipelago.|Yunanistan'ın büyük bir takımadası var.|Griechenland hat einen großen Archipel.
+gulf|körfez|Golf|The ship entered the gulf.|Gemi körfeze girdi.|Das Schiff fuhr in den Golf ein.
+strait|boğaz|Meerenge|The strait is narrow.|Boğaz dar.|Die Meerenge ist schmal.
+delta|delta|Delta|The river forms a delta.|Nehir bir delta oluşturur.|Der Fluss bildet ein Delta.
+canyon|kanyon|Schlucht (Canyon)|We hiked the canyon.|Kanyonda yürüyüş yaptık.|Wir wanderten durch den Canyon.
+steppe|bozkır|Steppe|The steppe is wide and flat.|Bozkır geniş ve düzdür.|Die Steppe ist weit und flach.
+tundra|tundra|Tundra|Nothing tall grows in the tundra.|Tundrada uzun bir şey yetişmez.|In der Tundra wächst nichts Hohes.
+savanna|savan|Savanne|Lions live in the savanna.|Aslanlar savanda yaşar.|Löwen leben in der Savanne.
+geyser|gayzer|Geysir|The geyser shoots hot water.|Gayzer sıcak su fışkırtır.|Der Geysir spritzt heißes Wasser.
+atoll|mercan adası|Atoll|The atoll has clear water.|Mercan adasının suyu berrak.|Das Atoll hat klares Wasser.
+fjord|fiyort|Fjord|The ship sailed into the fjord.|Gemi fiyorta girdi.|Das Schiff fuhr in den Fjord.
+isthmus|kıstak|Landenge|The city is on a narrow isthmus.|Şehir dar bir kıstaktadır.|Die Stadt liegt auf einer schmalen Landenge.
+basin|havza|Becken (Geografie)|The river basin is fertile.|Nehir havzası verimli.|Das Flussbecken ist fruchtbar.
+ridge|sırt (dağ)|Grat|We walked along the ridge.|Sırt boyunca yürüdük.|Wir gingen am Grat entlang.

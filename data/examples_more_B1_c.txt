@@ -1,0 +1,67 @@
+Africa|Africa is a huge continent.|Afrika kocaman bir kıtadır.
+Asia|Asia is the largest continent.|Asya en büyük kıtadır.
+Europe|Europe has many countries.|Avrupa'da çok ülke var.
+North America|North America includes Canada.|Kuzey Amerika Kanada'yı içerir.
+South America|South America has the Amazon.|Güney Amerika'da Amazon var.
+Antarctica|Antarctica is very cold.|Antarktika çok soğuktur.
+Oceania|Oceania has many islands.|Okyanusya'da çok ada var.
+Mediterranean|We swim in the Mediterranean.|Akdeniz'de yüzüyoruz.
+Black Sea|The Black Sea is north of Turkey.|Karadeniz Türkiye'nin kuzeyinde.
+Aegean Sea|The Aegean Sea is calm in summer.|Ege Denizi yazın sakindir.
+Atlantic Ocean|The ship crossed the Atlantic Ocean.|Gemi Atlas Okyanusu'nu geçti.
+Pacific Ocean|The Pacific Ocean is huge.|Pasifik Okyanusu kocamandır.
+Indian Ocean|The Indian Ocean is warm.|Hint Okyanusu ılıktır.
+Arctic|The Arctic is melting.|Arktik eriyor.
+Sahara|The Sahara is a huge desert.|Sahra kocaman bir çöldür.
+Alps|We ski in the Alps.|Alpler'de kayak yapıyoruz.
+Himalayas|The Himalayas are the highest mountains.|Himalayalar en yüksek dağlardır.
+Andes|The Andes run along the coast.|And Dağları kıyı boyunca uzanır.
+Amazon|The Amazon is a long river.|Amazon uzun bir nehirdir.
+Nile|The Nile flows through Egypt.|Nil Mısır'dan akar.
+Danube|The Danube passes many capitals.|Tuna birçok başkentten geçer.
+Euphrates|The Euphrates begins in Turkey.|Fırat Türkiye'de başlar.
+Tigris|The Tigris flows through Diyarbakir.|Dicle Diyarbakır'dan akar.
+Bosphorus|Ferries cross the Bosphorus.|Vapurlar Boğaz'ı geçer.
+Anatolia|Anatolia is rich in history.|Anadolu tarih bakımından zengindir.
+Istanbul|Istanbul is on two continents.|İstanbul iki kıtada yer alır.
+Ankara|Ankara is the capital of Turkey.|Ankara Türkiye'nin başkentidir.
+Izmir|Izmir is on the Aegean coast.|İzmir Ege kıyısında.
+London|London has a famous clock tower.|Londra'nın ünlü bir saat kulesi var.
+Paris|Paris is called the city of love.|Paris aşk şehri diye anılır.
+Berlin|Berlin is the capital of Germany.|Berlin Almanya'nın başkentidir.
+Madrid|Madrid is hot in summer.|Madrid yazın sıcaktır.
+Rome|Rome has the Colosseum.|Roma'da Kolezyum var.
+Moscow|Moscow is very cold in winter.|Moskova kışın çok soğuktur.
+Tokyo|Tokyo is a busy city.|Tokyo yoğun bir şehirdir.
+Beijing|Beijing is the capital of China.|Pekin Çin'in başkentidir.
+Cairo|Cairo is near the pyramids.|Kahire piramitlere yakındır.
+New York|New York never sleeps.|New York hiç uyumaz.
+Washington|Washington is the US capital.|Vaşington ABD'nin başkentidir.
+Vienna|Vienna is famous for music.|Viyana müziğiyle ünlüdür.
+Athens|Athens has the Acropolis.|Atina'da Akropolis var.
+Amsterdam|Amsterdam has many canals.|Amsterdam'da çok kanal var.
+Brussels|Brussels is the capital of Belgium.|Brüksel Belçika'nın başkentidir.
+Prague|Prague is a beautiful old city.|Prag güzel, eski bir şehirdir.
+Warsaw|Warsaw is the capital of Poland.|Varşova Polonya'nın başkentidir.
+Lisbon|Lisbon is on the Atlantic coast.|Lizbon Atlas kıyısındadır.
+Dubai|Dubai has very tall buildings.|Dubai'de çok yüksek binalar var.
+northeast|The wind comes from the northeast.|Rüzgar kuzeydoğudan geliyor.
+southwest|The village is in the southwest.|Köy güneybatıda.
+latitude|Check the latitude on the map.|Enlemi haritadan kontrol et.
+hemisphere|Australia is in the southern hemisphere.|Avustralya güney yarımkürededir.
+tropic|The island lies in the tropics.|Ada dönenceler arasında.
+polar|Polar bears live in the Arctic.|Kutup ayıları Arktik'te yaşar.
+archipelago|Greece has a large archipelago.|Yunanistan'ın büyük bir takımadası var.
+gulf|The ship entered the gulf.|Gemi körfeze girdi.
+strait|The strait is narrow.|Boğaz dar.
+delta|The river forms a delta.|Nehir bir delta oluşturur.
+canyon|We hiked the canyon.|Kanyonda yürüyüş yaptık.
+steppe|The steppe is wide and flat.|Bozkır geniş ve düzdür.
+tundra|Nothing tall grows in the tundra.|Tundrada uzun bir şey yetişmez.
+savanna|Lions live in the savanna.|Aslanlar savanda yaşar.
+geyser|The geyser shoots hot water.|Gayzer sıcak su fışkırtır.
+atoll|The atoll has clear water.|Mercan adasının suyu berrak.
+fjord|The ship sailed into the fjord.|Gemi fiyorta girdi.
+isthmus|The city is on a narrow isthmus.|Şehir dar bir kıstaktadır.
+basin|The river basin is fertile.|Nehir havzası verimli.
+ridge|We walked along the ridge.|Sırt boyunca yürüdük.

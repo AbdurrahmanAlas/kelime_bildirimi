@@ -1,0 +1,124 @@
+Afghanistan|Afghanistan hat hohe Berge.||
+Albania|Albanien liegt an der Adria.||
+Algeria|Algerien ist ein großes afrikanisches Land.||
+Argentina|Argentinien ist für Fußball berühmt.||
+Armenia|Armenien ist ein kleines Land.||
+Australia|In Australien gibt es viele Kängurus.||
+Austria|Österreich ist für seine Berge bekannt.||
+Azerbaijan|Aserbaidschan ist ein Nachbar der Türkei.||
+Bangladesh|Bangladesch hat viele Flüsse.||
+Belarus|Weißrussland liegt in Osteuropa.||
+Belgium|Belgien ist für Schokolade berühmt.||
+Bolivia|Bolivien hat eine hoch gelegene Hauptstadt.||
+Bosnia|Bosnien hat schöne Flüsse.||
+Brazil|Brasilien ist das größte Land Südamerikas.||
+Bulgaria|Bulgarien ist unser Nachbar.||
+Cambodia|Kambodscha hat alte Tempel.||
+Cameroon|Kamerun liegt in Zentralafrika.||
+Canada|Kanada ist im Winter sehr kalt.||
+Chile|Chile ist lang und schmal.||
+China|China hat eine sehr große Bevölkerung.||
+Colombia|Kolumbien baut guten Kaffee an.||
+Croatia|Kroatien hat eine schöne Küste.||
+Cuba|Kuba ist eine Insel in der Karibik.||
+Cyprus|Zypern ist eine Insel im Mittelmeer.||
+Czech Republic|Prag liegt in Tschechien.||
+Denmark|Dänemark ist ein kleines Land.||
+Ecuador|Ecuador liegt am Äquator.||
+Egypt|Ägypten hat alte Pyramiden.||
+Estonia|Estland liegt in Nordeuropa.||
+Ethiopia|Äthiopien ist für Kaffee berühmt.||
+Finland|Finnland hat Tausende Seen.||
+France|Frankreich ist für sein Essen berühmt.||
+Georgia|Georgien liegt neben der Türkei.||
+Germany|Deutschland liegt in der Mitte Europas.||
+Ghana|Ghana ist ein Land in Westafrika.||
+Greece|Griechenland hat viele Inseln.||
+Hungary|Budapest ist die Hauptstadt von Ungarn.||
+Iceland|Island hat viele Vulkane.||
+India|Indien hat eine riesige Bevölkerung.||
+Indonesia|Indonesien hat Tausende Inseln.||
+Iran|Der Iran liegt östlich der Türkei.||
+Iraq|Der Irak hat zwei große Flüsse.||
+Ireland|Irland ist sehr grün.||
+Israel|Israel liegt an der Mittelmeerküste.||
+Italy|Italien hat die Form eines Stiefels.||
+Japan|Japan hat schnelle Züge.||
+Jordan|Jordanien hat die antike Stadt Petra.||
+Kazakhstan|Kasachstan ist ein riesiges Land.||
+Kenya|Kenia hat berühmte Safaris.||
+Korea|Korea hat eine reiche Kultur.||
+Kuwait|Kuwait ist ein kleines, reiches Land.||
+Latvia|Lettland liegt an der Ostsee.||
+Lebanon|Der Libanon hat Zedern.||
+Libya|Libyen liegt in Nordafrika.||
+Lithuania|Litauen ist ein baltisches Land.||
+Luxembourg|Luxemburg ist sehr klein.||
+Malaysia|Malaysia hat hohe Türme.||
+Mexico|Mexiko hat scharfes Essen.||
+Moldova|Moldawien ist ein kleines Land.||
+Mongolia|Die Mongolei hat weite Graslandschaften.||
+Morocco|Marokko liegt in Nordafrika.||
+Nepal|Nepal hat den Mount Everest.||
+Netherlands|Die Niederlande haben viele Fahrräder.||
+New Zealand|Neuseeland hat viele Schafe.||
+Nigeria|Nigeria hat eine große Bevölkerung.||
+Norway|Norwegen hat tiefe Fjorde.||
+Pakistan|Pakistan liegt in Südasien.||
+Palestine|Palästina ist ein Land im Nahen Osten.||
+Peru|Peru hat Machu Picchu.||
+Philippines|Die Philippinen haben viele Inseln.||
+Poland|Warschau ist die Hauptstadt von Polen.||
+Portugal|Portugal liegt im Westen Europas.||
+Qatar|Katar war Gastgeber der Weltmeisterschaft.||
+Romania|Rumänien liegt nördlich von Bulgarien.||
+Russia|Russland ist das größte Land.||
+Saudi Arabia|Saudi-Arabien hat viel Öl.||
+Serbia|Belgrad liegt in Serbien.||
+Singapore|Singapur ist eine saubere Stadt.||
+Slovakia|Die Slowakei liegt in Mitteleuropa.||
+Slovenia|Slowenien hat einen schönen See.||
+Somalia|Somalia liegt in Ostafrika.||
+South Africa|In Südafrika werden viele Sprachen gesprochen.||
+Spain|Spanien ist für seine Strände berühmt.||
+Sweden|Schweden hat lange Winter.||
+Switzerland|Die Schweiz ist für ihre Uhren bekannt.||
+Syria|Syrien liegt südlich der Türkei.||
+Thailand|Thailand hat schöne Strände.||
+Tunisia|Tunesien liegt in Nordafrika.||
+Ukraine|Die Ukraine liegt nördlich des Schwarzen Meeres.||
+United Kingdom|London liegt im Vereinigten Königreich.||
+United States|Die Vereinigten Staaten sind sehr groß.||
+Uruguay|Uruguay liegt in Südamerika.||
+Uzbekistan|Usbekistan hat alte Städte an der Seidenstraße.||
+Venezuela|Venezuela hat große Wasserfälle.||
+Vietnam|Vietnam hat lange Küsten.||
+Yemen|Der Jemen liegt auf der Arabischen Halbinsel.||
+Turkish|Ich spreche Türkisch.||
+English|Sie unterrichtet Englisch.||
+German|Er lernt Deutsch.||
+French|Wir lernen Französisch in der Schule.||
+Spanish|Sprichst du Spanisch?||
+Italian|Italienisch klingt wie Musik.||
+Russian|Russisch ist eine schwere Sprache.||
+Chinese|Er lernt Chinesisch.||
+Japanese|Sie spricht gut Japanisch.||
+Korean|Ich lerne Koreanisch online.||
+Arabic|Arabisch wird von rechts nach links geschrieben.||
+Greek|Er liest Altgriechisch.||
+Dutch|Niederländisch ist dem Deutschen ähnlich.||
+Swedish|Sie spricht zu Hause Schwedisch.||
+Portuguese|In Brasilien spricht man Portugiesisch.||
+Persian|Persische Poesie ist berühmt.||
+Hindi|In Indien spricht man Hindi.||
+Hebrew|Hebräisch ist eine alte Sprache.||
+Norwegian|Er lernt Norwegisch.||
+Danish|Dänisch ist schwer auszusprechen.||
+Finnish|Finnisch hat viele Fälle.||
+Hungarian|Ungarisch ist anders als seine Nachbarn.||
+Czech|Sie spricht Tschechisch und Slowakisch.||
+Romanian|Rumänisch stammt aus dem Lateinischen.||
+Bulgarian|Bulgarisch benutzt das kyrillische Alphabet.||
+Ukrainian|Er spricht Ukrainisch.||
+Albanian|Albanisch ist eine einzigartige Sprache.||
+Kurdish|Kurdisch wird in mehreren Ländern gesprochen.||

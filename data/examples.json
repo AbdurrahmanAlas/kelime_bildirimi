@@ -8751,6 +8751,626 @@
   "tr": "Dinozor büyük.",
   "de": "Der Dinosaurier ist groß."
  },
+ "afghanistan": {
+  "en": "Afghanistan has high mountains.",
+  "tr": "Afganistan'ın yüksek dağları var.",
+  "de": "Afghanistan hat hohe Berge."
+ },
+ "albania": {
+  "en": "Albania is on the Adriatic Sea.",
+  "tr": "Arnavutluk Adriyatik Denizi kıyısında.",
+  "de": "Albanien liegt an der Adria."
+ },
+ "algeria": {
+  "en": "Algeria is a big African country.",
+  "tr": "Cezayir büyük bir Afrika ülkesi.",
+  "de": "Algerien ist ein großes afrikanisches Land."
+ },
+ "argentina": {
+  "en": "Argentina is famous for football.",
+  "tr": "Arjantin futbolla ünlüdür.",
+  "de": "Argentinien ist für Fußball berühmt."
+ },
+ "armenia": {
+  "en": "Armenia is a small country.",
+  "tr": "Ermenistan küçük bir ülke.",
+  "de": "Armenien ist ein kleines Land."
+ },
+ "australia": {
+  "en": "Australia has many kangaroos.",
+  "tr": "Avustralya'da çok kanguru var.",
+  "de": "In Australien gibt es viele Kängurus."
+ },
+ "austria": {
+  "en": "Austria is known for its mountains.",
+  "tr": "Avusturya dağlarıyla bilinir.",
+  "de": "Österreich ist für seine Berge bekannt."
+ },
+ "azerbaijan": {
+  "en": "Azerbaijan is a neighbor of Turkey.",
+  "tr": "Azerbaycan Türkiye'nin komşusu.",
+  "de": "Aserbaidschan ist ein Nachbar der Türkei."
+ },
+ "bangladesh": {
+  "en": "Bangladesh has many rivers.",
+  "tr": "Bangladeş'te çok nehir var.",
+  "de": "Bangladesch hat viele Flüsse."
+ },
+ "belarus": {
+  "en": "Belarus is in Eastern Europe.",
+  "tr": "Belarus Doğu Avrupa'da.",
+  "de": "Weißrussland liegt in Osteuropa."
+ },
+ "belgium": {
+  "en": "Belgium is famous for chocolate.",
+  "tr": "Belçika çikolatasıyla ünlüdür.",
+  "de": "Belgien ist für Schokolade berühmt."
+ },
+ "bolivia": {
+  "en": "Bolivia has a high capital city.",
+  "tr": "Bolivya'nın yüksek bir başkenti var.",
+  "de": "Bolivien hat eine hoch gelegene Hauptstadt."
+ },
+ "bosnia": {
+  "en": "Bosnia has beautiful rivers.",
+  "tr": "Bosna'nın güzel nehirleri var.",
+  "de": "Bosnien hat schöne Flüsse."
+ },
+ "brazil": {
+  "en": "Brazil is the biggest country in South America.",
+  "tr": "Brezilya Güney Amerika'nın en büyük ülkesi.",
+  "de": "Brasilien ist das größte Land Südamerikas."
+ },
+ "bulgaria": {
+  "en": "Bulgaria is our neighbor.",
+  "tr": "Bulgaristan bizim komşumuz.",
+  "de": "Bulgarien ist unser Nachbar."
+ },
+ "cambodia": {
+  "en": "Cambodia has old temples.",
+  "tr": "Kamboçya'da eski tapınaklar var.",
+  "de": "Kambodscha hat alte Tempel."
+ },
+ "cameroon": {
+  "en": "Cameroon is in Central Africa.",
+  "tr": "Kamerun Orta Afrika'da.",
+  "de": "Kamerun liegt in Zentralafrika."
+ },
+ "canada": {
+  "en": "Canada is very cold in winter.",
+  "tr": "Kanada kışın çok soğuktur.",
+  "de": "Kanada ist im Winter sehr kalt."
+ },
+ "chile": {
+  "en": "Chile is long and thin.",
+  "tr": "Şili uzun ve dardır.",
+  "de": "Chile ist lang und schmal."
+ },
+ "china": {
+  "en": "China has a very large population.",
+  "tr": "Çin'in nüfusu çok büyük.",
+  "de": "China hat eine sehr große Bevölkerung."
+ },
+ "colombia": {
+  "en": "Colombia grows good coffee.",
+  "tr": "Kolombiya güzel kahve yetiştirir.",
+  "de": "Kolumbien baut guten Kaffee an."
+ },
+ "croatia": {
+  "en": "Croatia has a beautiful coast.",
+  "tr": "Hırvatistan'ın güzel bir kıyısı var.",
+  "de": "Kroatien hat eine schöne Küste."
+ },
+ "cuba": {
+  "en": "Cuba is an island in the Caribbean.",
+  "tr": "Küba Karayipler'de bir ada.",
+  "de": "Kuba ist eine Insel in der Karibik."
+ },
+ "cyprus": {
+  "en": "Cyprus is an island in the Mediterranean.",
+  "tr": "Kıbrıs Akdeniz'de bir ada.",
+  "de": "Zypern ist eine Insel im Mittelmeer."
+ },
+ "czech republic": {
+  "en": "Prague is in the Czech Republic.",
+  "tr": "Prag Çekya'dadır.",
+  "de": "Prag liegt in Tschechien."
+ },
+ "denmark": {
+  "en": "Denmark is a small country.",
+  "tr": "Danimarka küçük bir ülke.",
+  "de": "Dänemark ist ein kleines Land."
+ },
+ "ecuador": {
+  "en": "Ecuador is on the equator.",
+  "tr": "Ekvador ekvatorun üzerinde.",
+  "de": "Ecuador liegt am Äquator."
+ },
+ "egypt": {
+  "en": "Egypt has old pyramids.",
+  "tr": "Mısır'da eski piramitler var.",
+  "de": "Ägypten hat alte Pyramiden."
+ },
+ "estonia": {
+  "en": "Estonia is in Northern Europe.",
+  "tr": "Estonya Kuzey Avrupa'da.",
+  "de": "Estland liegt in Nordeuropa."
+ },
+ "ethiopia": {
+  "en": "Ethiopia is famous for coffee.",
+  "tr": "Etiyopya kahvesiyle ünlüdür.",
+  "de": "Äthiopien ist für Kaffee berühmt."
+ },
+ "finland": {
+  "en": "Finland has thousands of lakes.",
+  "tr": "Finlandiya'da binlerce göl var.",
+  "de": "Finnland hat Tausende Seen."
+ },
+ "france": {
+  "en": "France is famous for its food.",
+  "tr": "Fransa yemekleriyle ünlüdür.",
+  "de": "Frankreich ist für sein Essen berühmt."
+ },
+ "georgia": {
+  "en": "Georgia is next to Turkey.",
+  "tr": "Gürcistan Türkiye'nin yanında.",
+  "de": "Georgien liegt neben der Türkei."
+ },
+ "germany": {
+  "en": "Germany is in the middle of Europe.",
+  "tr": "Almanya Avrupa'nın ortasında.",
+  "de": "Deutschland liegt in der Mitte Europas."
+ },
+ "ghana": {
+  "en": "Ghana is a country in West Africa.",
+  "tr": "Gana Batı Afrika'da bir ülke.",
+  "de": "Ghana ist ein Land in Westafrika."
+ },
+ "greece": {
+  "en": "Greece has many islands.",
+  "tr": "Yunanistan'da çok ada var.",
+  "de": "Griechenland hat viele Inseln."
+ },
+ "hungary": {
+  "en": "Budapest is the capital of Hungary.",
+  "tr": "Budapeşte Macaristan'ın başkentidir.",
+  "de": "Budapest ist die Hauptstadt von Ungarn."
+ },
+ "iceland": {
+  "en": "Iceland has many volcanoes.",
+  "tr": "İzlanda'da çok yanardağ var.",
+  "de": "Island hat viele Vulkane."
+ },
+ "india": {
+  "en": "India has a huge population.",
+  "tr": "Hindistan'ın nüfusu çok büyük.",
+  "de": "Indien hat eine riesige Bevölkerung."
+ },
+ "indonesia": {
+  "en": "Indonesia has thousands of islands.",
+  "tr": "Endonezya'da binlerce ada var.",
+  "de": "Indonesien hat Tausende Inseln."
+ },
+ "iran": {
+  "en": "Iran is east of Turkey.",
+  "tr": "İran Türkiye'nin doğusunda.",
+  "de": "Der Iran liegt östlich der Türkei."
+ },
+ "iraq": {
+  "en": "Iraq has two big rivers.",
+  "tr": "Irak'ın iki büyük nehri var.",
+  "de": "Der Irak hat zwei große Flüsse."
+ },
+ "ireland": {
+  "en": "Ireland is very green.",
+  "tr": "İrlanda çok yeşildir.",
+  "de": "Irland ist sehr grün."
+ },
+ "israel": {
+  "en": "Israel is on the Mediterranean coast.",
+  "tr": "İsrail Akdeniz kıyısında.",
+  "de": "Israel liegt an der Mittelmeerküste."
+ },
+ "italy": {
+  "en": "Italy is shaped like a boot.",
+  "tr": "İtalya çizme şeklindedir.",
+  "de": "Italien hat die Form eines Stiefels."
+ },
+ "japan": {
+  "en": "Japan has fast trains.",
+  "tr": "Japonya'nın hızlı trenleri var.",
+  "de": "Japan hat schnelle Züge."
+ },
+ "jordan": {
+  "en": "Jordan has the ancient city of Petra.",
+  "tr": "Ürdün'de antik Petra şehri var.",
+  "de": "Jordanien hat die antike Stadt Petra."
+ },
+ "kazakhstan": {
+  "en": "Kazakhstan is a huge country.",
+  "tr": "Kazakistan kocaman bir ülke.",
+  "de": "Kasachstan ist ein riesiges Land."
+ },
+ "kenya": {
+  "en": "Kenya has famous safaris.",
+  "tr": "Kenya'nın ünlü safarileri var.",
+  "de": "Kenia hat berühmte Safaris."
+ },
+ "korea": {
+  "en": "Korea has a rich culture.",
+  "tr": "Kore'nin zengin bir kültürü var.",
+  "de": "Korea hat eine reiche Kultur."
+ },
+ "kuwait": {
+  "en": "Kuwait is a small rich country.",
+  "tr": "Kuveyt küçük, zengin bir ülke.",
+  "de": "Kuwait ist ein kleines, reiches Land."
+ },
+ "latvia": {
+  "en": "Latvia is on the Baltic Sea.",
+  "tr": "Letonya Baltık Denizi kıyısında.",
+  "de": "Lettland liegt an der Ostsee."
+ },
+ "lebanon": {
+  "en": "Lebanon has cedar trees.",
+  "tr": "Lübnan'da sedir ağaçları var.",
+  "de": "Der Libanon hat Zedern."
+ },
+ "libya": {
+  "en": "Libya is in North Africa.",
+  "tr": "Libya Kuzey Afrika'da.",
+  "de": "Libyen liegt in Nordafrika."
+ },
+ "lithuania": {
+  "en": "Lithuania is a Baltic country.",
+  "tr": "Litvanya bir Baltık ülkesi.",
+  "de": "Litauen ist ein baltisches Land."
+ },
+ "luxembourg": {
+  "en": "Luxembourg is very small.",
+  "tr": "Lüksemburg çok küçük.",
+  "de": "Luxemburg ist sehr klein."
+ },
+ "malaysia": {
+  "en": "Malaysia has tall towers.",
+  "tr": "Malezya'nın yüksek kuleleri var.",
+  "de": "Malaysia hat hohe Türme."
+ },
+ "mexico": {
+  "en": "Mexico has spicy food.",
+  "tr": "Meksika'nın acılı yemekleri var.",
+  "de": "Mexiko hat scharfes Essen."
+ },
+ "moldova": {
+  "en": "Moldova is a small country.",
+  "tr": "Moldova küçük bir ülke.",
+  "de": "Moldawien ist ein kleines Land."
+ },
+ "mongolia": {
+  "en": "Mongolia has wide grasslands.",
+  "tr": "Moğolistan'ın geniş çayırları var.",
+  "de": "Die Mongolei hat weite Graslandschaften."
+ },
+ "morocco": {
+  "en": "Morocco is in North Africa.",
+  "tr": "Fas Kuzey Afrika'dadır.",
+  "de": "Marokko liegt in Nordafrika."
+ },
+ "nepal": {
+  "en": "Nepal has Mount Everest.",
+  "tr": "Nepal'de Everest Dağı var.",
+  "de": "Nepal hat den Mount Everest."
+ },
+ "netherlands": {
+  "en": "The Netherlands has many bicycles.",
+  "tr": "Hollanda'da çok bisiklet var.",
+  "de": "Die Niederlande haben viele Fahrräder."
+ },
+ "new zealand": {
+  "en": "New Zealand has many sheep.",
+  "tr": "Yeni Zelanda'da çok koyun var.",
+  "de": "Neuseeland hat viele Schafe."
+ },
+ "nigeria": {
+  "en": "Nigeria has a large population.",
+  "tr": "Nijerya'nın nüfusu büyük.",
+  "de": "Nigeria hat eine große Bevölkerung."
+ },
+ "norway": {
+  "en": "Norway has deep fjords.",
+  "tr": "Norveç'in derin fiyortları var.",
+  "de": "Norwegen hat tiefe Fjorde."
+ },
+ "pakistan": {
+  "en": "Pakistan is in South Asia.",
+  "tr": "Pakistan Güney Asya'da.",
+  "de": "Pakistan liegt in Südasien."
+ },
+ "palestine": {
+  "en": "Palestine is a Middle Eastern land.",
+  "tr": "Filistin bir Orta Doğu toprağıdır.",
+  "de": "Palästina ist ein Land im Nahen Osten."
+ },
+ "peru": {
+  "en": "Peru has Machu Picchu.",
+  "tr": "Peru'da Machu Picchu var.",
+  "de": "Peru hat Machu Picchu."
+ },
+ "philippines": {
+  "en": "The Philippines has many islands.",
+  "tr": "Filipinler'de çok ada var.",
+  "de": "Die Philippinen haben viele Inseln."
+ },
+ "poland": {
+  "en": "Warsaw is the capital of Poland.",
+  "tr": "Varşova Polonya'nın başkentidir.",
+  "de": "Warschau ist die Hauptstadt von Polen."
+ },
+ "portugal": {
+  "en": "Portugal is in the west of Europe.",
+  "tr": "Portekiz Avrupa'nın batısında.",
+  "de": "Portugal liegt im Westen Europas."
+ },
+ "qatar": {
+  "en": "Qatar hosted the World Cup.",
+  "tr": "Katar Dünya Kupası'na ev sahipliği yaptı.",
+  "de": "Katar war Gastgeber der Weltmeisterschaft."
+ },
+ "romania": {
+  "en": "Romania is north of Bulgaria.",
+  "tr": "Romanya Bulgaristan'ın kuzeyinde.",
+  "de": "Rumänien liegt nördlich von Bulgarien."
+ },
+ "russia": {
+  "en": "Russia is the largest country.",
+  "tr": "Rusya en büyük ülkedir.",
+  "de": "Russland ist das größte Land."
+ },
+ "saudi arabia": {
+  "en": "Saudi Arabia has a lot of oil.",
+  "tr": "Suudi Arabistan'da çok petrol var.",
+  "de": "Saudi-Arabien hat viel Öl."
+ },
+ "serbia": {
+  "en": "Belgrade is in Serbia.",
+  "tr": "Belgrad Sırbistan'dadır.",
+  "de": "Belgrad liegt in Serbien."
+ },
+ "singapore": {
+  "en": "Singapore is a clean city.",
+  "tr": "Singapur temiz bir şehir.",
+  "de": "Singapur ist eine saubere Stadt."
+ },
+ "slovakia": {
+  "en": "Slovakia is in Central Europe.",
+  "tr": "Slovakya Orta Avrupa'da.",
+  "de": "Die Slowakei liegt in Mitteleuropa."
+ },
+ "slovenia": {
+  "en": "Slovenia has a beautiful lake.",
+  "tr": "Slovenya'nın güzel bir gölü var.",
+  "de": "Slowenien hat einen schönen See."
+ },
+ "somalia": {
+  "en": "Somalia is in East Africa.",
+  "tr": "Somali Doğu Afrika'da.",
+  "de": "Somalia liegt in Ostafrika."
+ },
+ "south africa": {
+  "en": "South Africa has many languages.",
+  "tr": "Güney Afrika'da çok dil konuşulur.",
+  "de": "In Südafrika werden viele Sprachen gesprochen."
+ },
+ "spain": {
+  "en": "Spain is famous for its beaches.",
+  "tr": "İspanya plajlarıyla ünlüdür.",
+  "de": "Spanien ist für seine Strände berühmt."
+ },
+ "sweden": {
+  "en": "Sweden has long winters.",
+  "tr": "İsveç'te kışlar uzundur.",
+  "de": "Schweden hat lange Winter."
+ },
+ "switzerland": {
+  "en": "Switzerland is known for watches.",
+  "tr": "İsviçre saatleriyle bilinir.",
+  "de": "Die Schweiz ist für ihre Uhren bekannt."
+ },
+ "syria": {
+  "en": "Syria is south of Turkey.",
+  "tr": "Suriye Türkiye'nin güneyinde.",
+  "de": "Syrien liegt südlich der Türkei."
+ },
+ "thailand": {
+  "en": "Thailand has lovely beaches.",
+  "tr": "Tayland'ın güzel plajları var.",
+  "de": "Thailand hat schöne Strände."
+ },
+ "tunisia": {
+  "en": "Tunisia is in North Africa.",
+  "tr": "Tunus Kuzey Afrika'da.",
+  "de": "Tunesien liegt in Nordafrika."
+ },
+ "ukraine": {
+  "en": "Ukraine is north of the Black Sea.",
+  "tr": "Ukrayna Karadeniz'in kuzeyinde.",
+  "de": "Die Ukraine liegt nördlich des Schwarzen Meeres."
+ },
+ "united kingdom": {
+  "en": "London is in the United Kingdom.",
+  "tr": "Londra Birleşik Krallık'tadır.",
+  "de": "London liegt im Vereinigten Königreich."
+ },
+ "united states": {
+  "en": "The United States is very big.",
+  "tr": "Amerika Birleşik Devletleri çok büyük.",
+  "de": "Die Vereinigten Staaten sind sehr groß."
+ },
+ "uruguay": {
+  "en": "Uruguay is in South America.",
+  "tr": "Uruguay Güney Amerika'da.",
+  "de": "Uruguay liegt in Südamerika."
+ },
+ "uzbekistan": {
+  "en": "Uzbekistan has old Silk Road cities.",
+  "tr": "Özbekistan'da eski İpek Yolu şehirleri var.",
+  "de": "Usbekistan hat alte Städte an der Seidenstraße."
+ },
+ "venezuela": {
+  "en": "Venezuela has big waterfalls.",
+  "tr": "Venezuela'nın büyük şelaleleri var.",
+  "de": "Venezuela hat große Wasserfälle."
+ },
+ "vietnam": {
+  "en": "Vietnam has long coasts.",
+  "tr": "Vietnam'ın uzun kıyıları var.",
+  "de": "Vietnam hat lange Küsten."
+ },
+ "yemen": {
+  "en": "Yemen is on the Arabian Peninsula.",
+  "tr": "Yemen Arap Yarımadası'nda.",
+  "de": "Der Jemen liegt auf der Arabischen Halbinsel."
+ },
+ "turkish": {
+  "en": "I speak Turkish.",
+  "tr": "Türkçe konuşuyorum.",
+  "de": "Ich spreche Türkisch."
+ },
+ "english": {
+  "en": "She teaches English.",
+  "tr": "İngilizce öğretiyor.",
+  "de": "Sie unterrichtet Englisch."
+ },
+ "german": {
+  "en": "He is learning German.",
+  "tr": "Almanca öğreniyor.",
+  "de": "Er lernt Deutsch."
+ },
+ "french": {
+  "en": "We study French at school.",
+  "tr": "Okulda Fransızca okuyoruz.",
+  "de": "Wir lernen Französisch in der Schule."
+ },
+ "spanish": {
+  "en": "Do you speak Spanish?",
+  "tr": "İspanyolca konuşuyor musun?",
+  "de": "Sprichst du Spanisch?"
+ },
+ "italian": {
+  "en": "Italian sounds like music.",
+  "tr": "İtalyanca müzik gibi gelir.",
+  "de": "Italienisch klingt wie Musik."
+ },
+ "russian": {
+  "en": "Russian is a hard language.",
+  "tr": "Rusça zor bir dildir.",
+  "de": "Russisch ist eine schwere Sprache."
+ },
+ "chinese": {
+  "en": "He studies Chinese.",
+  "tr": "Çince okuyor.",
+  "de": "Er lernt Chinesisch."
+ },
+ "japanese": {
+  "en": "She speaks Japanese well.",
+  "tr": "İyi Japonca konuşuyor.",
+  "de": "Sie spricht gut Japanisch."
+ },
+ "korean": {
+  "en": "I learn Korean online.",
+  "tr": "İnternetten Korece öğreniyorum.",
+  "de": "Ich lerne Koreanisch online."
+ },
+ "arabic": {
+  "en": "Arabic is written from right to left.",
+  "tr": "Arapça sağdan sola yazılır.",
+  "de": "Arabisch wird von rechts nach links geschrieben."
+ },
+ "greek": {
+  "en": "He reads ancient Greek.",
+  "tr": "Antik Yunanca okuyor.",
+  "de": "Er liest Altgriechisch."
+ },
+ "dutch": {
+  "en": "Dutch is similar to German.",
+  "tr": "Felemenkçe Almancaya benzer.",
+  "de": "Niederländisch ist dem Deutschen ähnlich."
+ },
+ "swedish": {
+  "en": "She speaks Swedish at home.",
+  "tr": "Evde İsveççe konuşuyor.",
+  "de": "Sie spricht zu Hause Schwedisch."
+ },
+ "portuguese": {
+  "en": "Portuguese is spoken in Brazil.",
+  "tr": "Brezilya'da Portekizce konuşulur.",
+  "de": "In Brasilien spricht man Portugiesisch."
+ },
+ "persian": {
+  "en": "Persian poetry is famous.",
+  "tr": "Fars şiiri ünlüdür.",
+  "de": "Persische Poesie ist berühmt."
+ },
+ "hindi": {
+  "en": "Hindi is spoken in India.",
+  "tr": "Hindistan'da Hintçe konuşulur.",
+  "de": "In Indien spricht man Hindi."
+ },
+ "hebrew": {
+  "en": "Hebrew is an old language.",
+  "tr": "İbranice eski bir dildir.",
+  "de": "Hebräisch ist eine alte Sprache."
+ },
+ "norwegian": {
+  "en": "He learns Norwegian.",
+  "tr": "Norveççe öğreniyor.",
+  "de": "Er lernt Norwegisch."
+ },
+ "danish": {
+  "en": "Danish is hard to pronounce.",
+  "tr": "Danca telaffuz etmesi zor.",
+  "de": "Dänisch ist schwer auszusprechen."
+ },
+ "finnish": {
+  "en": "Finnish has many cases.",
+  "tr": "Fincede çok hal vardır.",
+  "de": "Finnisch hat viele Fälle."
+ },
+ "hungarian": {
+  "en": "Hungarian is unlike its neighbors.",
+  "tr": "Macarca komşularına benzemez.",
+  "de": "Ungarisch ist anders als seine Nachbarn."
+ },
+ "czech": {
+  "en": "She speaks Czech and Slovak.",
+  "tr": "Çekçe ve Slovakça konuşuyor.",
+  "de": "Sie spricht Tschechisch und Slowakisch."
+ },
+ "romanian": {
+  "en": "Romanian comes from Latin.",
+  "tr": "Romence Latinceden gelir.",
+  "de": "Rumänisch stammt aus dem Lateinischen."
+ },
+ "bulgarian": {
+  "en": "Bulgarian uses the Cyrillic alphabet.",
+  "tr": "Bulgarca Kiril alfabesi kullanır.",
+  "de": "Bulgarisch benutzt das kyrillische Alphabet."
+ },
+ "ukrainian": {
+  "en": "He speaks Ukrainian.",
+  "tr": "Ukraynaca konuşuyor.",
+  "de": "Er spricht Ukrainisch."
+ },
+ "albanian": {
+  "en": "Albanian is a unique language.",
+  "tr": "Arnavutça benzersiz bir dildir.",
+  "de": "Albanisch ist eine einzigartige Sprache."
+ },
+ "kurdish": {
+  "en": "Kurdish is spoken in several countries.",
+  "tr": "Kürtçe birkaç ülkede konuşulur.",
+  "de": "Kurdisch wird in mehreren Ländern gesprochen."
+ },
  "to carry": {
   "en": "He carries the heavy bags.",
   "tr": "O ağır çantaları taşıyor.",
@@ -13361,6 +13981,341 @@
   "de": "Verschwende deine Zeit nicht.",
   "es": "No pierdas el tiempo.",
   "fr": "Ne perds pas ton temps."
+ },
+ "africa": {
+  "en": "Africa is a huge continent.",
+  "tr": "Afrika kocaman bir kıtadır.",
+  "de": "Afrika ist ein riesiger Kontinent."
+ },
+ "asia": {
+  "en": "Asia is the largest continent.",
+  "tr": "Asya en büyük kıtadır.",
+  "de": "Asien ist der größte Kontinent."
+ },
+ "europe": {
+  "en": "Europe has many countries.",
+  "tr": "Avrupa'da çok ülke var.",
+  "de": "Europa hat viele Länder."
+ },
+ "north america": {
+  "en": "North America includes Canada.",
+  "tr": "Kuzey Amerika Kanada'yı içerir.",
+  "de": "Nordamerika umfasst Kanada."
+ },
+ "south america": {
+  "en": "South America has the Amazon.",
+  "tr": "Güney Amerika'da Amazon var.",
+  "de": "Südamerika hat den Amazonas."
+ },
+ "antarctica": {
+  "en": "Antarctica is very cold.",
+  "tr": "Antarktika çok soğuktur.",
+  "de": "Die Antarktis ist sehr kalt."
+ },
+ "oceania": {
+  "en": "Oceania has many islands.",
+  "tr": "Okyanusya'da çok ada var.",
+  "de": "Ozeanien hat viele Inseln."
+ },
+ "mediterranean": {
+  "en": "We swim in the Mediterranean.",
+  "tr": "Akdeniz'de yüzüyoruz.",
+  "de": "Wir schwimmen im Mittelmeer."
+ },
+ "black sea": {
+  "en": "The Black Sea is north of Turkey.",
+  "tr": "Karadeniz Türkiye'nin kuzeyinde.",
+  "de": "Das Schwarze Meer liegt nördlich der Türkei."
+ },
+ "aegean sea": {
+  "en": "The Aegean Sea is calm in summer.",
+  "tr": "Ege Denizi yazın sakindir.",
+  "de": "Die Ägäis ist im Sommer ruhig."
+ },
+ "atlantic ocean": {
+  "en": "The ship crossed the Atlantic Ocean.",
+  "tr": "Gemi Atlas Okyanusu'nu geçti.",
+  "de": "Das Schiff überquerte den Atlantik."
+ },
+ "pacific ocean": {
+  "en": "The Pacific Ocean is huge.",
+  "tr": "Pasifik Okyanusu kocamandır.",
+  "de": "Der Pazifik ist riesig."
+ },
+ "indian ocean": {
+  "en": "The Indian Ocean is warm.",
+  "tr": "Hint Okyanusu ılıktır.",
+  "de": "Der Indische Ozean ist warm."
+ },
+ "arctic": {
+  "en": "The Arctic is melting.",
+  "tr": "Arktik eriyor.",
+  "de": "Die Arktis schmilzt."
+ },
+ "sahara": {
+  "en": "The Sahara is a huge desert.",
+  "tr": "Sahra kocaman bir çöldür.",
+  "de": "Die Sahara ist eine riesige Wüste."
+ },
+ "alps": {
+  "en": "We ski in the Alps.",
+  "tr": "Alpler'de kayak yapıyoruz.",
+  "de": "Wir fahren in den Alpen Ski."
+ },
+ "himalayas": {
+  "en": "The Himalayas are the highest mountains.",
+  "tr": "Himalayalar en yüksek dağlardır.",
+  "de": "Der Himalaya ist das höchste Gebirge."
+ },
+ "andes": {
+  "en": "The Andes run along the coast.",
+  "tr": "And Dağları kıyı boyunca uzanır.",
+  "de": "Die Anden verlaufen entlang der Küste."
+ },
+ "amazon": {
+  "en": "The Amazon is a long river.",
+  "tr": "Amazon uzun bir nehirdir.",
+  "de": "Der Amazonas ist ein langer Fluss."
+ },
+ "nile": {
+  "en": "The Nile flows through Egypt.",
+  "tr": "Nil Mısır'dan akar.",
+  "de": "Der Nil fließt durch Ägypten."
+ },
+ "danube": {
+  "en": "The Danube passes many capitals.",
+  "tr": "Tuna birçok başkentten geçer.",
+  "de": "Die Donau fließt durch viele Hauptstädte."
+ },
+ "euphrates": {
+  "en": "The Euphrates begins in Turkey.",
+  "tr": "Fırat Türkiye'de başlar.",
+  "de": "Der Euphrat beginnt in der Türkei."
+ },
+ "tigris": {
+  "en": "The Tigris flows through Diyarbakir.",
+  "tr": "Dicle Diyarbakır'dan akar.",
+  "de": "Der Tigris fließt durch Diyarbakir."
+ },
+ "bosphorus": {
+  "en": "Ferries cross the Bosphorus.",
+  "tr": "Vapurlar Boğaz'ı geçer.",
+  "de": "Fähren überqueren den Bosporus."
+ },
+ "anatolia": {
+  "en": "Anatolia is rich in history.",
+  "tr": "Anadolu tarih bakımından zengindir.",
+  "de": "Anatolien ist reich an Geschichte."
+ },
+ "istanbul": {
+  "en": "Istanbul is on two continents.",
+  "tr": "İstanbul iki kıtada yer alır.",
+  "de": "Istanbul liegt auf zwei Kontinenten."
+ },
+ "ankara": {
+  "en": "Ankara is the capital of Turkey.",
+  "tr": "Ankara Türkiye'nin başkentidir.",
+  "de": "Ankara ist die Hauptstadt der Türkei."
+ },
+ "izmir": {
+  "en": "Izmir is on the Aegean coast.",
+  "tr": "İzmir Ege kıyısında.",
+  "de": "Izmir liegt an der Ägäisküste."
+ },
+ "london": {
+  "en": "London has a famous clock tower.",
+  "tr": "Londra'nın ünlü bir saat kulesi var.",
+  "de": "London hat einen berühmten Uhrturm."
+ },
+ "paris": {
+  "en": "Paris is called the city of love.",
+  "tr": "Paris aşk şehri diye anılır.",
+  "de": "Paris wird die Stadt der Liebe genannt."
+ },
+ "berlin": {
+  "en": "Berlin is the capital of Germany.",
+  "tr": "Berlin Almanya'nın başkentidir.",
+  "de": "Berlin ist die Hauptstadt von Deutschland."
+ },
+ "madrid": {
+  "en": "Madrid is hot in summer.",
+  "tr": "Madrid yazın sıcaktır.",
+  "de": "Madrid ist im Sommer heiß."
+ },
+ "rome": {
+  "en": "Rome has the Colosseum.",
+  "tr": "Roma'da Kolezyum var.",
+  "de": "Rom hat das Kolosseum."
+ },
+ "moscow": {
+  "en": "Moscow is very cold in winter.",
+  "tr": "Moskova kışın çok soğuktur.",
+  "de": "Moskau ist im Winter sehr kalt."
+ },
+ "tokyo": {
+  "en": "Tokyo is a busy city.",
+  "tr": "Tokyo yoğun bir şehirdir.",
+  "de": "Tokio ist eine belebte Stadt."
+ },
+ "beijing": {
+  "en": "Beijing is the capital of China.",
+  "tr": "Pekin Çin'in başkentidir.",
+  "de": "Peking ist die Hauptstadt von China."
+ },
+ "cairo": {
+  "en": "Cairo is near the pyramids.",
+  "tr": "Kahire piramitlere yakındır.",
+  "de": "Kairo liegt nahe den Pyramiden."
+ },
+ "new york": {
+  "en": "New York never sleeps.",
+  "tr": "New York hiç uyumaz.",
+  "de": "New York schläft nie."
+ },
+ "washington": {
+  "en": "Washington is the US capital.",
+  "tr": "Vaşington ABD'nin başkentidir.",
+  "de": "Washington ist die Hauptstadt der USA."
+ },
+ "vienna": {
+  "en": "Vienna is famous for music.",
+  "tr": "Viyana müziğiyle ünlüdür.",
+  "de": "Wien ist für Musik berühmt."
+ },
+ "athens": {
+  "en": "Athens has the Acropolis.",
+  "tr": "Atina'da Akropolis var.",
+  "de": "Athen hat die Akropolis."
+ },
+ "amsterdam": {
+  "en": "Amsterdam has many canals.",
+  "tr": "Amsterdam'da çok kanal var.",
+  "de": "Amsterdam hat viele Grachten."
+ },
+ "brussels": {
+  "en": "Brussels is the capital of Belgium.",
+  "tr": "Brüksel Belçika'nın başkentidir.",
+  "de": "Brüssel ist die Hauptstadt von Belgien."
+ },
+ "prague": {
+  "en": "Prague is a beautiful old city.",
+  "tr": "Prag güzel, eski bir şehirdir.",
+  "de": "Prag ist eine schöne alte Stadt."
+ },
+ "warsaw": {
+  "en": "Warsaw is the capital of Poland.",
+  "tr": "Varşova Polonya'nın başkentidir.",
+  "de": "Warschau ist die Hauptstadt von Polen."
+ },
+ "lisbon": {
+  "en": "Lisbon is on the Atlantic coast.",
+  "tr": "Lizbon Atlas kıyısındadır.",
+  "de": "Lissabon liegt an der Atlantikküste."
+ },
+ "dubai": {
+  "en": "Dubai has very tall buildings.",
+  "tr": "Dubai'de çok yüksek binalar var.",
+  "de": "Dubai hat sehr hohe Gebäude."
+ },
+ "northeast": {
+  "en": "The wind comes from the northeast.",
+  "tr": "Rüzgar kuzeydoğudan geliyor.",
+  "de": "Der Wind kommt aus Nordosten."
+ },
+ "southwest": {
+  "en": "The village is in the southwest.",
+  "tr": "Köy güneybatıda.",
+  "de": "Das Dorf liegt im Südwesten."
+ },
+ "latitude": {
+  "en": "Check the latitude on the map.",
+  "tr": "Enlemi haritadan kontrol et.",
+  "de": "Prüfe den Breitengrad auf der Karte."
+ },
+ "hemisphere": {
+  "en": "Australia is in the southern hemisphere.",
+  "tr": "Avustralya güney yarımkürededir.",
+  "de": "Australien liegt auf der Südhalbkugel."
+ },
+ "tropic": {
+  "en": "The island lies in the tropics.",
+  "tr": "Ada dönenceler arasında.",
+  "de": "Die Insel liegt in den Tropen."
+ },
+ "polar": {
+  "en": "Polar bears live in the Arctic.",
+  "tr": "Kutup ayıları Arktik'te yaşar.",
+  "de": "Eisbären leben in der Arktis."
+ },
+ "archipelago": {
+  "en": "Greece has a large archipelago.",
+  "tr": "Yunanistan'ın büyük bir takımadası var.",
+  "de": "Griechenland hat einen großen Archipel."
+ },
+ "gulf": {
+  "en": "The ship entered the gulf.",
+  "tr": "Gemi körfeze girdi.",
+  "de": "Das Schiff fuhr in den Golf ein."
+ },
+ "strait": {
+  "en": "The strait is narrow.",
+  "tr": "Boğaz dar.",
+  "de": "Die Meerenge ist schmal."
+ },
+ "delta": {
+  "en": "The river forms a delta.",
+  "tr": "Nehir bir delta oluşturur.",
+  "de": "Der Fluss bildet ein Delta."
+ },
+ "canyon": {
+  "en": "We hiked the canyon.",
+  "tr": "Kanyonda yürüyüş yaptık.",
+  "de": "Wir wanderten durch den Canyon."
+ },
+ "steppe": {
+  "en": "The steppe is wide and flat.",
+  "tr": "Bozkır geniş ve düzdür.",
+  "de": "Die Steppe ist weit und flach."
+ },
+ "tundra": {
+  "en": "Nothing tall grows in the tundra.",
+  "tr": "Tundrada uzun bir şey yetişmez.",
+  "de": "In der Tundra wächst nichts Hohes."
+ },
+ "savanna": {
+  "en": "Lions live in the savanna.",
+  "tr": "Aslanlar savanda yaşar.",
+  "de": "Löwen leben in der Savanne."
+ },
+ "geyser": {
+  "en": "The geyser shoots hot water.",
+  "tr": "Gayzer sıcak su fışkırtır.",
+  "de": "Der Geysir spritzt heißes Wasser."
+ },
+ "atoll": {
+  "en": "The atoll has clear water.",
+  "tr": "Mercan adasının suyu berrak.",
+  "de": "Das Atoll hat klares Wasser."
+ },
+ "fjord": {
+  "en": "The ship sailed into the fjord.",
+  "tr": "Gemi fiyorta girdi.",
+  "de": "Das Schiff fuhr in den Fjord."
+ },
+ "isthmus": {
+  "en": "The city is on a narrow isthmus.",
+  "tr": "Şehir dar bir kıstaktadır.",
+  "de": "Die Stadt liegt auf einer schmalen Landenge."
+ },
+ "basin": {
+  "en": "The river basin is fertile.",
+  "tr": "Nehir havzası verimli.",
+  "de": "Das Flussbecken ist fruchtbar."
+ },
+ "ridge": {
+  "en": "We walked along the ridge.",
+  "tr": "Sırt boyunca yürüdük.",
+  "de": "Wir gingen am Grat entlang."
  },
  "to admit": {
   "en": "He admits his mistake.",
@@ -18547,6 +19502,376 @@
   "en": "The cocoon hangs on a branch.",
   "tr": "Koza bir dalda asılı.",
   "de": "Der Kokon hängt an einem Ast."
+ },
+ "align": {
+  "en": "Align the two pictures.",
+  "tr": "İki resmi hizala.",
+  "de": "Richte die beiden Bilder aus."
+ },
+ "analyze": {
+  "en": "We analyze the data.",
+  "tr": "Verileri analiz ediyoruz.",
+  "de": "Wir analysieren die Daten."
+ },
+ "behave": {
+  "en": "Please behave in class.",
+  "tr": "Lütfen sınıfta düzgün davran.",
+  "de": "Bitte benimm dich im Unterricht."
+ },
+ "bet": {
+  "en": "I bet he will win.",
+  "tr": "Bahse girerim kazanır.",
+  "de": "Ich wette, er gewinnt."
+ },
+ "bind": {
+  "en": "They bind the books by hand.",
+  "tr": "Kitapları elle ciltliyorlar.",
+  "de": "Sie binden die Bücher von Hand."
+ },
+ "bleed": {
+  "en": "My finger started to bleed.",
+  "tr": "Parmağım kanamaya başladı.",
+  "de": "Mein Finger begann zu bluten."
+ },
+ "blink": {
+  "en": "He did not even blink.",
+  "tr": "Gözünü bile kırpmadı.",
+  "de": "Er blinzelte nicht einmal."
+ },
+ "bow": {
+  "en": "The actors bow to the crowd.",
+  "tr": "Oyuncular kalabalığa eğilir.",
+  "de": "Die Schauspieler verbeugen sich vor dem Publikum."
+ },
+ "brew": {
+  "en": "She brews tea every morning.",
+  "tr": "Her sabah çay demler.",
+  "de": "Sie braut jeden Morgen Tee."
+ },
+ "bump": {
+  "en": "I bumped into a chair.",
+  "tr": "Bir sandalyeye çarptım.",
+  "de": "Ich bin gegen einen Stuhl gestoßen."
+ },
+ "certify": {
+  "en": "The doctor certified his illness.",
+  "tr": "Doktor hastalığını belgeledi.",
+  "de": "Der Arzt bescheinigte seine Krankheit."
+ },
+ "characterize": {
+  "en": "Calm characterizes her style.",
+  "tr": "Sakinlik onun tarzını nitelendirir.",
+  "de": "Ruhe charakterisiert ihren Stil."
+ },
+ "classify": {
+  "en": "We classify the books by subject.",
+  "tr": "Kitapları konuya göre sınıflandırıyoruz.",
+  "de": "Wir klassifizieren die Bücher nach Thema."
+ },
+ "complicate": {
+  "en": "Do not complicate things.",
+  "tr": "İşleri karmaşıklaştırma.",
+  "de": "Mach die Dinge nicht kompliziert."
+ },
+ "comprehend": {
+  "en": "I cannot comprehend this rule.",
+  "tr": "Bu kuralı kavrayamıyorum.",
+  "de": "Ich kann diese Regel nicht begreifen."
+ },
+ "criticize": {
+  "en": "Do not criticize others.",
+  "tr": "Başkalarını eleştirme.",
+  "de": "Kritisiere andere nicht."
+ },
+ "curse": {
+  "en": "He cursed when he fell.",
+  "tr": "Düşünce küfretti.",
+  "de": "Er fluchte, als er hinfiel."
+ },
+ "depart": {
+  "en": "The train departs at noon.",
+  "tr": "Tren öğlen kalkıyor.",
+  "de": "Der Zug fährt mittags ab."
+ },
+ "disable": {
+  "en": "Disable the alarm first.",
+  "tr": "Önce alarmı devre dışı bırak.",
+  "de": "Deaktiviere zuerst den Alarm."
+ },
+ "dislike": {
+  "en": "I dislike loud places.",
+  "tr": "Gürültülü yerlerden hoşlanmam.",
+  "de": "Ich mag laute Orte nicht."
+ },
+ "echo": {
+  "en": "His voice echoed in the hall.",
+  "tr": "Sesi salonda yankılandı.",
+  "de": "Seine Stimme hallte in der Halle wider."
+ },
+ "elevate": {
+  "en": "Elevate your leg to reduce swelling.",
+  "tr": "Şişliği azaltmak için bacağını yukarı kaldır.",
+  "de": "Lege das Bein hoch, um die Schwellung zu verringern."
+ },
+ "empower": {
+  "en": "Education empowers women.",
+  "tr": "Eğitim kadınları güçlendirir.",
+  "de": "Bildung befähigt Frauen."
+ },
+ "enclose": {
+  "en": "Please enclose a photo.",
+  "tr": "Lütfen bir fotoğraf ekleyin.",
+  "de": "Bitte legen Sie ein Foto bei."
+ },
+ "enlarge": {
+  "en": "Enlarge the photo to print.",
+  "tr": "Fotoğrafı basmak için büyüt.",
+  "de": "Vergrößere das Foto zum Drucken."
+ },
+ "enroll": {
+  "en": "I enrolled in a French course.",
+  "tr": "Bir Fransızca kursuna kaydoldum.",
+  "de": "Ich habe mich für einen Französischkurs eingeschrieben."
+ },
+ "equip": {
+  "en": "The lab is equipped with new tools.",
+  "tr": "Laboratuvar yeni aletlerle donatılmış.",
+  "de": "Das Labor ist mit neuen Geräten ausgestattet."
+ },
+ "erase": {
+  "en": "Erase the board, please.",
+  "tr": "Tahtayı sil lütfen.",
+  "de": "Lösche bitte die Tafel."
+ },
+ "evaporate": {
+  "en": "Water evaporates in the sun.",
+  "tr": "Su güneşte buharlaşır.",
+  "de": "Wasser verdunstet in der Sonne."
+ },
+ "fascinate": {
+  "en": "Space fascinates children.",
+  "tr": "Uzay çocukları büyüler.",
+  "de": "Der Weltraum fasziniert Kinder."
+ },
+ "fasten": {
+  "en": "Fasten your seatbelt.",
+  "tr": "Emniyet kemerini tak.",
+  "de": "Schnall dich an."
+ },
+ "fiddle": {
+  "en": "Stop fiddling with your phone.",
+  "tr": "Telefonunu kurcalamayı bırak.",
+  "de": "Hör auf, mit deinem Handy herumzuspielen."
+ },
+ "found": {
+  "en": "He founded the company in 1990.",
+  "tr": "Şirketi 1990'da kurdu.",
+  "de": "Er gründete die Firma 1990."
+ },
+ "insert": {
+  "en": "Insert the card into the slot.",
+  "tr": "Kartı yuvaya yerleştir.",
+  "de": "Stecke die Karte in den Schlitz."
+ },
+ "legislate": {
+  "en": "Parliament will legislate on this.",
+  "tr": "Meclis bu konuda yasa çıkaracak.",
+  "de": "Das Parlament wird dazu Gesetze erlassen."
+ },
+ "magnify": {
+  "en": "A lens magnifies the text.",
+  "tr": "Mercek metni büyütür.",
+  "de": "Eine Lupe vergrößert den Text."
+ },
+ "nominate": {
+  "en": "They nominated her for the prize.",
+  "tr": "Onu ödül için aday gösterdiler.",
+  "de": "Sie nominierten sie für den Preis."
+ },
+ "outline": {
+  "en": "Outline your plan briefly.",
+  "tr": "Planını kısaca özetle.",
+  "de": "Skizziere deinen Plan kurz."
+ },
+ "permit": {
+  "en": "Smoking is not permitted here.",
+  "tr": "Burada sigara içmek yasak.",
+  "de": "Rauchen ist hier nicht erlaubt."
+ },
+ "possess": {
+  "en": "He possesses a rare coin.",
+  "tr": "Nadir bir madeni parası var.",
+  "de": "Er besitzt eine seltene Münze."
+ },
+ "rank": {
+  "en": "They rank universities every year.",
+  "tr": "Üniversiteleri her yıl sıralıyorlar.",
+  "de": "Sie stufen Universitäten jedes Jahr ein."
+ },
+ "regain": {
+  "en": "She regained her strength.",
+  "tr": "Gücünü geri kazandı.",
+  "de": "Sie gewann ihre Kraft zurück."
+ },
+ "relieve": {
+  "en": "This pill relieves pain.",
+  "tr": "Bu hap ağrıyı hafifletir.",
+  "de": "Diese Tablette lindert Schmerzen."
+ },
+ "reproduce": {
+  "en": "Rabbits reproduce quickly.",
+  "tr": "Tavşanlar hızla çoğalır.",
+  "de": "Kaninchen vermehren sich schnell."
+ },
+ "revolve": {
+  "en": "The earth revolves around the sun.",
+  "tr": "Dünya güneşin etrafında döner.",
+  "de": "Die Erde dreht sich um die Sonne."
+ },
+ "scan": {
+  "en": "Scan the document and send it.",
+  "tr": "Belgeyi tara ve gönder.",
+  "de": "Scanne das Dokument und schick es."
+ },
+ "segregate": {
+  "en": "Segregate the waste by type.",
+  "tr": "Atıkları türüne göre ayır.",
+  "de": "Trenne den Müll nach Art."
+ },
+ "stabilize": {
+  "en": "Doctors stabilized the patient.",
+  "tr": "Doktorlar hastayı dengeledi.",
+  "de": "Die Ärzte stabilisierten den Patienten."
+ },
+ "subtract": {
+  "en": "Subtract three from ten.",
+  "tr": "Ondan üçü çıkar.",
+  "de": "Subtrahiere drei von zehn."
+ },
+ "summarize": {
+  "en": "Summarize the story in two lines.",
+  "tr": "Hikayeyi iki satırda özetle.",
+  "de": "Fasse die Geschichte in zwei Zeilen zusammen."
+ },
+ "validate": {
+  "en": "The test validated his idea.",
+  "tr": "Test fikrini doğruladı.",
+  "de": "Der Test bestätigte seine Idee."
+ },
+ "advanced": {
+  "en": "She is an advanced student.",
+  "tr": "İleri düzey bir öğrenci.",
+  "de": "Sie ist eine fortgeschrittene Schülerin."
+ },
+ "comparable": {
+  "en": "The two phones are comparable.",
+  "tr": "İki telefon karşılaştırılabilir.",
+  "de": "Die beiden Handys sind vergleichbar."
+ },
+ "elementary": {
+  "en": "This is an elementary rule.",
+  "tr": "Bu temel bir kural.",
+  "de": "Das ist eine elementare Regel."
+ },
+ "exclusive": {
+  "en": "It is an exclusive club.",
+  "tr": "Özel bir kulüp.",
+  "de": "Es ist ein exklusiver Club."
+ },
+ "ideal": {
+  "en": "It is an ideal place for a picnic.",
+  "tr": "Piknik için ideal bir yer.",
+  "de": "Es ist ein idealer Ort für ein Picknick."
+ },
+ "illegal": {
+  "en": "Parking here is illegal.",
+  "tr": "Burada park etmek yasadışı.",
+  "de": "Hier zu parken ist illegal."
+ },
+ "incredible": {
+  "en": "The view is incredible.",
+  "tr": "Manzara inanılmaz.",
+  "de": "Die Aussicht ist unglaublich."
+ },
+ "industrial": {
+  "en": "It is an industrial area.",
+  "tr": "Burası endüstriyel bir bölge.",
+  "de": "Das ist ein Industriegebiet."
+ },
+ "informal": {
+  "en": "It was an informal meeting.",
+  "tr": "Resmi olmayan bir toplantıydı.",
+  "de": "Es war ein informelles Treffen."
+ },
+ "logical": {
+  "en": "That is a logical answer.",
+  "tr": "Bu mantıklı bir cevap.",
+  "de": "Das ist eine logische Antwort."
+ },
+ "numerous": {
+  "en": "There were numerous mistakes.",
+  "tr": "Çok sayıda hata vardı.",
+  "de": "Es gab zahlreiche Fehler."
+ },
+ "occasional": {
+  "en": "He has occasional headaches.",
+  "tr": "Ara sıra baş ağrısı çeker.",
+  "de": "Er hat gelegentlich Kopfschmerzen."
+ },
+ "optional": {
+  "en": "The tour is optional.",
+  "tr": "Tur isteğe bağlı.",
+  "de": "Die Tour ist optional."
+ },
+ "outstanding": {
+  "en": "She gave an outstanding speech.",
+  "tr": "Olağanüstü bir konuşma yaptı.",
+  "de": "Sie hielt eine hervorragende Rede."
+ },
+ "partial": {
+  "en": "Only partial payment is needed.",
+  "tr": "Sadece kısmi ödeme gerekiyor.",
+  "de": "Es ist nur eine Teilzahlung nötig."
+ },
+ "peculiar": {
+  "en": "There is a peculiar smell here.",
+  "tr": "Burada tuhaf bir koku var.",
+  "de": "Hier ist ein seltsamer Geruch."
+ },
+ "reasonable": {
+  "en": "The price is reasonable.",
+  "tr": "Fiyat makul.",
+  "de": "Der Preis ist vernünftig."
+ },
+ "remarkable": {
+  "en": "It is a remarkable discovery.",
+  "tr": "Dikkate değer bir keşif.",
+  "de": "Es ist eine bemerkenswerte Entdeckung."
+ },
+ "respective": {
+  "en": "They went to their respective rooms.",
+  "tr": "Kendi odalarına gittiler.",
+  "de": "Sie gingen in ihre jeweiligen Zimmer."
+ },
+ "sceptical": {
+  "en": "I am sceptical about the plan.",
+  "tr": "Plan konusunda şüpheciyim.",
+  "de": "Ich bin skeptisch gegenüber dem Plan."
+ },
+ "selective": {
+  "en": "She is very selective about friends.",
+  "tr": "Arkadaş konusunda çok seçici.",
+  "de": "Sie ist sehr wählerisch bei Freunden."
+ },
+ "sensitive": {
+  "en": "He has sensitive skin.",
+  "tr": "Hassas bir cildi var.",
+  "de": "Er hat empfindliche Haut."
+ },
+ "theoretical": {
+  "en": "It is only a theoretical idea.",
+  "tr": "Bu sadece kuramsal bir fikir.",
+  "de": "Es ist nur eine theoretische Idee."
  },
  "upright": {
   "en": "Sit upright.",
@@ -36427,6 +37752,906 @@
   "en": "The wildlife reserve protects lions.",
   "tr": "Yaban hayatı koruma alanı aslanları koruyor.",
   "de": "Das Wildreservat schützt Löwen."
+ },
+ "desertification": {
+  "en": "Desertification threatens farmland.",
+  "tr": "Çölleşme tarım arazilerini tehdit ediyor.",
+  "de": "Die Wüstenbildung bedroht Ackerland."
+ },
+ "ozone layer": {
+  "en": "The ozone layer protects us from the sun.",
+  "tr": "Ozon tabakası bizi güneşten korur.",
+  "de": "Die Ozonschicht schützt uns vor der Sonne."
+ },
+ "recycling bin": {
+  "en": "Put the bottles in the recycling bin.",
+  "tr": "Şişeleri geri dönüşüm kutusuna at.",
+  "de": "Wirf die Flaschen in die Recyclingtonne."
+ },
+ "water shortage": {
+  "en": "The region suffers from water shortage.",
+  "tr": "Bölge su sıkıntısı çekiyor.",
+  "de": "Die Region leidet unter Wasserknappheit."
+ },
+ "nuclear power": {
+  "en": "Some countries rely on nuclear power.",
+  "tr": "Bazı ülkeler nükleer enerjiye dayanır.",
+  "de": "Einige Länder setzen auf Atomkraft."
+ },
+ "geothermal": {
+  "en": "Geothermal energy comes from the earth.",
+  "tr": "Jeotermal enerji yerin altından gelir.",
+  "de": "Geothermische Energie kommt aus der Erde."
+ },
+ "biofuel": {
+  "en": "Biofuel is made from plants.",
+  "tr": "Biyoyakıt bitkilerden yapılır.",
+  "de": "Biokraftstoff wird aus Pflanzen hergestellt."
+ },
+ "oil spill": {
+  "en": "The oil spill harmed the birds.",
+  "tr": "Petrol sızıntısı kuşlara zarar verdi.",
+  "de": "Die Ölpest schadete den Vögeln."
+ },
+ "acid rain": {
+  "en": "Acid rain damages forests.",
+  "tr": "Asit yağmuru ormanlara zarar verir.",
+  "de": "Saurer Regen schädigt Wälder."
+ },
+ "smog": {
+  "en": "Smog covers the city in winter.",
+  "tr": "Kışın duman sis şehri kaplar.",
+  "de": "Im Winter liegt Smog über der Stadt."
+ },
+ "overfishing": {
+  "en": "Overfishing reduces fish stocks.",
+  "tr": "Aşırı avlanma balık stoklarını azaltır.",
+  "de": "Überfischung verringert die Fischbestände."
+ },
+ "poaching": {
+  "en": "Poaching threatens elephants.",
+  "tr": "Kaçak avcılık filleri tehdit ediyor.",
+  "de": "Wilderei bedroht Elefanten."
+ },
+ "reforestation": {
+  "en": "Reforestation helps the climate.",
+  "tr": "Yeniden ağaçlandırma iklime yardımcı olur.",
+  "de": "Wiederaufforstung hilft dem Klima."
+ },
+ "flood defense": {
+  "en": "The city built a flood defense.",
+  "tr": "Şehir bir taşkın koruması yaptı.",
+  "de": "Die Stadt baute einen Hochwasserschutz."
+ },
+ "volcanic eruption": {
+  "en": "The volcanic eruption closed airports.",
+  "tr": "Yanardağ patlaması havalimanlarını kapattı.",
+  "de": "Der Vulkanausbruch legte Flughäfen lahm."
+ },
+ "heatwave": {
+  "en": "A heatwave hit the country.",
+  "tr": "Ülkeyi bir sıcak hava dalgası vurdu.",
+  "de": "Eine Hitzewelle traf das Land."
+ },
+ "cold snap": {
+  "en": "A cold snap is expected tonight.",
+  "tr": "Bu gece ani soğuma bekleniyor.",
+  "de": "Heute Nacht wird ein Kälteeinbruch erwartet."
+ },
+ "barometer": {
+  "en": "The barometer is falling.",
+  "tr": "Barometre düşüyor.",
+  "de": "Das Barometer fällt."
+ },
+ "contagious": {
+  "en": "The flu is very contagious.",
+  "tr": "Grip çok bulaşıcıdır.",
+  "de": "Die Grippe ist sehr ansteckend."
+ },
+ "physiotherapy": {
+  "en": "She goes to physiotherapy twice a week.",
+  "tr": "Haftada iki kez fizik tedaviye gidiyor.",
+  "de": "Sie geht zweimal pro Woche zur Physiotherapie."
+ },
+ "mental health": {
+  "en": "Mental health matters.",
+  "tr": "Ruh sağlığı önemlidir.",
+  "de": "Psychische Gesundheit ist wichtig."
+ },
+ "anxiety disorder": {
+  "en": "He is treated for an anxiety disorder.",
+  "tr": "Anksiyete bozukluğu için tedavi görüyor.",
+  "de": "Er wird wegen einer Angststörung behandelt."
+ },
+ "withdrawal": {
+  "en": "Withdrawal can be painful.",
+  "tr": "Yoksunluk acı verici olabilir.",
+  "de": "Ein Entzug kann schmerzhaft sein."
+ },
+ "side effect": {
+  "en": "The drug has a side effect.",
+  "tr": "İlacın bir yan etkisi var.",
+  "de": "Das Medikament hat eine Nebenwirkung."
+ },
+ "dosage": {
+  "en": "Follow the correct dosage.",
+  "tr": "Doğru dozu uygula.",
+  "de": "Halte die richtige Dosierung ein."
+ },
+ "overdose": {
+  "en": "An overdose can kill.",
+  "tr": "Aşırı doz öldürebilir.",
+  "de": "Eine Überdosis kann tödlich sein."
+ },
+ "placebo": {
+  "en": "Half the group received a placebo.",
+  "tr": "Grubun yarısına plasebo verildi.",
+  "de": "Die Hälfte der Gruppe bekam ein Placebo."
+ },
+ "clinical trial": {
+  "en": "The vaccine is in a clinical trial.",
+  "tr": "Aşı klinik deney aşamasında.",
+  "de": "Der Impfstoff befindet sich in einer klinischen Studie."
+ },
+ "death rate": {
+  "en": "The death rate has fallen.",
+  "tr": "Ölüm oranı düştü.",
+  "de": "Die Sterblichkeitsrate ist gesunken."
+ },
+ "health insurance": {
+  "en": "Do you have health insurance?",
+  "tr": "Sağlık sigortan var mı?",
+  "de": "Hast du eine Krankenversicherung?"
+ },
+ "waiting list": {
+  "en": "The waiting list is long.",
+  "tr": "Bekleme listesi uzun.",
+  "de": "Die Warteliste ist lang."
+ },
+ "general practitioner": {
+  "en": "See your general practitioner first.",
+  "tr": "Önce aile hekimine görün.",
+  "de": "Geh zuerst zu deinem Hausarzt."
+ },
+ "specialist": {
+  "en": "The specialist examined him.",
+  "tr": "Uzman doktor onu muayene etti.",
+  "de": "Der Facharzt untersuchte ihn."
+ },
+ "ward": {
+  "en": "The ward is on the second floor.",
+  "tr": "Koğuş ikinci katta.",
+  "de": "Die Station ist im zweiten Stock."
+ },
+ "intensive care": {
+  "en": "He is in intensive care.",
+  "tr": "Yoğun bakımda.",
+  "de": "Er liegt auf der Intensivstation."
+ },
+ "blood donor": {
+  "en": "She is a regular blood donor.",
+  "tr": "Düzenli bir kan bağışçısı.",
+  "de": "Sie ist eine regelmäßige Blutspenderin."
+ },
+ "organ transplant": {
+  "en": "He needs an organ transplant.",
+  "tr": "Organ nakline ihtiyacı var.",
+  "de": "Er braucht eine Organtransplantation."
+ },
+ "stem cell": {
+  "en": "Stem cells can become any cell.",
+  "tr": "Kök hücreler her hücreye dönüşebilir.",
+  "de": "Stammzellen können jede Zelle werden."
+ },
+ "dna": {
+  "en": "DNA carries genetic information.",
+  "tr": "DNA genetik bilgiyi taşır.",
+  "de": "DNA trägt genetische Informationen."
+ },
+ "mutation": {
+  "en": "The virus has a new mutation.",
+  "tr": "Virüsün yeni bir mutasyonu var.",
+  "de": "Das Virus hat eine neue Mutation."
+ },
+ "antibody": {
+  "en": "The body makes antibodies.",
+  "tr": "Vücut antikor üretir.",
+  "de": "Der Körper bildet Antikörper."
+ },
+ "virus strain": {
+  "en": "A new virus strain appeared.",
+  "tr": "Yeni bir virüs türü ortaya çıktı.",
+  "de": "Ein neuer Virusstamm ist aufgetaucht."
+ },
+ "disinfectant": {
+  "en": "Use a disinfectant on the table.",
+  "tr": "Masada dezenfektan kullan.",
+  "de": "Benutze ein Desinfektionsmittel auf dem Tisch."
+ },
+ "sterile": {
+  "en": "The tools must be sterile.",
+  "tr": "Aletler steril olmalı.",
+  "de": "Die Instrumente müssen steril sein."
+ },
+ "machine learning": {
+  "en": "Machine learning improves search results.",
+  "tr": "Makine öğrenmesi arama sonuçlarını iyileştirir.",
+  "de": "Maschinelles Lernen verbessert Suchergebnisse."
+ },
+ "robotics": {
+  "en": "She studies robotics.",
+  "tr": "Robotik okuyor.",
+  "de": "Sie studiert Robotik."
+ },
+ "virtual reality": {
+  "en": "We tried a virtual reality game.",
+  "tr": "Bir sanal gerçeklik oyunu denedik.",
+  "de": "Wir probierten ein Virtual-Reality-Spiel aus."
+ },
+ "augmented reality": {
+  "en": "Augmented reality adds images to the world.",
+  "tr": "Artırılmış gerçeklik dünyaya görüntü ekler.",
+  "de": "Erweiterte Realität fügt der Welt Bilder hinzu."
+ },
+ "blockchain": {
+  "en": "Blockchain records transactions safely.",
+  "tr": "Blok zinciri işlemleri güvenle kaydeder.",
+  "de": "Blockchain speichert Transaktionen sicher."
+ },
+ "cryptocurrency": {
+  "en": "He invested in cryptocurrency.",
+  "tr": "Kripto paraya yatırım yaptı.",
+  "de": "Er investierte in Kryptowährung."
+ },
+ "data mining": {
+  "en": "Data mining finds patterns.",
+  "tr": "Veri madenciliği örüntüleri bulur.",
+  "de": "Data-Mining findet Muster."
+ },
+ "digital footprint": {
+  "en": "Your digital footprint lasts forever.",
+  "tr": "Dijital ayak izin sonsuza kadar kalır.",
+  "de": "Dein digitaler Fußabdruck bleibt für immer."
+ },
+ "online banking": {
+  "en": "I use online banking daily.",
+  "tr": "Her gün internet bankacılığı kullanıyorum.",
+  "de": "Ich nutze täglich Online-Banking."
+ },
+ "streaming": {
+  "en": "Streaming replaced DVDs.",
+  "tr": "Akış DVD'lerin yerini aldı.",
+  "de": "Streaming hat DVDs ersetzt."
+ },
+ "podcast": {
+  "en": "I listen to a podcast on the bus.",
+  "tr": "Otobüste bir podcast dinliyorum.",
+  "de": "Ich höre im Bus einen Podcast."
+ },
+ "wearable": {
+  "en": "The wearable tracks my steps.",
+  "tr": "Giyilebilir cihaz adımlarımı sayar.",
+  "de": "Das Wearable zählt meine Schritte."
+ },
+ "3d printing": {
+  "en": "3D printing makes custom parts.",
+  "tr": "3D baskı özel parçalar üretir.",
+  "de": "3D-Druck stellt individuelle Teile her."
+ },
+ "nanotechnology": {
+  "en": "Nanotechnology works on a tiny scale.",
+  "tr": "Nanoteknoloji çok küçük ölçekte çalışır.",
+  "de": "Nanotechnologie arbeitet im winzigen Maßstab."
+ },
+ "biotechnology": {
+  "en": "Biotechnology creates new medicines.",
+  "tr": "Biyoteknoloji yeni ilaçlar üretir.",
+  "de": "Biotechnologie schafft neue Medikamente."
+ },
+ "gps": {
+  "en": "The GPS shows the way.",
+  "tr": "GPS yolu gösterir.",
+  "de": "Das GPS zeigt den Weg."
+ },
+ "microchip": {
+  "en": "The pet has a microchip.",
+  "tr": "Evcil hayvanda mikroçip var.",
+  "de": "Das Haustier hat einen Mikrochip."
+ },
+ "semiconductor": {
+  "en": "Semiconductors power phones.",
+  "tr": "Yarı iletkenler telefonlara güç verir.",
+  "de": "Halbleiter treiben Handys an."
+ },
+ "fiber optic": {
+  "en": "Fiber optic cables carry fast internet.",
+  "tr": "Fiber optik kablolar hızlı internet taşır.",
+  "de": "Glasfaserkabel liefern schnelles Internet."
+ },
+ "cloud computing": {
+  "en": "Cloud computing lowers costs.",
+  "tr": "Bulut bilişim maliyeti düşürür.",
+  "de": "Cloud-Computing senkt die Kosten."
+ },
+ "open source": {
+  "en": "The code is open source.",
+  "tr": "Kod açık kaynaklı.",
+  "de": "Der Code ist Open Source."
+ },
+ "app store": {
+  "en": "Download it from the app store.",
+  "tr": "Uygulama mağazasından indir.",
+  "de": "Lade es im App-Store herunter."
+ },
+ "software update": {
+  "en": "A software update is available.",
+  "tr": "Bir yazılım güncellemesi var.",
+  "de": "Ein Software-Update ist verfügbar."
+ },
+ "backup": {
+  "en": "Make a backup of your files.",
+  "tr": "Dosyalarının yedeğini al.",
+  "de": "Mach eine Sicherung deiner Dateien."
+ },
+ "upload": {
+  "en": "Upload the photo to the site.",
+  "tr": "Fotoğrafı siteye yükle.",
+  "de": "Lade das Foto auf die Seite hoch."
+ },
+ "phishing": {
+  "en": "Phishing emails steal passwords.",
+  "tr": "Oltalama e-postaları şifre çalar.",
+  "de": "Phishing-Mails stehlen Passwörter."
+ },
+ "spam": {
+  "en": "My inbox is full of spam.",
+  "tr": "Gelen kutum spamla dolu.",
+  "de": "Mein Posteingang ist voller Spam."
+ },
+ "identity theft": {
+  "en": "Identity theft is rising.",
+  "tr": "Kimlik hırsızlığı artıyor.",
+  "de": "Identitätsdiebstahl nimmt zu."
+ },
+ "cyberbullying": {
+  "en": "Cyberbullying hurts teenagers.",
+  "tr": "Siber zorbalık gençleri yaralar.",
+  "de": "Cybermobbing verletzt Jugendliche."
+ },
+ "screen time": {
+  "en": "Limit your screen time.",
+  "tr": "Ekran süreni sınırla.",
+  "de": "Begrenze deine Bildschirmzeit."
+ },
+ "curriculum vitae": {
+  "en": "Attach your curriculum vitae.",
+  "tr": "Özgeçmişini ekle.",
+  "de": "Füge deinen Lebenslauf bei."
+ },
+ "job interview": {
+  "en": "I have a job interview tomorrow.",
+  "tr": "Yarın bir iş görüşmem var.",
+  "de": "Ich habe morgen ein Vorstellungsgespräch."
+ },
+ "work experience": {
+  "en": "She has five years of work experience.",
+  "tr": "Beş yıllık iş deneyimi var.",
+  "de": "Sie hat fünf Jahre Berufserfahrung."
+ },
+ "career ladder": {
+  "en": "He climbed the career ladder fast.",
+  "tr": "Kariyer merdiveninde hızla yükseldi.",
+  "de": "Er stieg schnell die Karriereleiter hinauf."
+ },
+ "job security": {
+  "en": "Teachers have job security.",
+  "tr": "Öğretmenlerin iş güvencesi var.",
+  "de": "Lehrer haben Arbeitsplatzsicherheit."
+ },
+ "working hours": {
+  "en": "Working hours are nine to five.",
+  "tr": "Çalışma saatleri dokuzdan beşe.",
+  "de": "Die Arbeitszeit ist von neun bis fünf."
+ },
+ "freelancer": {
+  "en": "The freelancer works from home.",
+  "tr": "Serbest çalışan evden çalışıyor.",
+  "de": "Der Freiberufler arbeitet von zu Hause."
+ },
+ "startup": {
+  "en": "She runs a tech startup.",
+  "tr": "Bir teknoloji girişimi yönetiyor.",
+  "de": "Sie leitet ein Tech-Start-up."
+ },
+ "business plan": {
+  "en": "Write a business plan first.",
+  "tr": "Önce bir iş planı yaz.",
+  "de": "Schreibe zuerst einen Geschäftsplan."
+ },
+ "venture capital": {
+  "en": "The startup raised venture capital.",
+  "tr": "Girişim risk sermayesi topladı.",
+  "de": "Das Start-up sammelte Risikokapital ein."
+ },
+ "market share": {
+  "en": "The firm has a large market share.",
+  "tr": "Şirketin büyük bir pazar payı var.",
+  "de": "Die Firma hat einen großen Marktanteil."
+ },
+ "merger": {
+  "en": "The merger created a giant.",
+  "tr": "Birleşme bir dev yarattı.",
+  "de": "Die Fusion schuf einen Riesen."
+ },
+ "takeover": {
+  "en": "The takeover was announced today.",
+  "tr": "Devralma bugün duyuruldu.",
+  "de": "Die Übernahme wurde heute angekündigt."
+ },
+ "redundancy": {
+  "en": "Redundancy hit many workers.",
+  "tr": "İşten çıkarmalar birçok işçiyi etkiledi.",
+  "de": "Entlassungen trafen viele Arbeiter."
+ },
+ "severance pay": {
+  "en": "He received severance pay.",
+  "tr": "Kıdem tazminatı aldı.",
+  "de": "Er erhielt eine Abfindung."
+ },
+ "picket line": {
+  "en": "Workers formed a picket line.",
+  "tr": "İşçiler grev nöbeti tuttu.",
+  "de": "Arbeiter bildeten eine Streikpostenkette."
+ },
+ "collective bargaining": {
+  "en": "Collective bargaining raised wages.",
+  "tr": "Toplu pazarlık ücretleri artırdı.",
+  "de": "Tarifverhandlungen erhöhten die Löhne."
+ },
+ "labor market": {
+  "en": "The labor market is strong.",
+  "tr": "İşgücü piyasası güçlü.",
+  "de": "Der Arbeitsmarkt ist stark."
+ },
+ "skilled worker": {
+  "en": "Skilled workers are in demand.",
+  "tr": "Nitelikli işçilere talep var.",
+  "de": "Fachkräfte sind gefragt."
+ },
+ "unskilled labor": {
+  "en": "Unskilled labor is poorly paid.",
+  "tr": "Niteliksiz işgücü düşük ücret alır.",
+  "de": "Ungelernte Arbeit wird schlecht bezahlt."
+ },
+ "burnout": {
+  "en": "Overwork can cause burnout.",
+  "tr": "Aşırı çalışma tükenmişliğe yol açabilir.",
+  "de": "Überarbeitung kann zu Burnout führen."
+ },
+ "stress management": {
+  "en": "Stress management is a useful skill.",
+  "tr": "Stres yönetimi yararlı bir beceridir.",
+  "de": "Stressbewältigung ist eine nützliche Fähigkeit."
+ },
+ "job satisfaction": {
+  "en": "Job satisfaction affects health.",
+  "tr": "İş tatmini sağlığı etkiler.",
+  "de": "Arbeitszufriedenheit beeinflusst die Gesundheit."
+ },
+ "promotion prospects": {
+  "en": "The job has good promotion prospects.",
+  "tr": "İşin iyi terfi olanakları var.",
+  "de": "Der Job hat gute Aufstiegschancen."
+ },
+ "pay rise": {
+  "en": "I asked for a pay rise.",
+  "tr": "Maaş zammı istedim.",
+  "de": "Ich bat um eine Gehaltserhöhung."
+ },
+ "sick leave": {
+  "en": "He is on sick leave.",
+  "tr": "Hastalık izninde.",
+  "de": "Er ist krankgeschrieben."
+ },
+ "maternity leave": {
+  "en": "She is on maternity leave.",
+  "tr": "Doğum izninde.",
+  "de": "Sie ist im Mutterschaftsurlaub."
+ },
+ "retirement age": {
+  "en": "The retirement age is rising.",
+  "tr": "Emeklilik yaşı yükseliyor.",
+  "de": "Das Rentenalter steigt."
+ },
+ "primary school": {
+  "en": "My son is in primary school.",
+  "tr": "Oğlum ilkokulda.",
+  "de": "Mein Sohn geht in die Grundschule."
+ },
+ "secondary school": {
+  "en": "She enters secondary school next year.",
+  "tr": "Gelecek yıl ortaokula başlıyor.",
+  "de": "Sie kommt nächstes Jahr auf die weiterführende Schule."
+ },
+ "tuition fees": {
+  "en": "Tuition fees are very high.",
+  "tr": "Öğrenim ücretleri çok yüksek.",
+  "de": "Die Studiengebühren sind sehr hoch."
+ },
+ "student loan": {
+  "en": "He pays back his student loan.",
+  "tr": "Öğrenci kredisini geri ödüyor.",
+  "de": "Er zahlt seinen Studienkredit zurück."
+ },
+ "postgraduate": {
+  "en": "She is a postgraduate student.",
+  "tr": "Yüksek lisans öğrencisi.",
+  "de": "Sie ist Postgraduierte."
+ },
+ "doctorate": {
+  "en": "He earned a doctorate in physics.",
+  "tr": "Fizikte doktora yaptı.",
+  "de": "Er erwarb einen Doktortitel in Physik."
+ },
+ "supervisor": {
+  "en": "My supervisor reads my drafts.",
+  "tr": "Danışmanım taslaklarımı okuyor.",
+  "de": "Mein Betreuer liest meine Entwürfe."
+ },
+ "research paper": {
+  "en": "He published a research paper.",
+  "tr": "Bir araştırma makalesi yayımladı.",
+  "de": "Er veröffentlichte eine Forschungsarbeit."
+ },
+ "peer review": {
+  "en": "The paper passed peer review.",
+  "tr": "Makale hakem değerlendirmesinden geçti.",
+  "de": "Die Arbeit bestand die Begutachtung."
+ },
+ "literature review": {
+  "en": "Start with a literature review.",
+  "tr": "Literatür taramasıyla başla.",
+  "de": "Beginne mit einer Literaturübersicht."
+ },
+ "bibliography": {
+  "en": "Add the book to the bibliography.",
+  "tr": "Kitabı kaynakçaya ekle.",
+  "de": "Füge das Buch dem Literaturverzeichnis hinzu."
+ },
+ "citation": {
+  "en": "Each claim needs a citation.",
+  "tr": "Her iddia bir alıntı gösterimi ister.",
+  "de": "Jede Behauptung braucht einen Beleg."
+ },
+ "footnote": {
+  "en": "See the footnote on page ten.",
+  "tr": "Onuncu sayfadaki dipnota bak.",
+  "de": "Siehe die Fußnote auf Seite zehn."
+ },
+ "methodology": {
+  "en": "The methodology is clear.",
+  "tr": "Yöntem açık.",
+  "de": "Die Methodik ist klar."
+ },
+ "sample size": {
+  "en": "The sample size was small.",
+  "tr": "Örneklem büyüklüğü küçüktü.",
+  "de": "Die Stichprobengröße war klein."
+ },
+ "interviewee": {
+  "en": "The interviewee answered calmly.",
+  "tr": "Görüşülen kişi sakin yanıtladı.",
+  "de": "Der Befragte antwortete ruhig."
+ },
+ "respondent": {
+  "en": "Most respondents agreed.",
+  "tr": "Ankete katılanların çoğu katıldı.",
+  "de": "Die meisten Teilnehmer stimmten zu."
+ },
+ "bar chart": {
+  "en": "The bar chart shows sales.",
+  "tr": "Çubuk grafik satışları gösteriyor.",
+  "de": "Das Balkendiagramm zeigt die Verkäufe."
+ },
+ "pie chart": {
+  "en": "The pie chart shows the budget.",
+  "tr": "Pasta grafik bütçeyi gösteriyor.",
+  "de": "Das Kreisdiagramm zeigt das Budget."
+ },
+ "line graph": {
+  "en": "The line graph shows a rise.",
+  "tr": "Çizgi grafik bir artış gösteriyor.",
+  "de": "Das Liniendiagramm zeigt einen Anstieg."
+ },
+ "trend line": {
+  "en": "The trend line goes upward.",
+  "tr": "Eğilim çizgisi yukarı gidiyor.",
+  "de": "Die Trendlinie geht nach oben."
+ },
+ "correlation": {
+  "en": "There is a strong correlation.",
+  "tr": "Güçlü bir ilinti var.",
+  "de": "Es gibt eine starke Korrelation."
+ },
+ "causation": {
+  "en": "Correlation is not causation.",
+  "tr": "İlinti nedensellik değildir.",
+  "de": "Korrelation ist keine Kausalität."
+ },
+ "control group": {
+  "en": "The control group got no treatment.",
+  "tr": "Kontrol grubu tedavi görmedi.",
+  "de": "Die Kontrollgruppe erhielt keine Behandlung."
+ },
+ "margin of error": {
+  "en": "The margin of error is three percent.",
+  "tr": "Hata payı yüzde üç.",
+  "de": "Die Fehlerspanne beträgt drei Prozent."
+ },
+ "juvenile delinquency": {
+  "en": "Juvenile delinquency worries parents.",
+  "tr": "Suça yönelen gençlik ebeveynleri endişelendiriyor.",
+  "de": "Jugendkriminalität beunruhigt Eltern."
+ },
+ "shoplifting": {
+  "en": "Shoplifting is a common crime.",
+  "tr": "Mağaza hırsızlığı yaygın bir suçtur.",
+  "de": "Ladendiebstahl ist ein häufiges Delikt."
+ },
+ "vandalism": {
+  "en": "Vandalism damaged the bus stop.",
+  "tr": "Vandalizm otobüs durağına zarar verdi.",
+  "de": "Vandalismus beschädigte die Bushaltestelle."
+ },
+ "pickpocket": {
+  "en": "Beware of pickpockets.",
+  "tr": "Yankesicilere dikkat et.",
+  "de": "Vorsicht vor Taschendieben."
+ },
+ "mugging": {
+  "en": "He was a victim of a mugging.",
+  "tr": "Bir gasp mağduru oldu.",
+  "de": "Er wurde Opfer eines Raubüberfalls."
+ },
+ "burglary": {
+  "en": "The burglary happened at night.",
+  "tr": "Ev soygunu geceleyin oldu.",
+  "de": "Der Einbruch geschah nachts."
+ },
+ "robbery": {
+  "en": "The robbery took five minutes.",
+  "tr": "Soygun beş dakika sürdü.",
+  "de": "Der Raub dauerte fünf Minuten."
+ },
+ "kidnapping": {
+  "en": "The kidnapping shocked the town.",
+  "tr": "Adam kaçırma kasabayı şoke etti.",
+  "de": "Die Entführung schockierte die Stadt."
+ },
+ "arson": {
+  "en": "Police suspect arson.",
+  "tr": "Polis kundakçılıktan şüpheleniyor.",
+  "de": "Die Polizei vermutet Brandstiftung."
+ },
+ "smuggling": {
+  "en": "Smuggling is a serious crime.",
+  "tr": "Kaçakçılık ciddi bir suçtur.",
+  "de": "Schmuggel ist ein schweres Verbrechen."
+ },
+ "money laundering": {
+  "en": "He was charged with money laundering.",
+  "tr": "Kara para aklamakla suçlandı.",
+  "de": "Er wurde wegen Geldwäsche angeklagt."
+ },
+ "hostage": {
+  "en": "The hostages were released.",
+  "tr": "Rehineler serbest bırakıldı.",
+  "de": "Die Geiseln wurden freigelassen."
+ },
+ "witness protection": {
+  "en": "He entered witness protection.",
+  "tr": "Tanık koruma programına girdi.",
+  "de": "Er kam in den Zeugenschutz."
+ },
+ "police station": {
+  "en": "Report it at the police station.",
+  "tr": "Bunu polis karakoluna bildir.",
+  "de": "Melde es auf der Polizeiwache."
+ },
+ "patrol car": {
+  "en": "A patrol car stopped nearby.",
+  "tr": "Yakında bir devriye aracı durdu.",
+  "de": "Ein Streifenwagen hielt in der Nähe."
+ },
+ "handcuffs": {
+  "en": "The police put handcuffs on him.",
+  "tr": "Polis ona kelepçe taktı.",
+  "de": "Die Polizei legte ihm Handschellen an."
+ },
+ "fingerprint": {
+  "en": "They found his fingerprint.",
+  "tr": "Parmak izini buldular.",
+  "de": "Sie fanden seinen Fingerabdruck."
+ },
+ "dna evidence": {
+  "en": "DNA evidence proved his guilt.",
+  "tr": "DNA kanıtı suçluluğunu kanıtladı.",
+  "de": "Der DNA-Beweis bewies seine Schuld."
+ },
+ "surveillance camera": {
+  "en": "A surveillance camera filmed him.",
+  "tr": "Bir güvenlik kamerası onu görüntüledi.",
+  "de": "Eine Überwachungskamera filmte ihn."
+ },
+ "security guard": {
+  "en": "The security guard checked my bag.",
+  "tr": "Güvenlik görevlisi çantama baktı.",
+  "de": "Der Wachmann kontrollierte meine Tasche."
+ },
+ "alarm system": {
+  "en": "We installed an alarm system.",
+  "tr": "Bir alarm sistemi taktırdık.",
+  "de": "Wir ließen eine Alarmanlage einbauen."
+ },
+ "neighborhood watch": {
+  "en": "The neighborhood watch patrols at night.",
+  "tr": "Mahalle nöbeti geceleri devriye gezer.",
+  "de": "Die Nachbarschaftswache patrouilliert nachts."
+ },
+ "probation": {
+  "en": "He is on probation for a year.",
+  "tr": "Bir yıl denetimli serbestlikte.",
+  "de": "Er hat ein Jahr Bewährung."
+ },
+ "life sentence": {
+  "en": "He got a life sentence.",
+  "tr": "Müebbet hapis aldı.",
+  "de": "Er erhielt lebenslange Haft."
+ },
+ "death penalty": {
+  "en": "Many countries ended the death penalty.",
+  "tr": "Birçok ülke idam cezasını kaldırdı.",
+  "de": "Viele Länder haben die Todesstrafe abgeschafft."
+ },
+ "prison cell": {
+  "en": "The prison cell was small.",
+  "tr": "Hapishane hücresi küçüktü.",
+  "de": "Die Gefängniszelle war klein."
+ },
+ "inmate": {
+  "en": "The inmate read a book.",
+  "tr": "Mahkum bir kitap okudu.",
+  "de": "Der Häftling las ein Buch."
+ },
+ "warden": {
+  "en": "The warden spoke to the press.",
+  "tr": "Gardiyan başı basına konuştu.",
+  "de": "Der Gefängnisdirektor sprach mit der Presse."
+ },
+ "rehabilitation program": {
+  "en": "The prison runs a rehabilitation program.",
+  "tr": "Cezaevi bir rehabilitasyon programı yürütüyor.",
+  "de": "Das Gefängnis führt ein Resozialisierungsprogramm."
+ },
+ "reoffend": {
+  "en": "Many prisoners reoffend.",
+  "tr": "Birçok mahkum yeniden suç işler.",
+  "de": "Viele Häftlinge werden rückfällig."
+ },
+ "editorial": {
+  "en": "The editorial criticized the plan.",
+  "tr": "Başyazı planı eleştirdi.",
+  "de": "Der Leitartikel kritisierte den Plan."
+ },
+ "columnist": {
+  "en": "The columnist writes every Sunday.",
+  "tr": "Köşe yazarı her pazar yazıyor.",
+  "de": "Der Kolumnist schreibt jeden Sonntag."
+ },
+ "tabloid": {
+  "en": "The tabloid ran a false story.",
+  "tr": "Magazin gazetesi yalan bir haber yaptı.",
+  "de": "Die Boulevardzeitung brachte eine falsche Geschichte."
+ },
+ "anchor": {
+  "en": "The news anchor read the report.",
+  "tr": "Haber spikeri raporu okudu.",
+  "de": "Der Moderator las den Bericht vor."
+ },
+ "reality show": {
+  "en": "She hates reality shows.",
+  "tr": "Yarışma programlarından nefret ediyor.",
+  "de": "Sie hasst Reality-Shows."
+ },
+ "sitcom": {
+  "en": "We watch a sitcom every night.",
+  "tr": "Her akşam bir durum komedisi izliyoruz.",
+  "de": "Wir sehen jeden Abend eine Sitcom."
+ },
+ "soap opera": {
+  "en": "My aunt loves soap operas.",
+  "tr": "Teyzem pembe dizileri çok sever.",
+  "de": "Meine Tante liebt Seifenopern."
+ },
+ "billboard ad": {
+  "en": "A billboard ad caught my eye.",
+  "tr": "Bir reklam panosu ilanı dikkatimi çekti.",
+  "de": "Eine Plakatwerbung fiel mir auf."
+ },
+ "censorship": {
+  "en": "Censorship limits free speech.",
+  "tr": "Sansür ifade özgürlüğünü sınırlar.",
+  "de": "Zensur schränkt die Meinungsfreiheit ein."
+ },
+ "press freedom": {
+  "en": "Press freedom is essential.",
+  "tr": "Basın özgürlüğü şarttır.",
+  "de": "Pressefreiheit ist unerlässlich."
+ },
+ "fake news": {
+  "en": "Do not share fake news.",
+  "tr": "Sahte haberleri paylaşma.",
+  "de": "Teile keine Fake News."
+ },
+ "misinformation": {
+  "en": "Misinformation spreads fast online.",
+  "tr": "Yanlış bilgi internette hızla yayılır.",
+  "de": "Falschinformationen verbreiten sich schnell online."
+ },
+ "clickbait": {
+  "en": "That headline is clickbait.",
+  "tr": "O başlık bir tık tuzağı.",
+  "de": "Diese Schlagzeile ist Clickbait."
+ },
+ "influencer": {
+  "en": "The influencer has a million followers.",
+  "tr": "Fenomenin bir milyon takipçisi var.",
+  "de": "Die Influencerin hat eine Million Follower."
+ },
+ "follower": {
+  "en": "She gained new followers.",
+  "tr": "Yeni takipçiler kazandı.",
+  "de": "Sie gewann neue Follower."
+ },
+ "viral": {
+  "en": "The video went viral.",
+  "tr": "Video viral oldu.",
+  "de": "Das Video wurde viral."
+ },
+ "hashtag": {
+  "en": "Use this hashtag in your post.",
+  "tr": "Bu etiketi gönderinde kullan.",
+  "de": "Benutze diesen Hashtag in deinem Beitrag."
+ },
+ "trending": {
+  "en": "The topic is trending today.",
+  "tr": "Konu bugün gündemde.",
+  "de": "Das Thema ist heute im Trend."
+ },
+ "subscriber": {
+  "en": "The channel has many subscribers.",
+  "tr": "Kanalın çok abonesi var.",
+  "de": "Der Kanal hat viele Abonnenten."
+ },
+ "audience rating": {
+  "en": "The show has a high audience rating.",
+  "tr": "Programın izlenme oranı yüksek.",
+  "de": "Die Sendung hat eine hohe Einschaltquote."
+ },
+ "prime time": {
+  "en": "The show airs at prime time.",
+  "tr": "Program en çok izlenen saatte yayınlanıyor.",
+  "de": "Die Sendung läuft zur Hauptsendezeit."
+ },
+ "live broadcast": {
+  "en": "We watched the live broadcast.",
+  "tr": "Canlı yayını izledik.",
+  "de": "Wir sahen die Live-Übertragung."
+ },
+ "press conference": {
+  "en": "The minister held a press conference.",
+  "tr": "Bakan bir basın toplantısı yaptı.",
+  "de": "Der Minister hielt eine Pressekonferenz ab."
  },
  "adapt": {
   "en": "Animals adapt to cold climates.",

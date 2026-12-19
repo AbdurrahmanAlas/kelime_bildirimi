@@ -1,0 +1,124 @@
+Afghanistan|Afghanistan has high mountains.|Afganistan'ın yüksek dağları var.
+Albania|Albania is on the Adriatic Sea.|Arnavutluk Adriyatik Denizi kıyısında.
+Algeria|Algeria is a big African country.|Cezayir büyük bir Afrika ülkesi.
+Argentina|Argentina is famous for football.|Arjantin futbolla ünlüdür.
+Armenia|Armenia is a small country.|Ermenistan küçük bir ülke.
+Australia|Australia has many kangaroos.|Avustralya'da çok kanguru var.
+Austria|Austria is known for its mountains.|Avusturya dağlarıyla bilinir.
+Azerbaijan|Azerbaijan is a neighbor of Turkey.|Azerbaycan Türkiye'nin komşusu.
+Bangladesh|Bangladesh has many rivers.|Bangladeş'te çok nehir var.
+Belarus|Belarus is in Eastern Europe.|Belarus Doğu Avrupa'da.
+Belgium|Belgium is famous for chocolate.|Belçika çikolatasıyla ünlüdür.
+Bolivia|Bolivia has a high capital city.|Bolivya'nın yüksek bir başkenti var.
+Bosnia|Bosnia has beautiful rivers.|Bosna'nın güzel nehirleri var.
+Brazil|Brazil is the biggest country in South America.|Brezilya Güney Amerika'nın en büyük ülkesi.
+Bulgaria|Bulgaria is our neighbor.|Bulgaristan bizim komşumuz.
+Cambodia|Cambodia has old temples.|Kamboçya'da eski tapınaklar var.
+Cameroon|Cameroon is in Central Africa.|Kamerun Orta Afrika'da.
+Canada|Canada is very cold in winter.|Kanada kışın çok soğuktur.
+Chile|Chile is long and thin.|Şili uzun ve dardır.
+China|China has a very large population.|Çin'in nüfusu çok büyük.
+Colombia|Colombia grows good coffee.|Kolombiya güzel kahve yetiştirir.
+Croatia|Croatia has a beautiful coast.|Hırvatistan'ın güzel bir kıyısı var.
+Cuba|Cuba is an island in the Caribbean.|Küba Karayipler'de bir ada.
+Cyprus|Cyprus is an island in the Mediterranean.|Kıbrıs Akdeniz'de bir ada.
+Czech Republic|Prague is in the Czech Republic.|Prag Çekya'dadır.
+Denmark|Denmark is a small country.|Danimarka küçük bir ülke.
+Ecuador|Ecuador is on the equator.|Ekvador ekvatorun üzerinde.
+Egypt|Egypt has old pyramids.|Mısır'da eski piramitler var.
+Estonia|Estonia is in Northern Europe.|Estonya Kuzey Avrupa'da.
+Ethiopia|Ethiopia is famous for coffee.|Etiyopya kahvesiyle ünlüdür.
+Finland|Finland has thousands of lakes.|Finlandiya'da binlerce göl var.
+France|France is famous for its food.|Fransa yemekleriyle ünlüdür.
+Georgia|Georgia is next to Turkey.|Gürcistan Türkiye'nin yanında.
+Germany|Germany is in the middle of Europe.|Almanya Avrupa'nın ortasında.
+Ghana|Ghana is a country in West Africa.|Gana Batı Afrika'da bir ülke.
+Greece|Greece has many islands.|Yunanistan'da çok ada var.
+Hungary|Budapest is the capital of Hungary.|Budapeşte Macaristan'ın başkentidir.
+Iceland|Iceland has many volcanoes.|İzlanda'da çok yanardağ var.
+India|India has a huge population.|Hindistan'ın nüfusu çok büyük.
+Indonesia|Indonesia has thousands of islands.|Endonezya'da binlerce ada var.
+Iran|Iran is east of Turkey.|İran Türkiye'nin doğusunda.
+Iraq|Iraq has two big rivers.|Irak'ın iki büyük nehri var.
+Ireland|Ireland is very green.|İrlanda çok yeşildir.
+Israel|Israel is on the Mediterranean coast.|İsrail Akdeniz kıyısında.
+Italy|Italy is shaped like a boot.|İtalya çizme şeklindedir.
+Japan|Japan has fast trains.|Japonya'nın hızlı trenleri var.
+Jordan|Jordan has the ancient city of Petra.|Ürdün'de antik Petra şehri var.
+Kazakhstan|Kazakhstan is a huge country.|Kazakistan kocaman bir ülke.
+Kenya|Kenya has famous safaris.|Kenya'nın ünlü safarileri var.
+Korea|Korea has a rich culture.|Kore'nin zengin bir kültürü var.
+Kuwait|Kuwait is a small rich country.|Kuveyt küçük, zengin bir ülke.
+Latvia|Latvia is on the Baltic Sea.|Letonya Baltık Denizi kıyısında.
+Lebanon|Lebanon has cedar trees.|Lübnan'da sedir ağaçları var.
+Libya|Libya is in North Africa.|Libya Kuzey Afrika'da.
+Lithuania|Lithuania is a Baltic country.|Litvanya bir Baltık ülkesi.
+Luxembourg|Luxembourg is very small.|Lüksemburg çok küçük.
+Malaysia|Malaysia has tall towers.|Malezya'nın yüksek kuleleri var.
+Mexico|Mexico has spicy food.|Meksika'nın acılı yemekleri var.
+Moldova|Moldova is a small country.|Moldova küçük bir ülke.
+Mongolia|Mongolia has wide grasslands.|Moğolistan'ın geniş çayırları var.
+Morocco|Morocco is in North Africa.|Fas Kuzey Afrika'dadır.
+Nepal|Nepal has Mount Everest.|Nepal'de Everest Dağı var.
+Netherlands|The Netherlands has many bicycles.|Hollanda'da çok bisiklet var.
+New Zealand|New Zealand has many sheep.|Yeni Zelanda'da çok koyun var.
+Nigeria|Nigeria has a large population.|Nijerya'nın nüfusu büyük.
+Norway|Norway has deep fjords.|Norveç'in derin fiyortları var.
+Pakistan|Pakistan is in South Asia.|Pakistan Güney Asya'da.
+Palestine|Palestine is a Middle Eastern land.|Filistin bir Orta Doğu toprağıdır.
+Peru|Peru has Machu Picchu.|Peru'da Machu Picchu var.
+Philippines|The Philippines has many islands.|Filipinler'de çok ada var.
+Poland|Warsaw is the capital of Poland.|Varşova Polonya'nın başkentidir.
+Portugal|Portugal is in the west of Europe.|Portekiz Avrupa'nın batısında.
+Qatar|Qatar hosted the World Cup.|Katar Dünya Kupası'na ev sahipliği yaptı.
+Romania|Romania is north of Bulgaria.|Romanya Bulgaristan'ın kuzeyinde.
+Russia|Russia is the largest country.|Rusya en büyük ülkedir.
+Saudi Arabia|Saudi Arabia has a lot of oil.|Suudi Arabistan'da çok petrol var.
+Serbia|Belgrade is in Serbia.|Belgrad Sırbistan'dadır.
+Singapore|Singapore is a clean city.|Singapur temiz bir şehir.
+Slovakia|Slovakia is in Central Europe.|Slovakya Orta Avrupa'da.
+Slovenia|Slovenia has a beautiful lake.|Slovenya'nın güzel bir gölü var.
+Somalia|Somalia is in East Africa.|Somali Doğu Afrika'da.
+South Africa|South Africa has many languages.|Güney Afrika'da çok dil konuşulur.
+Spain|Spain is famous for its beaches.|İspanya plajlarıyla ünlüdür.
+Sweden|Sweden has long winters.|İsveç'te kışlar uzundur.
+Switzerland|Switzerland is known for watches.|İsviçre saatleriyle bilinir.
+Syria|Syria is south of Turkey.|Suriye Türkiye'nin güneyinde.
+Thailand|Thailand has lovely beaches.|Tayland'ın güzel plajları var.
+Tunisia|Tunisia is in North Africa.|Tunus Kuzey Afrika'da.
+Ukraine|Ukraine is north of the Black Sea.|Ukrayna Karadeniz'in kuzeyinde.
+United Kingdom|London is in the United Kingdom.|Londra Birleşik Krallık'tadır.
+United States|The United States is very big.|Amerika Birleşik Devletleri çok büyük.
+Uruguay|Uruguay is in South America.|Uruguay Güney Amerika'da.
+Uzbekistan|Uzbekistan has old Silk Road cities.|Özbekistan'da eski İpek Yolu şehirleri var.
+Venezuela|Venezuela has big waterfalls.|Venezuela'nın büyük şelaleleri var.
+Vietnam|Vietnam has long coasts.|Vietnam'ın uzun kıyıları var.
+Yemen|Yemen is on the Arabian Peninsula.|Yemen Arap Yarımadası'nda.
+Turkish|I speak Turkish.|Türkçe konuşuyorum.
+English|She teaches English.|İngilizce öğretiyor.
+German|He is learning German.|Almanca öğreniyor.
+French|We study French at school.|Okulda Fransızca okuyoruz.
+Spanish|Do you speak Spanish?|İspanyolca konuşuyor musun?
+Italian|Italian sounds like music.|İtalyanca müzik gibi gelir.
+Russian|Russian is a hard language.|Rusça zor bir dildir.
+Chinese|He studies Chinese.|Çince okuyor.
+Japanese|She speaks Japanese well.|İyi Japonca konuşuyor.
+Korean|I learn Korean online.|İnternetten Korece öğreniyorum.
+Arabic|Arabic is written from right to left.|Arapça sağdan sola yazılır.
+Greek|He reads ancient Greek.|Antik Yunanca okuyor.
+Dutch|Dutch is similar to German.|Felemenkçe Almancaya benzer.
+Swedish|She speaks Swedish at home.|Evde İsveççe konuşuyor.
+Portuguese|Portuguese is spoken in Brazil.|Brezilya'da Portekizce konuşulur.
+Persian|Persian poetry is famous.|Fars şiiri ünlüdür.
+Hindi|Hindi is spoken in India.|Hindistan'da Hintçe konuşulur.
+Hebrew|Hebrew is an old language.|İbranice eski bir dildir.
+Norwegian|He learns Norwegian.|Norveççe öğreniyor.
+Danish|Danish is hard to pronounce.|Danca telaffuz etmesi zor.
+Finnish|Finnish has many cases.|Fincede çok hal vardır.
+Hungarian|Hungarian is unlike its neighbors.|Macarca komşularına benzemez.
+Czech|She speaks Czech and Slovak.|Çekçe ve Slovakça konuşuyor.
+Romanian|Romanian comes from Latin.|Romence Latinceden gelir.
+Bulgarian|Bulgarian uses the Cyrillic alphabet.|Bulgarca Kiril alfabesi kullanır.
+Ukrainian|He speaks Ukrainian.|Ukraynaca konuşuyor.
+Albanian|Albanian is a unique language.|Arnavutça benzersiz bir dildir.
+Kurdish|Kurdish is spoken in several countries.|Kürtçe birkaç ülkede konuşulur.
