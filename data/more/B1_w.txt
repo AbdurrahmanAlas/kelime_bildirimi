@@ -1,0 +1,37 @@
+blacksmith|demirci|Schmied|The blacksmith made a horseshoe.|Demirci bir nal yaptı.|Der Schmied fertigte ein Hufeisen an.
+locksmith|çilingir|Schlosser|The locksmith opened the door.|Çilingir kapıyı açtı.|Der Schlosser öffnete die Tür.
+janitor|kapıcı, temizlikçi|Hausmeister|The janitor cleans the school every night.|Temizlikçi okulu her gece temizler.|Der Hausmeister reinigt die Schule jede Nacht.
+receptionist|resepsiyonist|Empfangsmitarbeiter|The receptionist answered the phone.|Resepsiyonist telefona cevap verdi.|Die Empfangsmitarbeiterin ging ans Telefon.
+accountant|muhasebeci|Buchhalter|Our accountant prepares the taxes.|Muhasebecimiz vergileri hazırlar.|Unser Buchhalter bereitet die Steuern vor.
+miner|madenci|Bergmann|The miner works underground.|Madenci yeraltında çalışır.|Der Bergmann arbeitet unter Tage.
+shepherd|çoban|Schäfer|The shepherd watched his sheep.|Çoban koyunlarını izledi.|Der Schäfer beobachtete seine Schafe.
+sculptor|heykeltıraş|Bildhauer|The sculptor made a bronze statue.|Heykeltıraş bronz bir heykel yaptı.|Der Bildhauer schuf eine Bronzestatue.
+reporter|muhabir|Reporter|The reporter asked a tough question.|Muhabir zor bir soru sordu.|Der Reporter stellte eine schwierige Frage.
+librarian|kütüphaneci|Bibliothekar|The librarian helped me find the book.|Kütüphaneci kitabı bulmama yardım etti.|Der Bibliothekar half mir, das Buch zu finden.
+lecturer|öğretim görevlisi|Dozent|The lecturer spoke for an hour.|Öğretim görevlisi bir saat konuştu.|Der Dozent sprach eine Stunde lang.
+babysitter|bebek bakıcısı|Babysitter|We need a babysitter for Saturday.|Cumartesi için bir bebek bakıcısına ihtiyacımız var.|Wir brauchen für Samstag einen Babysitter.
+waitress|kadın garson|Kellnerin|The waitress brought the menu.|Garson menüyü getirdi.|Die Kellnerin brachte die Speisekarte.
+bartender|barmen|Barkeeper|The bartender mixed a cocktail.|Barmen bir kokteyl karıştırdı.|Der Barkeeper mixte einen Cocktail.
+courier|kurye|Kurier|A courier delivered the package.|Bir kurye paketi teslim etti.|Ein Kurier lieferte das Paket.
+detective|dedektif|Detektiv|The detective solved the case.|Dedektif vakayı çözdü.|Der Detektiv löste den Fall.
+surgeon|cerrah|Chirurg|The surgeon operated for five hours.|Cerrah beş saat ameliyat yaptı.|Der Chirurg operierte fünf Stunden lang.
+veterinarian|veteriner|Tierarzt|The veterinarian examined the dog.|Veteriner köpeği muayene etti.|Der Tierarzt untersuchte den Hund.
+therapist|terapist|Therapeut|She sees a therapist every week.|Her hafta bir terapiste gidiyor.|Sie geht jede Woche zu einem Therapeuten.
+psychologist|psikolog|Psychologe|The psychologist talked to the child.|Psikolog çocukla konuştu.|Der Psychologe sprach mit dem Kind.
+actress|kadın oyuncu|Schauspielerin|The actress won an award.|Oyuncu bir ödül kazandı.|Die Schauspielerin gewann einen Preis.
+composer|besteci|Komponist|The composer wrote a new symphony.|Besteci yeni bir senfoni yazdı.|Der Komponist schrieb eine neue Sinfonie.
+magician|sihirbaz|Zauberer|The magician pulled a rabbit from his hat.|Sihirbaz şapkasından tavşan çıkardı.|Der Zauberer zog ein Kaninchen aus dem Hut.
+clown|palyaço|Clown|The clown made the kids laugh.|Palyaço çocukları güldürdü.|Der Clown brachte die Kinder zum Lachen.
+comedian|komedyen|Komiker|The comedian told funny jokes.|Komedyen komik fıkralar anlattı.|Der Komiker erzählte lustige Witze.
+cyclist|bisikletçi|Radfahrer|The cyclist wore a helmet.|Bisikletçi kask taktı.|Der Radfahrer trug einen Helm.
+hiker|doğa yürüyüşçüsü|Wanderer|Hikers filled the mountain path.|Doğa yürüyüşçüleri dağ yolunu doldurdu.|Wanderer füllten den Bergpfad.
+climber|dağcı|Bergsteiger|The climber reached the summit.|Dağcı zirveye ulaştı.|Der Bergsteiger erreichte den Gipfel.
+swimmer|yüzücü|Schwimmer|She is a strong swimmer.|O güçlü bir yüzücü.|Sie ist eine starke Schwimmerin.
+diver|dalgıç|Taucher|The diver found an old wreck.|Dalgıç eski bir enkaz buldu.|Der Taucher fand ein altes Wrack.
+skier|kayakçı|Skifahrer|The skier fell on the slope.|Kayakçı yamaçta düştü.|Der Skifahrer stürzte auf der Piste.
+surfer|sörfçü|Surfer|The surfer caught a big wave.|Sörfçü büyük bir dalga yakaladı.|Der Surfer erwischte eine große Welle.
+jogger|koşucu (keyif için)|Jogger|Joggers fill the park in the morning.|Koşucular sabahları parkı doldurur.|Jogger füllen morgens den Park.
+host|ev sahibi|Gastgeber|The host welcomed every guest.|Ev sahibi her misafiri karşıladı.|Der Gastgeber begrüßte jeden Gast.
+beginner|acemi|Anfänger|This class is for beginners.|Bu sınıf acemiler için.|Dieser Kurs ist für Anfänger.
+ally|müttefik|Verbündeter|Germany was an ally of Italy.|Almanya İtalya'nın müttefikiydi.|Deutschland war ein Verbündeter Italiens.
+toddler|yeni yürümeye başlayan çocuk|Kleinkind|The toddler took his first steps.|Yürümeye yeni başlayan çocuk ilk adımlarını attı.|Das Kleinkind machte seine ersten Schritte.

@@ -1,0 +1,37 @@
+blacksmith|Der Schmied fertigte ein Hufeisen an.||
+locksmith|Der Schlosser öffnete die Tür.||
+janitor|Der Hausmeister reinigt die Schule jede Nacht.||
+receptionist|Die Empfangsmitarbeiterin ging ans Telefon.||
+accountant|Unser Buchhalter bereitet die Steuern vor.||
+miner|Der Bergmann arbeitet unter Tage.||
+shepherd|Der Schäfer beobachtete seine Schafe.||
+sculptor|Der Bildhauer schuf eine Bronzestatue.||
+reporter|Der Reporter stellte eine schwierige Frage.||
+librarian|Der Bibliothekar half mir, das Buch zu finden.||
+lecturer|Der Dozent sprach eine Stunde lang.||
+babysitter|Wir brauchen für Samstag einen Babysitter.||
+waitress|Die Kellnerin brachte die Speisekarte.||
+bartender|Der Barkeeper mixte einen Cocktail.||
+courier|Ein Kurier lieferte das Paket.||
+detective|Der Detektiv löste den Fall.||
+surgeon|Der Chirurg operierte fünf Stunden lang.||
+veterinarian|Der Tierarzt untersuchte den Hund.||
+therapist|Sie geht jede Woche zu einem Therapeuten.||
+psychologist|Der Psychologe sprach mit dem Kind.||
+actress|Die Schauspielerin gewann einen Preis.||
+composer|Der Komponist schrieb eine neue Sinfonie.||
+magician|Der Zauberer zog ein Kaninchen aus dem Hut.||
+clown|Der Clown brachte die Kinder zum Lachen.||
+comedian|Der Komiker erzählte lustige Witze.||
+cyclist|Der Radfahrer trug einen Helm.||
+hiker|Wanderer füllten den Bergpfad.||
+climber|Der Bergsteiger erreichte den Gipfel.||
+swimmer|Sie ist eine starke Schwimmerin.||
+diver|Der Taucher fand ein altes Wrack.||
+skier|Der Skifahrer stürzte auf der Piste.||
+surfer|Der Surfer erwischte eine große Welle.||
+jogger|Jogger füllen morgens den Park.||
+host|Der Gastgeber begrüßte jeden Gast.||
+beginner|Dieser Kurs ist für Anfänger.||
+ally|Deutschland war ein Verbündeter Italiens.||
+toddler|Das Kleinkind machte seine ersten Schritte.||

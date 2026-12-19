@@ -1,0 +1,48 @@
+artery|The artery carries blood from the heart.|Atardamar kanı kalpten taşır.
+capillary|Capillaries are very thin vessels.|Kılcal damarlar çok ince damarlardır.
+spine|He hurt his spine in the fall.|Düşmede omurgasını incitti.
+gallbladder|She had her gallbladder removed.|Safra kesesi alındı.
+lung|Smoking damages the lungs.|Sigara akciğerlere zarar verir.
+tonsil|The child had his tonsils removed.|Çocuğun bademcikleri alındı.
+thyroid|Her thyroid does not work well.|Tiroidi iyi çalışmıyor.
+hormone|Insulin is a hormone.|İnsülin bir hormondur.
+insulin|Diabetics may need insulin.|Diyabetlilerin insüline ihtiyacı olabilir.
+virus|The virus spreads quickly.|Virüs hızla yayılıyor.
+infection|The wound caused an infection.|Yara enfeksiyona neden oldu.
+inflammation|There is some inflammation in the joint.|Eklemde biraz iltihap var.
+tumor|The tumor was benign.|Tümör iyi huyluydu.
+biopsy|The doctor ordered a biopsy.|Doktor biyopsi istedi.
+anesthesia|The operation was done under anesthesia.|Ameliyat anestezi altında yapıldı.
+scalpel|The surgeon picked up the scalpel.|Cerrah neşteri aldı.
+stitches|He needed five stitches.|Beş dikiş gerekti.
+ulcer|He has a stomach ulcer.|Mide ülseri var.
+asthma|She uses an inhaler for her asthma.|Astımı için inhaler kullanıyor.
+migraine|I get migraines when I am stressed.|Stresliyken migren olurum.
+arthritis|Arthritis makes his hands hurt.|Artrit ellerini ağrıtıyor.
+anemia|Iron helps with anemia.|Demir kansızlığa iyi gelir.
+jaundice|The baby had jaundice.|Bebekte sarılık vardı.
+pneumonia|He was hospitalized with pneumonia.|Zatürre nedeniyle hastaneye yattı.
+bronchitis|Bronchitis causes a long cough.|Bronşit uzun süreli öksürüğe yol açar.
+measles|Measles is highly contagious.|Kızamık çok bulaşıcıdır.
+mumps|The child caught mumps.|Çocuk kabakulak oldu.
+rabies|The dog was tested for rabies.|Köpek kuduz için test edildi.
+tetanus|Get a tetanus shot after the cut.|Kesikten sonra tetanoz aşısı ol.
+malaria|Mosquitoes spread malaria.|Sivrisinekler sıtmayı yayar.
+cholera|Dirty water can spread cholera.|Kirli su koleraya yol açabilir.
+prognosis|The doctor gave a good prognosis.|Doktor iyi bir prognoz verdi.
+ointment|Apply the ointment twice a day.|Merhemi günde iki kez sür.
+sedative|The doctor gave him a sedative.|Doktor ona sakinleştirici verdi.
+itch|The bite gave me a terrible itch.|Isırık bana korkunç bir kaşıntı verdi.
+cramp|I got a cramp in my leg.|Bacağıma kramp girdi.
+wheeze|He wheezed after climbing the stairs.|Merdiveni çıkınca hırıltıyla soludu.
+vomit|The child vomited twice.|Çocuk iki kez kustu.
+insomnia|Insomnia kept her awake all night.|Uykusuzluk onu bütün gece uyutmadı.
+filling|The dentist put in a filling.|Dişçi bir dolgu yaptı.
+braces|She wears braces.|Diş teli takıyor.
+dentures|Grandpa takes out his dentures at night.|Dedem geceleri takma dişlerini çıkarır.
+cornea|The cornea protects the eye.|Kornea gözü korur.
+retina|The retina senses light.|Retina ışığı algılar.
+eardrum|His eardrum burst.|Kulak zarı patladı.
+cheekbone|She has high cheekbones.|Yüksek elmacık kemikleri var.
+shin|He kicked me in the shin.|Bana kaval kemiğime tekme attı.
+navel|The baby's navel is healing.|Bebeğin göbeği iyileşiyor.

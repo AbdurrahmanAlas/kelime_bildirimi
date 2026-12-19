@@ -1,0 +1,48 @@
+artery|Die Arterie führt Blut vom Herzen weg.||
+capillary|Kapillaren sind sehr dünne Gefäße.||
+spine|Er verletzte sich bei dem Sturz die Wirbelsäule.||
+gallbladder|Ihr wurde die Gallenblase entfernt.||
+lung|Rauchen schädigt die Lunge.||
+tonsil|Dem Kind wurden die Mandeln entfernt.||
+thyroid|Ihre Schilddrüse arbeitet nicht gut.||
+hormone|Insulin ist ein Hormon.||
+insulin|Diabetiker brauchen eventuell Insulin.||
+virus|Das Virus verbreitet sich schnell.||
+infection|Die Wunde verursachte eine Infektion.||
+inflammation|Im Gelenk gibt es eine leichte Entzündung.||
+tumor|Der Tumor war gutartig.||
+biopsy|Der Arzt ordnete eine Biopsie an.||
+anesthesia|Die Operation wurde unter Narkose durchgeführt.||
+scalpel|Der Chirurg nahm das Skalpell.||
+stitches|Er brauchte fünf Stiche.||
+ulcer|Er hat ein Magengeschwür.||
+asthma|Sie benutzt wegen ihres Asthmas ein Inhalationsgerät.||
+migraine|Ich bekomme Migräne, wenn ich gestresst bin.||
+arthritis|Arthritis verursacht Schmerzen in seinen Händen.||
+anemia|Eisen hilft bei Blutarmut.||
+jaundice|Das Baby hatte Gelbsucht.||
+pneumonia|Er wurde mit Lungenentzündung eingeliefert.||
+bronchitis|Bronchitis verursacht langen Husten.||
+measles|Masern sind hochansteckend.||
+mumps|Das Kind hat Mumps bekommen.||
+rabies|Der Hund wurde auf Tollwut getestet.||
+tetanus|Lass dich nach der Schnittwunde gegen Tetanus impfen.||
+malaria|Mücken übertragen Malaria.||
+cholera|Schmutziges Wasser kann Cholera verbreiten.||
+prognosis|Der Arzt stellte eine gute Prognose.||
+ointment|Trage die Salbe zweimal täglich auf.||
+sedative|Der Arzt gab ihm ein Beruhigungsmittel.||
+itch|Der Biss verursachte mir schlimmen Juckreiz.||
+cramp|Ich bekam einen Krampf im Bein.||
+wheeze|Er keuchte nach dem Treppensteigen.||
+vomit|Das Kind hat zweimal erbrochen.||
+insomnia|Schlaflosigkeit hielt sie die ganze Nacht wach.||
+filling|Der Zahnarzt machte eine Füllung.||
+braces|Sie trägt eine Zahnspange.||
+dentures|Opa nimmt nachts sein Gebiss heraus.||
+cornea|Die Hornhaut schützt das Auge.||
+retina|Die Netzhaut nimmt Licht wahr.||
+eardrum|Sein Trommelfell ist geplatzt.||
+cheekbone|Sie hat hohe Wangenknochen.||
+shin|Er trat mir gegen das Schienbein.||
+navel|Der Bauchnabel des Babys heilt.||

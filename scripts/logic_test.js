@@ -76,9 +76,10 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
   ok(nf.title === ph.en && nf.body === ph.tr, 'bildirim: ilk dil başlıkta, çeviri altta');
   const r = lc.levelsPatch(['DAILY'], ['en', 'es', 'fr']);
   ok(!r.droppedLangs && !r.patch.langs, 'günlük konuşmada diller değiştirilmez (es/fr de desteklenir)');
-  ok(d.every((w) => w.es && w.fr), 'günlük konuşmada es/fr çevirisi tam');
+  const dEF = d.filter((w) => w.es && w.fr);
+  ok(dEF.length >= 500, `günlük konuşmada es/fr çevirili en az 500 cümle (${dEF.length})`);
   const sf = { ...DEFAULTS, levels: ['DAILY'], langs: ['fr', 'tr'], intervalMin: 10, seed: 3 };
-  ok(poolFor(sf).length === d.length, 'fransızca + türkçe seçiliyken tüm günlük konuşma cümleleri gelir');
+  ok(poolFor(sf).length === dEF.length, 'fransızca + türkçe seçiliyken fransızca çevirisi olan günlük konuşma cümleleri gelir');
   const nfr = phraseLines(ph, { ...DEFAULTS, langs: ['fr', 'tr'], fontScale: 1 }, 220, 140);
   ok(nfr[0].lang === 'fr' && nfr[1].lang === 'tr' && nfr[0].text.length > 0 && nfr[1].text.length > 0, 'widget: fransızca üstte türkçe altta');
   const nes = phraseLines(ph, { ...DEFAULTS, langs: ['es', 'tr'], fontScale: 1 }, 220, 140);

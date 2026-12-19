@@ -1,0 +1,37 @@
+blacksmith|The blacksmith made a horseshoe.|Demirci bir nal yaptı.
+locksmith|The locksmith opened the door.|Çilingir kapıyı açtı.
+janitor|The janitor cleans the school every night.|Temizlikçi okulu her gece temizler.
+receptionist|The receptionist answered the phone.|Resepsiyonist telefona cevap verdi.
+accountant|Our accountant prepares the taxes.|Muhasebecimiz vergileri hazırlar.
+miner|The miner works underground.|Madenci yeraltında çalışır.
+shepherd|The shepherd watched his sheep.|Çoban koyunlarını izledi.
+sculptor|The sculptor made a bronze statue.|Heykeltıraş bronz bir heykel yaptı.
+reporter|The reporter asked a tough question.|Muhabir zor bir soru sordu.
+librarian|The librarian helped me find the book.|Kütüphaneci kitabı bulmama yardım etti.
+lecturer|The lecturer spoke for an hour.|Öğretim görevlisi bir saat konuştu.
+babysitter|We need a babysitter for Saturday.|Cumartesi için bir bebek bakıcısına ihtiyacımız var.
+waitress|The waitress brought the menu.|Garson menüyü getirdi.
+bartender|The bartender mixed a cocktail.|Barmen bir kokteyl karıştırdı.
+courier|A courier delivered the package.|Bir kurye paketi teslim etti.
+detective|The detective solved the case.|Dedektif vakayı çözdü.
+surgeon|The surgeon operated for five hours.|Cerrah beş saat ameliyat yaptı.
+veterinarian|The veterinarian examined the dog.|Veteriner köpeği muayene etti.
+therapist|She sees a therapist every week.|Her hafta bir terapiste gidiyor.
+psychologist|The psychologist talked to the child.|Psikolog çocukla konuştu.
+actress|The actress won an award.|Oyuncu bir ödül kazandı.
+composer|The composer wrote a new symphony.|Besteci yeni bir senfoni yazdı.
+magician|The magician pulled a rabbit from his hat.|Sihirbaz şapkasından tavşan çıkardı.
+clown|The clown made the kids laugh.|Palyaço çocukları güldürdü.
+comedian|The comedian told funny jokes.|Komedyen komik fıkralar anlattı.
+cyclist|The cyclist wore a helmet.|Bisikletçi kask taktı.
+hiker|Hikers filled the mountain path.|Doğa yürüyüşçüleri dağ yolunu doldurdu.
+climber|The climber reached the summit.|Dağcı zirveye ulaştı.
+swimmer|She is a strong swimmer.|O güçlü bir yüzücü.
+diver|The diver found an old wreck.|Dalgıç eski bir enkaz buldu.
+skier|The skier fell on the slope.|Kayakçı yamaçta düştü.
+surfer|The surfer caught a big wave.|Sörfçü büyük bir dalga yakaladı.
+jogger|Joggers fill the park in the morning.|Koşucular sabahları parkı doldurur.
+host|The host welcomed every guest.|Ev sahibi her misafiri karşıladı.
+beginner|This class is for beginners.|Bu sınıf acemiler için.
+ally|Germany was an ally of Italy.|Almanya İtalya'nın müttefikiydi.
+toddler|The toddler took his first steps.|Yürümeye yeni başlayan çocuk ilk adımlarını attı.

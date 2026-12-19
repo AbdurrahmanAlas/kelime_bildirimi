@@ -1,0 +1,19 @@
+anvil|Der Schmied schlug das Eisen auf dem Amboss.||
+scaffold|Arbeiter kletterten auf das Gerüst.||
+doorknob|Die Türklinke ist abgegangen.||
+tablecloth|Sie breitete eine saubere Tischdecke aus.||
+bottle opener|Hast du einen Flaschenöffner?||
+can opener|Ich brauche einen Dosenöffner.||
+corkscrew|Er öffnete den Wein mit einem Korkenzieher.||
+lunchbox|Das Kind hat seine Brotdose vergessen.||
+mitten|Das Baby trug rote Fäustlinge.||
+slipper|Er zog seine Hausschuhe an.||
+sneaker|Ich habe neue Turnschuhe gekauft.||
+shoelace|Binde deine Schnürsenkel zu.||
+lipstick|Sie trug roten Lippenstift auf.||
+tissue|Kann ich ein Taschentuch haben?||
+crutch|Er ging einen Monat an Krücken.||
+wheelchair|Sie benutzt einen Rollstuhl.||
+syringe|Die Schwester bereitete eine Spritze vor.||
+stretcher|Sie trugen ihn auf einer Trage.||
+lifeguard|Der Rettungsschwimmer pfiff.||

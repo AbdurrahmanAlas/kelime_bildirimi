@@ -1,0 +1,58 @@
+accomplice|The accomplice was arrested too.|Suç ortağı da tutuklandı.
+affidavit|He signed an affidavit.|Yeminli bir beyan imzaladı.
+alimony|He pays alimony every month.|Her ay nafaka ödüyor.
+arraign|The suspect was arraigned on Monday.|Şüpheli pazartesi mahkemeye çıkarıldı.
+bail|She was released on bail.|Kefaletle serbest bırakıldı.
+bigamy|Bigamy is a crime in many countries.|Çok eşlilik birçok ülkede suçtur.
+blackmail|He was jailed for blackmail.|Şantaj yüzünden hapse girdi.
+bribery|The minister was accused of bribery.|Bakan rüşvetle suçlandı.
+culprit|The culprit has not been found.|Suçlu bulunamadı.
+custody|The mother won custody of the children.|Anne çocukların velayetini kazandı.
+defendant|The defendant pleaded not guilty.|Sanık suçsuz olduğunu savundu.
+deposition|The deposition lasted three hours.|İfade üç saat sürdü.
+detainee|The detainee asked for a lawyer.|Tutuklu bir avukat istedi.
+eviction|The family faced eviction.|Aile tahliye ile karşı karşıya kaldı.
+extradite|The country refused to extradite him.|Ülke onu iade etmeyi reddetti.
+felony|Armed robbery is a felony.|Silahlı soygun ağır suçtur.
+forgery|He was convicted of forgery.|Sahtecilikten mahkum edildi.
+guardian|His uncle became his legal guardian.|Amcası onun yasal vasisi oldu.
+hearsay|That is just hearsay.|Bu sadece kulaktan dolma.
+homicide|The police opened a homicide case.|Polis bir cinayet soruşturması açtı.
+injunction|The court issued an injunction.|Mahkeme ihtiyati tedbir kararı verdi.
+juror|Each juror listened carefully.|Her jüri üyesi dikkatle dinledi.
+larceny|He was charged with larceny.|Hırsızlıkla suçlandı.
+lawsuit|They filed a lawsuit against the company.|Şirkete karşı dava açtılar.
+litigation|The litigation lasted five years.|Dava süreci beş yıl sürdü.
+loophole|The firm used a legal loophole.|Firma yasal bir boşluktan yararlandı.
+manslaughter|He was found guilty of manslaughter.|Taksirle öldürmeden suçlu bulundu.
+misdemeanor|Littering is a misdemeanor.|Çöp atmak hafif bir suçtur.
+notary|Take the papers to a notary.|Belgeleri noter'e götür.
+offender|The offender was fined.|Suçluya para cezası verildi.
+parole|He was released on parole.|Şartlı tahliye edildi.
+plaintiff|The plaintiff demanded compensation.|Davacı tazminat talep etti.
+prosecutor|The prosecutor presented the evidence.|Savcı delilleri sundu.
+ransom|They demanded a ransom.|Fidye talep ettiler.
+smuggle|They tried to smuggle drugs across the border.|Sınırdan uyuşturucu kaçırmaya çalıştılar.
+subpoena|He received a subpoena.|Mahkeme celbi aldı.
+summons|She got a summons to appear in court.|Mahkemeye çıkması için çağrı aldı.
+trespass|Do not trespass on private land.|Özel araziye izinsiz girme.
+tribunal|The case went before a tribunal.|Dava bir mahkeme heyetine gitti.
+will|He left everything in his will.|Her şeyi vasiyetnamesinde bıraktı.
+inheritance|She spent her inheritance on a house.|Mirasını bir eve harcadı.
+heir|He is the heir to the throne.|O tahtın varisi.
+trustee|The trustee manages the fund.|Mütevelli fonu yönetir.
+lease|We signed a one-year lease.|Bir yıllık kira sözleşmesi imzaladık.
+deed|The deed to the house is in his name.|Evin tapusu onun adına.
+collateral|The loan needs collateral.|Kredi için teminat gerekiyor.
+creditor|The creditor demanded payment.|Alacaklı ödeme talep etti.
+debtor|The debtor could not pay.|Borçlu ödeyemedi.
+dividend|Shareholders receive a dividend every year.|Hissedarlar her yıl temettü alır.
+equity|The company has strong equity.|Şirketin özsermayesi güçlü.
+audit|The firm passed the audit.|Firma denetimi geçti.
+ledger|Every sale goes into the ledger.|Her satış deftere işlenir.
+invoice|Please send the invoice by email.|Lütfen faturayı e-postayla gönderin.
+franchise|He bought a restaurant franchise.|Bir restoran bayiliği aldı.
+shareholder|Shareholders voted on the plan.|Hissedarlar plan için oy kullandı.
+stockbroker|My uncle works as a stockbroker.|Amcam borsa komisyoncusu olarak çalışıyor.
+liquidation|The company went into liquidation.|Şirket tasfiyeye girdi.
+taxation|Taxation is a political issue.|Vergilendirme siyasi bir konudur.

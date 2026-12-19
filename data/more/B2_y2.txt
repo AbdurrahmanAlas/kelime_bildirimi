@@ -1,0 +1,48 @@
+artery|atardamar|Arterie|The artery carries blood from the heart.|Atardamar kanı kalpten taşır.|Die Arterie führt Blut vom Herzen weg.
+capillary|kılcal damar|Kapillare|Capillaries are very thin vessels.|Kılcal damarlar çok ince damarlardır.|Kapillaren sind sehr dünne Gefäße.
+spine|omurga|Wirbelsäule|He hurt his spine in the fall.|Düşmede omurgasını incitti.|Er verletzte sich bei dem Sturz die Wirbelsäule.
+gallbladder|safra kesesi|Gallenblase|She had her gallbladder removed.|Safra kesesi alındı.|Ihr wurde die Gallenblase entfernt.
+lung|akciğer|Lunge|Smoking damages the lungs.|Sigara akciğerlere zarar verir.|Rauchen schädigt die Lunge.
+tonsil|bademcik|Mandel|The child had his tonsils removed.|Çocuğun bademcikleri alındı.|Dem Kind wurden die Mandeln entfernt.
+thyroid|tiroid|Schilddrüse|Her thyroid does not work well.|Tiroidi iyi çalışmıyor.|Ihre Schilddrüse arbeitet nicht gut.
+hormone|hormon|Hormon|Insulin is a hormone.|İnsülin bir hormondur.|Insulin ist ein Hormon.
+insulin|insülin|Insulin|Diabetics may need insulin.|Diyabetlilerin insüline ihtiyacı olabilir.|Diabetiker brauchen eventuell Insulin.
+virus|virüs|Virus|The virus spreads quickly.|Virüs hızla yayılıyor.|Das Virus verbreitet sich schnell.
+infection|enfeksiyon|Infektion|The wound caused an infection.|Yara enfeksiyona neden oldu.|Die Wunde verursachte eine Infektion.
+inflammation|iltihap|Entzündung|There is some inflammation in the joint.|Eklemde biraz iltihap var.|Im Gelenk gibt es eine leichte Entzündung.
+tumor|tümör|Tumor|The tumor was benign.|Tümör iyi huyluydu.|Der Tumor war gutartig.
+biopsy|biyopsi|Biopsie|The doctor ordered a biopsy.|Doktor biyopsi istedi.|Der Arzt ordnete eine Biopsie an.
+anesthesia|anestezi|Narkose|The operation was done under anesthesia.|Ameliyat anestezi altında yapıldı.|Die Operation wurde unter Narkose durchgeführt.
+scalpel|neşter|Skalpell|The surgeon picked up the scalpel.|Cerrah neşteri aldı.|Der Chirurg nahm das Skalpell.
+stitches|dikiş (yara)|Stiche (Naht)|He needed five stitches.|Beş dikiş gerekti.|Er brauchte fünf Stiche.
+ulcer|ülser|Geschwür|He has a stomach ulcer.|Mide ülseri var.|Er hat ein Magengeschwür.
+asthma|astım|Asthma|She uses an inhaler for her asthma.|Astımı için inhaler kullanıyor.|Sie benutzt wegen ihres Asthmas ein Inhalationsgerät.
+migraine|migren|Migräne|I get migraines when I am stressed.|Stresliyken migren olurum.|Ich bekomme Migräne, wenn ich gestresst bin.
+arthritis|artrit|Arthritis|Arthritis makes his hands hurt.|Artrit ellerini ağrıtıyor.|Arthritis verursacht Schmerzen in seinen Händen.
+anemia|kansızlık|Blutarmut|Iron helps with anemia.|Demir kansızlığa iyi gelir.|Eisen hilft bei Blutarmut.
+jaundice|sarılık|Gelbsucht|The baby had jaundice.|Bebekte sarılık vardı.|Das Baby hatte Gelbsucht.
+pneumonia|zatürre|Lungenentzündung|He was hospitalized with pneumonia.|Zatürre nedeniyle hastaneye yattı.|Er wurde mit Lungenentzündung eingeliefert.
+bronchitis|bronşit|Bronchitis|Bronchitis causes a long cough.|Bronşit uzun süreli öksürüğe yol açar.|Bronchitis verursacht langen Husten.
+measles|kızamık|Masern|Measles is highly contagious.|Kızamık çok bulaşıcıdır.|Masern sind hochansteckend.
+mumps|kabakulak|Mumps|The child caught mumps.|Çocuk kabakulak oldu.|Das Kind hat Mumps bekommen.
+rabies|kuduz|Tollwut|The dog was tested for rabies.|Köpek kuduz için test edildi.|Der Hund wurde auf Tollwut getestet.
+tetanus|tetanoz|Tetanus|Get a tetanus shot after the cut.|Kesikten sonra tetanoz aşısı ol.|Lass dich nach der Schnittwunde gegen Tetanus impfen.
+malaria|sıtma|Malaria|Mosquitoes spread malaria.|Sivrisinekler sıtmayı yayar.|Mücken übertragen Malaria.
+cholera|kolera|Cholera|Dirty water can spread cholera.|Kirli su koleraya yol açabilir.|Schmutziges Wasser kann Cholera verbreiten.
+prognosis|prognoz|Prognose|The doctor gave a good prognosis.|Doktor iyi bir prognoz verdi.|Der Arzt stellte eine gute Prognose.
+ointment|merhem|Salbe|Apply the ointment twice a day.|Merhemi günde iki kez sür.|Trage die Salbe zweimal täglich auf.
+sedative|sakinleştirici|Beruhigungsmittel|The doctor gave him a sedative.|Doktor ona sakinleştirici verdi.|Der Arzt gab ihm ein Beruhigungsmittel.
+itch|kaşıntı|Juckreiz|The bite gave me a terrible itch.|Isırık bana korkunç bir kaşıntı verdi.|Der Biss verursachte mir schlimmen Juckreiz.
+cramp|kramp|Krampf|I got a cramp in my leg.|Bacağıma kramp girdi.|Ich bekam einen Krampf im Bein.
+wheeze|hırıltılı soluk|keuchen|He wheezed after climbing the stairs.|Merdiveni çıkınca hırıltıyla soludu.|Er keuchte nach dem Treppensteigen.
+vomit|kusmak|erbrechen|The child vomited twice.|Çocuk iki kez kustu.|Das Kind hat zweimal erbrochen.
+insomnia|uykusuzluk|Schlaflosigkeit|Insomnia kept her awake all night.|Uykusuzluk onu bütün gece uyutmadı.|Schlaflosigkeit hielt sie die ganze Nacht wach.
+filling|dolgu (diş)|Füllung|The dentist put in a filling.|Dişçi bir dolgu yaptı.|Der Zahnarzt machte eine Füllung.
+braces|diş teli|Zahnspange|She wears braces.|Diş teli takıyor.|Sie trägt eine Zahnspange.
+dentures|takma diş|Gebiss|Grandpa takes out his dentures at night.|Dedem geceleri takma dişlerini çıkarır.|Opa nimmt nachts sein Gebiss heraus.
+cornea|kornea|Hornhaut (Auge)|The cornea protects the eye.|Kornea gözü korur.|Die Hornhaut schützt das Auge.
+retina|retina|Netzhaut|The retina senses light.|Retina ışığı algılar.|Die Netzhaut nimmt Licht wahr.
+eardrum|kulak zarı|Trommelfell|His eardrum burst.|Kulak zarı patladı.|Sein Trommelfell ist geplatzt.
+cheekbone|elmacık kemiği|Wangenknochen|She has high cheekbones.|Yüksek elmacık kemikleri var.|Sie hat hohe Wangenknochen.
+shin|kaval kemiği|Schienbein|He kicked me in the shin.|Bana kaval kemiğime tekme attı.|Er trat mir gegen das Schienbein.
+navel|göbek deliği|Bauchnabel|The baby's navel is healing.|Bebeğin göbeği iyileşiyor.|Der Bauchnabel des Babys heilt.

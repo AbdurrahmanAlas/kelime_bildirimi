@@ -1,0 +1,16 @@
+isotope|izotop|Isotop|Carbon has several isotopes.|Karbonun birkaç izotopu vardır.|Kohlenstoff hat mehrere Isotope.
+ion|iyon|Ion|An ion has an electric charge.|İyonun elektrik yükü vardır.|Ein Ion hat eine elektrische Ladung.
+oxidation|oksitlenme|Oxidation|Oxidation makes iron rust.|Oksitlenme demiri paslandırır.|Oxidation lässt Eisen rosten.
+insulator|yalıtkan|Isolator|Rubber is a good insulator.|Kauçuk iyi bir yalıtkandır.|Gummi ist ein guter Isolator.
+generator|jeneratör|Generator|The hospital has a backup generator.|Hastanenin yedek jeneratörü var.|Das Krankenhaus hat einen Notstromgenerator.
+turbine|türbin|Turbine|The wind turbine turns slowly.|Rüzgar türbini yavaş dönüyor.|Die Windturbine dreht sich langsam.
+laser|lazer|Laser|The surgeon used a laser.|Cerrah lazer kullandı.|Der Chirurg benutzte einen Laser.
+sonar|sonar|Sonar|The ship uses sonar to find fish.|Gemi balık bulmak için sonar kullanıyor.|Das Schiff nutzt Sonar, um Fische zu finden.
+nebula|bulutsu|Nebel (Astronomie)|The nebula glows in the dark sky.|Bulutsu karanlık gökyüzünde parlıyor.|Der Nebel leuchtet am dunklen Himmel.
+solstice|gündönümü|Sonnenwende|The summer solstice is the longest day.|Yaz gündönümü yılın en uzun günüdür.|Die Sommersonnenwende ist der längste Tag.
+equinox|ekinoks|Tagundnachtgleiche|Day and night are equal at the equinox.|Ekinokste gece ve gündüz eşittir.|Bei der Tagundnachtgleiche sind Tag und Nacht gleich lang.
+dune|kum tepesi|Düne|The children climbed the sand dune.|Çocuklar kum tepesine tırmandı.|Die Kinder kletterten auf die Sanddüne.
+marsh|bataklık|Sumpf|Birds nest in the marsh.|Kuşlar bataklıkta yuva yapar.|Vögel nisten im Sumpf.
+hillside|yamaç|Hang|Sheep graze on the hillside.|Koyunlar yamaçta otlar.|Schafe grasen am Hang.
+foothill|dağ eteği|Vorgebirge|The village lies in the foothills.|Köy dağ eteğinde yer alıyor.|Das Dorf liegt im Vorgebirge.
+shoreline|kıyı şeridi|Küstenlinie|We walked along the shoreline.|Kıyı şeridi boyunca yürüdük.|Wir gingen die Küstenlinie entlang.

@@ -1,0 +1,58 @@
+accomplice|suç ortağı|Komplize|The accomplice was arrested too.|Suç ortağı da tutuklandı.|Der Komplize wurde ebenfalls verhaftet.
+affidavit|yeminli beyan|eidesstattliche Erklärung|He signed an affidavit.|Yeminli bir beyan imzaladı.|Er unterschrieb eine eidesstattliche Erklärung.
+alimony|nafaka|Unterhalt|He pays alimony every month.|Her ay nafaka ödüyor.|Er zahlt jeden Monat Unterhalt.
+arraign|mahkemeye çıkarmak|vor Gericht stellen|The suspect was arraigned on Monday.|Şüpheli pazartesi mahkemeye çıkarıldı.|Der Verdächtige wurde am Montag vorgeführt.
+bail|kefalet|Kaution|She was released on bail.|Kefaletle serbest bırakıldı.|Sie wurde gegen Kaution freigelassen.
+bigamy|çok eşlilik|Bigamie|Bigamy is a crime in many countries.|Çok eşlilik birçok ülkede suçtur.|Bigamie ist in vielen Ländern strafbar.
+blackmail|şantaj|Erpressung|He was jailed for blackmail.|Şantaj yüzünden hapse girdi.|Er kam wegen Erpressung ins Gefängnis.
+bribery|rüşvet|Bestechung|The minister was accused of bribery.|Bakan rüşvetle suçlandı.|Der Minister wurde der Bestechung beschuldigt.
+culprit|suçlu|Täter|The culprit has not been found.|Suçlu bulunamadı.|Der Täter wurde nicht gefunden.
+custody|velayet, gözaltı|Sorgerecht|The mother won custody of the children.|Anne çocukların velayetini kazandı.|Die Mutter bekam das Sorgerecht für die Kinder.
+defendant|sanık|Angeklagter|The defendant pleaded not guilty.|Sanık suçsuz olduğunu savundu.|Der Angeklagte plädierte auf nicht schuldig.
+deposition|ifade (yeminli)|Zeugenaussage|The deposition lasted three hours.|İfade üç saat sürdü.|Die Aussage dauerte drei Stunden.
+detainee|tutuklu|Häftling|The detainee asked for a lawyer.|Tutuklu bir avukat istedi.|Der Häftling verlangte einen Anwalt.
+eviction|tahliye|Zwangsräumung|The family faced eviction.|Aile tahliye ile karşı karşıya kaldı.|Die Familie stand vor der Zwangsräumung.
+extradite|iade etmek (suçlu)|ausliefern|The country refused to extradite him.|Ülke onu iade etmeyi reddetti.|Das Land weigerte sich, ihn auszuliefern.
+felony|ağır suç|Verbrechen|Armed robbery is a felony.|Silahlı soygun ağır suçtur.|Bewaffneter Raub ist ein Verbrechen.
+forgery|sahtecilik|Fälschung|He was convicted of forgery.|Sahtecilikten mahkum edildi.|Er wurde wegen Fälschung verurteilt.
+guardian|vasi|Vormund|His uncle became his legal guardian.|Amcası onun yasal vasisi oldu.|Sein Onkel wurde sein gesetzlicher Vormund.
+hearsay|kulaktan dolma|Hörensagen|That is just hearsay.|Bu sadece kulaktan dolma.|Das ist nur Hörensagen.
+homicide|adam öldürme|Tötungsdelikt|The police opened a homicide case.|Polis bir cinayet soruşturması açtı.|Die Polizei eröffnete einen Mordfall.
+injunction|ihtiyati tedbir|einstweilige Verfügung|The court issued an injunction.|Mahkeme ihtiyati tedbir kararı verdi.|Das Gericht erließ eine einstweilige Verfügung.
+juror|jüri üyesi|Geschworener|Each juror listened carefully.|Her jüri üyesi dikkatle dinledi.|Jeder Geschworene hörte aufmerksam zu.
+larceny|hırsızlık|Diebstahl|He was charged with larceny.|Hırsızlıkla suçlandı.|Er wurde wegen Diebstahls angeklagt.
+lawsuit|dava|Klage|They filed a lawsuit against the company.|Şirkete karşı dava açtılar.|Sie reichten eine Klage gegen die Firma ein.
+litigation|dava süreci|Rechtsstreit|The litigation lasted five years.|Dava süreci beş yıl sürdü.|Der Rechtsstreit dauerte fünf Jahre.
+loophole|yasal boşluk|Gesetzeslücke|The firm used a legal loophole.|Firma yasal bir boşluktan yararlandı.|Die Firma nutzte eine Gesetzeslücke.
+manslaughter|taksirle öldürme|Totschlag|He was found guilty of manslaughter.|Taksirle öldürmeden suçlu bulundu.|Er wurde des Totschlags schuldig gesprochen.
+misdemeanor|hafif suç|Vergehen|Littering is a misdemeanor.|Çöp atmak hafif bir suçtur.|Müllwegwerfen ist ein Vergehen.
+notary|noter|Notar|Take the papers to a notary.|Belgeleri noter'e götür.|Bring die Papiere zu einem Notar.
+offender|suçlu|Straftäter|The offender was fined.|Suçluya para cezası verildi.|Der Straftäter wurde mit einer Geldstrafe belegt.
+parole|şartlı tahliye|Bewährung|He was released on parole.|Şartlı tahliye edildi.|Er wurde auf Bewährung entlassen.
+plaintiff|davacı|Kläger|The plaintiff demanded compensation.|Davacı tazminat talep etti.|Der Kläger forderte Entschädigung.
+prosecutor|savcı|Staatsanwalt|The prosecutor presented the evidence.|Savcı delilleri sundu.|Der Staatsanwalt legte die Beweise vor.
+ransom|fidye|Lösegeld|They demanded a ransom.|Fidye talep ettiler.|Sie forderten Lösegeld.
+smuggle|kaçırmak (kaçakçılık)|schmuggeln|They tried to smuggle drugs across the border.|Sınırdan uyuşturucu kaçırmaya çalıştılar.|Sie versuchten, Drogen über die Grenze zu schmuggeln.
+subpoena|mahkeme celbi|Vorladung|He received a subpoena.|Mahkeme celbi aldı.|Er erhielt eine Vorladung.
+summons|çağrı kağıdı|Vorladung (Gericht)|She got a summons to appear in court.|Mahkemeye çıkması için çağrı aldı.|Sie erhielt eine Ladung zum Gericht.
+trespass|izinsiz girmek|Hausfriedensbruch begehen|Do not trespass on private land.|Özel araziye izinsiz girme.|Betreten Sie kein Privatgrundstück.
+tribunal|mahkeme heyeti|Gericht (Schiedsgericht)|The case went before a tribunal.|Dava bir mahkeme heyetine gitti.|Der Fall kam vor ein Schiedsgericht.
+will|vasiyetname|Testament|He left everything in his will.|Her şeyi vasiyetnamesinde bıraktı.|Er hinterließ alles in seinem Testament.
+inheritance|miras|Erbe|She spent her inheritance on a house.|Mirasını bir eve harcadı.|Sie gab ihr Erbe für ein Haus aus.
+heir|varis|Erbe (Person)|He is the heir to the throne.|O tahtın varisi.|Er ist der Thronerbe.
+trustee|mütevelli|Treuhänder|The trustee manages the fund.|Mütevelli fonu yönetir.|Der Treuhänder verwaltet den Fonds.
+lease|kira sözleşmesi|Mietvertrag|We signed a one-year lease.|Bir yıllık kira sözleşmesi imzaladık.|Wir unterschrieben einen Mietvertrag für ein Jahr.
+deed|tapu|Urkunde|The deed to the house is in his name.|Evin tapusu onun adına.|Die Urkunde des Hauses läuft auf seinen Namen.
+collateral|teminat|Sicherheit (Kredit)|The loan needs collateral.|Kredi için teminat gerekiyor.|Der Kredit braucht eine Sicherheit.
+creditor|alacaklı|Gläubiger|The creditor demanded payment.|Alacaklı ödeme talep etti.|Der Gläubiger forderte die Zahlung.
+debtor|borçlu|Schuldner|The debtor could not pay.|Borçlu ödeyemedi.|Der Schuldner konnte nicht zahlen.
+dividend|temettü|Dividende|Shareholders receive a dividend every year.|Hissedarlar her yıl temettü alır.|Aktionäre erhalten jedes Jahr eine Dividende.
+equity|özsermaye|Eigenkapital|The company has strong equity.|Şirketin özsermayesi güçlü.|Die Firma hat ein starkes Eigenkapital.
+audit|denetim|Prüfung (Wirtschaftsprüfung)|The firm passed the audit.|Firma denetimi geçti.|Die Firma bestand die Prüfung.
+ledger|defter-i kebir|Hauptbuch|Every sale goes into the ledger.|Her satış deftere işlenir.|Jeder Verkauf wird ins Hauptbuch eingetragen.
+invoice|fatura|Rechnung|Please send the invoice by email.|Lütfen faturayı e-postayla gönderin.|Bitte schicken Sie die Rechnung per E-Mail.
+franchise|bayilik|Franchise|He bought a restaurant franchise.|Bir restoran bayiliği aldı.|Er kaufte ein Restaurant-Franchise.
+shareholder|hissedar|Aktionär|Shareholders voted on the plan.|Hissedarlar plan için oy kullandı.|Die Aktionäre stimmten über den Plan ab.
+stockbroker|borsa komisyoncusu|Börsenmakler|My uncle works as a stockbroker.|Amcam borsa komisyoncusu olarak çalışıyor.|Mein Onkel arbeitet als Börsenmakler.
+liquidation|tasfiye|Liquidation|The company went into liquidation.|Şirket tasfiyeye girdi.|Die Firma ging in Liquidation.
+taxation|vergilendirme|Besteuerung|Taxation is a political issue.|Vergilendirme siyasi bir konudur.|Besteuerung ist ein politisches Thema.
