@@ -1,0 +1,132 @@
+archery|Archery needs a steady hand.|Okçuluk sabit bir el ister.
+barbecue|We have a barbecue on Sunday.|Pazar günü mangal yapıyoruz.
+billboard|The billboard is very big.|Reklam panosu çok büyük.
+blizzard|The blizzard closed the road.|Kar fırtınası yolu kapattı.
+bonfire|We sat around the bonfire.|Şenlik ateşinin etrafında oturduk.
+bouquet|He gave her a bouquet.|Ona bir buket verdi.
+cafeteria|We eat lunch in the cafeteria.|Öğle yemeğini kafeteryada yeriz.
+canoe|They paddled the canoe.|Kanoyu kürekle sürdüler.
+casino|The casino is open all night.|Kumarhane bütün gece açık.
+chimney|Smoke comes out of the chimney.|Bacadan duman çıkıyor.
+cinnamon|I put cinnamon in my tea.|Çayıma tarçın koyuyorum.
+circus|The children love the circus.|Çocuklar sirki sever.
+cocktail|She ordered a fruit cocktail.|Meyveli bir kokteyl sipariş etti.
+confetti|Confetti fell from the ceiling.|Tavandan konfeti yağdı.
+crater|The crater is full of water.|Krater suyla dolu.
+croissant|I have a croissant for breakfast.|Kahvaltıda kruvasan yerim.
+dandelion|A dandelion grows in the grass.|Çimenlerde bir karahindiba büyüyor.
+dashboard|The phone is on the dashboard.|Telefon gösterge panelinde.
+doorstep|A parcel is on the doorstep.|Kapı eşiğinde bir paket var.
+drizzle|There is a light drizzle today.|Bugün hafif çisenti var.
+driveway|The car is in the driveway.|Araba garaj yolunda.
+dumpling|The dumplings are in the soup.|Hamur köfteleri çorbanın içinde.
+espresso|I drink an espresso after lunch.|Öğle yemeğinden sonra espresso içerim.
+fireplace|The fireplace keeps us warm.|Şömine bizi sıcak tutar.
+firework|We watched the fireworks.|Havai fişekleri izledik.
+flashlight|Take a flashlight with you.|Yanına bir el feneri al.
+flea|The dog has a flea.|Köpekte pire var.
+freckle|She has freckles on her nose.|Burnunda çiller var.
+freezer|The ice cream is in the freezer.|Dondurma dondurucuda.
+gazelle|A gazelle ran across the field.|Bir ceylan tarlada koştu.
+gingerbread|We made gingerbread at Christmas.|Noelde zencefilli kurabiye yaptık.
+gorilla|The gorilla is very strong.|Goril çok güçlü.
+gravel|The path is made of gravel.|Yol çakıldan yapılmış.
+grill|Put the fish on the grill.|Balığı ızgaraya koy.
+gutter|Leaves are in the gutter.|Oluğun içinde yapraklar var.
+hailstone|A hailstone hit the window.|Bir dolu tanesi cama çarptı.
+hammock|She sleeps in a hammock.|O hamakta uyuyor.
+haystack|He hid in the haystack.|Saman yığınının içine saklandı.
+headlight|One headlight is broken.|Farın biri bozuk.
+highlighter|I use a yellow highlighter.|Sarı bir fosforlu kalem kullanıyorum.
+hiccup|I have the hiccups.|Hıçkırığım tuttu.
+hurricane|The hurricane hit the coast.|Kasırga kıyıya çarptı.
+igloo|They built an igloo.|Bir iglo yaptılar.
+iceberg|The ship hit an iceberg.|Gemi bir buzdağına çarptı.
+jigsaw|We finished the jigsaw.|Yapbozu bitirdik.
+jockey|The jockey won the race.|Jokey yarışı kazandı.
+kayak|He paddles his kayak daily.|Her gün kayağını kürekle sürer.
+koala|The koala sleeps in a tree.|Koala ağaçta uyur.
+lagoon|The lagoon is calm.|Lagün sakin.
+landslide|A landslide blocked the road.|Bir toprak kayması yolu kapattı.
+lantern|The lantern lights the path.|Fener yolu aydınlatır.
+lasagna|My mother makes great lasagna.|Annem harika lazanya yapar.
+lavender|Lavender smells nice.|Lavanta güzel kokar.
+leopard|The leopard climbed a tree.|Leopar bir ağaca tırmandı.
+lizard|A lizard sat on the wall.|Duvarda bir kertenkele oturuyordu.
+lobby|Wait for me in the lobby.|Beni lobide bekle.
+locker|My bag is in the locker.|Çantam dolapta.
+lollipop|The child wants a lollipop.|Çocuk lolipop istiyor.
+macaroni|We ate macaroni with cheese.|Peynirli makarna yedik.
+magnet|The magnet holds the note.|Mıknatıs notu tutuyor.
+mansion|They live in a huge mansion.|Kocaman bir konakta yaşıyorlar.
+marble|The floor is made of marble.|Zemin mermerden yapılmış.
+marshmallow|We roasted marshmallows.|Marshmallow kızarttık.
+mattress|The mattress is very soft.|Yatak çok yumuşak.
+meteor|We saw a meteor last night.|Dün gece bir meteor gördük.
+moustache|My grandfather has a moustache.|Dedemin bıyığı var.
+muffin|I bought a blueberry muffin.|Yaban mersinli bir muffin aldım.
+mustard|I like mustard on my hot dog.|Sosislime hardal sürmeyi severim.
+nutmeg|Add a little nutmeg.|Biraz muskat ekle.
+otter|The otter swims in the river.|Su samuru nehirde yüzüyor.
+paragliding|Paragliding is exciting.|Yamaç paraşütü heyecan verici.
+parachute|The parachute opened slowly.|Paraşüt yavaşça açıldı.
+parsley|Add fresh parsley to the soup.|Çorbaya taze maydanoz ekle.
+pickle|I like pickles with my burger.|Burgerimin yanında turşu severim.
+pilgrim|The pilgrims walked for days.|Hacılar günlerce yürüdü.
+pistachio|I love pistachio ice cream.|Antep fıstıklı dondurmayı çok severim.
+plateau|The village is on a plateau.|Köy bir yaylada.
+porcupine|The porcupine has long spines.|Oklu kirpinin uzun dikenleri var.
+postcard|I sent you a postcard.|Sana bir kartpostal gönderdim.
+pretzel|He eats a pretzel.|O bir sosisli simit yiyor.
+quicksand|The man fell into quicksand.|Adam bataklık kumuna düştü.
+raccoon|A raccoon opened the bin.|Bir rakun çöp kutusunu açtı.
+radish|The salad has radishes.|Salatada turp var.
+raft|They crossed the river on a raft.|Nehri salla geçtiler.
+raincoat|Wear your raincoat.|Yağmurluğunu giy.
+raspberry|I picked a raspberry.|Bir ahududu topladım.
+rattlesnake|Watch out for the rattlesnake.|Çıngıraklı yılana dikkat et.
+ravine|The path goes along the ravine.|Patika vadi boyunca gidiyor.
+reindeer|Reindeer pull the sleigh.|Ren geyikleri kızağı çeker.
+rooster|The rooster wakes us up.|Horoz bizi uyandırır.
+sailboat|They own a small sailboat.|Küçük bir yelkenlileri var.
+sandcastle|The kids built a sandcastle.|Çocuklar kumdan kale yaptı.
+sandstorm|A sandstorm covered the town.|Bir kum fırtınası kasabayı kapladı.
+scarecrow|The scarecrow stands in the field.|Korkuluk tarlada duruyor.
+scooter|She rides a scooter to work.|İşe scooter ile gidiyor.
+scoreboard|Look at the scoreboard.|Skor tabelasına bak.
+seahorse|A seahorse is a small fish.|Denizatı küçük bir balıktır.
+seaweed|Seaweed washed up on the beach.|Deniz yosunu kıyıya vurdu.
+skateboard|He rides his skateboard to school.|Okula kaykayla gidiyor.
+sledge|The kids ride the sledge.|Çocuklar kızakla kayıyor.
+snowman|We built a snowman.|Kardan adam yaptık.
+snowboard|He bought a new snowboard.|Yeni bir snowboard aldı.
+sparkler|The child holds a sparkler.|Çocuk bir maytap tutuyor.
+spatula|Turn it with a spatula.|Onu spatula ile çevir.
+spiderweb|A spiderweb hangs in the corner.|Köşede bir örümcek ağı asılı.
+stalactite|A stalactite hangs from the roof.|Tavandan bir sarkıt sarkıyor.
+starfish|I found a starfish on the beach.|Plajda bir deniz yıldızı buldum.
+stethoscope|The doctor has a stethoscope.|Doktorun steteskopu var.
+stingray|A stingray swam under us.|Bir vatoz altımızdan yüzdü.
+stopwatch|The coach uses a stopwatch.|Antrenör kronometre kullanıyor.
+submarine|The submarine dived deep.|Denizaltı derine daldı.
+sundial|The sundial shows the time.|Güneş saati zamanı gösterir.
+tadpole|A tadpole becomes a frog.|İribaş kurbağaya dönüşür.
+tambourine|She plays the tambourine.|Tef çalıyor.
+thermos|I filled the thermos with tea.|Termosu çayla doldurdum.
+thunderstorm|A thunderstorm is coming.|Gök gürültülü bir fırtına geliyor.
+tornado|The tornado destroyed the barn.|Hortum ahırı yıktı.
+trampoline|The kids jump on the trampoline.|Çocuklar trambolinde zıplıyor.
+turtleneck|He wears a black turtleneck.|Siyah bir balıkçı yaka giyiyor.
+typewriter|My grandfather had a typewriter.|Dedemin bir daktilosu vardı.
+waffle|I had a waffle with cream.|Kremalı bir waffle yedim.
+walrus|The walrus lies on the ice.|Mors buzun üstünde yatıyor.
+warehouse|The goods are in the warehouse.|Mallar depoda.
+weasel|A weasel ran across the yard.|Bir gelincik avluyu koşarak geçti.
+wetsuit|He wears a wetsuit to surf.|Sörf yapmak için dalgıç elbisesi giyer.
+windmill|The windmill turns slowly.|Yel değirmeni yavaşça dönüyor.
+windshield|Clean the windshield, please.|Ön camı temizle lütfen.
+wizard|The wizard lives in a tower.|Büyücü bir kulede yaşıyor.
+woodpecker|A woodpecker knocked on the tree.|Bir ağaçkakan ağaca vurdu.
+xylophone|The child plays the xylophone.|Çocuk ksilofon çalıyor.
+yacht|They sailed on a luxury yacht.|Lüks bir yatla denize açıldılar.
+zipline|We rode the zipline.|Zipline'a bindik.

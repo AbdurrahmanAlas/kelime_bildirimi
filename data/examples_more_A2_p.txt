@@ -1,0 +1,124 @@
+badminton|We play badminton in the park.|Parkta badminton oynuyoruz.
+bowling|Let's go bowling tonight.|Bu akşam bovlinge gidelim.
+fencing|Fencing needs quick feet.|Eskrim hızlı ayaklar ister.
+handball|She plays handball for the school.|Okul için hentbol oynuyor.
+hockey|He plays ice hockey.|Buz hokeyi oynuyor.
+javelin|The javelin flew far.|Mızrak çok uzağa uçtu.
+karate|My brother learns karate.|Kardeşim karate öğreniyor.
+rowing|Rowing is hard work.|Kürek sporu zor bir iştir.
+rugby|Rugby is a rough game.|Ragbi sert bir oyundur.
+sprint|He won the sprint.|Sürat koşusunu o kazandı.
+triathlon|She finished the triathlon.|Triatlonu bitirdi.
+weightlifting|Weightlifting makes you strong.|Halter seni güçlü yapar.
+goalkeeper|The goalkeeper saved the ball.|Kaleci topu kurtardı.
+striker|The striker scored two goals.|Forvet iki gol attı.
+defender|The defender stopped him.|Defans onu durdurdu.
+midfielder|The midfielder passed the ball.|Orta saha oyuncusu topu pasladı.
+offside|The goal was offside.|Gol ofsaytti.
+tournament|Our team won the tournament.|Takımımız turnuvayı kazandı.
+trophy|The captain lifted the trophy.|Kaptan kupayı kaldırdı.
+relay|We won the relay.|Bayrak yarışını kazandık.
+pole vault|Pole vault needs great skill.|Sırıkla atlama büyük beceri ister.
+discus|He throws the discus.|Disk atıyor.
+high jump|She won the high jump.|Yüksek atlamayı o kazandı.
+long jump|The long jump record is old.|Uzun atlama rekoru eski.
+shot put|Shot put needs strong arms.|Gülle atma güçlü kollar ister.
+warm-up|Do a warm-up before running.|Koşmadan önce ısınma yap.
+stretching|Stretching helps your back.|Esneme hareketi sırtına yardım eder.
+push-up|I do twenty push-ups.|Yirmi şınav çekiyorum.
+sit-up|He does fifty sit-ups.|Elli mekik çekiyor.
+treadmill|I run on the treadmill.|Koşu bandında koşuyorum.
+dumbbell|She lifts a heavy dumbbell.|Ağır bir dambıl kaldırıyor.
+barbell|He loads the barbell.|Halteri yüklüyor.
+protein|Eggs have a lot of protein.|Yumurtada çok protein var.
+cardio|I do cardio three times a week.|Haftada üç kez kardiyo yapıyorum.
+stamina|He has great stamina.|Çok iyi dayanıklılığı var.
+endurance|Marathon runners need endurance.|Maraton koşucuları dayanma gücüne ihtiyaç duyar.
+flexibility|Yoga improves flexibility.|Yoga esnekliği artırır.
+cello|He plays the cello.|Çello çalıyor.
+clarinet|The clarinet sounds soft.|Klarnet yumuşak ses çıkarır.
+saxophone|She plays the saxophone in a band.|Bir grupta saksofon çalıyor.
+harp|The harp has many strings.|Arpın çok teli var.
+accordion|An old man plays the accordion.|Yaşlı bir adam akordeon çalıyor.
+banjo|He plays the banjo.|Banjo çalıyor.
+ukulele|I want to learn the ukulele.|Ukulele öğrenmek istiyorum.
+trombone|The trombone is very loud.|Trombon çok gürültülü.
+oboe|She studies the oboe.|Obua çalmayı öğreniyor.
+harmonica|He plays the harmonica.|Mızıka çalıyor.
+conductor|The conductor raised his baton.|Şef çubuğunu kaldırdı.
+soloist|The soloist received applause.|Solist alkış aldı.
+lyrics|I know all the lyrics.|Tüm şarkı sözlerini biliyorum.
+melody|The melody is very sweet.|Melodi çok tatlı.
+rhythm|I love this rhythm.|Bu ritmi çok seviyorum.
+chorus|Everyone sings the chorus.|Herkes nakaratı söylüyor.
+ballad|She sang a slow ballad.|Yavaş bir balad söyledi.
+opera|We went to the opera.|Operaya gittik.
+symphony|The symphony lasted an hour.|Senfoni bir saat sürdü.
+sonata|She played a piano sonata.|Bir piyano sonatı çaldı.
+jazz|He listens to jazz at night.|Geceleri caz dinler.
+rap|He writes rap songs.|Rap şarkıları yazıyor.
+lullaby|She sang a lullaby to the baby.|Bebeğe bir ninni söyledi.
+soundtrack|The soundtrack is beautiful.|Film müziği çok güzel.
+amplifier|Turn up the amplifier.|Amfinin sesini aç.
+vinyl|My dad collects vinyl records.|Babam plak topluyor.
+playlist|I made a new playlist.|Yeni bir çalma listesi yaptım.
+encore|The crowd wanted an encore.|Kalabalık bis istedi.
+applause|The applause was loud.|Alkış gürültülüydü.
+rehearsal|The rehearsal starts at five.|Prova beşte başlıyor.
+backstage|She waited backstage.|Sahne arkasında bekledi.
+spotlight|The spotlight is on the singer.|Spot ışığı şarkıcının üstünde.
+whisk|Use a whisk for the eggs.|Yumurtalar için çırpıcı kullan.
+ladle|Serve the soup with a ladle.|Çorbayı kepçeyle servis et.
+colander|Drain the pasta in a colander.|Makarnayı süzgeçte süz.
+grater|I need a grater for the cheese.|Peynir için bir renseye ihtiyacım var.
+peeler|Use a peeler for the potatoes.|Patatesler için soyacak kullan.
+rolling pin|She rolls the dough with a rolling pin.|Hamuru oklavayla açıyor.
+cutting board|Cut the onion on the cutting board.|Soğanı kesme tahtasında kes.
+measuring cup|Fill the measuring cup with flour.|Ölçü kabını unla doldur.
+baking tray|Put the cookies on the baking tray.|Kurabiyeleri fırın tepsisine koy.
+casserole|Mom made a vegetable casserole.|Annem sebzeli güveç yaptı.
+saucepan|Heat the milk in a saucepan.|Sütü bir sos tenceresinde ısıt.
+frying pan|Heat the frying pan first.|Önce kızartma tavasını ısıt.
+pressure cooker|The pressure cooker saves time.|Düdüklü tencere zaman kazandırır.
+simmer|Let the soup simmer.|Çorbayı kısık ateşte pişir.
+sauté|Sauté the onions in butter.|Soğanları tereyağında sotele.
+marinate|Marinate the chicken overnight.|Tavuğu bir gece marine et.
+fry|Fry the eggs for two minutes.|Yumurtaları iki dakika kızart.
+poach|Poach the egg in hot water.|Yumurtayı sıcak suda haşla.
+knead|Knead the dough for ten minutes.|Hamuru on dakika yoğur.
+dice|Dice the tomatoes.|Domatesleri küp küp doğra.
+mince|Mince the garlic finely.|Sarımsağı ince kıy.
+grate|Grate some cheese on top.|Üstüne biraz peynir rendele.
+glaze|Glaze the cake with sugar.|Kekin üstüne şekerli sır sür.
+garnish|Garnish the dish with parsley.|Yemeği maydanozla süsle.
+seasoning|Add some seasoning to the meat.|Ete biraz baharat ekle.
+broth|The broth smells good.|Et suyu güzel kokuyor.
+gravy|Pour the gravy over the meat.|Et sosunu etin üstüne dök.
+pastry|The bakery sells fresh pastry.|Fırın taze hamur işi satıyor.
+tart|She baked an apple tart.|Elmalı bir turta pişirdi.
+custard|We had custard for dessert.|Tatlı olarak muhallebi yedik.
+caramel|I love caramel ice cream.|Karamelli dondurmayı çok severim.
+meringue|The meringue is very sweet.|Beze çok tatlı.
+sorbet|Lemon sorbet is refreshing.|Limonlu sorbe ferahlatıcıdır.
+truffle|He gave me a chocolate truffle.|Bana bir çikolatalı trüf verdi.
+brownie|I baked brownies yesterday.|Dün brownie pişirdim.
+cupcake|The cupcake has pink cream.|Kekin üstünde pembe krema var.
+doughnut|I ate a doughnut at the cafe.|Kafede bir donut yedim.
+baguette|He bought a fresh baguette.|Taze bir baget aldı.
+bagel|I had a bagel with cream cheese.|Krem peynirli bir simit yedim.
+tortilla|She wrapped the meat in a tortilla.|Eti tortillaya sardı.
+pita|We ate pita with hummus.|Humusla pita yedik.
+flatbread|The flatbread is still warm.|Yassı ekmek hâlâ sıcak.
+couscous|We had couscous with vegetables.|Sebzeli kuskus yedik.
+risotto|The risotto is creamy.|Risotto kremsi.
+sushi|I eat sushi once a week.|Haftada bir suşi yerim.
+kebab|He ordered a chicken kebab.|Tavuk kebabı sipariş etti.
+falafel|Falafel is made of chickpeas.|Falafel nohuttan yapılır.
+hummus|I like hummus with bread.|Ekmekle humus severim.
+curry|The curry is very spicy.|Körili yemek çok acı.
+tofu|She cooks tofu with vegetables.|Sebzelerle tofu pişiriyor.
+quinoa|Quinoa is healthy food.|Kinoa sağlıklı bir yiyecektir.
+lentil|Lentil soup is my favorite.|Mercimek çorbası favorimdir.
+chickpea|Chickpeas are rich in protein.|Nohut protein bakımından zengindir.
+oatmeal|He eats oatmeal for breakfast.|Kahvaltıda yulaf ezmesi yer.
+granola|I add granola to my yogurt.|Yoğurduma granola ekliyorum.

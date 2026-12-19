@@ -1,0 +1,115 @@
+cardiology|She studies cardiology.|Kardiyoloji okuyor.
+ceramics|He teaches ceramics.|Seramik dersi veriyor.
+dermatology|Dermatology treats skin problems.|Dermatoloji cilt sorunlarını tedavi eder.
+embryo|The embryo grows quickly.|Embriyo hızla büyür.
+entomology|Entomology is the study of insects.|Böcek bilimi böceklerin incelenmesidir.
+forensics|Forensics solved the case.|Adli bilim davayı çözdü.
+genetics|Genetics explains many diseases.|Genetik birçok hastalığı açıklar.
+geometry|We have geometry class today.|Bugün geometri dersimiz var.
+hydrology|Hydrology studies water systems.|Hidroloji su sistemlerini inceler.
+immunology|She works in immunology.|Bağışıklık biliminde çalışıyor.
+linguistics|He studies linguistics.|Dilbilim okuyor.
+mathematics|Mathematics is a universal language.|Matematik evrensel bir dildir.
+meteorology|Meteorology predicts the weather.|Meteoroloji hava durumunu tahmin eder.
+microbiology|Microbiology looks at tiny organisms.|Mikrobiyoloji küçük organizmalara bakar.
+mythology|I love Greek mythology.|Yunan mitolojisini severim.
+neurology|Neurology deals with the brain.|Nöroloji beyinle ilgilenir.
+oceanography|Oceanography maps the sea floor.|Okyanus bilimi deniz tabanını haritalar.
+oncology|He works in oncology.|Onkolojide çalışıyor.
+optics|Optics explains how lenses work.|Optik merceklerin nasıl çalıştığını açıklar.
+paleontology|Paleontology studies fossils.|Paleontoloji fosilleri inceler.
+pathology|Pathology finds the cause of disease.|Patoloji hastalığın nedenini bulur.
+pediatrics|She specializes in pediatrics.|Çocuk sağlığında uzmanlaştı.
+physiology|Physiology is about how bodies work.|Fizyoloji bedenlerin nasıl çalıştığıyla ilgilidir.
+psychiatry|Psychiatry helps with mental illness.|Psikiyatri ruhsal hastalıklara yardım eder.
+sociology|Sociology studies society.|Sosyoloji toplumu inceler.
+taxonomy|Taxonomy groups living things.|Sınıflandırma bilimi canlıları gruplar.
+toxicology|Toxicology studies poisons.|Toksikoloji zehirleri inceler.
+urology|Urology treats the urinary system.|Üroloji idrar yollarını tedavi eder.
+algebra|Algebra uses letters for numbers.|Cebir sayılar için harf kullanır.
+calculus|He is learning calculus.|Analiz öğreniyor.
+equation|Solve this equation.|Bu denklemi çöz.
+integer|Five is an integer.|Beş bir tam sayıdır.
+probability|The probability of rain is low.|Yağmur olasılığı düşük.
+triangle|A triangle has three sides.|Üçgenin üç kenarı vardır.
+rectangle|The table is a rectangle.|Masa bir dikdörtgen.
+hexagon|A hexagon has six sides.|Altıgenin altı kenarı vardır.
+pentagon|Draw a pentagon.|Bir beşgen çiz.
+cylinder|A can is a cylinder.|Konserve kutusu bir silindirdir.
+cube|A cube has six faces.|Küpün altı yüzü vardır.
+radius|The radius is five centimeters.|Yarıçap beş santimetre.
+perimeter|Measure the perimeter of the field.|Tarlanın çevresini ölç.
+circumference|Find the circumference of the circle.|Dairenin çevresini bul.
+vertical|Draw a vertical line.|Dikey bir çizgi çiz.
+horizontal|The bar is horizontal.|Çubuk yatay.
+diagonal|Cut the paper on the diagonal.|Kağıdı çapraz kes.
+atom|An atom is very small.|Atom çok küçüktür.
+electron|An electron has a negative charge.|Elektron negatif yüklüdür.
+proton|A proton has a positive charge.|Proton pozitif yüklüdür.
+neutron|A neutron has no charge.|Nötronun yükü yoktur.
+nucleus|The nucleus is at the center.|Çekirdek merkezdedir.
+particle|Dust is made of tiny particles.|Toz küçük parçacıklardan oluşur.
+voltage|The voltage is too high.|Voltaj çok yüksek.
+resistance|Wire has electrical resistance.|Telin elektrik direnci vardır.
+velocity|Calculate the velocity of the car.|Arabanın hızını hesapla.
+acceleration|The acceleration is constant.|İvme sabit.
+magnetism|Magnetism attracts iron.|Manyetizma demiri çeker.
+hydrogen|Water contains hydrogen.|Su hidrojen içerir.
+nitrogen|Air is mostly nitrogen.|Havanın çoğu azottur.
+helium|Balloons float with helium.|Balonlar helyumla yükselir.
+mercury|Mercury is a liquid metal.|Cıva sıvı bir metaldir.
+sulfur|Sulfur has a strong smell.|Kükürdün keskin bir kokusu var.
+calcium|Milk contains calcium.|Süt kalsiyum içerir.
+sodium|Salt contains sodium.|Tuz sodyum içerir.
+chlorine|The pool has too much chlorine.|Havuzda çok fazla klor var.
+copper|Copper conducts electricity.|Bakır elektriği iletir.
+zinc|Zinc protects iron from rust.|Çinko demiri paslanmaktan korur.
+aluminum|The can is made of aluminum.|Kutu alüminyumdan yapılmış.
+titanium|The frame is made of titanium.|Çerçeve titanyumdan yapılmış.
+uranium|Uranium is used in power plants.|Uranyum santrallerde kullanılır.
+plutonium|Plutonium is very dangerous.|Plütonyum çok tehlikelidir.
+alloy|Bronze is an alloy.|Bronz bir alaşımdır.
+mixture|Stir the mixture well.|Karışımı iyice karıştır.
+acid|Lemon juice contains acid.|Limon suyu asit içerir.
+alkali|Soap is an alkali.|Sabun bir bazdır.
+combustion|Combustion needs oxygen.|Yanma oksijen gerektirir.
+evaporation|Evaporation dries the puddle.|Buharlaşma su birikintisini kurutur.
+condensation|Condensation forms on the window.|Camda yoğuşma oluşur.
+chlorophyll|Chlorophyll makes leaves green.|Klorofil yaprakları yeşil yapar.
+pollen|Bees collect pollen.|Arılar polen toplar.
+fungus|A fungus grows on bread.|Ekmekte bir küf büyüyor.
+algae|Algae turn the pond green.|Yosun gölü yeşile çevirir.
+moss|Moss grows on the rocks.|Kayalarda yosun büyür.
+fern|Ferns like shade.|Eğrelti otları gölgeyi sever.
+bamboo|Pandas eat bamboo.|Pandalar bambu yer.
+orchid|She grows orchids.|Orkide yetiştiriyor.
+lily|The lily smells sweet.|Zambak tatlı kokuyor.
+jasmine|Jasmine tea is popular.|Yasemin çayı popülerdir.
+violet|A violet grows by the path.|Patikanın kenarında bir menekşe büyüyor.
+ivy|Ivy covers the wall.|Sarmaşık duvarı kaplıyor.
+maple|The maple leaves turn red.|Akçaağaç yaprakları kızarır.
+willow|A willow grows by the river.|Nehrin kenarında bir söğüt büyür.
+birch|Birch bark is white.|Huş ağacının kabuğu beyazdır.
+cedar|The chest is made of cedar.|Sandık sedirden yapılmış.
+cypress|Cypress trees line the road.|Servi ağaçları yolu çevreler.
+redwood|Redwoods are the tallest trees.|Sekoyalar en uzun ağaçlardır.
+eucalyptus|Koalas eat eucalyptus leaves.|Koalalar okaliptüs yaprağı yer.
+mammal|A whale is a mammal.|Balina bir memelidir.
+reptile|A snake is a reptile.|Yılan bir sürüngendir.
+amphibian|A frog is an amphibian.|Kurbağa bir amfibidir.
+predator|The lion is a predator.|Aslan bir avcıdır.
+prey|The cat caught its prey.|Kedi avını yakaladı.
+herbivore|A cow is a herbivore.|İnek bir otoburdur.
+carnivore|A wolf is a carnivore.|Kurt bir etobur.
+omnivore|Humans are omnivores.|İnsanlar hepçildir.
+hibernation|Bears go into hibernation.|Ayılar kış uykusuna yatar.
+antler|The deer has large antlers.|Geyiğin büyük boynuzları var.
+tusk|The elephant has long tusks.|Filin uzun dişleri var.
+hoof|The horse lifted its hoof.|At toynağını kaldırdı.
+mane|The lion has a thick mane.|Aslanın gür bir yelesi var.
+fur|The cat has soft fur.|Kedinin yumuşak tüyleri var.
+gill|Fish breathe through gills.|Balıklar solungaçlarla nefes alır.
+talon|The eagle gripped with its talons.|Kartal pençeleriyle tuttu.
+larva|The larva becomes a butterfly.|Larva kelebeğe dönüşür.
+pupa|The pupa is inside a cocoon.|Pupa bir koza içindedir.
+cocoon|The cocoon hangs on a branch.|Koza bir dalda asılı.

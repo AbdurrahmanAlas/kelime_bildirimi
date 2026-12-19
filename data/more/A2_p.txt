@@ -1,0 +1,124 @@
+badminton|badminton|Badminton|We play badminton in the park.|Parkta badminton oynuyoruz.|Wir spielen Badminton im Park.
+bowling|bovling|Bowling|Let's go bowling tonight.|Bu akşam bovlinge gidelim.|Lass uns heute Abend Bowling spielen.
+fencing|eskrim|Fechten|Fencing needs quick feet.|Eskrim hızlı ayaklar ister.|Fechten braucht schnelle Füße.
+handball|hentbol|Handball|She plays handball for the school.|Okul için hentbol oynuyor.|Sie spielt Handball für die Schule.
+hockey|hokey|Hockey|He plays ice hockey.|Buz hokeyi oynuyor.|Er spielt Eishockey.
+javelin|cirit (mızrak)|Speerwurf|The javelin flew far.|Mızrak çok uzağa uçtu.|Der Speer flog weit.
+karate|karate|Karate|My brother learns karate.|Kardeşim karate öğreniyor.|Mein Bruder lernt Karate.
+rowing|kürek sporu|Rudern|Rowing is hard work.|Kürek sporu zor bir iştir.|Rudern ist harte Arbeit.
+rugby|ragbi|Rugby|Rugby is a rough game.|Ragbi sert bir oyundur.|Rugby ist ein hartes Spiel.
+sprint|sürat koşusu|Sprint|He won the sprint.|Sürat koşusunu o kazandı.|Er gewann den Sprint.
+triathlon|triatlon|Triathlon|She finished the triathlon.|Triatlonu bitirdi.|Sie beendete den Triathlon.
+weightlifting|halter|Gewichtheben|Weightlifting makes you strong.|Halter seni güçlü yapar.|Gewichtheben macht stark.
+goalkeeper|kaleci|Torwart|The goalkeeper saved the ball.|Kaleci topu kurtardı.|Der Torwart hielt den Ball.
+striker|forvet|Stürmer|The striker scored two goals.|Forvet iki gol attı.|Der Stürmer schoss zwei Tore.
+defender|defans|Verteidiger|The defender stopped him.|Defans onu durdurdu.|Der Verteidiger stoppte ihn.
+midfielder|orta saha oyuncusu|Mittelfeldspieler|The midfielder passed the ball.|Orta saha oyuncusu topu pasladı.|Der Mittelfeldspieler passte den Ball.
+offside|ofsayt|Abseits|The goal was offside.|Gol ofsaytti.|Das Tor war Abseits.
+tournament|turnuva|Turnier|Our team won the tournament.|Takımımız turnuvayı kazandı.|Unsere Mannschaft gewann das Turnier.
+trophy|kupa|Pokal|The captain lifted the trophy.|Kaptan kupayı kaldırdı.|Der Kapitän hob den Pokal hoch.
+relay|bayrak yarışı|Staffellauf|We won the relay.|Bayrak yarışını kazandık.|Wir gewannen den Staffellauf.
+pole vault|sırıkla atlama|Stabhochsprung|Pole vault needs great skill.|Sırıkla atlama büyük beceri ister.|Stabhochsprung erfordert großes Können.
+discus|disk atma|Diskuswurf|He throws the discus.|Disk atıyor.|Er wirft den Diskus.
+high jump|yüksek atlama|Hochsprung|She won the high jump.|Yüksek atlamayı o kazandı.|Sie gewann den Hochsprung.
+long jump|uzun atlama|Weitsprung|The long jump record is old.|Uzun atlama rekoru eski.|Der Weitsprungrekord ist alt.
+shot put|gülle atma|Kugelstoßen|Shot put needs strong arms.|Gülle atma güçlü kollar ister.|Kugelstoßen braucht starke Arme.
+warm-up|ısınma|Aufwärmen|Do a warm-up before running.|Koşmadan önce ısınma yap.|Mach vor dem Laufen ein Aufwärmen.
+stretching|esneme hareketi|Dehnen|Stretching helps your back.|Esneme hareketi sırtına yardım eder.|Dehnen hilft deinem Rücken.
+push-up|şınav|Liegestütz|I do twenty push-ups.|Yirmi şınav çekiyorum.|Ich mache zwanzig Liegestütze.
+sit-up|mekik|Sit-up|He does fifty sit-ups.|Elli mekik çekiyor.|Er macht fünfzig Sit-ups.
+treadmill|koşu bandı|Laufband|I run on the treadmill.|Koşu bandında koşuyorum.|Ich laufe auf dem Laufband.
+dumbbell|dambıl|Hantel|She lifts a heavy dumbbell.|Ağır bir dambıl kaldırıyor.|Sie hebt eine schwere Hantel.
+barbell|halter (çubuk)|Langhantel|He loads the barbell.|Halteri yüklüyor.|Er belädt die Langhantel.
+protein|protein|Protein|Eggs have a lot of protein.|Yumurtada çok protein var.|Eier haben viel Protein.
+cardio|kardiyo|Cardio|I do cardio three times a week.|Haftada üç kez kardiyo yapıyorum.|Ich mache dreimal pro Woche Cardio.
+stamina|dayanıklılık|Ausdauer|He has great stamina.|Çok iyi dayanıklılığı var.|Er hat große Ausdauer.
+endurance|dayanma gücü|Durchhaltevermögen|Marathon runners need endurance.|Maraton koşucuları dayanma gücüne ihtiyaç duyar.|Marathonläufer brauchen Durchhaltevermögen.
+flexibility|esneklik|Beweglichkeit|Yoga improves flexibility.|Yoga esnekliği artırır.|Yoga verbessert die Beweglichkeit.
+cello|çello|Cello|He plays the cello.|Çello çalıyor.|Er spielt Cello.
+clarinet|klarnet|Klarinette|The clarinet sounds soft.|Klarnet yumuşak ses çıkarır.|Die Klarinette klingt weich.
+saxophone|saksofon|Saxophon|She plays the saxophone in a band.|Bir grupta saksofon çalıyor.|Sie spielt Saxophon in einer Band.
+harp|arp|Harfe|The harp has many strings.|Arpın çok teli var.|Die Harfe hat viele Saiten.
+accordion|akordeon|Akkordeon|An old man plays the accordion.|Yaşlı bir adam akordeon çalıyor.|Ein alter Mann spielt Akkordeon.
+banjo|banjo|Banjo|He plays the banjo.|Banjo çalıyor.|Er spielt Banjo.
+ukulele|ukulele|Ukulele|I want to learn the ukulele.|Ukulele öğrenmek istiyorum.|Ich möchte Ukulele lernen.
+trombone|trombon|Posaune|The trombone is very loud.|Trombon çok gürültülü.|Die Posaune ist sehr laut.
+oboe|obua|Oboe|She studies the oboe.|Obua çalmayı öğreniyor.|Sie lernt Oboe.
+harmonica|mızıka|Mundharmonika|He plays the harmonica.|Mızıka çalıyor.|Er spielt Mundharmonika.
+conductor|orkestra şefi|Dirigent|The conductor raised his baton.|Şef çubuğunu kaldırdı.|Der Dirigent hob seinen Taktstock.
+soloist|solist|Solist|The soloist received applause.|Solist alkış aldı.|Der Solist bekam Applaus.
+lyrics|şarkı sözleri|Liedtext|I know all the lyrics.|Tüm şarkı sözlerini biliyorum.|Ich kenne den ganzen Liedtext.
+melody|melodi|Melodie|The melody is very sweet.|Melodi çok tatlı.|Die Melodie ist sehr süß.
+rhythm|ritim|Rhythmus|I love this rhythm.|Bu ritmi çok seviyorum.|Ich liebe diesen Rhythmus.
+chorus|nakarat|Refrain|Everyone sings the chorus.|Herkes nakaratı söylüyor.|Alle singen den Refrain.
+ballad|balad|Ballade|She sang a slow ballad.|Yavaş bir balad söyledi.|Sie sang eine langsame Ballade.
+opera|opera|Oper|We went to the opera.|Operaya gittik.|Wir gingen in die Oper.
+symphony|senfoni|Sinfonie|The symphony lasted an hour.|Senfoni bir saat sürdü.|Die Sinfonie dauerte eine Stunde.
+sonata|sonat|Sonate|She played a piano sonata.|Bir piyano sonatı çaldı.|Sie spielte eine Klaviersonate.
+jazz|caz|Jazz|He listens to jazz at night.|Geceleri caz dinler.|Er hört nachts Jazz.
+rap|rap|Rap|He writes rap songs.|Rap şarkıları yazıyor.|Er schreibt Rap-Songs.
+lullaby|ninni|Wiegenlied|She sang a lullaby to the baby.|Bebeğe bir ninni söyledi.|Sie sang dem Baby ein Wiegenlied.
+soundtrack|film müziği|Soundtrack|The soundtrack is beautiful.|Film müziği çok güzel.|Der Soundtrack ist wunderschön.
+amplifier|amfi|Verstärker|Turn up the amplifier.|Amfinin sesini aç.|Dreh den Verstärker auf.
+vinyl|plak|Schallplatte|My dad collects vinyl records.|Babam plak topluyor.|Mein Vater sammelt Schallplatten.
+playlist|çalma listesi|Playlist|I made a new playlist.|Yeni bir çalma listesi yaptım.|Ich habe eine neue Playlist erstellt.
+encore|bis (konser)|Zugabe|The crowd wanted an encore.|Kalabalık bis istedi.|Das Publikum wollte eine Zugabe.
+applause|alkış|Applaus|The applause was loud.|Alkış gürültülüydü.|Der Applaus war laut.
+rehearsal|prova|Probe|The rehearsal starts at five.|Prova beşte başlıyor.|Die Probe beginnt um fünf.
+backstage|sahne arkası|hinter der Bühne|She waited backstage.|Sahne arkasında bekledi.|Sie wartete hinter der Bühne.
+spotlight|spot ışığı|Scheinwerfer|The spotlight is on the singer.|Spot ışığı şarkıcının üstünde.|Der Scheinwerfer ist auf die Sängerin gerichtet.
+whisk|çırpıcı|Schneebesen|Use a whisk for the eggs.|Yumurtalar için çırpıcı kullan.|Nimm einen Schneebesen für die Eier.
+ladle|kepçe|Kelle|Serve the soup with a ladle.|Çorbayı kepçeyle servis et.|Serviere die Suppe mit einer Kelle.
+colander|süzgeç|Sieb|Drain the pasta in a colander.|Makarnayı süzgeçte süz.|Gieße die Nudeln im Sieb ab.
+grater|rende|Reibe|I need a grater for the cheese.|Peynir için bir renseye ihtiyacım var.|Ich brauche eine Reibe für den Käse.
+peeler|soyacak|Schäler|Use a peeler for the potatoes.|Patatesler için soyacak kullan.|Nimm einen Schäler für die Kartoffeln.
+rolling pin|oklava|Nudelholz|She rolls the dough with a rolling pin.|Hamuru oklavayla açıyor.|Sie rollt den Teig mit einem Nudelholz aus.
+cutting board|kesme tahtası|Schneidebrett|Cut the onion on the cutting board.|Soğanı kesme tahtasında kes.|Schneide die Zwiebel auf dem Schneidebrett.
+measuring cup|ölçü kabı|Messbecher|Fill the measuring cup with flour.|Ölçü kabını unla doldur.|Fülle den Messbecher mit Mehl.
+baking tray|fırın tepsisi|Backblech|Put the cookies on the baking tray.|Kurabiyeleri fırın tepsisine koy.|Leg die Kekse auf das Backblech.
+casserole|güveç|Auflauf|Mom made a vegetable casserole.|Annem sebzeli güveç yaptı.|Mama machte einen Gemüseauflauf.
+saucepan|sos tenceresi|Stielkasserolle|Heat the milk in a saucepan.|Sütü bir sos tenceresinde ısıt.|Erhitze die Milch in einer Stielkasserolle.
+frying pan|kızartma tavası|Bratpfanne|Heat the frying pan first.|Önce kızartma tavasını ısıt.|Erhitze zuerst die Bratpfanne.
+pressure cooker|düdüklü tencere|Schnellkochtopf|The pressure cooker saves time.|Düdüklü tencere zaman kazandırır.|Der Schnellkochtopf spart Zeit.
+simmer|kısık ateşte pişirmek|köcheln|Let the soup simmer.|Çorbayı kısık ateşte pişir.|Lass die Suppe köcheln.
+sauté|sote etmek|anbraten|Sauté the onions in butter.|Soğanları tereyağında sotele.|Brate die Zwiebeln in Butter an.
+marinate|marine etmek|marinieren|Marinate the chicken overnight.|Tavuğu bir gece marine et.|Mariniere das Hähnchen über Nacht.
+fry|kızartmak|braten|Fry the eggs for two minutes.|Yumurtaları iki dakika kızart.|Brate die Eier zwei Minuten.
+poach|haşlamak (yumurta)|pochieren|Poach the egg in hot water.|Yumurtayı sıcak suda haşla.|Pochiere das Ei in heißem Wasser.
+knead|yoğurmak|kneten|Knead the dough for ten minutes.|Hamuru on dakika yoğur.|Knete den Teig zehn Minuten lang.
+dice|küp küp doğramak|würfeln|Dice the tomatoes.|Domatesleri küp küp doğra.|Würfle die Tomaten.
+mince|kıymak|hacken|Mince the garlic finely.|Sarımsağı ince kıy.|Hacke den Knoblauch fein.
+grate|rendelemek|reiben|Grate some cheese on top.|Üstüne biraz peynir rendele.|Reibe etwas Käse darüber.
+glaze|sır (yemek)|glasieren|Glaze the cake with sugar.|Kekin üstüne şekerli sır sür.|Glasiere den Kuchen mit Zucker.
+garnish|süslemek (yemek)|garnieren|Garnish the dish with parsley.|Yemeği maydanozla süsle.|Garniere das Gericht mit Petersilie.
+seasoning|baharat karışımı|Gewürz|Add some seasoning to the meat.|Ete biraz baharat ekle.|Gib etwas Gewürz an das Fleisch.
+broth|et suyu|Brühe|The broth smells good.|Et suyu güzel kokuyor.|Die Brühe riecht gut.
+gravy|et sosu|Soße (Bratensoße)|Pour the gravy over the meat.|Et sosunu etin üstüne dök.|Gieß die Soße über das Fleisch.
+pastry|hamur işi|Gebäck|The bakery sells fresh pastry.|Fırın taze hamur işi satıyor.|Die Bäckerei verkauft frisches Gebäck.
+tart|turta|Törtchen|She baked an apple tart.|Elmalı bir turta pişirdi.|Sie backte ein Apfeltörtchen.
+custard|muhallebi|Pudding|We had custard for dessert.|Tatlı olarak muhallebi yedik.|Zum Nachtisch gab es Pudding.
+caramel|karamel|Karamell|I love caramel ice cream.|Karamelli dondurmayı çok severim.|Ich liebe Karamelleis.
+meringue|beze|Baiser|The meringue is very sweet.|Beze çok tatlı.|Das Baiser ist sehr süß.
+sorbet|sorbe|Sorbet|Lemon sorbet is refreshing.|Limonlu sorbe ferahlatıcıdır.|Zitronensorbet ist erfrischend.
+truffle|trüf|Trüffel|He gave me a chocolate truffle.|Bana bir çikolatalı trüf verdi.|Er gab mir eine Schokoladentrüffel.
+brownie|brownie|Brownie|I baked brownies yesterday.|Dün brownie pişirdim.|Ich habe gestern Brownies gebacken.
+cupcake|kek (küçük)|Cupcake|The cupcake has pink cream.|Kekin üstünde pembe krema var.|Der Cupcake hat rosa Creme.
+doughnut|donut|Krapfen|I ate a doughnut at the cafe.|Kafede bir donut yedim.|Ich aß in dem Café einen Krapfen.
+baguette|baget|Baguette|He bought a fresh baguette.|Taze bir baget aldı.|Er kaufte ein frisches Baguette.
+bagel|simit (Amerikan)|Bagel|I had a bagel with cream cheese.|Krem peynirli bir simit yedim.|Ich aß einen Bagel mit Frischkäse.
+tortilla|tortilla|Tortilla|She wrapped the meat in a tortilla.|Eti tortillaya sardı.|Sie wickelte das Fleisch in eine Tortilla.
+pita|pita|Pita|We ate pita with hummus.|Humusla pita yedik.|Wir aßen Pita mit Hummus.
+flatbread|yassı ekmek|Fladenbrot|The flatbread is still warm.|Yassı ekmek hâlâ sıcak.|Das Fladenbrot ist noch warm.
+couscous|kuskus|Couscous|We had couscous with vegetables.|Sebzeli kuskus yedik.|Wir aßen Couscous mit Gemüse.
+risotto|risotto|Risotto|The risotto is creamy.|Risotto kremsi.|Das Risotto ist cremig.
+sushi|suşi|Sushi|I eat sushi once a week.|Haftada bir suşi yerim.|Ich esse einmal pro Woche Sushi.
+kebab|kebap|Kebab|He ordered a chicken kebab.|Tavuk kebabı sipariş etti.|Er bestellte einen Hähnchenkebab.
+falafel|falafel|Falafel|Falafel is made of chickpeas.|Falafel nohuttan yapılır.|Falafel wird aus Kichererbsen gemacht.
+hummus|humus|Hummus|I like hummus with bread.|Ekmekle humus severim.|Ich mag Hummus mit Brot.
+curry|körili yemek|Curry|The curry is very spicy.|Körili yemek çok acı.|Das Curry ist sehr scharf.
+tofu|tofu|Tofu|She cooks tofu with vegetables.|Sebzelerle tofu pişiriyor.|Sie kocht Tofu mit Gemüse.
+quinoa|kinoa|Quinoa|Quinoa is healthy food.|Kinoa sağlıklı bir yiyecektir.|Quinoa ist gesundes Essen.
+lentil|mercimek|Linse|Lentil soup is my favorite.|Mercimek çorbası favorimdir.|Linsensuppe ist mein Lieblingsessen.
+chickpea|nohut|Kichererbse|Chickpeas are rich in protein.|Nohut protein bakımından zengindir.|Kichererbsen sind reich an Protein.
+oatmeal|yulaf ezmesi|Haferbrei|He eats oatmeal for breakfast.|Kahvaltıda yulaf ezmesi yer.|Er isst Haferbrei zum Frühstück.
+granola|granola|Granola|I add granola to my yogurt.|Yoğurduma granola ekliyorum.|Ich gebe Granola in meinen Joghurt.

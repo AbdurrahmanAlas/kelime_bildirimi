@@ -1,0 +1,130 @@
+canvas|The artist painted on canvas.|Sanatçı tuvale resim yaptı.
+easel|The easel stands by the window.|Şövale pencerenin yanında duruyor.
+palette|She mixed colors on the palette.|Renkleri paletin üstünde karıştırdı.
+sketch|He made a quick sketch.|Hızlıca bir taslak çizdi.
+portrait|The portrait hangs in the hall.|Portre salonda asılı.
+landscape painting|I bought a landscape painting.|Bir manzara resmi aldım.
+still life|The still life shows fruit.|Natürmortta meyveler var.
+watercolor|She paints in watercolor.|Suluboya ile resim yapar.
+charcoal|He draws with charcoal.|Kömür kalemle çiziyor.
+pottery|We took a pottery class.|Çömlekçilik kursuna gittik.
+mosaic|The floor has a Roman mosaic.|Zeminde bir Roma mozaiği var.
+graffiti|Graffiti covers the wall.|Duvarı duvar yazıları kaplıyor.
+engraving|The ring has an engraving inside.|Yüzüğün içinde bir gravür var.
+collage|The children made a collage.|Çocuklar bir kolaj yaptı.
+masterpiece|The painting is a masterpiece.|Resim bir başyapıt.
+brushstroke|Each brushstroke is careful.|Her fırça darbesi özenli.
+abstract art|I do not understand abstract art.|Soyut sanatı anlamıyorum.
+impressionism|Monet belongs to impressionism.|Monet izlenimciliğe aittir.
+renaissance|The Renaissance began in Italy.|Rönesans İtalya'da başladı.
+restoration|The restoration took three years.|Restorasyon üç yıl sürdü.
+boarding pass|Show your boarding pass.|Biniş kartını göster.
+check-in desk|The check-in desk is on the left.|Check-in masası solda.
+layover|We have a two-hour layover.|İki saatlik aktarma bekleyişimiz var.
+carry-on|My carry-on is small.|El bagajım küçük.
+baggage claim|Meet me at baggage claim.|Beni bagaj teslimde bekle.
+departure lounge|We waited in the departure lounge.|Gidiş salonunda bekledik.
+runway|The plane is on the runway.|Uçak pistte.
+cockpit|The pilot sits in the cockpit.|Pilot kokpitte oturuyor.
+turbulence|There was strong turbulence.|Şiddetli türbülans vardı.
+backpacker|The backpacker slept in a hostel.|Sırt çantalı gezgin bir pansiyonda uyudu.
+tourist guide|The tourist guide spoke English.|Turist rehberi İngilizce konuştu.
+round trip|A round trip costs more.|Gidiş dönüş daha pahalı.
+one-way ticket|I bought a one-way ticket.|Tek yön bilet aldım.
+timetable|Check the bus timetable.|Otobüs tarifesine bak.
+sleeper|We booked a sleeper to Istanbul.|İstanbul'a yataklı vagon ayırttık.
+cruise ship|The cruise ship left the port.|Yolcu gemisi limandan ayrıldı.
+gondola|They rode in a gondola.|Bir gondola bindiler.
+cable car|The cable car goes up the mountain.|Teleferik dağa çıkıyor.
+hot-air balloon|We flew in a hot-air balloon.|Sıcak hava balonuyla uçtuk.
+caravan|They travel in a caravan.|Karavanla seyahat ediyorlar.
+roadside|We stopped at the roadside.|Yol kenarında durduk.
+toll road|This is a toll road.|Bu ücretli bir yol.
+rest area|Let's stop at the next rest area.|Bir sonraki dinlenme tesisinde duralım.
+speed limit|The speed limit is fifty.|Hız sınırı elli.
+zebra crossing|Cross at the zebra crossing.|Yaya geçidinden karşıya geç.
+denim|The jacket is made of denim.|Ceket kot kumaşından yapılmış.
+velvet|The curtains are velvet.|Perdeler kadife.
+linen|Linen is cool in summer.|Keten yazın serindir.
+corduroy|He wears corduroy trousers.|Fitilli kadife pantolon giyiyor.
+satin|She wore a satin dress.|Saten bir elbise giydi.
+lace|The dress has white lace.|Elbisede beyaz dantel var.
+polyester|This shirt is polyester.|Bu gömlek polyester.
+nylon|The bag is made of nylon.|Çanta naylondan yapılmış.
+fleece|I wear a fleece in autumn.|Sonbaharda polar giyerim.
+tweed|He has a tweed jacket.|Tüvit bir ceketi var.
+cashmere|Her scarf is cashmere.|Atkısı kaşmir.
+hem|Fix the hem of the skirt.|Eteğin ucunu düzelt.
+collar|The shirt has a white collar.|Gömleğin beyaz bir yakası var.
+cuff|The cuff is dirty.|Kol ağzı kirli.
+lining|The coat has a warm lining.|Montun sıcak bir astarı var.
+stitch|Take a stitch here.|Buraya bir dikiş at.
+embroidery|She loves embroidery.|Nakışı çok seviyor.
+checkered|He wears a checkered shirt.|Ekose bir gömlek giyiyor.
+polka dot|She has a polka dot dress.|Puantiyeli bir elbisesi var.
+plaid|The blanket is plaid.|Battaniye kareli.
+waistcoat|He wears a waistcoat.|Yelek giyiyor.
+blazer|Her blazer is navy blue.|Blazer ceketi lacivert.
+cardigan|Put on your cardigan.|Hırkanı giy.
+hoodie|He wears a black hoodie.|Siyah kapüşonlu sweatshirt giyiyor.
+overalls|The mechanic wears overalls.|Tamirci tulum giyiyor.
+leggings|She wears leggings to the gym.|Spor salonuna tayt giyiyor.
+shorts|I wear shorts in summer.|Yazın şort giyerim.
+tracksuit|He wears a blue tracksuit.|Mavi bir eşofman giyiyor.
+bikini|She packed a bikini.|Bir bikini koydu.
+apron|Put on an apron.|Bir önlük tak.
+bow tie|He wore a bow tie to the party.|Partiye papyon taktı.
+cufflink|He lost a cufflink.|Bir kol düğmesini kaybetti.
+beret|She wears a red beret.|Kırmızı bir bere takıyor.
+bonnet|The baby wears a bonnet.|Bebek bir başlık takıyor.
+cape|The hero wears a red cape.|Kahraman kırmızı bir pelerin giyer.
+poncho|I bought a poncho for the rain.|Yağmur için bir panço aldım.
+kimono|She wore a silk kimono.|İpek bir kimono giydi.
+sari|The woman wears a red sari.|Kadın kırmızı bir sari giyiyor.
+turban|He wore a white turban.|Beyaz bir sarık taktı.
+brick|The wall is made of brick.|Duvar tuğladan yapılmış.
+cement|Mix the cement with water.|Çimentoyu suyla karıştır.
+concrete block|They stacked concrete blocks.|Beton blokları üst üste dizdiler.
+plaster|The plaster is still wet.|Sıva hâlâ ıslak.
+scaffolding|Scaffolding surrounds the building.|İskele binayı çevreliyor.
+bulldozer|The bulldozer cleared the land.|Buldozer araziyi temizledi.
+crane|A crane lifts the beam.|Vinç kirişi kaldırıyor.
+excavator|The excavator digs the hole.|Ekskavatör çukuru kazıyor.
+cement mixer|The cement mixer is loud.|Beton mikseri gürültülü.
+girder|The girder holds the roof.|Çelik kiriş çatıyı taşır.
+arch|The bridge has three arches.|Köprünün üç kemeri var.
+dome|The mosque has a big dome.|Caminin büyük bir kubbesi var.
+tile roof|The house has a tile roof.|Evin kiremit çatısı var.
+skylight|The skylight lets in light.|Çatı penceresi ışık alır.
+window sill|The cat sits on the window sill.|Kedi pencere eşiğinde oturuyor.
+doorframe|He hit his head on the doorframe.|Kapı çerçevesine kafasını çarptı.
+latch|Close the latch.|Mandalı kapat.
+bolt|Tighten the bolt.|Cıvatayı sık.
+screwdriver|I need a screwdriver.|Bir tornavidaya ihtiyacım var.
+pliers|Hold it with the pliers.|Kerpetenle tut.
+saw blade|The saw blade is sharp.|Testere bıçağı keskin.
+chisel|He carved the wood with a chisel.|Keskiyle ahşabı oydu.
+sandpaper|Rub it with sandpaper.|Zımparayla ov.
+paintbrush|Wash the paintbrush after use.|Boya fırçasını kullandıktan sonra yıka.
+roller|Use a roller for the wall.|Duvar için boya rulosu kullan.
+toolbox|The toolbox is in the garage.|Alet çantası garajda.
+tape measure|Use a tape measure.|Şerit metre kullan.
+spirit level|Check it with the spirit level.|Su terazisiyle kontrol et.
+workbench|He works at the workbench.|Tezgahta çalışıyor.
+vise|Fix the board in the vise.|Tahtayı mengeneye sabitle.
+semester|The semester starts in September.|Dönem eylülde başlıyor.
+lecture hall|The lecture hall was full.|Amfi doluydu.
+quiz|We have a quiz today.|Bugün bir kısa sınavımız var.
+midterm|The midterm is on Monday.|Ara sınav pazartesi.
+graduation|Graduation is in June.|Mezuniyet haziranda.
+lab coat|She wears a white lab coat.|Beyaz bir laboratuvar önlüğü giyiyor.
+test tube|Pour it into the test tube.|Deney tüpüne dök.
+beaker|Fill the beaker with water.|Beheri suyla doldur.
+flask|The flask is on the table.|Erlenmayer masanın üstünde.
+bunsen burner|Light the Bunsen burner.|Bunsen bekini yak.
+periodic table|Learn the periodic table.|Periyodik tabloyu öğren.
+whiteboard|The teacher writes on the whiteboard.|Öğretmen beyaz tahtaya yazıyor.
+projector|The projector is not working.|Projeksiyon çalışmıyor.
+flashcard|I study with flashcards.|Bilgi kartlarıyla çalışıyorum.
+bookmark|I use a bookmark.|Ayraç kullanıyorum.
+library card|Show your library card.|Kütüphane kartını göster.

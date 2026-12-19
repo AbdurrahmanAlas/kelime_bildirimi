@@ -1,0 +1,115 @@
+cardiology|kardiyoloji|Kardiologie|She studies cardiology.|Kardiyoloji okuyor.|Sie studiert Kardiologie.
+ceramics|seramik|Keramik|He teaches ceramics.|Seramik dersi veriyor.|Er unterrichtet Keramik.
+dermatology|dermatoloji|Dermatologie|Dermatology treats skin problems.|Dermatoloji cilt sorunlarını tedavi eder.|Die Dermatologie behandelt Hautprobleme.
+embryo|embriyo|Embryo|The embryo grows quickly.|Embriyo hızla büyür.|Der Embryo wächst schnell.
+entomology|böcek bilimi|Entomologie|Entomology is the study of insects.|Böcek bilimi böceklerin incelenmesidir.|Entomologie ist die Lehre von den Insekten.
+forensics|adli bilim|Kriminaltechnik|Forensics solved the case.|Adli bilim davayı çözdü.|Die Kriminaltechnik löste den Fall.
+genetics|genetik|Genetik|Genetics explains many diseases.|Genetik birçok hastalığı açıklar.|Die Genetik erklärt viele Krankheiten.
+geometry|geometri|Geometrie|We have geometry class today.|Bugün geometri dersimiz var.|Heute haben wir Geometrieunterricht.
+hydrology|hidroloji|Hydrologie|Hydrology studies water systems.|Hidroloji su sistemlerini inceler.|Die Hydrologie erforscht Wassersysteme.
+immunology|bağışıklık bilimi|Immunologie|She works in immunology.|Bağışıklık biliminde çalışıyor.|Sie arbeitet in der Immunologie.
+linguistics|dilbilim|Linguistik|He studies linguistics.|Dilbilim okuyor.|Er studiert Linguistik.
+mathematics|matematik (bilim)|Mathematik|Mathematics is a universal language.|Matematik evrensel bir dildir.|Mathematik ist eine universelle Sprache.
+meteorology|meteoroloji|Meteorologie|Meteorology predicts the weather.|Meteoroloji hava durumunu tahmin eder.|Die Meteorologie sagt das Wetter voraus.
+microbiology|mikrobiyoloji|Mikrobiologie|Microbiology looks at tiny organisms.|Mikrobiyoloji küçük organizmalara bakar.|Die Mikrobiologie untersucht winzige Organismen.
+mythology|mitoloji|Mythologie|I love Greek mythology.|Yunan mitolojisini severim.|Ich liebe die griechische Mythologie.
+neurology|nöroloji|Neurologie|Neurology deals with the brain.|Nöroloji beyinle ilgilenir.|Die Neurologie befasst sich mit dem Gehirn.
+oceanography|okyanus bilimi|Ozeanographie|Oceanography maps the sea floor.|Okyanus bilimi deniz tabanını haritalar.|Die Ozeanographie kartiert den Meeresboden.
+oncology|onkoloji|Onkologie|He works in oncology.|Onkolojide çalışıyor.|Er arbeitet in der Onkologie.
+optics|optik|Optik|Optics explains how lenses work.|Optik merceklerin nasıl çalıştığını açıklar.|Die Optik erklärt, wie Linsen funktionieren.
+paleontology|paleontoloji|Paläontologie|Paleontology studies fossils.|Paleontoloji fosilleri inceler.|Die Paläontologie erforscht Fossilien.
+pathology|patoloji|Pathologie|Pathology finds the cause of disease.|Patoloji hastalığın nedenini bulur.|Die Pathologie findet die Ursache der Krankheit.
+pediatrics|çocuk sağlığı|Kinderheilkunde|She specializes in pediatrics.|Çocuk sağlığında uzmanlaştı.|Sie ist auf Kinderheilkunde spezialisiert.
+physiology|fizyoloji|Physiologie|Physiology is about how bodies work.|Fizyoloji bedenlerin nasıl çalıştığıyla ilgilidir.|Die Physiologie handelt davon, wie Körper funktionieren.
+psychiatry|psikiyatri|Psychiatrie|Psychiatry helps with mental illness.|Psikiyatri ruhsal hastalıklara yardım eder.|Die Psychiatrie hilft bei psychischen Krankheiten.
+sociology|sosyoloji|Soziologie|Sociology studies society.|Sosyoloji toplumu inceler.|Die Soziologie erforscht die Gesellschaft.
+taxonomy|sınıflandırma bilimi|Taxonomie|Taxonomy groups living things.|Sınıflandırma bilimi canlıları gruplar.|Die Taxonomie ordnet Lebewesen in Gruppen.
+toxicology|toksikoloji|Toxikologie|Toxicology studies poisons.|Toksikoloji zehirleri inceler.|Die Toxikologie untersucht Gifte.
+urology|üroloji|Urologie|Urology treats the urinary system.|Üroloji idrar yollarını tedavi eder.|Die Urologie behandelt die Harnwege.
+algebra|cebir|Algebra|Algebra uses letters for numbers.|Cebir sayılar için harf kullanır.|Algebra benutzt Buchstaben für Zahlen.
+calculus|analiz (matematik)|Analysis|He is learning calculus.|Analiz öğreniyor.|Er lernt Analysis.
+equation|denklem|Gleichung|Solve this equation.|Bu denklemi çöz.|Löse diese Gleichung.
+integer|tam sayı|ganze Zahl|Five is an integer.|Beş bir tam sayıdır.|Fünf ist eine ganze Zahl.
+probability|olasılık|Wahrscheinlichkeit|The probability of rain is low.|Yağmur olasılığı düşük.|Die Regenwahrscheinlichkeit ist gering.
+triangle|üçgen|Dreieck|A triangle has three sides.|Üçgenin üç kenarı vardır.|Ein Dreieck hat drei Seiten.
+rectangle|dikdörtgen|Rechteck|The table is a rectangle.|Masa bir dikdörtgen.|Der Tisch ist ein Rechteck.
+hexagon|altıgen|Sechseck|A hexagon has six sides.|Altıgenin altı kenarı vardır.|Ein Sechseck hat sechs Seiten.
+pentagon|beşgen|Fünfeck|Draw a pentagon.|Bir beşgen çiz.|Zeichne ein Fünfeck.
+cylinder|silindir|Zylinder|A can is a cylinder.|Konserve kutusu bir silindirdir.|Eine Dose ist ein Zylinder.
+cube|küp|Würfel|A cube has six faces.|Küpün altı yüzü vardır.|Ein Würfel hat sechs Flächen.
+radius|yarıçap|Radius|The radius is five centimeters.|Yarıçap beş santimetre.|Der Radius beträgt fünf Zentimeter.
+perimeter|çevre (uzunluk)|Umfang|Measure the perimeter of the field.|Tarlanın çevresini ölç.|Miss den Umfang des Feldes.
+circumference|daire çevresi|Kreisumfang|Find the circumference of the circle.|Dairenin çevresini bul.|Finde den Umfang des Kreises.
+vertical|dikey|vertikal|Draw a vertical line.|Dikey bir çizgi çiz.|Zeichne eine vertikale Linie.
+horizontal|yatay|horizontal|The bar is horizontal.|Çubuk yatay.|Die Stange ist horizontal.
+diagonal|çapraz|diagonal|Cut the paper on the diagonal.|Kağıdı çapraz kes.|Schneide das Papier diagonal.
+atom|atom|Atom|An atom is very small.|Atom çok küçüktür.|Ein Atom ist sehr klein.
+electron|elektron|Elektron|An electron has a negative charge.|Elektron negatif yüklüdür.|Ein Elektron hat eine negative Ladung.
+proton|proton|Proton|A proton has a positive charge.|Proton pozitif yüklüdür.|Ein Proton hat eine positive Ladung.
+neutron|nötron|Neutron|A neutron has no charge.|Nötronun yükü yoktur.|Ein Neutron hat keine Ladung.
+nucleus|çekirdek|Kern|The nucleus is at the center.|Çekirdek merkezdedir.|Der Kern liegt im Zentrum.
+particle|parçacık|Teilchen|Dust is made of tiny particles.|Toz küçük parçacıklardan oluşur.|Staub besteht aus winzigen Teilchen.
+voltage|voltaj|Spannung|The voltage is too high.|Voltaj çok yüksek.|Die Spannung ist zu hoch.
+resistance|direnç|Widerstand|Wire has electrical resistance.|Telin elektrik direnci vardır.|Draht hat elektrischen Widerstand.
+velocity|hız (yönlü)|Geschwindigkeit|Calculate the velocity of the car.|Arabanın hızını hesapla.|Berechne die Geschwindigkeit des Autos.
+acceleration|ivme|Beschleunigung|The acceleration is constant.|İvme sabit.|Die Beschleunigung ist konstant.
+magnetism|manyetizma|Magnetismus|Magnetism attracts iron.|Manyetizma demiri çeker.|Magnetismus zieht Eisen an.
+hydrogen|hidrojen|Wasserstoff|Water contains hydrogen.|Su hidrojen içerir.|Wasser enthält Wasserstoff.
+nitrogen|azot|Stickstoff|Air is mostly nitrogen.|Havanın çoğu azottur.|Luft besteht größtenteils aus Stickstoff.
+helium|helyum|Helium|Balloons float with helium.|Balonlar helyumla yükselir.|Ballons schweben mit Helium.
+mercury|cıva|Quecksilber|Mercury is a liquid metal.|Cıva sıvı bir metaldir.|Quecksilber ist ein flüssiges Metall.
+sulfur|kükürt|Schwefel|Sulfur has a strong smell.|Kükürdün keskin bir kokusu var.|Schwefel hat einen starken Geruch.
+calcium|kalsiyum|Kalzium|Milk contains calcium.|Süt kalsiyum içerir.|Milch enthält Kalzium.
+sodium|sodyum|Natrium|Salt contains sodium.|Tuz sodyum içerir.|Salz enthält Natrium.
+chlorine|klor|Chlor|The pool has too much chlorine.|Havuzda çok fazla klor var.|Im Pool ist zu viel Chlor.
+copper|bakır|Kupfer|Copper conducts electricity.|Bakır elektriği iletir.|Kupfer leitet Strom.
+zinc|çinko|Zink|Zinc protects iron from rust.|Çinko demiri paslanmaktan korur.|Zink schützt Eisen vor Rost.
+aluminum|alüminyum|Aluminium|The can is made of aluminum.|Kutu alüminyumdan yapılmış.|Die Dose besteht aus Aluminium.
+titanium|titanyum|Titan|The frame is made of titanium.|Çerçeve titanyumdan yapılmış.|Der Rahmen besteht aus Titan.
+uranium|uranyum|Uran|Uranium is used in power plants.|Uranyum santrallerde kullanılır.|Uran wird in Kraftwerken verwendet.
+plutonium|plütonyum|Plutonium|Plutonium is very dangerous.|Plütonyum çok tehlikelidir.|Plutonium ist sehr gefährlich.
+alloy|alaşım|Legierung|Bronze is an alloy.|Bronz bir alaşımdır.|Bronze ist eine Legierung.
+mixture|karışım|Gemisch|Stir the mixture well.|Karışımı iyice karıştır.|Rühre das Gemisch gut um.
+acid|asit|Säure|Lemon juice contains acid.|Limon suyu asit içerir.|Zitronensaft enthält Säure.
+alkali|baz|Lauge|Soap is an alkali.|Sabun bir bazdır.|Seife ist eine Lauge.
+combustion|yanma|Verbrennung|Combustion needs oxygen.|Yanma oksijen gerektirir.|Verbrennung braucht Sauerstoff.
+evaporation|buharlaşma|Verdunstung|Evaporation dries the puddle.|Buharlaşma su birikintisini kurutur.|Die Verdunstung trocknet die Pfütze.
+condensation|yoğuşma|Kondensation|Condensation forms on the window.|Camda yoğuşma oluşur.|Am Fenster bildet sich Kondenswasser.
+chlorophyll|klorofil|Chlorophyll|Chlorophyll makes leaves green.|Klorofil yaprakları yeşil yapar.|Chlorophyll macht Blätter grün.
+pollen|polen|Pollen|Bees collect pollen.|Arılar polen toplar.|Bienen sammeln Pollen.
+fungus|mantar (küf)|Pilz (Schimmel)|A fungus grows on bread.|Ekmekte bir küf büyüyor.|Auf dem Brot wächst ein Pilz.
+algae|yosun|Algen|Algae turn the pond green.|Yosun gölü yeşile çevirir.|Algen färben den Teich grün.
+moss|yosun (kara)|Moos|Moss grows on the rocks.|Kayalarda yosun büyür.|Moos wächst auf den Felsen.
+fern|eğrelti otu|Farn|Ferns like shade.|Eğrelti otları gölgeyi sever.|Farne mögen Schatten.
+bamboo|bambu|Bambus|Pandas eat bamboo.|Pandalar bambu yer.|Pandas fressen Bambus.
+orchid|orkide|Orchidee|She grows orchids.|Orkide yetiştiriyor.|Sie züchtet Orchideen.
+lily|zambak|Lilie|The lily smells sweet.|Zambak tatlı kokuyor.|Die Lilie duftet süß.
+jasmine|yasemin|Jasmin|Jasmine tea is popular.|Yasemin çayı popülerdir.|Jasmintee ist beliebt.
+violet|menekşe|Veilchen|A violet grows by the path.|Patikanın kenarında bir menekşe büyüyor.|Am Weg wächst ein Veilchen.
+ivy|sarmaşık|Efeu|Ivy covers the wall.|Sarmaşık duvarı kaplıyor.|Efeu bedeckt die Wand.
+maple|akçaağaç|Ahorn|The maple leaves turn red.|Akçaağaç yaprakları kızarır.|Die Ahornblätter werden rot.
+willow|söğüt|Weide|A willow grows by the river.|Nehrin kenarında bir söğüt büyür.|Eine Weide wächst am Fluss.
+birch|huş ağacı|Birke|Birch bark is white.|Huş ağacının kabuğu beyazdır.|Birkenrinde ist weiß.
+cedar|sedir|Zeder|The chest is made of cedar.|Sandık sedirden yapılmış.|Die Truhe besteht aus Zedernholz.
+cypress|servi|Zypresse|Cypress trees line the road.|Servi ağaçları yolu çevreler.|Zypressen säumen die Straße.
+redwood|sekoya|Mammutbaum|Redwoods are the tallest trees.|Sekoyalar en uzun ağaçlardır.|Mammutbäume sind die höchsten Bäume.
+eucalyptus|okaliptüs|Eukalyptus|Koalas eat eucalyptus leaves.|Koalalar okaliptüs yaprağı yer.|Koalas fressen Eukalyptusblätter.
+mammal|memeli|Säugetier|A whale is a mammal.|Balina bir memelidir.|Ein Wal ist ein Säugetier.
+reptile|sürüngen|Reptil|A snake is a reptile.|Yılan bir sürüngendir.|Eine Schlange ist ein Reptil.
+amphibian|amfibi|Amphibie|A frog is an amphibian.|Kurbağa bir amfibidir.|Ein Frosch ist eine Amphibie.
+predator|avcı hayvan|Raubtier|The lion is a predator.|Aslan bir avcıdır.|Der Löwe ist ein Raubtier.
+prey|av hayvanı|Beute|The cat caught its prey.|Kedi avını yakaladı.|Die Katze fing ihre Beute.
+herbivore|otobur|Pflanzenfresser|A cow is a herbivore.|İnek bir otoburdur.|Eine Kuh ist ein Pflanzenfresser.
+carnivore|etobur|Fleischfresser|A wolf is a carnivore.|Kurt bir etobur.|Ein Wolf ist ein Fleischfresser.
+omnivore|hepçil|Allesfresser|Humans are omnivores.|İnsanlar hepçildir.|Menschen sind Allesfresser.
+hibernation|kış uykusu|Winterschlaf|Bears go into hibernation.|Ayılar kış uykusuna yatar.|Bären gehen in den Winterschlaf.
+antler|geyik boynuzu|Geweih|The deer has large antlers.|Geyiğin büyük boynuzları var.|Der Hirsch hat ein großes Geweih.
+tusk|fildişi|Stoßzahn|The elephant has long tusks.|Filin uzun dişleri var.|Der Elefant hat lange Stoßzähne.
+hoof|toynak|Huf|The horse lifted its hoof.|At toynağını kaldırdı.|Das Pferd hob den Huf.
+mane|yele|Mähne|The lion has a thick mane.|Aslanın gür bir yelesi var.|Der Löwe hat eine dichte Mähne.
+fur|kürk|Fell|The cat has soft fur.|Kedinin yumuşak tüyleri var.|Die Katze hat weiches Fell.
+gill|solungaç|Kieme|Fish breathe through gills.|Balıklar solungaçlarla nefes alır.|Fische atmen durch Kiemen.
+talon|pençe (kuş)|Kralle|The eagle gripped with its talons.|Kartal pençeleriyle tuttu.|Der Adler packte mit seinen Krallen zu.
+larva|larva|Larve|The larva becomes a butterfly.|Larva kelebeğe dönüşür.|Die Larve wird zu einem Schmetterling.
+pupa|pupa|Puppe|The pupa is inside a cocoon.|Pupa bir koza içindedir.|Die Puppe steckt in einem Kokon.
+cocoon|koza|Kokon|The cocoon hangs on a branch.|Koza bir dalda asılı.|Der Kokon hängt an einem Ast.

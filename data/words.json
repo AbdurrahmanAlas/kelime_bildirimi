@@ -47255,5 +47255,3011 @@
   "en": "turpitude",
   "de": "Verworfenheit",
   "level": "C2"
+ },
+ {
+  "tr": "okçuluk",
+  "en": "archery",
+  "de": "Bogenschießen",
+  "level": "A2"
+ },
+ {
+  "tr": "mangal partisi",
+  "en": "barbecue",
+  "de": "Grillfest",
+  "level": "A2"
+ },
+ {
+  "tr": "reklam panosu",
+  "en": "billboard",
+  "de": "Werbetafel",
+  "level": "A2"
+ },
+ {
+  "tr": "kar fırtınası",
+  "en": "blizzard",
+  "de": "Schneesturm",
+  "level": "A2"
+ },
+ {
+  "tr": "şenlik ateşi",
+  "en": "bonfire",
+  "de": "Lagerfeuer",
+  "level": "A2"
+ },
+ {
+  "tr": "buket",
+  "en": "bouquet",
+  "de": "Blumenstrauß",
+  "level": "A2"
+ },
+ {
+  "tr": "kafeterya",
+  "en": "cafeteria",
+  "de": "Kantine",
+  "level": "A2"
+ },
+ {
+  "tr": "kano",
+  "en": "canoe",
+  "de": "Kanu",
+  "level": "A2"
+ },
+ {
+  "tr": "kumarhane",
+  "en": "casino",
+  "de": "Kasino",
+  "level": "A2"
+ },
+ {
+  "tr": "baca",
+  "en": "chimney",
+  "de": "Schornstein",
+  "level": "A2"
+ },
+ {
+  "tr": "tarçın",
+  "en": "cinnamon",
+  "de": "Zimt",
+  "level": "A2"
+ },
+ {
+  "tr": "sirk",
+  "en": "circus",
+  "de": "Zirkus",
+  "level": "A2"
+ },
+ {
+  "tr": "kokteyl",
+  "en": "cocktail",
+  "de": "Cocktail",
+  "level": "A2"
+ },
+ {
+  "tr": "konfeti",
+  "en": "confetti",
+  "de": "Konfetti",
+  "level": "A2"
+ },
+ {
+  "tr": "krater",
+  "en": "crater",
+  "de": "Krater",
+  "level": "A2"
+ },
+ {
+  "tr": "kruvasan",
+  "en": "croissant",
+  "de": "Croissant",
+  "level": "A2"
+ },
+ {
+  "tr": "karahindiba",
+  "en": "dandelion",
+  "de": "Löwenzahn",
+  "level": "A2"
+ },
+ {
+  "tr": "gösterge paneli",
+  "en": "dashboard",
+  "de": "Armaturenbrett",
+  "level": "A2"
+ },
+ {
+  "tr": "kapı eşiği",
+  "en": "doorstep",
+  "de": "Türschwelle",
+  "level": "A2"
+ },
+ {
+  "tr": "çisenti",
+  "en": "drizzle",
+  "de": "Nieselregen",
+  "level": "A2"
+ },
+ {
+  "tr": "garaj yolu",
+  "en": "driveway",
+  "de": "Auffahrt",
+  "level": "A2"
+ },
+ {
+  "tr": "hamur köftesi",
+  "en": "dumpling",
+  "de": "Kloß",
+  "level": "A2"
+ },
+ {
+  "tr": "espresso",
+  "en": "espresso",
+  "de": "Espresso",
+  "level": "A2"
+ },
+ {
+  "tr": "şömine",
+  "en": "fireplace",
+  "de": "Kamin",
+  "level": "A2"
+ },
+ {
+  "tr": "havai fişek",
+  "en": "firework",
+  "de": "Feuerwerk",
+  "level": "A2"
+ },
+ {
+  "tr": "el feneri",
+  "en": "flashlight",
+  "de": "Taschenlampe",
+  "level": "A2"
+ },
+ {
+  "tr": "pire",
+  "en": "flea",
+  "de": "Floh",
+  "level": "A2"
+ },
+ {
+  "tr": "çil",
+  "en": "freckle",
+  "de": "Sommersprosse",
+  "level": "A2"
+ },
+ {
+  "tr": "dondurucu",
+  "en": "freezer",
+  "de": "Gefrierschrank",
+  "level": "A2"
+ },
+ {
+  "tr": "ceylan",
+  "en": "gazelle",
+  "de": "Gazelle",
+  "level": "A2"
+ },
+ {
+  "tr": "zencefilli kurabiye",
+  "en": "gingerbread",
+  "de": "Lebkuchen",
+  "level": "A2"
+ },
+ {
+  "tr": "goril",
+  "en": "gorilla",
+  "de": "Gorilla",
+  "level": "A2"
+ },
+ {
+  "tr": "çakıl",
+  "en": "gravel",
+  "de": "Kies",
+  "level": "A2"
+ },
+ {
+  "tr": "ızgara",
+  "en": "grill",
+  "de": "Grill",
+  "level": "A2"
+ },
+ {
+  "tr": "oluk",
+  "en": "gutter",
+  "de": "Dachrinne",
+  "level": "A2"
+ },
+ {
+  "tr": "dolu tanesi",
+  "en": "hailstone",
+  "de": "Hagelkorn",
+  "level": "A2"
+ },
+ {
+  "tr": "hamak",
+  "en": "hammock",
+  "de": "Hängematte",
+  "level": "A2"
+ },
+ {
+  "tr": "saman yığını",
+  "en": "haystack",
+  "de": "Heuhaufen",
+  "level": "A2"
+ },
+ {
+  "tr": "far",
+  "en": "headlight",
+  "de": "Scheinwerfer",
+  "level": "A2"
+ },
+ {
+  "tr": "fosforlu kalem",
+  "en": "highlighter",
+  "de": "Textmarker",
+  "level": "A2"
+ },
+ {
+  "tr": "hıçkırık",
+  "en": "hiccup",
+  "de": "Schluckauf",
+  "level": "A2"
+ },
+ {
+  "tr": "kasırga",
+  "en": "hurricane",
+  "de": "Hurrikan",
+  "level": "A2"
+ },
+ {
+  "tr": "iglo",
+  "en": "igloo",
+  "de": "Iglu",
+  "level": "A2"
+ },
+ {
+  "tr": "buzdağı",
+  "en": "iceberg",
+  "de": "Eisberg",
+  "level": "A2"
+ },
+ {
+  "tr": "yapboz",
+  "en": "jigsaw",
+  "de": "Puzzle",
+  "level": "A2"
+ },
+ {
+  "tr": "jokey",
+  "en": "jockey",
+  "de": "Jockey",
+  "level": "A2"
+ },
+ {
+  "tr": "kayak (tekne)",
+  "en": "kayak",
+  "de": "Kajak",
+  "level": "A2"
+ },
+ {
+  "tr": "koala",
+  "en": "koala",
+  "de": "Koala",
+  "level": "A2"
+ },
+ {
+  "tr": "lagün",
+  "en": "lagoon",
+  "de": "Lagune",
+  "level": "A2"
+ },
+ {
+  "tr": "toprak kayması",
+  "en": "landslide",
+  "de": "Erdrutsch",
+  "level": "A2"
+ },
+ {
+  "tr": "fener",
+  "en": "lantern",
+  "de": "Laterne",
+  "level": "A2"
+ },
+ {
+  "tr": "lazanya",
+  "en": "lasagna",
+  "de": "Lasagne",
+  "level": "A2"
+ },
+ {
+  "tr": "lavanta",
+  "en": "lavender",
+  "de": "Lavendel",
+  "level": "A2"
+ },
+ {
+  "tr": "leopar",
+  "en": "leopard",
+  "de": "Leopard",
+  "level": "A2"
+ },
+ {
+  "tr": "kertenkele",
+  "en": "lizard",
+  "de": "Eidechse",
+  "level": "A2"
+ },
+ {
+  "tr": "lobi",
+  "en": "lobby",
+  "de": "Lobby",
+  "level": "A2"
+ },
+ {
+  "tr": "dolap (soyunma)",
+  "en": "locker",
+  "de": "Spind",
+  "level": "A2"
+ },
+ {
+  "tr": "lolipop",
+  "en": "lollipop",
+  "de": "Lutscher",
+  "level": "A2"
+ },
+ {
+  "tr": "makarna (kısa)",
+  "en": "macaroni",
+  "de": "Makkaroni",
+  "level": "A2"
+ },
+ {
+  "tr": "mıknatıs",
+  "en": "magnet",
+  "de": "Magnet",
+  "level": "A2"
+ },
+ {
+  "tr": "konak",
+  "en": "mansion",
+  "de": "Villa",
+  "level": "A2"
+ },
+ {
+  "tr": "mermer",
+  "en": "marble",
+  "de": "Marmor",
+  "level": "A2"
+ },
+ {
+  "tr": "marshmallow",
+  "en": "marshmallow",
+  "de": "Marshmallow",
+  "level": "A2"
+ },
+ {
+  "tr": "yatak (şilte)",
+  "en": "mattress",
+  "de": "Matratze",
+  "level": "A2"
+ },
+ {
+  "tr": "meteor",
+  "en": "meteor",
+  "de": "Meteor",
+  "level": "A2"
+ },
+ {
+  "tr": "bıyık",
+  "en": "moustache",
+  "de": "Schnurrbart",
+  "level": "A2"
+ },
+ {
+  "tr": "muffin",
+  "en": "muffin",
+  "de": "Muffin",
+  "level": "A2"
+ },
+ {
+  "tr": "hardal",
+  "en": "mustard",
+  "de": "Senf",
+  "level": "A2"
+ },
+ {
+  "tr": "muskat",
+  "en": "nutmeg",
+  "de": "Muskatnuss",
+  "level": "A2"
+ },
+ {
+  "tr": "su samuru",
+  "en": "otter",
+  "de": "Otter",
+  "level": "A2"
+ },
+ {
+  "tr": "yamaç paraşütü",
+  "en": "paragliding",
+  "de": "Gleitschirmfliegen",
+  "level": "A2"
+ },
+ {
+  "tr": "paraşüt",
+  "en": "parachute",
+  "de": "Fallschirm",
+  "level": "A2"
+ },
+ {
+  "tr": "maydanoz",
+  "en": "parsley",
+  "de": "Petersilie",
+  "level": "A2"
+ },
+ {
+  "tr": "turşu",
+  "en": "pickle",
+  "de": "Essiggurke",
+  "level": "A2"
+ },
+ {
+  "tr": "hacı",
+  "en": "pilgrim",
+  "de": "Pilger",
+  "level": "A2"
+ },
+ {
+  "tr": "antep fıstığı",
+  "en": "pistachio",
+  "de": "Pistazie",
+  "level": "A2"
+ },
+ {
+  "tr": "yayla",
+  "en": "plateau",
+  "de": "Hochebene",
+  "level": "A2"
+ },
+ {
+  "tr": "kirpi (oklu)",
+  "en": "porcupine",
+  "de": "Stachelschwein",
+  "level": "A2"
+ },
+ {
+  "tr": "kartpostal",
+  "en": "postcard",
+  "de": "Postkarte",
+  "level": "A2"
+ },
+ {
+  "tr": "simit (Alman)",
+  "en": "pretzel",
+  "de": "Brezel",
+  "level": "A2"
+ },
+ {
+  "tr": "bataklık kumu",
+  "en": "quicksand",
+  "de": "Treibsand",
+  "level": "A2"
+ },
+ {
+  "tr": "rakun",
+  "en": "raccoon",
+  "de": "Waschbär",
+  "level": "A2"
+ },
+ {
+  "tr": "turp",
+  "en": "radish",
+  "de": "Radieschen",
+  "level": "A2"
+ },
+ {
+  "tr": "sal",
+  "en": "raft",
+  "de": "Floß",
+  "level": "A2"
+ },
+ {
+  "tr": "yağmurluk",
+  "en": "raincoat",
+  "de": "Regenmantel",
+  "level": "A2"
+ },
+ {
+  "tr": "ahududu",
+  "en": "raspberry",
+  "de": "Himbeere",
+  "level": "A2"
+ },
+ {
+  "tr": "çıngıraklı yılan",
+  "en": "rattlesnake",
+  "de": "Klapperschlange",
+  "level": "A2"
+ },
+ {
+  "tr": "kanyon (dar)",
+  "en": "ravine",
+  "de": "Schlucht",
+  "level": "A2"
+ },
+ {
+  "tr": "ren geyiği",
+  "en": "reindeer",
+  "de": "Rentier",
+  "level": "A2"
+ },
+ {
+  "tr": "horoz",
+  "en": "rooster",
+  "de": "Hahn",
+  "level": "A2"
+ },
+ {
+  "tr": "yelkenli",
+  "en": "sailboat",
+  "de": "Segelboot",
+  "level": "A2"
+ },
+ {
+  "tr": "kumdan kale",
+  "en": "sandcastle",
+  "de": "Sandburg",
+  "level": "A2"
+ },
+ {
+  "tr": "kum fırtınası",
+  "en": "sandstorm",
+  "de": "Sandsturm",
+  "level": "A2"
+ },
+ {
+  "tr": "korkuluk",
+  "en": "scarecrow",
+  "de": "Vogelscheuche",
+  "level": "A2"
+ },
+ {
+  "tr": "scooter",
+  "en": "scooter",
+  "de": "Roller",
+  "level": "A2"
+ },
+ {
+  "tr": "skor tabelası",
+  "en": "scoreboard",
+  "de": "Anzeigetafel",
+  "level": "A2"
+ },
+ {
+  "tr": "denizatı",
+  "en": "seahorse",
+  "de": "Seepferdchen",
+  "level": "A2"
+ },
+ {
+  "tr": "deniz yosunu",
+  "en": "seaweed",
+  "de": "Seetang",
+  "level": "A2"
+ },
+ {
+  "tr": "kaykay",
+  "en": "skateboard",
+  "de": "Skateboard",
+  "level": "A2"
+ },
+ {
+  "tr": "kızak",
+  "en": "sledge",
+  "de": "Schlitten",
+  "level": "A2"
+ },
+ {
+  "tr": "kardan adam",
+  "en": "snowman",
+  "de": "Schneemann",
+  "level": "A2"
+ },
+ {
+  "tr": "snowboard",
+  "en": "snowboard",
+  "de": "Snowboard",
+  "level": "A2"
+ },
+ {
+  "tr": "maytap",
+  "en": "sparkler",
+  "de": "Wunderkerze",
+  "level": "A2"
+ },
+ {
+  "tr": "spatula",
+  "en": "spatula",
+  "de": "Pfannenwender",
+  "level": "A2"
+ },
+ {
+  "tr": "örümcek ağı",
+  "en": "spiderweb",
+  "de": "Spinnennetz",
+  "level": "A2"
+ },
+ {
+  "tr": "sarkıt",
+  "en": "stalactite",
+  "de": "Stalaktit",
+  "level": "A2"
+ },
+ {
+  "tr": "deniz yıldızı",
+  "en": "starfish",
+  "de": "Seestern",
+  "level": "A2"
+ },
+ {
+  "tr": "steteskop",
+  "en": "stethoscope",
+  "de": "Stethoskop",
+  "level": "A2"
+ },
+ {
+  "tr": "vatoz",
+  "en": "stingray",
+  "de": "Stachelrochen",
+  "level": "A2"
+ },
+ {
+  "tr": "kronometre",
+  "en": "stopwatch",
+  "de": "Stoppuhr",
+  "level": "A2"
+ },
+ {
+  "tr": "denizaltı",
+  "en": "submarine",
+  "de": "U-Boot",
+  "level": "A2"
+ },
+ {
+  "tr": "güneş saati",
+  "en": "sundial",
+  "de": "Sonnenuhr",
+  "level": "A2"
+ },
+ {
+  "tr": "iribaş",
+  "en": "tadpole",
+  "de": "Kaulquappe",
+  "level": "A2"
+ },
+ {
+  "tr": "tef",
+  "en": "tambourine",
+  "de": "Tamburin",
+  "level": "A2"
+ },
+ {
+  "tr": "termos",
+  "en": "thermos",
+  "de": "Thermoskanne",
+  "level": "A2"
+ },
+ {
+  "tr": "gök gürültülü fırtına",
+  "en": "thunderstorm",
+  "de": "Gewitter",
+  "level": "A2"
+ },
+ {
+  "tr": "hortum",
+  "en": "tornado",
+  "de": "Tornado",
+  "level": "A2"
+ },
+ {
+  "tr": "trambolin",
+  "en": "trampoline",
+  "de": "Trampolin",
+  "level": "A2"
+ },
+ {
+  "tr": "balıkçı yaka",
+  "en": "turtleneck",
+  "de": "Rollkragenpullover",
+  "level": "A2"
+ },
+ {
+  "tr": "daktilo",
+  "en": "typewriter",
+  "de": "Schreibmaschine",
+  "level": "A2"
+ },
+ {
+  "tr": "waffle",
+  "en": "waffle",
+  "de": "Waffel",
+  "level": "A2"
+ },
+ {
+  "tr": "mors",
+  "en": "walrus",
+  "de": "Walross",
+  "level": "A2"
+ },
+ {
+  "tr": "depo",
+  "en": "warehouse",
+  "de": "Lagerhaus",
+  "level": "A2"
+ },
+ {
+  "tr": "gelincik",
+  "en": "weasel",
+  "de": "Wiesel",
+  "level": "A2"
+ },
+ {
+  "tr": "dalgıç elbisesi",
+  "en": "wetsuit",
+  "de": "Neoprenanzug",
+  "level": "A2"
+ },
+ {
+  "tr": "yel değirmeni",
+  "en": "windmill",
+  "de": "Windmühle",
+  "level": "A2"
+ },
+ {
+  "tr": "ön cam",
+  "en": "windshield",
+  "de": "Windschutzscheibe",
+  "level": "A2"
+ },
+ {
+  "tr": "büyücü",
+  "en": "wizard",
+  "de": "Zauberer",
+  "level": "A2"
+ },
+ {
+  "tr": "ağaçkakan",
+  "en": "woodpecker",
+  "de": "Specht",
+  "level": "A2"
+ },
+ {
+  "tr": "ksilofon",
+  "en": "xylophone",
+  "de": "Xylophon",
+  "level": "A2"
+ },
+ {
+  "tr": "yat",
+  "en": "yacht",
+  "de": "Jacht",
+  "level": "A2"
+ },
+ {
+  "tr": "zipline",
+  "en": "zipline",
+  "de": "Seilrutsche",
+  "level": "A2"
+ },
+ {
+  "tr": "kardiyoloji",
+  "en": "cardiology",
+  "de": "Kardiologie",
+  "level": "B2"
+ },
+ {
+  "tr": "seramik",
+  "en": "ceramics",
+  "de": "Keramik",
+  "level": "B2"
+ },
+ {
+  "tr": "dermatoloji",
+  "en": "dermatology",
+  "de": "Dermatologie",
+  "level": "B2"
+ },
+ {
+  "tr": "embriyo",
+  "en": "embryo",
+  "de": "Embryo",
+  "level": "B2"
+ },
+ {
+  "tr": "böcek bilimi",
+  "en": "entomology",
+  "de": "Entomologie",
+  "level": "B2"
+ },
+ {
+  "tr": "adli bilim",
+  "en": "forensics",
+  "de": "Kriminaltechnik",
+  "level": "B2"
+ },
+ {
+  "tr": "genetik",
+  "en": "genetics",
+  "de": "Genetik",
+  "level": "B2"
+ },
+ {
+  "tr": "geometri",
+  "en": "geometry",
+  "de": "Geometrie",
+  "level": "B2"
+ },
+ {
+  "tr": "hidroloji",
+  "en": "hydrology",
+  "de": "Hydrologie",
+  "level": "B2"
+ },
+ {
+  "tr": "bağışıklık bilimi",
+  "en": "immunology",
+  "de": "Immunologie",
+  "level": "B2"
+ },
+ {
+  "tr": "dilbilim",
+  "en": "linguistics",
+  "de": "Linguistik",
+  "level": "B2"
+ },
+ {
+  "tr": "matematik (bilim)",
+  "en": "mathematics",
+  "de": "Mathematik",
+  "level": "B2"
+ },
+ {
+  "tr": "meteoroloji",
+  "en": "meteorology",
+  "de": "Meteorologie",
+  "level": "B2"
+ },
+ {
+  "tr": "mikrobiyoloji",
+  "en": "microbiology",
+  "de": "Mikrobiologie",
+  "level": "B2"
+ },
+ {
+  "tr": "mitoloji",
+  "en": "mythology",
+  "de": "Mythologie",
+  "level": "B2"
+ },
+ {
+  "tr": "nöroloji",
+  "en": "neurology",
+  "de": "Neurologie",
+  "level": "B2"
+ },
+ {
+  "tr": "okyanus bilimi",
+  "en": "oceanography",
+  "de": "Ozeanographie",
+  "level": "B2"
+ },
+ {
+  "tr": "onkoloji",
+  "en": "oncology",
+  "de": "Onkologie",
+  "level": "B2"
+ },
+ {
+  "tr": "optik",
+  "en": "optics",
+  "de": "Optik",
+  "level": "B2"
+ },
+ {
+  "tr": "paleontoloji",
+  "en": "paleontology",
+  "de": "Paläontologie",
+  "level": "B2"
+ },
+ {
+  "tr": "patoloji",
+  "en": "pathology",
+  "de": "Pathologie",
+  "level": "B2"
+ },
+ {
+  "tr": "çocuk sağlığı",
+  "en": "pediatrics",
+  "de": "Kinderheilkunde",
+  "level": "B2"
+ },
+ {
+  "tr": "fizyoloji",
+  "en": "physiology",
+  "de": "Physiologie",
+  "level": "B2"
+ },
+ {
+  "tr": "psikiyatri",
+  "en": "psychiatry",
+  "de": "Psychiatrie",
+  "level": "B2"
+ },
+ {
+  "tr": "sosyoloji",
+  "en": "sociology",
+  "de": "Soziologie",
+  "level": "B2"
+ },
+ {
+  "tr": "sınıflandırma bilimi",
+  "en": "taxonomy",
+  "de": "Taxonomie",
+  "level": "B2"
+ },
+ {
+  "tr": "toksikoloji",
+  "en": "toxicology",
+  "de": "Toxikologie",
+  "level": "B2"
+ },
+ {
+  "tr": "üroloji",
+  "en": "urology",
+  "de": "Urologie",
+  "level": "B2"
+ },
+ {
+  "tr": "cebir",
+  "en": "algebra",
+  "de": "Algebra",
+  "level": "B2"
+ },
+ {
+  "tr": "analiz (matematik)",
+  "en": "calculus",
+  "de": "Analysis",
+  "level": "B2"
+ },
+ {
+  "tr": "denklem",
+  "en": "equation",
+  "de": "Gleichung",
+  "level": "B2"
+ },
+ {
+  "tr": "tam sayı",
+  "en": "integer",
+  "de": "ganze Zahl",
+  "level": "B2"
+ },
+ {
+  "tr": "olasılık",
+  "en": "probability",
+  "de": "Wahrscheinlichkeit",
+  "level": "B2"
+ },
+ {
+  "tr": "üçgen",
+  "en": "triangle",
+  "de": "Dreieck",
+  "level": "B2"
+ },
+ {
+  "tr": "dikdörtgen",
+  "en": "rectangle",
+  "de": "Rechteck",
+  "level": "B2"
+ },
+ {
+  "tr": "altıgen",
+  "en": "hexagon",
+  "de": "Sechseck",
+  "level": "B2"
+ },
+ {
+  "tr": "beşgen",
+  "en": "pentagon",
+  "de": "Fünfeck",
+  "level": "B2"
+ },
+ {
+  "tr": "silindir",
+  "en": "cylinder",
+  "de": "Zylinder",
+  "level": "B2"
+ },
+ {
+  "tr": "küp",
+  "en": "cube",
+  "de": "Würfel",
+  "level": "B2"
+ },
+ {
+  "tr": "yarıçap",
+  "en": "radius",
+  "de": "Radius",
+  "level": "B2"
+ },
+ {
+  "tr": "çevre (uzunluk)",
+  "en": "perimeter",
+  "de": "Umfang",
+  "level": "B2"
+ },
+ {
+  "tr": "daire çevresi",
+  "en": "circumference",
+  "de": "Kreisumfang",
+  "level": "B2"
+ },
+ {
+  "tr": "dikey",
+  "en": "vertical",
+  "de": "vertikal",
+  "level": "B2"
+ },
+ {
+  "tr": "yatay",
+  "en": "horizontal",
+  "de": "horizontal",
+  "level": "B2"
+ },
+ {
+  "tr": "çapraz",
+  "en": "diagonal",
+  "de": "diagonal",
+  "level": "B2"
+ },
+ {
+  "tr": "atom",
+  "en": "atom",
+  "de": "Atom",
+  "level": "B2"
+ },
+ {
+  "tr": "elektron",
+  "en": "electron",
+  "de": "Elektron",
+  "level": "B2"
+ },
+ {
+  "tr": "proton",
+  "en": "proton",
+  "de": "Proton",
+  "level": "B2"
+ },
+ {
+  "tr": "nötron",
+  "en": "neutron",
+  "de": "Neutron",
+  "level": "B2"
+ },
+ {
+  "tr": "çekirdek",
+  "en": "nucleus",
+  "de": "Kern",
+  "level": "B2"
+ },
+ {
+  "tr": "parçacık",
+  "en": "particle",
+  "de": "Teilchen",
+  "level": "B2"
+ },
+ {
+  "tr": "voltaj",
+  "en": "voltage",
+  "de": "Spannung",
+  "level": "B2"
+ },
+ {
+  "tr": "direnç",
+  "en": "resistance",
+  "de": "Widerstand",
+  "level": "B2"
+ },
+ {
+  "tr": "hız (yönlü)",
+  "en": "velocity",
+  "de": "Geschwindigkeit",
+  "level": "B2"
+ },
+ {
+  "tr": "ivme",
+  "en": "acceleration",
+  "de": "Beschleunigung",
+  "level": "B2"
+ },
+ {
+  "tr": "manyetizma",
+  "en": "magnetism",
+  "de": "Magnetismus",
+  "level": "B2"
+ },
+ {
+  "tr": "hidrojen",
+  "en": "hydrogen",
+  "de": "Wasserstoff",
+  "level": "B2"
+ },
+ {
+  "tr": "azot",
+  "en": "nitrogen",
+  "de": "Stickstoff",
+  "level": "B2"
+ },
+ {
+  "tr": "helyum",
+  "en": "helium",
+  "de": "Helium",
+  "level": "B2"
+ },
+ {
+  "tr": "cıva",
+  "en": "mercury",
+  "de": "Quecksilber",
+  "level": "B2"
+ },
+ {
+  "tr": "kükürt",
+  "en": "sulfur",
+  "de": "Schwefel",
+  "level": "B2"
+ },
+ {
+  "tr": "kalsiyum",
+  "en": "calcium",
+  "de": "Kalzium",
+  "level": "B2"
+ },
+ {
+  "tr": "sodyum",
+  "en": "sodium",
+  "de": "Natrium",
+  "level": "B2"
+ },
+ {
+  "tr": "klor",
+  "en": "chlorine",
+  "de": "Chlor",
+  "level": "B2"
+ },
+ {
+  "tr": "bakır",
+  "en": "copper",
+  "de": "Kupfer",
+  "level": "B2"
+ },
+ {
+  "tr": "çinko",
+  "en": "zinc",
+  "de": "Zink",
+  "level": "B2"
+ },
+ {
+  "tr": "alüminyum",
+  "en": "aluminum",
+  "de": "Aluminium",
+  "level": "B2"
+ },
+ {
+  "tr": "titanyum",
+  "en": "titanium",
+  "de": "Titan",
+  "level": "B2"
+ },
+ {
+  "tr": "uranyum",
+  "en": "uranium",
+  "de": "Uran",
+  "level": "B2"
+ },
+ {
+  "tr": "plütonyum",
+  "en": "plutonium",
+  "de": "Plutonium",
+  "level": "B2"
+ },
+ {
+  "tr": "alaşım",
+  "en": "alloy",
+  "de": "Legierung",
+  "level": "B2"
+ },
+ {
+  "tr": "karışım",
+  "en": "mixture",
+  "de": "Gemisch",
+  "level": "B2"
+ },
+ {
+  "tr": "asit",
+  "en": "acid",
+  "de": "Säure",
+  "level": "B2"
+ },
+ {
+  "tr": "baz",
+  "en": "alkali",
+  "de": "Lauge",
+  "level": "B2"
+ },
+ {
+  "tr": "yanma",
+  "en": "combustion",
+  "de": "Verbrennung",
+  "level": "B2"
+ },
+ {
+  "tr": "buharlaşma",
+  "en": "evaporation",
+  "de": "Verdunstung",
+  "level": "B2"
+ },
+ {
+  "tr": "yoğuşma",
+  "en": "condensation",
+  "de": "Kondensation",
+  "level": "B2"
+ },
+ {
+  "tr": "klorofil",
+  "en": "chlorophyll",
+  "de": "Chlorophyll",
+  "level": "B2"
+ },
+ {
+  "tr": "polen",
+  "en": "pollen",
+  "de": "Pollen",
+  "level": "B2"
+ },
+ {
+  "tr": "mantar (küf)",
+  "en": "fungus",
+  "de": "Pilz (Schimmel)",
+  "level": "B2"
+ },
+ {
+  "tr": "yosun",
+  "en": "algae",
+  "de": "Algen",
+  "level": "B2"
+ },
+ {
+  "tr": "yosun (kara)",
+  "en": "moss",
+  "de": "Moos",
+  "level": "B2"
+ },
+ {
+  "tr": "eğrelti otu",
+  "en": "fern",
+  "de": "Farn",
+  "level": "B2"
+ },
+ {
+  "tr": "bambu",
+  "en": "bamboo",
+  "de": "Bambus",
+  "level": "B2"
+ },
+ {
+  "tr": "orkide",
+  "en": "orchid",
+  "de": "Orchidee",
+  "level": "B2"
+ },
+ {
+  "tr": "zambak",
+  "en": "lily",
+  "de": "Lilie",
+  "level": "B2"
+ },
+ {
+  "tr": "yasemin",
+  "en": "jasmine",
+  "de": "Jasmin",
+  "level": "B2"
+ },
+ {
+  "tr": "menekşe",
+  "en": "violet",
+  "de": "Veilchen",
+  "level": "B2"
+ },
+ {
+  "tr": "sarmaşık",
+  "en": "ivy",
+  "de": "Efeu",
+  "level": "B2"
+ },
+ {
+  "tr": "akçaağaç",
+  "en": "maple",
+  "de": "Ahorn",
+  "level": "B2"
+ },
+ {
+  "tr": "söğüt",
+  "en": "willow",
+  "de": "Weide",
+  "level": "B2"
+ },
+ {
+  "tr": "huş ağacı",
+  "en": "birch",
+  "de": "Birke",
+  "level": "B2"
+ },
+ {
+  "tr": "sedir",
+  "en": "cedar",
+  "de": "Zeder",
+  "level": "B2"
+ },
+ {
+  "tr": "servi",
+  "en": "cypress",
+  "de": "Zypresse",
+  "level": "B2"
+ },
+ {
+  "tr": "sekoya",
+  "en": "redwood",
+  "de": "Mammutbaum",
+  "level": "B2"
+ },
+ {
+  "tr": "okaliptüs",
+  "en": "eucalyptus",
+  "de": "Eukalyptus",
+  "level": "B2"
+ },
+ {
+  "tr": "memeli",
+  "en": "mammal",
+  "de": "Säugetier",
+  "level": "B2"
+ },
+ {
+  "tr": "sürüngen",
+  "en": "reptile",
+  "de": "Reptil",
+  "level": "B2"
+ },
+ {
+  "tr": "amfibi",
+  "en": "amphibian",
+  "de": "Amphibie",
+  "level": "B2"
+ },
+ {
+  "tr": "avcı hayvan",
+  "en": "predator",
+  "de": "Raubtier",
+  "level": "B2"
+ },
+ {
+  "tr": "av hayvanı",
+  "en": "prey",
+  "de": "Beute",
+  "level": "B2"
+ },
+ {
+  "tr": "otobur",
+  "en": "herbivore",
+  "de": "Pflanzenfresser",
+  "level": "B2"
+ },
+ {
+  "tr": "etobur",
+  "en": "carnivore",
+  "de": "Fleischfresser",
+  "level": "B2"
+ },
+ {
+  "tr": "hepçil",
+  "en": "omnivore",
+  "de": "Allesfresser",
+  "level": "B2"
+ },
+ {
+  "tr": "kış uykusu",
+  "en": "hibernation",
+  "de": "Winterschlaf",
+  "level": "B2"
+ },
+ {
+  "tr": "geyik boynuzu",
+  "en": "antler",
+  "de": "Geweih",
+  "level": "B2"
+ },
+ {
+  "tr": "fildişi",
+  "en": "tusk",
+  "de": "Stoßzahn",
+  "level": "B2"
+ },
+ {
+  "tr": "toynak",
+  "en": "hoof",
+  "de": "Huf",
+  "level": "B2"
+ },
+ {
+  "tr": "yele",
+  "en": "mane",
+  "de": "Mähne",
+  "level": "B2"
+ },
+ {
+  "tr": "kürk",
+  "en": "fur",
+  "de": "Fell",
+  "level": "B2"
+ },
+ {
+  "tr": "solungaç",
+  "en": "gill",
+  "de": "Kieme",
+  "level": "B2"
+ },
+ {
+  "tr": "pençe (kuş)",
+  "en": "talon",
+  "de": "Kralle",
+  "level": "B2"
+ },
+ {
+  "tr": "larva",
+  "en": "larva",
+  "de": "Larve",
+  "level": "B2"
+ },
+ {
+  "tr": "pupa",
+  "en": "pupa",
+  "de": "Puppe",
+  "level": "B2"
+ },
+ {
+  "tr": "koza",
+  "en": "cocoon",
+  "de": "Kokon",
+  "level": "B2"
+ },
+ {
+  "tr": "badminton",
+  "en": "badminton",
+  "de": "Badminton",
+  "level": "A2"
+ },
+ {
+  "tr": "bovling",
+  "en": "bowling",
+  "de": "Bowling",
+  "level": "A2"
+ },
+ {
+  "tr": "eskrim",
+  "en": "fencing",
+  "de": "Fechten",
+  "level": "A2"
+ },
+ {
+  "tr": "hentbol",
+  "en": "handball",
+  "de": "Handball",
+  "level": "A2"
+ },
+ {
+  "tr": "hokey",
+  "en": "hockey",
+  "de": "Hockey",
+  "level": "A2"
+ },
+ {
+  "tr": "cirit (mızrak)",
+  "en": "javelin",
+  "de": "Speerwurf",
+  "level": "A2"
+ },
+ {
+  "tr": "karate",
+  "en": "karate",
+  "de": "Karate",
+  "level": "A2"
+ },
+ {
+  "tr": "kürek sporu",
+  "en": "rowing",
+  "de": "Rudern",
+  "level": "A2"
+ },
+ {
+  "tr": "ragbi",
+  "en": "rugby",
+  "de": "Rugby",
+  "level": "A2"
+ },
+ {
+  "tr": "sürat koşusu",
+  "en": "sprint",
+  "de": "Sprint",
+  "level": "A2"
+ },
+ {
+  "tr": "triatlon",
+  "en": "triathlon",
+  "de": "Triathlon",
+  "level": "A2"
+ },
+ {
+  "tr": "halter",
+  "en": "weightlifting",
+  "de": "Gewichtheben",
+  "level": "A2"
+ },
+ {
+  "tr": "kaleci",
+  "en": "goalkeeper",
+  "de": "Torwart",
+  "level": "A2"
+ },
+ {
+  "tr": "forvet",
+  "en": "striker",
+  "de": "Stürmer",
+  "level": "A2"
+ },
+ {
+  "tr": "defans",
+  "en": "defender",
+  "de": "Verteidiger",
+  "level": "A2"
+ },
+ {
+  "tr": "orta saha oyuncusu",
+  "en": "midfielder",
+  "de": "Mittelfeldspieler",
+  "level": "A2"
+ },
+ {
+  "tr": "ofsayt",
+  "en": "offside",
+  "de": "Abseits",
+  "level": "A2"
+ },
+ {
+  "tr": "turnuva",
+  "en": "tournament",
+  "de": "Turnier",
+  "level": "A2"
+ },
+ {
+  "tr": "kupa",
+  "en": "trophy",
+  "de": "Pokal",
+  "level": "A2"
+ },
+ {
+  "tr": "bayrak yarışı",
+  "en": "relay",
+  "de": "Staffellauf",
+  "level": "A2"
+ },
+ {
+  "tr": "sırıkla atlama",
+  "en": "pole vault",
+  "de": "Stabhochsprung",
+  "level": "A2"
+ },
+ {
+  "tr": "disk atma",
+  "en": "discus",
+  "de": "Diskuswurf",
+  "level": "A2"
+ },
+ {
+  "tr": "yüksek atlama",
+  "en": "high jump",
+  "de": "Hochsprung",
+  "level": "A2"
+ },
+ {
+  "tr": "uzun atlama",
+  "en": "long jump",
+  "de": "Weitsprung",
+  "level": "A2"
+ },
+ {
+  "tr": "gülle atma",
+  "en": "shot put",
+  "de": "Kugelstoßen",
+  "level": "A2"
+ },
+ {
+  "tr": "ısınma",
+  "en": "warm-up",
+  "de": "Aufwärmen",
+  "level": "A2"
+ },
+ {
+  "tr": "esneme hareketi",
+  "en": "stretching",
+  "de": "Dehnen",
+  "level": "A2"
+ },
+ {
+  "tr": "şınav",
+  "en": "push-up",
+  "de": "Liegestütz",
+  "level": "A2"
+ },
+ {
+  "tr": "mekik",
+  "en": "sit-up",
+  "de": "Sit-up",
+  "level": "A2"
+ },
+ {
+  "tr": "koşu bandı",
+  "en": "treadmill",
+  "de": "Laufband",
+  "level": "A2"
+ },
+ {
+  "tr": "dambıl",
+  "en": "dumbbell",
+  "de": "Hantel",
+  "level": "A2"
+ },
+ {
+  "tr": "halter (çubuk)",
+  "en": "barbell",
+  "de": "Langhantel",
+  "level": "A2"
+ },
+ {
+  "tr": "protein",
+  "en": "protein",
+  "de": "Protein",
+  "level": "A2"
+ },
+ {
+  "tr": "kardiyo",
+  "en": "cardio",
+  "de": "Cardio",
+  "level": "A2"
+ },
+ {
+  "tr": "dayanıklılık",
+  "en": "stamina",
+  "de": "Ausdauer",
+  "level": "A2"
+ },
+ {
+  "tr": "dayanma gücü",
+  "en": "endurance",
+  "de": "Durchhaltevermögen",
+  "level": "A2"
+ },
+ {
+  "tr": "esneklik",
+  "en": "flexibility",
+  "de": "Beweglichkeit",
+  "level": "A2"
+ },
+ {
+  "tr": "çello",
+  "en": "cello",
+  "de": "Cello",
+  "level": "A2"
+ },
+ {
+  "tr": "klarnet",
+  "en": "clarinet",
+  "de": "Klarinette",
+  "level": "A2"
+ },
+ {
+  "tr": "saksofon",
+  "en": "saxophone",
+  "de": "Saxophon",
+  "level": "A2"
+ },
+ {
+  "tr": "arp",
+  "en": "harp",
+  "de": "Harfe",
+  "level": "A2"
+ },
+ {
+  "tr": "akordeon",
+  "en": "accordion",
+  "de": "Akkordeon",
+  "level": "A2"
+ },
+ {
+  "tr": "banjo",
+  "en": "banjo",
+  "de": "Banjo",
+  "level": "A2"
+ },
+ {
+  "tr": "ukulele",
+  "en": "ukulele",
+  "de": "Ukulele",
+  "level": "A2"
+ },
+ {
+  "tr": "trombon",
+  "en": "trombone",
+  "de": "Posaune",
+  "level": "A2"
+ },
+ {
+  "tr": "obua",
+  "en": "oboe",
+  "de": "Oboe",
+  "level": "A2"
+ },
+ {
+  "tr": "mızıka",
+  "en": "harmonica",
+  "de": "Mundharmonika",
+  "level": "A2"
+ },
+ {
+  "tr": "orkestra şefi",
+  "en": "conductor",
+  "de": "Dirigent",
+  "level": "A2"
+ },
+ {
+  "tr": "solist",
+  "en": "soloist",
+  "de": "Solist",
+  "level": "A2"
+ },
+ {
+  "tr": "şarkı sözleri",
+  "en": "lyrics",
+  "de": "Liedtext",
+  "level": "A2"
+ },
+ {
+  "tr": "melodi",
+  "en": "melody",
+  "de": "Melodie",
+  "level": "A2"
+ },
+ {
+  "tr": "ritim",
+  "en": "rhythm",
+  "de": "Rhythmus",
+  "level": "A2"
+ },
+ {
+  "tr": "nakarat",
+  "en": "chorus",
+  "de": "Refrain",
+  "level": "A2"
+ },
+ {
+  "tr": "balad",
+  "en": "ballad",
+  "de": "Ballade",
+  "level": "A2"
+ },
+ {
+  "tr": "opera",
+  "en": "opera",
+  "de": "Oper",
+  "level": "A2"
+ },
+ {
+  "tr": "senfoni",
+  "en": "symphony",
+  "de": "Sinfonie",
+  "level": "A2"
+ },
+ {
+  "tr": "sonat",
+  "en": "sonata",
+  "de": "Sonate",
+  "level": "A2"
+ },
+ {
+  "tr": "caz",
+  "en": "jazz",
+  "de": "Jazz",
+  "level": "A2"
+ },
+ {
+  "tr": "rap",
+  "en": "rap",
+  "de": "Rap",
+  "level": "A2"
+ },
+ {
+  "tr": "ninni",
+  "en": "lullaby",
+  "de": "Wiegenlied",
+  "level": "A2"
+ },
+ {
+  "tr": "film müziği",
+  "en": "soundtrack",
+  "de": "Soundtrack",
+  "level": "A2"
+ },
+ {
+  "tr": "amfi",
+  "en": "amplifier",
+  "de": "Verstärker",
+  "level": "A2"
+ },
+ {
+  "tr": "plak",
+  "en": "vinyl",
+  "de": "Schallplatte",
+  "level": "A2"
+ },
+ {
+  "tr": "çalma listesi",
+  "en": "playlist",
+  "de": "Playlist",
+  "level": "A2"
+ },
+ {
+  "tr": "bis (konser)",
+  "en": "encore",
+  "de": "Zugabe",
+  "level": "A2"
+ },
+ {
+  "tr": "alkış",
+  "en": "applause",
+  "de": "Applaus",
+  "level": "A2"
+ },
+ {
+  "tr": "prova",
+  "en": "rehearsal",
+  "de": "Probe",
+  "level": "A2"
+ },
+ {
+  "tr": "sahne arkası",
+  "en": "backstage",
+  "de": "hinter der Bühne",
+  "level": "A2"
+ },
+ {
+  "tr": "spot ışığı",
+  "en": "spotlight",
+  "de": "Scheinwerfer",
+  "level": "A2"
+ },
+ {
+  "tr": "çırpıcı",
+  "en": "whisk",
+  "de": "Schneebesen",
+  "level": "A2"
+ },
+ {
+  "tr": "kepçe",
+  "en": "ladle",
+  "de": "Kelle",
+  "level": "A2"
+ },
+ {
+  "tr": "süzgeç",
+  "en": "colander",
+  "de": "Sieb",
+  "level": "A2"
+ },
+ {
+  "tr": "rende",
+  "en": "grater",
+  "de": "Reibe",
+  "level": "A2"
+ },
+ {
+  "tr": "soyacak",
+  "en": "peeler",
+  "de": "Schäler",
+  "level": "A2"
+ },
+ {
+  "tr": "oklava",
+  "en": "rolling pin",
+  "de": "Nudelholz",
+  "level": "A2"
+ },
+ {
+  "tr": "kesme tahtası",
+  "en": "cutting board",
+  "de": "Schneidebrett",
+  "level": "A2"
+ },
+ {
+  "tr": "ölçü kabı",
+  "en": "measuring cup",
+  "de": "Messbecher",
+  "level": "A2"
+ },
+ {
+  "tr": "fırın tepsisi",
+  "en": "baking tray",
+  "de": "Backblech",
+  "level": "A2"
+ },
+ {
+  "tr": "güveç",
+  "en": "casserole",
+  "de": "Auflauf",
+  "level": "A2"
+ },
+ {
+  "tr": "sos tenceresi",
+  "en": "saucepan",
+  "de": "Stielkasserolle",
+  "level": "A2"
+ },
+ {
+  "tr": "kızartma tavası",
+  "en": "frying pan",
+  "de": "Bratpfanne",
+  "level": "A2"
+ },
+ {
+  "tr": "düdüklü tencere",
+  "en": "pressure cooker",
+  "de": "Schnellkochtopf",
+  "level": "A2"
+ },
+ {
+  "tr": "kısık ateşte pişirmek",
+  "en": "simmer",
+  "de": "köcheln",
+  "level": "A2"
+ },
+ {
+  "tr": "sote etmek",
+  "en": "sauté",
+  "de": "anbraten",
+  "level": "A2"
+ },
+ {
+  "tr": "marine etmek",
+  "en": "marinate",
+  "de": "marinieren",
+  "level": "A2"
+ },
+ {
+  "tr": "kızartmak",
+  "en": "fry",
+  "de": "braten",
+  "level": "A2"
+ },
+ {
+  "tr": "haşlamak (yumurta)",
+  "en": "poach",
+  "de": "pochieren",
+  "level": "A2"
+ },
+ {
+  "tr": "yoğurmak",
+  "en": "knead",
+  "de": "kneten",
+  "level": "A2"
+ },
+ {
+  "tr": "küp küp doğramak",
+  "en": "dice",
+  "de": "würfeln",
+  "level": "A2"
+ },
+ {
+  "tr": "kıymak",
+  "en": "mince",
+  "de": "hacken",
+  "level": "A2"
+ },
+ {
+  "tr": "rendelemek",
+  "en": "grate",
+  "de": "reiben",
+  "level": "A2"
+ },
+ {
+  "tr": "sır (yemek)",
+  "en": "glaze",
+  "de": "glasieren",
+  "level": "A2"
+ },
+ {
+  "tr": "süslemek (yemek)",
+  "en": "garnish",
+  "de": "garnieren",
+  "level": "A2"
+ },
+ {
+  "tr": "baharat karışımı",
+  "en": "seasoning",
+  "de": "Gewürz",
+  "level": "A2"
+ },
+ {
+  "tr": "et suyu",
+  "en": "broth",
+  "de": "Brühe",
+  "level": "A2"
+ },
+ {
+  "tr": "et sosu",
+  "en": "gravy",
+  "de": "Soße (Bratensoße)",
+  "level": "A2"
+ },
+ {
+  "tr": "hamur işi",
+  "en": "pastry",
+  "de": "Gebäck",
+  "level": "A2"
+ },
+ {
+  "tr": "turta",
+  "en": "tart",
+  "de": "Törtchen",
+  "level": "A2"
+ },
+ {
+  "tr": "muhallebi",
+  "en": "custard",
+  "de": "Pudding",
+  "level": "A2"
+ },
+ {
+  "tr": "karamel",
+  "en": "caramel",
+  "de": "Karamell",
+  "level": "A2"
+ },
+ {
+  "tr": "beze",
+  "en": "meringue",
+  "de": "Baiser",
+  "level": "A2"
+ },
+ {
+  "tr": "sorbe",
+  "en": "sorbet",
+  "de": "Sorbet",
+  "level": "A2"
+ },
+ {
+  "tr": "trüf",
+  "en": "truffle",
+  "de": "Trüffel",
+  "level": "A2"
+ },
+ {
+  "tr": "brownie",
+  "en": "brownie",
+  "de": "Brownie",
+  "level": "A2"
+ },
+ {
+  "tr": "kek (küçük)",
+  "en": "cupcake",
+  "de": "Cupcake",
+  "level": "A2"
+ },
+ {
+  "tr": "donut",
+  "en": "doughnut",
+  "de": "Krapfen",
+  "level": "A2"
+ },
+ {
+  "tr": "baget",
+  "en": "baguette",
+  "de": "Baguette",
+  "level": "A2"
+ },
+ {
+  "tr": "simit (Amerikan)",
+  "en": "bagel",
+  "de": "Bagel",
+  "level": "A2"
+ },
+ {
+  "tr": "tortilla",
+  "en": "tortilla",
+  "de": "Tortilla",
+  "level": "A2"
+ },
+ {
+  "tr": "pita",
+  "en": "pita",
+  "de": "Pita",
+  "level": "A2"
+ },
+ {
+  "tr": "yassı ekmek",
+  "en": "flatbread",
+  "de": "Fladenbrot",
+  "level": "A2"
+ },
+ {
+  "tr": "kuskus",
+  "en": "couscous",
+  "de": "Couscous",
+  "level": "A2"
+ },
+ {
+  "tr": "risotto",
+  "en": "risotto",
+  "de": "Risotto",
+  "level": "A2"
+ },
+ {
+  "tr": "suşi",
+  "en": "sushi",
+  "de": "Sushi",
+  "level": "A2"
+ },
+ {
+  "tr": "kebap",
+  "en": "kebab",
+  "de": "Kebab",
+  "level": "A2"
+ },
+ {
+  "tr": "falafel",
+  "en": "falafel",
+  "de": "Falafel",
+  "level": "A2"
+ },
+ {
+  "tr": "humus",
+  "en": "hummus",
+  "de": "Hummus",
+  "level": "A2"
+ },
+ {
+  "tr": "körili yemek",
+  "en": "curry",
+  "de": "Curry",
+  "level": "A2"
+ },
+ {
+  "tr": "tofu",
+  "en": "tofu",
+  "de": "Tofu",
+  "level": "A2"
+ },
+ {
+  "tr": "kinoa",
+  "en": "quinoa",
+  "de": "Quinoa",
+  "level": "A2"
+ },
+ {
+  "tr": "mercimek",
+  "en": "lentil",
+  "de": "Linse",
+  "level": "A2"
+ },
+ {
+  "tr": "nohut",
+  "en": "chickpea",
+  "de": "Kichererbse",
+  "level": "A2"
+ },
+ {
+  "tr": "yulaf ezmesi",
+  "en": "oatmeal",
+  "de": "Haferbrei",
+  "level": "A2"
+ },
+ {
+  "tr": "granola",
+  "en": "granola",
+  "de": "Granola",
+  "level": "A2"
+ },
+ {
+  "tr": "tuval",
+  "en": "canvas",
+  "de": "Leinwand",
+  "level": "B1"
+ },
+ {
+  "tr": "şövale",
+  "en": "easel",
+  "de": "Staffelei",
+  "level": "B1"
+ },
+ {
+  "tr": "palet",
+  "en": "palette",
+  "de": "Palette",
+  "level": "B1"
+ },
+ {
+  "tr": "taslak çizim",
+  "en": "sketch",
+  "de": "Skizze",
+  "level": "B1"
+ },
+ {
+  "tr": "portre",
+  "en": "portrait",
+  "de": "Porträt",
+  "level": "B1"
+ },
+ {
+  "tr": "manzara resmi",
+  "en": "landscape painting",
+  "de": "Landschaftsgemälde",
+  "level": "B1"
+ },
+ {
+  "tr": "natürmort",
+  "en": "still life",
+  "de": "Stillleben",
+  "level": "B1"
+ },
+ {
+  "tr": "suluboya",
+  "en": "watercolor",
+  "de": "Aquarell",
+  "level": "B1"
+ },
+ {
+  "tr": "kömür kalem",
+  "en": "charcoal",
+  "de": "Kohle",
+  "level": "B1"
+ },
+ {
+  "tr": "çömlekçilik",
+  "en": "pottery",
+  "de": "Töpferei",
+  "level": "B1"
+ },
+ {
+  "tr": "mozaik",
+  "en": "mosaic",
+  "de": "Mosaik",
+  "level": "B1"
+ },
+ {
+  "tr": "duvar yazısı",
+  "en": "graffiti",
+  "de": "Graffiti",
+  "level": "B1"
+ },
+ {
+  "tr": "gravür",
+  "en": "engraving",
+  "de": "Gravur",
+  "level": "B1"
+ },
+ {
+  "tr": "kolaj",
+  "en": "collage",
+  "de": "Collage",
+  "level": "B1"
+ },
+ {
+  "tr": "başyapıt",
+  "en": "masterpiece",
+  "de": "Meisterwerk",
+  "level": "B1"
+ },
+ {
+  "tr": "fırça darbesi",
+  "en": "brushstroke",
+  "de": "Pinselstrich",
+  "level": "B1"
+ },
+ {
+  "tr": "soyut sanat",
+  "en": "abstract art",
+  "de": "abstrakte Kunst",
+  "level": "B1"
+ },
+ {
+  "tr": "izlenimcilik",
+  "en": "impressionism",
+  "de": "Impressionismus",
+  "level": "B1"
+ },
+ {
+  "tr": "rönesans",
+  "en": "renaissance",
+  "de": "Renaissance",
+  "level": "B1"
+ },
+ {
+  "tr": "restorasyon",
+  "en": "restoration",
+  "de": "Restaurierung",
+  "level": "B1"
+ },
+ {
+  "tr": "biniş kartı",
+  "en": "boarding pass",
+  "de": "Bordkarte",
+  "level": "B1"
+ },
+ {
+  "tr": "check-in masası",
+  "en": "check-in desk",
+  "de": "Check-in-Schalter",
+  "level": "B1"
+ },
+ {
+  "tr": "aktarma bekleyişi",
+  "en": "layover",
+  "de": "Zwischenstopp",
+  "level": "B1"
+ },
+ {
+  "tr": "el bagajı",
+  "en": "carry-on",
+  "de": "Handgepäck",
+  "level": "B1"
+ },
+ {
+  "tr": "bagaj teslim",
+  "en": "baggage claim",
+  "de": "Gepäckausgabe",
+  "level": "B1"
+ },
+ {
+  "tr": "gidiş salonu",
+  "en": "departure lounge",
+  "de": "Abflughalle",
+  "level": "B1"
+ },
+ {
+  "tr": "pist",
+  "en": "runway",
+  "de": "Landebahn",
+  "level": "B1"
+ },
+ {
+  "tr": "kokpit",
+  "en": "cockpit",
+  "de": "Cockpit",
+  "level": "B1"
+ },
+ {
+  "tr": "türbülans",
+  "en": "turbulence",
+  "de": "Turbulenz",
+  "level": "B1"
+ },
+ {
+  "tr": "sırt çantalı gezgin",
+  "en": "backpacker",
+  "de": "Rucksacktourist",
+  "level": "B1"
+ },
+ {
+  "tr": "turist rehberi",
+  "en": "tourist guide",
+  "de": "Reiseführer (Person)",
+  "level": "B1"
+ },
+ {
+  "tr": "gidiş dönüş",
+  "en": "round trip",
+  "de": "Hin- und Rückreise",
+  "level": "B1"
+ },
+ {
+  "tr": "tek yön bilet",
+  "en": "one-way ticket",
+  "de": "einfache Fahrkarte",
+  "level": "B1"
+ },
+ {
+  "tr": "saat tarifesi",
+  "en": "timetable",
+  "de": "Fahrplan",
+  "level": "B1"
+ },
+ {
+  "tr": "yataklı vagon",
+  "en": "sleeper",
+  "de": "Schlafwagen",
+  "level": "B1"
+ },
+ {
+  "tr": "yolcu gemisi",
+  "en": "cruise ship",
+  "de": "Kreuzfahrtschiff",
+  "level": "B1"
+ },
+ {
+  "tr": "gondol",
+  "en": "gondola",
+  "de": "Gondel",
+  "level": "B1"
+ },
+ {
+  "tr": "teleferik",
+  "en": "cable car",
+  "de": "Seilbahn",
+  "level": "B1"
+ },
+ {
+  "tr": "sıcak hava balonu",
+  "en": "hot-air balloon",
+  "de": "Heißluftballon",
+  "level": "B1"
+ },
+ {
+  "tr": "karavan",
+  "en": "caravan",
+  "de": "Wohnwagen",
+  "level": "B1"
+ },
+ {
+  "tr": "yol kenarı",
+  "en": "roadside",
+  "de": "Straßenrand",
+  "level": "B1"
+ },
+ {
+  "tr": "ücretli yol",
+  "en": "toll road",
+  "de": "Mautstraße",
+  "level": "B1"
+ },
+ {
+  "tr": "dinlenme tesisi",
+  "en": "rest area",
+  "de": "Rastplatz",
+  "level": "B1"
+ },
+ {
+  "tr": "hız sınırı",
+  "en": "speed limit",
+  "de": "Geschwindigkeitsbegrenzung",
+  "level": "B1"
+ },
+ {
+  "tr": "yaya geçidi",
+  "en": "zebra crossing",
+  "de": "Zebrastreifen",
+  "level": "B1"
+ },
+ {
+  "tr": "kot kumaşı",
+  "en": "denim",
+  "de": "Jeansstoff",
+  "level": "B1"
+ },
+ {
+  "tr": "kadife",
+  "en": "velvet",
+  "de": "Samt",
+  "level": "B1"
+ },
+ {
+  "tr": "keten",
+  "en": "linen",
+  "de": "Leinen",
+  "level": "B1"
+ },
+ {
+  "tr": "fitilli kadife",
+  "en": "corduroy",
+  "de": "Cord",
+  "level": "B1"
+ },
+ {
+  "tr": "saten",
+  "en": "satin",
+  "de": "Satin",
+  "level": "B1"
+ },
+ {
+  "tr": "dantel",
+  "en": "lace",
+  "de": "Spitze",
+  "level": "B1"
+ },
+ {
+  "tr": "polyester",
+  "en": "polyester",
+  "de": "Polyester",
+  "level": "B1"
+ },
+ {
+  "tr": "naylon",
+  "en": "nylon",
+  "de": "Nylon",
+  "level": "B1"
+ },
+ {
+  "tr": "polar",
+  "en": "fleece",
+  "de": "Fleece",
+  "level": "B1"
+ },
+ {
+  "tr": "tüvit",
+  "en": "tweed",
+  "de": "Tweed",
+  "level": "B1"
+ },
+ {
+  "tr": "kaşmir",
+  "en": "cashmere",
+  "de": "Kaschmir",
+  "level": "B1"
+ },
+ {
+  "tr": "etek ucu",
+  "en": "hem",
+  "de": "Saum",
+  "level": "B1"
+ },
+ {
+  "tr": "yaka",
+  "en": "collar",
+  "de": "Kragen",
+  "level": "B1"
+ },
+ {
+  "tr": "kol ağzı",
+  "en": "cuff",
+  "de": "Manschette",
+  "level": "B1"
+ },
+ {
+  "tr": "astar",
+  "en": "lining",
+  "de": "Futter",
+  "level": "B1"
+ },
+ {
+  "tr": "dikiş (ilmek)",
+  "en": "stitch",
+  "de": "Stich",
+  "level": "B1"
+ },
+ {
+  "tr": "nakış",
+  "en": "embroidery",
+  "de": "Stickerei",
+  "level": "B1"
+ },
+ {
+  "tr": "ekose",
+  "en": "checkered",
+  "de": "kariert",
+  "level": "B1"
+ },
+ {
+  "tr": "puantiyeli",
+  "en": "polka dot",
+  "de": "gepunktet",
+  "level": "B1"
+ },
+ {
+  "tr": "kareli kumaş",
+  "en": "plaid",
+  "de": "Schottenmuster",
+  "level": "B1"
+ },
+ {
+  "tr": "yelek (takım)",
+  "en": "waistcoat",
+  "de": "Weste",
+  "level": "B1"
+ },
+ {
+  "tr": "blazer ceket",
+  "en": "blazer",
+  "de": "Blazer",
+  "level": "B1"
+ },
+ {
+  "tr": "hırka",
+  "en": "cardigan",
+  "de": "Strickjacke",
+  "level": "B1"
+ },
+ {
+  "tr": "kapüşonlu sweatshirt",
+  "en": "hoodie",
+  "de": "Kapuzenpullover",
+  "level": "B1"
+ },
+ {
+  "tr": "tulum",
+  "en": "overalls",
+  "de": "Overall",
+  "level": "B1"
+ },
+ {
+  "tr": "tayt",
+  "en": "leggings",
+  "de": "Leggings",
+  "level": "B1"
+ },
+ {
+  "tr": "şort",
+  "en": "shorts",
+  "de": "Shorts",
+  "level": "B1"
+ },
+ {
+  "tr": "eşofman",
+  "en": "tracksuit",
+  "de": "Trainingsanzug",
+  "level": "B1"
+ },
+ {
+  "tr": "bikini",
+  "en": "bikini",
+  "de": "Bikini",
+  "level": "B1"
+ },
+ {
+  "tr": "önlük",
+  "en": "apron",
+  "de": "Schürze",
+  "level": "B1"
+ },
+ {
+  "tr": "papyon",
+  "en": "bow tie",
+  "de": "Fliege",
+  "level": "B1"
+ },
+ {
+  "tr": "kol düğmesi",
+  "en": "cufflink",
+  "de": "Manschettenknopf",
+  "level": "B1"
+ },
+ {
+  "tr": "bere (Fransız)",
+  "en": "beret",
+  "de": "Baskenmütze",
+  "level": "B1"
+ },
+ {
+  "tr": "başlık (kadın)",
+  "en": "bonnet",
+  "de": "Haube",
+  "level": "B1"
+ },
+ {
+  "tr": "pelerin",
+  "en": "cape",
+  "de": "Umhang",
+  "level": "B1"
+ },
+ {
+  "tr": "panço",
+  "en": "poncho",
+  "de": "Poncho",
+  "level": "B1"
+ },
+ {
+  "tr": "kimono",
+  "en": "kimono",
+  "de": "Kimono",
+  "level": "B1"
+ },
+ {
+  "tr": "sari",
+  "en": "sari",
+  "de": "Sari",
+  "level": "B1"
+ },
+ {
+  "tr": "sarık",
+  "en": "turban",
+  "de": "Turban",
+  "level": "B1"
+ },
+ {
+  "tr": "tuğla",
+  "en": "brick",
+  "de": "Ziegel",
+  "level": "B1"
+ },
+ {
+  "tr": "çimento",
+  "en": "cement",
+  "de": "Zement",
+  "level": "B1"
+ },
+ {
+  "tr": "beton blok",
+  "en": "concrete block",
+  "de": "Betonblock",
+  "level": "B1"
+ },
+ {
+  "tr": "sıva",
+  "en": "plaster",
+  "de": "Putz",
+  "level": "B1"
+ },
+ {
+  "tr": "iskele",
+  "en": "scaffolding",
+  "de": "Gerüst",
+  "level": "B1"
+ },
+ {
+  "tr": "buldozer",
+  "en": "bulldozer",
+  "de": "Bulldozer",
+  "level": "B1"
+ },
+ {
+  "tr": "vinç",
+  "en": "crane",
+  "de": "Kran",
+  "level": "B1"
+ },
+ {
+  "tr": "ekskavatör",
+  "en": "excavator",
+  "de": "Bagger",
+  "level": "B1"
+ },
+ {
+  "tr": "beton mikseri",
+  "en": "cement mixer",
+  "de": "Betonmischer",
+  "level": "B1"
+ },
+ {
+  "tr": "kiriş (çelik)",
+  "en": "girder",
+  "de": "Träger",
+  "level": "B1"
+ },
+ {
+  "tr": "kemer",
+  "en": "arch",
+  "de": "Bogen",
+  "level": "B1"
+ },
+ {
+  "tr": "kubbe",
+  "en": "dome",
+  "de": "Kuppel",
+  "level": "B1"
+ },
+ {
+  "tr": "kiremit çatı",
+  "en": "tile roof",
+  "de": "Ziegeldach",
+  "level": "B1"
+ },
+ {
+  "tr": "çatı penceresi",
+  "en": "skylight",
+  "de": "Dachfenster",
+  "level": "B1"
+ },
+ {
+  "tr": "pencere eşiği",
+  "en": "window sill",
+  "de": "Fensterbank",
+  "level": "B1"
+ },
+ {
+  "tr": "kapı çerçevesi",
+  "en": "doorframe",
+  "de": "Türrahmen",
+  "level": "B1"
+ },
+ {
+  "tr": "mandal",
+  "en": "latch",
+  "de": "Riegel",
+  "level": "B1"
+ },
+ {
+  "tr": "cıvata",
+  "en": "bolt",
+  "de": "Schraube (Bolzen)",
+  "level": "B1"
+ },
+ {
+  "tr": "tornavida",
+  "en": "screwdriver",
+  "de": "Schraubenzieher",
+  "level": "B1"
+ },
+ {
+  "tr": "kerpeten",
+  "en": "pliers",
+  "de": "Zange",
+  "level": "B1"
+ },
+ {
+  "tr": "testere bıçağı",
+  "en": "saw blade",
+  "de": "Sägeblatt",
+  "level": "B1"
+ },
+ {
+  "tr": "keski",
+  "en": "chisel",
+  "de": "Meißel",
+  "level": "B1"
+ },
+ {
+  "tr": "zımpara",
+  "en": "sandpaper",
+  "de": "Schleifpapier",
+  "level": "B1"
+ },
+ {
+  "tr": "boya fırçası",
+  "en": "paintbrush",
+  "de": "Pinsel",
+  "level": "B1"
+ },
+ {
+  "tr": "boya rulosu",
+  "en": "roller",
+  "de": "Farbroller",
+  "level": "B1"
+ },
+ {
+  "tr": "alet çantası",
+  "en": "toolbox",
+  "de": "Werkzeugkasten",
+  "level": "B1"
+ },
+ {
+  "tr": "şerit metre",
+  "en": "tape measure",
+  "de": "Maßband",
+  "level": "B1"
+ },
+ {
+  "tr": "su terazisi",
+  "en": "spirit level",
+  "de": "Wasserwaage",
+  "level": "B1"
+ },
+ {
+  "tr": "tezgah (atölye)",
+  "en": "workbench",
+  "de": "Werkbank",
+  "level": "B1"
+ },
+ {
+  "tr": "mengene",
+  "en": "vise",
+  "de": "Schraubstock",
+  "level": "B1"
+ },
+ {
+  "tr": "dönem (okul)",
+  "en": "semester",
+  "de": "Semester",
+  "level": "B1"
+ },
+ {
+  "tr": "amfi",
+  "en": "lecture hall",
+  "de": "Hörsaal",
+  "level": "B1"
+ },
+ {
+  "tr": "kısa sınav",
+  "en": "quiz",
+  "de": "Quiz",
+  "level": "B1"
+ },
+ {
+  "tr": "ara sınav",
+  "en": "midterm",
+  "de": "Zwischenprüfung",
+  "level": "B1"
+ },
+ {
+  "tr": "mezuniyet",
+  "en": "graduation",
+  "de": "Abschluss",
+  "level": "B1"
+ },
+ {
+  "tr": "laboratuvar önlüğü",
+  "en": "lab coat",
+  "de": "Laborkittel",
+  "level": "B1"
+ },
+ {
+  "tr": "deney tüpü",
+  "en": "test tube",
+  "de": "Reagenzglas",
+  "level": "B1"
+ },
+ {
+  "tr": "beher",
+  "en": "beaker",
+  "de": "Becherglas",
+  "level": "B1"
+ },
+ {
+  "tr": "erlenmayer",
+  "en": "flask",
+  "de": "Kolben",
+  "level": "B1"
+ },
+ {
+  "tr": "bunsen beki",
+  "en": "bunsen burner",
+  "de": "Bunsenbrenner",
+  "level": "B1"
+ },
+ {
+  "tr": "periyodik tablo",
+  "en": "periodic table",
+  "de": "Periodensystem",
+  "level": "B1"
+ },
+ {
+  "tr": "beyaz tahta",
+  "en": "whiteboard",
+  "de": "Whiteboard",
+  "level": "B1"
+ },
+ {
+  "tr": "projeksiyon",
+  "en": "projector",
+  "de": "Beamer",
+  "level": "B1"
+ },
+ {
+  "tr": "bilgi kartı",
+  "en": "flashcard",
+  "de": "Karteikarte",
+  "level": "B1"
+ },
+ {
+  "tr": "ayraç",
+  "en": "bookmark",
+  "de": "Lesezeichen",
+  "level": "B1"
+ },
+ {
+  "tr": "kütüphane kartı",
+  "en": "library card",
+  "de": "Bibliotheksausweis",
+  "level": "B1"
  }
 ]

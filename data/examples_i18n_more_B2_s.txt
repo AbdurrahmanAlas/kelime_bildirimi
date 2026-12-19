@@ -1,0 +1,115 @@
+cardiology|Sie studiert Kardiologie.||
+ceramics|Er unterrichtet Keramik.||
+dermatology|Die Dermatologie behandelt Hautprobleme.||
+embryo|Der Embryo wächst schnell.||
+entomology|Entomologie ist die Lehre von den Insekten.||
+forensics|Die Kriminaltechnik löste den Fall.||
+genetics|Die Genetik erklärt viele Krankheiten.||
+geometry|Heute haben wir Geometrieunterricht.||
+hydrology|Die Hydrologie erforscht Wassersysteme.||
+immunology|Sie arbeitet in der Immunologie.||
+linguistics|Er studiert Linguistik.||
+mathematics|Mathematik ist eine universelle Sprache.||
+meteorology|Die Meteorologie sagt das Wetter voraus.||
+microbiology|Die Mikrobiologie untersucht winzige Organismen.||
+mythology|Ich liebe die griechische Mythologie.||
+neurology|Die Neurologie befasst sich mit dem Gehirn.||
+oceanography|Die Ozeanographie kartiert den Meeresboden.||
+oncology|Er arbeitet in der Onkologie.||
+optics|Die Optik erklärt, wie Linsen funktionieren.||
+paleontology|Die Paläontologie erforscht Fossilien.||
+pathology|Die Pathologie findet die Ursache der Krankheit.||
+pediatrics|Sie ist auf Kinderheilkunde spezialisiert.||
+physiology|Die Physiologie handelt davon, wie Körper funktionieren.||
+psychiatry|Die Psychiatrie hilft bei psychischen Krankheiten.||
+sociology|Die Soziologie erforscht die Gesellschaft.||
+taxonomy|Die Taxonomie ordnet Lebewesen in Gruppen.||
+toxicology|Die Toxikologie untersucht Gifte.||
+urology|Die Urologie behandelt die Harnwege.||
+algebra|Algebra benutzt Buchstaben für Zahlen.||
+calculus|Er lernt Analysis.||
+equation|Löse diese Gleichung.||
+integer|Fünf ist eine ganze Zahl.||
+probability|Die Regenwahrscheinlichkeit ist gering.||
+triangle|Ein Dreieck hat drei Seiten.||
+rectangle|Der Tisch ist ein Rechteck.||
+hexagon|Ein Sechseck hat sechs Seiten.||
+pentagon|Zeichne ein Fünfeck.||
+cylinder|Eine Dose ist ein Zylinder.||
+cube|Ein Würfel hat sechs Flächen.||
+radius|Der Radius beträgt fünf Zentimeter.||
+perimeter|Miss den Umfang des Feldes.||
+circumference|Finde den Umfang des Kreises.||
+vertical|Zeichne eine vertikale Linie.||
+horizontal|Die Stange ist horizontal.||
+diagonal|Schneide das Papier diagonal.||
+atom|Ein Atom ist sehr klein.||
+electron|Ein Elektron hat eine negative Ladung.||
+proton|Ein Proton hat eine positive Ladung.||
+neutron|Ein Neutron hat keine Ladung.||
+nucleus|Der Kern liegt im Zentrum.||
+particle|Staub besteht aus winzigen Teilchen.||
+voltage|Die Spannung ist zu hoch.||
+resistance|Draht hat elektrischen Widerstand.||
+velocity|Berechne die Geschwindigkeit des Autos.||
+acceleration|Die Beschleunigung ist konstant.||
+magnetism|Magnetismus zieht Eisen an.||
+hydrogen|Wasser enthält Wasserstoff.||
+nitrogen|Luft besteht größtenteils aus Stickstoff.||
+helium|Ballons schweben mit Helium.||
+mercury|Quecksilber ist ein flüssiges Metall.||
+sulfur|Schwefel hat einen starken Geruch.||
+calcium|Milch enthält Kalzium.||
+sodium|Salz enthält Natrium.||
+chlorine|Im Pool ist zu viel Chlor.||
+copper|Kupfer leitet Strom.||
+zinc|Zink schützt Eisen vor Rost.||
+aluminum|Die Dose besteht aus Aluminium.||
+titanium|Der Rahmen besteht aus Titan.||
+uranium|Uran wird in Kraftwerken verwendet.||
+plutonium|Plutonium ist sehr gefährlich.||
+alloy|Bronze ist eine Legierung.||
+mixture|Rühre das Gemisch gut um.||
+acid|Zitronensaft enthält Säure.||
+alkali|Seife ist eine Lauge.||
+combustion|Verbrennung braucht Sauerstoff.||
+evaporation|Die Verdunstung trocknet die Pfütze.||
+condensation|Am Fenster bildet sich Kondenswasser.||
+chlorophyll|Chlorophyll macht Blätter grün.||
+pollen|Bienen sammeln Pollen.||
+fungus|Auf dem Brot wächst ein Pilz.||
+algae|Algen färben den Teich grün.||
+moss|Moos wächst auf den Felsen.||
+fern|Farne mögen Schatten.||
+bamboo|Pandas fressen Bambus.||
+orchid|Sie züchtet Orchideen.||
+lily|Die Lilie duftet süß.||
+jasmine|Jasmintee ist beliebt.||
+violet|Am Weg wächst ein Veilchen.||
+ivy|Efeu bedeckt die Wand.||
+maple|Die Ahornblätter werden rot.||
+willow|Eine Weide wächst am Fluss.||
+birch|Birkenrinde ist weiß.||
+cedar|Die Truhe besteht aus Zedernholz.||
+cypress|Zypressen säumen die Straße.||
+redwood|Mammutbäume sind die höchsten Bäume.||
+eucalyptus|Koalas fressen Eukalyptusblätter.||
+mammal|Ein Wal ist ein Säugetier.||
+reptile|Eine Schlange ist ein Reptil.||
+amphibian|Ein Frosch ist eine Amphibie.||
+predator|Der Löwe ist ein Raubtier.||
+prey|Die Katze fing ihre Beute.||
+herbivore|Eine Kuh ist ein Pflanzenfresser.||
+carnivore|Ein Wolf ist ein Fleischfresser.||
+omnivore|Menschen sind Allesfresser.||
+hibernation|Bären gehen in den Winterschlaf.||
+antler|Der Hirsch hat ein großes Geweih.||
+tusk|Der Elefant hat lange Stoßzähne.||
+hoof|Das Pferd hob den Huf.||
+mane|Der Löwe hat eine dichte Mähne.||
+fur|Die Katze hat weiches Fell.||
+gill|Fische atmen durch Kiemen.||
+talon|Der Adler packte mit seinen Krallen zu.||
+larva|Die Larve wird zu einem Schmetterling.||
+pupa|Die Puppe steckt in einem Kokon.||
+cocoon|Der Kokon hängt an einem Ast.||

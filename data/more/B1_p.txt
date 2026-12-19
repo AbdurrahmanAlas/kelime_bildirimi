@@ -1,0 +1,130 @@
+canvas|tuval|Leinwand|The artist painted on canvas.|Sanatçı tuvale resim yaptı.|Der Künstler malte auf Leinwand.
+easel|şövale|Staffelei|The easel stands by the window.|Şövale pencerenin yanında duruyor.|Die Staffelei steht am Fenster.
+palette|palet|Palette|She mixed colors on the palette.|Renkleri paletin üstünde karıştırdı.|Sie mischte Farben auf der Palette.
+sketch|taslak çizim|Skizze|He made a quick sketch.|Hızlıca bir taslak çizdi.|Er machte eine schnelle Skizze.
+portrait|portre|Porträt|The portrait hangs in the hall.|Portre salonda asılı.|Das Porträt hängt in der Halle.
+landscape painting|manzara resmi|Landschaftsgemälde|I bought a landscape painting.|Bir manzara resmi aldım.|Ich kaufte ein Landschaftsgemälde.
+still life|natürmort|Stillleben|The still life shows fruit.|Natürmortta meyveler var.|Das Stillleben zeigt Früchte.
+watercolor|suluboya|Aquarell|She paints in watercolor.|Suluboya ile resim yapar.|Sie malt in Aquarell.
+charcoal|kömür kalem|Kohle|He draws with charcoal.|Kömür kalemle çiziyor.|Er zeichnet mit Kohle.
+pottery|çömlekçilik|Töpferei|We took a pottery class.|Çömlekçilik kursuna gittik.|Wir besuchten einen Töpferkurs.
+mosaic|mozaik|Mosaik|The floor has a Roman mosaic.|Zeminde bir Roma mozaiği var.|Der Boden hat ein römisches Mosaik.
+graffiti|duvar yazısı|Graffiti|Graffiti covers the wall.|Duvarı duvar yazıları kaplıyor.|Graffiti bedeckt die Wand.
+engraving|gravür|Gravur|The ring has an engraving inside.|Yüzüğün içinde bir gravür var.|Der Ring hat innen eine Gravur.
+collage|kolaj|Collage|The children made a collage.|Çocuklar bir kolaj yaptı.|Die Kinder machten eine Collage.
+masterpiece|başyapıt|Meisterwerk|The painting is a masterpiece.|Resim bir başyapıt.|Das Gemälde ist ein Meisterwerk.
+brushstroke|fırça darbesi|Pinselstrich|Each brushstroke is careful.|Her fırça darbesi özenli.|Jeder Pinselstrich ist sorgfältig.
+abstract art|soyut sanat|abstrakte Kunst|I do not understand abstract art.|Soyut sanatı anlamıyorum.|Ich verstehe abstrakte Kunst nicht.
+impressionism|izlenimcilik|Impressionismus|Monet belongs to impressionism.|Monet izlenimciliğe aittir.|Monet gehört zum Impressionismus.
+renaissance|rönesans|Renaissance|The Renaissance began in Italy.|Rönesans İtalya'da başladı.|Die Renaissance begann in Italien.
+restoration|restorasyon|Restaurierung|The restoration took three years.|Restorasyon üç yıl sürdü.|Die Restaurierung dauerte drei Jahre.
+boarding pass|biniş kartı|Bordkarte|Show your boarding pass.|Biniş kartını göster.|Zeig deine Bordkarte.
+check-in desk|check-in masası|Check-in-Schalter|The check-in desk is on the left.|Check-in masası solda.|Der Check-in-Schalter ist links.
+layover|aktarma bekleyişi|Zwischenstopp|We have a two-hour layover.|İki saatlik aktarma bekleyişimiz var.|Wir haben zwei Stunden Zwischenstopp.
+carry-on|el bagajı|Handgepäck|My carry-on is small.|El bagajım küçük.|Mein Handgepäck ist klein.
+baggage claim|bagaj teslim|Gepäckausgabe|Meet me at baggage claim.|Beni bagaj teslimde bekle.|Triff mich an der Gepäckausgabe.
+departure lounge|gidiş salonu|Abflughalle|We waited in the departure lounge.|Gidiş salonunda bekledik.|Wir warteten in der Abflughalle.
+runway|pist|Landebahn|The plane is on the runway.|Uçak pistte.|Das Flugzeug ist auf der Landebahn.
+cockpit|kokpit|Cockpit|The pilot sits in the cockpit.|Pilot kokpitte oturuyor.|Der Pilot sitzt im Cockpit.
+turbulence|türbülans|Turbulenz|There was strong turbulence.|Şiddetli türbülans vardı.|Es gab starke Turbulenzen.
+backpacker|sırt çantalı gezgin|Rucksacktourist|The backpacker slept in a hostel.|Sırt çantalı gezgin bir pansiyonda uyudu.|Der Rucksacktourist schlief in einem Hostel.
+tourist guide|turist rehberi|Reiseführer (Person)|The tourist guide spoke English.|Turist rehberi İngilizce konuştu.|Der Reiseführer sprach Englisch.
+round trip|gidiş dönüş|Hin- und Rückreise|A round trip costs more.|Gidiş dönüş daha pahalı.|Eine Hin- und Rückreise kostet mehr.
+one-way ticket|tek yön bilet|einfache Fahrkarte|I bought a one-way ticket.|Tek yön bilet aldım.|Ich kaufte eine einfache Fahrkarte.
+timetable|saat tarifesi|Fahrplan|Check the bus timetable.|Otobüs tarifesine bak.|Schau in den Busfahrplan.
+sleeper|yataklı vagon|Schlafwagen|We booked a sleeper to Istanbul.|İstanbul'a yataklı vagon ayırttık.|Wir buchten einen Schlafwagen nach Istanbul.
+cruise ship|yolcu gemisi|Kreuzfahrtschiff|The cruise ship left the port.|Yolcu gemisi limandan ayrıldı.|Das Kreuzfahrtschiff verließ den Hafen.
+gondola|gondol|Gondel|They rode in a gondola.|Bir gondola bindiler.|Sie fuhren in einer Gondel.
+cable car|teleferik|Seilbahn|The cable car goes up the mountain.|Teleferik dağa çıkıyor.|Die Seilbahn fährt auf den Berg.
+hot-air balloon|sıcak hava balonu|Heißluftballon|We flew in a hot-air balloon.|Sıcak hava balonuyla uçtuk.|Wir flogen in einem Heißluftballon.
+caravan|karavan|Wohnwagen|They travel in a caravan.|Karavanla seyahat ediyorlar.|Sie reisen mit einem Wohnwagen.
+roadside|yol kenarı|Straßenrand|We stopped at the roadside.|Yol kenarında durduk.|Wir hielten am Straßenrand.
+toll road|ücretli yol|Mautstraße|This is a toll road.|Bu ücretli bir yol.|Das ist eine Mautstraße.
+rest area|dinlenme tesisi|Rastplatz|Let's stop at the next rest area.|Bir sonraki dinlenme tesisinde duralım.|Halten wir am nächsten Rastplatz.
+speed limit|hız sınırı|Geschwindigkeitsbegrenzung|The speed limit is fifty.|Hız sınırı elli.|Die Geschwindigkeitsbegrenzung beträgt fünfzig.
+zebra crossing|yaya geçidi|Zebrastreifen|Cross at the zebra crossing.|Yaya geçidinden karşıya geç.|Überquere die Straße am Zebrastreifen.
+denim|kot kumaşı|Jeansstoff|The jacket is made of denim.|Ceket kot kumaşından yapılmış.|Die Jacke besteht aus Jeansstoff.
+velvet|kadife|Samt|The curtains are velvet.|Perdeler kadife.|Die Vorhänge sind aus Samt.
+linen|keten|Leinen|Linen is cool in summer.|Keten yazın serindir.|Leinen ist im Sommer kühl.
+corduroy|fitilli kadife|Cord|He wears corduroy trousers.|Fitilli kadife pantolon giyiyor.|Er trägt eine Cordhose.
+satin|saten|Satin|She wore a satin dress.|Saten bir elbise giydi.|Sie trug ein Satinkleid.
+lace|dantel|Spitze|The dress has white lace.|Elbisede beyaz dantel var.|Das Kleid hat weiße Spitze.
+polyester|polyester|Polyester|This shirt is polyester.|Bu gömlek polyester.|Dieses Hemd ist aus Polyester.
+nylon|naylon|Nylon|The bag is made of nylon.|Çanta naylondan yapılmış.|Die Tasche besteht aus Nylon.
+fleece|polar|Fleece|I wear a fleece in autumn.|Sonbaharda polar giyerim.|Im Herbst trage ich eine Fleecejacke.
+tweed|tüvit|Tweed|He has a tweed jacket.|Tüvit bir ceketi var.|Er hat ein Tweedjackett.
+cashmere|kaşmir|Kaschmir|Her scarf is cashmere.|Atkısı kaşmir.|Ihr Schal ist aus Kaschmir.
+hem|etek ucu|Saum|Fix the hem of the skirt.|Eteğin ucunu düzelt.|Nähe den Saum des Rocks.
+collar|yaka|Kragen|The shirt has a white collar.|Gömleğin beyaz bir yakası var.|Das Hemd hat einen weißen Kragen.
+cuff|kol ağzı|Manschette|The cuff is dirty.|Kol ağzı kirli.|Die Manschette ist schmutzig.
+lining|astar|Futter|The coat has a warm lining.|Montun sıcak bir astarı var.|Der Mantel hat ein warmes Futter.
+stitch|dikiş (ilmek)|Stich|Take a stitch here.|Buraya bir dikiş at.|Mach hier einen Stich.
+embroidery|nakış|Stickerei|She loves embroidery.|Nakışı çok seviyor.|Sie liebt Stickerei.
+checkered|ekose|kariert|He wears a checkered shirt.|Ekose bir gömlek giyiyor.|Er trägt ein kariertes Hemd.
+polka dot|puantiyeli|gepunktet|She has a polka dot dress.|Puantiyeli bir elbisesi var.|Sie hat ein gepunktetes Kleid.
+plaid|kareli kumaş|Schottenmuster|The blanket is plaid.|Battaniye kareli.|Die Decke hat ein Schottenmuster.
+waistcoat|yelek (takım)|Weste|He wears a waistcoat.|Yelek giyiyor.|Er trägt eine Weste.
+blazer|blazer ceket|Blazer|Her blazer is navy blue.|Blazer ceketi lacivert.|Ihr Blazer ist marineblau.
+cardigan|hırka|Strickjacke|Put on your cardigan.|Hırkanı giy.|Zieh deine Strickjacke an.
+hoodie|kapüşonlu sweatshirt|Kapuzenpullover|He wears a black hoodie.|Siyah kapüşonlu sweatshirt giyiyor.|Er trägt einen schwarzen Kapuzenpullover.
+overalls|tulum|Overall|The mechanic wears overalls.|Tamirci tulum giyiyor.|Der Mechaniker trägt einen Overall.
+leggings|tayt|Leggings|She wears leggings to the gym.|Spor salonuna tayt giyiyor.|Sie trägt Leggings im Fitnessstudio.
+shorts|şort|Shorts|I wear shorts in summer.|Yazın şort giyerim.|Im Sommer trage ich Shorts.
+tracksuit|eşofman|Trainingsanzug|He wears a blue tracksuit.|Mavi bir eşofman giyiyor.|Er trägt einen blauen Trainingsanzug.
+bikini|bikini|Bikini|She packed a bikini.|Bir bikini koydu.|Sie packte einen Bikini ein.
+apron|önlük|Schürze|Put on an apron.|Bir önlük tak.|Zieh eine Schürze an.
+bow tie|papyon|Fliege|He wore a bow tie to the party.|Partiye papyon taktı.|Er trug eine Fliege auf der Party.
+cufflink|kol düğmesi|Manschettenknopf|He lost a cufflink.|Bir kol düğmesini kaybetti.|Er verlor einen Manschettenknopf.
+beret|bere (Fransız)|Baskenmütze|She wears a red beret.|Kırmızı bir bere takıyor.|Sie trägt eine rote Baskenmütze.
+bonnet|başlık (kadın)|Haube|The baby wears a bonnet.|Bebek bir başlık takıyor.|Das Baby trägt eine Haube.
+cape|pelerin|Umhang|The hero wears a red cape.|Kahraman kırmızı bir pelerin giyer.|Der Held trägt einen roten Umhang.
+poncho|panço|Poncho|I bought a poncho for the rain.|Yağmur için bir panço aldım.|Ich kaufte einen Poncho für den Regen.
+kimono|kimono|Kimono|She wore a silk kimono.|İpek bir kimono giydi.|Sie trug einen Seidenkimono.
+sari|sari|Sari|The woman wears a red sari.|Kadın kırmızı bir sari giyiyor.|Die Frau trägt einen roten Sari.
+turban|sarık|Turban|He wore a white turban.|Beyaz bir sarık taktı.|Er trug einen weißen Turban.
+brick|tuğla|Ziegel|The wall is made of brick.|Duvar tuğladan yapılmış.|Die Wand besteht aus Ziegeln.
+cement|çimento|Zement|Mix the cement with water.|Çimentoyu suyla karıştır.|Mische den Zement mit Wasser.
+concrete block|beton blok|Betonblock|They stacked concrete blocks.|Beton blokları üst üste dizdiler.|Sie stapelten Betonblöcke.
+plaster|sıva|Putz|The plaster is still wet.|Sıva hâlâ ıslak.|Der Putz ist noch nass.
+scaffolding|iskele|Gerüst|Scaffolding surrounds the building.|İskele binayı çevreliyor.|Ein Gerüst umgibt das Gebäude.
+bulldozer|buldozer|Bulldozer|The bulldozer cleared the land.|Buldozer araziyi temizledi.|Der Bulldozer räumte das Land.
+crane|vinç|Kran|A crane lifts the beam.|Vinç kirişi kaldırıyor.|Ein Kran hebt den Balken.
+excavator|ekskavatör|Bagger|The excavator digs the hole.|Ekskavatör çukuru kazıyor.|Der Bagger gräbt das Loch.
+cement mixer|beton mikseri|Betonmischer|The cement mixer is loud.|Beton mikseri gürültülü.|Der Betonmischer ist laut.
+girder|kiriş (çelik)|Träger|The girder holds the roof.|Çelik kiriş çatıyı taşır.|Der Träger hält das Dach.
+arch|kemer|Bogen|The bridge has three arches.|Köprünün üç kemeri var.|Die Brücke hat drei Bögen.
+dome|kubbe|Kuppel|The mosque has a big dome.|Caminin büyük bir kubbesi var.|Die Moschee hat eine große Kuppel.
+tile roof|kiremit çatı|Ziegeldach|The house has a tile roof.|Evin kiremit çatısı var.|Das Haus hat ein Ziegeldach.
+skylight|çatı penceresi|Dachfenster|The skylight lets in light.|Çatı penceresi ışık alır.|Das Dachfenster lässt Licht herein.
+window sill|pencere eşiği|Fensterbank|The cat sits on the window sill.|Kedi pencere eşiğinde oturuyor.|Die Katze sitzt auf der Fensterbank.
+doorframe|kapı çerçevesi|Türrahmen|He hit his head on the doorframe.|Kapı çerçevesine kafasını çarptı.|Er stieß sich den Kopf am Türrahmen.
+latch|mandal|Riegel|Close the latch.|Mandalı kapat.|Schließe den Riegel.
+bolt|cıvata|Schraube (Bolzen)|Tighten the bolt.|Cıvatayı sık.|Zieh den Bolzen fest.
+screwdriver|tornavida|Schraubenzieher|I need a screwdriver.|Bir tornavidaya ihtiyacım var.|Ich brauche einen Schraubenzieher.
+pliers|kerpeten|Zange|Hold it with the pliers.|Kerpetenle tut.|Halte es mit der Zange fest.
+saw blade|testere bıçağı|Sägeblatt|The saw blade is sharp.|Testere bıçağı keskin.|Das Sägeblatt ist scharf.
+chisel|keski|Meißel|He carved the wood with a chisel.|Keskiyle ahşabı oydu.|Er schnitzte das Holz mit einem Meißel.
+sandpaper|zımpara|Schleifpapier|Rub it with sandpaper.|Zımparayla ov.|Reibe es mit Schleifpapier ab.
+paintbrush|boya fırçası|Pinsel|Wash the paintbrush after use.|Boya fırçasını kullandıktan sonra yıka.|Wasche den Pinsel nach dem Gebrauch.
+roller|boya rulosu|Farbroller|Use a roller for the wall.|Duvar için boya rulosu kullan.|Nimm einen Farbroller für die Wand.
+toolbox|alet çantası|Werkzeugkasten|The toolbox is in the garage.|Alet çantası garajda.|Der Werkzeugkasten ist in der Garage.
+tape measure|şerit metre|Maßband|Use a tape measure.|Şerit metre kullan.|Benutze ein Maßband.
+spirit level|su terazisi|Wasserwaage|Check it with the spirit level.|Su terazisiyle kontrol et.|Prüfe es mit der Wasserwaage.
+workbench|tezgah (atölye)|Werkbank|He works at the workbench.|Tezgahta çalışıyor.|Er arbeitet an der Werkbank.
+vise|mengene|Schraubstock|Fix the board in the vise.|Tahtayı mengeneye sabitle.|Spann das Brett im Schraubstock ein.
+semester|dönem (okul)|Semester|The semester starts in September.|Dönem eylülde başlıyor.|Das Semester beginnt im September.
+lecture hall|amfi|Hörsaal|The lecture hall was full.|Amfi doluydu.|Der Hörsaal war voll.
+quiz|kısa sınav|Quiz|We have a quiz today.|Bugün bir kısa sınavımız var.|Wir haben heute ein Quiz.
+midterm|ara sınav|Zwischenprüfung|The midterm is on Monday.|Ara sınav pazartesi.|Die Zwischenprüfung ist am Montag.
+graduation|mezuniyet|Abschluss|Graduation is in June.|Mezuniyet haziranda.|Der Abschluss ist im Juni.
+lab coat|laboratuvar önlüğü|Laborkittel|She wears a white lab coat.|Beyaz bir laboratuvar önlüğü giyiyor.|Sie trägt einen weißen Laborkittel.
+test tube|deney tüpü|Reagenzglas|Pour it into the test tube.|Deney tüpüne dök.|Gieße es in das Reagenzglas.
+beaker|beher|Becherglas|Fill the beaker with water.|Beheri suyla doldur.|Fülle das Becherglas mit Wasser.
+flask|erlenmayer|Kolben|The flask is on the table.|Erlenmayer masanın üstünde.|Der Kolben steht auf dem Tisch.
+bunsen burner|bunsen beki|Bunsenbrenner|Light the Bunsen burner.|Bunsen bekini yak.|Zünde den Bunsenbrenner an.
+periodic table|periyodik tablo|Periodensystem|Learn the periodic table.|Periyodik tabloyu öğren.|Lerne das Periodensystem.
+whiteboard|beyaz tahta|Whiteboard|The teacher writes on the whiteboard.|Öğretmen beyaz tahtaya yazıyor.|Der Lehrer schreibt an das Whiteboard.
+projector|projeksiyon|Beamer|The projector is not working.|Projeksiyon çalışmıyor.|Der Beamer funktioniert nicht.
+flashcard|bilgi kartı|Karteikarte|I study with flashcards.|Bilgi kartlarıyla çalışıyorum.|Ich lerne mit Karteikarten.
+bookmark|ayraç|Lesezeichen|I use a bookmark.|Ayraç kullanıyorum.|Ich benutze ein Lesezeichen.
+library card|kütüphane kartı|Bibliotheksausweis|Show your library card.|Kütüphane kartını göster.|Zeig deinen Bibliotheksausweis.

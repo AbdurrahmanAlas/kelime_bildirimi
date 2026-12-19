@@ -1,0 +1,124 @@
+badminton|Wir spielen Badminton im Park.||
+bowling|Lass uns heute Abend Bowling spielen.||
+fencing|Fechten braucht schnelle Füße.||
+handball|Sie spielt Handball für die Schule.||
+hockey|Er spielt Eishockey.||
+javelin|Der Speer flog weit.||
+karate|Mein Bruder lernt Karate.||
+rowing|Rudern ist harte Arbeit.||
+rugby|Rugby ist ein hartes Spiel.||
+sprint|Er gewann den Sprint.||
+triathlon|Sie beendete den Triathlon.||
+weightlifting|Gewichtheben macht stark.||
+goalkeeper|Der Torwart hielt den Ball.||
+striker|Der Stürmer schoss zwei Tore.||
+defender|Der Verteidiger stoppte ihn.||
+midfielder|Der Mittelfeldspieler passte den Ball.||
+offside|Das Tor war Abseits.||
+tournament|Unsere Mannschaft gewann das Turnier.||
+trophy|Der Kapitän hob den Pokal hoch.||
+relay|Wir gewannen den Staffellauf.||
+pole vault|Stabhochsprung erfordert großes Können.||
+discus|Er wirft den Diskus.||
+high jump|Sie gewann den Hochsprung.||
+long jump|Der Weitsprungrekord ist alt.||
+shot put|Kugelstoßen braucht starke Arme.||
+warm-up|Mach vor dem Laufen ein Aufwärmen.||
+stretching|Dehnen hilft deinem Rücken.||
+push-up|Ich mache zwanzig Liegestütze.||
+sit-up|Er macht fünfzig Sit-ups.||
+treadmill|Ich laufe auf dem Laufband.||
+dumbbell|Sie hebt eine schwere Hantel.||
+barbell|Er belädt die Langhantel.||
+protein|Eier haben viel Protein.||
+cardio|Ich mache dreimal pro Woche Cardio.||
+stamina|Er hat große Ausdauer.||
+endurance|Marathonläufer brauchen Durchhaltevermögen.||
+flexibility|Yoga verbessert die Beweglichkeit.||
+cello|Er spielt Cello.||
+clarinet|Die Klarinette klingt weich.||
+saxophone|Sie spielt Saxophon in einer Band.||
+harp|Die Harfe hat viele Saiten.||
+accordion|Ein alter Mann spielt Akkordeon.||
+banjo|Er spielt Banjo.||
+ukulele|Ich möchte Ukulele lernen.||
+trombone|Die Posaune ist sehr laut.||
+oboe|Sie lernt Oboe.||
+harmonica|Er spielt Mundharmonika.||
+conductor|Der Dirigent hob seinen Taktstock.||
+soloist|Der Solist bekam Applaus.||
+lyrics|Ich kenne den ganzen Liedtext.||
+melody|Die Melodie ist sehr süß.||
+rhythm|Ich liebe diesen Rhythmus.||
+chorus|Alle singen den Refrain.||
+ballad|Sie sang eine langsame Ballade.||
+opera|Wir gingen in die Oper.||
+symphony|Die Sinfonie dauerte eine Stunde.||
+sonata|Sie spielte eine Klaviersonate.||
+jazz|Er hört nachts Jazz.||
+rap|Er schreibt Rap-Songs.||
+lullaby|Sie sang dem Baby ein Wiegenlied.||
+soundtrack|Der Soundtrack ist wunderschön.||
+amplifier|Dreh den Verstärker auf.||
+vinyl|Mein Vater sammelt Schallplatten.||
+playlist|Ich habe eine neue Playlist erstellt.||
+encore|Das Publikum wollte eine Zugabe.||
+applause|Der Applaus war laut.||
+rehearsal|Die Probe beginnt um fünf.||
+backstage|Sie wartete hinter der Bühne.||
+spotlight|Der Scheinwerfer ist auf die Sängerin gerichtet.||
+whisk|Nimm einen Schneebesen für die Eier.||
+ladle|Serviere die Suppe mit einer Kelle.||
+colander|Gieße die Nudeln im Sieb ab.||
+grater|Ich brauche eine Reibe für den Käse.||
+peeler|Nimm einen Schäler für die Kartoffeln.||
+rolling pin|Sie rollt den Teig mit einem Nudelholz aus.||
+cutting board|Schneide die Zwiebel auf dem Schneidebrett.||
+measuring cup|Fülle den Messbecher mit Mehl.||
+baking tray|Leg die Kekse auf das Backblech.||
+casserole|Mama machte einen Gemüseauflauf.||
+saucepan|Erhitze die Milch in einer Stielkasserolle.||
+frying pan|Erhitze zuerst die Bratpfanne.||
+pressure cooker|Der Schnellkochtopf spart Zeit.||
+simmer|Lass die Suppe köcheln.||
+sauté|Brate die Zwiebeln in Butter an.||
+marinate|Mariniere das Hähnchen über Nacht.||
+fry|Brate die Eier zwei Minuten.||
+poach|Pochiere das Ei in heißem Wasser.||
+knead|Knete den Teig zehn Minuten lang.||
+dice|Würfle die Tomaten.||
+mince|Hacke den Knoblauch fein.||
+grate|Reibe etwas Käse darüber.||
+glaze|Glasiere den Kuchen mit Zucker.||
+garnish|Garniere das Gericht mit Petersilie.||
+seasoning|Gib etwas Gewürz an das Fleisch.||
+broth|Die Brühe riecht gut.||
+gravy|Gieß die Soße über das Fleisch.||
+pastry|Die Bäckerei verkauft frisches Gebäck.||
+tart|Sie backte ein Apfeltörtchen.||
+custard|Zum Nachtisch gab es Pudding.||
+caramel|Ich liebe Karamelleis.||
+meringue|Das Baiser ist sehr süß.||
+sorbet|Zitronensorbet ist erfrischend.||
+truffle|Er gab mir eine Schokoladentrüffel.||
+brownie|Ich habe gestern Brownies gebacken.||
+cupcake|Der Cupcake hat rosa Creme.||
+doughnut|Ich aß in dem Café einen Krapfen.||
+baguette|Er kaufte ein frisches Baguette.||
+bagel|Ich aß einen Bagel mit Frischkäse.||
+tortilla|Sie wickelte das Fleisch in eine Tortilla.||
+pita|Wir aßen Pita mit Hummus.||
+flatbread|Das Fladenbrot ist noch warm.||
+couscous|Wir aßen Couscous mit Gemüse.||
+risotto|Das Risotto ist cremig.||
+sushi|Ich esse einmal pro Woche Sushi.||
+kebab|Er bestellte einen Hähnchenkebab.||
+falafel|Falafel wird aus Kichererbsen gemacht.||
+hummus|Ich mag Hummus mit Brot.||
+curry|Das Curry ist sehr scharf.||
+tofu|Sie kocht Tofu mit Gemüse.||
+quinoa|Quinoa ist gesundes Essen.||
+lentil|Linsensuppe ist mein Lieblingsessen.||
+chickpea|Kichererbsen sind reich an Protein.||
+oatmeal|Er isst Haferbrei zum Frühstück.||
+granola|Ich gebe Granola in meinen Joghurt.||

@@ -1,0 +1,130 @@
+canvas|Der Künstler malte auf Leinwand.||
+easel|Die Staffelei steht am Fenster.||
+palette|Sie mischte Farben auf der Palette.||
+sketch|Er machte eine schnelle Skizze.||
+portrait|Das Porträt hängt in der Halle.||
+landscape painting|Ich kaufte ein Landschaftsgemälde.||
+still life|Das Stillleben zeigt Früchte.||
+watercolor|Sie malt in Aquarell.||
+charcoal|Er zeichnet mit Kohle.||
+pottery|Wir besuchten einen Töpferkurs.||
+mosaic|Der Boden hat ein römisches Mosaik.||
+graffiti|Graffiti bedeckt die Wand.||
+engraving|Der Ring hat innen eine Gravur.||
+collage|Die Kinder machten eine Collage.||
+masterpiece|Das Gemälde ist ein Meisterwerk.||
+brushstroke|Jeder Pinselstrich ist sorgfältig.||
+abstract art|Ich verstehe abstrakte Kunst nicht.||
+impressionism|Monet gehört zum Impressionismus.||
+renaissance|Die Renaissance begann in Italien.||
+restoration|Die Restaurierung dauerte drei Jahre.||
+boarding pass|Zeig deine Bordkarte.||
+check-in desk|Der Check-in-Schalter ist links.||
+layover|Wir haben zwei Stunden Zwischenstopp.||
+carry-on|Mein Handgepäck ist klein.||
+baggage claim|Triff mich an der Gepäckausgabe.||
+departure lounge|Wir warteten in der Abflughalle.||
+runway|Das Flugzeug ist auf der Landebahn.||
+cockpit|Der Pilot sitzt im Cockpit.||
+turbulence|Es gab starke Turbulenzen.||
+backpacker|Der Rucksacktourist schlief in einem Hostel.||
+tourist guide|Der Reiseführer sprach Englisch.||
+round trip|Eine Hin- und Rückreise kostet mehr.||
+one-way ticket|Ich kaufte eine einfache Fahrkarte.||
+timetable|Schau in den Busfahrplan.||
+sleeper|Wir buchten einen Schlafwagen nach Istanbul.||
+cruise ship|Das Kreuzfahrtschiff verließ den Hafen.||
+gondola|Sie fuhren in einer Gondel.||
+cable car|Die Seilbahn fährt auf den Berg.||
+hot-air balloon|Wir flogen in einem Heißluftballon.||
+caravan|Sie reisen mit einem Wohnwagen.||
+roadside|Wir hielten am Straßenrand.||
+toll road|Das ist eine Mautstraße.||
+rest area|Halten wir am nächsten Rastplatz.||
+speed limit|Die Geschwindigkeitsbegrenzung beträgt fünfzig.||
+zebra crossing|Überquere die Straße am Zebrastreifen.||
+denim|Die Jacke besteht aus Jeansstoff.||
+velvet|Die Vorhänge sind aus Samt.||
+linen|Leinen ist im Sommer kühl.||
+corduroy|Er trägt eine Cordhose.||
+satin|Sie trug ein Satinkleid.||
+lace|Das Kleid hat weiße Spitze.||
+polyester|Dieses Hemd ist aus Polyester.||
+nylon|Die Tasche besteht aus Nylon.||
+fleece|Im Herbst trage ich eine Fleecejacke.||
+tweed|Er hat ein Tweedjackett.||
+cashmere|Ihr Schal ist aus Kaschmir.||
+hem|Nähe den Saum des Rocks.||
+collar|Das Hemd hat einen weißen Kragen.||
+cuff|Die Manschette ist schmutzig.||
+lining|Der Mantel hat ein warmes Futter.||
+stitch|Mach hier einen Stich.||
+embroidery|Sie liebt Stickerei.||
+checkered|Er trägt ein kariertes Hemd.||
+polka dot|Sie hat ein gepunktetes Kleid.||
+plaid|Die Decke hat ein Schottenmuster.||
+waistcoat|Er trägt eine Weste.||
+blazer|Ihr Blazer ist marineblau.||
+cardigan|Zieh deine Strickjacke an.||
+hoodie|Er trägt einen schwarzen Kapuzenpullover.||
+overalls|Der Mechaniker trägt einen Overall.||
+leggings|Sie trägt Leggings im Fitnessstudio.||
+shorts|Im Sommer trage ich Shorts.||
+tracksuit|Er trägt einen blauen Trainingsanzug.||
+bikini|Sie packte einen Bikini ein.||
+apron|Zieh eine Schürze an.||
+bow tie|Er trug eine Fliege auf der Party.||
+cufflink|Er verlor einen Manschettenknopf.||
+beret|Sie trägt eine rote Baskenmütze.||
+bonnet|Das Baby trägt eine Haube.||
+cape|Der Held trägt einen roten Umhang.||
+poncho|Ich kaufte einen Poncho für den Regen.||
+kimono|Sie trug einen Seidenkimono.||
+sari|Die Frau trägt einen roten Sari.||
+turban|Er trug einen weißen Turban.||
+brick|Die Wand besteht aus Ziegeln.||
+cement|Mische den Zement mit Wasser.||
+concrete block|Sie stapelten Betonblöcke.||
+plaster|Der Putz ist noch nass.||
+scaffolding|Ein Gerüst umgibt das Gebäude.||
+bulldozer|Der Bulldozer räumte das Land.||
+crane|Ein Kran hebt den Balken.||
+excavator|Der Bagger gräbt das Loch.||
+cement mixer|Der Betonmischer ist laut.||
+girder|Der Träger hält das Dach.||
+arch|Die Brücke hat drei Bögen.||
+dome|Die Moschee hat eine große Kuppel.||
+tile roof|Das Haus hat ein Ziegeldach.||
+skylight|Das Dachfenster lässt Licht herein.||
+window sill|Die Katze sitzt auf der Fensterbank.||
+doorframe|Er stieß sich den Kopf am Türrahmen.||
+latch|Schließe den Riegel.||
+bolt|Zieh den Bolzen fest.||
+screwdriver|Ich brauche einen Schraubenzieher.||
+pliers|Halte es mit der Zange fest.||
+saw blade|Das Sägeblatt ist scharf.||
+chisel|Er schnitzte das Holz mit einem Meißel.||
+sandpaper|Reibe es mit Schleifpapier ab.||
+paintbrush|Wasche den Pinsel nach dem Gebrauch.||
+roller|Nimm einen Farbroller für die Wand.||
+toolbox|Der Werkzeugkasten ist in der Garage.||
+tape measure|Benutze ein Maßband.||
+spirit level|Prüfe es mit der Wasserwaage.||
+workbench|Er arbeitet an der Werkbank.||
+vise|Spann das Brett im Schraubstock ein.||
+semester|Das Semester beginnt im September.||
+lecture hall|Der Hörsaal war voll.||
+quiz|Wir haben heute ein Quiz.||
+midterm|Die Zwischenprüfung ist am Montag.||
+graduation|Der Abschluss ist im Juni.||
+lab coat|Sie trägt einen weißen Laborkittel.||
+test tube|Gieße es in das Reagenzglas.||
+beaker|Fülle das Becherglas mit Wasser.||
+flask|Der Kolben steht auf dem Tisch.||
+bunsen burner|Zünde den Bunsenbrenner an.||
+periodic table|Lerne das Periodensystem.||
+whiteboard|Der Lehrer schreibt an das Whiteboard.||
+projector|Der Beamer funktioniert nicht.||
+flashcard|Ich lerne mit Karteikarten.||
+bookmark|Ich benutze ein Lesezeichen.||
+library card|Zeig deinen Bibliotheksausweis.||
