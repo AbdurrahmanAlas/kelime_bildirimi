@@ -1,0 +1,71 @@
+butcher shop|kasap dükkanı|Metzgerei|The butcher shop opens at eight.|Kasap dükkanı sekizde açılır.|Die Metzgerei öffnet um acht.
+florist|çiçekçi|Blumenladen|I bought roses at the florist.|Çiçekçiden gül aldım.|Ich kaufte Rosen im Blumenladen.
+hardware store|nalbur|Baumarkt|We need nails from the hardware store.|Nalburdan çivi almamız lazım.|Wir brauchen Nägel aus dem Baumarkt.
+laundromat|çamaşırhane|Waschsalon|I wash my clothes at the laundromat.|Çamaşırlarımı çamaşırhanede yıkıyorum.|Ich wasche meine Kleidung im Waschsalon.
+dry cleaner|kuru temizlemeci|Reinigung|Take the suit to the dry cleaner.|Takımı kuru temizlemeciye götür.|Bring den Anzug in die Reinigung.
+barbershop|berber dükkanı|Herrenfriseur|He is at the barbershop.|Berber dükkanında.|Er ist beim Herrenfriseur.
+beauty salon|güzellik salonu|Kosmetiksalon|She has an appointment at the beauty salon.|Güzellik salonunda randevusu var.|Sie hat einen Termin im Kosmetiksalon.
+bookshop|kitabevi|Buchhandlung|I love browsing in a bookshop.|Kitabevinde gezinmeyi çok severim.|Ich stöbere gern in einer Buchhandlung.
+pet shop|evcil hayvan dükkanı|Tierhandlung|We bought fish at the pet shop.|Evcil hayvan dükkanından balık aldık.|Wir kauften Fische in der Tierhandlung.
+toy shop|oyuncakçı|Spielwarengeschäft|The kids love the toy shop.|Çocuklar oyuncakçıyı çok seviyor.|Die Kinder lieben das Spielwarengeschäft.
+shoe shop|ayakkabı mağazası|Schuhgeschäft|The shoe shop has a sale.|Ayakkabı mağazasında indirim var.|Das Schuhgeschäft hat Ausverkauf.
+jewelry store|kuyumcu|Juweliergeschäft|They bought rings at the jewelry store.|Kuyumcudan yüzük aldılar.|Sie kauften Ringe im Juweliergeschäft.
+optician|gözlükçü|Optiker|The optician tested my eyes.|Gözlükçü gözlerimi test etti.|Der Optiker testete meine Augen.
+grocery store|bakkal|Lebensmittelgeschäft|The grocery store is around the corner.|Bakkal köşenin hemen yanında.|Das Lebensmittelgeschäft ist gleich um die Ecke.
+convenience store|büfe (market)|Kiosk (Supermarkt)|I bought water at the convenience store.|Büfeden su aldım.|Ich kaufte Wasser im Kiosk.
+fish market|balık pazarı|Fischmarkt|The fish market is busy in the morning.|Balık pazarı sabahları kalabalıktır.|Der Fischmarkt ist morgens voll.
+flea market|bit pazarı|Flohmarkt|I found an old clock at the flea market.|Bit pazarında eski bir saat buldum.|Ich fand auf dem Flohmarkt eine alte Uhr.
+car wash|oto yıkama|Autowaschanlage|Drive to the car wash.|Oto yıkamaya git.|Fahr zur Autowaschanlage.
+gas station|benzin istasyonu|Tankstelle|We stopped at a gas station.|Bir benzin istasyonunda durduk.|Wir hielten an einer Tankstelle.
+repair shop|tamirhane|Werkstatt|The car is in the repair shop.|Araba tamirhanede.|Das Auto ist in der Werkstatt.
+travel agency|seyahat acentesi|Reisebüro|We booked at a travel agency.|Bir seyahat acentesinden rezervasyon yaptık.|Wir buchten in einem Reisebüro.
+real estate agent|emlakçı|Immobilienmakler|The real estate agent showed us the flat.|Emlakçı bize daireyi gösterdi.|Der Immobilienmakler zeigte uns die Wohnung.
+town hall|belediye binası|Rathaus|The town hall is in the square.|Belediye binası meydanda.|Das Rathaus liegt am Platz.
+courthouse|adliye|Gerichtsgebäude|The courthouse is on Main Street.|Adliye Ana Cadde'de.|Das Gerichtsgebäude liegt in der Hauptstraße.
+fire station|itfaiye istasyonu|Feuerwache|The fire station is nearby.|İtfaiye istasyonu yakında.|Die Feuerwache ist in der Nähe.
+post box|posta kutusu|Briefkasten|Drop the letter in the post box.|Mektubu posta kutusuna at.|Wirf den Brief in den Briefkasten.
+bus stop|otobüs durağı|Bushaltestelle|I wait at the bus stop.|Otobüs durağında bekliyorum.|Ich warte an der Bushaltestelle.
+taxi stand|taksi durağı|Taxistand|There is a taxi stand outside.|Dışarıda bir taksi durağı var.|Draußen ist ein Taxistand.
+parking lot|otopark|Parkplatz|The parking lot is full.|Otopark dolu.|Der Parkplatz ist voll.
+underpass|alt geçit|Unterführung|Use the underpass to cross.|Karşıya geçmek için alt geçidi kullan.|Benutze die Unterführung zum Überqueren.
+overpass|üst geçit|Überführung|The overpass is over the highway.|Üst geçit otoyolun üstünde.|Die Überführung geht über die Autobahn.
+crossroads|dörtyol|Kreuzung|Turn left at the crossroads.|Dörtyolda sola dön.|Biege an der Kreuzung links ab.
+dead end|çıkmaz sokak|Sackgasse|This street is a dead end.|Bu sokak çıkmaz.|Diese Straße ist eine Sackgasse.
+downtown|şehir merkezi|Innenstadt|We went downtown for dinner.|Akşam yemeği için şehir merkezine gittik.|Wir fuhren zum Abendessen in die Innenstadt.
+city center|şehir merkezi (ana)|Stadtzentrum|The hotel is in the city center.|Otel şehir merkezinde.|Das Hotel liegt im Stadtzentrum.
+countryside|kırsal alan|Landschaft|We live in the countryside.|Kırsal alanda yaşıyoruz.|Wir leben auf dem Land.
+village square|köy meydanı|Dorfplatz|The market is in the village square.|Pazar köy meydanında.|Der Markt ist auf dem Dorfplatz.
+marketplace|pazar yeri|Marktplatz|The marketplace is full of people.|Pazar yeri insanlarla dolu.|Der Marktplatz ist voller Menschen.
+sidewalk|kaldırım|Bürgersteig|Walk on the sidewalk.|Kaldırımda yürü.|Geh auf dem Bürgersteig.
+lamp post|sokak lambası direği|Laternenpfahl|The cat sat under the lamp post.|Kedi sokak lambasının altında oturdu.|Die Katze saß unter dem Laternenpfahl.
+street sign|sokak tabelası|Straßenschild|Read the street sign.|Sokak tabelasını oku.|Lies das Straßenschild.
+manhole|rögar kapağı|Gullydeckel|Do not step on the manhole.|Rögar kapağına basma.|Tritt nicht auf den Gullydeckel.
+pothole|çukur (yol)|Schlagloch|The car hit a pothole.|Araba bir çukura girdi.|Das Auto fuhr in ein Schlagloch.
+Easter|Paskalya|Ostern|We color eggs at Easter.|Paskalyada yumurta boyarız.|Zu Ostern färben wir Eier.
+Christmas Eve|Noel arifesi|Heiligabend|We open gifts on Christmas Eve.|Noel arifesinde hediyeleri açarız.|An Heiligabend packen wir Geschenke aus.
+Ramadan|Ramazan|Ramadan|Families eat together in Ramadan.|Aileler Ramazanda birlikte yemek yer.|Familien essen im Ramadan zusammen.
+Eid|bayram|Fest (Eid)|Children get gifts at Eid.|Çocuklar bayramda hediye alır.|Kinder bekommen zum Eid Geschenke.
+Halloween|Cadılar Bayramı|Halloween|Kids wear costumes on Halloween.|Çocuklar Cadılar Bayramı'nda kostüm giyer.|Kinder tragen an Halloween Kostüme.
+Thanksgiving|Şükran Günü|Erntedankfest|They eat turkey on Thanksgiving.|Şükran Günü'nde hindi yerler.|Am Erntedankfest essen sie Truthahn.
+Valentine's Day|Sevgililer Günü|Valentinstag|He gave her roses on Valentine's Day.|Sevgililer Günü'nde ona gül verdi.|Am Valentinstag schenkte er ihr Rosen.
+New Year's Eve|yılbaşı gecesi|Silvester|We watched fireworks on New Year's Eve.|Yılbaşı gecesi havai fişek izledik.|An Silvester sahen wir Feuerwerk.
+Mother's Day|Anneler Günü|Muttertag|I made a card for Mother's Day.|Anneler Günü için bir kart yaptım.|Ich bastelte eine Karte zum Muttertag.
+Father's Day|Babalar Günü|Vatertag|We cooked for Father's Day.|Babalar Günü için yemek yaptık.|Wir kochten zum Vatertag.
+bank holiday|resmi tatil|gesetzlicher Feiertag|Monday is a bank holiday.|Pazartesi resmi tatil.|Montag ist ein gesetzlicher Feiertag.
+wedding ring|alyans|Ehering|He lost his wedding ring.|Alyansını kaybetti.|Er verlor seinen Ehering.
+bride|gelin|Braut|The bride wore white.|Gelin beyaz giydi.|Die Braut trug Weiß.
+groom|damat|Bräutigam|The groom was nervous.|Damat gergindi.|Der Bräutigam war nervös.
+best man|sağdıç|Trauzeuge|His brother is the best man.|Kardeşi sağdıç.|Sein Bruder ist der Trauzeuge.
+bridesmaid|nedime|Brautjungfer|She was a bridesmaid at the wedding.|Düğünde nedimeydi.|Sie war Brautjungfer bei der Hochzeit.
+honeymoon|balayı|Flitterwochen|They went to Italy for their honeymoon.|Balayı için İtalya'ya gittiler.|Sie fuhren für die Flitterwochen nach Italien.
+engagement|nişan|Verlobung|The engagement party is on Saturday.|Nişan cumartesi.|Die Verlobungsfeier ist am Samstag.
+grave|mezar|Grab|Flowers lay on the grave.|Mezarın üstünde çiçekler vardı.|Auf dem Grab lagen Blumen.
+cemetery|mezarlık|Friedhof|The cemetery is quiet.|Mezarlık sessiz.|Der Friedhof ist still.
+coffin|tabut|Sarg|The coffin was carried slowly.|Tabut yavaşça taşındı.|Der Sarg wurde langsam getragen.
+mourning|yas|Trauer|The family is in mourning.|Aile yas tutuyor.|Die Familie ist in Trauer.
+baptism|vaftiz|Taufe|The baby had a baptism on Sunday.|Bebeğin pazar günü vaftizi vardı.|Das Baby wurde am Sonntag getauft.
+birth certificate|doğum belgesi|Geburtsurkunde|Bring your birth certificate.|Doğum belgeni getir.|Bring deine Geburtsurkunde mit.
+ID card|kimlik kartı|Personalausweis|Show your ID card, please.|Kimlik kartını göster lütfen.|Zeig bitte deinen Personalausweis.
+passport photo|vesikalık fotoğraf|Passfoto|I need a passport photo.|Bir vesikalık fotoğrafa ihtiyacım var.|Ich brauche ein Passfoto.
+driving license|ehliyet|Führerschein|He passed his driving license test.|Ehliyet sınavını geçti.|Er bestand die Führerscheinprüfung.
+marriage certificate|evlilik cüzdanı|Heiratsurkunde|They need a marriage certificate.|Evlilik cüzdanına ihtiyaçları var.|Sie brauchen eine Heiratsurkunde.

@@ -1,0 +1,71 @@
+butcher shop|Die Metzgerei öffnet um acht.||
+florist|Ich kaufte Rosen im Blumenladen.||
+hardware store|Wir brauchen Nägel aus dem Baumarkt.||
+laundromat|Ich wasche meine Kleidung im Waschsalon.||
+dry cleaner|Bring den Anzug in die Reinigung.||
+barbershop|Er ist beim Herrenfriseur.||
+beauty salon|Sie hat einen Termin im Kosmetiksalon.||
+bookshop|Ich stöbere gern in einer Buchhandlung.||
+pet shop|Wir kauften Fische in der Tierhandlung.||
+toy shop|Die Kinder lieben das Spielwarengeschäft.||
+shoe shop|Das Schuhgeschäft hat Ausverkauf.||
+jewelry store|Sie kauften Ringe im Juweliergeschäft.||
+optician|Der Optiker testete meine Augen.||
+grocery store|Das Lebensmittelgeschäft ist gleich um die Ecke.||
+convenience store|Ich kaufte Wasser im Kiosk.||
+fish market|Der Fischmarkt ist morgens voll.||
+flea market|Ich fand auf dem Flohmarkt eine alte Uhr.||
+car wash|Fahr zur Autowaschanlage.||
+gas station|Wir hielten an einer Tankstelle.||
+repair shop|Das Auto ist in der Werkstatt.||
+travel agency|Wir buchten in einem Reisebüro.||
+real estate agent|Der Immobilienmakler zeigte uns die Wohnung.||
+town hall|Das Rathaus liegt am Platz.||
+courthouse|Das Gerichtsgebäude liegt in der Hauptstraße.||
+fire station|Die Feuerwache ist in der Nähe.||
+post box|Wirf den Brief in den Briefkasten.||
+bus stop|Ich warte an der Bushaltestelle.||
+taxi stand|Draußen ist ein Taxistand.||
+parking lot|Der Parkplatz ist voll.||
+underpass|Benutze die Unterführung zum Überqueren.||
+overpass|Die Überführung geht über die Autobahn.||
+crossroads|Biege an der Kreuzung links ab.||
+dead end|Diese Straße ist eine Sackgasse.||
+downtown|Wir fuhren zum Abendessen in die Innenstadt.||
+city center|Das Hotel liegt im Stadtzentrum.||
+countryside|Wir leben auf dem Land.||
+village square|Der Markt ist auf dem Dorfplatz.||
+marketplace|Der Marktplatz ist voller Menschen.||
+sidewalk|Geh auf dem Bürgersteig.||
+lamp post|Die Katze saß unter dem Laternenpfahl.||
+street sign|Lies das Straßenschild.||
+manhole|Tritt nicht auf den Gullydeckel.||
+pothole|Das Auto fuhr in ein Schlagloch.||
+Easter|Zu Ostern färben wir Eier.||
+Christmas Eve|An Heiligabend packen wir Geschenke aus.||
+Ramadan|Familien essen im Ramadan zusammen.||
+Eid|Kinder bekommen zum Eid Geschenke.||
+Halloween|Kinder tragen an Halloween Kostüme.||
+Thanksgiving|Am Erntedankfest essen sie Truthahn.||
+Valentine's Day|Am Valentinstag schenkte er ihr Rosen.||
+New Year's Eve|An Silvester sahen wir Feuerwerk.||
+Mother's Day|Ich bastelte eine Karte zum Muttertag.||
+Father's Day|Wir kochten zum Vatertag.||
+bank holiday|Montag ist ein gesetzlicher Feiertag.||
+wedding ring|Er verlor seinen Ehering.||
+bride|Die Braut trug Weiß.||
+groom|Der Bräutigam war nervös.||
+best man|Sein Bruder ist der Trauzeuge.||
+bridesmaid|Sie war Brautjungfer bei der Hochzeit.||
+honeymoon|Sie fuhren für die Flitterwochen nach Italien.||
+engagement|Die Verlobungsfeier ist am Samstag.||
+grave|Auf dem Grab lagen Blumen.||
+cemetery|Der Friedhof ist still.||
+coffin|Der Sarg wurde langsam getragen.||
+mourning|Die Familie ist in Trauer.||
+baptism|Das Baby wurde am Sonntag getauft.||
+birth certificate|Bring deine Geburtsurkunde mit.||
+ID card|Zeig bitte deinen Personalausweis.||
+passport photo|Ich brauche ein Passfoto.||
+driving license|Er bestand die Führerscheinprüfung.||
+marriage certificate|Sie brauchen eine Heiratsurkunde.||

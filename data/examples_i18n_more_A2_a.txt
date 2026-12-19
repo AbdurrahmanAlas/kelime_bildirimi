@@ -1,0 +1,92 @@
+robin|Ein Rotkehlchen saß auf dem Zaun.||
+stork|Der Storch baute ein Nest auf dem Dach.||
+pelican|Der Pelikan fing einen Fisch.||
+flamingo|Ein Flamingo steht auf einem Bein.||
+ostrich|Der Strauß rennt sehr schnell.||
+vulture|Ein Geier kreiste darüber.||
+falcon|Der Falke stürzte auf seine Beute.||
+hawk|Ein Habicht beobachtete vom Baum aus.||
+raven|Der Rabe ist ein schwarzer Vogel.||
+cuckoo|Der Kuckuck singt im Frühling.||
+nightingale|Die Nachtigall singt in der Nacht.||
+canary|Wir haben einen gelben Kanarienvogel.||
+magpie|Eine Elster nahm den glänzenden Ring.||
+hummingbird|Der Kolibri ist sehr klein.||
+albatross|Der Albatros fliegt über das Meer.||
+kingfisher|Ein Eisvogel tauchte in den Bach.||
+heron|Der Reiher wartet am See.||
+trout|Wir fingen eine Forelle.||
+carp|Der Karpfen schwimmt im Teich.||
+eel|Ein Aal ist lang und dünn.||
+herring|Hering ist im Norden beliebt.||
+sardine|Wir grillten frische Sardinen.||
+anchovy|Die Sardelle ist ein Liebling am Schwarzen Meer.||
+cod|Kabeljau ist ein weißer Fisch.||
+mackerel|Er aß ein Makrelenbrötchen.||
+catfish|Im Fluss lebt ein großer Wels.||
+goldfish|Der Goldfisch schwimmt in einem Glas.||
+piranha|Piranhas haben scharfe Zähne.||
+swordfish|Ein Schwertfisch hat eine lange Nase.||
+clam|Wir aßen Muschelsuppe.||
+oyster|Sie probierte eine frische Auster.||
+mussel|Miesmuscheln werden auf dem Markt verkauft.||
+scallop|Die Jakobsmuschel wurde in Butter gebraten.||
+prawn|Die Garnelen sind gegrillt.||
+beetle|Ein Käfer krabbelte auf dem Blatt.||
+cockroach|In der Küche ist eine Kakerlake.||
+cricket|Eine Grille zirpt nachts.||
+grasshopper|Die Heuschrecke sprang davon.||
+dragonfly|Eine Libelle setzte sich auf das Schilf.||
+firefly|Glühwürmchen leuchten in der Nacht.||
+moth|Eine Motte flog um die Lampe.||
+caterpillar|Die Raupe frisst Blätter.||
+centipede|Ein Tausendfüßler hat viele Beine.||
+scorpion|Ein Skorpion versteckte sich unter dem Stein.||
+termite|Termiten fressen Holz.||
+locust|Wanderheuschrecken zerstörten die Ernte.||
+bumblebee|Eine Hummel besuchte die Blume.||
+hornet|Eine Hornisse stach ihn.||
+poodle|Der Pudel hat lockiges Fell.||
+bulldog|Die Bulldogge schläft den ganzen Tag.||
+terrier|Der Terrier jagte die Ratte.||
+retriever|Der Retriever brachte den Ball zurück.||
+husky|Der Husky zieht den Schlitten.||
+chihuahua|Ein Chihuahua ist ein winziger Hund.||
+greyhound|Der Windhund rannte sehr schnell.||
+stallion|Der Hengst rannte über das Feld.||
+mare|Die Stute hat ein Fohlen.||
+foal|Das Fohlen steht auf wackeligen Beinen.||
+ram|Der Widder hat große Hörner.||
+ewe|Das Mutterschaf füttert sein Lamm.||
+bull|Der Stier steht hinter dem Zaun.||
+ox|Der Ochse zieht den Karren.||
+buffalo|Büffelmilch ist dick.||
+piglet|Das Ferkel ist rosa und klein.||
+boar|Ein Wildschwein überquerte die Straße.||
+mule|Das Maultier trug die Last.||
+llama|Das Lama lebt in den Anden.||
+alpaca|Alpakawolle ist weich.||
+yak|Der Yak lebt in den Bergen.||
+bison|Ein Bison ist ein großes Tier.||
+moose|Ein Elch überquerte die Straße.||
+lynx|Der Luchs jagt nachts.||
+jaguar|Der Jaguar ist eine starke Raubkatze.||
+cheetah|Der Gepard ist das schnellste Tier.||
+hyena|Die Hyäne lachte im Dunkeln.||
+baboon|Der Pavian saß auf dem Felsen.||
+chimpanzee|Der Schimpanse benutzt Werkzeuge.||
+orangutan|Der Orang-Utan lebt auf Bäumen.||
+lemur|Ein Lemur hat einen langen Schwanz.||
+sloth|Das Faultier bewegt sich sehr langsam.||
+armadillo|Das Gürteltier rollte sich zu einer Kugel.||
+anteater|Der Ameisenbär frisst Ameisen.||
+platypus|Ein Schnabeltier legt Eier.||
+wombat|Der Wombat lebt in Australien.||
+mole|Ein Maulwurf gräbt Tunnel.||
+badger|Der Dachs schläft am Tag.||
+beaver|Der Biber baute einen Damm.||
+skunk|Das Stinktier riecht schrecklich.||
+ferret|Sie halten ein Frettchen.||
+hamster|Der Hamster läuft in seinem Rad.||
+guinea pig|Das Meerschweinchen frisst Möhren.||
+gerbil|Eine Rennmaus lebt in einem Käfig.||

@@ -1,0 +1,92 @@
+robin|A robin sat on the fence.|Çitin üstünde bir kızılgerdan oturuyordu.
+stork|The stork built a nest on the roof.|Leylek çatıya yuva yaptı.
+pelican|The pelican caught a fish.|Pelikan bir balık yakaladı.
+flamingo|A flamingo stands on one leg.|Flamingo tek ayak üstünde durur.
+ostrich|The ostrich runs very fast.|Devekuşu çok hızlı koşar.
+vulture|A vulture circled above.|Bir akbaba yukarıda daire çizdi.
+falcon|The falcon dived at its prey.|Şahin avına doğru daldı.
+hawk|A hawk watched from the tree.|Bir atmaca ağaçtan izliyordu.
+raven|The raven is a black bird.|Kuzgun siyah bir kuştur.
+cuckoo|The cuckoo sings in spring.|Guguk kuşu baharda öter.
+nightingale|The nightingale sings at night.|Bülbül geceleri öter.
+canary|We have a yellow canary.|Sarı bir kanaryamız var.
+magpie|A magpie took the shiny ring.|Bir saksağan parlak yüzüğü aldı.
+hummingbird|The hummingbird is very small.|Sinekkuşu çok küçüktür.
+albatross|The albatross flies over the sea.|Albatros denizin üstünde uçar.
+kingfisher|A kingfisher dived into the stream.|Bir yalıçapkını dereye daldı.
+heron|The heron waits by the lake.|Balıkçıl gölün kenarında bekliyor.
+trout|We caught a trout.|Bir alabalık yakaladık.
+carp|The carp swims in the pond.|Sazan gölette yüzüyor.
+eel|An eel is long and thin.|Yılan balığı uzun ve incedir.
+herring|Herring is popular in the north.|Ringa balığı kuzeyde popülerdir.
+sardine|We grilled fresh sardines.|Taze sardalya ızgara yaptık.
+anchovy|Anchovy is a Black Sea favorite.|Hamsi Karadeniz'in favorisidir.
+cod|Cod is a white fish.|Morina beyaz bir balıktır.
+mackerel|He ate a mackerel sandwich.|Uskumru ekmek yedi.
+catfish|A big catfish lives in the river.|Nehirde büyük bir yayın balığı yaşıyor.
+goldfish|The goldfish swims in a bowl.|Japon balığı fanusta yüzüyor.
+piranha|Piranhas have sharp teeth.|Piranhaların keskin dişleri var.
+swordfish|A swordfish has a long nose.|Kılıç balığının uzun bir burnu var.
+clam|We ate clam soup.|Deniz tarağı çorbası içtik.
+oyster|She tried a fresh oyster.|Taze bir istiridye denedi.
+mussel|Mussels are sold at the market.|Midye pazarda satılır.
+scallop|The scallop was fried in butter.|Tarak tereyağında kızartıldı.
+prawn|The prawns are grilled.|Iri karidesler ızgara.
+beetle|A beetle crawled on the leaf.|Bir böcek yaprakta süründü.
+cockroach|There is a cockroach in the kitchen.|Mutfakta bir hamam böceği var.
+cricket|A cricket sings at night.|Bir cırcır böceği geceleri öter.
+grasshopper|The grasshopper jumped away.|Çekirge zıplayıp gitti.
+dragonfly|A dragonfly sat on the reed.|Bir yusufçuk kamışa kondu.
+firefly|Fireflies glow at night.|Ateşböcekleri geceleri parlar.
+moth|A moth flew around the lamp.|Bir güve lambanın etrafında uçtu.
+caterpillar|The caterpillar eats leaves.|Tırtıl yaprak yer.
+centipede|A centipede has many legs.|Kırkayağın çok bacağı var.
+scorpion|A scorpion hid under the rock.|Bir akrep taşın altına saklandı.
+termite|Termites eat wood.|Termitler ahşap yer.
+locust|Locusts destroyed the crops.|Çekirgeler mahsulü yok etti.
+bumblebee|A bumblebee visited the flower.|Bir yaban arısı çiçeği ziyaret etti.
+hornet|A hornet stung him.|Bir eşek arısı onu soktu.
+poodle|The poodle has curly fur.|Kanişin kıvırcık tüyleri var.
+bulldog|The bulldog sleeps all day.|Buldog bütün gün uyur.
+terrier|The terrier chased the rat.|Teriyer fareyi kovaladı.
+retriever|The retriever brought the ball back.|Av köpeği topu geri getirdi.
+husky|The husky pulls the sled.|Haski kızağı çeker.
+chihuahua|A chihuahua is a tiny dog.|Chihuahua minik bir köpektir.
+greyhound|The greyhound ran very fast.|Tazı çok hızlı koştu.
+stallion|The stallion ran across the field.|Aygır tarlada koştu.
+mare|The mare has a foal.|Kısrağın bir tayı var.
+foal|The foal stands on shaky legs.|Tay titrek bacaklarla duruyor.
+ram|The ram has big horns.|Koçun büyük boynuzları var.
+ewe|The ewe feeds her lamb.|Koyun kuzusunu besliyor.
+bull|The bull is behind the fence.|Boğa çitin arkasında.
+ox|The ox pulls the cart.|Öküz arabayı çeker.
+buffalo|Buffalo milk is thick.|Manda sütü yoğundur.
+piglet|The piglet is pink and small.|Domuz yavrusu pembe ve küçük.
+boar|A wild boar crossed the road.|Bir yaban domuzu yolu geçti.
+mule|The mule carried the load.|Katır yükü taşıdı.
+llama|The llama lives in the Andes.|Lama And Dağları'nda yaşar.
+alpaca|Alpaca wool is soft.|Alpaka yünü yumuşaktır.
+yak|The yak lives in the mountains.|Yak dağlarda yaşar.
+bison|A bison is a large animal.|Bizon büyük bir hayvandır.
+moose|A moose crossed the road.|Bir geyik yolu geçti.
+lynx|The lynx hunts at night.|Vaşak geceleri avlanır.
+jaguar|The jaguar is a strong cat.|Jaguar güçlü bir kedigildir.
+cheetah|The cheetah is the fastest animal.|Çita en hızlı hayvandır.
+hyena|The hyena laughed in the dark.|Sırtlan karanlıkta güldü.
+baboon|The baboon sat on the rock.|Babun kayanın üstünde oturdu.
+chimpanzee|The chimpanzee uses tools.|Şempanze alet kullanır.
+orangutan|The orangutan lives in trees.|Orangutan ağaçlarda yaşar.
+lemur|A lemur has a long tail.|Lemurun uzun bir kuyruğu var.
+sloth|The sloth moves very slowly.|Tembel hayvan çok yavaş hareket eder.
+armadillo|The armadillo rolled into a ball.|Armadillo top gibi kıvrıldı.
+anteater|The anteater eats ants.|Karıncayiyen karınca yer.
+platypus|A platypus lays eggs.|Ornitorenk yumurtlar.
+wombat|The wombat lives in Australia.|Vombat Avustralya'da yaşar.
+mole|A mole digs tunnels.|Köstebek tüneller kazar.
+badger|The badger sleeps in the day.|Porsuk gündüz uyur.
+beaver|The beaver built a dam.|Kunduz bir baraj yaptı.
+skunk|The skunk smells terrible.|Kokarca berbat kokar.
+ferret|They keep a pet ferret.|Evcil bir gelincik besliyorlar.
+hamster|The hamster runs on its wheel.|Hamster tekerleğinde koşuyor.
+guinea pig|The guinea pig eats carrots.|Kobay havuç yiyor.
+gerbil|A gerbil lives in a cage.|Bir gerbil kafeste yaşıyor.

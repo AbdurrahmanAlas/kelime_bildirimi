@@ -1,0 +1,77 @@
+rage|Er zitterte vor Wut.||
+fury|Ihr Zorn war deutlich.||
+envy|Er empfand Neid auf seinen Freund.||
+guilt|Sie fühlte Schuld nach der Lüge.||
+disgust|Er sah das Essen mit Ekel an.||
+terror|Sie schrie vor Schrecken.||
+nervousness|Ich spürte Nervosität vor der Prüfung.||
+affection|Sie zeigt große Zuneigung zu Tieren.||
+longing|Er spürte Sehnsucht nach zu Hause.||
+homesickness|Heimweh brachte sie zum Weinen.||
+optimism|Sein Optimismus hilft dem Team.||
+pessimism|Ihr Pessimismus nervt mich.||
+suspicion|Die Polizei hat einen Verdacht.||
+amazement|Die Kinder sahen staunend zu.||
+astonishment|Sie sah ihn verblüfft an.||
+embarrassment|Sein Gesicht wurde vor Verlegenheit rot.||
+frustration|Ich spürte Frustration wegen des langsamen Internets.||
+irritation|Er sprach gereizt.||
+disappointment|Ihre Enttäuschung war offensichtlich.||
+satisfaction|Kundenzufriedenheit ist wichtig.||
+contentment|Er saß mit einem zufriedenen Lächeln da.||
+serenity|Der See strahlt Gelassenheit aus.||
+selfish|Sei nicht so egoistisch.||
+greedy|Der gierige Mann wollte mehr.||
+gloomy|Es ist ein düsterer Tag.||
+moody|Er ist morgens launisch.||
+grumpy|Opa ist heute mürrisch.||
+outgoing|Sie ist ein freundliches, aufgeschlossenes Mädchen.||
+talkative|Der Junge ist sehr gesprächig.||
+faithful|Der Hund ist seinem Besitzer treu.||
+determined|Sie ist entschlossen zu gewinnen.||
+hardworking|Er ist ein fleißiger Schüler.||
+careless|Ein nachlässiger Fehler kostete ihn viel.||
+impatient|Sei nicht ungeduldig.||
+cowardly|Es war eine feige Tat.||
+dishonest|Ein unehrlicher Mann belog uns.||
+easygoing|Mein Chef ist unkompliziert.||
+sociable|Sie ist ein geselliger Mensch.||
+charming|Er ist ein charmanter Mann.||
+witty|Ihre witzigen Bemerkungen brachten uns zum Lachen.||
+sarcastic|Sei nicht sarkastisch.||
+childish|Das ist eine kindische Idee.||
+romantic|Sie hatten ein romantisches Abendessen.||
+adventurous|Er ist ein abenteuerlustiger Reisender.||
+cautious|Sei vorsichtig auf der vereisten Straße.||
+ankle|Ich habe mir den Knöchel verletzt.||
+thigh|Meine Oberschenkelmuskeln tun weh.||
+hip|Sie verletzte ihre Hüfte.||
+shoulder blade|Der Schmerz sitzt unter meinem Schulterblatt.||
+forearm|Er hat ein Tattoo am Unterarm.||
+fist|Er ballte die Faust.||
+fingertip|Berühre es mit der Fingerspitze.||
+knuckle|Er ließ seine Fingerknöchel knacken.||
+fingernail|Sie lackiert ihre Fingernägel rot.||
+toenail|Er schnitt seine Zehennägel.||
+eyebrow|Sie hob eine Augenbraue.||
+eyelash|Ihre Wimpern sind lang.||
+eyelid|Sein Augenlid war geschwollen.||
+cheek|Sie küsste ihn auf die Wange.||
+forehead|Er wischte sich die Stirn.||
+scalp|Meine Kopfhaut juckt.||
+nostril|Luft strömt durch die Nasenlöcher ein.||
+earlobe|Sie trägt Ohrringe an den Ohrläppchen.||
+windpipe|Essen geriet in seine Luftröhre.||
+esophagus|Nahrung gelangt durch die Speiseröhre.||
+liver|Die Leber reinigt das Blut.||
+bladder|Die Blase speichert Flüssigkeit.||
+intestine|Der Darm ist sehr lang.||
+pancreas|Die Bauchspeicheldrüse bildet Insulin.||
+spleen|Die Milz filtert das Blut.||
+tendon|Er riss sich eine Sehne im Knie.||
+ligament|Ein Band hält das Gelenk.||
+cartilage|Das Ohr besteht aus Knorpel.||
+skull|Der Schädel schützt das Gehirn.||
+rib cage|Der Brustkorb schützt die Lunge.||
+pelvis|Er brach sich das Becken.||
+saliva|Speichel hilft bei der Verdauung.||

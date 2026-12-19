@@ -1,0 +1,92 @@
+robin|kızılgerdan|Rotkehlchen|A robin sat on the fence.|Çitin üstünde bir kızılgerdan oturuyordu.|Ein Rotkehlchen saß auf dem Zaun.
+stork|leylek|Storch|The stork built a nest on the roof.|Leylek çatıya yuva yaptı.|Der Storch baute ein Nest auf dem Dach.
+pelican|pelikan|Pelikan|The pelican caught a fish.|Pelikan bir balık yakaladı.|Der Pelikan fing einen Fisch.
+flamingo|flamingo|Flamingo|A flamingo stands on one leg.|Flamingo tek ayak üstünde durur.|Ein Flamingo steht auf einem Bein.
+ostrich|devekuşu|Strauß|The ostrich runs very fast.|Devekuşu çok hızlı koşar.|Der Strauß rennt sehr schnell.
+vulture|akbaba|Geier|A vulture circled above.|Bir akbaba yukarıda daire çizdi.|Ein Geier kreiste darüber.
+falcon|şahin|Falke|The falcon dived at its prey.|Şahin avına doğru daldı.|Der Falke stürzte auf seine Beute.
+hawk|atmaca|Habicht|A hawk watched from the tree.|Bir atmaca ağaçtan izliyordu.|Ein Habicht beobachtete vom Baum aus.
+raven|kuzgun|Rabe|The raven is a black bird.|Kuzgun siyah bir kuştur.|Der Rabe ist ein schwarzer Vogel.
+cuckoo|guguk kuşu|Kuckuck|The cuckoo sings in spring.|Guguk kuşu baharda öter.|Der Kuckuck singt im Frühling.
+nightingale|bülbül|Nachtigall|The nightingale sings at night.|Bülbül geceleri öter.|Die Nachtigall singt in der Nacht.
+canary|kanarya|Kanarienvogel|We have a yellow canary.|Sarı bir kanaryamız var.|Wir haben einen gelben Kanarienvogel.
+magpie|saksağan|Elster|A magpie took the shiny ring.|Bir saksağan parlak yüzüğü aldı.|Eine Elster nahm den glänzenden Ring.
+hummingbird|sinekkuşu|Kolibri|The hummingbird is very small.|Sinekkuşu çok küçüktür.|Der Kolibri ist sehr klein.
+albatross|albatros|Albatros|The albatross flies over the sea.|Albatros denizin üstünde uçar.|Der Albatros fliegt über das Meer.
+kingfisher|yalıçapkını|Eisvogel|A kingfisher dived into the stream.|Bir yalıçapkını dereye daldı.|Ein Eisvogel tauchte in den Bach.
+heron|balıkçıl|Reiher|The heron waits by the lake.|Balıkçıl gölün kenarında bekliyor.|Der Reiher wartet am See.
+trout|alabalık|Forelle|We caught a trout.|Bir alabalık yakaladık.|Wir fingen eine Forelle.
+carp|sazan|Karpfen|The carp swims in the pond.|Sazan gölette yüzüyor.|Der Karpfen schwimmt im Teich.
+eel|yılan balığı|Aal|An eel is long and thin.|Yılan balığı uzun ve incedir.|Ein Aal ist lang und dünn.
+herring|ringa balığı|Hering|Herring is popular in the north.|Ringa balığı kuzeyde popülerdir.|Hering ist im Norden beliebt.
+sardine|sardalya|Sardine|We grilled fresh sardines.|Taze sardalya ızgara yaptık.|Wir grillten frische Sardinen.
+anchovy|hamsi|Sardelle|Anchovy is a Black Sea favorite.|Hamsi Karadeniz'in favorisidir.|Die Sardelle ist ein Liebling am Schwarzen Meer.
+cod|morina|Kabeljau|Cod is a white fish.|Morina beyaz bir balıktır.|Kabeljau ist ein weißer Fisch.
+mackerel|uskumru|Makrele|He ate a mackerel sandwich.|Uskumru ekmek yedi.|Er aß ein Makrelenbrötchen.
+catfish|yayın balığı|Wels|A big catfish lives in the river.|Nehirde büyük bir yayın balığı yaşıyor.|Im Fluss lebt ein großer Wels.
+goldfish|japon balığı|Goldfisch|The goldfish swims in a bowl.|Japon balığı fanusta yüzüyor.|Der Goldfisch schwimmt in einem Glas.
+piranha|piranha|Piranha|Piranhas have sharp teeth.|Piranhaların keskin dişleri var.|Piranhas haben scharfe Zähne.
+swordfish|kılıç balığı|Schwertfisch|A swordfish has a long nose.|Kılıç balığının uzun bir burnu var.|Ein Schwertfisch hat eine lange Nase.
+clam|deniz tarağı|Muschel (Venus)|We ate clam soup.|Deniz tarağı çorbası içtik.|Wir aßen Muschelsuppe.
+oyster|istiridye|Auster|She tried a fresh oyster.|Taze bir istiridye denedi.|Sie probierte eine frische Auster.
+mussel|midye|Miesmuschel|Mussels are sold at the market.|Midye pazarda satılır.|Miesmuscheln werden auf dem Markt verkauft.
+scallop|deniz kestanesi (tarak)|Jakobsmuschel|The scallop was fried in butter.|Tarak tereyağında kızartıldı.|Die Jakobsmuschel wurde in Butter gebraten.
+prawn|iri karides|Garnele (groß)|The prawns are grilled.|Iri karidesler ızgara.|Die Garnelen sind gegrillt.
+beetle|böcek (kınkanatlı)|Käfer|A beetle crawled on the leaf.|Bir böcek yaprakta süründü.|Ein Käfer krabbelte auf dem Blatt.
+cockroach|hamam böceği|Kakerlake|There is a cockroach in the kitchen.|Mutfakta bir hamam böceği var.|In der Küche ist eine Kakerlake.
+cricket|cırcır böceği|Grille|A cricket sings at night.|Bir cırcır böceği geceleri öter.|Eine Grille zirpt nachts.
+grasshopper|çekirge|Heuschrecke|The grasshopper jumped away.|Çekirge zıplayıp gitti.|Die Heuschrecke sprang davon.
+dragonfly|yusufçuk|Libelle|A dragonfly sat on the reed.|Bir yusufçuk kamışa kondu.|Eine Libelle setzte sich auf das Schilf.
+firefly|ateşböceği|Glühwürmchen|Fireflies glow at night.|Ateşböcekleri geceleri parlar.|Glühwürmchen leuchten in der Nacht.
+moth|güve|Motte|A moth flew around the lamp.|Bir güve lambanın etrafında uçtu.|Eine Motte flog um die Lampe.
+caterpillar|tırtıl|Raupe|The caterpillar eats leaves.|Tırtıl yaprak yer.|Die Raupe frisst Blätter.
+centipede|kırkayak|Tausendfüßler|A centipede has many legs.|Kırkayağın çok bacağı var.|Ein Tausendfüßler hat viele Beine.
+scorpion|akrep|Skorpion|A scorpion hid under the rock.|Bir akrep taşın altına saklandı.|Ein Skorpion versteckte sich unter dem Stein.
+termite|termit|Termite|Termites eat wood.|Termitler ahşap yer.|Termiten fressen Holz.
+locust|çekirge (göçmen)|Wanderheuschrecke|Locusts destroyed the crops.|Çekirgeler mahsulü yok etti.|Wanderheuschrecken zerstörten die Ernte.
+bumblebee|yaban arısı|Hummel|A bumblebee visited the flower.|Bir yaban arısı çiçeği ziyaret etti.|Eine Hummel besuchte die Blume.
+hornet|eşek arısı|Hornisse|A hornet stung him.|Bir eşek arısı onu soktu.|Eine Hornisse stach ihn.
+poodle|kaniş|Pudel|The poodle has curly fur.|Kanişin kıvırcık tüyleri var.|Der Pudel hat lockiges Fell.
+bulldog|buldog|Bulldogge|The bulldog sleeps all day.|Buldog bütün gün uyur.|Die Bulldogge schläft den ganzen Tag.
+terrier|teriyer|Terrier|The terrier chased the rat.|Teriyer fareyi kovaladı.|Der Terrier jagte die Ratte.
+retriever|av köpeği|Retriever|The retriever brought the ball back.|Av köpeği topu geri getirdi.|Der Retriever brachte den Ball zurück.
+husky|haski|Husky|The husky pulls the sled.|Haski kızağı çeker.|Der Husky zieht den Schlitten.
+chihuahua|chihuahua|Chihuahua|A chihuahua is a tiny dog.|Chihuahua minik bir köpektir.|Ein Chihuahua ist ein winziger Hund.
+greyhound|tazı|Windhund|The greyhound ran very fast.|Tazı çok hızlı koştu.|Der Windhund rannte sehr schnell.
+stallion|aygır|Hengst|The stallion ran across the field.|Aygır tarlada koştu.|Der Hengst rannte über das Feld.
+mare|kısrak|Stute|The mare has a foal.|Kısrağın bir tayı var.|Die Stute hat ein Fohlen.
+foal|tay|Fohlen|The foal stands on shaky legs.|Tay titrek bacaklarla duruyor.|Das Fohlen steht auf wackeligen Beinen.
+ram|koç|Widder|The ram has big horns.|Koçun büyük boynuzları var.|Der Widder hat große Hörner.
+ewe|dişi koyun|Mutterschaf|The ewe feeds her lamb.|Koyun kuzusunu besliyor.|Das Mutterschaf füttert sein Lamm.
+bull|boğa|Stier|The bull is behind the fence.|Boğa çitin arkasında.|Der Stier steht hinter dem Zaun.
+ox|öküz|Ochse|The ox pulls the cart.|Öküz arabayı çeker.|Der Ochse zieht den Karren.
+buffalo|manda|Büffel|Buffalo milk is thick.|Manda sütü yoğundur.|Büffelmilch ist dick.
+piglet|domuz yavrusu|Ferkel|The piglet is pink and small.|Domuz yavrusu pembe ve küçük.|Das Ferkel ist rosa und klein.
+boar|yaban domuzu|Wildschwein|A wild boar crossed the road.|Bir yaban domuzu yolu geçti.|Ein Wildschwein überquerte die Straße.
+mule|katır|Maultier|The mule carried the load.|Katır yükü taşıdı.|Das Maultier trug die Last.
+llama|lama|Lama|The llama lives in the Andes.|Lama And Dağları'nda yaşar.|Das Lama lebt in den Anden.
+alpaca|alpaka|Alpaka|Alpaca wool is soft.|Alpaka yünü yumuşaktır.|Alpakawolle ist weich.
+yak|yak|Yak|The yak lives in the mountains.|Yak dağlarda yaşar.|Der Yak lebt in den Bergen.
+bison|bizon|Bison|A bison is a large animal.|Bizon büyük bir hayvandır.|Ein Bison ist ein großes Tier.
+moose|mus (geyik)|Elch|A moose crossed the road.|Bir geyik yolu geçti.|Ein Elch überquerte die Straße.
+lynx|vaşak|Luchs|The lynx hunts at night.|Vaşak geceleri avlanır.|Der Luchs jagt nachts.
+jaguar|jaguar|Jaguar|The jaguar is a strong cat.|Jaguar güçlü bir kedigildir.|Der Jaguar ist eine starke Raubkatze.
+cheetah|çita|Gepard|The cheetah is the fastest animal.|Çita en hızlı hayvandır.|Der Gepard ist das schnellste Tier.
+hyena|sırtlan|Hyäne|The hyena laughed in the dark.|Sırtlan karanlıkta güldü.|Die Hyäne lachte im Dunkeln.
+baboon|babun|Pavian|The baboon sat on the rock.|Babun kayanın üstünde oturdu.|Der Pavian saß auf dem Felsen.
+chimpanzee|şempanze|Schimpanse|The chimpanzee uses tools.|Şempanze alet kullanır.|Der Schimpanse benutzt Werkzeuge.
+orangutan|orangutan|Orang-Utan|The orangutan lives in trees.|Orangutan ağaçlarda yaşar.|Der Orang-Utan lebt auf Bäumen.
+lemur|lemur|Lemur|A lemur has a long tail.|Lemurun uzun bir kuyruğu var.|Ein Lemur hat einen langen Schwanz.
+sloth|tembel hayvan|Faultier|The sloth moves very slowly.|Tembel hayvan çok yavaş hareket eder.|Das Faultier bewegt sich sehr langsam.
+armadillo|armadillo|Gürteltier|The armadillo rolled into a ball.|Armadillo top gibi kıvrıldı.|Das Gürteltier rollte sich zu einer Kugel.
+anteater|karıncayiyen|Ameisenbär|The anteater eats ants.|Karıncayiyen karınca yer.|Der Ameisenbär frisst Ameisen.
+platypus|ornitorenk|Schnabeltier|A platypus lays eggs.|Ornitorenk yumurtlar.|Ein Schnabeltier legt Eier.
+wombat|vombat|Wombat|The wombat lives in Australia.|Vombat Avustralya'da yaşar.|Der Wombat lebt in Australien.
+mole|köstebek|Maulwurf|A mole digs tunnels.|Köstebek tüneller kazar.|Ein Maulwurf gräbt Tunnel.
+badger|porsuk|Dachs|The badger sleeps in the day.|Porsuk gündüz uyur.|Der Dachs schläft am Tag.
+beaver|kunduz|Biber|The beaver built a dam.|Kunduz bir baraj yaptı.|Der Biber baute einen Damm.
+skunk|kokarca|Stinktier|The skunk smells terrible.|Kokarca berbat kokar.|Das Stinktier riecht schrecklich.
+ferret|gelincik (evcil)|Frettchen|They keep a pet ferret.|Evcil bir gelincik besliyorlar.|Sie halten ein Frettchen.
+hamster|hamster|Hamster|The hamster runs on its wheel.|Hamster tekerleğinde koşuyor.|Der Hamster läuft in seinem Rad.
+guinea pig|kobay|Meerschweinchen|The guinea pig eats carrots.|Kobay havuç yiyor.|Das Meerschweinchen frisst Möhren.
+gerbil|gerbil|Rennmaus|A gerbil lives in a cage.|Bir gerbil kafeste yaşıyor.|Eine Rennmaus lebt in einem Käfig.

@@ -1,0 +1,71 @@
+butcher shop|The butcher shop opens at eight.|Kasap dükkanı sekizde açılır.
+florist|I bought roses at the florist.|Çiçekçiden gül aldım.
+hardware store|We need nails from the hardware store.|Nalburdan çivi almamız lazım.
+laundromat|I wash my clothes at the laundromat.|Çamaşırlarımı çamaşırhanede yıkıyorum.
+dry cleaner|Take the suit to the dry cleaner.|Takımı kuru temizlemeciye götür.
+barbershop|He is at the barbershop.|Berber dükkanında.
+beauty salon|She has an appointment at the beauty salon.|Güzellik salonunda randevusu var.
+bookshop|I love browsing in a bookshop.|Kitabevinde gezinmeyi çok severim.
+pet shop|We bought fish at the pet shop.|Evcil hayvan dükkanından balık aldık.
+toy shop|The kids love the toy shop.|Çocuklar oyuncakçıyı çok seviyor.
+shoe shop|The shoe shop has a sale.|Ayakkabı mağazasında indirim var.
+jewelry store|They bought rings at the jewelry store.|Kuyumcudan yüzük aldılar.
+optician|The optician tested my eyes.|Gözlükçü gözlerimi test etti.
+grocery store|The grocery store is around the corner.|Bakkal köşenin hemen yanında.
+convenience store|I bought water at the convenience store.|Büfeden su aldım.
+fish market|The fish market is busy in the morning.|Balık pazarı sabahları kalabalıktır.
+flea market|I found an old clock at the flea market.|Bit pazarında eski bir saat buldum.
+car wash|Drive to the car wash.|Oto yıkamaya git.
+gas station|We stopped at a gas station.|Bir benzin istasyonunda durduk.
+repair shop|The car is in the repair shop.|Araba tamirhanede.
+travel agency|We booked at a travel agency.|Bir seyahat acentesinden rezervasyon yaptık.
+real estate agent|The real estate agent showed us the flat.|Emlakçı bize daireyi gösterdi.
+town hall|The town hall is in the square.|Belediye binası meydanda.
+courthouse|The courthouse is on Main Street.|Adliye Ana Cadde'de.
+fire station|The fire station is nearby.|İtfaiye istasyonu yakında.
+post box|Drop the letter in the post box.|Mektubu posta kutusuna at.
+bus stop|I wait at the bus stop.|Otobüs durağında bekliyorum.
+taxi stand|There is a taxi stand outside.|Dışarıda bir taksi durağı var.
+parking lot|The parking lot is full.|Otopark dolu.
+underpass|Use the underpass to cross.|Karşıya geçmek için alt geçidi kullan.
+overpass|The overpass is over the highway.|Üst geçit otoyolun üstünde.
+crossroads|Turn left at the crossroads.|Dörtyolda sola dön.
+dead end|This street is a dead end.|Bu sokak çıkmaz.
+downtown|We went downtown for dinner.|Akşam yemeği için şehir merkezine gittik.
+city center|The hotel is in the city center.|Otel şehir merkezinde.
+countryside|We live in the countryside.|Kırsal alanda yaşıyoruz.
+village square|The market is in the village square.|Pazar köy meydanında.
+marketplace|The marketplace is full of people.|Pazar yeri insanlarla dolu.
+sidewalk|Walk on the sidewalk.|Kaldırımda yürü.
+lamp post|The cat sat under the lamp post.|Kedi sokak lambasının altında oturdu.
+street sign|Read the street sign.|Sokak tabelasını oku.
+manhole|Do not step on the manhole.|Rögar kapağına basma.
+pothole|The car hit a pothole.|Araba bir çukura girdi.
+Easter|We color eggs at Easter.|Paskalyada yumurta boyarız.
+Christmas Eve|We open gifts on Christmas Eve.|Noel arifesinde hediyeleri açarız.
+Ramadan|Families eat together in Ramadan.|Aileler Ramazanda birlikte yemek yer.
+Eid|Children get gifts at Eid.|Çocuklar bayramda hediye alır.
+Halloween|Kids wear costumes on Halloween.|Çocuklar Cadılar Bayramı'nda kostüm giyer.
+Thanksgiving|They eat turkey on Thanksgiving.|Şükran Günü'nde hindi yerler.
+Valentine's Day|He gave her roses on Valentine's Day.|Sevgililer Günü'nde ona gül verdi.
+New Year's Eve|We watched fireworks on New Year's Eve.|Yılbaşı gecesi havai fişek izledik.
+Mother's Day|I made a card for Mother's Day.|Anneler Günü için bir kart yaptım.
+Father's Day|We cooked for Father's Day.|Babalar Günü için yemek yaptık.
+bank holiday|Monday is a bank holiday.|Pazartesi resmi tatil.
+wedding ring|He lost his wedding ring.|Alyansını kaybetti.
+bride|The bride wore white.|Gelin beyaz giydi.
+groom|The groom was nervous.|Damat gergindi.
+best man|His brother is the best man.|Kardeşi sağdıç.
+bridesmaid|She was a bridesmaid at the wedding.|Düğünde nedimeydi.
+honeymoon|They went to Italy for their honeymoon.|Balayı için İtalya'ya gittiler.
+engagement|The engagement party is on Saturday.|Nişan cumartesi.
+grave|Flowers lay on the grave.|Mezarın üstünde çiçekler vardı.
+cemetery|The cemetery is quiet.|Mezarlık sessiz.
+coffin|The coffin was carried slowly.|Tabut yavaşça taşındı.
+mourning|The family is in mourning.|Aile yas tutuyor.
+baptism|The baby had a baptism on Sunday.|Bebeğin pazar günü vaftizi vardı.
+birth certificate|Bring your birth certificate.|Doğum belgeni getir.
+ID card|Show your ID card, please.|Kimlik kartını göster lütfen.
+passport photo|I need a passport photo.|Bir vesikalık fotoğrafa ihtiyacım var.
+driving license|He passed his driving license test.|Ehliyet sınavını geçti.
+marriage certificate|They need a marriage certificate.|Evlilik cüzdanına ihtiyaçları var.
