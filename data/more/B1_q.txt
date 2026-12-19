@@ -1,0 +1,93 @@
+heartburn|mide yanması|Sodbrennen|Spicy food gives me heartburn.|Acılı yemek bana mide yanması yapıyor.|Scharfes Essen verursacht mir Sodbrennen.
+indigestion|hazımsızlık|Verdauungsstörung|He has indigestion after big meals.|Büyük yemeklerden sonra hazımsızlık çekiyor.|Er hat nach großen Mahlzeiten Verdauungsstörungen.
+constipation|kabızlık|Verstopfung|Fiber helps with constipation.|Lif kabızlığa yardım eder.|Ballaststoffe helfen bei Verstopfung.
+diarrhea|ishal|Durchfall|He has had diarrhea since last night.|Dün geceden beri ishali var.|Er hat seit gestern Nacht Durchfall.
+sore throat|boğaz ağrısı|Halsschmerzen|I have a sore throat.|Boğazım ağrıyor.|Ich habe Halsschmerzen.
+runny nose|burun akıntısı|laufende Nase|She has a runny nose.|Burnu akıyor.|Sie hat eine laufende Nase.
+stuffy nose|tıkalı burun|verstopfte Nase|A stuffy nose kept me awake.|Tıkalı burun beni uyutmadı.|Eine verstopfte Nase hielt mich wach.
+chest pain|göğüs ağrısı|Brustschmerzen|Chest pain needs a doctor.|Göğüs ağrısı doktora gitmeyi gerektirir.|Brustschmerzen erfordern einen Arzt.
+back pain|sırt ağrısı|Rückenschmerzen|I have back pain from sitting.|Oturmaktan sırt ağrım var.|Ich habe Rückenschmerzen vom Sitzen.
+neck pain|boyun ağrısı|Nackenschmerzen|Long phone use causes neck pain.|Uzun telefon kullanımı boyun ağrısına yol açar.|Langes Handynutzen verursacht Nackenschmerzen.
+muscle ache|kas ağrısı|Muskelkater|I have a muscle ache after the gym.|Spordan sonra kas ağrım var.|Ich habe nach dem Sport Muskelkater.
+joint pain|eklem ağrısı|Gelenkschmerzen|Cold weather increases joint pain.|Soğuk hava eklem ağrısını artırır.|Kaltes Wetter verstärkt Gelenkschmerzen.
+earache|kulak ağrısı|Ohrenschmerzen|The child has an earache.|Çocuğun kulağı ağrıyor.|Das Kind hat Ohrenschmerzen.
+eye strain|göz yorgunluğu|Augenbelastung|Screens can cause eye strain.|Ekranlar göz yorgunluğuna yol açabilir.|Bildschirme können Augenbelastung verursachen.
+sunburn|güneş yanığı|Sonnenbrand|I got a bad sunburn.|Kötü bir güneş yanığı yaşadım.|Ich bekam einen schlimmen Sonnenbrand.
+frostbite|soğuk ısırması|Erfrierung|He got frostbite on his fingers.|Parmaklarında soğuk ısırması oldu.|Er bekam Erfrierungen an den Fingern.
+blister|su toplaması|Blase (Haut)|My new shoes gave me a blister.|Yeni ayakkabılar bana su topladı.|Meine neuen Schuhe verursachten mir eine Blase.
+splinter|kıymık|Splitter|I have a splinter in my finger.|Parmağımda bir kıymık var.|Ich habe einen Splitter im Finger.
+sprain|burkulma|Verstauchung|She has a sprain in her ankle.|Ayak bileğinde burkulma var.|Sie hat eine Verstauchung am Knöchel.
+strain|kas zorlanması|Zerrung|He has a muscle strain.|Kas zorlanması yaşıyor.|Er hat eine Muskelzerrung.
+dislocation|çıkık|Ausrenkung|The doctor treated a shoulder dislocation.|Doktor omuz çıkığını tedavi etti.|Der Arzt behandelte eine Schulterausrenkung.
+concussion|beyin sarsıntısı|Gehirnerschütterung|He suffered a concussion.|Beyin sarsıntısı geçirdi.|Er erlitt eine Gehirnerschütterung.
+nosebleed|burun kanaması|Nasenbluten|He had a sudden nosebleed.|Aniden burun kanaması geçirdi.|Er hatte plötzlich Nasenbluten.
+hiccups|hıçkırık|Schluckauf (Anfall)|Drink water to stop the hiccups.|Hıçkırığı durdurmak için su iç.|Trink Wasser gegen den Schluckauf.
+yawning|esneme|Gähnen|Yawning is contagious.|Esneme bulaşıcıdır.|Gähnen ist ansteckend.
+sneezing|hapşırma|Niesen|Sneezing is common in spring.|Hapşırma baharda yaygındır.|Niesen ist im Frühling häufig.
+snoring|horlama|Schnarchen|His snoring wakes me up.|Horlaması beni uyandırıyor.|Sein Schnarchen weckt mich auf.
+sleepwalking|uyurgezerlik|Schlafwandeln|Sleepwalking runs in the family.|Uyurgezerlik ailede var.|Schlafwandeln liegt in der Familie.
+nightmare|kabus|Albtraum|I had a terrible nightmare.|Korkunç bir kabus gördüm.|Ich hatte einen schrecklichen Albtraum.
+bad habit|kötü alışkanlık|schlechte Angewohnheit|Biting nails is a bad habit.|Tırnak yemek kötü bir alışkanlık.|Nägelkauen ist eine schlechte Angewohnheit.
+quit smoking|sigarayı bırakmak|mit dem Rauchen aufhören|He decided to quit smoking.|Sigarayı bırakmaya karar verdi.|Er beschloss, mit dem Rauchen aufzuhören.
+nicotine|nikotin|Nikotin|Nicotine is addictive.|Nikotin bağımlılık yapar.|Nikotin macht süchtig.
+hangover|akşamdan kalma|Kater|He woke up with a hangover.|Akşamdan kalma uyandı.|Er wachte mit einem Kater auf.
+caffeine|kafein|Koffein|Coffee contains caffeine.|Kahve kafein içerir.|Kaffee enthält Koffein.
+energy drink|enerji içeceği|Energydrink|Do not drink too many energy drinks.|Çok fazla enerji içeceği içme.|Trink nicht zu viele Energydrinks.
+herbal tea|bitki çayı|Kräutertee|I drink herbal tea before bed.|Yatmadan önce bitki çayı içerim.|Ich trinke vor dem Schlafen Kräutertee.
+painkiller|ağrı kesici|Schmerzmittel|Take a painkiller for the headache.|Baş ağrısı için bir ağrı kesici al.|Nimm ein Schmerzmittel gegen die Kopfschmerzen.
+aspirin|aspirin|Aspirin|I took an aspirin.|Bir aspirin aldım.|Ich nahm eine Aspirin.
+antihistamine|antihistaminik|Antihistaminikum|An antihistamine helps with allergies.|Antihistaminik alerjiye yardım eder.|Ein Antihistaminikum hilft bei Allergien.
+cough drop|öksürük pastili|Hustenbonbon|Suck on a cough drop.|Bir öksürük pastili em.|Lutsch ein Hustenbonbon.
+eye drops|göz damlası|Augentropfen|Use eye drops twice a day.|Günde iki kez göz damlası kullan.|Benutze zweimal täglich Augentropfen.
+nasal spray|burun spreyi|Nasenspray|He uses a nasal spray.|Burun spreyi kullanıyor.|Er benutzt ein Nasenspray.
+sunscreen lotion|güneş kremi|Sonnencreme|Apply sunscreen lotion every two hours.|Her iki saatte bir güneş kremi sür.|Trag alle zwei Stunden Sonnencreme auf.
+moisturizer|nemlendirici|Feuchtigkeitscreme|I use a moisturizer in winter.|Kışın nemlendirici kullanıyorum.|Im Winter benutze ich Feuchtigkeitscreme.
+lip balm|dudak kremi|Lippenbalsam|Put on some lip balm.|Biraz dudak kremi sür.|Trag etwas Lippenbalsam auf.
+deodorant|deodorant|Deo|I forgot my deodorant.|Deodorantımı unuttum.|Ich habe mein Deo vergessen.
+razor blade|jilet|Rasierklinge|The razor blade is sharp.|Jilet keskin.|Die Rasierklinge ist scharf.
+nail clipper|tırnak makası|Nagelknipser|Where is the nail clipper?|Tırnak makası nerede?|Wo ist der Nagelknipser?
+tweezers|cımbız|Pinzette|Remove it with tweezers.|Cımbızla çıkar.|Entferne es mit einer Pinzette.
+cotton swab|kulak çubuğu|Wattestäbchen|Do not use a cotton swab in your ear.|Kulağında kulak çubuğu kullanma.|Benutze kein Wattestäbchen im Ohr.
+download speed|indirme hızı|Download-Geschwindigkeit|My download speed is slow.|İndirme hızım yavaş.|Meine Download-Geschwindigkeit ist langsam.
+hotspot|mobil erişim noktası|Hotspot|Turn on your phone's hotspot.|Telefonunun erişim noktasını aç.|Schalte den Hotspot deines Handys ein.
+charger cable|şarj kablosu|Ladekabel|I need a charger cable.|Bir şarj kablosuna ihtiyacım var.|Ich brauche ein Ladekabel.
+power bank|taşınabilir şarj|Powerbank|I carry a power bank.|Yanımda taşınabilir şarj cihazı taşıyorum.|Ich trage eine Powerbank bei mir.
+earbuds|kulaklık (kablosuz)|Ohrstöpsel|I lost my earbuds.|Kulaklıklarımı kaybettim.|Ich habe meine Ohrstöpsel verloren.
+smartwatch|akıllı saat|Smartwatch|His smartwatch counts steps.|Akıllı saati adımları sayıyor.|Seine Smartwatch zählt Schritte.
+laptop bag|dizüstü çantası|Laptoptasche|Put the laptop in the laptop bag.|Bilgisayarı dizüstü çantasına koy.|Steck den Laptop in die Laptoptasche.
+mouse pad|fare altlığı|Mauspad|The mouse pad is blue.|Fare altlığı mavi.|Das Mauspad ist blau.
+keyboard shortcut|klavye kısayolu|Tastenkürzel|Learn this keyboard shortcut.|Bu klavye kısayolunu öğren.|Lerne dieses Tastenkürzel.
+desktop|masaüstü|Desktop|There is a file on my desktop.|Masaüstümde bir dosya var.|Auf meinem Desktop liegt eine Datei.
+inbox|gelen kutusu|Posteingang|My inbox is full.|Gelen kutum dolu.|Mein Posteingang ist voll.
+reply all|tümünü yanıtla|Allen antworten|Do not click reply all.|Tümünü yanıtla'ya tıklama.|Klick nicht auf Allen antworten.
+unsubscribe|abonelikten çıkmak|abbestellen|I want to unsubscribe from this list.|Bu listeden çıkmak istiyorum.|Ich möchte diese Liste abbestellen.
+notification|bildirim|Benachrichtigung|I turned off the notification.|Bildirimi kapattım.|Ich habe die Benachrichtigung ausgeschaltet.
+settings|ayarlar|Einstellungen|Open the settings menu.|Ayarlar menüsünü aç.|Öffne das Einstellungsmenü.
+profile picture|profil fotoğrafı|Profilbild|She changed her profile picture.|Profil fotoğrafını değiştirdi.|Sie änderte ihr Profilbild.
+login|giriş yapmak|Anmeldung|Enter your login details.|Giriş bilgilerini gir.|Gib deine Anmeldedaten ein.
+logout|çıkış yapmak|Abmeldung|Click logout to leave.|Çıkmak için çıkış yap'a tıkla.|Klick auf Abmelden, um zu gehen.
+like button|beğen düğmesi|Gefällt-mir-Button|He pressed the like button.|Beğen düğmesine bastı.|Er drückte den Gefällt-mir-Button.
+comment section|yorum bölümü|Kommentarbereich|The comment section is full.|Yorum bölümü dolu.|Der Kommentarbereich ist voll.
+direct message|özel mesaj|Direktnachricht|Send me a direct message.|Bana özel mesaj gönder.|Schick mir eine Direktnachricht.
+group chat|grup sohbeti|Gruppenchat|We have a group chat.|Bir grup sohbetimiz var.|Wir haben einen Gruppenchat.
+voice message|sesli mesaj|Sprachnachricht|She sent me a voice message.|Bana sesli mesaj gönderdi.|Sie schickte mir eine Sprachnachricht.
+emoji|emoji|Emoji|He used a smiling emoji.|Gülen bir emoji kullandı.|Er benutzte ein lächelndes Emoji.
+sticker|çıkartma|Sticker|The child put a sticker on the book.|Çocuk kitaba bir çıkartma yapıştırdı.|Das Kind klebte einen Sticker auf das Buch.
+video call|görüntülü arama|Videoanruf|We had a video call last night.|Dün gece görüntülü arama yaptık.|Wir hatten gestern Abend einen Videoanruf.
+screen sharing|ekran paylaşımı|Bildschirmfreigabe|Screen sharing helps in meetings.|Ekran paylaşımı toplantılarda yardımcı olur.|Bildschirmfreigabe hilft bei Meetings.
+unmute|sesi açmak (mikrofon)|Stummschaltung aufheben|Please unmute yourself.|Lütfen mikrofonunu aç.|Bitte heb deine Stummschaltung auf.
+buffering|yükleniyor (video)|Pufferung|The video keeps buffering.|Video sürekli yükleniyor.|Das Video puffert ständig.
+loading screen|yükleme ekranı|Ladebildschirm|The loading screen takes long.|Yükleme ekranı uzun sürüyor.|Der Ladebildschirm dauert lange.
+error message|hata mesajı|Fehlermeldung|An error message appeared.|Bir hata mesajı çıktı.|Eine Fehlermeldung erschien.
+reboot|yeniden başlatmak|neu starten|Reboot the computer.|Bilgisayarı yeniden başlat.|Starte den Computer neu.
+shutdown|kapatma|Herunterfahren|The shutdown took a minute.|Kapatma bir dakika sürdü.|Das Herunterfahren dauerte eine Minute.
+restart|yeniden başlatma|Neustart|A restart fixed the problem.|Yeniden başlatma sorunu çözdü.|Ein Neustart behob das Problem.
+uninstall|kaldırmak (program)|deinstallieren|Uninstall the old version.|Eski sürümü kaldır.|Deinstalliere die alte Version.
+antivirus|antivirüs|Antivirus|Install an antivirus program.|Bir antivirüs programı kur.|Installiere ein Antivirusprogramm.
+cookies|çerezler|Cookies|The site uses cookies.|Site çerez kullanıyor.|Die Seite verwendet Cookies.
+browser tab|tarayıcı sekmesi|Browser-Tab|I have twenty browser tabs open.|Yirmi tarayıcı sekmem açık.|Ich habe zwanzig Browser-Tabs offen.
+search engine|arama motoru|Suchmaschine|Use a search engine to find it.|Bulmak için bir arama motoru kullan.|Benutze eine Suchmaschine, um es zu finden.
+homepage|ana sayfa|Startseite|Go to the homepage first.|Önce ana sayfaya git.|Gehe zuerst zur Startseite.
+QR code|karekod|QR-Code|Scan the QR code.|Karekodu tara.|Scanne den QR-Code.
+printer ink|yazıcı mürekkebi|Druckertinte|The printer ink is empty.|Yazıcı mürekkebi bitti.|Die Druckertinte ist leer.
+scanner|tarayıcı (cihaz)|Scanner|Put the page on the scanner.|Sayfayı tarayıcıya koy.|Leg die Seite auf den Scanner.

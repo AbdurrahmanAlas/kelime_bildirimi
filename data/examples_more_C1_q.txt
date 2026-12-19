@@ -1,0 +1,78 @@
+empire|The empire lasted six hundred years.|İmparatorluk altı yüz yıl sürdü.
+dynasty|The dynasty ruled for centuries.|Hanedan yüzyıllarca hüküm sürdü.
+sultan|The sultan lived in a palace.|Sultan bir sarayda yaşardı.
+caliph|The caliph ruled the city.|Halife şehri yönetti.
+pharaoh|The pharaoh built a pyramid.|Firavun bir piramit yaptırdı.
+emperor|The emperor gave a speech.|İmparator bir konuşma yaptı.
+knight|The knight rode a white horse.|Şövalye beyaz bir ata bindi.
+siege|The siege lasted three months.|Kuşatma üç ay sürdü.
+crusade|The crusade began in 1095.|Haçlı seferi 1095'te başladı.
+conquest|The conquest changed the region.|Fetih bölgeyi değiştirdi.
+invasion|The invasion started at dawn.|İşgal şafakta başladı.
+rebellion|The rebellion was crushed.|İsyan bastırıldı.
+republic|Turkey became a republic in 1923.|Türkiye 1923'te cumhuriyet oldu.
+ceasefire|The two sides agreed to a ceasefire.|İki taraf ateşkesi kabul etti.
+battlefield|The battlefield is now a park.|Savaş alanı artık bir park.
+admiral|The admiral commanded the fleet.|Amiral donanmayı yönetti.
+colonel|The colonel gave the order.|Albay emri verdi.
+sergeant|The sergeant trained the recruits.|Çavuş acemileri eğitti.
+regiment|His regiment marched north.|Alayı kuzeye yürüdü.
+battalion|A battalion guarded the bridge.|Bir tabur köprüyü korudu.
+artillery|The artillery opened fire.|Topçu ateş açtı.
+cavalry|The cavalry charged the enemy.|Süvari düşmana hücum etti.
+infantry|The infantry advanced slowly.|Piyade yavaşça ilerledi.
+fortress|The fortress stands on a hill.|Kale bir tepede duruyor.
+moat|A moat surrounds the castle.|Bir hendek kaleyi çevreliyor.
+drawbridge|They raised the drawbridge.|Kaldırma köprüsünü kaldırdılar.
+catapult|The catapult hurled a stone.|Mancınık bir taş fırlattı.
+armor|The knight's armor was heavy.|Şövalyenin zırhı ağırdı.
+shield|He raised his shield.|Kalkanını kaldırdı.
+spear|The soldier carried a spear.|Asker bir mızrak taşıyordu.
+bow and arrow|He hunted with a bow and arrow.|Ok ve yayla avlandı.
+dagger|The dagger had a gold handle.|Hançerin altın bir sapı vardı.
+musket|The soldiers carried muskets.|Askerler tüfek taşıyordu.
+cannon|The cannon fired at noon.|Top öğlen ateşlendi.
+trench|Soldiers lived in the trench.|Askerler siperde yaşıyordu.
+bunker|They hid in the bunker.|Sığınağa saklandılar.
+aircraft carrier|The aircraft carrier left port.|Uçak gemisi limandan ayrıldı.
+fighter jet|A fighter jet flew overhead.|Bir savaş uçağı tepeden geçti.
+bomber|The bomber crossed the border.|Bombardıman uçağı sınırı geçti.
+missile|The missile hit its target.|Füze hedefini vurdu.
+radar|The radar detected a plane.|Radar bir uçak algıladı.
+morality|Morality guides our actions.|Ahlak davranışlarımıza yön verir.
+existentialism|Existentialism asks about meaning.|Varoluşçuluk anlamı sorgular.
+empiricism|Empiricism relies on experience.|Deneycilik deneyime dayanır.
+rationalism|Rationalism values reason.|Akılcılık aklı değerli sayar.
+utilitarianism|Utilitarianism seeks the greatest good.|Faydacılık en büyük iyiyi arar.
+idealism|His idealism inspired the group.|İdealizmi grubu etkiledi.
+nihilism|Nihilism denies all meaning.|Hiççilik her anlamı reddeder.
+skepticism|Skepticism helps science.|Şüphecilik bilime yardım eder.
+syllogism|A syllogism has two premises.|Kıyasın iki öncülü vardır.
+theorem|Pythagoras proved a famous theorem.|Pisagor ünlü bir teoremi kanıtladı.
+free will|Do we have free will?|Özgür irademiz var mı?
+determinism|Determinism says all is caused.|Belirlenimcilik her şeyin nedenli olduğunu söyler.
+metaphysics|Metaphysics studies reality.|Metafizik gerçekliği inceler.
+aesthetics|Aesthetics studies beauty.|Estetik güzelliği inceler.
+epistemology|Epistemology asks how we know.|Bilgi kuramı nasıl bildiğimizi sorar.
+enlightenment|The Enlightenment valued reason.|Aydınlanma akla değer verdi.
+humanism|Humanism puts people first.|Hümanizm insanı öne koyar.
+secularism|Secularism separates church and state.|Laiklik din ve devleti ayırır.
+atheism|Atheism rejects belief in gods.|Ateizm tanrılara inancı reddeder.
+agnosticism|Agnosticism doubts that we can know.|Bilinemezcilik bilebileceğimizden şüphe eder.
+theology|He studies theology at university.|Üniversitede ilahiyat okuyor.
+scripture|They read scripture each morning.|Her sabah kutsal kitap okurlar.
+sermon|The sermon was about kindness.|Vaaz iyilik hakkındaydı.
+fasting|Fasting is part of the faith.|Oruç inancın bir parçasıdır.
+monastery|The monastery is high in the hills.|Manastır tepelerin yüksek yerinde.
+convent|She lived in a convent.|Bir rahibe manastırında yaşadı.
+priest|The priest blessed the couple.|Rahip çifti kutsadı.
+monk|The monk lives a quiet life.|Keşiş sessiz bir hayat yaşar.
+nun|The nun taught at the school.|Rahibe okulda ders verdi.
+imam|The imam led the prayer.|İmam namazı kıldırdı.
+rabbi|The rabbi spoke at the synagogue.|Haham sinagogda konuştu.
+minaret|The minaret is very tall.|Minare çok yüksek.
+altar|Candles stood on the altar.|Sunağın üstünde mumlar duruyordu.
+cathedral|The cathedral is eight hundred years old.|Katedral sekiz yüz yıllık.
+chapel|They married in a small chapel.|Küçük bir şapelde evlendiler.
+shrine|Pilgrims visit the shrine.|Hacılar türbeyi ziyaret eder.
+relic|The church keeps an ancient relic.|Kilise eski bir emanet saklıyor.

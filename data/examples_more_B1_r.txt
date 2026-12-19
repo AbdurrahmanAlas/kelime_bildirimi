@@ -1,0 +1,80 @@
+marketing campaign|The marketing campaign starts in May.|Pazarlama kampanyası mayısta başlıyor.
+brand awareness|We want to raise brand awareness.|Marka bilinirliğini artırmak istiyoruz.
+target audience|Know your target audience.|Hedef kitleni tanı.
+focus group|The focus group liked the product.|Odak grubu ürünü beğendi.
+market research|Market research costs money.|Pazar araştırması para ister.
+customer loyalty|Good service builds customer loyalty.|İyi hizmet müşteri sadakati oluşturur.
+customer service|Call customer service.|Müşteri hizmetlerini ara.
+sales target|We met our sales target.|Satış hedefimize ulaştık.
+sales pitch|His sales pitch was convincing.|Satış sunumu ikna ediciydi.
+cold call|She made fifty cold calls today.|Bugün elli soğuk arama yaptı.
+follow-up|Send a follow-up email.|Bir takip e-postası gönder.
+conversion rate|The conversion rate is two percent.|Dönüşüm oranı yüzde iki.
+landing page|Design a new landing page.|Yeni bir iniş sayfası tasarla.
+call to action|Add a clear call to action.|Net bir harekete geçirici mesaj ekle.
+social media post|She wrote a social media post.|Bir sosyal medya paylaşımı yazdı.
+content creator|He works as a content creator.|İçerik üreticisi olarak çalışıyor.
+copywriter|The copywriter wrote the slogan.|Metin yazarı sloganı yazdı.
+graphic designer|The graphic designer made the logo.|Grafik tasarımcı logoyu yaptı.
+web developer|My brother is a web developer.|Kardeşim web geliştirici.
+software engineer|She is a software engineer.|O bir yazılım mühendisi.
+data analyst|The data analyst studies sales numbers.|Veri analisti satış rakamlarını inceler.
+project manager|The project manager sets deadlines.|Proje yöneticisi son tarihleri belirler.
+product manager|The product manager plans new features.|Ürün yöneticisi yeni özellikleri planlar.
+team leader|Our team leader is very kind.|Ekip liderimiz çok nazik.
+human resources|Human resources hired three people.|İnsan kaynakları üç kişi işe aldı.
+payroll|Payroll is processed monthly.|Bordro aylık işlenir.
+onboarding|Onboarding takes two weeks.|İşe alıştırma iki hafta sürer.
+performance review|The performance review is in June.|Performans değerlendirmesi haziranda.
+job description|Read the job description carefully.|İş tanımını dikkatle oku.
+job offer|She accepted the job offer.|İş teklifini kabul etti.
+notice period|His notice period is one month.|İhbar süresi bir ay.
+resignation letter|He handed in his resignation letter.|İstifa dilekçesini verdi.
+reference letter|My boss wrote a reference letter.|Patronum bir referans mektubu yazdı.
+cover letter|Write a short cover letter.|Kısa bir ön yazı yaz.
+oil painting|The oil painting is worth a lot.|Yağlı boya resmin değeri yüksek.
+acrylic paint|I use acrylic paint.|Akrilik boya kullanıyorum.
+sketchbook|She draws in her sketchbook.|Eskiz defterine çiziyor.
+pencil drawing|The pencil drawing is detailed.|Karakalem çizim ayrıntılı.
+calligraphy|He studies Arabic calligraphy.|Arap hat sanatı çalışıyor.
+origami|She folded an origami crane.|Bir origami turna katladı.
+knitting|Knitting relaxes my grandmother.|Örgü büyükannemi rahatlatır.
+crochet|She does crochet in the evening.|Akşamları tığ işi yapıyor.
+sewing machine|The sewing machine is broken.|Dikiş makinesi bozuk.
+scrapbook|I made a scrapbook of the trip.|Gezinin bir hatıra defterini yaptım.
+pottery wheel|He sits at the pottery wheel.|Çömlek çarkında oturuyor.
+woodworking|Woodworking is his hobby.|Marangozluk onun hobisi.
+carpentry|He learned carpentry from his father.|Dülgerliği babasından öğrendi.
+metalwork|The shop sells fine metalwork.|Dükkan ince metal işçiliği satıyor.
+gardening|Gardening is good for the mind.|Bahçıvanlık zihne iyi gelir.
+stargazing|We went stargazing last night.|Dün gece yıldız gözlemine gittik.
+fishing rod|He bought a new fishing rod.|Yeni bir olta aldı.
+hunting|Hunting is banned here.|Burada avcılık yasak.
+camping trip|We planned a camping trip.|Bir kamp gezisi planladık.
+rock climbing|Rock climbing needs strong arms.|Kaya tırmanışı güçlü kollar ister.
+scuba diving|We tried scuba diving in Antalya.|Antalya'da tüplü dalış denedik.
+snorkeling|Snorkeling is fun in clear water.|Şnorkelle yüzme berrak suda eğlencelidir.
+surfboard|He waxed his surfboard.|Sörf tahtasını mumladı.
+sailing boat|They rented a sailing boat.|Bir yelkenli tekne kiraladılar.
+water skiing|Water skiing is fun in summer.|Su kayağı yazın eğlencelidir.
+ice skating rink|The ice skating rink is open.|Buz pateni pisti açık.
+ski slope|The ski slope is crowded.|Kayak pisti kalabalık.
+snowshoe|We walked with snowshoes.|Kar ayakkabılarıyla yürüdük.
+sled dog|The sled dog pulls the sled.|Kızak köpeği kızağı çeker.
+mountain bike|He rides a mountain bike.|Dağ bisikleti kullanıyor.
+road bike|A road bike is light and fast.|Yol bisikleti hafif ve hızlıdır.
+skateboarding|Skateboarding is popular with teens.|Kaykay sporu gençler arasında popüler.
+roller skates|She has new roller skates.|Yeni tekerlekli patenleri var.
+bowling alley|We met at the bowling alley.|Bovling salonunda buluştuk.
+billiards|He plays billiards on Fridays.|Cuma günleri bilardo oynar.
+darts|They play darts at the pub.|Barda dart oynuyorlar.
+card game|We played a card game.|Bir kart oyunu oynadık.
+poker|My uncle plays poker.|Amcam poker oynar.
+solitaire|She plays solitaire on her phone.|Telefonunda solitaire oynuyor.
+crossword|He solves a crossword daily.|Her gün bir bulmaca çözer.
+sudoku|Sudoku needs logic.|Sudoku mantık ister.
+jigsaw puzzle|We did a jigsaw puzzle together.|Birlikte bir yapboz yaptık.
+video game|He plays a video game every night.|Her gece bir video oyunu oynuyor.
+console|He bought a new console.|Yeni bir oyun konsolu aldı.
+joystick|Move the joystick to the left.|Kumanda kolunu sola çek.
+arcade|We played at the arcade.|Oyun salonunda oynadık.

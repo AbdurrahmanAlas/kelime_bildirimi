@@ -1,0 +1,93 @@
+heartburn|Scharfes Essen verursacht mir Sodbrennen.||
+indigestion|Er hat nach großen Mahlzeiten Verdauungsstörungen.||
+constipation|Ballaststoffe helfen bei Verstopfung.||
+diarrhea|Er hat seit gestern Nacht Durchfall.||
+sore throat|Ich habe Halsschmerzen.||
+runny nose|Sie hat eine laufende Nase.||
+stuffy nose|Eine verstopfte Nase hielt mich wach.||
+chest pain|Brustschmerzen erfordern einen Arzt.||
+back pain|Ich habe Rückenschmerzen vom Sitzen.||
+neck pain|Langes Handynutzen verursacht Nackenschmerzen.||
+muscle ache|Ich habe nach dem Sport Muskelkater.||
+joint pain|Kaltes Wetter verstärkt Gelenkschmerzen.||
+earache|Das Kind hat Ohrenschmerzen.||
+eye strain|Bildschirme können Augenbelastung verursachen.||
+sunburn|Ich bekam einen schlimmen Sonnenbrand.||
+frostbite|Er bekam Erfrierungen an den Fingern.||
+blister|Meine neuen Schuhe verursachten mir eine Blase.||
+splinter|Ich habe einen Splitter im Finger.||
+sprain|Sie hat eine Verstauchung am Knöchel.||
+strain|Er hat eine Muskelzerrung.||
+dislocation|Der Arzt behandelte eine Schulterausrenkung.||
+concussion|Er erlitt eine Gehirnerschütterung.||
+nosebleed|Er hatte plötzlich Nasenbluten.||
+hiccups|Trink Wasser gegen den Schluckauf.||
+yawning|Gähnen ist ansteckend.||
+sneezing|Niesen ist im Frühling häufig.||
+snoring|Sein Schnarchen weckt mich auf.||
+sleepwalking|Schlafwandeln liegt in der Familie.||
+nightmare|Ich hatte einen schrecklichen Albtraum.||
+bad habit|Nägelkauen ist eine schlechte Angewohnheit.||
+quit smoking|Er beschloss, mit dem Rauchen aufzuhören.||
+nicotine|Nikotin macht süchtig.||
+hangover|Er wachte mit einem Kater auf.||
+caffeine|Kaffee enthält Koffein.||
+energy drink|Trink nicht zu viele Energydrinks.||
+herbal tea|Ich trinke vor dem Schlafen Kräutertee.||
+painkiller|Nimm ein Schmerzmittel gegen die Kopfschmerzen.||
+aspirin|Ich nahm eine Aspirin.||
+antihistamine|Ein Antihistaminikum hilft bei Allergien.||
+cough drop|Lutsch ein Hustenbonbon.||
+eye drops|Benutze zweimal täglich Augentropfen.||
+nasal spray|Er benutzt ein Nasenspray.||
+sunscreen lotion|Trag alle zwei Stunden Sonnencreme auf.||
+moisturizer|Im Winter benutze ich Feuchtigkeitscreme.||
+lip balm|Trag etwas Lippenbalsam auf.||
+deodorant|Ich habe mein Deo vergessen.||
+razor blade|Die Rasierklinge ist scharf.||
+nail clipper|Wo ist der Nagelknipser?||
+tweezers|Entferne es mit einer Pinzette.||
+cotton swab|Benutze kein Wattestäbchen im Ohr.||
+download speed|Meine Download-Geschwindigkeit ist langsam.||
+hotspot|Schalte den Hotspot deines Handys ein.||
+charger cable|Ich brauche ein Ladekabel.||
+power bank|Ich trage eine Powerbank bei mir.||
+earbuds|Ich habe meine Ohrstöpsel verloren.||
+smartwatch|Seine Smartwatch zählt Schritte.||
+laptop bag|Steck den Laptop in die Laptoptasche.||
+mouse pad|Das Mauspad ist blau.||
+keyboard shortcut|Lerne dieses Tastenkürzel.||
+desktop|Auf meinem Desktop liegt eine Datei.||
+inbox|Mein Posteingang ist voll.||
+reply all|Klick nicht auf Allen antworten.||
+unsubscribe|Ich möchte diese Liste abbestellen.||
+notification|Ich habe die Benachrichtigung ausgeschaltet.||
+settings|Öffne das Einstellungsmenü.||
+profile picture|Sie änderte ihr Profilbild.||
+login|Gib deine Anmeldedaten ein.||
+logout|Klick auf Abmelden, um zu gehen.||
+like button|Er drückte den Gefällt-mir-Button.||
+comment section|Der Kommentarbereich ist voll.||
+direct message|Schick mir eine Direktnachricht.||
+group chat|Wir haben einen Gruppenchat.||
+voice message|Sie schickte mir eine Sprachnachricht.||
+emoji|Er benutzte ein lächelndes Emoji.||
+sticker|Das Kind klebte einen Sticker auf das Buch.||
+video call|Wir hatten gestern Abend einen Videoanruf.||
+screen sharing|Bildschirmfreigabe hilft bei Meetings.||
+unmute|Bitte heb deine Stummschaltung auf.||
+buffering|Das Video puffert ständig.||
+loading screen|Der Ladebildschirm dauert lange.||
+error message|Eine Fehlermeldung erschien.||
+reboot|Starte den Computer neu.||
+shutdown|Das Herunterfahren dauerte eine Minute.||
+restart|Ein Neustart behob das Problem.||
+uninstall|Deinstalliere die alte Version.||
+antivirus|Installiere ein Antivirusprogramm.||
+cookies|Die Seite verwendet Cookies.||
+browser tab|Ich habe zwanzig Browser-Tabs offen.||
+search engine|Benutze eine Suchmaschine, um es zu finden.||
+homepage|Gehe zuerst zur Startseite.||
+QR code|Scanne den QR-Code.||
+printer ink|Die Druckertinte ist leer.||
+scanner|Leg die Seite auf den Scanner.||

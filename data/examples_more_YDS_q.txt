@@ -1,0 +1,38 @@
+profit margin|The profit margin is five percent.|Kâr marjı yüzde beş.
+cash flow|Good cash flow keeps the firm alive.|İyi nakit akışı şirketi ayakta tutar.
+balance sheet|The balance sheet shows our debts.|Bilanço borçlarımızı gösteriyor.
+income statement|Read the income statement.|Gelir tablosunu oku.
+invoice number|Quote the invoice number.|Fatura numarasını belirtin.
+purchase order|We sent a purchase order.|Bir satın alma siparişi gönderdik.
+delivery note|Sign the delivery note.|İrsaliyeyi imzala.
+warranty|The phone has a two-year warranty.|Telefonun iki yıl garantisi var.
+tax return|I filed my tax return.|Vergi beyannamemi verdim.
+VAT|The price includes VAT.|Fiyata KDV dahil.
+customs duty|You must pay a customs duty.|Gümrük vergisi ödemelisin.
+bank statement|Check your bank statement.|Hesap özetini kontrol et.
+overdraft|He has an overdraft at the bank.|Bankada hesap açığı var.
+credit limit|My credit limit is low.|Kredi limitim düşük.
+debit card|Pay with your debit card.|Banka kartınla öde.
+PIN number|Never share your PIN number.|PIN numaranı asla paylaşma.
+wire transfer|I sent a wire transfer.|Bir havale gönderdim.
+standing order|Rent is a standing order.|Kira bir düzenli ödeme talimatı.
+direct debit|The bill is paid by direct debit.|Fatura otomatik ödemeyle ödenir.
+savings account|She opened a savings account.|Bir tasarruf hesabı açtı.
+current account|My salary goes to my current account.|Maaşım vadesiz hesabıma yatar.
+loan repayment|Loan repayment starts in May.|Kredi geri ödemesi mayısta başlıyor.
+down payment|We made a down payment on the house.|Ev için peşinat verdik.
+monthly installment|The monthly installment is fifty euros.|Aylık taksit elli euro.
+credit score|A good credit score helps.|İyi bir kredi notu yardımcı olur.
+insurance policy|Read your insurance policy.|Sigorta poliçeni oku.
+claim form|Fill in the claim form.|Hasar dilekçesini doldur.
+deductible|The deductible is two hundred euros.|Muafiyet iki yüz euro.
+beneficiary|His wife is the beneficiary.|Karısı hak sahibi.
+pension fund|The pension fund invests in bonds.|Emeklilik fonu tahvile yatırım yapar.
+stock exchange|The stock exchange opens at nine.|Borsa dokuzda açılır.
+share price|The share price rose sharply.|Hisse fiyatı sert yükseldi.
+portfolio|He manages a large portfolio.|Büyük bir portföy yönetiyor.
+broker|The broker bought the shares.|Komisyoncu hisseleri aldı.
+dividend payment|The dividend payment is in June.|Temettü ödemesi haziranda.
+market crash|The market crash hurt investors.|Piyasa çöküşü yatırımcılara zarar verdi.
+bull market|It is a bull market this year.|Bu yıl boğa piyasası var.
+bear market|A bear market scares investors.|Ayı piyasası yatırımcıları korkutur.

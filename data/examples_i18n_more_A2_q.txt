@@ -1,0 +1,43 @@
+appetizer|Wir teilten eine Vorspeise.||
+main course|Das Hauptgericht war Fisch.||
+side dish|Reis ist eine gute Beilage.||
+brunch|Am Sonntag hatten wir Brunch.||
+takeaway|Holen wir uns heute Abend etwas zum Mitnehmen.||
+leftovers|Wir aßen die Reste zum Mittag.||
+recipe book|Sie hat ein großes Kochbuch.||
+cooking time|Die Kochzeit beträgt zwanzig Minuten.||
+preheat|Heize den Ofen auf 180 Grad vor.||
+pinch of salt|Gib eine Prise Salz dazu.||
+teaspoon|Gib einen Teelöffel Zucker dazu.||
+tablespoon|Nimm zwei Esslöffel Öl.||
+serving size|Prüfe die Portionsgröße.||
+calorie|Dieser Kuchen hat viele Kalorien.||
+carbohydrate|Brot ist reich an Kohlenhydraten.||
+cholesterol|Er hat hohes Cholesterin.||
+fat content|Prüfe den Fettgehalt.||
+sugar-free|Ich trinke zuckerfreien Tee.||
+gluten-free|Sie isst glutenfreies Brot.||
+vegan|Er ernährt sich vegan.||
+organic food|Bio-Lebensmittel kosten mehr.||
+processed food|Meide verarbeitete Lebensmittel.||
+junk food|Kinder lieben Junkfood.||
+comfort food|Suppe ist mein Soulfood.||
+street food|Streetfood ist billig und lecker.||
+home-made|Das ist hausgemachte Marmelade.||
+freshly baked|Ich liebe frisch gebackenes Brot.||
+deep-fried|Frittiertes Essen ist ungesund.||
+stir-fry|Wir machten ein Gemüse-Pfannengericht.||
+barbecued|Gegrilltes Fleisch riecht großartig.||
+smoked|Ich mag geräucherten Lachs.||
+pickled|Sie isst eingelegte Gurken.||
+canned|Wir kauften Tomaten aus der Dose.||
+frozen food|Tiefkühlkost ist schnell gekocht.||
+dried fruit|Ich esse Trockenfrüchte als Snack.||
+fermented|Joghurt ist ein fermentiertes Lebensmittel.||
+spicy sauce|Gib etwas scharfe Soße dazu.||
+bitter taste|Kaffee hat einen bitteren Geschmack.||
+sour taste|Zitronen haben einen sauren Geschmack.||
+salty snack|Er kaufte einen salzigen Snack.||
+tasty|Die Suppe ist sehr lecker.||
+bland|Das Essen war ziemlich fade.||
+savory|Ich bevorzuge herzhaftes Gebäck.||

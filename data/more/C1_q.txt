@@ -1,0 +1,78 @@
+empire|imparatorluk|Reich|The empire lasted six hundred years.|İmparatorluk altı yüz yıl sürdü.|Das Reich bestand sechshundert Jahre.
+dynasty|hanedan|Dynastie|The dynasty ruled for centuries.|Hanedan yüzyıllarca hüküm sürdü.|Die Dynastie herrschte jahrhundertelang.
+sultan|sultan|Sultan|The sultan lived in a palace.|Sultan bir sarayda yaşardı.|Der Sultan lebte in einem Palast.
+caliph|halife|Kalif|The caliph ruled the city.|Halife şehri yönetti.|Der Kalif regierte die Stadt.
+pharaoh|firavun|Pharao|The pharaoh built a pyramid.|Firavun bir piramit yaptırdı.|Der Pharao ließ eine Pyramide bauen.
+emperor|imparator|Kaiser|The emperor gave a speech.|İmparator bir konuşma yaptı.|Der Kaiser hielt eine Rede.
+knight|şövalye|Ritter|The knight rode a white horse.|Şövalye beyaz bir ata bindi.|Der Ritter ritt auf einem weißen Pferd.
+siege|kuşatma|Belagerung|The siege lasted three months.|Kuşatma üç ay sürdü.|Die Belagerung dauerte drei Monate.
+crusade|haçlı seferi|Kreuzzug|The crusade began in 1095.|Haçlı seferi 1095'te başladı.|Der Kreuzzug begann 1095.
+conquest|fetih|Eroberung|The conquest changed the region.|Fetih bölgeyi değiştirdi.|Die Eroberung veränderte die Region.
+invasion|işgal|Invasion|The invasion started at dawn.|İşgal şafakta başladı.|Die Invasion begann im Morgengrauen.
+rebellion|isyan|Aufstand|The rebellion was crushed.|İsyan bastırıldı.|Der Aufstand wurde niedergeschlagen.
+republic|cumhuriyet|Republik|Turkey became a republic in 1923.|Türkiye 1923'te cumhuriyet oldu.|Die Türkei wurde 1923 zur Republik.
+ceasefire|ateşkes|Waffenstillstand|The two sides agreed to a ceasefire.|İki taraf ateşkesi kabul etti.|Beide Seiten einigten sich auf einen Waffenstillstand.
+battlefield|savaş alanı|Schlachtfeld|The battlefield is now a park.|Savaş alanı artık bir park.|Das Schlachtfeld ist jetzt ein Park.
+admiral|amiral|Admiral|The admiral commanded the fleet.|Amiral donanmayı yönetti.|Der Admiral befehligte die Flotte.
+colonel|albay|Oberst|The colonel gave the order.|Albay emri verdi.|Der Oberst gab den Befehl.
+sergeant|çavuş|Feldwebel|The sergeant trained the recruits.|Çavuş acemileri eğitti.|Der Feldwebel bildete die Rekruten aus.
+regiment|alay|Regiment|His regiment marched north.|Alayı kuzeye yürüdü.|Sein Regiment marschierte nach Norden.
+battalion|tabur|Bataillon|A battalion guarded the bridge.|Bir tabur köprüyü korudu.|Ein Bataillon bewachte die Brücke.
+artillery|topçu|Artillerie|The artillery opened fire.|Topçu ateş açtı.|Die Artillerie eröffnete das Feuer.
+cavalry|süvari|Kavallerie|The cavalry charged the enemy.|Süvari düşmana hücum etti.|Die Kavallerie griff den Feind an.
+infantry|piyade|Infanterie|The infantry advanced slowly.|Piyade yavaşça ilerledi.|Die Infanterie rückte langsam vor.
+fortress|kale|Festung|The fortress stands on a hill.|Kale bir tepede duruyor.|Die Festung steht auf einem Hügel.
+moat|hendek|Burggraben|A moat surrounds the castle.|Bir hendek kaleyi çevreliyor.|Ein Graben umgibt die Burg.
+drawbridge|kaldırma köprüsü|Zugbrücke|They raised the drawbridge.|Kaldırma köprüsünü kaldırdılar.|Sie zogen die Zugbrücke hoch.
+catapult|mancınık|Katapult|The catapult hurled a stone.|Mancınık bir taş fırlattı.|Das Katapult schleuderte einen Stein.
+armor|zırh|Rüstung|The knight's armor was heavy.|Şövalyenin zırhı ağırdı.|Die Rüstung des Ritters war schwer.
+shield|kalkan|Schild|He raised his shield.|Kalkanını kaldırdı.|Er hob seinen Schild.
+spear|mızrak|Speer|The soldier carried a spear.|Asker bir mızrak taşıyordu.|Der Soldat trug einen Speer.
+bow and arrow|ok ve yay|Pfeil und Bogen|He hunted with a bow and arrow.|Ok ve yayla avlandı.|Er jagte mit Pfeil und Bogen.
+dagger|hançer|Dolch|The dagger had a gold handle.|Hançerin altın bir sapı vardı.|Der Dolch hatte einen goldenen Griff.
+musket|tüfek (eski)|Muskete|The soldiers carried muskets.|Askerler tüfek taşıyordu.|Die Soldaten trugen Musketen.
+cannon|top|Kanone|The cannon fired at noon.|Top öğlen ateşlendi.|Die Kanone feuerte am Mittag.
+trench|siper|Schützengraben|Soldiers lived in the trench.|Askerler siperde yaşıyordu.|Soldaten lebten im Schützengraben.
+bunker|sığınak|Bunker|They hid in the bunker.|Sığınağa saklandılar.|Sie versteckten sich im Bunker.
+aircraft carrier|uçak gemisi|Flugzeugträger|The aircraft carrier left port.|Uçak gemisi limandan ayrıldı.|Der Flugzeugträger verließ den Hafen.
+fighter jet|savaş uçağı|Kampfflugzeug|A fighter jet flew overhead.|Bir savaş uçağı tepeden geçti.|Ein Kampfflugzeug flog über uns.
+bomber|bombardıman uçağı|Bomber|The bomber crossed the border.|Bombardıman uçağı sınırı geçti.|Der Bomber überquerte die Grenze.
+missile|füze|Rakete (Waffe)|The missile hit its target.|Füze hedefini vurdu.|Die Rakete traf ihr Ziel.
+radar|radar|Radar|The radar detected a plane.|Radar bir uçak algıladı.|Das Radar entdeckte ein Flugzeug.
+morality|ahlak|Moral|Morality guides our actions.|Ahlak davranışlarımıza yön verir.|Moral leitet unser Handeln.
+existentialism|varoluşçuluk|Existentialismus|Existentialism asks about meaning.|Varoluşçuluk anlamı sorgular.|Der Existentialismus fragt nach dem Sinn.
+empiricism|deneycilik|Empirismus|Empiricism relies on experience.|Deneycilik deneyime dayanır.|Der Empirismus beruht auf Erfahrung.
+rationalism|akılcılık|Rationalismus|Rationalism values reason.|Akılcılık aklı değerli sayar.|Der Rationalismus schätzt die Vernunft.
+utilitarianism|faydacılık|Utilitarismus|Utilitarianism seeks the greatest good.|Faydacılık en büyük iyiyi arar.|Der Utilitarismus sucht das größte Glück.
+idealism|idealizm|Idealismus|His idealism inspired the group.|İdealizmi grubu etkiledi.|Sein Idealismus inspirierte die Gruppe.
+nihilism|hiççilik|Nihilismus|Nihilism denies all meaning.|Hiççilik her anlamı reddeder.|Der Nihilismus verneint jeden Sinn.
+skepticism|şüphecilik|Skeptizismus|Skepticism helps science.|Şüphecilik bilime yardım eder.|Skeptizismus hilft der Wissenschaft.
+syllogism|kıyas|Syllogismus|A syllogism has two premises.|Kıyasın iki öncülü vardır.|Ein Syllogismus hat zwei Prämissen.
+theorem|teorem|Theorem|Pythagoras proved a famous theorem.|Pisagor ünlü bir teoremi kanıtladı.|Pythagoras bewies einen berühmten Satz.
+free will|özgür irade|freier Wille|Do we have free will?|Özgür irademiz var mı?|Haben wir einen freien Willen?
+determinism|belirlenimcilik|Determinismus|Determinism says all is caused.|Belirlenimcilik her şeyin nedenli olduğunu söyler.|Der Determinismus sagt, alles sei verursacht.
+metaphysics|metafizik|Metaphysik|Metaphysics studies reality.|Metafizik gerçekliği inceler.|Die Metaphysik erforscht die Wirklichkeit.
+aesthetics|estetik|Ästhetik|Aesthetics studies beauty.|Estetik güzelliği inceler.|Die Ästhetik erforscht Schönheit.
+epistemology|bilgi kuramı|Erkenntnistheorie|Epistemology asks how we know.|Bilgi kuramı nasıl bildiğimizi sorar.|Die Erkenntnistheorie fragt, wie wir wissen.
+enlightenment|aydınlanma|Aufklärung|The Enlightenment valued reason.|Aydınlanma akla değer verdi.|Die Aufklärung schätzte die Vernunft.
+humanism|hümanizm|Humanismus|Humanism puts people first.|Hümanizm insanı öne koyar.|Der Humanismus stellt den Menschen in den Mittelpunkt.
+secularism|laiklik|Säkularismus|Secularism separates church and state.|Laiklik din ve devleti ayırır.|Säkularismus trennt Kirche und Staat.
+atheism|ateizm|Atheismus|Atheism rejects belief in gods.|Ateizm tanrılara inancı reddeder.|Der Atheismus lehnt den Glauben an Götter ab.
+agnosticism|bilinemezcilik|Agnostizismus|Agnosticism doubts that we can know.|Bilinemezcilik bilebileceğimizden şüphe eder.|Der Agnostizismus bezweifelt, dass wir es wissen können.
+theology|ilahiyat|Theologie|He studies theology at university.|Üniversitede ilahiyat okuyor.|Er studiert Theologie an der Universität.
+scripture|kutsal kitap|Heilige Schrift|They read scripture each morning.|Her sabah kutsal kitap okurlar.|Sie lesen jeden Morgen die Heilige Schrift.
+sermon|vaaz|Predigt|The sermon was about kindness.|Vaaz iyilik hakkındaydı.|Die Predigt handelte von Güte.
+fasting|oruç|Fasten|Fasting is part of the faith.|Oruç inancın bir parçasıdır.|Das Fasten gehört zum Glauben.
+monastery|manastır|Kloster|The monastery is high in the hills.|Manastır tepelerin yüksek yerinde.|Das Kloster liegt hoch in den Bergen.
+convent|rahibe manastırı|Frauenkloster|She lived in a convent.|Bir rahibe manastırında yaşadı.|Sie lebte in einem Frauenkloster.
+priest|rahip|Priester|The priest blessed the couple.|Rahip çifti kutsadı.|Der Priester segnete das Paar.
+monk|keşiş|Mönch|The monk lives a quiet life.|Keşiş sessiz bir hayat yaşar.|Der Mönch führt ein stilles Leben.
+nun|rahibe|Nonne|The nun taught at the school.|Rahibe okulda ders verdi.|Die Nonne unterrichtete an der Schule.
+imam|imam|Imam|The imam led the prayer.|İmam namazı kıldırdı.|Der Imam leitete das Gebet.
+rabbi|haham|Rabbiner|The rabbi spoke at the synagogue.|Haham sinagogda konuştu.|Der Rabbiner sprach in der Synagoge.
+minaret|minare|Minarett|The minaret is very tall.|Minare çok yüksek.|Das Minarett ist sehr hoch.
+altar|sunak|Altar|Candles stood on the altar.|Sunağın üstünde mumlar duruyordu.|Auf dem Altar standen Kerzen.
+cathedral|katedral|Kathedrale|The cathedral is eight hundred years old.|Katedral sekiz yüz yıllık.|Die Kathedrale ist achthundert Jahre alt.
+chapel|şapel|Kapelle|They married in a small chapel.|Küçük bir şapelde evlendiler.|Sie heirateten in einer kleinen Kapelle.
+shrine|türbe|Schrein|Pilgrims visit the shrine.|Hacılar türbeyi ziyaret eder.|Pilger besuchen den Schrein.
+relic|kutsal emanet|Reliquie|The church keeps an ancient relic.|Kilise eski bir emanet saklıyor.|Die Kirche bewahrt eine alte Reliquie auf.

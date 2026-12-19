@@ -1,0 +1,78 @@
+empire|Das Reich bestand sechshundert Jahre.||
+dynasty|Die Dynastie herrschte jahrhundertelang.||
+sultan|Der Sultan lebte in einem Palast.||
+caliph|Der Kalif regierte die Stadt.||
+pharaoh|Der Pharao ließ eine Pyramide bauen.||
+emperor|Der Kaiser hielt eine Rede.||
+knight|Der Ritter ritt auf einem weißen Pferd.||
+siege|Die Belagerung dauerte drei Monate.||
+crusade|Der Kreuzzug begann 1095.||
+conquest|Die Eroberung veränderte die Region.||
+invasion|Die Invasion begann im Morgengrauen.||
+rebellion|Der Aufstand wurde niedergeschlagen.||
+republic|Die Türkei wurde 1923 zur Republik.||
+ceasefire|Beide Seiten einigten sich auf einen Waffenstillstand.||
+battlefield|Das Schlachtfeld ist jetzt ein Park.||
+admiral|Der Admiral befehligte die Flotte.||
+colonel|Der Oberst gab den Befehl.||
+sergeant|Der Feldwebel bildete die Rekruten aus.||
+regiment|Sein Regiment marschierte nach Norden.||
+battalion|Ein Bataillon bewachte die Brücke.||
+artillery|Die Artillerie eröffnete das Feuer.||
+cavalry|Die Kavallerie griff den Feind an.||
+infantry|Die Infanterie rückte langsam vor.||
+fortress|Die Festung steht auf einem Hügel.||
+moat|Ein Graben umgibt die Burg.||
+drawbridge|Sie zogen die Zugbrücke hoch.||
+catapult|Das Katapult schleuderte einen Stein.||
+armor|Die Rüstung des Ritters war schwer.||
+shield|Er hob seinen Schild.||
+spear|Der Soldat trug einen Speer.||
+bow and arrow|Er jagte mit Pfeil und Bogen.||
+dagger|Der Dolch hatte einen goldenen Griff.||
+musket|Die Soldaten trugen Musketen.||
+cannon|Die Kanone feuerte am Mittag.||
+trench|Soldaten lebten im Schützengraben.||
+bunker|Sie versteckten sich im Bunker.||
+aircraft carrier|Der Flugzeugträger verließ den Hafen.||
+fighter jet|Ein Kampfflugzeug flog über uns.||
+bomber|Der Bomber überquerte die Grenze.||
+missile|Die Rakete traf ihr Ziel.||
+radar|Das Radar entdeckte ein Flugzeug.||
+morality|Moral leitet unser Handeln.||
+existentialism|Der Existentialismus fragt nach dem Sinn.||
+empiricism|Der Empirismus beruht auf Erfahrung.||
+rationalism|Der Rationalismus schätzt die Vernunft.||
+utilitarianism|Der Utilitarismus sucht das größte Glück.||
+idealism|Sein Idealismus inspirierte die Gruppe.||
+nihilism|Der Nihilismus verneint jeden Sinn.||
+skepticism|Skeptizismus hilft der Wissenschaft.||
+syllogism|Ein Syllogismus hat zwei Prämissen.||
+theorem|Pythagoras bewies einen berühmten Satz.||
+free will|Haben wir einen freien Willen?||
+determinism|Der Determinismus sagt, alles sei verursacht.||
+metaphysics|Die Metaphysik erforscht die Wirklichkeit.||
+aesthetics|Die Ästhetik erforscht Schönheit.||
+epistemology|Die Erkenntnistheorie fragt, wie wir wissen.||
+enlightenment|Die Aufklärung schätzte die Vernunft.||
+humanism|Der Humanismus stellt den Menschen in den Mittelpunkt.||
+secularism|Säkularismus trennt Kirche und Staat.||
+atheism|Der Atheismus lehnt den Glauben an Götter ab.||
+agnosticism|Der Agnostizismus bezweifelt, dass wir es wissen können.||
+theology|Er studiert Theologie an der Universität.||
+scripture|Sie lesen jeden Morgen die Heilige Schrift.||
+sermon|Die Predigt handelte von Güte.||
+fasting|Das Fasten gehört zum Glauben.||
+monastery|Das Kloster liegt hoch in den Bergen.||
+convent|Sie lebte in einem Frauenkloster.||
+priest|Der Priester segnete das Paar.||
+monk|Der Mönch führt ein stilles Leben.||
+nun|Die Nonne unterrichtete an der Schule.||
+imam|Der Imam leitete das Gebet.||
+rabbi|Der Rabbiner sprach in der Synagoge.||
+minaret|Das Minarett ist sehr hoch.||
+altar|Auf dem Altar standen Kerzen.||
+cathedral|Die Kathedrale ist achthundert Jahre alt.||
+chapel|Sie heirateten in einer kleinen Kapelle.||
+shrine|Pilger besuchen den Schrein.||
+relic|Die Kirche bewahrt eine alte Reliquie auf.||

@@ -58175,5 +58175,2663 @@
   "en": "That is exactly what I need.",
   "de": "Genau das brauche ich.",
   "level": "DAILY"
+ },
+ {
+  "tr": "yakut",
+  "en": "ruby",
+  "de": "Rubin",
+  "level": "B2"
+ },
+ {
+  "tr": "zümrüt",
+  "en": "emerald",
+  "de": "Smaragd",
+  "level": "B2"
+ },
+ {
+  "tr": "safir",
+  "en": "sapphire",
+  "de": "Saphir",
+  "level": "B2"
+ },
+ {
+  "tr": "kehribar",
+  "en": "amber",
+  "de": "Bernstein",
+  "level": "B2"
+ },
+ {
+  "tr": "yeşim",
+  "en": "jade",
+  "de": "Jade",
+  "level": "B2"
+ },
+ {
+  "tr": "opal",
+  "en": "opal",
+  "de": "Opal",
+  "level": "B2"
+ },
+ {
+  "tr": "topaz",
+  "en": "topaz",
+  "de": "Topas",
+  "level": "B2"
+ },
+ {
+  "tr": "kuvars",
+  "en": "quartz",
+  "de": "Quarz",
+  "level": "B2"
+ },
+ {
+  "tr": "granit",
+  "en": "granite",
+  "de": "Granit",
+  "level": "B2"
+ },
+ {
+  "tr": "kireçtaşı",
+  "en": "limestone",
+  "de": "Kalkstein",
+  "level": "B2"
+ },
+ {
+  "tr": "kumtaşı",
+  "en": "sandstone",
+  "de": "Sandstein",
+  "level": "B2"
+ },
+ {
+  "tr": "bazalt",
+  "en": "basalt",
+  "de": "Basalt",
+  "level": "B2"
+ },
+ {
+  "tr": "kömür madeni",
+  "en": "coal mine",
+  "de": "Kohlebergwerk",
+  "level": "B2"
+ },
+ {
+  "tr": "demir cevheri",
+  "en": "iron ore",
+  "de": "Eisenerz",
+  "level": "B2"
+ },
+ {
+  "tr": "altın madeni",
+  "en": "gold mine",
+  "de": "Goldmine",
+  "level": "B2"
+ },
+ {
+  "tr": "değerli taş",
+  "en": "gemstone",
+  "de": "Edelstein",
+  "level": "B2"
+ },
+ {
+  "tr": "kristal",
+  "en": "crystal",
+  "de": "Kristall",
+  "level": "B2"
+ },
+ {
+  "tr": "iri kaya",
+  "en": "boulder",
+  "de": "Felsbrocken",
+  "level": "B2"
+ },
+ {
+  "tr": "lav",
+  "en": "lava",
+  "de": "Lava",
+  "level": "B2"
+ },
+ {
+  "tr": "magma",
+  "en": "magma",
+  "de": "Magma",
+  "level": "B2"
+ },
+ {
+  "tr": "yer kabuğu",
+  "en": "crust",
+  "de": "Erdkruste",
+  "level": "B2"
+ },
+ {
+  "tr": "tektonik levha",
+  "en": "tectonic plate",
+  "de": "tektonische Platte",
+  "level": "B2"
+ },
+ {
+  "tr": "fay hattı",
+  "en": "fault line",
+  "de": "Verwerfung",
+  "level": "B2"
+ },
+ {
+  "tr": "artçı sarsıntı",
+  "en": "aftershock",
+  "de": "Nachbeben",
+  "level": "B2"
+ },
+ {
+  "tr": "merkez üssü",
+  "en": "epicenter",
+  "de": "Epizentrum",
+  "level": "B2"
+ },
+ {
+  "tr": "sismograf",
+  "en": "seismograph",
+  "de": "Seismograph",
+  "level": "B2"
+ },
+ {
+  "tr": "sone",
+  "en": "sonnet",
+  "de": "Sonett",
+  "level": "B2"
+ },
+ {
+  "tr": "haiku",
+  "en": "haiku",
+  "de": "Haiku",
+  "level": "B2"
+ },
+ {
+  "tr": "kıta",
+  "en": "stanza",
+  "de": "Strophe",
+  "level": "B2"
+ },
+ {
+  "tr": "benzetme",
+  "en": "simile",
+  "de": "Vergleich",
+  "level": "B2"
+ },
+ {
+  "tr": "hiciv",
+  "en": "satire",
+  "de": "Satire",
+  "level": "B2"
+ },
+ {
+  "tr": "simgecilik",
+  "en": "symbolism",
+  "de": "Symbolik",
+  "level": "B2"
+ },
+ {
+  "tr": "olay örgüsü sürprizi",
+  "en": "plot twist",
+  "de": "Wendung (Handlung)",
+  "level": "B2"
+ },
+ {
+  "tr": "doruk noktası",
+  "en": "climax",
+  "de": "Höhepunkt",
+  "level": "B2"
+ },
+ {
+  "tr": "son söz",
+  "en": "epilogue",
+  "de": "Epilog",
+  "level": "B2"
+ },
+ {
+  "tr": "önsöz (başlangıç)",
+  "en": "prologue",
+  "de": "Prolog",
+  "level": "B2"
+ },
+ {
+  "tr": "anlatıcı",
+  "en": "narrator",
+  "de": "Erzähler",
+  "level": "B2"
+ },
+ {
+  "tr": "anı kitabı",
+  "en": "memoir",
+  "de": "Memoiren",
+  "level": "B2"
+ },
+ {
+  "tr": "otobiyografi",
+  "en": "autobiography",
+  "de": "Autobiografie",
+  "level": "B2"
+ },
+ {
+  "tr": "oyun yazarı",
+  "en": "playwright",
+  "de": "Dramatiker",
+  "level": "B2"
+ },
+ {
+  "tr": "romancı",
+  "en": "novelist",
+  "de": "Romanautor",
+  "level": "B2"
+ },
+ {
+  "tr": "şair",
+  "en": "poet",
+  "de": "Dichter",
+  "level": "B2"
+ },
+ {
+  "tr": "çok satan kitap",
+  "en": "bestseller",
+  "de": "Bestseller",
+  "level": "B2"
+ },
+ {
+  "tr": "ciltsiz kitap",
+  "en": "paperback",
+  "de": "Taschenbuch",
+  "level": "B2"
+ },
+ {
+  "tr": "ciltli kitap",
+  "en": "hardcover",
+  "de": "gebundenes Buch",
+  "level": "B2"
+ },
+ {
+  "tr": "sözlükçe",
+  "en": "glossary",
+  "de": "Glossar",
+  "level": "B2"
+ },
+ {
+  "tr": "içindekiler",
+  "en": "table of contents",
+  "de": "Inhaltsverzeichnis",
+  "level": "B2"
+ },
+ {
+  "tr": "arka kapak yazısı",
+  "en": "blurb",
+  "de": "Klappentext",
+  "level": "B2"
+ },
+ {
+  "tr": "düzeltmen",
+  "en": "proofreader",
+  "de": "Korrekturleser",
+  "level": "B2"
+ },
+ {
+  "tr": "çizer",
+  "en": "illustrator",
+  "de": "Illustrator",
+  "level": "B2"
+ },
+ {
+  "tr": "peri masalı",
+  "en": "fairy tale",
+  "de": "Märchen",
+  "level": "B2"
+ },
+ {
+  "tr": "fabl",
+  "en": "fable",
+  "de": "Fabel",
+  "level": "B2"
+ },
+ {
+  "tr": "efsane",
+  "en": "myth",
+  "de": "Mythos",
+  "level": "B2"
+ },
+ {
+  "tr": "destan",
+  "en": "epic",
+  "de": "Epos",
+  "level": "B2"
+ },
+ {
+  "tr": "trajedi",
+  "en": "tragedy",
+  "de": "Tragödie",
+  "level": "B2"
+ },
+ {
+  "tr": "monolog",
+  "en": "monologue",
+  "de": "Monolog",
+  "level": "B2"
+ },
+ {
+  "tr": "sahne korkusu",
+  "en": "stage fright",
+  "de": "Lampenfieber",
+  "level": "B2"
+ },
+ {
+  "tr": "senaryo (metin)",
+  "en": "script",
+  "de": "Drehbuch (Text)",
+  "level": "B2"
+ },
+ {
+  "tr": "film senaryosu",
+  "en": "screenplay",
+  "de": "Drehbuch",
+  "level": "B2"
+ },
+ {
+  "tr": "yapımcı",
+  "en": "producer",
+  "de": "Produzent",
+  "level": "B2"
+ },
+ {
+  "tr": "özel efektler",
+  "en": "special effects",
+  "de": "Spezialeffekte",
+  "level": "B2"
+ },
+ {
+  "tr": "altyazı",
+  "en": "subtitle",
+  "de": "Untertitel",
+  "level": "B2"
+ },
+ {
+  "tr": "dublaj",
+  "en": "dubbing",
+  "de": "Synchronisation",
+  "level": "B2"
+ },
+ {
+  "tr": "fragman",
+  "en": "trailer",
+  "de": "Trailer",
+  "level": "B2"
+ },
+ {
+  "tr": "devam filmi",
+  "en": "sequel",
+  "de": "Fortsetzung",
+  "level": "B2"
+ },
+ {
+  "tr": "öncül film",
+  "en": "prequel",
+  "de": "Vorgeschichte (Film)",
+  "level": "B2"
+ },
+ {
+  "tr": "gişe rekortmeni",
+  "en": "blockbuster",
+  "de": "Blockbuster",
+  "level": "B2"
+ },
+ {
+  "tr": "gişe",
+  "en": "box office",
+  "de": "Kinokasse",
+  "level": "B2"
+ },
+ {
+  "tr": "film festivali",
+  "en": "film festival",
+  "de": "Filmfestival",
+  "level": "B2"
+ },
+ {
+  "tr": "kırmızı halı",
+  "en": "red carpet",
+  "de": "roter Teppich",
+  "level": "B2"
+ },
+ {
+  "tr": "ayakta alkış",
+  "en": "standing ovation",
+  "de": "stehende Ovationen",
+  "level": "B2"
+ },
+ {
+  "tr": "ad öbeği",
+  "en": "noun phrase",
+  "de": "Nominalphrase",
+  "level": "B2"
+ },
+ {
+  "tr": "fiil zamanı",
+  "en": "verb tense",
+  "de": "Zeitform",
+  "level": "B2"
+ },
+ {
+  "tr": "edat",
+  "en": "preposition",
+  "de": "Präposition",
+  "level": "B2"
+ },
+ {
+  "tr": "bağlaç",
+  "en": "conjunction",
+  "de": "Konjunktion",
+  "level": "B2"
+ },
+ {
+  "tr": "zamir",
+  "en": "pronoun",
+  "de": "Pronomen",
+  "level": "B2"
+ },
+ {
+  "tr": "çoğul",
+  "en": "plural",
+  "de": "Plural",
+  "level": "B2"
+ },
+ {
+  "tr": "tekil",
+  "en": "singular",
+  "de": "Singular",
+  "level": "B2"
+ },
+ {
+  "tr": "geçmiş zaman ortacı",
+  "en": "past participle",
+  "de": "Partizip Perfekt",
+  "level": "B2"
+ },
+ {
+  "tr": "fiilimsi (-ing)",
+  "en": "gerund",
+  "de": "Gerundium",
+  "level": "B2"
+ },
+ {
+  "tr": "mastar",
+  "en": "infinitive",
+  "de": "Infinitiv",
+  "level": "B2"
+ },
+ {
+  "tr": "edilgen çatı",
+  "en": "passive voice",
+  "de": "Passiv",
+  "level": "B2"
+ },
+ {
+  "tr": "etken çatı",
+  "en": "active voice",
+  "de": "Aktiv",
+  "level": "B2"
+ },
+ {
+  "tr": "koşul kipi",
+  "en": "conditional",
+  "de": "Konditional",
+  "level": "B2"
+ },
+ {
+  "tr": "dilek kipi",
+  "en": "subjunctive",
+  "de": "Konjunktiv",
+  "level": "B2"
+ },
+ {
+  "tr": "kip fiili",
+  "en": "modal verb",
+  "de": "Modalverb",
+  "level": "B2"
+ },
+ {
+  "tr": "yardımcı fiil",
+  "en": "auxiliary verb",
+  "de": "Hilfsverb",
+  "level": "B2"
+ },
+ {
+  "tr": "virgül",
+  "en": "comma",
+  "de": "Komma",
+  "level": "B2"
+ },
+ {
+  "tr": "noktalı virgül",
+  "en": "semicolon",
+  "de": "Semikolon",
+  "level": "B2"
+ },
+ {
+  "tr": "iki nokta üst üste",
+  "en": "colon",
+  "de": "Doppelpunkt",
+  "level": "B2"
+ },
+ {
+  "tr": "kısa çizgi",
+  "en": "hyphen",
+  "de": "Bindestrich",
+  "level": "B2"
+ },
+ {
+  "tr": "kesme işareti",
+  "en": "apostrophe",
+  "de": "Apostrophe",
+  "level": "B2"
+ },
+ {
+  "tr": "tırnak işareti",
+  "en": "quotation marks",
+  "de": "Anführungszeichen",
+  "level": "B2"
+ },
+ {
+  "tr": "ünlem işareti",
+  "en": "exclamation mark",
+  "de": "Ausrufezeichen",
+  "level": "B2"
+ },
+ {
+  "tr": "soru işareti",
+  "en": "question mark",
+  "de": "Fragezeichen",
+  "level": "B2"
+ },
+ {
+  "tr": "parantez",
+  "en": "parenthesis",
+  "de": "Klammer",
+  "level": "B2"
+ },
+ {
+  "tr": "üç nokta",
+  "en": "ellipsis",
+  "de": "Auslassungspunkte",
+  "level": "B2"
+ },
+ {
+  "tr": "büyük harf",
+  "en": "capital letter",
+  "de": "Großbuchstabe",
+  "level": "B2"
+ },
+ {
+  "tr": "küçük harf",
+  "en": "lowercase",
+  "de": "Kleinbuchstabe",
+  "level": "B2"
+ },
+ {
+  "tr": "hece",
+  "en": "syllable",
+  "de": "Silbe",
+  "level": "B2"
+ },
+ {
+  "tr": "ünsüz",
+  "en": "consonant",
+  "de": "Konsonant",
+  "level": "B2"
+ },
+ {
+  "tr": "vurgu işareti",
+  "en": "accent mark",
+  "de": "Akzentzeichen",
+  "level": "B2"
+ },
+ {
+  "tr": "eş anlamlı",
+  "en": "synonym",
+  "de": "Synonym",
+  "level": "B2"
+ },
+ {
+  "tr": "zıt anlamlı",
+  "en": "antonym",
+  "de": "Antonym",
+  "level": "B2"
+ },
+ {
+  "tr": "eş sesli",
+  "en": "homonym",
+  "de": "Homonym",
+  "level": "B2"
+ },
+ {
+  "tr": "ön ek",
+  "en": "prefix",
+  "de": "Präfix",
+  "level": "B2"
+ },
+ {
+  "tr": "son ek",
+  "en": "suffix",
+  "de": "Suffix",
+  "level": "B2"
+ },
+ {
+  "tr": "kök sözcük",
+  "en": "root word",
+  "de": "Wortstamm",
+  "level": "B2"
+ },
+ {
+  "tr": "argo",
+  "en": "slang",
+  "de": "Slang",
+  "level": "B2"
+ },
+ {
+  "tr": "ağız (lehçe)",
+  "en": "dialect",
+  "de": "Dialekt",
+  "level": "B2"
+ },
+ {
+  "tr": "çeviri",
+  "en": "translation",
+  "de": "Übersetzung",
+  "level": "B2"
+ },
+ {
+  "tr": "imparatorluk",
+  "en": "empire",
+  "de": "Reich",
+  "level": "C1"
+ },
+ {
+  "tr": "hanedan",
+  "en": "dynasty",
+  "de": "Dynastie",
+  "level": "C1"
+ },
+ {
+  "tr": "sultan",
+  "en": "sultan",
+  "de": "Sultan",
+  "level": "C1"
+ },
+ {
+  "tr": "halife",
+  "en": "caliph",
+  "de": "Kalif",
+  "level": "C1"
+ },
+ {
+  "tr": "firavun",
+  "en": "pharaoh",
+  "de": "Pharao",
+  "level": "C1"
+ },
+ {
+  "tr": "imparator",
+  "en": "emperor",
+  "de": "Kaiser",
+  "level": "C1"
+ },
+ {
+  "tr": "şövalye",
+  "en": "knight",
+  "de": "Ritter",
+  "level": "C1"
+ },
+ {
+  "tr": "kuşatma",
+  "en": "siege",
+  "de": "Belagerung",
+  "level": "C1"
+ },
+ {
+  "tr": "haçlı seferi",
+  "en": "crusade",
+  "de": "Kreuzzug",
+  "level": "C1"
+ },
+ {
+  "tr": "fetih",
+  "en": "conquest",
+  "de": "Eroberung",
+  "level": "C1"
+ },
+ {
+  "tr": "işgal",
+  "en": "invasion",
+  "de": "Invasion",
+  "level": "C1"
+ },
+ {
+  "tr": "isyan",
+  "en": "rebellion",
+  "de": "Aufstand",
+  "level": "C1"
+ },
+ {
+  "tr": "cumhuriyet",
+  "en": "republic",
+  "de": "Republik",
+  "level": "C1"
+ },
+ {
+  "tr": "ateşkes",
+  "en": "ceasefire",
+  "de": "Waffenstillstand",
+  "level": "C1"
+ },
+ {
+  "tr": "savaş alanı",
+  "en": "battlefield",
+  "de": "Schlachtfeld",
+  "level": "C1"
+ },
+ {
+  "tr": "amiral",
+  "en": "admiral",
+  "de": "Admiral",
+  "level": "C1"
+ },
+ {
+  "tr": "albay",
+  "en": "colonel",
+  "de": "Oberst",
+  "level": "C1"
+ },
+ {
+  "tr": "çavuş",
+  "en": "sergeant",
+  "de": "Feldwebel",
+  "level": "C1"
+ },
+ {
+  "tr": "alay",
+  "en": "regiment",
+  "de": "Regiment",
+  "level": "C1"
+ },
+ {
+  "tr": "tabur",
+  "en": "battalion",
+  "de": "Bataillon",
+  "level": "C1"
+ },
+ {
+  "tr": "topçu",
+  "en": "artillery",
+  "de": "Artillerie",
+  "level": "C1"
+ },
+ {
+  "tr": "süvari",
+  "en": "cavalry",
+  "de": "Kavallerie",
+  "level": "C1"
+ },
+ {
+  "tr": "piyade",
+  "en": "infantry",
+  "de": "Infanterie",
+  "level": "C1"
+ },
+ {
+  "tr": "kale",
+  "en": "fortress",
+  "de": "Festung",
+  "level": "C1"
+ },
+ {
+  "tr": "hendek",
+  "en": "moat",
+  "de": "Burggraben",
+  "level": "C1"
+ },
+ {
+  "tr": "kaldırma köprüsü",
+  "en": "drawbridge",
+  "de": "Zugbrücke",
+  "level": "C1"
+ },
+ {
+  "tr": "mancınık",
+  "en": "catapult",
+  "de": "Katapult",
+  "level": "C1"
+ },
+ {
+  "tr": "zırh",
+  "en": "armor",
+  "de": "Rüstung",
+  "level": "C1"
+ },
+ {
+  "tr": "kalkan",
+  "en": "shield",
+  "de": "Schild",
+  "level": "C1"
+ },
+ {
+  "tr": "mızrak",
+  "en": "spear",
+  "de": "Speer",
+  "level": "C1"
+ },
+ {
+  "tr": "ok ve yay",
+  "en": "bow and arrow",
+  "de": "Pfeil und Bogen",
+  "level": "C1"
+ },
+ {
+  "tr": "hançer",
+  "en": "dagger",
+  "de": "Dolch",
+  "level": "C1"
+ },
+ {
+  "tr": "tüfek (eski)",
+  "en": "musket",
+  "de": "Muskete",
+  "level": "C1"
+ },
+ {
+  "tr": "top",
+  "en": "cannon",
+  "de": "Kanone",
+  "level": "C1"
+ },
+ {
+  "tr": "siper",
+  "en": "trench",
+  "de": "Schützengraben",
+  "level": "C1"
+ },
+ {
+  "tr": "sığınak",
+  "en": "bunker",
+  "de": "Bunker",
+  "level": "C1"
+ },
+ {
+  "tr": "uçak gemisi",
+  "en": "aircraft carrier",
+  "de": "Flugzeugträger",
+  "level": "C1"
+ },
+ {
+  "tr": "savaş uçağı",
+  "en": "fighter jet",
+  "de": "Kampfflugzeug",
+  "level": "C1"
+ },
+ {
+  "tr": "bombardıman uçağı",
+  "en": "bomber",
+  "de": "Bomber",
+  "level": "C1"
+ },
+ {
+  "tr": "füze",
+  "en": "missile",
+  "de": "Rakete (Waffe)",
+  "level": "C1"
+ },
+ {
+  "tr": "radar",
+  "en": "radar",
+  "de": "Radar",
+  "level": "C1"
+ },
+ {
+  "tr": "ahlak",
+  "en": "morality",
+  "de": "Moral",
+  "level": "C1"
+ },
+ {
+  "tr": "varoluşçuluk",
+  "en": "existentialism",
+  "de": "Existentialismus",
+  "level": "C1"
+ },
+ {
+  "tr": "deneycilik",
+  "en": "empiricism",
+  "de": "Empirismus",
+  "level": "C1"
+ },
+ {
+  "tr": "akılcılık",
+  "en": "rationalism",
+  "de": "Rationalismus",
+  "level": "C1"
+ },
+ {
+  "tr": "faydacılık",
+  "en": "utilitarianism",
+  "de": "Utilitarismus",
+  "level": "C1"
+ },
+ {
+  "tr": "idealizm",
+  "en": "idealism",
+  "de": "Idealismus",
+  "level": "C1"
+ },
+ {
+  "tr": "hiççilik",
+  "en": "nihilism",
+  "de": "Nihilismus",
+  "level": "C1"
+ },
+ {
+  "tr": "şüphecilik",
+  "en": "skepticism",
+  "de": "Skeptizismus",
+  "level": "C1"
+ },
+ {
+  "tr": "kıyas",
+  "en": "syllogism",
+  "de": "Syllogismus",
+  "level": "C1"
+ },
+ {
+  "tr": "teorem",
+  "en": "theorem",
+  "de": "Theorem",
+  "level": "C1"
+ },
+ {
+  "tr": "özgür irade",
+  "en": "free will",
+  "de": "freier Wille",
+  "level": "C1"
+ },
+ {
+  "tr": "belirlenimcilik",
+  "en": "determinism",
+  "de": "Determinismus",
+  "level": "C1"
+ },
+ {
+  "tr": "metafizik",
+  "en": "metaphysics",
+  "de": "Metaphysik",
+  "level": "C1"
+ },
+ {
+  "tr": "estetik",
+  "en": "aesthetics",
+  "de": "Ästhetik",
+  "level": "C1"
+ },
+ {
+  "tr": "bilgi kuramı",
+  "en": "epistemology",
+  "de": "Erkenntnistheorie",
+  "level": "C1"
+ },
+ {
+  "tr": "aydınlanma",
+  "en": "enlightenment",
+  "de": "Aufklärung",
+  "level": "C1"
+ },
+ {
+  "tr": "hümanizm",
+  "en": "humanism",
+  "de": "Humanismus",
+  "level": "C1"
+ },
+ {
+  "tr": "laiklik",
+  "en": "secularism",
+  "de": "Säkularismus",
+  "level": "C1"
+ },
+ {
+  "tr": "ateizm",
+  "en": "atheism",
+  "de": "Atheismus",
+  "level": "C1"
+ },
+ {
+  "tr": "bilinemezcilik",
+  "en": "agnosticism",
+  "de": "Agnostizismus",
+  "level": "C1"
+ },
+ {
+  "tr": "ilahiyat",
+  "en": "theology",
+  "de": "Theologie",
+  "level": "C1"
+ },
+ {
+  "tr": "kutsal kitap",
+  "en": "scripture",
+  "de": "Heilige Schrift",
+  "level": "C1"
+ },
+ {
+  "tr": "vaaz",
+  "en": "sermon",
+  "de": "Predigt",
+  "level": "C1"
+ },
+ {
+  "tr": "oruç",
+  "en": "fasting",
+  "de": "Fasten",
+  "level": "C1"
+ },
+ {
+  "tr": "manastır",
+  "en": "monastery",
+  "de": "Kloster",
+  "level": "C1"
+ },
+ {
+  "tr": "rahibe manastırı",
+  "en": "convent",
+  "de": "Frauenkloster",
+  "level": "C1"
+ },
+ {
+  "tr": "rahip",
+  "en": "priest",
+  "de": "Priester",
+  "level": "C1"
+ },
+ {
+  "tr": "keşiş",
+  "en": "monk",
+  "de": "Mönch",
+  "level": "C1"
+ },
+ {
+  "tr": "rahibe",
+  "en": "nun",
+  "de": "Nonne",
+  "level": "C1"
+ },
+ {
+  "tr": "imam",
+  "en": "imam",
+  "de": "Imam",
+  "level": "C1"
+ },
+ {
+  "tr": "haham",
+  "en": "rabbi",
+  "de": "Rabbiner",
+  "level": "C1"
+ },
+ {
+  "tr": "minare",
+  "en": "minaret",
+  "de": "Minarett",
+  "level": "C1"
+ },
+ {
+  "tr": "sunak",
+  "en": "altar",
+  "de": "Altar",
+  "level": "C1"
+ },
+ {
+  "tr": "katedral",
+  "en": "cathedral",
+  "de": "Kathedrale",
+  "level": "C1"
+ },
+ {
+  "tr": "şapel",
+  "en": "chapel",
+  "de": "Kapelle",
+  "level": "C1"
+ },
+ {
+  "tr": "türbe",
+  "en": "shrine",
+  "de": "Schrein",
+  "level": "C1"
+ },
+ {
+  "tr": "kutsal emanet",
+  "en": "relic",
+  "de": "Reliquie",
+  "level": "C1"
+ },
+ {
+  "tr": "başlangıç yemeği",
+  "en": "appetizer",
+  "de": "Vorspeise",
+  "level": "A2"
+ },
+ {
+  "tr": "ana yemek",
+  "en": "main course",
+  "de": "Hauptgericht",
+  "level": "A2"
+ },
+ {
+  "tr": "garnitür",
+  "en": "side dish",
+  "de": "Beilage",
+  "level": "A2"
+ },
+ {
+  "tr": "brunch",
+  "en": "brunch",
+  "de": "Brunch",
+  "level": "A2"
+ },
+ {
+  "tr": "paket servis",
+  "en": "takeaway",
+  "de": "Essen zum Mitnehmen",
+  "level": "A2"
+ },
+ {
+  "tr": "artık yemek",
+  "en": "leftovers",
+  "de": "Reste",
+  "level": "A2"
+ },
+ {
+  "tr": "yemek kitabı",
+  "en": "recipe book",
+  "de": "Kochbuch",
+  "level": "A2"
+ },
+ {
+  "tr": "pişirme süresi",
+  "en": "cooking time",
+  "de": "Kochzeit",
+  "level": "A2"
+ },
+ {
+  "tr": "önceden ısıtmak",
+  "en": "preheat",
+  "de": "vorheizen",
+  "level": "A2"
+ },
+ {
+  "tr": "bir tutam tuz",
+  "en": "pinch of salt",
+  "de": "Prise Salz",
+  "level": "A2"
+ },
+ {
+  "tr": "çay kaşığı",
+  "en": "teaspoon",
+  "de": "Teelöffel",
+  "level": "A2"
+ },
+ {
+  "tr": "yemek kaşığı",
+  "en": "tablespoon",
+  "de": "Esslöffel",
+  "level": "A2"
+ },
+ {
+  "tr": "porsiyon miktarı",
+  "en": "serving size",
+  "de": "Portionsgröße",
+  "level": "A2"
+ },
+ {
+  "tr": "kalori",
+  "en": "calorie",
+  "de": "Kalorie",
+  "level": "A2"
+ },
+ {
+  "tr": "karbonhidrat",
+  "en": "carbohydrate",
+  "de": "Kohlenhydrat",
+  "level": "A2"
+ },
+ {
+  "tr": "kolesterol",
+  "en": "cholesterol",
+  "de": "Cholesterin",
+  "level": "A2"
+ },
+ {
+  "tr": "yağ oranı",
+  "en": "fat content",
+  "de": "Fettgehalt",
+  "level": "A2"
+ },
+ {
+  "tr": "şekersiz",
+  "en": "sugar-free",
+  "de": "zuckerfrei",
+  "level": "A2"
+ },
+ {
+  "tr": "glutensiz",
+  "en": "gluten-free",
+  "de": "glutenfrei",
+  "level": "A2"
+ },
+ {
+  "tr": "vegan",
+  "en": "vegan",
+  "de": "vegan",
+  "level": "A2"
+ },
+ {
+  "tr": "organik gıda",
+  "en": "organic food",
+  "de": "Bio-Lebensmittel",
+  "level": "A2"
+ },
+ {
+  "tr": "işlenmiş gıda",
+  "en": "processed food",
+  "de": "verarbeitete Lebensmittel",
+  "level": "A2"
+ },
+ {
+  "tr": "abur cubur",
+  "en": "junk food",
+  "de": "Junkfood",
+  "level": "A2"
+ },
+ {
+  "tr": "ruh yemeği",
+  "en": "comfort food",
+  "de": "Soulfood",
+  "level": "A2"
+ },
+ {
+  "tr": "sokak yemeği",
+  "en": "street food",
+  "de": "Streetfood",
+  "level": "A2"
+ },
+ {
+  "tr": "ev yapımı",
+  "en": "home-made",
+  "de": "hausgemacht",
+  "level": "A2"
+ },
+ {
+  "tr": "taze pişmiş",
+  "en": "freshly baked",
+  "de": "frisch gebacken",
+  "level": "A2"
+ },
+ {
+  "tr": "bol yağda kızarmış",
+  "en": "deep-fried",
+  "de": "frittiert",
+  "level": "A2"
+ },
+ {
+  "tr": "wok usulü kızartma",
+  "en": "stir-fry",
+  "de": "Pfannengericht",
+  "level": "A2"
+ },
+ {
+  "tr": "ızgarada pişmiş",
+  "en": "barbecued",
+  "de": "gegrillt",
+  "level": "A2"
+ },
+ {
+  "tr": "tütsülenmiş",
+  "en": "smoked",
+  "de": "geräuchert",
+  "level": "A2"
+ },
+ {
+  "tr": "salamura",
+  "en": "pickled",
+  "de": "eingelegt",
+  "level": "A2"
+ },
+ {
+  "tr": "konserve",
+  "en": "canned",
+  "de": "aus der Dose",
+  "level": "A2"
+ },
+ {
+  "tr": "dondurulmuş gıda",
+  "en": "frozen food",
+  "de": "Tiefkühlkost",
+  "level": "A2"
+ },
+ {
+  "tr": "kuru meyve",
+  "en": "dried fruit",
+  "de": "Trockenfrüchte",
+  "level": "A2"
+ },
+ {
+  "tr": "mayalanmış",
+  "en": "fermented",
+  "de": "fermentiert",
+  "level": "A2"
+ },
+ {
+  "tr": "acı sos",
+  "en": "spicy sauce",
+  "de": "scharfe Soße",
+  "level": "A2"
+ },
+ {
+  "tr": "acı tat",
+  "en": "bitter taste",
+  "de": "bitterer Geschmack",
+  "level": "A2"
+ },
+ {
+  "tr": "ekşi tat",
+  "en": "sour taste",
+  "de": "saurer Geschmack",
+  "level": "A2"
+ },
+ {
+  "tr": "tuzlu atıştırmalık",
+  "en": "salty snack",
+  "de": "salziger Snack",
+  "level": "A2"
+ },
+ {
+  "tr": "lezzetli",
+  "en": "tasty",
+  "de": "lecker",
+  "level": "A2"
+ },
+ {
+  "tr": "tatsız",
+  "en": "bland",
+  "de": "fade",
+  "level": "A2"
+ },
+ {
+  "tr": "tuzlu (yemek)",
+  "en": "savory",
+  "de": "herzhaft",
+  "level": "A2"
+ },
+ {
+  "tr": "mide yanması",
+  "en": "heartburn",
+  "de": "Sodbrennen",
+  "level": "B1"
+ },
+ {
+  "tr": "hazımsızlık",
+  "en": "indigestion",
+  "de": "Verdauungsstörung",
+  "level": "B1"
+ },
+ {
+  "tr": "kabızlık",
+  "en": "constipation",
+  "de": "Verstopfung",
+  "level": "B1"
+ },
+ {
+  "tr": "ishal",
+  "en": "diarrhea",
+  "de": "Durchfall",
+  "level": "B1"
+ },
+ {
+  "tr": "boğaz ağrısı",
+  "en": "sore throat",
+  "de": "Halsschmerzen",
+  "level": "B1"
+ },
+ {
+  "tr": "burun akıntısı",
+  "en": "runny nose",
+  "de": "laufende Nase",
+  "level": "B1"
+ },
+ {
+  "tr": "tıkalı burun",
+  "en": "stuffy nose",
+  "de": "verstopfte Nase",
+  "level": "B1"
+ },
+ {
+  "tr": "göğüs ağrısı",
+  "en": "chest pain",
+  "de": "Brustschmerzen",
+  "level": "B1"
+ },
+ {
+  "tr": "sırt ağrısı",
+  "en": "back pain",
+  "de": "Rückenschmerzen",
+  "level": "B1"
+ },
+ {
+  "tr": "boyun ağrısı",
+  "en": "neck pain",
+  "de": "Nackenschmerzen",
+  "level": "B1"
+ },
+ {
+  "tr": "kas ağrısı",
+  "en": "muscle ache",
+  "de": "Muskelkater",
+  "level": "B1"
+ },
+ {
+  "tr": "eklem ağrısı",
+  "en": "joint pain",
+  "de": "Gelenkschmerzen",
+  "level": "B1"
+ },
+ {
+  "tr": "kulak ağrısı",
+  "en": "earache",
+  "de": "Ohrenschmerzen",
+  "level": "B1"
+ },
+ {
+  "tr": "göz yorgunluğu",
+  "en": "eye strain",
+  "de": "Augenbelastung",
+  "level": "B1"
+ },
+ {
+  "tr": "güneş yanığı",
+  "en": "sunburn",
+  "de": "Sonnenbrand",
+  "level": "B1"
+ },
+ {
+  "tr": "soğuk ısırması",
+  "en": "frostbite",
+  "de": "Erfrierung",
+  "level": "B1"
+ },
+ {
+  "tr": "su toplaması",
+  "en": "blister",
+  "de": "Blase (Haut)",
+  "level": "B1"
+ },
+ {
+  "tr": "kıymık",
+  "en": "splinter",
+  "de": "Splitter",
+  "level": "B1"
+ },
+ {
+  "tr": "burkulma",
+  "en": "sprain",
+  "de": "Verstauchung",
+  "level": "B1"
+ },
+ {
+  "tr": "kas zorlanması",
+  "en": "strain",
+  "de": "Zerrung",
+  "level": "B1"
+ },
+ {
+  "tr": "çıkık",
+  "en": "dislocation",
+  "de": "Ausrenkung",
+  "level": "B1"
+ },
+ {
+  "tr": "beyin sarsıntısı",
+  "en": "concussion",
+  "de": "Gehirnerschütterung",
+  "level": "B1"
+ },
+ {
+  "tr": "burun kanaması",
+  "en": "nosebleed",
+  "de": "Nasenbluten",
+  "level": "B1"
+ },
+ {
+  "tr": "hıçkırık",
+  "en": "hiccups",
+  "de": "Schluckauf (Anfall)",
+  "level": "B1"
+ },
+ {
+  "tr": "esneme",
+  "en": "yawning",
+  "de": "Gähnen",
+  "level": "B1"
+ },
+ {
+  "tr": "hapşırma",
+  "en": "sneezing",
+  "de": "Niesen",
+  "level": "B1"
+ },
+ {
+  "tr": "horlama",
+  "en": "snoring",
+  "de": "Schnarchen",
+  "level": "B1"
+ },
+ {
+  "tr": "uyurgezerlik",
+  "en": "sleepwalking",
+  "de": "Schlafwandeln",
+  "level": "B1"
+ },
+ {
+  "tr": "kabus",
+  "en": "nightmare",
+  "de": "Albtraum",
+  "level": "B1"
+ },
+ {
+  "tr": "kötü alışkanlık",
+  "en": "bad habit",
+  "de": "schlechte Angewohnheit",
+  "level": "B1"
+ },
+ {
+  "tr": "sigarayı bırakmak",
+  "en": "quit smoking",
+  "de": "mit dem Rauchen aufhören",
+  "level": "B1"
+ },
+ {
+  "tr": "nikotin",
+  "en": "nicotine",
+  "de": "Nikotin",
+  "level": "B1"
+ },
+ {
+  "tr": "akşamdan kalma",
+  "en": "hangover",
+  "de": "Kater",
+  "level": "B1"
+ },
+ {
+  "tr": "kafein",
+  "en": "caffeine",
+  "de": "Koffein",
+  "level": "B1"
+ },
+ {
+  "tr": "enerji içeceği",
+  "en": "energy drink",
+  "de": "Energydrink",
+  "level": "B1"
+ },
+ {
+  "tr": "bitki çayı",
+  "en": "herbal tea",
+  "de": "Kräutertee",
+  "level": "B1"
+ },
+ {
+  "tr": "ağrı kesici",
+  "en": "painkiller",
+  "de": "Schmerzmittel",
+  "level": "B1"
+ },
+ {
+  "tr": "aspirin",
+  "en": "aspirin",
+  "de": "Aspirin",
+  "level": "B1"
+ },
+ {
+  "tr": "antihistaminik",
+  "en": "antihistamine",
+  "de": "Antihistaminikum",
+  "level": "B1"
+ },
+ {
+  "tr": "öksürük pastili",
+  "en": "cough drop",
+  "de": "Hustenbonbon",
+  "level": "B1"
+ },
+ {
+  "tr": "göz damlası",
+  "en": "eye drops",
+  "de": "Augentropfen",
+  "level": "B1"
+ },
+ {
+  "tr": "burun spreyi",
+  "en": "nasal spray",
+  "de": "Nasenspray",
+  "level": "B1"
+ },
+ {
+  "tr": "güneş kremi",
+  "en": "sunscreen lotion",
+  "de": "Sonnencreme",
+  "level": "B1"
+ },
+ {
+  "tr": "nemlendirici",
+  "en": "moisturizer",
+  "de": "Feuchtigkeitscreme",
+  "level": "B1"
+ },
+ {
+  "tr": "dudak kremi",
+  "en": "lip balm",
+  "de": "Lippenbalsam",
+  "level": "B1"
+ },
+ {
+  "tr": "deodorant",
+  "en": "deodorant",
+  "de": "Deo",
+  "level": "B1"
+ },
+ {
+  "tr": "jilet",
+  "en": "razor blade",
+  "de": "Rasierklinge",
+  "level": "B1"
+ },
+ {
+  "tr": "tırnak makası",
+  "en": "nail clipper",
+  "de": "Nagelknipser",
+  "level": "B1"
+ },
+ {
+  "tr": "cımbız",
+  "en": "tweezers",
+  "de": "Pinzette",
+  "level": "B1"
+ },
+ {
+  "tr": "kulak çubuğu",
+  "en": "cotton swab",
+  "de": "Wattestäbchen",
+  "level": "B1"
+ },
+ {
+  "tr": "indirme hızı",
+  "en": "download speed",
+  "de": "Download-Geschwindigkeit",
+  "level": "B1"
+ },
+ {
+  "tr": "mobil erişim noktası",
+  "en": "hotspot",
+  "de": "Hotspot",
+  "level": "B1"
+ },
+ {
+  "tr": "şarj kablosu",
+  "en": "charger cable",
+  "de": "Ladekabel",
+  "level": "B1"
+ },
+ {
+  "tr": "taşınabilir şarj",
+  "en": "power bank",
+  "de": "Powerbank",
+  "level": "B1"
+ },
+ {
+  "tr": "kulaklık (kablosuz)",
+  "en": "earbuds",
+  "de": "Ohrstöpsel",
+  "level": "B1"
+ },
+ {
+  "tr": "akıllı saat",
+  "en": "smartwatch",
+  "de": "Smartwatch",
+  "level": "B1"
+ },
+ {
+  "tr": "dizüstü çantası",
+  "en": "laptop bag",
+  "de": "Laptoptasche",
+  "level": "B1"
+ },
+ {
+  "tr": "fare altlığı",
+  "en": "mouse pad",
+  "de": "Mauspad",
+  "level": "B1"
+ },
+ {
+  "tr": "klavye kısayolu",
+  "en": "keyboard shortcut",
+  "de": "Tastenkürzel",
+  "level": "B1"
+ },
+ {
+  "tr": "masaüstü",
+  "en": "desktop",
+  "de": "Desktop",
+  "level": "B1"
+ },
+ {
+  "tr": "gelen kutusu",
+  "en": "inbox",
+  "de": "Posteingang",
+  "level": "B1"
+ },
+ {
+  "tr": "tümünü yanıtla",
+  "en": "reply all",
+  "de": "Allen antworten",
+  "level": "B1"
+ },
+ {
+  "tr": "abonelikten çıkmak",
+  "en": "unsubscribe",
+  "de": "abbestellen",
+  "level": "B1"
+ },
+ {
+  "tr": "bildirim",
+  "en": "notification",
+  "de": "Benachrichtigung",
+  "level": "B1"
+ },
+ {
+  "tr": "ayarlar",
+  "en": "settings",
+  "de": "Einstellungen",
+  "level": "B1"
+ },
+ {
+  "tr": "profil fotoğrafı",
+  "en": "profile picture",
+  "de": "Profilbild",
+  "level": "B1"
+ },
+ {
+  "tr": "giriş yapmak",
+  "en": "login",
+  "de": "Anmeldung",
+  "level": "B1"
+ },
+ {
+  "tr": "çıkış yapmak",
+  "en": "logout",
+  "de": "Abmeldung",
+  "level": "B1"
+ },
+ {
+  "tr": "beğen düğmesi",
+  "en": "like button",
+  "de": "Gefällt-mir-Button",
+  "level": "B1"
+ },
+ {
+  "tr": "yorum bölümü",
+  "en": "comment section",
+  "de": "Kommentarbereich",
+  "level": "B1"
+ },
+ {
+  "tr": "özel mesaj",
+  "en": "direct message",
+  "de": "Direktnachricht",
+  "level": "B1"
+ },
+ {
+  "tr": "grup sohbeti",
+  "en": "group chat",
+  "de": "Gruppenchat",
+  "level": "B1"
+ },
+ {
+  "tr": "sesli mesaj",
+  "en": "voice message",
+  "de": "Sprachnachricht",
+  "level": "B1"
+ },
+ {
+  "tr": "emoji",
+  "en": "emoji",
+  "de": "Emoji",
+  "level": "B1"
+ },
+ {
+  "tr": "çıkartma",
+  "en": "sticker",
+  "de": "Sticker",
+  "level": "B1"
+ },
+ {
+  "tr": "görüntülü arama",
+  "en": "video call",
+  "de": "Videoanruf",
+  "level": "B1"
+ },
+ {
+  "tr": "ekran paylaşımı",
+  "en": "screen sharing",
+  "de": "Bildschirmfreigabe",
+  "level": "B1"
+ },
+ {
+  "tr": "sesi açmak (mikrofon)",
+  "en": "unmute",
+  "de": "Stummschaltung aufheben",
+  "level": "B1"
+ },
+ {
+  "tr": "yükleniyor (video)",
+  "en": "buffering",
+  "de": "Pufferung",
+  "level": "B1"
+ },
+ {
+  "tr": "yükleme ekranı",
+  "en": "loading screen",
+  "de": "Ladebildschirm",
+  "level": "B1"
+ },
+ {
+  "tr": "hata mesajı",
+  "en": "error message",
+  "de": "Fehlermeldung",
+  "level": "B1"
+ },
+ {
+  "tr": "yeniden başlatmak",
+  "en": "reboot",
+  "de": "neu starten",
+  "level": "B1"
+ },
+ {
+  "tr": "kapatma",
+  "en": "shutdown",
+  "de": "Herunterfahren",
+  "level": "B1"
+ },
+ {
+  "tr": "yeniden başlatma",
+  "en": "restart",
+  "de": "Neustart",
+  "level": "B1"
+ },
+ {
+  "tr": "kaldırmak (program)",
+  "en": "uninstall",
+  "de": "deinstallieren",
+  "level": "B1"
+ },
+ {
+  "tr": "antivirüs",
+  "en": "antivirus",
+  "de": "Antivirus",
+  "level": "B1"
+ },
+ {
+  "tr": "çerezler",
+  "en": "cookies",
+  "de": "Cookies",
+  "level": "B1"
+ },
+ {
+  "tr": "tarayıcı sekmesi",
+  "en": "browser tab",
+  "de": "Browser-Tab",
+  "level": "B1"
+ },
+ {
+  "tr": "arama motoru",
+  "en": "search engine",
+  "de": "Suchmaschine",
+  "level": "B1"
+ },
+ {
+  "tr": "ana sayfa",
+  "en": "homepage",
+  "de": "Startseite",
+  "level": "B1"
+ },
+ {
+  "tr": "karekod",
+  "en": "QR code",
+  "de": "QR-Code",
+  "level": "B1"
+ },
+ {
+  "tr": "yazıcı mürekkebi",
+  "en": "printer ink",
+  "de": "Druckertinte",
+  "level": "B1"
+ },
+ {
+  "tr": "tarayıcı (cihaz)",
+  "en": "scanner",
+  "de": "Scanner",
+  "level": "B1"
+ },
+ {
+  "tr": "pazarlama kampanyası",
+  "en": "marketing campaign",
+  "de": "Marketingkampagne",
+  "level": "B1"
+ },
+ {
+  "tr": "marka bilinirliği",
+  "en": "brand awareness",
+  "de": "Markenbekanntheit",
+  "level": "B1"
+ },
+ {
+  "tr": "hedef kitle",
+  "en": "target audience",
+  "de": "Zielgruppe",
+  "level": "B1"
+ },
+ {
+  "tr": "odak grubu",
+  "en": "focus group",
+  "de": "Fokusgruppe",
+  "level": "B1"
+ },
+ {
+  "tr": "pazar araştırması",
+  "en": "market research",
+  "de": "Marktforschung",
+  "level": "B1"
+ },
+ {
+  "tr": "müşteri sadakati",
+  "en": "customer loyalty",
+  "de": "Kundenbindung",
+  "level": "B1"
+ },
+ {
+  "tr": "müşteri hizmetleri",
+  "en": "customer service",
+  "de": "Kundendienst",
+  "level": "B1"
+ },
+ {
+  "tr": "satış hedefi",
+  "en": "sales target",
+  "de": "Verkaufsziel",
+  "level": "B1"
+ },
+ {
+  "tr": "satış sunumu",
+  "en": "sales pitch",
+  "de": "Verkaufsgespräch",
+  "level": "B1"
+ },
+ {
+  "tr": "soğuk arama",
+  "en": "cold call",
+  "de": "Kaltakquise",
+  "level": "B1"
+ },
+ {
+  "tr": "takip (görüşme)",
+  "en": "follow-up",
+  "de": "Nachfassen",
+  "level": "B1"
+ },
+ {
+  "tr": "dönüşüm oranı",
+  "en": "conversion rate",
+  "de": "Konversionsrate",
+  "level": "B1"
+ },
+ {
+  "tr": "iniş sayfası",
+  "en": "landing page",
+  "de": "Landingpage",
+  "level": "B1"
+ },
+ {
+  "tr": "harekete geçirici mesaj",
+  "en": "call to action",
+  "de": "Handlungsaufforderung",
+  "level": "B1"
+ },
+ {
+  "tr": "sosyal medya paylaşımı",
+  "en": "social media post",
+  "de": "Social-Media-Beitrag",
+  "level": "B1"
+ },
+ {
+  "tr": "içerik üreticisi",
+  "en": "content creator",
+  "de": "Content-Creator",
+  "level": "B1"
+ },
+ {
+  "tr": "metin yazarı",
+  "en": "copywriter",
+  "de": "Texter",
+  "level": "B1"
+ },
+ {
+  "tr": "grafik tasarımcı",
+  "en": "graphic designer",
+  "de": "Grafikdesigner",
+  "level": "B1"
+ },
+ {
+  "tr": "web geliştirici",
+  "en": "web developer",
+  "de": "Webentwickler",
+  "level": "B1"
+ },
+ {
+  "tr": "yazılım mühendisi",
+  "en": "software engineer",
+  "de": "Softwareentwickler",
+  "level": "B1"
+ },
+ {
+  "tr": "veri analisti",
+  "en": "data analyst",
+  "de": "Datenanalyst",
+  "level": "B1"
+ },
+ {
+  "tr": "proje yöneticisi",
+  "en": "project manager",
+  "de": "Projektleiter",
+  "level": "B1"
+ },
+ {
+  "tr": "ürün yöneticisi",
+  "en": "product manager",
+  "de": "Produktmanager",
+  "level": "B1"
+ },
+ {
+  "tr": "ekip lideri",
+  "en": "team leader",
+  "de": "Teamleiter",
+  "level": "B1"
+ },
+ {
+  "tr": "insan kaynakları",
+  "en": "human resources",
+  "de": "Personalabteilung",
+  "level": "B1"
+ },
+ {
+  "tr": "bordro",
+  "en": "payroll",
+  "de": "Gehaltsabrechnung",
+  "level": "B1"
+ },
+ {
+  "tr": "işe alıştırma",
+  "en": "onboarding",
+  "de": "Einarbeitung",
+  "level": "B1"
+ },
+ {
+  "tr": "performans değerlendirmesi",
+  "en": "performance review",
+  "de": "Leistungsbeurteilung",
+  "level": "B1"
+ },
+ {
+  "tr": "iş tanımı",
+  "en": "job description",
+  "de": "Stellenbeschreibung",
+  "level": "B1"
+ },
+ {
+  "tr": "iş teklifi",
+  "en": "job offer",
+  "de": "Jobangebot",
+  "level": "B1"
+ },
+ {
+  "tr": "ihbar süresi",
+  "en": "notice period",
+  "de": "Kündigungsfrist",
+  "level": "B1"
+ },
+ {
+  "tr": "istifa dilekçesi",
+  "en": "resignation letter",
+  "de": "Kündigungsschreiben",
+  "level": "B1"
+ },
+ {
+  "tr": "referans mektubu",
+  "en": "reference letter",
+  "de": "Empfehlungsschreiben",
+  "level": "B1"
+ },
+ {
+  "tr": "ön yazı",
+  "en": "cover letter",
+  "de": "Anschreiben",
+  "level": "B1"
+ },
+ {
+  "tr": "yağlı boya resim",
+  "en": "oil painting",
+  "de": "Ölgemälde",
+  "level": "B1"
+ },
+ {
+  "tr": "akrilik boya",
+  "en": "acrylic paint",
+  "de": "Acrylfarbe",
+  "level": "B1"
+ },
+ {
+  "tr": "eskiz defteri",
+  "en": "sketchbook",
+  "de": "Skizzenbuch",
+  "level": "B1"
+ },
+ {
+  "tr": "karakalem çizim",
+  "en": "pencil drawing",
+  "de": "Bleistiftzeichnung",
+  "level": "B1"
+ },
+ {
+  "tr": "hat sanatı",
+  "en": "calligraphy",
+  "de": "Kalligrafie",
+  "level": "B1"
+ },
+ {
+  "tr": "origami",
+  "en": "origami",
+  "de": "Origami",
+  "level": "B1"
+ },
+ {
+  "tr": "örgü",
+  "en": "knitting",
+  "de": "Stricken",
+  "level": "B1"
+ },
+ {
+  "tr": "tığ işi",
+  "en": "crochet",
+  "de": "Häkeln",
+  "level": "B1"
+ },
+ {
+  "tr": "dikiş makinesi",
+  "en": "sewing machine",
+  "de": "Nähmaschine",
+  "level": "B1"
+ },
+ {
+  "tr": "hatıra defteri",
+  "en": "scrapbook",
+  "de": "Album (Sammelalbum)",
+  "level": "B1"
+ },
+ {
+  "tr": "çömlek çarkı",
+  "en": "pottery wheel",
+  "de": "Töpferscheibe",
+  "level": "B1"
+ },
+ {
+  "tr": "marangozluk",
+  "en": "woodworking",
+  "de": "Holzarbeit",
+  "level": "B1"
+ },
+ {
+  "tr": "dülgerlik",
+  "en": "carpentry",
+  "de": "Zimmerhandwerk",
+  "level": "B1"
+ },
+ {
+  "tr": "metal işçiliği",
+  "en": "metalwork",
+  "de": "Metallarbeit",
+  "level": "B1"
+ },
+ {
+  "tr": "bahçıvanlık",
+  "en": "gardening",
+  "de": "Gartenarbeit",
+  "level": "B1"
+ },
+ {
+  "tr": "yıldız gözlemi",
+  "en": "stargazing",
+  "de": "Sternenbeobachtung",
+  "level": "B1"
+ },
+ {
+  "tr": "olta",
+  "en": "fishing rod",
+  "de": "Angelrute",
+  "level": "B1"
+ },
+ {
+  "tr": "avcılık",
+  "en": "hunting",
+  "de": "Jagd",
+  "level": "B1"
+ },
+ {
+  "tr": "kamp gezisi",
+  "en": "camping trip",
+  "de": "Campingausflug",
+  "level": "B1"
+ },
+ {
+  "tr": "kaya tırmanışı",
+  "en": "rock climbing",
+  "de": "Klettern",
+  "level": "B1"
+ },
+ {
+  "tr": "tüplü dalış",
+  "en": "scuba diving",
+  "de": "Gerätetauchen",
+  "level": "B1"
+ },
+ {
+  "tr": "şnorkelle yüzme",
+  "en": "snorkeling",
+  "de": "Schnorcheln",
+  "level": "B1"
+ },
+ {
+  "tr": "sörf tahtası",
+  "en": "surfboard",
+  "de": "Surfbrett",
+  "level": "B1"
+ },
+ {
+  "tr": "yelkenli tekne",
+  "en": "sailing boat",
+  "de": "Segelboot (Boot)",
+  "level": "B1"
+ },
+ {
+  "tr": "su kayağı",
+  "en": "water skiing",
+  "de": "Wasserskifahren",
+  "level": "B1"
+ },
+ {
+  "tr": "buz pateni pisti",
+  "en": "ice skating rink",
+  "de": "Eisbahn",
+  "level": "B1"
+ },
+ {
+  "tr": "kayak pisti",
+  "en": "ski slope",
+  "de": "Skipiste",
+  "level": "B1"
+ },
+ {
+  "tr": "kar ayakkabısı",
+  "en": "snowshoe",
+  "de": "Schneeschuh",
+  "level": "B1"
+ },
+ {
+  "tr": "kızak köpeği",
+  "en": "sled dog",
+  "de": "Schlittenhund",
+  "level": "B1"
+ },
+ {
+  "tr": "dağ bisikleti",
+  "en": "mountain bike",
+  "de": "Mountainbike",
+  "level": "B1"
+ },
+ {
+  "tr": "yol bisikleti",
+  "en": "road bike",
+  "de": "Rennrad",
+  "level": "B1"
+ },
+ {
+  "tr": "kaykay sporu",
+  "en": "skateboarding",
+  "de": "Skateboarden",
+  "level": "B1"
+ },
+ {
+  "tr": "tekerlekli paten",
+  "en": "roller skates",
+  "de": "Rollschuhe",
+  "level": "B1"
+ },
+ {
+  "tr": "bovling salonu",
+  "en": "bowling alley",
+  "de": "Bowlingbahn",
+  "level": "B1"
+ },
+ {
+  "tr": "bilardo",
+  "en": "billiards",
+  "de": "Billard",
+  "level": "B1"
+ },
+ {
+  "tr": "ok atma oyunu",
+  "en": "darts",
+  "de": "Darts",
+  "level": "B1"
+ },
+ {
+  "tr": "kart oyunu",
+  "en": "card game",
+  "de": "Kartenspiel",
+  "level": "B1"
+ },
+ {
+  "tr": "poker",
+  "en": "poker",
+  "de": "Poker",
+  "level": "B1"
+ },
+ {
+  "tr": "solitaire",
+  "en": "solitaire",
+  "de": "Solitär",
+  "level": "B1"
+ },
+ {
+  "tr": "bulmaca (çapraz)",
+  "en": "crossword",
+  "de": "Kreuzworträtsel",
+  "level": "B1"
+ },
+ {
+  "tr": "sudoku",
+  "en": "sudoku",
+  "de": "Sudoku",
+  "level": "B1"
+ },
+ {
+  "tr": "yapboz",
+  "en": "jigsaw puzzle",
+  "de": "Puzzle (Legespiel)",
+  "level": "B1"
+ },
+ {
+  "tr": "video oyunu",
+  "en": "video game",
+  "de": "Videospiel",
+  "level": "B1"
+ },
+ {
+  "tr": "oyun konsolu",
+  "en": "console",
+  "de": "Spielkonsole",
+  "level": "B1"
+ },
+ {
+  "tr": "kumanda kolu",
+  "en": "joystick",
+  "de": "Joystick",
+  "level": "B1"
+ },
+ {
+  "tr": "oyun salonu",
+  "en": "arcade",
+  "de": "Spielhalle",
+  "level": "B1"
+ },
+ {
+  "tr": "kâr marjı",
+  "en": "profit margin",
+  "de": "Gewinnspanne",
+  "level": "YDS"
+ },
+ {
+  "tr": "nakit akışı",
+  "en": "cash flow",
+  "de": "Cashflow",
+  "level": "YDS"
+ },
+ {
+  "tr": "bilanço",
+  "en": "balance sheet",
+  "de": "Bilanz",
+  "level": "YDS"
+ },
+ {
+  "tr": "gelir tablosu",
+  "en": "income statement",
+  "de": "Gewinn- und Verlustrechnung",
+  "level": "YDS"
+ },
+ {
+  "tr": "fatura numarası",
+  "en": "invoice number",
+  "de": "Rechnungsnummer",
+  "level": "YDS"
+ },
+ {
+  "tr": "satın alma siparişi",
+  "en": "purchase order",
+  "de": "Bestellung",
+  "level": "YDS"
+ },
+ {
+  "tr": "irsaliye",
+  "en": "delivery note",
+  "de": "Lieferschein",
+  "level": "YDS"
+ },
+ {
+  "tr": "garanti",
+  "en": "warranty",
+  "de": "Garantie",
+  "level": "YDS"
+ },
+ {
+  "tr": "vergi beyannamesi",
+  "en": "tax return",
+  "de": "Steuererklärung",
+  "level": "YDS"
+ },
+ {
+  "tr": "KDV",
+  "en": "VAT",
+  "de": "Mehrwertsteuer",
+  "level": "YDS"
+ },
+ {
+  "tr": "gümrük vergisi",
+  "en": "customs duty",
+  "de": "Zollgebühr",
+  "level": "YDS"
+ },
+ {
+  "tr": "hesap özeti",
+  "en": "bank statement",
+  "de": "Kontoauszug",
+  "level": "YDS"
+ },
+ {
+  "tr": "hesap açığı",
+  "en": "overdraft",
+  "de": "Überziehung",
+  "level": "YDS"
+ },
+ {
+  "tr": "kredi limiti",
+  "en": "credit limit",
+  "de": "Kreditlimit",
+  "level": "YDS"
+ },
+ {
+  "tr": "banka kartı",
+  "en": "debit card",
+  "de": "Debitkarte",
+  "level": "YDS"
+ },
+ {
+  "tr": "PIN numarası",
+  "en": "PIN number",
+  "de": "PIN-Nummer",
+  "level": "YDS"
+ },
+ {
+  "tr": "havale",
+  "en": "wire transfer",
+  "de": "Überweisung",
+  "level": "YDS"
+ },
+ {
+  "tr": "düzenli ödeme talimatı",
+  "en": "standing order",
+  "de": "Dauerauftrag",
+  "level": "YDS"
+ },
+ {
+  "tr": "otomatik ödeme",
+  "en": "direct debit",
+  "de": "Lastschrift",
+  "level": "YDS"
+ },
+ {
+  "tr": "tasarruf hesabı",
+  "en": "savings account",
+  "de": "Sparkonto",
+  "level": "YDS"
+ },
+ {
+  "tr": "vadesiz hesap",
+  "en": "current account",
+  "de": "Girokonto",
+  "level": "YDS"
+ },
+ {
+  "tr": "kredi geri ödemesi",
+  "en": "loan repayment",
+  "de": "Kredittilgung",
+  "level": "YDS"
+ },
+ {
+  "tr": "peşinat",
+  "en": "down payment",
+  "de": "Anzahlung",
+  "level": "YDS"
+ },
+ {
+  "tr": "aylık taksit",
+  "en": "monthly installment",
+  "de": "Monatsrate",
+  "level": "YDS"
+ },
+ {
+  "tr": "kredi notu",
+  "en": "credit score",
+  "de": "Kreditwürdigkeit",
+  "level": "YDS"
+ },
+ {
+  "tr": "sigorta poliçesi",
+  "en": "insurance policy",
+  "de": "Versicherungspolice",
+  "level": "YDS"
+ },
+ {
+  "tr": "hasar dilekçesi",
+  "en": "claim form",
+  "de": "Schadenformular",
+  "level": "YDS"
+ },
+ {
+  "tr": "muafiyet",
+  "en": "deductible",
+  "de": "Selbstbehalt",
+  "level": "YDS"
+ },
+ {
+  "tr": "hak sahibi",
+  "en": "beneficiary",
+  "de": "Begünstigter",
+  "level": "YDS"
+ },
+ {
+  "tr": "emeklilik fonu",
+  "en": "pension fund",
+  "de": "Pensionsfonds",
+  "level": "YDS"
+ },
+ {
+  "tr": "menkul kıymetler borsası",
+  "en": "stock exchange",
+  "de": "Börse (Wertpapier)",
+  "level": "YDS"
+ },
+ {
+  "tr": "hisse fiyatı",
+  "en": "share price",
+  "de": "Aktienkurs",
+  "level": "YDS"
+ },
+ {
+  "tr": "portföy",
+  "en": "portfolio",
+  "de": "Portfolio",
+  "level": "YDS"
+ },
+ {
+  "tr": "komisyoncu",
+  "en": "broker",
+  "de": "Makler (Börse)",
+  "level": "YDS"
+ },
+ {
+  "tr": "temettü ödemesi",
+  "en": "dividend payment",
+  "de": "Dividendenzahlung",
+  "level": "YDS"
+ },
+ {
+  "tr": "piyasa çöküşü",
+  "en": "market crash",
+  "de": "Börsencrash",
+  "level": "YDS"
+ },
+ {
+  "tr": "boğa piyasası",
+  "en": "bull market",
+  "de": "Bullenmarkt",
+  "level": "YDS"
+ },
+ {
+  "tr": "ayı piyasası",
+  "en": "bear market",
+  "de": "Bärenmarkt",
+  "level": "YDS"
  }
 ]

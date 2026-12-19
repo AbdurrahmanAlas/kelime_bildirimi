@@ -1,0 +1,111 @@
+ruby|yakut|Rubin|The ruby is deep red.|Yakut koyu kırmızı.|Der Rubin ist tiefrot.
+emerald|zümrüt|Smaragd|She wore an emerald ring.|Zümrüt bir yüzük taktı.|Sie trug einen Smaragdring.
+sapphire|safir|Saphir|The sapphire is blue.|Safir mavi.|Der Saphir ist blau.
+amber|kehribar|Bernstein|The amber is millions of years old.|Kehribar milyonlarca yıllık.|Der Bernstein ist Millionen Jahre alt.
+jade|yeşim|Jade|The statue is made of jade.|Heykel yeşimden yapılmış.|Die Statue ist aus Jade.
+opal|opal|Opal|An opal shows many colors.|Opal birçok renk gösterir.|Ein Opal zeigt viele Farben.
+topaz|topaz|Topas|The topaz shines in the sun.|Topaz güneşte parlıyor.|Der Topas glänzt in der Sonne.
+quartz|kuvars|Quarz|Quartz is a common mineral.|Kuvars yaygın bir mineraldir.|Quarz ist ein häufiges Mineral.
+granite|granit|Granit|The counter is made of granite.|Tezgah granitten yapılmış.|Die Arbeitsplatte besteht aus Granit.
+limestone|kireçtaşı|Kalkstein|The cave is in limestone.|Mağara kireçtaşında.|Die Höhle liegt im Kalkstein.
+sandstone|kumtaşı|Sandstein|The old wall is sandstone.|Eski duvar kumtaşı.|Die alte Mauer ist aus Sandstein.
+basalt|bazalt|Basalt|Basalt forms from lava.|Bazalt lavdan oluşur.|Basalt entsteht aus Lava.
+coal mine|kömür madeni|Kohlebergwerk|He works in a coal mine.|Bir kömür madeninde çalışıyor.|Er arbeitet in einem Kohlebergwerk.
+iron ore|demir cevheri|Eisenerz|They dig iron ore here.|Burada demir cevheri çıkarıyorlar.|Hier wird Eisenerz abgebaut.
+gold mine|altın madeni|Goldmine|The gold mine closed last year.|Altın madeni geçen yıl kapandı.|Die Goldmine schloss letztes Jahr.
+gemstone|değerli taş|Edelstein|The gemstone is very rare.|Değerli taş çok nadir.|Der Edelstein ist sehr selten.
+crystal|kristal|Kristall|The crystal is clear.|Kristal berrak.|Der Kristall ist klar.
+boulder|iri kaya|Felsbrocken|A boulder blocked the path.|İri bir kaya yolu kapattı.|Ein Felsbrocken blockierte den Weg.
+lava|lav|Lava|Lava flowed down the slope.|Lav yamaçtan aşağı aktı.|Lava floss den Hang hinunter.
+magma|magma|Magma|Magma is hot melted rock.|Magma sıcak erimiş kayadır.|Magma ist heißes geschmolzenes Gestein.
+crust|yer kabuğu|Erdkruste|The earth's crust is thin.|Yer kabuğu incedir.|Die Erdkruste ist dünn.
+tectonic plate|tektonik levha|tektonische Platte|Tectonic plates move slowly.|Tektonik levhalar yavaş hareket eder.|Tektonische Platten bewegen sich langsam.
+fault line|fay hattı|Verwerfung|The city lies on a fault line.|Şehir bir fay hattı üzerinde.|Die Stadt liegt auf einer Verwerfung.
+aftershock|artçı sarsıntı|Nachbeben|An aftershock hit at midnight.|Gece yarısı bir artçı sarsıntı oldu.|Um Mitternacht kam ein Nachbeben.
+epicenter|merkez üssü|Epizentrum|The epicenter was near the coast.|Merkez üssü kıyıya yakındı.|Das Epizentrum lag nahe der Küste.
+seismograph|sismograf|Seismograph|The seismograph recorded the quake.|Sismograf depremi kaydetti.|Der Seismograph zeichnete das Beben auf.
+sonnet|sone|Sonett|He wrote a sonnet for her.|Onun için bir sone yazdı.|Er schrieb ein Sonett für sie.
+haiku|haiku|Haiku|A haiku has three lines.|Haikunun üç dizesi vardır.|Ein Haiku hat drei Zeilen.
+stanza|kıta|Strophe|The first stanza is about spring.|İlk kıta bahar hakkında.|Die erste Strophe handelt vom Frühling.
+simile|benzetme|Vergleich|"Brave as a lion" is a simile.|"Aslan gibi cesur" bir benzetmedir.|"Mutig wie ein Löwe" ist ein Vergleich.
+satire|hiciv|Satire|The film is a satire of politics.|Film siyasetin bir hicvi.|Der Film ist eine Satire auf die Politik.
+symbolism|simgecilik|Symbolik|The novel is full of symbolism.|Roman simgeciliklerle dolu.|Der Roman ist voller Symbolik.
+plot twist|olay örgüsü sürprizi|Wendung (Handlung)|The plot twist surprised everyone.|Olay örgüsü sürprizi herkesi şaşırttı.|Die Wendung überraschte alle.
+climax|doruk noktası|Höhepunkt|The climax comes in chapter ten.|Doruk noktası onuncu bölümde geliyor.|Der Höhepunkt kommt in Kapitel zehn.
+epilogue|son söz|Epilog|The epilogue tells what happened later.|Son söz sonradan olanları anlatır.|Der Epilog erzählt, was später geschah.
+prologue|önsöz (başlangıç)|Prolog|The prologue is short.|Başlangıç bölümü kısa.|Der Prolog ist kurz.
+narrator|anlatıcı|Erzähler|The narrator is a child.|Anlatıcı bir çocuk.|Der Erzähler ist ein Kind.
+memoir|anı kitabı|Memoiren|She wrote a memoir about her youth.|Gençliği hakkında bir anı kitabı yazdı.|Sie schrieb Memoiren über ihre Jugend.
+autobiography|otobiyografi|Autobiografie|He read an autobiography.|Bir otobiyografi okudu.|Er las eine Autobiografie.
+playwright|oyun yazarı|Dramatiker|The playwright attended the premiere.|Oyun yazarı galaya katıldı.|Der Dramatiker besuchte die Premiere.
+novelist|romancı|Romanautor|The novelist lives in Paris.|Romancı Paris'te yaşıyor.|Der Romanautor lebt in Paris.
+poet|şair|Dichter|The poet read his poems aloud.|Şair şiirlerini yüksek sesle okudu.|Der Dichter las seine Gedichte laut vor.
+bestseller|çok satan kitap|Bestseller|Her book became a bestseller.|Kitabı çok satanlar listesine girdi.|Ihr Buch wurde ein Bestseller.
+paperback|ciltsiz kitap|Taschenbuch|I prefer a paperback.|Ciltsiz kitabı tercih ederim.|Ich bevorzuge ein Taschenbuch.
+hardcover|ciltli kitap|gebundenes Buch|The hardcover costs more.|Ciltli kitap daha pahalı.|Das gebundene Buch kostet mehr.
+glossary|sözlükçe|Glossar|Look it up in the glossary.|Sözlükçeden bak.|Schau im Glossar nach.
+table of contents|içindekiler|Inhaltsverzeichnis|Check the table of contents.|İçindekilere bak.|Sieh im Inhaltsverzeichnis nach.
+blurb|arka kapak yazısı|Klappentext|The blurb made me buy the book.|Arka kapak yazısı kitabı almamı sağladı.|Der Klappentext brachte mich zum Kauf.
+proofreader|düzeltmen|Korrekturleser|The proofreader found three errors.|Düzeltmen üç hata buldu.|Der Korrekturleser fand drei Fehler.
+illustrator|çizer|Illustrator|The illustrator drew the cover.|Çizer kapağı çizdi.|Der Illustrator zeichnete das Cover.
+fairy tale|peri masalı|Märchen|Children love fairy tales.|Çocuklar peri masallarını sever.|Kinder lieben Märchen.
+fable|fabl|Fabel|The fable teaches a lesson.|Fabl bir ders verir.|Die Fabel lehrt eine Lektion.
+myth|efsane|Mythos|The myth explains the stars.|Efsane yıldızları açıklar.|Der Mythos erklärt die Sterne.
+epic|destan|Epos|The epic is thousands of lines long.|Destan binlerce dizedir.|Das Epos ist tausende Zeilen lang.
+tragedy|trajedi|Tragödie|Hamlet is a famous tragedy.|Hamlet ünlü bir trajedidir.|Hamlet ist eine berühmte Tragödie.
+monologue|monolog|Monolog|The actor gave a long monologue.|Oyuncu uzun bir monolog yaptı.|Der Schauspieler hielt einen langen Monolog.
+stage fright|sahne korkusu|Lampenfieber|She suffers from stage fright.|Sahne korkusu yaşıyor.|Sie leidet unter Lampenfieber.
+script|senaryo (metin)|Drehbuch (Text)|He is writing a script.|Bir senaryo yazıyor.|Er schreibt ein Skript.
+screenplay|film senaryosu|Drehbuch|She won a prize for her screenplay.|Film senaryosuyla ödül kazandı.|Sie gewann einen Preis für ihr Drehbuch.
+producer|yapımcı|Produzent|The producer paid for the film.|Yapımcı filmin parasını verdi.|Der Produzent bezahlte den Film.
+special effects|özel efektler|Spezialeffekte|The film has great special effects.|Filmin harika özel efektleri var.|Der Film hat tolle Spezialeffekte.
+subtitle|altyazı|Untertitel|I watch films with subtitles.|Filmleri altyazılı izlerim.|Ich sehe Filme mit Untertiteln.
+dubbing|dublaj|Synchronisation|The dubbing is very good.|Dublaj çok iyi.|Die Synchronisation ist sehr gut.
+trailer|fragman|Trailer|I watched the trailer online.|Fragmanı internette izledim.|Ich sah den Trailer online.
+sequel|devam filmi|Fortsetzung|The sequel comes out in May.|Devam filmi mayısta çıkıyor.|Die Fortsetzung erscheint im Mai.
+prequel|öncül film|Vorgeschichte (Film)|The prequel explains the past.|Öncül film geçmişi anlatıyor.|Das Prequel erklärt die Vergangenheit.
+blockbuster|gişe rekortmeni|Blockbuster|It is a summer blockbuster.|Yaz gişe rekortmeni.|Es ist ein Sommer-Blockbuster.
+box office|gişe|Kinokasse|The film topped the box office.|Film gişenin zirvesinde.|Der Film führte die Kinokasse an.
+film festival|film festivali|Filmfestival|We attended a film festival.|Bir film festivaline katıldık.|Wir besuchten ein Filmfestival.
+red carpet|kırmızı halı|roter Teppich|The stars walked the red carpet.|Yıldızlar kırmızı halıda yürüdü.|Die Stars liefen über den roten Teppich.
+standing ovation|ayakta alkış|stehende Ovationen|The singer got a standing ovation.|Şarkıcı ayakta alkışlandı.|Die Sängerin bekam stehende Ovationen.
+noun phrase|ad öbeği|Nominalphrase|"The red car" is a noun phrase.|"Kırmızı araba" bir ad öbeğidir.|"Das rote Auto" ist eine Nominalphrase.
+verb tense|fiil zamanı|Zeitform|Learn the verb tense rules.|Fiil zamanı kurallarını öğren.|Lerne die Regeln der Zeitformen.
+preposition|edat|Präposition|"In" is a preposition.|"In" bir edattır.|"In" ist eine Präposition.
+conjunction|bağlaç|Konjunktion|"And" is a conjunction.|"And" bir bağlaçtır.|"Und" ist eine Konjunktion.
+pronoun|zamir|Pronomen|"She" is a pronoun.|"She" bir zamirdir.|"Sie" ist ein Pronomen.
+plural|çoğul|Plural|The plural of "child" is "children".|"Child" kelimesinin çoğulu "children".|Der Plural von "Kind" ist "Kinder".
+singular|tekil|Singular|Use the singular form here.|Burada tekil biçimi kullan.|Benutze hier die Singularform.
+past participle|geçmiş zaman ortacı|Partizip Perfekt|"Eaten" is a past participle.|"Eaten" bir geçmiş zaman ortacıdır.|"Gegessen" ist ein Partizip Perfekt.
+gerund|fiilimsi (-ing)|Gerundium|"Swimming" is a gerund here.|"Swimming" burada bir fiilimsidir.|"Swimming" ist hier ein Gerundium.
+infinitive|mastar|Infinitiv|"To go" is an infinitive.|"To go" bir mastardır.|"Gehen" ist ein Infinitiv.
+passive voice|edilgen çatı|Passiv|Use the passive voice here.|Burada edilgen çatıyı kullan.|Benutze hier das Passiv.
+active voice|etken çatı|Aktiv|Active voice is more direct.|Etken çatı daha doğrudandır.|Das Aktiv ist direkter.
+conditional|koşul kipi|Konditional|Learn the conditional sentences.|Koşul cümlelerini öğren.|Lerne die Konditionalsätze.
+subjunctive|dilek kipi|Konjunktiv|The subjunctive expresses a wish.|Dilek kipi bir istek ifade eder.|Der Konjunktiv drückt einen Wunsch aus.
+modal verb|kip fiili|Modalverb|"Can" is a modal verb.|"Can" bir kip fiilidir.|"Können" ist ein Modalverb.
+auxiliary verb|yardımcı fiil|Hilfsverb|"Have" is an auxiliary verb.|"Have" bir yardımcı fiildir.|"Haben" ist ein Hilfsverb.
+comma|virgül|Komma|Put a comma here.|Buraya bir virgül koy.|Setz hier ein Komma.
+semicolon|noktalı virgül|Semikolon|A semicolon joins two clauses.|Noktalı virgül iki cümleyi birleştirir.|Ein Semikolon verbindet zwei Satzteile.
+colon|iki nokta üst üste|Doppelpunkt|Use a colon before a list.|Listeden önce iki nokta kullan.|Benutze einen Doppelpunkt vor einer Liste.
+hyphen|kısa çizgi|Bindestrich|Add a hyphen between the words.|Kelimelerin arasına kısa çizgi koy.|Setze einen Bindestrich zwischen die Wörter.
+apostrophe|kesme işareti|Apostrophe|Do not forget the apostrophe.|Kesme işaretini unutma.|Vergiss den Apostroph nicht.
+quotation marks|tırnak işareti|Anführungszeichen|Put it in quotation marks.|Tırnak işaretine al.|Setz es in Anführungszeichen.
+exclamation mark|ünlem işareti|Ausrufezeichen|End the sentence with an exclamation mark.|Cümleyi ünlem işaretiyle bitir.|Beende den Satz mit einem Ausrufezeichen.
+question mark|soru işareti|Fragezeichen|Add a question mark.|Bir soru işareti ekle.|Setz ein Fragezeichen.
+parenthesis|parantez|Klammer|Put the note in parenthesis.|Notu parantezin içine yaz.|Setz die Notiz in Klammern.
+ellipsis|üç nokta|Auslassungspunkte|The sentence ends with an ellipsis.|Cümle üç noktayla biter.|Der Satz endet mit Auslassungspunkten.
+capital letter|büyük harf|Großbuchstabe|Start with a capital letter.|Büyük harfle başla.|Beginne mit einem Großbuchstaben.
+lowercase|küçük harf|Kleinbuchstabe|Write it in lowercase.|Küçük harfle yaz.|Schreib es in Kleinbuchstaben.
+syllable|hece|Silbe|"Water" has two syllables.|"Water" iki heceden oluşur.|"Wasser" hat zwei Silben.
+consonant|ünsüz|Konsonant|B is a consonant.|B bir ünsüzdür.|B ist ein Konsonant.
+accent mark|vurgu işareti|Akzentzeichen|French uses accent marks.|Fransızca vurgu işaretleri kullanır.|Französisch verwendet Akzentzeichen.
+synonym|eş anlamlı|Synonym|"Big" is a synonym of "large".|"Big", "large" kelimesinin eş anlamlısıdır.|"Groß" ist ein Synonym für "riesig".
+antonym|zıt anlamlı|Antonym|The antonym of "hot" is "cold".|"Hot" kelimesinin zıt anlamlısı "cold".|Das Antonym von "heiß" ist "kalt".
+homonym|eş sesli|Homonym|"Bank" is a homonym.|"Bank" bir eş sesli kelimedir.|"Bank" ist ein Homonym.
+prefix|ön ek|Präfix|"Un-" is a prefix.|"Un-" bir ön ektir.|"Un-" ist ein Präfix.
+suffix|son ek|Suffix|"-ness" is a suffix.|"-ness" bir son ektir.|"-ness" ist ein Suffix.
+root word|kök sözcük|Wortstamm|Find the root word.|Kök sözcüğü bul.|Finde den Wortstamm.
+slang|argo|Slang|He uses a lot of slang.|Çok argo kullanıyor.|Er benutzt viel Slang.
+dialect|ağız (lehçe)|Dialekt|She speaks a local dialect.|Yerel bir ağızla konuşuyor.|Sie spricht einen lokalen Dialekt.
+translation|çeviri|Übersetzung|The translation is accurate.|Çeviri doğru.|Die Übersetzung ist genau.

@@ -1,0 +1,43 @@
+appetizer|başlangıç yemeği|Vorspeise|We shared an appetizer.|Bir başlangıç yemeğini paylaştık.|Wir teilten eine Vorspeise.
+main course|ana yemek|Hauptgericht|The main course was fish.|Ana yemek balıktı.|Das Hauptgericht war Fisch.
+side dish|garnitür|Beilage|Rice is a good side dish.|Pilav iyi bir garnitürdür.|Reis ist eine gute Beilage.
+brunch|brunch|Brunch|We had brunch on Sunday.|Pazar günü brunch yaptık.|Am Sonntag hatten wir Brunch.
+takeaway|paket servis|Essen zum Mitnehmen|Let's get a takeaway tonight.|Bu akşam paket servis alalım.|Holen wir uns heute Abend etwas zum Mitnehmen.
+leftovers|artık yemek|Reste|We ate the leftovers for lunch.|Öğle yemeğinde artıkları yedik.|Wir aßen die Reste zum Mittag.
+recipe book|yemek kitabı|Kochbuch|She has a big recipe book.|Büyük bir yemek kitabı var.|Sie hat ein großes Kochbuch.
+cooking time|pişirme süresi|Kochzeit|The cooking time is twenty minutes.|Pişirme süresi yirmi dakika.|Die Kochzeit beträgt zwanzig Minuten.
+preheat|önceden ısıtmak|vorheizen|Preheat the oven to 180 degrees.|Fırını 180 dereceye önceden ısıt.|Heize den Ofen auf 180 Grad vor.
+pinch of salt|bir tutam tuz|Prise Salz|Add a pinch of salt.|Bir tutam tuz ekle.|Gib eine Prise Salz dazu.
+teaspoon|çay kaşığı|Teelöffel|Add one teaspoon of sugar.|Bir çay kaşığı şeker ekle.|Gib einen Teelöffel Zucker dazu.
+tablespoon|yemek kaşığı|Esslöffel|Use two tablespoons of oil.|İki yemek kaşığı yağ kullan.|Nimm zwei Esslöffel Öl.
+serving size|porsiyon miktarı|Portionsgröße|Check the serving size.|Porsiyon miktarına bak.|Prüfe die Portionsgröße.
+calorie|kalori|Kalorie|This cake has many calories.|Bu kekte çok kalori var.|Dieser Kuchen hat viele Kalorien.
+carbohydrate|karbonhidrat|Kohlenhydrat|Bread is rich in carbohydrates.|Ekmek karbonhidrat bakımından zengindir.|Brot ist reich an Kohlenhydraten.
+cholesterol|kolesterol|Cholesterin|He has high cholesterol.|Kolesterolü yüksek.|Er hat hohes Cholesterin.
+fat content|yağ oranı|Fettgehalt|Check the fat content.|Yağ oranına bak.|Prüfe den Fettgehalt.
+sugar-free|şekersiz|zuckerfrei|I drink sugar-free tea.|Şekersiz çay içerim.|Ich trinke zuckerfreien Tee.
+gluten-free|glutensiz|glutenfrei|She eats gluten-free bread.|Glutensiz ekmek yiyor.|Sie isst glutenfreies Brot.
+vegan|vegan|vegan|He follows a vegan diet.|Vegan beslenir.|Er ernährt sich vegan.
+organic food|organik gıda|Bio-Lebensmittel|Organic food costs more.|Organik gıda daha pahalı.|Bio-Lebensmittel kosten mehr.
+processed food|işlenmiş gıda|verarbeitete Lebensmittel|Avoid processed food.|İşlenmiş gıdadan kaçın.|Meide verarbeitete Lebensmittel.
+junk food|abur cubur|Junkfood|Kids love junk food.|Çocuklar abur cuburu sever.|Kinder lieben Junkfood.
+comfort food|ruh yemeği|Soulfood|Soup is my comfort food.|Çorba benim ruh yemeğim.|Suppe ist mein Soulfood.
+street food|sokak yemeği|Streetfood|Street food is cheap and tasty.|Sokak yemeği ucuz ve lezzetlidir.|Streetfood ist billig und lecker.
+home-made|ev yapımı|hausgemacht|This is home-made jam.|Bu ev yapımı reçel.|Das ist hausgemachte Marmelade.
+freshly baked|taze pişmiş|frisch gebacken|I love freshly baked bread.|Taze pişmiş ekmeği çok severim.|Ich liebe frisch gebackenes Brot.
+deep-fried|bol yağda kızarmış|frittiert|Deep-fried food is unhealthy.|Bol yağda kızarmış yiyecek sağlıksızdır.|Frittiertes Essen ist ungesund.
+stir-fry|wok usulü kızartma|Pfannengericht|We made a vegetable stir-fry.|Sebzeli bir wok yemeği yaptık.|Wir machten ein Gemüse-Pfannengericht.
+barbecued|ızgarada pişmiş|gegrillt|Barbecued meat smells great.|Izgarada pişmiş et harika kokar.|Gegrilltes Fleisch riecht großartig.
+smoked|tütsülenmiş|geräuchert|I like smoked salmon.|Tütsülenmiş somonu severim.|Ich mag geräucherten Lachs.
+pickled|salamura|eingelegt|She eats pickled cucumbers.|Salamura salatalık yer.|Sie isst eingelegte Gurken.
+canned|konserve|aus der Dose|We bought canned tomatoes.|Konserve domates aldık.|Wir kauften Tomaten aus der Dose.
+frozen food|dondurulmuş gıda|Tiefkühlkost|Frozen food is quick to cook.|Dondurulmuş gıda hızlı pişer.|Tiefkühlkost ist schnell gekocht.
+dried fruit|kuru meyve|Trockenfrüchte|I eat dried fruit as a snack.|Atıştırmalık olarak kuru meyve yerim.|Ich esse Trockenfrüchte als Snack.
+fermented|mayalanmış|fermentiert|Yogurt is a fermented food.|Yoğurt mayalanmış bir gıdadır.|Joghurt ist ein fermentiertes Lebensmittel.
+spicy sauce|acı sos|scharfe Soße|Add some spicy sauce.|Biraz acı sos ekle.|Gib etwas scharfe Soße dazu.
+bitter taste|acı tat|bitterer Geschmack|Coffee has a bitter taste.|Kahvenin acı bir tadı var.|Kaffee hat einen bitteren Geschmack.
+sour taste|ekşi tat|saurer Geschmack|Lemons have a sour taste.|Limonların ekşi bir tadı var.|Zitronen haben einen sauren Geschmack.
+salty snack|tuzlu atıştırmalık|salziger Snack|He bought a salty snack.|Tuzlu bir atıştırmalık aldı.|Er kaufte einen salzigen Snack.
+tasty|lezzetli|lecker|The soup is very tasty.|Çorba çok lezzetli.|Die Suppe ist sehr lecker.
+bland|tatsız|fade|The food was rather bland.|Yemek oldukça tatsızdı.|Das Essen war ziemlich fade.
+savory|tuzlu (yemek)|herzhaft|I prefer savory pastries.|Tuzlu hamur işlerini tercih ederim.|Ich bevorzuge herzhaftes Gebäck.

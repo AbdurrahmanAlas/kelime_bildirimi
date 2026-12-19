@@ -1,0 +1,38 @@
+profit margin|kâr marjı|Gewinnspanne|The profit margin is five percent.|Kâr marjı yüzde beş.|Die Gewinnspanne beträgt fünf Prozent.
+cash flow|nakit akışı|Cashflow|Good cash flow keeps the firm alive.|İyi nakit akışı şirketi ayakta tutar.|Ein guter Cashflow hält die Firma am Leben.
+balance sheet|bilanço|Bilanz|The balance sheet shows our debts.|Bilanço borçlarımızı gösteriyor.|Die Bilanz zeigt unsere Schulden.
+income statement|gelir tablosu|Gewinn- und Verlustrechnung|Read the income statement.|Gelir tablosunu oku.|Lies die Gewinn- und Verlustrechnung.
+invoice number|fatura numarası|Rechnungsnummer|Quote the invoice number.|Fatura numarasını belirtin.|Geben Sie die Rechnungsnummer an.
+purchase order|satın alma siparişi|Bestellung|We sent a purchase order.|Bir satın alma siparişi gönderdik.|Wir schickten eine Bestellung.
+delivery note|irsaliye|Lieferschein|Sign the delivery note.|İrsaliyeyi imzala.|Unterschreibe den Lieferschein.
+warranty|garanti|Garantie|The phone has a two-year warranty.|Telefonun iki yıl garantisi var.|Das Handy hat zwei Jahre Garantie.
+tax return|vergi beyannamesi|Steuererklärung|I filed my tax return.|Vergi beyannamemi verdim.|Ich habe meine Steuererklärung abgegeben.
+VAT|KDV|Mehrwertsteuer|The price includes VAT.|Fiyata KDV dahil.|Der Preis enthält die Mehrwertsteuer.
+customs duty|gümrük vergisi|Zollgebühr|You must pay a customs duty.|Gümrük vergisi ödemelisin.|Du musst eine Zollgebühr bezahlen.
+bank statement|hesap özeti|Kontoauszug|Check your bank statement.|Hesap özetini kontrol et.|Prüfe deinen Kontoauszug.
+overdraft|hesap açığı|Überziehung|He has an overdraft at the bank.|Bankada hesap açığı var.|Er hat eine Überziehung bei der Bank.
+credit limit|kredi limiti|Kreditlimit|My credit limit is low.|Kredi limitim düşük.|Mein Kreditlimit ist niedrig.
+debit card|banka kartı|Debitkarte|Pay with your debit card.|Banka kartınla öde.|Zahle mit deiner Debitkarte.
+PIN number|PIN numarası|PIN-Nummer|Never share your PIN number.|PIN numaranı asla paylaşma.|Teile nie deine PIN-Nummer.
+wire transfer|havale|Überweisung|I sent a wire transfer.|Bir havale gönderdim.|Ich schickte eine Überweisung.
+standing order|düzenli ödeme talimatı|Dauerauftrag|Rent is a standing order.|Kira bir düzenli ödeme talimatı.|Die Miete ist ein Dauerauftrag.
+direct debit|otomatik ödeme|Lastschrift|The bill is paid by direct debit.|Fatura otomatik ödemeyle ödenir.|Die Rechnung wird per Lastschrift bezahlt.
+savings account|tasarruf hesabı|Sparkonto|She opened a savings account.|Bir tasarruf hesabı açtı.|Sie eröffnete ein Sparkonto.
+current account|vadesiz hesap|Girokonto|My salary goes to my current account.|Maaşım vadesiz hesabıma yatar.|Mein Gehalt geht auf mein Girokonto.
+loan repayment|kredi geri ödemesi|Kredittilgung|Loan repayment starts in May.|Kredi geri ödemesi mayısta başlıyor.|Die Kredittilgung beginnt im Mai.
+down payment|peşinat|Anzahlung|We made a down payment on the house.|Ev için peşinat verdik.|Wir leisteten eine Anzahlung für das Haus.
+monthly installment|aylık taksit|Monatsrate|The monthly installment is fifty euros.|Aylık taksit elli euro.|Die Monatsrate beträgt fünfzig Euro.
+credit score|kredi notu|Kreditwürdigkeit|A good credit score helps.|İyi bir kredi notu yardımcı olur.|Eine gute Kreditwürdigkeit hilft.
+insurance policy|sigorta poliçesi|Versicherungspolice|Read your insurance policy.|Sigorta poliçeni oku.|Lies deine Versicherungspolice.
+claim form|hasar dilekçesi|Schadenformular|Fill in the claim form.|Hasar dilekçesini doldur.|Fülle das Schadenformular aus.
+deductible|muafiyet|Selbstbehalt|The deductible is two hundred euros.|Muafiyet iki yüz euro.|Der Selbstbehalt beträgt zweihundert Euro.
+beneficiary|hak sahibi|Begünstigter|His wife is the beneficiary.|Karısı hak sahibi.|Seine Frau ist die Begünstigte.
+pension fund|emeklilik fonu|Pensionsfonds|The pension fund invests in bonds.|Emeklilik fonu tahvile yatırım yapar.|Der Pensionsfonds investiert in Anleihen.
+stock exchange|menkul kıymetler borsası|Börse (Wertpapier)|The stock exchange opens at nine.|Borsa dokuzda açılır.|Die Börse öffnet um neun.
+share price|hisse fiyatı|Aktienkurs|The share price rose sharply.|Hisse fiyatı sert yükseldi.|Der Aktienkurs stieg stark.
+portfolio|portföy|Portfolio|He manages a large portfolio.|Büyük bir portföy yönetiyor.|Er verwaltet ein großes Portfolio.
+broker|komisyoncu|Makler (Börse)|The broker bought the shares.|Komisyoncu hisseleri aldı.|Der Makler kaufte die Aktien.
+dividend payment|temettü ödemesi|Dividendenzahlung|The dividend payment is in June.|Temettü ödemesi haziranda.|Die Dividendenzahlung erfolgt im Juni.
+market crash|piyasa çöküşü|Börsencrash|The market crash hurt investors.|Piyasa çöküşü yatırımcılara zarar verdi.|Der Börsencrash schadete den Anlegern.
+bull market|boğa piyasası|Bullenmarkt|It is a bull market this year.|Bu yıl boğa piyasası var.|Dieses Jahr herrscht ein Bullenmarkt.
+bear market|ayı piyasası|Bärenmarkt|A bear market scares investors.|Ayı piyasası yatırımcıları korkutur.|Ein Bärenmarkt verängstigt Anleger.

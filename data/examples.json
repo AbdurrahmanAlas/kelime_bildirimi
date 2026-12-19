@@ -12451,6 +12451,221 @@
   "tr": "Yoğurduma granola ekliyorum.",
   "de": "Ich gebe Granola in meinen Joghurt."
  },
+ "appetizer": {
+  "en": "We shared an appetizer.",
+  "tr": "Bir başlangıç yemeğini paylaştık.",
+  "de": "Wir teilten eine Vorspeise."
+ },
+ "main course": {
+  "en": "The main course was fish.",
+  "tr": "Ana yemek balıktı.",
+  "de": "Das Hauptgericht war Fisch."
+ },
+ "side dish": {
+  "en": "Rice is a good side dish.",
+  "tr": "Pilav iyi bir garnitürdür.",
+  "de": "Reis ist eine gute Beilage."
+ },
+ "brunch": {
+  "en": "We had brunch on Sunday.",
+  "tr": "Pazar günü brunch yaptık.",
+  "de": "Am Sonntag hatten wir Brunch."
+ },
+ "takeaway": {
+  "en": "Let's get a takeaway tonight.",
+  "tr": "Bu akşam paket servis alalım.",
+  "de": "Holen wir uns heute Abend etwas zum Mitnehmen."
+ },
+ "leftovers": {
+  "en": "We ate the leftovers for lunch.",
+  "tr": "Öğle yemeğinde artıkları yedik.",
+  "de": "Wir aßen die Reste zum Mittag."
+ },
+ "recipe book": {
+  "en": "She has a big recipe book.",
+  "tr": "Büyük bir yemek kitabı var.",
+  "de": "Sie hat ein großes Kochbuch."
+ },
+ "cooking time": {
+  "en": "The cooking time is twenty minutes.",
+  "tr": "Pişirme süresi yirmi dakika.",
+  "de": "Die Kochzeit beträgt zwanzig Minuten."
+ },
+ "preheat": {
+  "en": "Preheat the oven to 180 degrees.",
+  "tr": "Fırını 180 dereceye önceden ısıt.",
+  "de": "Heize den Ofen auf 180 Grad vor."
+ },
+ "pinch of salt": {
+  "en": "Add a pinch of salt.",
+  "tr": "Bir tutam tuz ekle.",
+  "de": "Gib eine Prise Salz dazu."
+ },
+ "teaspoon": {
+  "en": "Add one teaspoon of sugar.",
+  "tr": "Bir çay kaşığı şeker ekle.",
+  "de": "Gib einen Teelöffel Zucker dazu."
+ },
+ "tablespoon": {
+  "en": "Use two tablespoons of oil.",
+  "tr": "İki yemek kaşığı yağ kullan.",
+  "de": "Nimm zwei Esslöffel Öl."
+ },
+ "serving size": {
+  "en": "Check the serving size.",
+  "tr": "Porsiyon miktarına bak.",
+  "de": "Prüfe die Portionsgröße."
+ },
+ "calorie": {
+  "en": "This cake has many calories.",
+  "tr": "Bu kekte çok kalori var.",
+  "de": "Dieser Kuchen hat viele Kalorien."
+ },
+ "carbohydrate": {
+  "en": "Bread is rich in carbohydrates.",
+  "tr": "Ekmek karbonhidrat bakımından zengindir.",
+  "de": "Brot ist reich an Kohlenhydraten."
+ },
+ "cholesterol": {
+  "en": "He has high cholesterol.",
+  "tr": "Kolesterolü yüksek.",
+  "de": "Er hat hohes Cholesterin."
+ },
+ "fat content": {
+  "en": "Check the fat content.",
+  "tr": "Yağ oranına bak.",
+  "de": "Prüfe den Fettgehalt."
+ },
+ "sugar-free": {
+  "en": "I drink sugar-free tea.",
+  "tr": "Şekersiz çay içerim.",
+  "de": "Ich trinke zuckerfreien Tee."
+ },
+ "gluten-free": {
+  "en": "She eats gluten-free bread.",
+  "tr": "Glutensiz ekmek yiyor.",
+  "de": "Sie isst glutenfreies Brot."
+ },
+ "vegan": {
+  "en": "He follows a vegan diet.",
+  "tr": "Vegan beslenir.",
+  "de": "Er ernährt sich vegan."
+ },
+ "organic food": {
+  "en": "Organic food costs more.",
+  "tr": "Organik gıda daha pahalı.",
+  "de": "Bio-Lebensmittel kosten mehr."
+ },
+ "processed food": {
+  "en": "Avoid processed food.",
+  "tr": "İşlenmiş gıdadan kaçın.",
+  "de": "Meide verarbeitete Lebensmittel."
+ },
+ "junk food": {
+  "en": "Kids love junk food.",
+  "tr": "Çocuklar abur cuburu sever.",
+  "de": "Kinder lieben Junkfood."
+ },
+ "comfort food": {
+  "en": "Soup is my comfort food.",
+  "tr": "Çorba benim ruh yemeğim.",
+  "de": "Suppe ist mein Soulfood."
+ },
+ "street food": {
+  "en": "Street food is cheap and tasty.",
+  "tr": "Sokak yemeği ucuz ve lezzetlidir.",
+  "de": "Streetfood ist billig und lecker."
+ },
+ "home-made": {
+  "en": "This is home-made jam.",
+  "tr": "Bu ev yapımı reçel.",
+  "de": "Das ist hausgemachte Marmelade."
+ },
+ "freshly baked": {
+  "en": "I love freshly baked bread.",
+  "tr": "Taze pişmiş ekmeği çok severim.",
+  "de": "Ich liebe frisch gebackenes Brot."
+ },
+ "deep-fried": {
+  "en": "Deep-fried food is unhealthy.",
+  "tr": "Bol yağda kızarmış yiyecek sağlıksızdır.",
+  "de": "Frittiertes Essen ist ungesund."
+ },
+ "stir-fry": {
+  "en": "We made a vegetable stir-fry.",
+  "tr": "Sebzeli bir wok yemeği yaptık.",
+  "de": "Wir machten ein Gemüse-Pfannengericht."
+ },
+ "barbecued": {
+  "en": "Barbecued meat smells great.",
+  "tr": "Izgarada pişmiş et harika kokar.",
+  "de": "Gegrilltes Fleisch riecht großartig."
+ },
+ "smoked": {
+  "en": "I like smoked salmon.",
+  "tr": "Tütsülenmiş somonu severim.",
+  "de": "Ich mag geräucherten Lachs."
+ },
+ "pickled": {
+  "en": "She eats pickled cucumbers.",
+  "tr": "Salamura salatalık yer.",
+  "de": "Sie isst eingelegte Gurken."
+ },
+ "canned": {
+  "en": "We bought canned tomatoes.",
+  "tr": "Konserve domates aldık.",
+  "de": "Wir kauften Tomaten aus der Dose."
+ },
+ "frozen food": {
+  "en": "Frozen food is quick to cook.",
+  "tr": "Dondurulmuş gıda hızlı pişer.",
+  "de": "Tiefkühlkost ist schnell gekocht."
+ },
+ "dried fruit": {
+  "en": "I eat dried fruit as a snack.",
+  "tr": "Atıştırmalık olarak kuru meyve yerim.",
+  "de": "Ich esse Trockenfrüchte als Snack."
+ },
+ "fermented": {
+  "en": "Yogurt is a fermented food.",
+  "tr": "Yoğurt mayalanmış bir gıdadır.",
+  "de": "Joghurt ist ein fermentiertes Lebensmittel."
+ },
+ "spicy sauce": {
+  "en": "Add some spicy sauce.",
+  "tr": "Biraz acı sos ekle.",
+  "de": "Gib etwas scharfe Soße dazu."
+ },
+ "bitter taste": {
+  "en": "Coffee has a bitter taste.",
+  "tr": "Kahvenin acı bir tadı var.",
+  "de": "Kaffee hat einen bitteren Geschmack."
+ },
+ "sour taste": {
+  "en": "Lemons have a sour taste.",
+  "tr": "Limonların ekşi bir tadı var.",
+  "de": "Zitronen haben einen sauren Geschmack."
+ },
+ "salty snack": {
+  "en": "He bought a salty snack.",
+  "tr": "Tuzlu bir atıştırmalık aldı.",
+  "de": "Er kaufte einen salzigen Snack."
+ },
+ "tasty": {
+  "en": "The soup is very tasty.",
+  "tr": "Çorba çok lezzetli.",
+  "de": "Die Suppe ist sehr lecker."
+ },
+ "bland": {
+  "en": "The food was rather bland.",
+  "tr": "Yemek oldukça tatsızdı.",
+  "de": "Das Essen war ziemlich fade."
+ },
+ "savory": {
+  "en": "I prefer savory pastries.",
+  "tr": "Tuzlu hamur işlerini tercih ederim.",
+  "de": "Ich bevorzuge herzhaftes Gebäck."
+ },
  "diamond": {
   "en": "The sign has a diamond shape.",
   "tr": "Tabela eşkenar dörtgen şeklinde.",
@@ -18857,6 +19072,871 @@
   "tr": "Kütüphane kartını göster.",
   "de": "Zeig deinen Bibliotheksausweis."
  },
+ "heartburn": {
+  "en": "Spicy food gives me heartburn.",
+  "tr": "Acılı yemek bana mide yanması yapıyor.",
+  "de": "Scharfes Essen verursacht mir Sodbrennen."
+ },
+ "indigestion": {
+  "en": "He has indigestion after big meals.",
+  "tr": "Büyük yemeklerden sonra hazımsızlık çekiyor.",
+  "de": "Er hat nach großen Mahlzeiten Verdauungsstörungen."
+ },
+ "constipation": {
+  "en": "Fiber helps with constipation.",
+  "tr": "Lif kabızlığa yardım eder.",
+  "de": "Ballaststoffe helfen bei Verstopfung."
+ },
+ "diarrhea": {
+  "en": "He has had diarrhea since last night.",
+  "tr": "Dün geceden beri ishali var.",
+  "de": "Er hat seit gestern Nacht Durchfall."
+ },
+ "sore throat": {
+  "en": "I have a sore throat.",
+  "tr": "Boğazım ağrıyor.",
+  "de": "Ich habe Halsschmerzen."
+ },
+ "runny nose": {
+  "en": "She has a runny nose.",
+  "tr": "Burnu akıyor.",
+  "de": "Sie hat eine laufende Nase."
+ },
+ "stuffy nose": {
+  "en": "A stuffy nose kept me awake.",
+  "tr": "Tıkalı burun beni uyutmadı.",
+  "de": "Eine verstopfte Nase hielt mich wach."
+ },
+ "chest pain": {
+  "en": "Chest pain needs a doctor.",
+  "tr": "Göğüs ağrısı doktora gitmeyi gerektirir.",
+  "de": "Brustschmerzen erfordern einen Arzt."
+ },
+ "back pain": {
+  "en": "I have back pain from sitting.",
+  "tr": "Oturmaktan sırt ağrım var.",
+  "de": "Ich habe Rückenschmerzen vom Sitzen."
+ },
+ "neck pain": {
+  "en": "Long phone use causes neck pain.",
+  "tr": "Uzun telefon kullanımı boyun ağrısına yol açar.",
+  "de": "Langes Handynutzen verursacht Nackenschmerzen."
+ },
+ "muscle ache": {
+  "en": "I have a muscle ache after the gym.",
+  "tr": "Spordan sonra kas ağrım var.",
+  "de": "Ich habe nach dem Sport Muskelkater."
+ },
+ "joint pain": {
+  "en": "Cold weather increases joint pain.",
+  "tr": "Soğuk hava eklem ağrısını artırır.",
+  "de": "Kaltes Wetter verstärkt Gelenkschmerzen."
+ },
+ "earache": {
+  "en": "The child has an earache.",
+  "tr": "Çocuğun kulağı ağrıyor.",
+  "de": "Das Kind hat Ohrenschmerzen."
+ },
+ "eye strain": {
+  "en": "Screens can cause eye strain.",
+  "tr": "Ekranlar göz yorgunluğuna yol açabilir.",
+  "de": "Bildschirme können Augenbelastung verursachen."
+ },
+ "sunburn": {
+  "en": "I got a bad sunburn.",
+  "tr": "Kötü bir güneş yanığı yaşadım.",
+  "de": "Ich bekam einen schlimmen Sonnenbrand."
+ },
+ "frostbite": {
+  "en": "He got frostbite on his fingers.",
+  "tr": "Parmaklarında soğuk ısırması oldu.",
+  "de": "Er bekam Erfrierungen an den Fingern."
+ },
+ "blister": {
+  "en": "My new shoes gave me a blister.",
+  "tr": "Yeni ayakkabılar bana su topladı.",
+  "de": "Meine neuen Schuhe verursachten mir eine Blase."
+ },
+ "splinter": {
+  "en": "I have a splinter in my finger.",
+  "tr": "Parmağımda bir kıymık var.",
+  "de": "Ich habe einen Splitter im Finger."
+ },
+ "sprain": {
+  "en": "She has a sprain in her ankle.",
+  "tr": "Ayak bileğinde burkulma var.",
+  "de": "Sie hat eine Verstauchung am Knöchel."
+ },
+ "strain": {
+  "en": "He has a muscle strain.",
+  "tr": "Kas zorlanması yaşıyor.",
+  "de": "Er hat eine Muskelzerrung."
+ },
+ "dislocation": {
+  "en": "The doctor treated a shoulder dislocation.",
+  "tr": "Doktor omuz çıkığını tedavi etti.",
+  "de": "Der Arzt behandelte eine Schulterausrenkung."
+ },
+ "concussion": {
+  "en": "He suffered a concussion.",
+  "tr": "Beyin sarsıntısı geçirdi.",
+  "de": "Er erlitt eine Gehirnerschütterung."
+ },
+ "nosebleed": {
+  "en": "He had a sudden nosebleed.",
+  "tr": "Aniden burun kanaması geçirdi.",
+  "de": "Er hatte plötzlich Nasenbluten."
+ },
+ "hiccups": {
+  "en": "Drink water to stop the hiccups.",
+  "tr": "Hıçkırığı durdurmak için su iç.",
+  "de": "Trink Wasser gegen den Schluckauf."
+ },
+ "yawning": {
+  "en": "Yawning is contagious.",
+  "tr": "Esneme bulaşıcıdır.",
+  "de": "Gähnen ist ansteckend."
+ },
+ "sneezing": {
+  "en": "Sneezing is common in spring.",
+  "tr": "Hapşırma baharda yaygındır.",
+  "de": "Niesen ist im Frühling häufig."
+ },
+ "snoring": {
+  "en": "His snoring wakes me up.",
+  "tr": "Horlaması beni uyandırıyor.",
+  "de": "Sein Schnarchen weckt mich auf."
+ },
+ "sleepwalking": {
+  "en": "Sleepwalking runs in the family.",
+  "tr": "Uyurgezerlik ailede var.",
+  "de": "Schlafwandeln liegt in der Familie."
+ },
+ "nightmare": {
+  "en": "I had a terrible nightmare.",
+  "tr": "Korkunç bir kabus gördüm.",
+  "de": "Ich hatte einen schrecklichen Albtraum."
+ },
+ "bad habit": {
+  "en": "Biting nails is a bad habit.",
+  "tr": "Tırnak yemek kötü bir alışkanlık.",
+  "de": "Nägelkauen ist eine schlechte Angewohnheit."
+ },
+ "quit smoking": {
+  "en": "He decided to quit smoking.",
+  "tr": "Sigarayı bırakmaya karar verdi.",
+  "de": "Er beschloss, mit dem Rauchen aufzuhören."
+ },
+ "nicotine": {
+  "en": "Nicotine is addictive.",
+  "tr": "Nikotin bağımlılık yapar.",
+  "de": "Nikotin macht süchtig."
+ },
+ "hangover": {
+  "en": "He woke up with a hangover.",
+  "tr": "Akşamdan kalma uyandı.",
+  "de": "Er wachte mit einem Kater auf."
+ },
+ "caffeine": {
+  "en": "Coffee contains caffeine.",
+  "tr": "Kahve kafein içerir.",
+  "de": "Kaffee enthält Koffein."
+ },
+ "energy drink": {
+  "en": "Do not drink too many energy drinks.",
+  "tr": "Çok fazla enerji içeceği içme.",
+  "de": "Trink nicht zu viele Energydrinks."
+ },
+ "herbal tea": {
+  "en": "I drink herbal tea before bed.",
+  "tr": "Yatmadan önce bitki çayı içerim.",
+  "de": "Ich trinke vor dem Schlafen Kräutertee."
+ },
+ "painkiller": {
+  "en": "Take a painkiller for the headache.",
+  "tr": "Baş ağrısı için bir ağrı kesici al.",
+  "de": "Nimm ein Schmerzmittel gegen die Kopfschmerzen."
+ },
+ "aspirin": {
+  "en": "I took an aspirin.",
+  "tr": "Bir aspirin aldım.",
+  "de": "Ich nahm eine Aspirin."
+ },
+ "antihistamine": {
+  "en": "An antihistamine helps with allergies.",
+  "tr": "Antihistaminik alerjiye yardım eder.",
+  "de": "Ein Antihistaminikum hilft bei Allergien."
+ },
+ "cough drop": {
+  "en": "Suck on a cough drop.",
+  "tr": "Bir öksürük pastili em.",
+  "de": "Lutsch ein Hustenbonbon."
+ },
+ "eye drops": {
+  "en": "Use eye drops twice a day.",
+  "tr": "Günde iki kez göz damlası kullan.",
+  "de": "Benutze zweimal täglich Augentropfen."
+ },
+ "nasal spray": {
+  "en": "He uses a nasal spray.",
+  "tr": "Burun spreyi kullanıyor.",
+  "de": "Er benutzt ein Nasenspray."
+ },
+ "sunscreen lotion": {
+  "en": "Apply sunscreen lotion every two hours.",
+  "tr": "Her iki saatte bir güneş kremi sür.",
+  "de": "Trag alle zwei Stunden Sonnencreme auf."
+ },
+ "moisturizer": {
+  "en": "I use a moisturizer in winter.",
+  "tr": "Kışın nemlendirici kullanıyorum.",
+  "de": "Im Winter benutze ich Feuchtigkeitscreme."
+ },
+ "lip balm": {
+  "en": "Put on some lip balm.",
+  "tr": "Biraz dudak kremi sür.",
+  "de": "Trag etwas Lippenbalsam auf."
+ },
+ "deodorant": {
+  "en": "I forgot my deodorant.",
+  "tr": "Deodorantımı unuttum.",
+  "de": "Ich habe mein Deo vergessen."
+ },
+ "razor blade": {
+  "en": "The razor blade is sharp.",
+  "tr": "Jilet keskin.",
+  "de": "Die Rasierklinge ist scharf."
+ },
+ "nail clipper": {
+  "en": "Where is the nail clipper?",
+  "tr": "Tırnak makası nerede?",
+  "de": "Wo ist der Nagelknipser?"
+ },
+ "tweezers": {
+  "en": "Remove it with tweezers.",
+  "tr": "Cımbızla çıkar.",
+  "de": "Entferne es mit einer Pinzette."
+ },
+ "cotton swab": {
+  "en": "Do not use a cotton swab in your ear.",
+  "tr": "Kulağında kulak çubuğu kullanma.",
+  "de": "Benutze kein Wattestäbchen im Ohr."
+ },
+ "download speed": {
+  "en": "My download speed is slow.",
+  "tr": "İndirme hızım yavaş.",
+  "de": "Meine Download-Geschwindigkeit ist langsam."
+ },
+ "hotspot": {
+  "en": "Turn on your phone's hotspot.",
+  "tr": "Telefonunun erişim noktasını aç.",
+  "de": "Schalte den Hotspot deines Handys ein."
+ },
+ "charger cable": {
+  "en": "I need a charger cable.",
+  "tr": "Bir şarj kablosuna ihtiyacım var.",
+  "de": "Ich brauche ein Ladekabel."
+ },
+ "power bank": {
+  "en": "I carry a power bank.",
+  "tr": "Yanımda taşınabilir şarj cihazı taşıyorum.",
+  "de": "Ich trage eine Powerbank bei mir."
+ },
+ "earbuds": {
+  "en": "I lost my earbuds.",
+  "tr": "Kulaklıklarımı kaybettim.",
+  "de": "Ich habe meine Ohrstöpsel verloren."
+ },
+ "smartwatch": {
+  "en": "His smartwatch counts steps.",
+  "tr": "Akıllı saati adımları sayıyor.",
+  "de": "Seine Smartwatch zählt Schritte."
+ },
+ "laptop bag": {
+  "en": "Put the laptop in the laptop bag.",
+  "tr": "Bilgisayarı dizüstü çantasına koy.",
+  "de": "Steck den Laptop in die Laptoptasche."
+ },
+ "mouse pad": {
+  "en": "The mouse pad is blue.",
+  "tr": "Fare altlığı mavi.",
+  "de": "Das Mauspad ist blau."
+ },
+ "keyboard shortcut": {
+  "en": "Learn this keyboard shortcut.",
+  "tr": "Bu klavye kısayolunu öğren.",
+  "de": "Lerne dieses Tastenkürzel."
+ },
+ "desktop": {
+  "en": "There is a file on my desktop.",
+  "tr": "Masaüstümde bir dosya var.",
+  "de": "Auf meinem Desktop liegt eine Datei."
+ },
+ "inbox": {
+  "en": "My inbox is full.",
+  "tr": "Gelen kutum dolu.",
+  "de": "Mein Posteingang ist voll."
+ },
+ "reply all": {
+  "en": "Do not click reply all.",
+  "tr": "Tümünü yanıtla'ya tıklama.",
+  "de": "Klick nicht auf Allen antworten."
+ },
+ "unsubscribe": {
+  "en": "I want to unsubscribe from this list.",
+  "tr": "Bu listeden çıkmak istiyorum.",
+  "de": "Ich möchte diese Liste abbestellen."
+ },
+ "notification": {
+  "en": "I turned off the notification.",
+  "tr": "Bildirimi kapattım.",
+  "de": "Ich habe die Benachrichtigung ausgeschaltet."
+ },
+ "settings": {
+  "en": "Open the settings menu.",
+  "tr": "Ayarlar menüsünü aç.",
+  "de": "Öffne das Einstellungsmenü."
+ },
+ "profile picture": {
+  "en": "She changed her profile picture.",
+  "tr": "Profil fotoğrafını değiştirdi.",
+  "de": "Sie änderte ihr Profilbild."
+ },
+ "login": {
+  "en": "Enter your login details.",
+  "tr": "Giriş bilgilerini gir.",
+  "de": "Gib deine Anmeldedaten ein."
+ },
+ "logout": {
+  "en": "Click logout to leave.",
+  "tr": "Çıkmak için çıkış yap'a tıkla.",
+  "de": "Klick auf Abmelden, um zu gehen."
+ },
+ "like button": {
+  "en": "He pressed the like button.",
+  "tr": "Beğen düğmesine bastı.",
+  "de": "Er drückte den Gefällt-mir-Button."
+ },
+ "comment section": {
+  "en": "The comment section is full.",
+  "tr": "Yorum bölümü dolu.",
+  "de": "Der Kommentarbereich ist voll."
+ },
+ "direct message": {
+  "en": "Send me a direct message.",
+  "tr": "Bana özel mesaj gönder.",
+  "de": "Schick mir eine Direktnachricht."
+ },
+ "group chat": {
+  "en": "We have a group chat.",
+  "tr": "Bir grup sohbetimiz var.",
+  "de": "Wir haben einen Gruppenchat."
+ },
+ "voice message": {
+  "en": "She sent me a voice message.",
+  "tr": "Bana sesli mesaj gönderdi.",
+  "de": "Sie schickte mir eine Sprachnachricht."
+ },
+ "emoji": {
+  "en": "He used a smiling emoji.",
+  "tr": "Gülen bir emoji kullandı.",
+  "de": "Er benutzte ein lächelndes Emoji."
+ },
+ "sticker": {
+  "en": "The child put a sticker on the book.",
+  "tr": "Çocuk kitaba bir çıkartma yapıştırdı.",
+  "de": "Das Kind klebte einen Sticker auf das Buch."
+ },
+ "video call": {
+  "en": "We had a video call last night.",
+  "tr": "Dün gece görüntülü arama yaptık.",
+  "de": "Wir hatten gestern Abend einen Videoanruf."
+ },
+ "screen sharing": {
+  "en": "Screen sharing helps in meetings.",
+  "tr": "Ekran paylaşımı toplantılarda yardımcı olur.",
+  "de": "Bildschirmfreigabe hilft bei Meetings."
+ },
+ "unmute": {
+  "en": "Please unmute yourself.",
+  "tr": "Lütfen mikrofonunu aç.",
+  "de": "Bitte heb deine Stummschaltung auf."
+ },
+ "buffering": {
+  "en": "The video keeps buffering.",
+  "tr": "Video sürekli yükleniyor.",
+  "de": "Das Video puffert ständig."
+ },
+ "loading screen": {
+  "en": "The loading screen takes long.",
+  "tr": "Yükleme ekranı uzun sürüyor.",
+  "de": "Der Ladebildschirm dauert lange."
+ },
+ "error message": {
+  "en": "An error message appeared.",
+  "tr": "Bir hata mesajı çıktı.",
+  "de": "Eine Fehlermeldung erschien."
+ },
+ "reboot": {
+  "en": "Reboot the computer.",
+  "tr": "Bilgisayarı yeniden başlat.",
+  "de": "Starte den Computer neu."
+ },
+ "shutdown": {
+  "en": "The shutdown took a minute.",
+  "tr": "Kapatma bir dakika sürdü.",
+  "de": "Das Herunterfahren dauerte eine Minute."
+ },
+ "restart": {
+  "en": "A restart fixed the problem.",
+  "tr": "Yeniden başlatma sorunu çözdü.",
+  "de": "Ein Neustart behob das Problem."
+ },
+ "uninstall": {
+  "en": "Uninstall the old version.",
+  "tr": "Eski sürümü kaldır.",
+  "de": "Deinstalliere die alte Version."
+ },
+ "antivirus": {
+  "en": "Install an antivirus program.",
+  "tr": "Bir antivirüs programı kur.",
+  "de": "Installiere ein Antivirusprogramm."
+ },
+ "cookies": {
+  "en": "The site uses cookies.",
+  "tr": "Site çerez kullanıyor.",
+  "de": "Die Seite verwendet Cookies."
+ },
+ "browser tab": {
+  "en": "I have twenty browser tabs open.",
+  "tr": "Yirmi tarayıcı sekmem açık.",
+  "de": "Ich habe zwanzig Browser-Tabs offen."
+ },
+ "search engine": {
+  "en": "Use a search engine to find it.",
+  "tr": "Bulmak için bir arama motoru kullan.",
+  "de": "Benutze eine Suchmaschine, um es zu finden."
+ },
+ "homepage": {
+  "en": "Go to the homepage first.",
+  "tr": "Önce ana sayfaya git.",
+  "de": "Gehe zuerst zur Startseite."
+ },
+ "qr code": {
+  "en": "Scan the QR code.",
+  "tr": "Karekodu tara.",
+  "de": "Scanne den QR-Code."
+ },
+ "printer ink": {
+  "en": "The printer ink is empty.",
+  "tr": "Yazıcı mürekkebi bitti.",
+  "de": "Die Druckertinte ist leer."
+ },
+ "scanner": {
+  "en": "Put the page on the scanner.",
+  "tr": "Sayfayı tarayıcıya koy.",
+  "de": "Leg die Seite auf den Scanner."
+ },
+ "marketing campaign": {
+  "en": "The marketing campaign starts in May.",
+  "tr": "Pazarlama kampanyası mayısta başlıyor.",
+  "de": "Die Marketingkampagne startet im Mai."
+ },
+ "brand awareness": {
+  "en": "We want to raise brand awareness.",
+  "tr": "Marka bilinirliğini artırmak istiyoruz.",
+  "de": "Wir wollen die Markenbekanntheit steigern."
+ },
+ "target audience": {
+  "en": "Know your target audience.",
+  "tr": "Hedef kitleni tanı.",
+  "de": "Kenne deine Zielgruppe."
+ },
+ "focus group": {
+  "en": "The focus group liked the product.",
+  "tr": "Odak grubu ürünü beğendi.",
+  "de": "Die Fokusgruppe mochte das Produkt."
+ },
+ "market research": {
+  "en": "Market research costs money.",
+  "tr": "Pazar araştırması para ister.",
+  "de": "Marktforschung kostet Geld."
+ },
+ "customer loyalty": {
+  "en": "Good service builds customer loyalty.",
+  "tr": "İyi hizmet müşteri sadakati oluşturur.",
+  "de": "Guter Service schafft Kundenbindung."
+ },
+ "customer service": {
+  "en": "Call customer service.",
+  "tr": "Müşteri hizmetlerini ara.",
+  "de": "Ruf den Kundendienst an."
+ },
+ "sales target": {
+  "en": "We met our sales target.",
+  "tr": "Satış hedefimize ulaştık.",
+  "de": "Wir haben unser Verkaufsziel erreicht."
+ },
+ "sales pitch": {
+  "en": "His sales pitch was convincing.",
+  "tr": "Satış sunumu ikna ediciydi.",
+  "de": "Sein Verkaufsgespräch war überzeugend."
+ },
+ "cold call": {
+  "en": "She made fifty cold calls today.",
+  "tr": "Bugün elli soğuk arama yaptı.",
+  "de": "Sie machte heute fünfzig Kaltakquise-Anrufe."
+ },
+ "follow-up": {
+  "en": "Send a follow-up email.",
+  "tr": "Bir takip e-postası gönder.",
+  "de": "Schick eine Nachfass-E-Mail."
+ },
+ "conversion rate": {
+  "en": "The conversion rate is two percent.",
+  "tr": "Dönüşüm oranı yüzde iki.",
+  "de": "Die Konversionsrate liegt bei zwei Prozent."
+ },
+ "landing page": {
+  "en": "Design a new landing page.",
+  "tr": "Yeni bir iniş sayfası tasarla.",
+  "de": "Gestalte eine neue Landingpage."
+ },
+ "call to action": {
+  "en": "Add a clear call to action.",
+  "tr": "Net bir harekete geçirici mesaj ekle.",
+  "de": "Füge eine klare Handlungsaufforderung hinzu."
+ },
+ "social media post": {
+  "en": "She wrote a social media post.",
+  "tr": "Bir sosyal medya paylaşımı yazdı.",
+  "de": "Sie schrieb einen Social-Media-Beitrag."
+ },
+ "content creator": {
+  "en": "He works as a content creator.",
+  "tr": "İçerik üreticisi olarak çalışıyor.",
+  "de": "Er arbeitet als Content-Creator."
+ },
+ "copywriter": {
+  "en": "The copywriter wrote the slogan.",
+  "tr": "Metin yazarı sloganı yazdı.",
+  "de": "Der Texter schrieb den Slogan."
+ },
+ "graphic designer": {
+  "en": "The graphic designer made the logo.",
+  "tr": "Grafik tasarımcı logoyu yaptı.",
+  "de": "Der Grafikdesigner machte das Logo."
+ },
+ "web developer": {
+  "en": "My brother is a web developer.",
+  "tr": "Kardeşim web geliştirici.",
+  "de": "Mein Bruder ist Webentwickler."
+ },
+ "software engineer": {
+  "en": "She is a software engineer.",
+  "tr": "O bir yazılım mühendisi.",
+  "de": "Sie ist Softwareentwicklerin."
+ },
+ "data analyst": {
+  "en": "The data analyst studies sales numbers.",
+  "tr": "Veri analisti satış rakamlarını inceler.",
+  "de": "Der Datenanalyst untersucht Verkaufszahlen."
+ },
+ "project manager": {
+  "en": "The project manager sets deadlines.",
+  "tr": "Proje yöneticisi son tarihleri belirler.",
+  "de": "Der Projektleiter setzt Fristen."
+ },
+ "product manager": {
+  "en": "The product manager plans new features.",
+  "tr": "Ürün yöneticisi yeni özellikleri planlar.",
+  "de": "Der Produktmanager plant neue Funktionen."
+ },
+ "team leader": {
+  "en": "Our team leader is very kind.",
+  "tr": "Ekip liderimiz çok nazik.",
+  "de": "Unser Teamleiter ist sehr nett."
+ },
+ "human resources": {
+  "en": "Human resources hired three people.",
+  "tr": "İnsan kaynakları üç kişi işe aldı.",
+  "de": "Die Personalabteilung stellte drei Leute ein."
+ },
+ "payroll": {
+  "en": "Payroll is processed monthly.",
+  "tr": "Bordro aylık işlenir.",
+  "de": "Die Gehaltsabrechnung erfolgt monatlich."
+ },
+ "onboarding": {
+  "en": "Onboarding takes two weeks.",
+  "tr": "İşe alıştırma iki hafta sürer.",
+  "de": "Die Einarbeitung dauert zwei Wochen."
+ },
+ "performance review": {
+  "en": "The performance review is in June.",
+  "tr": "Performans değerlendirmesi haziranda.",
+  "de": "Die Leistungsbeurteilung findet im Juni statt."
+ },
+ "job description": {
+  "en": "Read the job description carefully.",
+  "tr": "İş tanımını dikkatle oku.",
+  "de": "Lies die Stellenbeschreibung sorgfältig."
+ },
+ "job offer": {
+  "en": "She accepted the job offer.",
+  "tr": "İş teklifini kabul etti.",
+  "de": "Sie nahm das Jobangebot an."
+ },
+ "notice period": {
+  "en": "His notice period is one month.",
+  "tr": "İhbar süresi bir ay.",
+  "de": "Seine Kündigungsfrist beträgt einen Monat."
+ },
+ "resignation letter": {
+  "en": "He handed in his resignation letter.",
+  "tr": "İstifa dilekçesini verdi.",
+  "de": "Er gab sein Kündigungsschreiben ab."
+ },
+ "reference letter": {
+  "en": "My boss wrote a reference letter.",
+  "tr": "Patronum bir referans mektubu yazdı.",
+  "de": "Mein Chef schrieb ein Empfehlungsschreiben."
+ },
+ "cover letter": {
+  "en": "Write a short cover letter.",
+  "tr": "Kısa bir ön yazı yaz.",
+  "de": "Schreibe ein kurzes Anschreiben."
+ },
+ "oil painting": {
+  "en": "The oil painting is worth a lot.",
+  "tr": "Yağlı boya resmin değeri yüksek.",
+  "de": "Das Ölgemälde ist viel wert."
+ },
+ "acrylic paint": {
+  "en": "I use acrylic paint.",
+  "tr": "Akrilik boya kullanıyorum.",
+  "de": "Ich benutze Acrylfarbe."
+ },
+ "sketchbook": {
+  "en": "She draws in her sketchbook.",
+  "tr": "Eskiz defterine çiziyor.",
+  "de": "Sie zeichnet in ihr Skizzenbuch."
+ },
+ "pencil drawing": {
+  "en": "The pencil drawing is detailed.",
+  "tr": "Karakalem çizim ayrıntılı.",
+  "de": "Die Bleistiftzeichnung ist detailreich."
+ },
+ "calligraphy": {
+  "en": "He studies Arabic calligraphy.",
+  "tr": "Arap hat sanatı çalışıyor.",
+  "de": "Er studiert arabische Kalligrafie."
+ },
+ "origami": {
+  "en": "She folded an origami crane.",
+  "tr": "Bir origami turna katladı.",
+  "de": "Sie faltete einen Origami-Kranich."
+ },
+ "knitting": {
+  "en": "Knitting relaxes my grandmother.",
+  "tr": "Örgü büyükannemi rahatlatır.",
+  "de": "Stricken entspannt meine Großmutter."
+ },
+ "crochet": {
+  "en": "She does crochet in the evening.",
+  "tr": "Akşamları tığ işi yapıyor.",
+  "de": "Sie häkelt am Abend."
+ },
+ "sewing machine": {
+  "en": "The sewing machine is broken.",
+  "tr": "Dikiş makinesi bozuk.",
+  "de": "Die Nähmaschine ist kaputt."
+ },
+ "scrapbook": {
+  "en": "I made a scrapbook of the trip.",
+  "tr": "Gezinin bir hatıra defterini yaptım.",
+  "de": "Ich machte ein Album von der Reise."
+ },
+ "pottery wheel": {
+  "en": "He sits at the pottery wheel.",
+  "tr": "Çömlek çarkında oturuyor.",
+  "de": "Er sitzt an der Töpferscheibe."
+ },
+ "woodworking": {
+  "en": "Woodworking is his hobby.",
+  "tr": "Marangozluk onun hobisi.",
+  "de": "Holzarbeit ist sein Hobby."
+ },
+ "carpentry": {
+  "en": "He learned carpentry from his father.",
+  "tr": "Dülgerliği babasından öğrendi.",
+  "de": "Er lernte das Zimmerhandwerk von seinem Vater."
+ },
+ "metalwork": {
+  "en": "The shop sells fine metalwork.",
+  "tr": "Dükkan ince metal işçiliği satıyor.",
+  "de": "Der Laden verkauft feine Metallarbeiten."
+ },
+ "gardening": {
+  "en": "Gardening is good for the mind.",
+  "tr": "Bahçıvanlık zihne iyi gelir.",
+  "de": "Gartenarbeit tut dem Geist gut."
+ },
+ "stargazing": {
+  "en": "We went stargazing last night.",
+  "tr": "Dün gece yıldız gözlemine gittik.",
+  "de": "Wir gingen gestern Nacht Sterne beobachten."
+ },
+ "fishing rod": {
+  "en": "He bought a new fishing rod.",
+  "tr": "Yeni bir olta aldı.",
+  "de": "Er kaufte eine neue Angelrute."
+ },
+ "hunting": {
+  "en": "Hunting is banned here.",
+  "tr": "Burada avcılık yasak.",
+  "de": "Jagen ist hier verboten."
+ },
+ "camping trip": {
+  "en": "We planned a camping trip.",
+  "tr": "Bir kamp gezisi planladık.",
+  "de": "Wir planten einen Campingausflug."
+ },
+ "rock climbing": {
+  "en": "Rock climbing needs strong arms.",
+  "tr": "Kaya tırmanışı güçlü kollar ister.",
+  "de": "Klettern erfordert starke Arme."
+ },
+ "scuba diving": {
+  "en": "We tried scuba diving in Antalya.",
+  "tr": "Antalya'da tüplü dalış denedik.",
+  "de": "Wir probierten Gerätetauchen in Antalya."
+ },
+ "snorkeling": {
+  "en": "Snorkeling is fun in clear water.",
+  "tr": "Şnorkelle yüzme berrak suda eğlencelidir.",
+  "de": "Schnorcheln macht in klarem Wasser Spaß."
+ },
+ "surfboard": {
+  "en": "He waxed his surfboard.",
+  "tr": "Sörf tahtasını mumladı.",
+  "de": "Er wachste sein Surfbrett."
+ },
+ "sailing boat": {
+  "en": "They rented a sailing boat.",
+  "tr": "Bir yelkenli tekne kiraladılar.",
+  "de": "Sie mieteten ein Segelboot."
+ },
+ "water skiing": {
+  "en": "Water skiing is fun in summer.",
+  "tr": "Su kayağı yazın eğlencelidir.",
+  "de": "Wasserskifahren macht im Sommer Spaß."
+ },
+ "ice skating rink": {
+  "en": "The ice skating rink is open.",
+  "tr": "Buz pateni pisti açık.",
+  "de": "Die Eisbahn ist geöffnet."
+ },
+ "ski slope": {
+  "en": "The ski slope is crowded.",
+  "tr": "Kayak pisti kalabalık.",
+  "de": "Die Skipiste ist überfüllt."
+ },
+ "snowshoe": {
+  "en": "We walked with snowshoes.",
+  "tr": "Kar ayakkabılarıyla yürüdük.",
+  "de": "Wir gingen mit Schneeschuhen."
+ },
+ "sled dog": {
+  "en": "The sled dog pulls the sled.",
+  "tr": "Kızak köpeği kızağı çeker.",
+  "de": "Der Schlittenhund zieht den Schlitten."
+ },
+ "mountain bike": {
+  "en": "He rides a mountain bike.",
+  "tr": "Dağ bisikleti kullanıyor.",
+  "de": "Er fährt Mountainbike."
+ },
+ "road bike": {
+  "en": "A road bike is light and fast.",
+  "tr": "Yol bisikleti hafif ve hızlıdır.",
+  "de": "Ein Rennrad ist leicht und schnell."
+ },
+ "skateboarding": {
+  "en": "Skateboarding is popular with teens.",
+  "tr": "Kaykay sporu gençler arasında popüler.",
+  "de": "Skateboarden ist bei Jugendlichen beliebt."
+ },
+ "roller skates": {
+  "en": "She has new roller skates.",
+  "tr": "Yeni tekerlekli patenleri var.",
+  "de": "Sie hat neue Rollschuhe."
+ },
+ "bowling alley": {
+  "en": "We met at the bowling alley.",
+  "tr": "Bovling salonunda buluştuk.",
+  "de": "Wir trafen uns in der Bowlingbahn."
+ },
+ "billiards": {
+  "en": "He plays billiards on Fridays.",
+  "tr": "Cuma günleri bilardo oynar.",
+  "de": "Er spielt freitags Billard."
+ },
+ "darts": {
+  "en": "They play darts at the pub.",
+  "tr": "Barda dart oynuyorlar.",
+  "de": "Sie spielen Darts in der Kneipe."
+ },
+ "card game": {
+  "en": "We played a card game.",
+  "tr": "Bir kart oyunu oynadık.",
+  "de": "Wir spielten ein Kartenspiel."
+ },
+ "poker": {
+  "en": "My uncle plays poker.",
+  "tr": "Amcam poker oynar.",
+  "de": "Mein Onkel spielt Poker."
+ },
+ "solitaire": {
+  "en": "She plays solitaire on her phone.",
+  "tr": "Telefonunda solitaire oynuyor.",
+  "de": "Sie spielt Solitär auf ihrem Handy."
+ },
+ "crossword": {
+  "en": "He solves a crossword daily.",
+  "tr": "Her gün bir bulmaca çözer.",
+  "de": "Er löst täglich ein Kreuzworträtsel."
+ },
+ "sudoku": {
+  "en": "Sudoku needs logic.",
+  "tr": "Sudoku mantık ister.",
+  "de": "Sudoku erfordert Logik."
+ },
+ "jigsaw puzzle": {
+  "en": "We did a jigsaw puzzle together.",
+  "tr": "Birlikte bir yapboz yaptık.",
+  "de": "Wir machten zusammen ein Puzzle."
+ },
+ "video game": {
+  "en": "He plays a video game every night.",
+  "tr": "Her gece bir video oyunu oynuyor.",
+  "de": "Er spielt jeden Abend ein Videospiel."
+ },
+ "console": {
+  "en": "He bought a new console.",
+  "tr": "Yeni bir oyun konsolu aldı.",
+  "de": "Er kaufte eine neue Spielkonsole."
+ },
+ "joystick": {
+  "en": "Move the joystick to the left.",
+  "tr": "Kumanda kolunu sola çek.",
+  "de": "Bewege den Joystick nach links."
+ },
+ "arcade": {
+  "en": "We played at the arcade.",
+  "tr": "Oyun salonunda oynadık.",
+  "de": "Wir spielten in der Spielhalle."
+ },
  "absence": {
   "en": "His absence was noticed.",
   "tr": "Yokluğu fark edildi.",
@@ -21522,6 +22602,561 @@
   "en": "The location of the hotel is perfect.",
   "tr": "Otelin konumu mükemmel.",
   "de": "Der Standort des Hotels ist perfekt."
+ },
+ "ruby": {
+  "en": "The ruby is deep red.",
+  "tr": "Yakut koyu kırmızı.",
+  "de": "Der Rubin ist tiefrot."
+ },
+ "emerald": {
+  "en": "She wore an emerald ring.",
+  "tr": "Zümrüt bir yüzük taktı.",
+  "de": "Sie trug einen Smaragdring."
+ },
+ "sapphire": {
+  "en": "The sapphire is blue.",
+  "tr": "Safir mavi.",
+  "de": "Der Saphir ist blau."
+ },
+ "amber": {
+  "en": "The amber is millions of years old.",
+  "tr": "Kehribar milyonlarca yıllık.",
+  "de": "Der Bernstein ist Millionen Jahre alt."
+ },
+ "jade": {
+  "en": "The statue is made of jade.",
+  "tr": "Heykel yeşimden yapılmış.",
+  "de": "Die Statue ist aus Jade."
+ },
+ "opal": {
+  "en": "An opal shows many colors.",
+  "tr": "Opal birçok renk gösterir.",
+  "de": "Ein Opal zeigt viele Farben."
+ },
+ "topaz": {
+  "en": "The topaz shines in the sun.",
+  "tr": "Topaz güneşte parlıyor.",
+  "de": "Der Topas glänzt in der Sonne."
+ },
+ "quartz": {
+  "en": "Quartz is a common mineral.",
+  "tr": "Kuvars yaygın bir mineraldir.",
+  "de": "Quarz ist ein häufiges Mineral."
+ },
+ "granite": {
+  "en": "The counter is made of granite.",
+  "tr": "Tezgah granitten yapılmış.",
+  "de": "Die Arbeitsplatte besteht aus Granit."
+ },
+ "limestone": {
+  "en": "The cave is in limestone.",
+  "tr": "Mağara kireçtaşında.",
+  "de": "Die Höhle liegt im Kalkstein."
+ },
+ "sandstone": {
+  "en": "The old wall is sandstone.",
+  "tr": "Eski duvar kumtaşı.",
+  "de": "Die alte Mauer ist aus Sandstein."
+ },
+ "basalt": {
+  "en": "Basalt forms from lava.",
+  "tr": "Bazalt lavdan oluşur.",
+  "de": "Basalt entsteht aus Lava."
+ },
+ "coal mine": {
+  "en": "He works in a coal mine.",
+  "tr": "Bir kömür madeninde çalışıyor.",
+  "de": "Er arbeitet in einem Kohlebergwerk."
+ },
+ "iron ore": {
+  "en": "They dig iron ore here.",
+  "tr": "Burada demir cevheri çıkarıyorlar.",
+  "de": "Hier wird Eisenerz abgebaut."
+ },
+ "gold mine": {
+  "en": "The gold mine closed last year.",
+  "tr": "Altın madeni geçen yıl kapandı.",
+  "de": "Die Goldmine schloss letztes Jahr."
+ },
+ "gemstone": {
+  "en": "The gemstone is very rare.",
+  "tr": "Değerli taş çok nadir.",
+  "de": "Der Edelstein ist sehr selten."
+ },
+ "crystal": {
+  "en": "The crystal is clear.",
+  "tr": "Kristal berrak.",
+  "de": "Der Kristall ist klar."
+ },
+ "boulder": {
+  "en": "A boulder blocked the path.",
+  "tr": "İri bir kaya yolu kapattı.",
+  "de": "Ein Felsbrocken blockierte den Weg."
+ },
+ "lava": {
+  "en": "Lava flowed down the slope.",
+  "tr": "Lav yamaçtan aşağı aktı.",
+  "de": "Lava floss den Hang hinunter."
+ },
+ "magma": {
+  "en": "Magma is hot melted rock.",
+  "tr": "Magma sıcak erimiş kayadır.",
+  "de": "Magma ist heißes geschmolzenes Gestein."
+ },
+ "crust": {
+  "en": "The earth's crust is thin.",
+  "tr": "Yer kabuğu incedir.",
+  "de": "Die Erdkruste ist dünn."
+ },
+ "tectonic plate": {
+  "en": "Tectonic plates move slowly.",
+  "tr": "Tektonik levhalar yavaş hareket eder.",
+  "de": "Tektonische Platten bewegen sich langsam."
+ },
+ "fault line": {
+  "en": "The city lies on a fault line.",
+  "tr": "Şehir bir fay hattı üzerinde.",
+  "de": "Die Stadt liegt auf einer Verwerfung."
+ },
+ "aftershock": {
+  "en": "An aftershock hit at midnight.",
+  "tr": "Gece yarısı bir artçı sarsıntı oldu.",
+  "de": "Um Mitternacht kam ein Nachbeben."
+ },
+ "epicenter": {
+  "en": "The epicenter was near the coast.",
+  "tr": "Merkez üssü kıyıya yakındı.",
+  "de": "Das Epizentrum lag nahe der Küste."
+ },
+ "seismograph": {
+  "en": "The seismograph recorded the quake.",
+  "tr": "Sismograf depremi kaydetti.",
+  "de": "Der Seismograph zeichnete das Beben auf."
+ },
+ "sonnet": {
+  "en": "He wrote a sonnet for her.",
+  "tr": "Onun için bir sone yazdı.",
+  "de": "Er schrieb ein Sonett für sie."
+ },
+ "haiku": {
+  "en": "A haiku has three lines.",
+  "tr": "Haikunun üç dizesi vardır.",
+  "de": "Ein Haiku hat drei Zeilen."
+ },
+ "stanza": {
+  "en": "The first stanza is about spring.",
+  "tr": "İlk kıta bahar hakkında.",
+  "de": "Die erste Strophe handelt vom Frühling."
+ },
+ "simile": {
+  "en": "\"Brave as a lion\" is a simile.",
+  "tr": "\"Aslan gibi cesur\" bir benzetmedir.",
+  "de": "\"Mutig wie ein Löwe\" ist ein Vergleich."
+ },
+ "satire": {
+  "en": "The film is a satire of politics.",
+  "tr": "Film siyasetin bir hicvi.",
+  "de": "Der Film ist eine Satire auf die Politik."
+ },
+ "symbolism": {
+  "en": "The novel is full of symbolism.",
+  "tr": "Roman simgeciliklerle dolu.",
+  "de": "Der Roman ist voller Symbolik."
+ },
+ "plot twist": {
+  "en": "The plot twist surprised everyone.",
+  "tr": "Olay örgüsü sürprizi herkesi şaşırttı.",
+  "de": "Die Wendung überraschte alle."
+ },
+ "climax": {
+  "en": "The climax comes in chapter ten.",
+  "tr": "Doruk noktası onuncu bölümde geliyor.",
+  "de": "Der Höhepunkt kommt in Kapitel zehn."
+ },
+ "epilogue": {
+  "en": "The epilogue tells what happened later.",
+  "tr": "Son söz sonradan olanları anlatır.",
+  "de": "Der Epilog erzählt, was später geschah."
+ },
+ "prologue": {
+  "en": "The prologue is short.",
+  "tr": "Başlangıç bölümü kısa.",
+  "de": "Der Prolog ist kurz."
+ },
+ "narrator": {
+  "en": "The narrator is a child.",
+  "tr": "Anlatıcı bir çocuk.",
+  "de": "Der Erzähler ist ein Kind."
+ },
+ "memoir": {
+  "en": "She wrote a memoir about her youth.",
+  "tr": "Gençliği hakkında bir anı kitabı yazdı.",
+  "de": "Sie schrieb Memoiren über ihre Jugend."
+ },
+ "autobiography": {
+  "en": "He read an autobiography.",
+  "tr": "Bir otobiyografi okudu.",
+  "de": "Er las eine Autobiografie."
+ },
+ "playwright": {
+  "en": "The playwright attended the premiere.",
+  "tr": "Oyun yazarı galaya katıldı.",
+  "de": "Der Dramatiker besuchte die Premiere."
+ },
+ "novelist": {
+  "en": "The novelist lives in Paris.",
+  "tr": "Romancı Paris'te yaşıyor.",
+  "de": "Der Romanautor lebt in Paris."
+ },
+ "poet": {
+  "en": "The poet read his poems aloud.",
+  "tr": "Şair şiirlerini yüksek sesle okudu.",
+  "de": "Der Dichter las seine Gedichte laut vor."
+ },
+ "bestseller": {
+  "en": "Her book became a bestseller.",
+  "tr": "Kitabı çok satanlar listesine girdi.",
+  "de": "Ihr Buch wurde ein Bestseller."
+ },
+ "paperback": {
+  "en": "I prefer a paperback.",
+  "tr": "Ciltsiz kitabı tercih ederim.",
+  "de": "Ich bevorzuge ein Taschenbuch."
+ },
+ "hardcover": {
+  "en": "The hardcover costs more.",
+  "tr": "Ciltli kitap daha pahalı.",
+  "de": "Das gebundene Buch kostet mehr."
+ },
+ "glossary": {
+  "en": "Look it up in the glossary.",
+  "tr": "Sözlükçeden bak.",
+  "de": "Schau im Glossar nach."
+ },
+ "table of contents": {
+  "en": "Check the table of contents.",
+  "tr": "İçindekilere bak.",
+  "de": "Sieh im Inhaltsverzeichnis nach."
+ },
+ "blurb": {
+  "en": "The blurb made me buy the book.",
+  "tr": "Arka kapak yazısı kitabı almamı sağladı.",
+  "de": "Der Klappentext brachte mich zum Kauf."
+ },
+ "proofreader": {
+  "en": "The proofreader found three errors.",
+  "tr": "Düzeltmen üç hata buldu.",
+  "de": "Der Korrekturleser fand drei Fehler."
+ },
+ "illustrator": {
+  "en": "The illustrator drew the cover.",
+  "tr": "Çizer kapağı çizdi.",
+  "de": "Der Illustrator zeichnete das Cover."
+ },
+ "fairy tale": {
+  "en": "Children love fairy tales.",
+  "tr": "Çocuklar peri masallarını sever.",
+  "de": "Kinder lieben Märchen."
+ },
+ "fable": {
+  "en": "The fable teaches a lesson.",
+  "tr": "Fabl bir ders verir.",
+  "de": "Die Fabel lehrt eine Lektion."
+ },
+ "myth": {
+  "en": "The myth explains the stars.",
+  "tr": "Efsane yıldızları açıklar.",
+  "de": "Der Mythos erklärt die Sterne."
+ },
+ "epic": {
+  "en": "The epic is thousands of lines long.",
+  "tr": "Destan binlerce dizedir.",
+  "de": "Das Epos ist tausende Zeilen lang."
+ },
+ "tragedy": {
+  "en": "Hamlet is a famous tragedy.",
+  "tr": "Hamlet ünlü bir trajedidir.",
+  "de": "Hamlet ist eine berühmte Tragödie."
+ },
+ "monologue": {
+  "en": "The actor gave a long monologue.",
+  "tr": "Oyuncu uzun bir monolog yaptı.",
+  "de": "Der Schauspieler hielt einen langen Monolog."
+ },
+ "stage fright": {
+  "en": "She suffers from stage fright.",
+  "tr": "Sahne korkusu yaşıyor.",
+  "de": "Sie leidet unter Lampenfieber."
+ },
+ "script": {
+  "en": "He is writing a script.",
+  "tr": "Bir senaryo yazıyor.",
+  "de": "Er schreibt ein Skript."
+ },
+ "screenplay": {
+  "en": "She won a prize for her screenplay.",
+  "tr": "Film senaryosuyla ödül kazandı.",
+  "de": "Sie gewann einen Preis für ihr Drehbuch."
+ },
+ "producer": {
+  "en": "The producer paid for the film.",
+  "tr": "Yapımcı filmin parasını verdi.",
+  "de": "Der Produzent bezahlte den Film."
+ },
+ "special effects": {
+  "en": "The film has great special effects.",
+  "tr": "Filmin harika özel efektleri var.",
+  "de": "Der Film hat tolle Spezialeffekte."
+ },
+ "subtitle": {
+  "en": "I watch films with subtitles.",
+  "tr": "Filmleri altyazılı izlerim.",
+  "de": "Ich sehe Filme mit Untertiteln."
+ },
+ "dubbing": {
+  "en": "The dubbing is very good.",
+  "tr": "Dublaj çok iyi.",
+  "de": "Die Synchronisation ist sehr gut."
+ },
+ "trailer": {
+  "en": "I watched the trailer online.",
+  "tr": "Fragmanı internette izledim.",
+  "de": "Ich sah den Trailer online."
+ },
+ "sequel": {
+  "en": "The sequel comes out in May.",
+  "tr": "Devam filmi mayısta çıkıyor.",
+  "de": "Die Fortsetzung erscheint im Mai."
+ },
+ "prequel": {
+  "en": "The prequel explains the past.",
+  "tr": "Öncül film geçmişi anlatıyor.",
+  "de": "Das Prequel erklärt die Vergangenheit."
+ },
+ "blockbuster": {
+  "en": "It is a summer blockbuster.",
+  "tr": "Yaz gişe rekortmeni.",
+  "de": "Es ist ein Sommer-Blockbuster."
+ },
+ "box office": {
+  "en": "The film topped the box office.",
+  "tr": "Film gişenin zirvesinde.",
+  "de": "Der Film führte die Kinokasse an."
+ },
+ "film festival": {
+  "en": "We attended a film festival.",
+  "tr": "Bir film festivaline katıldık.",
+  "de": "Wir besuchten ein Filmfestival."
+ },
+ "red carpet": {
+  "en": "The stars walked the red carpet.",
+  "tr": "Yıldızlar kırmızı halıda yürüdü.",
+  "de": "Die Stars liefen über den roten Teppich."
+ },
+ "standing ovation": {
+  "en": "The singer got a standing ovation.",
+  "tr": "Şarkıcı ayakta alkışlandı.",
+  "de": "Die Sängerin bekam stehende Ovationen."
+ },
+ "noun phrase": {
+  "en": "\"The red car\" is a noun phrase.",
+  "tr": "\"Kırmızı araba\" bir ad öbeğidir.",
+  "de": "\"Das rote Auto\" ist eine Nominalphrase."
+ },
+ "verb tense": {
+  "en": "Learn the verb tense rules.",
+  "tr": "Fiil zamanı kurallarını öğren.",
+  "de": "Lerne die Regeln der Zeitformen."
+ },
+ "preposition": {
+  "en": "\"In\" is a preposition.",
+  "tr": "\"In\" bir edattır.",
+  "de": "\"In\" ist eine Präposition."
+ },
+ "conjunction": {
+  "en": "\"And\" is a conjunction.",
+  "tr": "\"And\" bir bağlaçtır.",
+  "de": "\"Und\" ist eine Konjunktion."
+ },
+ "pronoun": {
+  "en": "\"She\" is a pronoun.",
+  "tr": "\"She\" bir zamirdir.",
+  "de": "\"Sie\" ist ein Pronomen."
+ },
+ "plural": {
+  "en": "The plural of \"child\" is \"children\".",
+  "tr": "\"Child\" kelimesinin çoğulu \"children\".",
+  "de": "Der Plural von \"Kind\" ist \"Kinder\"."
+ },
+ "singular": {
+  "en": "Use the singular form here.",
+  "tr": "Burada tekil biçimi kullan.",
+  "de": "Benutze hier die Singularform."
+ },
+ "past participle": {
+  "en": "\"Eaten\" is a past participle.",
+  "tr": "\"Eaten\" bir geçmiş zaman ortacıdır.",
+  "de": "\"Gegessen\" ist ein Partizip Perfekt."
+ },
+ "gerund": {
+  "en": "\"Swimming\" is a gerund here.",
+  "tr": "\"Swimming\" burada bir fiilimsidir.",
+  "de": "\"Swimming\" ist hier ein Gerundium."
+ },
+ "infinitive": {
+  "en": "\"To go\" is an infinitive.",
+  "tr": "\"To go\" bir mastardır.",
+  "de": "\"Gehen\" ist ein Infinitiv."
+ },
+ "passive voice": {
+  "en": "Use the passive voice here.",
+  "tr": "Burada edilgen çatıyı kullan.",
+  "de": "Benutze hier das Passiv."
+ },
+ "active voice": {
+  "en": "Active voice is more direct.",
+  "tr": "Etken çatı daha doğrudandır.",
+  "de": "Das Aktiv ist direkter."
+ },
+ "conditional": {
+  "en": "Learn the conditional sentences.",
+  "tr": "Koşul cümlelerini öğren.",
+  "de": "Lerne die Konditionalsätze."
+ },
+ "subjunctive": {
+  "en": "The subjunctive expresses a wish.",
+  "tr": "Dilek kipi bir istek ifade eder.",
+  "de": "Der Konjunktiv drückt einen Wunsch aus."
+ },
+ "modal verb": {
+  "en": "\"Can\" is a modal verb.",
+  "tr": "\"Can\" bir kip fiilidir.",
+  "de": "\"Können\" ist ein Modalverb."
+ },
+ "auxiliary verb": {
+  "en": "\"Have\" is an auxiliary verb.",
+  "tr": "\"Have\" bir yardımcı fiildir.",
+  "de": "\"Haben\" ist ein Hilfsverb."
+ },
+ "comma": {
+  "en": "Put a comma here.",
+  "tr": "Buraya bir virgül koy.",
+  "de": "Setz hier ein Komma."
+ },
+ "semicolon": {
+  "en": "A semicolon joins two clauses.",
+  "tr": "Noktalı virgül iki cümleyi birleştirir.",
+  "de": "Ein Semikolon verbindet zwei Satzteile."
+ },
+ "colon": {
+  "en": "Use a colon before a list.",
+  "tr": "Listeden önce iki nokta kullan.",
+  "de": "Benutze einen Doppelpunkt vor einer Liste."
+ },
+ "hyphen": {
+  "en": "Add a hyphen between the words.",
+  "tr": "Kelimelerin arasına kısa çizgi koy.",
+  "de": "Setze einen Bindestrich zwischen die Wörter."
+ },
+ "apostrophe": {
+  "en": "Do not forget the apostrophe.",
+  "tr": "Kesme işaretini unutma.",
+  "de": "Vergiss den Apostroph nicht."
+ },
+ "quotation marks": {
+  "en": "Put it in quotation marks.",
+  "tr": "Tırnak işaretine al.",
+  "de": "Setz es in Anführungszeichen."
+ },
+ "exclamation mark": {
+  "en": "End the sentence with an exclamation mark.",
+  "tr": "Cümleyi ünlem işaretiyle bitir.",
+  "de": "Beende den Satz mit einem Ausrufezeichen."
+ },
+ "question mark": {
+  "en": "Add a question mark.",
+  "tr": "Bir soru işareti ekle.",
+  "de": "Setz ein Fragezeichen."
+ },
+ "parenthesis": {
+  "en": "Put the note in parenthesis.",
+  "tr": "Notu parantezin içine yaz.",
+  "de": "Setz die Notiz in Klammern."
+ },
+ "ellipsis": {
+  "en": "The sentence ends with an ellipsis.",
+  "tr": "Cümle üç noktayla biter.",
+  "de": "Der Satz endet mit Auslassungspunkten."
+ },
+ "capital letter": {
+  "en": "Start with a capital letter.",
+  "tr": "Büyük harfle başla.",
+  "de": "Beginne mit einem Großbuchstaben."
+ },
+ "lowercase": {
+  "en": "Write it in lowercase.",
+  "tr": "Küçük harfle yaz.",
+  "de": "Schreib es in Kleinbuchstaben."
+ },
+ "syllable": {
+  "en": "\"Water\" has two syllables.",
+  "tr": "\"Water\" iki heceden oluşur.",
+  "de": "\"Wasser\" hat zwei Silben."
+ },
+ "consonant": {
+  "en": "B is a consonant.",
+  "tr": "B bir ünsüzdür.",
+  "de": "B ist ein Konsonant."
+ },
+ "accent mark": {
+  "en": "French uses accent marks.",
+  "tr": "Fransızca vurgu işaretleri kullanır.",
+  "de": "Französisch verwendet Akzentzeichen."
+ },
+ "synonym": {
+  "en": "\"Big\" is a synonym of \"large\".",
+  "tr": "\"Big\", \"large\" kelimesinin eş anlamlısıdır.",
+  "de": "\"Groß\" ist ein Synonym für \"riesig\"."
+ },
+ "antonym": {
+  "en": "The antonym of \"hot\" is \"cold\".",
+  "tr": "\"Hot\" kelimesinin zıt anlamlısı \"cold\".",
+  "de": "Das Antonym von \"heiß\" ist \"kalt\"."
+ },
+ "homonym": {
+  "en": "\"Bank\" is a homonym.",
+  "tr": "\"Bank\" bir eş sesli kelimedir.",
+  "de": "\"Bank\" ist ein Homonym."
+ },
+ "prefix": {
+  "en": "\"Un-\" is a prefix.",
+  "tr": "\"Un-\" bir ön ektir.",
+  "de": "\"Un-\" ist ein Präfix."
+ },
+ "suffix": {
+  "en": "\"-ness\" is a suffix.",
+  "tr": "\"-ness\" bir son ektir.",
+  "de": "\"-ness\" ist ein Suffix."
+ },
+ "root word": {
+  "en": "Find the root word.",
+  "tr": "Kök sözcüğü bul.",
+  "de": "Finde den Wortstamm."
+ },
+ "slang": {
+  "en": "He uses a lot of slang.",
+  "tr": "Çok argo kullanıyor.",
+  "de": "Er benutzt viel Slang."
+ },
+ "dialect": {
+  "en": "She speaks a local dialect.",
+  "tr": "Yerel bir ağızla konuşuyor.",
+  "de": "Sie spricht einen lokalen Dialekt."
+ },
+ "translation": {
+  "en": "The translation is accurate.",
+  "tr": "Çeviri doğru.",
+  "de": "Die Übersetzung ist genau."
  },
  "cardiology": {
   "en": "She studies cardiology.",
@@ -27472,6 +29107,396 @@
   "en": "You cannot judge a book by its cover.",
   "tr": "Kitap kapağına bakıp yargılanmaz.",
   "de": "Man soll ein Buch nicht nach seinem Umschlag beurteilen."
+ },
+ "empire": {
+  "en": "The empire lasted six hundred years.",
+  "tr": "İmparatorluk altı yüz yıl sürdü.",
+  "de": "Das Reich bestand sechshundert Jahre."
+ },
+ "dynasty": {
+  "en": "The dynasty ruled for centuries.",
+  "tr": "Hanedan yüzyıllarca hüküm sürdü.",
+  "de": "Die Dynastie herrschte jahrhundertelang."
+ },
+ "sultan": {
+  "en": "The sultan lived in a palace.",
+  "tr": "Sultan bir sarayda yaşardı.",
+  "de": "Der Sultan lebte in einem Palast."
+ },
+ "caliph": {
+  "en": "The caliph ruled the city.",
+  "tr": "Halife şehri yönetti.",
+  "de": "Der Kalif regierte die Stadt."
+ },
+ "pharaoh": {
+  "en": "The pharaoh built a pyramid.",
+  "tr": "Firavun bir piramit yaptırdı.",
+  "de": "Der Pharao ließ eine Pyramide bauen."
+ },
+ "emperor": {
+  "en": "The emperor gave a speech.",
+  "tr": "İmparator bir konuşma yaptı.",
+  "de": "Der Kaiser hielt eine Rede."
+ },
+ "knight": {
+  "en": "The knight rode a white horse.",
+  "tr": "Şövalye beyaz bir ata bindi.",
+  "de": "Der Ritter ritt auf einem weißen Pferd."
+ },
+ "siege": {
+  "en": "The siege lasted three months.",
+  "tr": "Kuşatma üç ay sürdü.",
+  "de": "Die Belagerung dauerte drei Monate."
+ },
+ "crusade": {
+  "en": "The crusade began in 1095.",
+  "tr": "Haçlı seferi 1095'te başladı.",
+  "de": "Der Kreuzzug begann 1095."
+ },
+ "conquest": {
+  "en": "The conquest changed the region.",
+  "tr": "Fetih bölgeyi değiştirdi.",
+  "de": "Die Eroberung veränderte die Region."
+ },
+ "invasion": {
+  "en": "The invasion started at dawn.",
+  "tr": "İşgal şafakta başladı.",
+  "de": "Die Invasion begann im Morgengrauen."
+ },
+ "rebellion": {
+  "en": "The rebellion was crushed.",
+  "tr": "İsyan bastırıldı.",
+  "de": "Der Aufstand wurde niedergeschlagen."
+ },
+ "republic": {
+  "en": "Turkey became a republic in 1923.",
+  "tr": "Türkiye 1923'te cumhuriyet oldu.",
+  "de": "Die Türkei wurde 1923 zur Republik."
+ },
+ "ceasefire": {
+  "en": "The two sides agreed to a ceasefire.",
+  "tr": "İki taraf ateşkesi kabul etti.",
+  "de": "Beide Seiten einigten sich auf einen Waffenstillstand."
+ },
+ "battlefield": {
+  "en": "The battlefield is now a park.",
+  "tr": "Savaş alanı artık bir park.",
+  "de": "Das Schlachtfeld ist jetzt ein Park."
+ },
+ "admiral": {
+  "en": "The admiral commanded the fleet.",
+  "tr": "Amiral donanmayı yönetti.",
+  "de": "Der Admiral befehligte die Flotte."
+ },
+ "colonel": {
+  "en": "The colonel gave the order.",
+  "tr": "Albay emri verdi.",
+  "de": "Der Oberst gab den Befehl."
+ },
+ "sergeant": {
+  "en": "The sergeant trained the recruits.",
+  "tr": "Çavuş acemileri eğitti.",
+  "de": "Der Feldwebel bildete die Rekruten aus."
+ },
+ "regiment": {
+  "en": "His regiment marched north.",
+  "tr": "Alayı kuzeye yürüdü.",
+  "de": "Sein Regiment marschierte nach Norden."
+ },
+ "battalion": {
+  "en": "A battalion guarded the bridge.",
+  "tr": "Bir tabur köprüyü korudu.",
+  "de": "Ein Bataillon bewachte die Brücke."
+ },
+ "artillery": {
+  "en": "The artillery opened fire.",
+  "tr": "Topçu ateş açtı.",
+  "de": "Die Artillerie eröffnete das Feuer."
+ },
+ "cavalry": {
+  "en": "The cavalry charged the enemy.",
+  "tr": "Süvari düşmana hücum etti.",
+  "de": "Die Kavallerie griff den Feind an."
+ },
+ "infantry": {
+  "en": "The infantry advanced slowly.",
+  "tr": "Piyade yavaşça ilerledi.",
+  "de": "Die Infanterie rückte langsam vor."
+ },
+ "fortress": {
+  "en": "The fortress stands on a hill.",
+  "tr": "Kale bir tepede duruyor.",
+  "de": "Die Festung steht auf einem Hügel."
+ },
+ "moat": {
+  "en": "A moat surrounds the castle.",
+  "tr": "Bir hendek kaleyi çevreliyor.",
+  "de": "Ein Graben umgibt die Burg."
+ },
+ "drawbridge": {
+  "en": "They raised the drawbridge.",
+  "tr": "Kaldırma köprüsünü kaldırdılar.",
+  "de": "Sie zogen die Zugbrücke hoch."
+ },
+ "catapult": {
+  "en": "The catapult hurled a stone.",
+  "tr": "Mancınık bir taş fırlattı.",
+  "de": "Das Katapult schleuderte einen Stein."
+ },
+ "armor": {
+  "en": "The knight's armor was heavy.",
+  "tr": "Şövalyenin zırhı ağırdı.",
+  "de": "Die Rüstung des Ritters war schwer."
+ },
+ "shield": {
+  "en": "He raised his shield.",
+  "tr": "Kalkanını kaldırdı.",
+  "de": "Er hob seinen Schild."
+ },
+ "spear": {
+  "en": "The soldier carried a spear.",
+  "tr": "Asker bir mızrak taşıyordu.",
+  "de": "Der Soldat trug einen Speer."
+ },
+ "bow and arrow": {
+  "en": "He hunted with a bow and arrow.",
+  "tr": "Ok ve yayla avlandı.",
+  "de": "Er jagte mit Pfeil und Bogen."
+ },
+ "dagger": {
+  "en": "The dagger had a gold handle.",
+  "tr": "Hançerin altın bir sapı vardı.",
+  "de": "Der Dolch hatte einen goldenen Griff."
+ },
+ "musket": {
+  "en": "The soldiers carried muskets.",
+  "tr": "Askerler tüfek taşıyordu.",
+  "de": "Die Soldaten trugen Musketen."
+ },
+ "cannon": {
+  "en": "The cannon fired at noon.",
+  "tr": "Top öğlen ateşlendi.",
+  "de": "Die Kanone feuerte am Mittag."
+ },
+ "trench": {
+  "en": "Soldiers lived in the trench.",
+  "tr": "Askerler siperde yaşıyordu.",
+  "de": "Soldaten lebten im Schützengraben."
+ },
+ "bunker": {
+  "en": "They hid in the bunker.",
+  "tr": "Sığınağa saklandılar.",
+  "de": "Sie versteckten sich im Bunker."
+ },
+ "aircraft carrier": {
+  "en": "The aircraft carrier left port.",
+  "tr": "Uçak gemisi limandan ayrıldı.",
+  "de": "Der Flugzeugträger verließ den Hafen."
+ },
+ "fighter jet": {
+  "en": "A fighter jet flew overhead.",
+  "tr": "Bir savaş uçağı tepeden geçti.",
+  "de": "Ein Kampfflugzeug flog über uns."
+ },
+ "bomber": {
+  "en": "The bomber crossed the border.",
+  "tr": "Bombardıman uçağı sınırı geçti.",
+  "de": "Der Bomber überquerte die Grenze."
+ },
+ "missile": {
+  "en": "The missile hit its target.",
+  "tr": "Füze hedefini vurdu.",
+  "de": "Die Rakete traf ihr Ziel."
+ },
+ "radar": {
+  "en": "The radar detected a plane.",
+  "tr": "Radar bir uçak algıladı.",
+  "de": "Das Radar entdeckte ein Flugzeug."
+ },
+ "morality": {
+  "en": "Morality guides our actions.",
+  "tr": "Ahlak davranışlarımıza yön verir.",
+  "de": "Moral leitet unser Handeln."
+ },
+ "existentialism": {
+  "en": "Existentialism asks about meaning.",
+  "tr": "Varoluşçuluk anlamı sorgular.",
+  "de": "Der Existentialismus fragt nach dem Sinn."
+ },
+ "empiricism": {
+  "en": "Empiricism relies on experience.",
+  "tr": "Deneycilik deneyime dayanır.",
+  "de": "Der Empirismus beruht auf Erfahrung."
+ },
+ "rationalism": {
+  "en": "Rationalism values reason.",
+  "tr": "Akılcılık aklı değerli sayar.",
+  "de": "Der Rationalismus schätzt die Vernunft."
+ },
+ "utilitarianism": {
+  "en": "Utilitarianism seeks the greatest good.",
+  "tr": "Faydacılık en büyük iyiyi arar.",
+  "de": "Der Utilitarismus sucht das größte Glück."
+ },
+ "idealism": {
+  "en": "His idealism inspired the group.",
+  "tr": "İdealizmi grubu etkiledi.",
+  "de": "Sein Idealismus inspirierte die Gruppe."
+ },
+ "nihilism": {
+  "en": "Nihilism denies all meaning.",
+  "tr": "Hiççilik her anlamı reddeder.",
+  "de": "Der Nihilismus verneint jeden Sinn."
+ },
+ "skepticism": {
+  "en": "Skepticism helps science.",
+  "tr": "Şüphecilik bilime yardım eder.",
+  "de": "Skeptizismus hilft der Wissenschaft."
+ },
+ "syllogism": {
+  "en": "A syllogism has two premises.",
+  "tr": "Kıyasın iki öncülü vardır.",
+  "de": "Ein Syllogismus hat zwei Prämissen."
+ },
+ "theorem": {
+  "en": "Pythagoras proved a famous theorem.",
+  "tr": "Pisagor ünlü bir teoremi kanıtladı.",
+  "de": "Pythagoras bewies einen berühmten Satz."
+ },
+ "free will": {
+  "en": "Do we have free will?",
+  "tr": "Özgür irademiz var mı?",
+  "de": "Haben wir einen freien Willen?"
+ },
+ "determinism": {
+  "en": "Determinism says all is caused.",
+  "tr": "Belirlenimcilik her şeyin nedenli olduğunu söyler.",
+  "de": "Der Determinismus sagt, alles sei verursacht."
+ },
+ "metaphysics": {
+  "en": "Metaphysics studies reality.",
+  "tr": "Metafizik gerçekliği inceler.",
+  "de": "Die Metaphysik erforscht die Wirklichkeit."
+ },
+ "aesthetics": {
+  "en": "Aesthetics studies beauty.",
+  "tr": "Estetik güzelliği inceler.",
+  "de": "Die Ästhetik erforscht Schönheit."
+ },
+ "epistemology": {
+  "en": "Epistemology asks how we know.",
+  "tr": "Bilgi kuramı nasıl bildiğimizi sorar.",
+  "de": "Die Erkenntnistheorie fragt, wie wir wissen."
+ },
+ "enlightenment": {
+  "en": "The Enlightenment valued reason.",
+  "tr": "Aydınlanma akla değer verdi.",
+  "de": "Die Aufklärung schätzte die Vernunft."
+ },
+ "humanism": {
+  "en": "Humanism puts people first.",
+  "tr": "Hümanizm insanı öne koyar.",
+  "de": "Der Humanismus stellt den Menschen in den Mittelpunkt."
+ },
+ "secularism": {
+  "en": "Secularism separates church and state.",
+  "tr": "Laiklik din ve devleti ayırır.",
+  "de": "Säkularismus trennt Kirche und Staat."
+ },
+ "atheism": {
+  "en": "Atheism rejects belief in gods.",
+  "tr": "Ateizm tanrılara inancı reddeder.",
+  "de": "Der Atheismus lehnt den Glauben an Götter ab."
+ },
+ "agnosticism": {
+  "en": "Agnosticism doubts that we can know.",
+  "tr": "Bilinemezcilik bilebileceğimizden şüphe eder.",
+  "de": "Der Agnostizismus bezweifelt, dass wir es wissen können."
+ },
+ "theology": {
+  "en": "He studies theology at university.",
+  "tr": "Üniversitede ilahiyat okuyor.",
+  "de": "Er studiert Theologie an der Universität."
+ },
+ "scripture": {
+  "en": "They read scripture each morning.",
+  "tr": "Her sabah kutsal kitap okurlar.",
+  "de": "Sie lesen jeden Morgen die Heilige Schrift."
+ },
+ "sermon": {
+  "en": "The sermon was about kindness.",
+  "tr": "Vaaz iyilik hakkındaydı.",
+  "de": "Die Predigt handelte von Güte."
+ },
+ "fasting": {
+  "en": "Fasting is part of the faith.",
+  "tr": "Oruç inancın bir parçasıdır.",
+  "de": "Das Fasten gehört zum Glauben."
+ },
+ "monastery": {
+  "en": "The monastery is high in the hills.",
+  "tr": "Manastır tepelerin yüksek yerinde.",
+  "de": "Das Kloster liegt hoch in den Bergen."
+ },
+ "convent": {
+  "en": "She lived in a convent.",
+  "tr": "Bir rahibe manastırında yaşadı.",
+  "de": "Sie lebte in einem Frauenkloster."
+ },
+ "priest": {
+  "en": "The priest blessed the couple.",
+  "tr": "Rahip çifti kutsadı.",
+  "de": "Der Priester segnete das Paar."
+ },
+ "monk": {
+  "en": "The monk lives a quiet life.",
+  "tr": "Keşiş sessiz bir hayat yaşar.",
+  "de": "Der Mönch führt ein stilles Leben."
+ },
+ "nun": {
+  "en": "The nun taught at the school.",
+  "tr": "Rahibe okulda ders verdi.",
+  "de": "Die Nonne unterrichtete an der Schule."
+ },
+ "imam": {
+  "en": "The imam led the prayer.",
+  "tr": "İmam namazı kıldırdı.",
+  "de": "Der Imam leitete das Gebet."
+ },
+ "rabbi": {
+  "en": "The rabbi spoke at the synagogue.",
+  "tr": "Haham sinagogda konuştu.",
+  "de": "Der Rabbiner sprach in der Synagoge."
+ },
+ "minaret": {
+  "en": "The minaret is very tall.",
+  "tr": "Minare çok yüksek.",
+  "de": "Das Minarett ist sehr hoch."
+ },
+ "altar": {
+  "en": "Candles stood on the altar.",
+  "tr": "Sunağın üstünde mumlar duruyordu.",
+  "de": "Auf dem Altar standen Kerzen."
+ },
+ "cathedral": {
+  "en": "The cathedral is eight hundred years old.",
+  "tr": "Katedral sekiz yüz yıllık.",
+  "de": "Die Kathedrale ist achthundert Jahre alt."
+ },
+ "chapel": {
+  "en": "They married in a small chapel.",
+  "tr": "Küçük bir şapelde evlendiler.",
+  "de": "Sie heirateten in einer kleinen Kapelle."
+ },
+ "shrine": {
+  "en": "Pilgrims visit the shrine.",
+  "tr": "Hacılar türbeyi ziyaret eder.",
+  "de": "Pilger besuchen den Schrein."
+ },
+ "relic": {
+  "en": "The church keeps an ancient relic.",
+  "tr": "Kilise eski bir emanet saklıyor.",
+  "de": "Die Kirche bewahrt eine alte Reliquie auf."
  },
  "eavesdrop": {
   "en": "He eavesdrops on our talk.",
@@ -43787,6 +45812,196 @@
   "en": "Write down the address.",
   "tr": "Adresi yaz.",
   "de": "Schreib die Adresse auf."
+ },
+ "profit margin": {
+  "en": "The profit margin is five percent.",
+  "tr": "Kâr marjı yüzde beş.",
+  "de": "Die Gewinnspanne beträgt fünf Prozent."
+ },
+ "cash flow": {
+  "en": "Good cash flow keeps the firm alive.",
+  "tr": "İyi nakit akışı şirketi ayakta tutar.",
+  "de": "Ein guter Cashflow hält die Firma am Leben."
+ },
+ "balance sheet": {
+  "en": "The balance sheet shows our debts.",
+  "tr": "Bilanço borçlarımızı gösteriyor.",
+  "de": "Die Bilanz zeigt unsere Schulden."
+ },
+ "income statement": {
+  "en": "Read the income statement.",
+  "tr": "Gelir tablosunu oku.",
+  "de": "Lies die Gewinn- und Verlustrechnung."
+ },
+ "invoice number": {
+  "en": "Quote the invoice number.",
+  "tr": "Fatura numarasını belirtin.",
+  "de": "Geben Sie die Rechnungsnummer an."
+ },
+ "purchase order": {
+  "en": "We sent a purchase order.",
+  "tr": "Bir satın alma siparişi gönderdik.",
+  "de": "Wir schickten eine Bestellung."
+ },
+ "delivery note": {
+  "en": "Sign the delivery note.",
+  "tr": "İrsaliyeyi imzala.",
+  "de": "Unterschreibe den Lieferschein."
+ },
+ "warranty": {
+  "en": "The phone has a two-year warranty.",
+  "tr": "Telefonun iki yıl garantisi var.",
+  "de": "Das Handy hat zwei Jahre Garantie."
+ },
+ "tax return": {
+  "en": "I filed my tax return.",
+  "tr": "Vergi beyannamemi verdim.",
+  "de": "Ich habe meine Steuererklärung abgegeben."
+ },
+ "vat": {
+  "en": "The price includes VAT.",
+  "tr": "Fiyata KDV dahil.",
+  "de": "Der Preis enthält die Mehrwertsteuer."
+ },
+ "customs duty": {
+  "en": "You must pay a customs duty.",
+  "tr": "Gümrük vergisi ödemelisin.",
+  "de": "Du musst eine Zollgebühr bezahlen."
+ },
+ "bank statement": {
+  "en": "Check your bank statement.",
+  "tr": "Hesap özetini kontrol et.",
+  "de": "Prüfe deinen Kontoauszug."
+ },
+ "overdraft": {
+  "en": "He has an overdraft at the bank.",
+  "tr": "Bankada hesap açığı var.",
+  "de": "Er hat eine Überziehung bei der Bank."
+ },
+ "credit limit": {
+  "en": "My credit limit is low.",
+  "tr": "Kredi limitim düşük.",
+  "de": "Mein Kreditlimit ist niedrig."
+ },
+ "debit card": {
+  "en": "Pay with your debit card.",
+  "tr": "Banka kartınla öde.",
+  "de": "Zahle mit deiner Debitkarte."
+ },
+ "pin number": {
+  "en": "Never share your PIN number.",
+  "tr": "PIN numaranı asla paylaşma.",
+  "de": "Teile nie deine PIN-Nummer."
+ },
+ "wire transfer": {
+  "en": "I sent a wire transfer.",
+  "tr": "Bir havale gönderdim.",
+  "de": "Ich schickte eine Überweisung."
+ },
+ "standing order": {
+  "en": "Rent is a standing order.",
+  "tr": "Kira bir düzenli ödeme talimatı.",
+  "de": "Die Miete ist ein Dauerauftrag."
+ },
+ "direct debit": {
+  "en": "The bill is paid by direct debit.",
+  "tr": "Fatura otomatik ödemeyle ödenir.",
+  "de": "Die Rechnung wird per Lastschrift bezahlt."
+ },
+ "savings account": {
+  "en": "She opened a savings account.",
+  "tr": "Bir tasarruf hesabı açtı.",
+  "de": "Sie eröffnete ein Sparkonto."
+ },
+ "current account": {
+  "en": "My salary goes to my current account.",
+  "tr": "Maaşım vadesiz hesabıma yatar.",
+  "de": "Mein Gehalt geht auf mein Girokonto."
+ },
+ "loan repayment": {
+  "en": "Loan repayment starts in May.",
+  "tr": "Kredi geri ödemesi mayısta başlıyor.",
+  "de": "Die Kredittilgung beginnt im Mai."
+ },
+ "down payment": {
+  "en": "We made a down payment on the house.",
+  "tr": "Ev için peşinat verdik.",
+  "de": "Wir leisteten eine Anzahlung für das Haus."
+ },
+ "monthly installment": {
+  "en": "The monthly installment is fifty euros.",
+  "tr": "Aylık taksit elli euro.",
+  "de": "Die Monatsrate beträgt fünfzig Euro."
+ },
+ "credit score": {
+  "en": "A good credit score helps.",
+  "tr": "İyi bir kredi notu yardımcı olur.",
+  "de": "Eine gute Kreditwürdigkeit hilft."
+ },
+ "insurance policy": {
+  "en": "Read your insurance policy.",
+  "tr": "Sigorta poliçeni oku.",
+  "de": "Lies deine Versicherungspolice."
+ },
+ "claim form": {
+  "en": "Fill in the claim form.",
+  "tr": "Hasar dilekçesini doldur.",
+  "de": "Fülle das Schadenformular aus."
+ },
+ "deductible": {
+  "en": "The deductible is two hundred euros.",
+  "tr": "Muafiyet iki yüz euro.",
+  "de": "Der Selbstbehalt beträgt zweihundert Euro."
+ },
+ "beneficiary": {
+  "en": "His wife is the beneficiary.",
+  "tr": "Karısı hak sahibi.",
+  "de": "Seine Frau ist die Begünstigte."
+ },
+ "pension fund": {
+  "en": "The pension fund invests in bonds.",
+  "tr": "Emeklilik fonu tahvile yatırım yapar.",
+  "de": "Der Pensionsfonds investiert in Anleihen."
+ },
+ "stock exchange": {
+  "en": "The stock exchange opens at nine.",
+  "tr": "Borsa dokuzda açılır.",
+  "de": "Die Börse öffnet um neun."
+ },
+ "share price": {
+  "en": "The share price rose sharply.",
+  "tr": "Hisse fiyatı sert yükseldi.",
+  "de": "Der Aktienkurs stieg stark."
+ },
+ "portfolio": {
+  "en": "He manages a large portfolio.",
+  "tr": "Büyük bir portföy yönetiyor.",
+  "de": "Er verwaltet ein großes Portfolio."
+ },
+ "broker": {
+  "en": "The broker bought the shares.",
+  "tr": "Komisyoncu hisseleri aldı.",
+  "de": "Der Makler kaufte die Aktien."
+ },
+ "dividend payment": {
+  "en": "The dividend payment is in June.",
+  "tr": "Temettü ödemesi haziranda.",
+  "de": "Die Dividendenzahlung erfolgt im Juni."
+ },
+ "market crash": {
+  "en": "The market crash hurt investors.",
+  "tr": "Piyasa çöküşü yatırımcılara zarar verdi.",
+  "de": "Der Börsencrash schadete den Anlegern."
+ },
+ "bull market": {
+  "en": "It is a bull market this year.",
+  "tr": "Bu yıl boğa piyasası var.",
+  "de": "Dieses Jahr herrscht ein Bullenmarkt."
+ },
+ "bear market": {
+  "en": "A bear market scares investors.",
+  "tr": "Ayı piyasası yatırımcıları korkutur.",
+  "de": "Ein Bärenmarkt verängstigt Anleger."
  },
  "clearly": {
   "en": "He speaks very clearly.",

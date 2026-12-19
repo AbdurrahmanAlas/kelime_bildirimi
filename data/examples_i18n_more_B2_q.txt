@@ -1,0 +1,111 @@
+ruby|Der Rubin ist tiefrot.||
+emerald|Sie trug einen Smaragdring.||
+sapphire|Der Saphir ist blau.||
+amber|Der Bernstein ist Millionen Jahre alt.||
+jade|Die Statue ist aus Jade.||
+opal|Ein Opal zeigt viele Farben.||
+topaz|Der Topas glänzt in der Sonne.||
+quartz|Quarz ist ein häufiges Mineral.||
+granite|Die Arbeitsplatte besteht aus Granit.||
+limestone|Die Höhle liegt im Kalkstein.||
+sandstone|Die alte Mauer ist aus Sandstein.||
+basalt|Basalt entsteht aus Lava.||
+coal mine|Er arbeitet in einem Kohlebergwerk.||
+iron ore|Hier wird Eisenerz abgebaut.||
+gold mine|Die Goldmine schloss letztes Jahr.||
+gemstone|Der Edelstein ist sehr selten.||
+crystal|Der Kristall ist klar.||
+boulder|Ein Felsbrocken blockierte den Weg.||
+lava|Lava floss den Hang hinunter.||
+magma|Magma ist heißes geschmolzenes Gestein.||
+crust|Die Erdkruste ist dünn.||
+tectonic plate|Tektonische Platten bewegen sich langsam.||
+fault line|Die Stadt liegt auf einer Verwerfung.||
+aftershock|Um Mitternacht kam ein Nachbeben.||
+epicenter|Das Epizentrum lag nahe der Küste.||
+seismograph|Der Seismograph zeichnete das Beben auf.||
+sonnet|Er schrieb ein Sonett für sie.||
+haiku|Ein Haiku hat drei Zeilen.||
+stanza|Die erste Strophe handelt vom Frühling.||
+simile|"Mutig wie ein Löwe" ist ein Vergleich.||
+satire|Der Film ist eine Satire auf die Politik.||
+symbolism|Der Roman ist voller Symbolik.||
+plot twist|Die Wendung überraschte alle.||
+climax|Der Höhepunkt kommt in Kapitel zehn.||
+epilogue|Der Epilog erzählt, was später geschah.||
+prologue|Der Prolog ist kurz.||
+narrator|Der Erzähler ist ein Kind.||
+memoir|Sie schrieb Memoiren über ihre Jugend.||
+autobiography|Er las eine Autobiografie.||
+playwright|Der Dramatiker besuchte die Premiere.||
+novelist|Der Romanautor lebt in Paris.||
+poet|Der Dichter las seine Gedichte laut vor.||
+bestseller|Ihr Buch wurde ein Bestseller.||
+paperback|Ich bevorzuge ein Taschenbuch.||
+hardcover|Das gebundene Buch kostet mehr.||
+glossary|Schau im Glossar nach.||
+table of contents|Sieh im Inhaltsverzeichnis nach.||
+blurb|Der Klappentext brachte mich zum Kauf.||
+proofreader|Der Korrekturleser fand drei Fehler.||
+illustrator|Der Illustrator zeichnete das Cover.||
+fairy tale|Kinder lieben Märchen.||
+fable|Die Fabel lehrt eine Lektion.||
+myth|Der Mythos erklärt die Sterne.||
+epic|Das Epos ist tausende Zeilen lang.||
+tragedy|Hamlet ist eine berühmte Tragödie.||
+monologue|Der Schauspieler hielt einen langen Monolog.||
+stage fright|Sie leidet unter Lampenfieber.||
+script|Er schreibt ein Skript.||
+screenplay|Sie gewann einen Preis für ihr Drehbuch.||
+producer|Der Produzent bezahlte den Film.||
+special effects|Der Film hat tolle Spezialeffekte.||
+subtitle|Ich sehe Filme mit Untertiteln.||
+dubbing|Die Synchronisation ist sehr gut.||
+trailer|Ich sah den Trailer online.||
+sequel|Die Fortsetzung erscheint im Mai.||
+prequel|Das Prequel erklärt die Vergangenheit.||
+blockbuster|Es ist ein Sommer-Blockbuster.||
+box office|Der Film führte die Kinokasse an.||
+film festival|Wir besuchten ein Filmfestival.||
+red carpet|Die Stars liefen über den roten Teppich.||
+standing ovation|Die Sängerin bekam stehende Ovationen.||
+noun phrase|"Das rote Auto" ist eine Nominalphrase.||
+verb tense|Lerne die Regeln der Zeitformen.||
+preposition|"In" ist eine Präposition.||
+conjunction|"Und" ist eine Konjunktion.||
+pronoun|"Sie" ist ein Pronomen.||
+plural|Der Plural von "Kind" ist "Kinder".||
+singular|Benutze hier die Singularform.||
+past participle|"Gegessen" ist ein Partizip Perfekt.||
+gerund|"Swimming" ist hier ein Gerundium.||
+infinitive|"Gehen" ist ein Infinitiv.||
+passive voice|Benutze hier das Passiv.||
+active voice|Das Aktiv ist direkter.||
+conditional|Lerne die Konditionalsätze.||
+subjunctive|Der Konjunktiv drückt einen Wunsch aus.||
+modal verb|"Können" ist ein Modalverb.||
+auxiliary verb|"Haben" ist ein Hilfsverb.||
+comma|Setz hier ein Komma.||
+semicolon|Ein Semikolon verbindet zwei Satzteile.||
+colon|Benutze einen Doppelpunkt vor einer Liste.||
+hyphen|Setze einen Bindestrich zwischen die Wörter.||
+apostrophe|Vergiss den Apostroph nicht.||
+quotation marks|Setz es in Anführungszeichen.||
+exclamation mark|Beende den Satz mit einem Ausrufezeichen.||
+question mark|Setz ein Fragezeichen.||
+parenthesis|Setz die Notiz in Klammern.||
+ellipsis|Der Satz endet mit Auslassungspunkten.||
+capital letter|Beginne mit einem Großbuchstaben.||
+lowercase|Schreib es in Kleinbuchstaben.||
+syllable|"Wasser" hat zwei Silben.||
+consonant|B ist ein Konsonant.||
+accent mark|Französisch verwendet Akzentzeichen.||
+synonym|"Groß" ist ein Synonym für "riesig".||
+antonym|Das Antonym von "heiß" ist "kalt".||
+homonym|"Bank" ist ein Homonym.||
+prefix|"Un-" ist ein Präfix.||
+suffix|"-ness" ist ein Suffix.||
+root word|Finde den Wortstamm.||
+slang|Er benutzt viel Slang.||
+dialect|Sie spricht einen lokalen Dialekt.||
+translation|Die Übersetzung ist genau.||

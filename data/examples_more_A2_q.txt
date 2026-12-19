@@ -1,0 +1,43 @@
+appetizer|We shared an appetizer.|Bir başlangıç yemeğini paylaştık.
+main course|The main course was fish.|Ana yemek balıktı.
+side dish|Rice is a good side dish.|Pilav iyi bir garnitürdür.
+brunch|We had brunch on Sunday.|Pazar günü brunch yaptık.
+takeaway|Let's get a takeaway tonight.|Bu akşam paket servis alalım.
+leftovers|We ate the leftovers for lunch.|Öğle yemeğinde artıkları yedik.
+recipe book|She has a big recipe book.|Büyük bir yemek kitabı var.
+cooking time|The cooking time is twenty minutes.|Pişirme süresi yirmi dakika.
+preheat|Preheat the oven to 180 degrees.|Fırını 180 dereceye önceden ısıt.
+pinch of salt|Add a pinch of salt.|Bir tutam tuz ekle.
+teaspoon|Add one teaspoon of sugar.|Bir çay kaşığı şeker ekle.
+tablespoon|Use two tablespoons of oil.|İki yemek kaşığı yağ kullan.
+serving size|Check the serving size.|Porsiyon miktarına bak.
+calorie|This cake has many calories.|Bu kekte çok kalori var.
+carbohydrate|Bread is rich in carbohydrates.|Ekmek karbonhidrat bakımından zengindir.
+cholesterol|He has high cholesterol.|Kolesterolü yüksek.
+fat content|Check the fat content.|Yağ oranına bak.
+sugar-free|I drink sugar-free tea.|Şekersiz çay içerim.
+gluten-free|She eats gluten-free bread.|Glutensiz ekmek yiyor.
+vegan|He follows a vegan diet.|Vegan beslenir.
+organic food|Organic food costs more.|Organik gıda daha pahalı.
+processed food|Avoid processed food.|İşlenmiş gıdadan kaçın.
+junk food|Kids love junk food.|Çocuklar abur cuburu sever.
+comfort food|Soup is my comfort food.|Çorba benim ruh yemeğim.
+street food|Street food is cheap and tasty.|Sokak yemeği ucuz ve lezzetlidir.
+home-made|This is home-made jam.|Bu ev yapımı reçel.
+freshly baked|I love freshly baked bread.|Taze pişmiş ekmeği çok severim.
+deep-fried|Deep-fried food is unhealthy.|Bol yağda kızarmış yiyecek sağlıksızdır.
+stir-fry|We made a vegetable stir-fry.|Sebzeli bir wok yemeği yaptık.
+barbecued|Barbecued meat smells great.|Izgarada pişmiş et harika kokar.
+smoked|I like smoked salmon.|Tütsülenmiş somonu severim.
+pickled|She eats pickled cucumbers.|Salamura salatalık yer.
+canned|We bought canned tomatoes.|Konserve domates aldık.
+frozen food|Frozen food is quick to cook.|Dondurulmuş gıda hızlı pişer.
+dried fruit|I eat dried fruit as a snack.|Atıştırmalık olarak kuru meyve yerim.
+fermented|Yogurt is a fermented food.|Yoğurt mayalanmış bir gıdadır.
+spicy sauce|Add some spicy sauce.|Biraz acı sos ekle.
+bitter taste|Coffee has a bitter taste.|Kahvenin acı bir tadı var.
+sour taste|Lemons have a sour taste.|Limonların ekşi bir tadı var.
+salty snack|He bought a salty snack.|Tuzlu bir atıştırmalık aldı.
+tasty|The soup is very tasty.|Çorba çok lezzetli.
+bland|The food was rather bland.|Yemek oldukça tatsızdı.
+savory|I prefer savory pastries.|Tuzlu hamur işlerini tercih ederim.

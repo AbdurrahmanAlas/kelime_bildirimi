@@ -1,0 +1,93 @@
+heartburn|Spicy food gives me heartburn.|Acılı yemek bana mide yanması yapıyor.
+indigestion|He has indigestion after big meals.|Büyük yemeklerden sonra hazımsızlık çekiyor.
+constipation|Fiber helps with constipation.|Lif kabızlığa yardım eder.
+diarrhea|He has had diarrhea since last night.|Dün geceden beri ishali var.
+sore throat|I have a sore throat.|Boğazım ağrıyor.
+runny nose|She has a runny nose.|Burnu akıyor.
+stuffy nose|A stuffy nose kept me awake.|Tıkalı burun beni uyutmadı.
+chest pain|Chest pain needs a doctor.|Göğüs ağrısı doktora gitmeyi gerektirir.
+back pain|I have back pain from sitting.|Oturmaktan sırt ağrım var.
+neck pain|Long phone use causes neck pain.|Uzun telefon kullanımı boyun ağrısına yol açar.
+muscle ache|I have a muscle ache after the gym.|Spordan sonra kas ağrım var.
+joint pain|Cold weather increases joint pain.|Soğuk hava eklem ağrısını artırır.
+earache|The child has an earache.|Çocuğun kulağı ağrıyor.
+eye strain|Screens can cause eye strain.|Ekranlar göz yorgunluğuna yol açabilir.
+sunburn|I got a bad sunburn.|Kötü bir güneş yanığı yaşadım.
+frostbite|He got frostbite on his fingers.|Parmaklarında soğuk ısırması oldu.
+blister|My new shoes gave me a blister.|Yeni ayakkabılar bana su topladı.
+splinter|I have a splinter in my finger.|Parmağımda bir kıymık var.
+sprain|She has a sprain in her ankle.|Ayak bileğinde burkulma var.
+strain|He has a muscle strain.|Kas zorlanması yaşıyor.
+dislocation|The doctor treated a shoulder dislocation.|Doktor omuz çıkığını tedavi etti.
+concussion|He suffered a concussion.|Beyin sarsıntısı geçirdi.
+nosebleed|He had a sudden nosebleed.|Aniden burun kanaması geçirdi.
+hiccups|Drink water to stop the hiccups.|Hıçkırığı durdurmak için su iç.
+yawning|Yawning is contagious.|Esneme bulaşıcıdır.
+sneezing|Sneezing is common in spring.|Hapşırma baharda yaygındır.
+snoring|His snoring wakes me up.|Horlaması beni uyandırıyor.
+sleepwalking|Sleepwalking runs in the family.|Uyurgezerlik ailede var.
+nightmare|I had a terrible nightmare.|Korkunç bir kabus gördüm.
+bad habit|Biting nails is a bad habit.|Tırnak yemek kötü bir alışkanlık.
+quit smoking|He decided to quit smoking.|Sigarayı bırakmaya karar verdi.
+nicotine|Nicotine is addictive.|Nikotin bağımlılık yapar.
+hangover|He woke up with a hangover.|Akşamdan kalma uyandı.
+caffeine|Coffee contains caffeine.|Kahve kafein içerir.
+energy drink|Do not drink too many energy drinks.|Çok fazla enerji içeceği içme.
+herbal tea|I drink herbal tea before bed.|Yatmadan önce bitki çayı içerim.
+painkiller|Take a painkiller for the headache.|Baş ağrısı için bir ağrı kesici al.
+aspirin|I took an aspirin.|Bir aspirin aldım.
+antihistamine|An antihistamine helps with allergies.|Antihistaminik alerjiye yardım eder.
+cough drop|Suck on a cough drop.|Bir öksürük pastili em.
+eye drops|Use eye drops twice a day.|Günde iki kez göz damlası kullan.
+nasal spray|He uses a nasal spray.|Burun spreyi kullanıyor.
+sunscreen lotion|Apply sunscreen lotion every two hours.|Her iki saatte bir güneş kremi sür.
+moisturizer|I use a moisturizer in winter.|Kışın nemlendirici kullanıyorum.
+lip balm|Put on some lip balm.|Biraz dudak kremi sür.
+deodorant|I forgot my deodorant.|Deodorantımı unuttum.
+razor blade|The razor blade is sharp.|Jilet keskin.
+nail clipper|Where is the nail clipper?|Tırnak makası nerede?
+tweezers|Remove it with tweezers.|Cımbızla çıkar.
+cotton swab|Do not use a cotton swab in your ear.|Kulağında kulak çubuğu kullanma.
+download speed|My download speed is slow.|İndirme hızım yavaş.
+hotspot|Turn on your phone's hotspot.|Telefonunun erişim noktasını aç.
+charger cable|I need a charger cable.|Bir şarj kablosuna ihtiyacım var.
+power bank|I carry a power bank.|Yanımda taşınabilir şarj cihazı taşıyorum.
+earbuds|I lost my earbuds.|Kulaklıklarımı kaybettim.
+smartwatch|His smartwatch counts steps.|Akıllı saati adımları sayıyor.
+laptop bag|Put the laptop in the laptop bag.|Bilgisayarı dizüstü çantasına koy.
+mouse pad|The mouse pad is blue.|Fare altlığı mavi.
+keyboard shortcut|Learn this keyboard shortcut.|Bu klavye kısayolunu öğren.
+desktop|There is a file on my desktop.|Masaüstümde bir dosya var.
+inbox|My inbox is full.|Gelen kutum dolu.
+reply all|Do not click reply all.|Tümünü yanıtla'ya tıklama.
+unsubscribe|I want to unsubscribe from this list.|Bu listeden çıkmak istiyorum.
+notification|I turned off the notification.|Bildirimi kapattım.
+settings|Open the settings menu.|Ayarlar menüsünü aç.
+profile picture|She changed her profile picture.|Profil fotoğrafını değiştirdi.
+login|Enter your login details.|Giriş bilgilerini gir.
+logout|Click logout to leave.|Çıkmak için çıkış yap'a tıkla.
+like button|He pressed the like button.|Beğen düğmesine bastı.
+comment section|The comment section is full.|Yorum bölümü dolu.
+direct message|Send me a direct message.|Bana özel mesaj gönder.
+group chat|We have a group chat.|Bir grup sohbetimiz var.
+voice message|She sent me a voice message.|Bana sesli mesaj gönderdi.
+emoji|He used a smiling emoji.|Gülen bir emoji kullandı.
+sticker|The child put a sticker on the book.|Çocuk kitaba bir çıkartma yapıştırdı.
+video call|We had a video call last night.|Dün gece görüntülü arama yaptık.
+screen sharing|Screen sharing helps in meetings.|Ekran paylaşımı toplantılarda yardımcı olur.
+unmute|Please unmute yourself.|Lütfen mikrofonunu aç.
+buffering|The video keeps buffering.|Video sürekli yükleniyor.
+loading screen|The loading screen takes long.|Yükleme ekranı uzun sürüyor.
+error message|An error message appeared.|Bir hata mesajı çıktı.
+reboot|Reboot the computer.|Bilgisayarı yeniden başlat.
+shutdown|The shutdown took a minute.|Kapatma bir dakika sürdü.
+restart|A restart fixed the problem.|Yeniden başlatma sorunu çözdü.
+uninstall|Uninstall the old version.|Eski sürümü kaldır.
+antivirus|Install an antivirus program.|Bir antivirüs programı kur.
+cookies|The site uses cookies.|Site çerez kullanıyor.
+browser tab|I have twenty browser tabs open.|Yirmi tarayıcı sekmem açık.
+search engine|Use a search engine to find it.|Bulmak için bir arama motoru kullan.
+homepage|Go to the homepage first.|Önce ana sayfaya git.
+QR code|Scan the QR code.|Karekodu tara.
+printer ink|The printer ink is empty.|Yazıcı mürekkebi bitti.
+scanner|Put the page on the scanner.|Sayfayı tarayıcıya koy.
