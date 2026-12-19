@@ -22933,6 +22933,626 @@
   "tr": "Çiftlik iyi ürün veriyor.",
   "de": "Der Hof bringt gute Ernten."
  },
+ "break the ice": {
+  "en": "A joke helped break the ice.",
+  "tr": "Bir şaka buzları eritmeye yardım etti.",
+  "de": "Ein Witz half, das Eis zu brechen."
+ },
+ "piece of cake": {
+  "en": "The test was a piece of cake.",
+  "tr": "Sınav çocuk oyuncağıydı.",
+  "de": "Der Test war ein Kinderspiel."
+ },
+ "once in a blue moon": {
+  "en": "We eat out once in a blue moon.",
+  "tr": "Kırk yılda bir dışarıda yeriz.",
+  "de": "Wir essen alle Jubeljahre auswärts."
+ },
+ "hit the nail on the head": {
+  "en": "You hit the nail on the head.",
+  "tr": "Tam isabet ettin.",
+  "de": "Du hast den Nagel auf den Kopf getroffen."
+ },
+ "under the weather": {
+  "en": "I feel a bit under the weather.",
+  "tr": "Biraz keyifsizim.",
+  "de": "Ich fühle mich nicht ganz auf der Höhe."
+ },
+ "spill the beans": {
+  "en": "He spilled the beans about the party.",
+  "tr": "Parti hakkında baklayı ağzından çıkardı.",
+  "de": "Er hat die Party verraten."
+ },
+ "cost an arm and a leg": {
+  "en": "The car cost an arm and a leg.",
+  "tr": "Araba çok pahalıya mal oldu.",
+  "de": "Das Auto kostete ein Vermögen."
+ },
+ "let the cat out of the bag": {
+  "en": "She let the cat out of the bag.",
+  "tr": "Sırrı ifşa etti.",
+  "de": "Sie hat das Geheimnis ausgeplaudert."
+ },
+ "bite the bullet": {
+  "en": "I had to bite the bullet and pay.",
+  "tr": "Dişimi sıkıp ödemek zorunda kaldım.",
+  "de": "Ich musste in den sauren Apfel beißen und zahlen."
+ },
+ "call it a day": {
+  "en": "Let's call it a day.",
+  "tr": "Hadi paydos edelim.",
+  "de": "Lass uns Feierabend machen."
+ },
+ "cut corners": {
+  "en": "Do not cut corners on safety.",
+  "tr": "Güvenlikte işi savsaklama.",
+  "de": "Spare nicht an der Sicherheit."
+ },
+ "the last straw": {
+  "en": "His rudeness was the last straw.",
+  "tr": "Kabalığı bardağı taşıran son damlaydı.",
+  "de": "Seine Unhöflichkeit war der letzte Tropfen."
+ },
+ "on the fence": {
+  "en": "I am still on the fence about it.",
+  "tr": "Hâlâ bu konuda kararsızım.",
+  "de": "Ich bin da noch unentschlossen."
+ },
+ "out of the blue": {
+  "en": "He called me out of the blue.",
+  "tr": "Durup dururken beni aradı.",
+  "de": "Er rief mich aus heiterem Himmel an."
+ },
+ "rule of thumb": {
+  "en": "As a rule of thumb, drink water daily.",
+  "tr": "Genel kural olarak her gün su iç.",
+  "de": "Als Faustregel gilt: Trink täglich Wasser."
+ },
+ "take it for granted": {
+  "en": "Do not take health for granted.",
+  "tr": "Sağlığı doğal kabul etme.",
+  "de": "Sieh Gesundheit nicht als selbstverständlich an."
+ },
+ "by and large": {
+  "en": "By and large, the plan worked.",
+  "tr": "Genel olarak plan işe yaradı.",
+  "de": "Im Großen und Ganzen hat der Plan funktioniert."
+ },
+ "on the other hand": {
+  "en": "It is cheap; on the other hand, it is slow.",
+  "tr": "Ucuz; öte yandan yavaş.",
+  "de": "Es ist billig; andererseits ist es langsam."
+ },
+ "as a matter of fact": {
+  "en": "As a matter of fact, I agree.",
+  "tr": "Aslında katılıyorum.",
+  "de": "Tatsächlich stimme ich zu."
+ },
+ "in the nick of time": {
+  "en": "We arrived in the nick of time.",
+  "tr": "Tam zamanında vardık.",
+  "de": "Wir kamen gerade noch rechtzeitig an."
+ },
+ "at the end of the day": {
+  "en": "At the end of the day, it is your choice.",
+  "tr": "Sonuçta seçim senin.",
+  "de": "Letztendlich ist es deine Entscheidung."
+ },
+ "beat around the bush": {
+  "en": "Stop beating around the bush.",
+  "tr": "Lafı dolandırmayı bırak.",
+  "de": "Hör auf, um den heißen Brei herumzureden."
+ },
+ "burn the midnight oil": {
+  "en": "She burned the midnight oil for the exam.",
+  "tr": "Sınav için gece geç saate kadar çalıştı.",
+  "de": "Sie arbeitete für die Prüfung bis spät in die Nacht."
+ },
+ "get cold feet": {
+  "en": "He got cold feet before the wedding.",
+  "tr": "Düğünden önce korkup vazgeçti.",
+  "de": "Er bekam vor der Hochzeit kalte Füße."
+ },
+ "go the extra mile": {
+  "en": "She always goes the extra mile.",
+  "tr": "O her zaman ekstra çaba gösterir.",
+  "de": "Sie strengt sich immer besonders an."
+ },
+ "hit the books": {
+  "en": "I must hit the books tonight.",
+  "tr": "Bu gece ders çalışmaya koyulmalıyım.",
+  "de": "Ich muss heute Abend büffeln."
+ },
+ "hit the sack": {
+  "en": "I am tired, so I will hit the sack.",
+  "tr": "Yorgunum, yatağa gidiyorum.",
+  "de": "Ich bin müde und haue mich aufs Ohr."
+ },
+ "jump the gun": {
+  "en": "Do not jump the gun.",
+  "tr": "Acele etme.",
+  "de": "Handle nicht voreilig."
+ },
+ "keep an eye on": {
+  "en": "Keep an eye on the baby.",
+  "tr": "Bebeğe göz kulak ol.",
+  "de": "Behalte das Baby im Auge."
+ },
+ "kill two birds with one stone": {
+  "en": "We killed two birds with one stone.",
+  "tr": "Tek taşla iki kuş vurduk.",
+  "de": "Wir schlugen zwei Fliegen mit einer Klappe."
+ },
+ "make ends meet": {
+  "en": "They barely make ends meet.",
+  "tr": "Zar zor geçiniyorlar.",
+  "de": "Sie kommen kaum über die Runden."
+ },
+ "miss the boat": {
+  "en": "We missed the boat on that deal.",
+  "tr": "O anlaşmada fırsatı kaçırdık.",
+  "de": "Wir haben bei dem Geschäft den Anschluss verpasst."
+ },
+ "pull someone's leg": {
+  "en": "Are you pulling my leg?",
+  "tr": "Benimle dalga mı geçiyorsun?",
+  "de": "Nimmst du mich auf den Arm?"
+ },
+ "read between the lines": {
+  "en": "You must read between the lines.",
+  "tr": "Satır aralarını okumalısın.",
+  "de": "Man muss zwischen den Zeilen lesen."
+ },
+ "see eye to eye": {
+  "en": "We do not see eye to eye on this.",
+  "tr": "Bu konuda aynı fikirde değiliz.",
+  "de": "Wir sind uns da nicht einig."
+ },
+ "sit on the fence": {
+  "en": "He sits on the fence in every debate.",
+  "tr": "Her tartışmada tarafsız kalır.",
+  "de": "Er bleibt in jeder Debatte unentschieden."
+ },
+ "steal the show": {
+  "en": "The child stole the show.",
+  "tr": "Çocuk şovu çaldı.",
+  "de": "Das Kind stahl allen die Show."
+ },
+ "take it easy": {
+  "en": "Take it easy, there is time.",
+  "tr": "Sakin ol, vakit var.",
+  "de": "Immer mit der Ruhe, es ist Zeit."
+ },
+ "the ball is in your court": {
+  "en": "I made an offer; the ball is in your court.",
+  "tr": "Teklif ettim; top sende.",
+  "de": "Ich habe ein Angebot gemacht; du bist am Zug."
+ },
+ "throw in the towel": {
+  "en": "He threw in the towel after a week.",
+  "tr": "Bir hafta sonra pes etti.",
+  "de": "Er warf nach einer Woche das Handtuch."
+ },
+ "turn a blind eye": {
+  "en": "The guard turned a blind eye.",
+  "tr": "Muhafız görmezden geldi.",
+  "de": "Der Wächter drückte ein Auge zu."
+ },
+ "up in the air": {
+  "en": "Our plans are still up in the air.",
+  "tr": "Planlarımız hâlâ belirsiz.",
+  "de": "Unsere Pläne sind noch in der Schwebe."
+ },
+ "wild goose chase": {
+  "en": "The search was a wild goose chase.",
+  "tr": "Arama boşuna bir arayıştı.",
+  "de": "Die Suche war vergebens."
+ },
+ "a blessing in disguise": {
+  "en": "Losing the job was a blessing in disguise.",
+  "tr": "İşi kaybetmek şer görünen bir hayırdı.",
+  "de": "Der Jobverlust war ein verkappter Segen."
+ },
+ "a dime a dozen": {
+  "en": "Such shops are a dime a dozen.",
+  "tr": "Böyle dükkanlar çok yaygın.",
+  "de": "Solche Läden gibt es wie Sand am Meer."
+ },
+ "add insult to injury": {
+  "en": "He added insult to injury by laughing.",
+  "tr": "Gülerek yaraya tuz bastı.",
+  "de": "Er streute Salz in die Wunde, indem er lachte."
+ },
+ "back to square one": {
+  "en": "We are back to square one.",
+  "tr": "Başa döndük.",
+  "de": "Wir fangen wieder bei null an."
+ },
+ "barking up the wrong tree": {
+  "en": "You are barking up the wrong tree.",
+  "tr": "Yanlış kapıyı çalıyorsun.",
+  "de": "Du bist auf dem Holzweg."
+ },
+ "bend over backwards": {
+  "en": "They bent over backwards to help us.",
+  "tr": "Bize yardım için elinden geleni yaptılar.",
+  "de": "Sie rissen sich ein Bein aus, um uns zu helfen."
+ },
+ "best of both worlds": {
+  "en": "The job gives me the best of both worlds.",
+  "tr": "İş bana iki dünyanın iyisini veriyor.",
+  "de": "Der Job bietet mir das Beste aus beiden Welten."
+ },
+ "bite off more than you can chew": {
+  "en": "I bit off more than I could chew.",
+  "tr": "Harcımın ötesinde iş aldım.",
+  "de": "Ich habe mir zu viel zugemutet."
+ },
+ "blow off steam": {
+  "en": "He plays football to blow off steam.",
+  "tr": "Stres atmak için futbol oynar.",
+  "de": "Er spielt Fußball, um Dampf abzulassen."
+ },
+ "break a leg": {
+  "en": "Break a leg tonight!",
+  "tr": "Bu akşam bol şans!",
+  "de": "Hals- und Beinbruch heute Abend!"
+ },
+ "burn bridges": {
+  "en": "Do not burn bridges with your boss.",
+  "tr": "Patronunla köprüleri atma.",
+  "de": "Brich nicht alle Brücken zu deinem Chef ab."
+ },
+ "by the book": {
+  "en": "The officer does everything by the book.",
+  "tr": "Memur her şeyi kurallara uygun yapar.",
+  "de": "Der Beamte macht alles nach Vorschrift."
+ },
+ "caught red-handed": {
+  "en": "The thief was caught red-handed.",
+  "tr": "Hırsız suçüstü yakalandı.",
+  "de": "Der Dieb wurde auf frischer Tat ertappt."
+ },
+ "chip on your shoulder": {
+  "en": "He has a chip on his shoulder.",
+  "tr": "İçinde kin taşıyor.",
+  "de": "Er hegt einen Groll."
+ },
+ "come rain or shine": {
+  "en": "I will be there, come rain or shine.",
+  "tr": "Ne olursa olsun orada olacağım.",
+  "de": "Ich bin da, bei jedem Wetter."
+ },
+ "cry over spilled milk": {
+  "en": "There is no use crying over spilled milk.",
+  "tr": "Olmuş işe üzülmenin faydası yok.",
+  "de": "Es nützt nichts, über verschüttete Milch zu weinen."
+ },
+ "cut to the chase": {
+  "en": "Let's cut to the chase.",
+  "tr": "Hadi sadede gelelim.",
+  "de": "Kommen wir zur Sache."
+ },
+ "down to earth": {
+  "en": "She is very down to earth.",
+  "tr": "O çok alçakgönüllü.",
+  "de": "Sie ist sehr bodenständig."
+ },
+ "drop a line": {
+  "en": "Drop me a line when you arrive.",
+  "tr": "Varınca bana kısa bir not yaz.",
+  "de": "Melde dich, wenn du ankommst."
+ },
+ "easier said than done": {
+  "en": "Quitting is easier said than done.",
+  "tr": "Bırakmak söylemesi kolay.",
+  "de": "Aufhören ist leichter gesagt als getan."
+ },
+ "elephant in the room": {
+  "en": "Money is the elephant in the room.",
+  "tr": "Para görmezden gelinen büyük sorun.",
+  "de": "Geld ist der Elefant im Raum."
+ },
+ "every cloud has a silver lining": {
+  "en": "Every cloud has a silver lining.",
+  "tr": "Her kötülükte bir iyilik vardır.",
+  "de": "Jedes Unglück hat auch sein Gutes."
+ },
+ "face the music": {
+  "en": "He must face the music now.",
+  "tr": "Şimdi sonuçlarına katlanmak zorunda.",
+  "de": "Er muss jetzt die Konsequenzen tragen."
+ },
+ "fall flat": {
+  "en": "The joke fell flat.",
+  "tr": "Şaka tutmadı.",
+  "de": "Der Witz ging daneben."
+ },
+ "fit as a fiddle": {
+  "en": "My grandfather is fit as a fiddle.",
+  "tr": "Dedem çok dinç.",
+  "de": "Mein Großvater ist kerngesund."
+ },
+ "flesh and blood": {
+  "en": "He is my own flesh and blood.",
+  "tr": "O benim öz kanımdan.",
+  "de": "Er ist mein eigen Fleisch und Blut."
+ },
+ "get out of hand": {
+  "en": "The party got out of hand.",
+  "tr": "Parti kontrolden çıktı.",
+  "de": "Die Party geriet außer Kontrolle."
+ },
+ "get the hang of": {
+  "en": "You will get the hang of it soon.",
+  "tr": "Yakında işin püf noktasını öğrenirsin.",
+  "de": "Du hast den Dreh bald raus."
+ },
+ "give someone the cold shoulder": {
+  "en": "She gave me the cold shoulder.",
+  "tr": "Bana soğuk davrandı.",
+  "de": "Sie zeigte mir die kalte Schulter."
+ },
+ "go back to the drawing board": {
+  "en": "The plan failed, so back to the drawing board.",
+  "tr": "Plan başarısız oldu, baştan planlayalım.",
+  "de": "Der Plan scheiterte, also nochmal von vorn."
+ },
+ "go with the flow": {
+  "en": "I just go with the flow.",
+  "tr": "Ben sadece akışına bırakırım.",
+  "de": "Ich schwimme einfach mit dem Strom."
+ },
+ "hang in there": {
+  "en": "Hang in there, it gets better.",
+  "tr": "Dayan, düzelecek.",
+  "de": "Halte durch, es wird besser."
+ },
+ "have a sweet tooth": {
+  "en": "I have a sweet tooth.",
+  "tr": "Tatlıya düşkünüm.",
+  "de": "Ich bin eine Naschkatze."
+ },
+ "heard it through the grapevine": {
+  "en": "I heard it through the grapevine.",
+  "tr": "Bunu kulaktan duydum.",
+  "de": "Ich habe es auf Umwegen gehört."
+ },
+ "hit the jackpot": {
+  "en": "We hit the jackpot with this house.",
+  "tr": "Bu evle büyük ikramiyeyi kazandık.",
+  "de": "Mit diesem Haus haben wir das große Los gezogen."
+ },
+ "in hot water": {
+  "en": "He is in hot water with his boss.",
+  "tr": "Patronuyla başı dertte.",
+  "de": "Er steckt bei seinem Chef in Teufels Küche."
+ },
+ "in the same boat": {
+  "en": "We are all in the same boat.",
+  "tr": "Hepimiz aynı durumdayız.",
+  "de": "Wir sitzen alle im selben Boot."
+ },
+ "it takes two to tango": {
+  "en": "It takes two to tango.",
+  "tr": "Kabahat ikisinde de.",
+  "de": "Zum Streiten gehören immer zwei."
+ },
+ "keep your chin up": {
+  "en": "Keep your chin up, my friend.",
+  "tr": "Başını dik tut dostum.",
+  "de": "Kopf hoch, mein Freund."
+ },
+ "leave no stone unturned": {
+  "en": "They left no stone unturned.",
+  "tr": "Her yolu denediler.",
+  "de": "Sie ließen nichts unversucht."
+ },
+ "let sleeping dogs lie": {
+  "en": "Let sleeping dogs lie.",
+  "tr": "Uyuyan yılanın kuyruğuna basma.",
+  "de": "Weck keine schlafenden Hunde."
+ },
+ "light at the end of the tunnel": {
+  "en": "I finally see light at the end of the tunnel.",
+  "tr": "Sonunda bir umut ışığı görüyorum.",
+  "de": "Ich sehe endlich Licht am Ende des Tunnels."
+ },
+ "lose your temper": {
+  "en": "He lost his temper at the meeting.",
+  "tr": "Toplantıda sinirlendi.",
+  "de": "Er verlor bei der Besprechung die Beherrschung."
+ },
+ "make a long story short": {
+  "en": "To make a long story short, we won.",
+  "tr": "Uzun lafın kısası, kazandık.",
+  "de": "Um es kurz zu machen: Wir haben gewonnen."
+ },
+ "make up your mind": {
+  "en": "Please make up your mind.",
+  "tr": "Lütfen karar ver.",
+  "de": "Bitte entscheide dich."
+ },
+ "method to the madness": {
+  "en": "There is method to his madness.",
+  "tr": "Çılgınlığının bir mantığı var.",
+  "de": "Sein Wahnsinn hat Methode."
+ },
+ "money does not grow on trees": {
+  "en": "Money does not grow on trees.",
+  "tr": "Para ağaçta bitmez.",
+  "de": "Geld wächst nicht auf Bäumen."
+ },
+ "no pain no gain": {
+  "en": "No pain, no gain.",
+  "tr": "Emek olmadan kazanç olmaz.",
+  "de": "Ohne Fleiß kein Preis."
+ },
+ "not my cup of tea": {
+  "en": "Horror films are not my cup of tea.",
+  "tr": "Korku filmleri bana göre değil.",
+  "de": "Horrorfilme sind nicht mein Fall."
+ },
+ "off the record": {
+  "en": "This is off the record.",
+  "tr": "Bu gayriresmi.",
+  "de": "Das ist inoffiziell."
+ },
+ "on cloud nine": {
+  "en": "She is on cloud nine.",
+  "tr": "Mutluluktan uçuyor.",
+  "de": "Sie ist im siebten Himmel."
+ },
+ "on the ball": {
+  "en": "The new manager is on the ball.",
+  "tr": "Yeni müdür işini biliyor.",
+  "de": "Der neue Manager ist auf Zack."
+ },
+ "once and for all": {
+  "en": "Let's settle this once and for all.",
+  "tr": "Bunu kesin olarak halledelim.",
+  "de": "Klären wir das ein für alle Mal."
+ },
+ "out of sight out of mind": {
+  "en": "Out of sight, out of mind.",
+  "tr": "Gözden ırak, gönülden ırak.",
+  "de": "Aus den Augen, aus dem Sinn."
+ },
+ "over the moon": {
+  "en": "They were over the moon about the baby.",
+  "tr": "Bebek için çok mutluydular.",
+  "de": "Sie waren überglücklich wegen des Babys."
+ },
+ "pay through the nose": {
+  "en": "We paid through the nose for the room.",
+  "tr": "Oda için fahiş fiyat ödedik.",
+  "de": "Wir haben uns für das Zimmer dumm und dämlich gezahlt."
+ },
+ "play it by ear": {
+  "en": "We will play it by ear.",
+  "tr": "Duruma göre karar vereceğiz.",
+  "de": "Wir entscheiden spontan."
+ },
+ "pull yourself together": {
+  "en": "Pull yourself together and go on.",
+  "tr": "Kendini toparla ve devam et.",
+  "de": "Reiß dich zusammen und mach weiter."
+ },
+ "put your foot down": {
+  "en": "Mom put her foot down.",
+  "tr": "Annem sert davrandı.",
+  "de": "Mama sprach ein Machtwort."
+ },
+ "rain cats and dogs": {
+  "en": "It is raining cats and dogs.",
+  "tr": "Bardaktan boşanırcasına yağıyor.",
+  "de": "Es regnet in Strömen."
+ },
+ "rock the boat": {
+  "en": "Please do not rock the boat.",
+  "tr": "Lütfen dengeyi bozma.",
+  "de": "Bitte stifte keine Unruhe."
+ },
+ "run out of steam": {
+  "en": "He ran out of steam after an hour.",
+  "tr": "Bir saat sonra gücü tükendi.",
+  "de": "Ihm ging nach einer Stunde die Puste aus."
+ },
+ "save for a rainy day": {
+  "en": "Save some money for a rainy day.",
+  "tr": "Kara gün için biraz para biriktir.",
+  "de": "Spar etwas Geld für schlechte Zeiten."
+ },
+ "sleep on it": {
+  "en": "Let me sleep on it.",
+  "tr": "Bir düşüneyim.",
+  "de": "Lass mich eine Nacht darüber schlafen."
+ },
+ "speak of the devil": {
+  "en": "Speak of the devil, here he comes.",
+  "tr": "Lafı olmaz, işte geliyor.",
+  "de": "Wenn man vom Teufel spricht, da kommt er."
+ },
+ "stick to your guns": {
+  "en": "He stuck to his guns.",
+  "tr": "Fikrinde ısrar etti.",
+  "de": "Er blieb bei seiner Meinung."
+ },
+ "take with a grain of salt": {
+  "en": "Take his story with a grain of salt.",
+  "tr": "Onun hikayesini şüpheyle karşıla.",
+  "de": "Genieße seine Geschichte mit Vorsicht."
+ },
+ "the whole nine yards": {
+  "en": "They gave us the whole nine yards.",
+  "tr": "Bize eksiksiz her şeyi sundular.",
+  "de": "Sie boten uns das volle Programm."
+ },
+ "through thick and thin": {
+  "en": "We stayed together through thick and thin.",
+  "tr": "İyi günde kötü günde birlikte kaldık.",
+  "de": "Wir hielten durch dick und dünn zusammen."
+ },
+ "tip of the iceberg": {
+  "en": "This is just the tip of the iceberg.",
+  "tr": "Bu buzdağının sadece görünen kısmı.",
+  "de": "Das ist nur die Spitze des Eisbergs."
+ },
+ "to be on the safe side": {
+  "en": "Take an umbrella to be on the safe side.",
+  "tr": "Garanti olsun diye şemsiye al.",
+  "de": "Nimm sicherheitshalber einen Schirm mit."
+ },
+ "tongue in cheek": {
+  "en": "His comment was tongue in cheek.",
+  "tr": "Yorumu alaycı biçimdeydi.",
+  "de": "Seine Bemerkung war ironisch gemeint."
+ },
+ "touch and go": {
+  "en": "It was touch and go for a while.",
+  "tr": "Bir süre iş kıl payı belirsizdi.",
+  "de": "Es stand eine Weile auf der Kippe."
+ },
+ "turn over a new leaf": {
+  "en": "He turned over a new leaf.",
+  "tr": "Yeni bir sayfa açtı.",
+  "de": "Er schlug ein neues Kapitel auf."
+ },
+ "twist someone's arm": {
+  "en": "You twisted my arm, I will come.",
+  "tr": "Beni ikna ettin, geleceğim.",
+  "de": "Du hast mich breitgeschlagen, ich komme."
+ },
+ "under the table": {
+  "en": "He was paid under the table.",
+  "tr": "Ona el altından ödeme yapıldı.",
+  "de": "Er wurde unter dem Tisch bezahlt."
+ },
+ "up to you": {
+  "en": "It is up to you.",
+  "tr": "Sana kalmış.",
+  "de": "Das liegt bei dir."
+ },
+ "walk on air": {
+  "en": "She was walking on air.",
+  "tr": "Havalarda yürüyordu.",
+  "de": "Sie schwebte auf Wolken."
+ },
+ "water under the bridge": {
+  "en": "That is water under the bridge.",
+  "tr": "O geçmişte kaldı.",
+  "de": "Das ist Schnee von gestern."
+ },
+ "wrap your head around": {
+  "en": "I cannot wrap my head around it.",
+  "tr": "Bunu kafamda alamıyorum.",
+  "de": "Ich kann es mir nicht vorstellen."
+ },
+ "you cannot judge a book by its cover": {
+  "en": "You cannot judge a book by its cover.",
+  "tr": "Kitap kapağına bakıp yargılanmaz.",
+  "de": "Man soll ein Buch nicht nach seinem Umschlag beurteilen."
+ },
  "eavesdrop": {
   "en": "He eavesdrops on our talk.",
   "tr": "Konuşmamızı gizlice dinler.",
@@ -26962,6 +27582,176 @@
   "en": "She gave an impromptu speech.",
   "tr": "O hazırlıksız bir konuşma yaptı.",
   "de": "Sie hielt eine spontane Rede."
+ },
+ "acclimate": {
+  "en": "It takes time to acclimate to the heat.",
+  "tr": "Sıcağa alışmak zaman alır.",
+  "de": "Es dauert, sich an die Hitze zu akklimatisieren."
+ },
+ "acrimony": {
+  "en": "The debate ended in acrimony.",
+  "tr": "Tartışma hırçınlıkla bitti.",
+  "de": "Die Debatte endete in Bitterkeit."
+ },
+ "affliction": {
+  "en": "Hunger is a terrible affliction.",
+  "tr": "Açlık korkunç bir dert.",
+  "de": "Hunger ist ein schreckliches Leiden."
+ },
+ "ascribe": {
+  "en": "They ascribe the success to luck.",
+  "tr": "Başarıyı şansa atfediyorlar.",
+  "de": "Sie schreiben den Erfolg dem Glück zu."
+ },
+ "awe": {
+  "en": "We stood in awe of the mountain.",
+  "tr": "Dağın karşısında hayranlıkla durduk.",
+  "de": "Wir standen ehrfürchtig vor dem Berg."
+ },
+ "bashful": {
+  "en": "The bashful boy looked down.",
+  "tr": "Utangaç çocuk aşağı baktı.",
+  "de": "Der schüchterne Junge sah zu Boden."
+ },
+ "bask": {
+  "en": "Lizards bask on the warm rocks.",
+  "tr": "Kertenkeleler sıcak kayalarda güneşlenir.",
+  "de": "Eidechsen sonnen sich auf den warmen Steinen."
+ },
+ "contemptuous": {
+  "en": "He gave a contemptuous look.",
+  "tr": "Küçümseyen bir bakış attı.",
+  "de": "Er warf einen verächtlichen Blick."
+ },
+ "despotic": {
+  "en": "The despotic ruler was feared.",
+  "tr": "Zorba hükümdardan korkuluyordu.",
+  "de": "Der despotische Herrscher wurde gefürchtet."
+ },
+ "ferocious": {
+  "en": "A ferocious dog guarded the gate.",
+  "tr": "Yırtıcı bir köpek kapıyı bekliyordu.",
+  "de": "Ein wilder Hund bewachte das Tor."
+ },
+ "foray": {
+  "en": "The firm made a foray into Asia.",
+  "tr": "Şirket Asya'ya bir akın yaptı.",
+  "de": "Die Firma wagte einen Vorstoß nach Asien."
+ },
+ "grotesque": {
+  "en": "The mask had a grotesque face.",
+  "tr": "Maskenin grotesk bir yüzü vardı.",
+  "de": "Die Maske hatte ein groteskes Gesicht."
+ },
+ "hedonism": {
+  "en": "Hedonism seeks pleasure above all.",
+  "tr": "Hazcılık her şeyden önce zevki arar.",
+  "de": "Hedonismus sucht Vergnügen über alles."
+ },
+ "iconic": {
+  "en": "It is an iconic building.",
+  "tr": "Simge niteliğinde bir bina.",
+  "de": "Es ist ein ikonisches Gebäude."
+ },
+ "innocuous": {
+  "en": "The remark seemed innocuous.",
+  "tr": "Söz zararsız görünüyordu.",
+  "de": "Die Bemerkung schien harmlos."
+ },
+ "insurmountable": {
+  "en": "The problem seemed insurmountable.",
+  "tr": "Sorun aşılamaz görünüyordu.",
+  "de": "Das Problem schien unüberwindbar."
+ },
+ "intrepid": {
+  "en": "The intrepid explorer crossed the desert.",
+  "tr": "Gözü pek kaşif çölü geçti.",
+  "de": "Der unerschrockene Forscher durchquerte die Wüste."
+ },
+ "irrevocable": {
+  "en": "The decision is irrevocable.",
+  "tr": "Karar geri alınamaz.",
+  "de": "Die Entscheidung ist unwiderruflich."
+ },
+ "judicious": {
+  "en": "She made a judicious choice.",
+  "tr": "Sağduyulu bir seçim yaptı.",
+  "de": "Sie traf eine kluge Wahl."
+ },
+ "laborious": {
+  "en": "It was a laborious task.",
+  "tr": "Zahmetli bir işti.",
+  "de": "Es war eine mühsame Aufgabe."
+ },
+ "lackluster": {
+  "en": "It was a lackluster performance.",
+  "tr": "Sönük bir performanstı.",
+  "de": "Es war eine glanzlose Leistung."
+ },
+ "nomadic": {
+  "en": "They lead a nomadic life.",
+  "tr": "Göçebe bir hayat sürüyorlar.",
+  "de": "Sie führen ein nomadisches Leben."
+ },
+ "onerous": {
+  "en": "The rules are onerous.",
+  "tr": "Kurallar ağır.",
+  "de": "Die Regeln sind beschwerlich."
+ },
+ "proliferate": {
+  "en": "Fake news can proliferate online.",
+  "tr": "Sahte haberler internette hızla çoğalabilir.",
+  "de": "Falschmeldungen können sich online schnell vermehren."
+ },
+ "punitive": {
+  "en": "The country faced punitive tariffs.",
+  "tr": "Ülke cezalandırıcı gümrük vergileriyle karşılaştı.",
+  "de": "Das Land sah sich Strafzöllen gegenüber."
+ },
+ "quell": {
+  "en": "Police tried to quell the riot.",
+  "tr": "Polis isyanı bastırmaya çalıştı.",
+  "de": "Die Polizei versuchte, den Aufruhr zu unterdrücken."
+ },
+ "reclusive": {
+  "en": "He is a reclusive writer.",
+  "tr": "Münzevi bir yazar.",
+  "de": "Er ist ein zurückgezogener Schriftsteller."
+ },
+ "reiterate": {
+  "en": "Let me reiterate the main point.",
+  "tr": "Ana noktayı yinelememe izin ver.",
+  "de": "Lass mich den Hauptpunkt wiederholen."
+ },
+ "repercussion": {
+  "en": "The decision had serious repercussions.",
+  "tr": "Karar ciddi sonuçlar doğurdu.",
+  "de": "Die Entscheidung hatte ernste Folgen."
+ },
+ "staunch": {
+  "en": "She is a staunch supporter.",
+  "tr": "O sadık bir destekçi.",
+  "de": "Sie ist eine standhafte Unterstützerin."
+ },
+ "stringent": {
+  "en": "The rules are very stringent.",
+  "tr": "Kurallar çok sıkı.",
+  "de": "Die Regeln sind sehr streng."
+ },
+ "unscrupulous": {
+  "en": "An unscrupulous seller cheated them.",
+  "tr": "Vicdansız bir satıcı onları kandırdı.",
+  "de": "Ein skrupelloser Verkäufer betrog sie."
+ },
+ "valiant": {
+  "en": "He made a valiant effort.",
+  "tr": "Yiğitçe bir çaba gösterdi.",
+  "de": "Er unternahm einen tapferen Versuch."
+ },
+ "vindictive": {
+  "en": "She became vindictive after the divorce.",
+  "tr": "Boşanmadan sonra kinci oldu.",
+  "de": "Nach der Scheidung wurde sie rachsüchtig."
  },
  "tacit": {
   "en": "There is a tacit agreement.",
@@ -32852,6 +33642,496 @@
   "de": "Pass auf dich auf!",
   "es": "¡Cuídate!",
   "fr": "Prends soin de toi !"
+ },
+ "can i get a refill?": {
+  "en": "Sure, one moment.",
+  "tr": "Tabii, bir saniye.",
+  "de": "Klar, einen Moment."
+ },
+ "i would like it medium, please.": {
+  "en": "Certainly, sir.",
+  "tr": "Tabii efendim.",
+  "de": "Gern, mein Herr."
+ },
+ "does this dish contain nuts?": {
+  "en": "No, it is nut free.",
+  "tr": "Hayır, fındık içermiyor.",
+  "de": "Nein, es ist nussfrei."
+ },
+ "we are just looking, thanks.": {
+  "en": "Let me know if you need help.",
+  "tr": "Yardım gerekirse haber verin.",
+  "de": "Sagen Sie Bescheid, wenn Sie Hilfe brauchen."
+ },
+ "do you have this in a larger size?": {
+  "en": "Let me check the back.",
+  "tr": "Arkaya bakayım.",
+  "de": "Ich schaue im Lager nach."
+ },
+ "can i try this on?": {
+  "en": "The fitting room is over there.",
+  "tr": "Deneme kabini şurada.",
+  "de": "Die Umkleide ist dort drüben."
+ },
+ "it does not fit me.": {
+  "en": "Would you like another size?",
+  "tr": "Başka bir beden ister misiniz?",
+  "de": "Möchten Sie eine andere Größe?"
+ },
+ "is there a discount on this?": {
+  "en": "Yes, twenty percent off.",
+  "tr": "Evet, yüzde yirmi indirimli.",
+  "de": "Ja, zwanzig Prozent Rabatt."
+ },
+ "i would like to return this.": {
+  "en": "Do you have the receipt?",
+  "tr": "Fişiniz var mı?",
+  "de": "Haben Sie den Kassenbon?"
+ },
+ "do you deliver to my address?": {
+  "en": "Yes, within two days.",
+  "tr": "Evet, iki gün içinde.",
+  "de": "Ja, innerhalb von zwei Tagen."
+ },
+ "i have a reservation under yilmaz.": {
+  "en": "Let me check, please.",
+  "tr": "Bir bakayım lütfen.",
+  "de": "Ich schaue nach, bitte."
+ },
+ "could you wake me up at seven?": {
+  "en": "Certainly, I will set a call.",
+  "tr": "Tabii, arama ayarlarım.",
+  "de": "Gern, ich stelle einen Weckruf ein."
+ },
+ "the air conditioner is not working.": {
+  "en": "I will send someone right away.",
+  "tr": "Hemen birini gönderiyorum.",
+  "de": "Ich schicke sofort jemanden."
+ },
+ "how do i get to the station?": {
+  "en": "Go straight and turn left.",
+  "tr": "Dümdüz git ve sola dön.",
+  "de": "Gehen Sie geradeaus und biegen Sie links ab."
+ },
+ "which bus goes to the airport?": {
+  "en": "Take number ninety-one.",
+  "tr": "Doksan bir numaralıya bin.",
+  "de": "Nehmen Sie die Nummer einundneunzig."
+ },
+ "does this train stop at ankara?": {
+  "en": "Yes, at ten past six.",
+  "tr": "Evet, altıyı on geçe.",
+  "de": "Ja, um zehn nach sechs."
+ },
+ "i think i am lost.": {
+  "en": "Where are you trying to go?",
+  "tr": "Nereye gitmeye çalışıyorsun?",
+  "de": "Wohin willst du denn?"
+ },
+ "could you show me on the map?": {
+  "en": "Sure, we are here.",
+  "tr": "Tabii, biz buradayız.",
+  "de": "Klar, wir sind hier."
+ },
+ "my luggage did not arrive.": {
+  "en": "Please fill in this form.",
+  "tr": "Lütfen bu formu doldurun.",
+  "de": "Bitte füllen Sie dieses Formular aus."
+ },
+ "what time does the museum close?": {
+  "en": "At six in the evening.",
+  "tr": "Akşam altıda.",
+  "de": "Um sechs Uhr abends."
+ },
+ "i am allergic to penicillin.": {
+  "en": "Thank you for telling me.",
+  "tr": "Söylediğin için teşekkürler.",
+  "de": "Danke, dass du es mir sagst."
+ },
+ "how long have you had these symptoms?": {
+  "en": "Since three days ago.",
+  "tr": "Üç gündür.",
+  "de": "Seit drei Tagen."
+ },
+ "take this twice a day after meals.": {
+  "en": "Okay, I understand.",
+  "tr": "Tamam, anladım.",
+  "de": "Okay, ich verstehe."
+ },
+ "could you speak more slowly?": {
+  "en": "Of course, sorry.",
+  "tr": "Tabii, kusura bakmayın.",
+  "de": "Natürlich, Entschuldigung."
+ },
+ "i did not catch that.": {
+  "en": "I said it is Tuesday.",
+  "tr": "Salı dedim.",
+  "de": "Ich sagte, es ist Dienstag."
+ },
+ "what does this word mean?": {
+  "en": "It means \"friend\".",
+  "tr": "\"Arkadaş\" demek.",
+  "de": "Es bedeutet \"Freund\"."
+ },
+ "could you spell that, please?": {
+  "en": "Sure, J-A-N-E.",
+  "tr": "Tabii, J-A-N-E.",
+  "de": "Klar, J-A-N-E."
+ },
+ "hold on a second.": {
+  "en": "Take your time.",
+  "tr": "Acele etme.",
+  "de": "Lass dir Zeit."
+ },
+ "i will call you back.": {
+  "en": "Okay, talk later.",
+  "tr": "Tamam, sonra konuşuruz.",
+  "de": "Okay, bis später."
+ },
+ "can i leave a message?": {
+  "en": "Sure, go ahead.",
+  "tr": "Tabii, buyurun.",
+  "de": "Klar, sprechen Sie."
+ },
+ "do you have wi-fi here?": {
+  "en": "Yes, the password is on the wall.",
+  "tr": "Evet, şifre duvarda.",
+  "de": "Ja, das Passwort steht an der Wand."
+ },
+ "the connection is very slow.": {
+  "en": "Let me restart the router.",
+  "tr": "Modemi yeniden başlatayım.",
+  "de": "Ich starte den Router neu."
+ },
+ "i forgot my password.": {
+  "en": "Click on \"reset password\".",
+  "tr": "\"Şifreyi sıfırla\"ya tıkla.",
+  "de": "Klick auf \"Passwort zurücksetzen\"."
+ },
+ "let's meet at the entrance.": {
+  "en": "Sounds good, see you there.",
+  "tr": "Olur, orada görüşürüz.",
+  "de": "Klingt gut, bis dort."
+ },
+ "are you free this weekend?": {
+  "en": "Yes, what do you have in mind?",
+  "tr": "Evet, aklında ne var?",
+  "de": "Ja, was hast du vor?"
+ },
+ "i am running a bit late.": {
+  "en": "No worries, we will wait.",
+  "tr": "Sorun değil, bekleriz.",
+  "de": "Keine Sorge, wir warten."
+ },
+ "sorry to keep you waiting.": {
+  "en": "It is okay.",
+  "tr": "Sorun değil.",
+  "de": "Schon gut."
+ },
+ "i am on my way.": {
+  "en": "Great, see you soon.",
+  "tr": "Harika, yakında görüşürüz.",
+  "de": "Super, bis gleich."
+ },
+ "it is on me.": {
+  "en": "Thank you, that is kind.",
+  "tr": "Teşekkürler, çok naziksin.",
+  "de": "Danke, das ist nett."
+ },
+ "i am sorry for your loss.": {
+  "en": "Thank you for your support.",
+  "tr": "Desteğin için teşekkürler.",
+  "de": "Danke für deine Unterstützung."
+ },
+ "get well soon.": {
+  "en": "Thank you, I feel better.",
+  "tr": "Teşekkürler, daha iyiyim.",
+  "de": "Danke, mir geht es besser."
+ },
+ "good luck with the exam.": {
+  "en": "I will need it.",
+  "tr": "Buna ihtiyacım olacak.",
+  "de": "Das werde ich brauchen."
+ },
+ "happy birthday to you!": {
+  "en": "Thank you so much!",
+  "tr": "Çok teşekkür ederim!",
+  "de": "Vielen Dank!"
+ },
+ "help yourself.": {
+  "en": "Thanks, it looks delicious.",
+  "tr": "Teşekkürler, çok lezzetli görünüyor.",
+  "de": "Danke, das sieht lecker aus."
+ },
+ "i am full, thank you.": {
+  "en": "Are you sure?",
+  "tr": "Emin misin?",
+  "de": "Bist du sicher?"
+ },
+ "it was nice meeting you.": {
+  "en": "Likewise, see you again.",
+  "tr": "Bende, tekrar görüşürüz.",
+  "de": "Ganz meinerseits, bis bald."
+ },
+ "what do you do for a living?": {
+  "en": "I am a teacher.",
+  "tr": "Öğretmenim.",
+  "de": "Ich bin Lehrer."
+ },
+ "where are you from originally?": {
+  "en": "I am from Izmir.",
+  "tr": "İzmirliyim.",
+  "de": "Ich komme aus Izmir."
+ },
+ "do you have any siblings?": {
+  "en": "Yes, one sister.",
+  "tr": "Evet, bir kız kardeşim.",
+  "de": "Ja, eine Schwester."
+ },
+ "what are your hobbies?": {
+  "en": "I like painting and swimming.",
+  "tr": "Resim yapmayı ve yüzmeyi severim.",
+  "de": "Ich male gern und schwimme gern."
+ },
+ "what are you up to?": {
+  "en": "Nothing much, just relaxing.",
+  "tr": "Pek bir şey değil, dinleniyorum.",
+  "de": "Nicht viel, ich entspanne nur."
+ },
+ "i have a lot on my plate.": {
+  "en": "Do you need any help?",
+  "tr": "Yardıma ihtiyacın var mı?",
+  "de": "Brauchst du Hilfe?"
+ },
+ "can you give me a hand?": {
+  "en": "Sure, what do you need?",
+  "tr": "Tabii, neye ihtiyacın var?",
+  "de": "Klar, was brauchst du?"
+ },
+ "could you do me a favor?": {
+  "en": "Of course, what is it?",
+  "tr": "Tabii, nedir?",
+  "de": "Natürlich, was ist es?"
+ },
+ "thanks a lot for your help.": {
+  "en": "Anytime.",
+  "tr": "Her zaman.",
+  "de": "Jederzeit."
+ },
+ "i appreciate it.": {
+  "en": "It was nothing.",
+  "tr": "Bir şey değil.",
+  "de": "Das war doch nichts."
+ },
+ "excuse me, may i pass?": {
+  "en": "Sure, go ahead.",
+  "tr": "Tabii, buyurun.",
+  "de": "Klar, bitte."
+ },
+ "pardon me.": {
+  "en": "No problem.",
+  "tr": "Sorun değil.",
+  "de": "Kein Problem."
+ },
+ "i beg your pardon?": {
+  "en": "I said hello.",
+  "tr": "Merhaba dedim.",
+  "de": "Ich sagte hallo."
+ },
+ "that is not what i meant.": {
+  "en": "Oh, I misunderstood.",
+  "tr": "Ah, yanlış anlamışım.",
+  "de": "Oh, ich habe es falsch verstanden."
+ },
+ "i totally agree with you.": {
+  "en": "I am glad we think alike.",
+  "tr": "Aynı düşündüğümüze sevindim.",
+  "de": "Schön, dass wir gleich denken."
+ },
+ "i am not sure about that.": {
+  "en": "Let's check it together.",
+  "tr": "Birlikte kontrol edelim.",
+  "de": "Lass uns das zusammen prüfen."
+ },
+ "you have a point there.": {
+  "en": "Thanks for understanding.",
+  "tr": "Anladığın için teşekkürler.",
+  "de": "Danke für dein Verständnis."
+ },
+ "it depends.": {
+  "en": "On what?",
+  "tr": "Neye göre?",
+  "de": "Worauf?"
+ },
+ "no way!": {
+  "en": "Yes, it is true.",
+  "tr": "Evet, doğru.",
+  "de": "Doch, es ist wahr."
+ },
+ "you must be joking.": {
+  "en": "I am serious.",
+  "tr": "Ciddiyim.",
+  "de": "Ich meine es ernst."
+ },
+ "don't worry about it.": {
+  "en": "Thanks, I feel better.",
+  "tr": "Teşekkürler, daha iyi hissediyorum.",
+  "de": "Danke, ich fühle mich besser."
+ },
+ "it is a long story.": {
+  "en": "I have time.",
+  "tr": "Vaktim var.",
+  "de": "Ich habe Zeit."
+ },
+ "what a coincidence!": {
+  "en": "I was thinking about you.",
+  "tr": "Seni düşünüyordum.",
+  "de": "Ich habe gerade an dich gedacht."
+ },
+ "i am really looking forward to it.": {
+  "en": "Me too, it will be fun.",
+  "tr": "Ben de, eğlenceli olacak.",
+  "de": "Ich auch, es wird lustig."
+ },
+ "i can not wait!": {
+  "en": "Only two more days.",
+  "tr": "Sadece iki gün kaldı.",
+  "de": "Nur noch zwei Tage."
+ },
+ "i am so tired today.": {
+  "en": "Get some rest.",
+  "tr": "Biraz dinlen.",
+  "de": "Ruh dich etwas aus."
+ },
+ "i could use some sleep.": {
+  "en": "Go to bed early tonight.",
+  "tr": "Bu gece erken yat.",
+  "de": "Geh heute früh ins Bett."
+ },
+ "i am starving!": {
+  "en": "Let's order pizza.",
+  "tr": "Hadi pizza söyleyelim.",
+  "de": "Lass uns Pizza bestellen."
+ },
+ "i am dying for a coffee.": {
+  "en": "There is a cafe nearby.",
+  "tr": "Yakında bir kafe var.",
+  "de": "In der Nähe gibt es ein Café."
+ },
+ "it is freezing outside.": {
+  "en": "Wear your coat.",
+  "tr": "Montunu giy.",
+  "de": "Zieh deinen Mantel an."
+ },
+ "it is boiling hot today.": {
+  "en": "Let's go to the beach.",
+  "tr": "Hadi plaja gidelim.",
+  "de": "Lass uns an den Strand gehen."
+ },
+ "it looks like it is going to rain.": {
+  "en": "Take an umbrella.",
+  "tr": "Şemsiye al.",
+  "de": "Nimm einen Regenschirm mit."
+ },
+ "what is the forecast for tomorrow?": {
+  "en": "Sunny and warm.",
+  "tr": "Güneşli ve ılık.",
+  "de": "Sonnig und warm."
+ },
+ "i am saving up for a trip.": {
+  "en": "Where are you going?",
+  "tr": "Nereye gidiyorsun?",
+  "de": "Wohin fährst du?"
+ },
+ "i am on a diet.": {
+  "en": "Then skip the dessert.",
+  "tr": "O zaman tatlıyı geç.",
+  "de": "Dann lass den Nachtisch weg."
+ },
+ "i work out three times a week.": {
+  "en": "That is great.",
+  "tr": "Bu harika.",
+  "de": "Das ist toll."
+ },
+ "i am learning to cook.": {
+  "en": "What can you make?",
+  "tr": "Neler yapabiliyorsun?",
+  "de": "Was kannst du kochen?"
+ },
+ "i am getting used to it.": {
+  "en": "It takes time.",
+  "tr": "Zaman alır.",
+  "de": "Das braucht Zeit."
+ },
+ "i am new here.": {
+  "en": "Welcome!",
+  "tr": "Hoş geldin!",
+  "de": "Willkommen!"
+ },
+ "please make yourself comfortable.": {
+  "en": "Thank you, I will.",
+  "tr": "Teşekkürler, bakarım.",
+  "de": "Danke, mache ich."
+ },
+ "do you mind if i open the window?": {
+  "en": "Not at all.",
+  "tr": "Hiç değil.",
+  "de": "Überhaupt nicht."
+ },
+ "would you mind turning down the music?": {
+  "en": "Sorry, of course.",
+  "tr": "Pardon, tabii.",
+  "de": "Entschuldigung, natürlich."
+ },
+ "that is none of your business.": {
+  "en": "I was just asking.",
+  "tr": "Sadece soruyordum.",
+  "de": "Ich habe nur gefragt."
+ },
+ "i have changed my mind.": {
+  "en": "Why is that?",
+  "tr": "Neden?",
+  "de": "Wieso?"
+ },
+ "as far as i know, it starts at nine.": {
+  "en": "Thanks for the info.",
+  "tr": "Bilgi için teşekkürler.",
+  "de": "Danke für die Info."
+ },
+ "let me know if anything changes.": {
+  "en": "I will keep you posted.",
+  "tr": "Sana haber veririm.",
+  "de": "Ich halte dich auf dem Laufenden."
+ },
+ "i will keep my fingers crossed.": {
+  "en": "Thank you!",
+  "tr": "Teşekkürler!",
+  "de": "Danke!"
+ },
+ "nice to see you again.": {
+  "en": "You too!",
+  "tr": "Sana da!",
+  "de": "Dir auch!"
+ },
+ "say hi to your family.": {
+  "en": "I will, thanks.",
+  "tr": "Söylerim, sağ ol.",
+  "de": "Mache ich, danke."
+ },
+ "drive carefully.": {
+  "en": "I will, do not worry.",
+  "tr": "Sürerim, merak etme.",
+  "de": "Mache ich, keine Sorge."
+ },
+ "text me when you get home.": {
+  "en": "Okay, goodnight.",
+  "tr": "Tamam, iyi geceler.",
+  "de": "Okay, gute Nacht."
+ },
+ "sleep tight.": {
+  "en": "You too, sweet dreams.",
+  "tr": "Sana da, tatlı rüyalar.",
+  "de": "Du auch, träum schön."
  },
  "abroad": {
   "en": "She studied abroad for two years.",

@@ -50261,5 +50261,1541 @@
   "en": "library card",
   "de": "Bibliotheksausweis",
   "level": "B1"
+ },
+ {
+  "tr": "buzları eritmek",
+  "en": "break the ice",
+  "de": "das Eis brechen",
+  "level": "C1"
+ },
+ {
+  "tr": "çocuk oyuncağı",
+  "en": "piece of cake",
+  "de": "ein Kinderspiel",
+  "level": "C1"
+ },
+ {
+  "tr": "kırk yılda bir",
+  "en": "once in a blue moon",
+  "de": "alle Jubeljahre",
+  "level": "C1"
+ },
+ {
+  "tr": "tam isabet etmek",
+  "en": "hit the nail on the head",
+  "de": "den Nagel auf den Kopf treffen",
+  "level": "C1"
+ },
+ {
+  "tr": "keyifsiz",
+  "en": "under the weather",
+  "de": "nicht ganz auf der Höhe",
+  "level": "C1"
+ },
+ {
+  "tr": "baklayı ağzından çıkarmak",
+  "en": "spill the beans",
+  "de": "die Katze aus dem Sack lassen",
+  "level": "C1"
+ },
+ {
+  "tr": "çok pahalıya mal olmak",
+  "en": "cost an arm and a leg",
+  "de": "ein Vermögen kosten",
+  "level": "C1"
+ },
+ {
+  "tr": "sırrı ifşa etmek",
+  "en": "let the cat out of the bag",
+  "de": "ein Geheimnis ausplaudern",
+  "level": "C1"
+ },
+ {
+  "tr": "dişini sıkmak",
+  "en": "bite the bullet",
+  "de": "in den sauren Apfel beißen",
+  "level": "C1"
+ },
+ {
+  "tr": "paydos etmek",
+  "en": "call it a day",
+  "de": "Feierabend machen",
+  "level": "C1"
+ },
+ {
+  "tr": "işi savsaklamak",
+  "en": "cut corners",
+  "de": "an der falschen Stelle sparen",
+  "level": "C1"
+ },
+ {
+  "tr": "bardağı taşıran son damla",
+  "en": "the last straw",
+  "de": "der letzte Tropfen",
+  "level": "C1"
+ },
+ {
+  "tr": "kararsız",
+  "en": "on the fence",
+  "de": "unentschlossen",
+  "level": "C1"
+ },
+ {
+  "tr": "durup dururken",
+  "en": "out of the blue",
+  "de": "aus heiterem Himmel",
+  "level": "C1"
+ },
+ {
+  "tr": "genel kural",
+  "en": "rule of thumb",
+  "de": "Faustregel",
+  "level": "C1"
+ },
+ {
+  "tr": "doğal kabul etmek",
+  "en": "take it for granted",
+  "de": "als selbstverständlich ansehen",
+  "level": "C1"
+ },
+ {
+  "tr": "genel olarak",
+  "en": "by and large",
+  "de": "im Großen und Ganzen",
+  "level": "C1"
+ },
+ {
+  "tr": "öte yandan",
+  "en": "on the other hand",
+  "de": "andererseits",
+  "level": "C1"
+ },
+ {
+  "tr": "aslında",
+  "en": "as a matter of fact",
+  "de": "tatsächlich",
+  "level": "C1"
+ },
+ {
+  "tr": "tam zamanında",
+  "en": "in the nick of time",
+  "de": "gerade noch rechtzeitig",
+  "level": "C1"
+ },
+ {
+  "tr": "sonuçta",
+  "en": "at the end of the day",
+  "de": "letztendlich",
+  "level": "C1"
+ },
+ {
+  "tr": "lafı dolandırmak",
+  "en": "beat around the bush",
+  "de": "um den heißen Brei herumreden",
+  "level": "C1"
+ },
+ {
+  "tr": "gece geç saate kadar çalışmak",
+  "en": "burn the midnight oil",
+  "de": "bis spät in die Nacht arbeiten",
+  "level": "C1"
+ },
+ {
+  "tr": "korkup vazgeçmek",
+  "en": "get cold feet",
+  "de": "kalte Füße bekommen",
+  "level": "C1"
+ },
+ {
+  "tr": "ekstra çaba göstermek",
+  "en": "go the extra mile",
+  "de": "sich besonders anstrengen",
+  "level": "C1"
+ },
+ {
+  "tr": "ders çalışmaya koyulmak",
+  "en": "hit the books",
+  "de": "büffeln",
+  "level": "C1"
+ },
+ {
+  "tr": "yatağa gitmek",
+  "en": "hit the sack",
+  "de": "sich aufs Ohr hauen",
+  "level": "C1"
+ },
+ {
+  "tr": "acele etmek",
+  "en": "jump the gun",
+  "de": "voreilig handeln",
+  "level": "C1"
+ },
+ {
+  "tr": "göz kulak olmak",
+  "en": "keep an eye on",
+  "de": "im Auge behalten",
+  "level": "C1"
+ },
+ {
+  "tr": "tek taşla iki kuş vurmak",
+  "en": "kill two birds with one stone",
+  "de": "zwei Fliegen mit einer Klappe schlagen",
+  "level": "C1"
+ },
+ {
+  "tr": "geçinmek",
+  "en": "make ends meet",
+  "de": "über die Runden kommen",
+  "level": "C1"
+ },
+ {
+  "tr": "fırsatı kaçırmak",
+  "en": "miss the boat",
+  "de": "den Anschluss verpassen",
+  "level": "C1"
+ },
+ {
+  "tr": "dalga geçmek",
+  "en": "pull someone's leg",
+  "de": "jemanden auf den Arm nehmen",
+  "level": "C1"
+ },
+ {
+  "tr": "satır aralarını okumak",
+  "en": "read between the lines",
+  "de": "zwischen den Zeilen lesen",
+  "level": "C1"
+ },
+ {
+  "tr": "aynı fikirde olmak",
+  "en": "see eye to eye",
+  "de": "einer Meinung sein",
+  "level": "C1"
+ },
+ {
+  "tr": "tarafsız kalmak",
+  "en": "sit on the fence",
+  "de": "unentschieden bleiben",
+  "level": "C1"
+ },
+ {
+  "tr": "şov çalmak",
+  "en": "steal the show",
+  "de": "allen die Show stehlen",
+  "level": "C1"
+ },
+ {
+  "tr": "sakin ol",
+  "en": "take it easy",
+  "de": "immer mit der Ruhe",
+  "level": "C1"
+ },
+ {
+  "tr": "top sende",
+  "en": "the ball is in your court",
+  "de": "du bist am Zug",
+  "level": "C1"
+ },
+ {
+  "tr": "pes etmek",
+  "en": "throw in the towel",
+  "de": "das Handtuch werfen",
+  "level": "C1"
+ },
+ {
+  "tr": "görmezden gelmek",
+  "en": "turn a blind eye",
+  "de": "ein Auge zudrücken",
+  "level": "C1"
+ },
+ {
+  "tr": "belirsiz",
+  "en": "up in the air",
+  "de": "noch in der Schwebe",
+  "level": "C1"
+ },
+ {
+  "tr": "boşuna arayış",
+  "en": "wild goose chase",
+  "de": "vergebliche Suche",
+  "level": "C1"
+ },
+ {
+  "tr": "şer görünen hayır",
+  "en": "a blessing in disguise",
+  "de": "ein Segen im Verborgenen",
+  "level": "C1"
+ },
+ {
+  "tr": "yaygın ve değersiz",
+  "en": "a dime a dozen",
+  "de": "zwölf auf ein Dutzend",
+  "level": "C1"
+ },
+ {
+  "tr": "yaraya tuz basmak",
+  "en": "add insult to injury",
+  "de": "Salz in die Wunde streuen",
+  "level": "C1"
+ },
+ {
+  "tr": "başa dönmek",
+  "en": "back to square one",
+  "de": "wieder bei null anfangen",
+  "level": "C1"
+ },
+ {
+  "tr": "yanlış kapıyı çalmak",
+  "en": "barking up the wrong tree",
+  "de": "auf dem Holzweg sein",
+  "level": "C1"
+ },
+ {
+  "tr": "elinden geleni yapmak",
+  "en": "bend over backwards",
+  "de": "sich ein Bein ausreißen",
+  "level": "C1"
+ },
+ {
+  "tr": "iki dünyanın iyisi",
+  "en": "best of both worlds",
+  "de": "das Beste aus beiden Welten",
+  "level": "C1"
+ },
+ {
+  "tr": "harcının ötesinde iş almak",
+  "en": "bite off more than you can chew",
+  "de": "sich zu viel zumuten",
+  "level": "C1"
+ },
+ {
+  "tr": "stres atmak",
+  "en": "blow off steam",
+  "de": "Dampf ablassen",
+  "level": "C1"
+ },
+ {
+  "tr": "bol şans",
+  "en": "break a leg",
+  "de": "Hals- und Beinbruch",
+  "level": "C1"
+ },
+ {
+  "tr": "köprüleri atmak",
+  "en": "burn bridges",
+  "de": "alle Brücken abbrechen",
+  "level": "C1"
+ },
+ {
+  "tr": "kurallara uygun",
+  "en": "by the book",
+  "de": "nach Vorschrift",
+  "level": "C1"
+ },
+ {
+  "tr": "suçüstü yakalanmak",
+  "en": "caught red-handed",
+  "de": "auf frischer Tat ertappt",
+  "level": "C1"
+ },
+ {
+  "tr": "içinde kin taşımak",
+  "en": "chip on your shoulder",
+  "de": "einen Groll hegen",
+  "level": "C1"
+ },
+ {
+  "tr": "ne olursa olsun",
+  "en": "come rain or shine",
+  "de": "bei jedem Wetter",
+  "level": "C1"
+ },
+ {
+  "tr": "olmuş işe üzülmek",
+  "en": "cry over spilled milk",
+  "de": "über verschüttete Milch weinen",
+  "level": "C1"
+ },
+ {
+  "tr": "sadede gelmek",
+  "en": "cut to the chase",
+  "de": "zur Sache kommen",
+  "level": "C1"
+ },
+ {
+  "tr": "alçakgönüllü",
+  "en": "down to earth",
+  "de": "bodenständig",
+  "level": "C1"
+ },
+ {
+  "tr": "kısa not yazmak",
+  "en": "drop a line",
+  "de": "sich melden",
+  "level": "C1"
+ },
+ {
+  "tr": "söylemesi kolay",
+  "en": "easier said than done",
+  "de": "leichter gesagt als getan",
+  "level": "C1"
+ },
+ {
+  "tr": "görmezden gelinen büyük sorun",
+  "en": "elephant in the room",
+  "de": "der Elefant im Raum",
+  "level": "C1"
+ },
+ {
+  "tr": "her kötülükte bir iyilik vardır",
+  "en": "every cloud has a silver lining",
+  "de": "jedes Unglück hat auch sein Gutes",
+  "level": "C1"
+ },
+ {
+  "tr": "sonuçlarına katlanmak",
+  "en": "face the music",
+  "de": "die Konsequenzen tragen",
+  "level": "C1"
+ },
+ {
+  "tr": "tutmamak",
+  "en": "fall flat",
+  "de": "danebengehen",
+  "level": "C1"
+ },
+ {
+  "tr": "dinç",
+  "en": "fit as a fiddle",
+  "de": "kerngesund",
+  "level": "C1"
+ },
+ {
+  "tr": "kan bağı",
+  "en": "flesh and blood",
+  "de": "Fleisch und Blut",
+  "level": "C1"
+ },
+ {
+  "tr": "kontrolden çıkmak",
+  "en": "get out of hand",
+  "de": "außer Kontrolle geraten",
+  "level": "C1"
+ },
+ {
+  "tr": "işin püf noktasını öğrenmek",
+  "en": "get the hang of",
+  "de": "den Dreh raushaben",
+  "level": "C1"
+ },
+ {
+  "tr": "soğuk davranmak",
+  "en": "give someone the cold shoulder",
+  "de": "jemandem die kalte Schulter zeigen",
+  "level": "C1"
+ },
+ {
+  "tr": "baştan planlamak",
+  "en": "go back to the drawing board",
+  "de": "noch einmal von vorn planen",
+  "level": "C1"
+ },
+ {
+  "tr": "akışına bırakmak",
+  "en": "go with the flow",
+  "de": "mit dem Strom schwimmen",
+  "level": "C1"
+ },
+ {
+  "tr": "dayan",
+  "en": "hang in there",
+  "de": "Halte durch",
+  "level": "C1"
+ },
+ {
+  "tr": "tatlıya düşkün olmak",
+  "en": "have a sweet tooth",
+  "de": "eine Naschkatze sein",
+  "level": "C1"
+ },
+ {
+  "tr": "kulaktan duymak",
+  "en": "heard it through the grapevine",
+  "de": "es von jemandem gehört haben",
+  "level": "C1"
+ },
+ {
+  "tr": "büyük ikramiyeyi kazanmak",
+  "en": "hit the jackpot",
+  "de": "das große Los ziehen",
+  "level": "C1"
+ },
+ {
+  "tr": "başı dertte",
+  "en": "in hot water",
+  "de": "in Teufels Küche",
+  "level": "C1"
+ },
+ {
+  "tr": "aynı durumda",
+  "en": "in the same boat",
+  "de": "im selben Boot sitzen",
+  "level": "C1"
+ },
+ {
+  "tr": "kabahat ikisinde",
+  "en": "it takes two to tango",
+  "de": "zum Streiten gehören zwei",
+  "level": "C1"
+ },
+ {
+  "tr": "başını dik tut",
+  "en": "keep your chin up",
+  "de": "Kopf hoch",
+  "level": "C1"
+ },
+ {
+  "tr": "her yolu denemek",
+  "en": "leave no stone unturned",
+  "de": "nichts unversucht lassen",
+  "level": "C1"
+ },
+ {
+  "tr": "uyuyan yılanın kuyruğuna basma",
+  "en": "let sleeping dogs lie",
+  "de": "schlafende Hunde nicht wecken",
+  "level": "C1"
+ },
+ {
+  "tr": "umut ışığı",
+  "en": "light at the end of the tunnel",
+  "de": "Licht am Ende des Tunnels",
+  "level": "C1"
+ },
+ {
+  "tr": "sinirlenmek",
+  "en": "lose your temper",
+  "de": "die Beherrschung verlieren",
+  "level": "C1"
+ },
+ {
+  "tr": "uzun lafın kısası",
+  "en": "make a long story short",
+  "de": "um es kurz zu machen",
+  "level": "C1"
+ },
+ {
+  "tr": "karar vermek",
+  "en": "make up your mind",
+  "de": "sich entscheiden",
+  "level": "C1"
+ },
+ {
+  "tr": "çılgınlığın bir mantığı var",
+  "en": "method to the madness",
+  "de": "Methode im Wahnsinn",
+  "level": "C1"
+ },
+ {
+  "tr": "para ağaçta bitmez",
+  "en": "money does not grow on trees",
+  "de": "Geld wächst nicht auf Bäumen",
+  "level": "C1"
+ },
+ {
+  "tr": "emek olmadan kazanç olmaz",
+  "en": "no pain no gain",
+  "de": "ohne Fleiß kein Preis",
+  "level": "C1"
+ },
+ {
+  "tr": "bana göre değil",
+  "en": "not my cup of tea",
+  "de": "nicht mein Fall",
+  "level": "C1"
+ },
+ {
+  "tr": "gayriresmi",
+  "en": "off the record",
+  "de": "inoffiziell",
+  "level": "C1"
+ },
+ {
+  "tr": "mutluluktan uçmak",
+  "en": "on cloud nine",
+  "de": "im siebten Himmel",
+  "level": "C1"
+ },
+ {
+  "tr": "işini bilen",
+  "en": "on the ball",
+  "de": "auf Zack",
+  "level": "C1"
+ },
+ {
+  "tr": "kesin olarak",
+  "en": "once and for all",
+  "de": "ein für alle Mal",
+  "level": "C1"
+ },
+ {
+  "tr": "gözden ırak gönülden ırak",
+  "en": "out of sight out of mind",
+  "de": "aus den Augen, aus dem Sinn",
+  "level": "C1"
+ },
+ {
+  "tr": "çok mutlu",
+  "en": "over the moon",
+  "de": "überglücklich",
+  "level": "C1"
+ },
+ {
+  "tr": "fahiş fiyat ödemek",
+  "en": "pay through the nose",
+  "de": "sich dumm und dämlich zahlen",
+  "level": "C1"
+ },
+ {
+  "tr": "duruma göre karar vermek",
+  "en": "play it by ear",
+  "de": "spontan entscheiden",
+  "level": "C1"
+ },
+ {
+  "tr": "kendini toparlamak",
+  "en": "pull yourself together",
+  "de": "sich zusammenreißen",
+  "level": "C1"
+ },
+ {
+  "tr": "sert davranmak",
+  "en": "put your foot down",
+  "de": "ein Machtwort sprechen",
+  "level": "C1"
+ },
+ {
+  "tr": "bardaktan boşanırcasına yağmak",
+  "en": "rain cats and dogs",
+  "de": "in Strömen regnen",
+  "level": "C1"
+ },
+ {
+  "tr": "dengeyi bozmak",
+  "en": "rock the boat",
+  "de": "Unruhe stiften",
+  "level": "C1"
+ },
+ {
+  "tr": "gücü tükenmek",
+  "en": "run out of steam",
+  "de": "die Puste ausgeht",
+  "level": "C1"
+ },
+ {
+  "tr": "kara gün için biriktirmek",
+  "en": "save for a rainy day",
+  "de": "für schlechte Zeiten sparen",
+  "level": "C1"
+ },
+ {
+  "tr": "düşünüp karar vermek",
+  "en": "sleep on it",
+  "de": "eine Nacht darüber schlafen",
+  "level": "C1"
+ },
+ {
+  "tr": "lafı olmaz",
+  "en": "speak of the devil",
+  "de": "wenn man vom Teufel spricht",
+  "level": "C1"
+ },
+ {
+  "tr": "fikrinde ısrar etmek",
+  "en": "stick to your guns",
+  "de": "bei seiner Meinung bleiben",
+  "level": "C1"
+ },
+ {
+  "tr": "şüpheyle karşılamak",
+  "en": "take with a grain of salt",
+  "de": "mit Vorsicht genießen",
+  "level": "C1"
+ },
+ {
+  "tr": "eksiksiz her şey",
+  "en": "the whole nine yards",
+  "de": "das volle Programm",
+  "level": "C1"
+ },
+ {
+  "tr": "iyi günde kötü günde",
+  "en": "through thick and thin",
+  "de": "durch dick und dünn",
+  "level": "C1"
+ },
+ {
+  "tr": "buzdağının görünen kısmı",
+  "en": "tip of the iceberg",
+  "de": "die Spitze des Eisbergs",
+  "level": "C1"
+ },
+ {
+  "tr": "garanti olsun diye",
+  "en": "to be on the safe side",
+  "de": "sicherheitshalber",
+  "level": "C1"
+ },
+ {
+  "tr": "alaycı biçimde",
+  "en": "tongue in cheek",
+  "de": "ironisch gemeint",
+  "level": "C1"
+ },
+ {
+  "tr": "kıl payı belirsiz",
+  "en": "touch and go",
+  "de": "auf der Kippe",
+  "level": "C1"
+ },
+ {
+  "tr": "yeni bir sayfa açmak",
+  "en": "turn over a new leaf",
+  "de": "ein neues Kapitel aufschlagen",
+  "level": "C1"
+ },
+ {
+  "tr": "ikna etmek (zorla)",
+  "en": "twist someone's arm",
+  "de": "jemanden breitschlagen",
+  "level": "C1"
+ },
+ {
+  "tr": "el altından",
+  "en": "under the table",
+  "de": "unter dem Tisch",
+  "level": "C1"
+ },
+ {
+  "tr": "sana kalmış",
+  "en": "up to you",
+  "de": "das liegt bei dir",
+  "level": "C1"
+ },
+ {
+  "tr": "havalarda olmak",
+  "en": "walk on air",
+  "de": "auf Wolken schweben",
+  "level": "C1"
+ },
+ {
+  "tr": "geçmişte kalmış",
+  "en": "water under the bridge",
+  "de": "Schnee von gestern",
+  "level": "C1"
+ },
+ {
+  "tr": "anlamakta zorlanmak",
+  "en": "wrap your head around",
+  "de": "sich etwas vorstellen",
+  "level": "C1"
+ },
+ {
+  "tr": "kitap kapağına bakıp yargılanmaz",
+  "en": "you cannot judge a book by its cover",
+  "de": "man soll ein Buch nicht nach seinem Umschlag beurteilen",
+  "level": "C1"
+ },
+ {
+  "tr": "alışmak (iklime)",
+  "en": "acclimate",
+  "de": "sich akklimatisieren",
+  "level": "C2"
+ },
+ {
+  "tr": "hırçın düşmanlık",
+  "en": "acrimony",
+  "de": "Bitterkeit",
+  "level": "C2"
+ },
+ {
+  "tr": "dert",
+  "en": "affliction",
+  "de": "Leiden",
+  "level": "C2"
+ },
+ {
+  "tr": "atfetmek",
+  "en": "ascribe",
+  "de": "zuschreiben",
+  "level": "C2"
+ },
+ {
+  "tr": "hayranlık dolu korku",
+  "en": "awe",
+  "de": "Ehrfurcht",
+  "level": "C2"
+ },
+ {
+  "tr": "utangaç",
+  "en": "bashful",
+  "de": "schüchtern",
+  "level": "C2"
+ },
+ {
+  "tr": "güneşlenmek",
+  "en": "bask",
+  "de": "sich sonnen",
+  "level": "C2"
+ },
+ {
+  "tr": "küçümseyen",
+  "en": "contemptuous",
+  "de": "verächtlich",
+  "level": "C2"
+ },
+ {
+  "tr": "zorba",
+  "en": "despotic",
+  "de": "despotisch",
+  "level": "C2"
+ },
+ {
+  "tr": "yırtıcı",
+  "en": "ferocious",
+  "de": "wild",
+  "level": "C2"
+ },
+ {
+  "tr": "akın",
+  "en": "foray",
+  "de": "Vorstoß",
+  "level": "C2"
+ },
+ {
+  "tr": "grotesk",
+  "en": "grotesque",
+  "de": "grotesk",
+  "level": "C2"
+ },
+ {
+  "tr": "hazcılık",
+  "en": "hedonism",
+  "de": "Hedonismus",
+  "level": "C2"
+ },
+ {
+  "tr": "simge niteliğinde",
+  "en": "iconic",
+  "de": "ikonisch",
+  "level": "C2"
+ },
+ {
+  "tr": "zararsız",
+  "en": "innocuous",
+  "de": "harmlos",
+  "level": "C2"
+ },
+ {
+  "tr": "aşılamaz",
+  "en": "insurmountable",
+  "de": "unüberwindbar",
+  "level": "C2"
+ },
+ {
+  "tr": "gözü pek",
+  "en": "intrepid",
+  "de": "unerschrocken",
+  "level": "C2"
+ },
+ {
+  "tr": "geri alınamaz",
+  "en": "irrevocable",
+  "de": "unwiderruflich",
+  "level": "C2"
+ },
+ {
+  "tr": "sağduyulu",
+  "en": "judicious",
+  "de": "klug abwägend",
+  "level": "C2"
+ },
+ {
+  "tr": "zahmetli",
+  "en": "laborious",
+  "de": "mühsam",
+  "level": "C2"
+ },
+ {
+  "tr": "sönük",
+  "en": "lackluster",
+  "de": "glanzlos",
+  "level": "C2"
+ },
+ {
+  "tr": "göçebe",
+  "en": "nomadic",
+  "de": "nomadisch",
+  "level": "C2"
+ },
+ {
+  "tr": "ağır (yük)",
+  "en": "onerous",
+  "de": "beschwerlich",
+  "level": "C2"
+ },
+ {
+  "tr": "hızla çoğalmak",
+  "en": "proliferate",
+  "de": "sich vermehren",
+  "level": "C2"
+ },
+ {
+  "tr": "cezalandırıcı",
+  "en": "punitive",
+  "de": "strafend",
+  "level": "C2"
+ },
+ {
+  "tr": "bastırmak",
+  "en": "quell",
+  "de": "unterdrücken",
+  "level": "C2"
+ },
+ {
+  "tr": "münzevi",
+  "en": "reclusive",
+  "de": "zurückgezogen",
+  "level": "C2"
+ },
+ {
+  "tr": "yinelemek",
+  "en": "reiterate",
+  "de": "wiederholen",
+  "level": "C2"
+ },
+ {
+  "tr": "yankı (sonuç)",
+  "en": "repercussion",
+  "de": "Folge",
+  "level": "C2"
+ },
+ {
+  "tr": "sadık",
+  "en": "staunch",
+  "de": "standhaft",
+  "level": "C2"
+ },
+ {
+  "tr": "sıkı (kural)",
+  "en": "stringent",
+  "de": "streng",
+  "level": "C2"
+ },
+ {
+  "tr": "vicdansız",
+  "en": "unscrupulous",
+  "de": "skrupellos",
+  "level": "C2"
+ },
+ {
+  "tr": "yiğit",
+  "en": "valiant",
+  "de": "tapfer",
+  "level": "C2"
+ },
+ {
+  "tr": "kinci",
+  "en": "vindictive",
+  "de": "rachsüchtig",
+  "level": "C2"
+ },
+ {
+  "tr": "Bir tane daha alabilir miyim?",
+  "en": "Can I get a refill?",
+  "de": "Kann ich nachgeschenkt bekommen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Orta pişmiş olsun lütfen.",
+  "en": "I would like it medium, please.",
+  "de": "Ich hätte es gern medium, bitte.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu yemekte fındık var mı?",
+  "en": "Does this dish contain nuts?",
+  "de": "Enthält dieses Gericht Nüsse?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sadece bakıyoruz, teşekkürler.",
+  "en": "We are just looking, thanks.",
+  "de": "Wir schauen nur, danke.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunun daha büyük bedeni var mı?",
+  "en": "Do you have this in a larger size?",
+  "de": "Haben Sie das in einer größeren Größe?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu deneyebilir miyim?",
+  "en": "Can I try this on?",
+  "de": "Kann ich das anprobieren?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bana olmadı.",
+  "en": "It does not fit me.",
+  "de": "Es passt mir nicht.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunda indirim var mı?",
+  "en": "Is there a discount on this?",
+  "de": "Gibt es darauf einen Rabatt?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu iade etmek istiyorum.",
+  "en": "I would like to return this.",
+  "de": "Ich möchte das zurückgeben.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Adresime teslimat yapıyor musunuz?",
+  "en": "Do you deliver to my address?",
+  "de": "Liefern Sie an meine Adresse?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yılmaz adına rezervasyonum var.",
+  "en": "I have a reservation under Yilmaz.",
+  "de": "Ich habe eine Reservierung auf den Namen Yilmaz.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Beni yediye uyandırabilir misiniz?",
+  "en": "Could you wake me up at seven?",
+  "de": "Könnten Sie mich um sieben wecken?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Klima çalışmıyor.",
+  "en": "The air conditioner is not working.",
+  "de": "Die Klimaanlage funktioniert nicht.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "İstasyona nasıl giderim?",
+  "en": "How do I get to the station?",
+  "de": "Wie komme ich zum Bahnhof?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Havalimanına hangi otobüs gidiyor?",
+  "en": "Which bus goes to the airport?",
+  "de": "Welcher Bus fährt zum Flughafen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu tren Ankara'da duruyor mu?",
+  "en": "Does this train stop at Ankara?",
+  "de": "Hält dieser Zug in Ankara?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sanırım kayboldum.",
+  "en": "I think I am lost.",
+  "de": "Ich glaube, ich habe mich verlaufen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bana haritada gösterebilir misiniz?",
+  "en": "Could you show me on the map?",
+  "de": "Könnten Sie es mir auf der Karte zeigen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bavulum gelmedi.",
+  "en": "My luggage did not arrive.",
+  "de": "Mein Gepäck ist nicht angekommen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Müze kaçta kapanıyor?",
+  "en": "What time does the museum close?",
+  "de": "Wann schließt das Museum?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Penisiline alerjim var.",
+  "en": "I am allergic to penicillin.",
+  "de": "Ich bin allergisch gegen Penicillin.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu belirtiler ne zamandır var?",
+  "en": "How long have you had these symptoms?",
+  "de": "Seit wann haben Sie diese Symptome?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu günde iki kez yemeklerden sonra al.",
+  "en": "Take this twice a day after meals.",
+  "de": "Nimm das zweimal täglich nach den Mahlzeiten.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Daha yavaş konuşabilir misiniz?",
+  "en": "Could you speak more slowly?",
+  "de": "Könnten Sie langsamer sprechen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Onu anlayamadım.",
+  "en": "I did not catch that.",
+  "de": "Das habe ich nicht verstanden.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu kelime ne demek?",
+  "en": "What does this word mean?",
+  "de": "Was bedeutet dieses Wort?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu hecelermisiniz lütfen?",
+  "en": "Could you spell that, please?",
+  "de": "Könnten Sie das bitte buchstabieren?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir saniye bekle.",
+  "en": "Hold on a second.",
+  "de": "Warte einen Moment.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seni geri arayacağım.",
+  "en": "I will call you back.",
+  "de": "Ich rufe dich zurück.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Mesaj bırakabilir miyim?",
+  "en": "Can I leave a message?",
+  "de": "Kann ich eine Nachricht hinterlassen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Burada Wi-Fi var mı?",
+  "en": "Do you have Wi-Fi here?",
+  "de": "Gibt es hier WLAN?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bağlantı çok yavaş.",
+  "en": "The connection is very slow.",
+  "de": "Die Verbindung ist sehr langsam.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Şifremi unuttum.",
+  "en": "I forgot my password.",
+  "de": "Ich habe mein Passwort vergessen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Girişte buluşalım.",
+  "en": "Let's meet at the entrance.",
+  "de": "Treffen wir uns am Eingang.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu hafta sonu boş musun?",
+  "en": "Are you free this weekend?",
+  "de": "Hast du dieses Wochenende Zeit?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Biraz geç kalıyorum.",
+  "en": "I am running a bit late.",
+  "de": "Ich komme etwas zu spät.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seni beklettiğim için özür dilerim.",
+  "en": "Sorry to keep you waiting.",
+  "de": "Entschuldigung, dass ich dich warten ließ.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yoldayım.",
+  "en": "I am on my way.",
+  "de": "Ich bin unterwegs.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Benden.",
+  "en": "It is on me.",
+  "de": "Das geht auf mich.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Başın sağ olsun.",
+  "en": "I am sorry for your loss.",
+  "de": "Mein Beileid.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Geçmiş olsun.",
+  "en": "Get well soon.",
+  "de": "Gute Besserung.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sınavda bol şans.",
+  "en": "Good luck with the exam.",
+  "de": "Viel Glück bei der Prüfung.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Doğum günün kutlu olsun!",
+  "en": "Happy birthday to you!",
+  "de": "Alles Gute zum Geburtstag!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Buyur, kendin al.",
+  "en": "Help yourself.",
+  "de": "Bedien dich.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Doydum, teşekkürler.",
+  "en": "I am full, thank you.",
+  "de": "Ich bin satt, danke.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Tanıştığımıza memnun oldum.",
+  "en": "It was nice meeting you.",
+  "de": "Es war schön, dich kennenzulernen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Ne iş yapıyorsun?",
+  "en": "What do you do for a living?",
+  "de": "Was machst du beruflich?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Aslen nerelisin?",
+  "en": "Where are you from originally?",
+  "de": "Woher kommst du ursprünglich?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Kardeşin var mı?",
+  "en": "Do you have any siblings?",
+  "de": "Hast du Geschwister?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Hobilerin neler?",
+  "en": "What are your hobbies?",
+  "de": "Was sind deine Hobbys?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Ne yapıyorsun?",
+  "en": "What are you up to?",
+  "de": "Was machst du gerade?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Önümde çok iş var.",
+  "en": "I have a lot on my plate.",
+  "de": "Ich habe viel zu tun.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bana yardım eder misin?",
+  "en": "Can you give me a hand?",
+  "de": "Kannst du mir helfen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bana bir iyilik yapar mısın?",
+  "en": "Could you do me a favor?",
+  "de": "Könntest du mir einen Gefallen tun?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yardımın için çok teşekkürler.",
+  "en": "Thanks a lot for your help.",
+  "de": "Vielen Dank für deine Hilfe.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Minnettarım.",
+  "en": "I appreciate it.",
+  "de": "Ich weiß das zu schätzen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Pardon, geçebilir miyim?",
+  "en": "Excuse me, may I pass?",
+  "de": "Entschuldigung, darf ich vorbei?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Affedersiniz.",
+  "en": "Pardon me.",
+  "de": "Verzeihung.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Efendim, anlayamadım?",
+  "en": "I beg your pardon?",
+  "de": "Wie bitte?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu kastetmemiştim.",
+  "en": "That is not what I meant.",
+  "de": "Das habe ich nicht gemeint.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sana tamamen katılıyorum.",
+  "en": "I totally agree with you.",
+  "de": "Ich stimme dir völlig zu.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bundan emin değilim.",
+  "en": "I am not sure about that.",
+  "de": "Da bin ich mir nicht sicher.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Haklısın.",
+  "en": "You have a point there.",
+  "de": "Da hast du recht.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Duruma göre değişir.",
+  "en": "It depends.",
+  "de": "Es kommt darauf an.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Olamaz!",
+  "en": "No way!",
+  "de": "Auf keinen Fall!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Şaka yapıyor olmalısın.",
+  "en": "You must be joking.",
+  "de": "Du machst wohl Witze.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunun için endişelenme.",
+  "en": "Don't worry about it.",
+  "de": "Mach dir darüber keine Sorgen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Uzun bir hikaye.",
+  "en": "It is a long story.",
+  "de": "Das ist eine lange Geschichte.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Ne tesadüf!",
+  "en": "What a coincidence!",
+  "de": "Was für ein Zufall!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Gerçekten dört gözle bekliyorum.",
+  "en": "I am really looking forward to it.",
+  "de": "Ich freue mich wirklich darauf.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sabırsızlanıyorum!",
+  "en": "I can not wait!",
+  "de": "Ich kann es kaum erwarten!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bugün çok yorgunum.",
+  "en": "I am so tired today.",
+  "de": "Ich bin heute so müde.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Biraz uykuya ihtiyacım var.",
+  "en": "I could use some sleep.",
+  "de": "Etwas Schlaf könnte ich gebrauchen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Açlıktan ölüyorum!",
+  "en": "I am starving!",
+  "de": "Ich verhungere!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Kahve için can atıyorum.",
+  "en": "I am dying for a coffee.",
+  "de": "Ich brauche dringend einen Kaffee.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Dışarısı buz gibi.",
+  "en": "It is freezing outside.",
+  "de": "Draußen ist es eiskalt.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bugün hava çok sıcak.",
+  "en": "It is boiling hot today.",
+  "de": "Heute ist es kochend heiß.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yağmur yağacak gibi görünüyor.",
+  "en": "It looks like it is going to rain.",
+  "de": "Es sieht nach Regen aus.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yarının hava tahmini ne?",
+  "en": "What is the forecast for tomorrow?",
+  "de": "Wie ist die Vorhersage für morgen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir seyahat için para biriktiriyorum.",
+  "en": "I am saving up for a trip.",
+  "de": "Ich spare auf eine Reise.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Diyetteyim.",
+  "en": "I am on a diet.",
+  "de": "Ich mache eine Diät.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Haftada üç kez spor yapıyorum.",
+  "en": "I work out three times a week.",
+  "de": "Ich trainiere dreimal pro Woche.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yemek yapmayı öğreniyorum.",
+  "en": "I am learning to cook.",
+  "de": "Ich lerne kochen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Alışıyorum.",
+  "en": "I am getting used to it.",
+  "de": "Ich gewöhne mich daran.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Burada yeniyim.",
+  "en": "I am new here.",
+  "de": "Ich bin neu hier.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Lütfen rahatınıza bakın.",
+  "en": "Please make yourself comfortable.",
+  "de": "Machen Sie es sich bitte bequem.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Pencereyi açmamın sakıncası var mı?",
+  "en": "Do you mind if I open the window?",
+  "de": "Stört es dich, wenn ich das Fenster öffne?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Müziği kısar mısın?",
+  "en": "Would you mind turning down the music?",
+  "de": "Würdest du bitte die Musik leiser machen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seni ilgilendirmez.",
+  "en": "That is none of your business.",
+  "de": "Das geht dich nichts an.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Fikrimi değiştirdim.",
+  "en": "I have changed my mind.",
+  "de": "Ich habe es mir anders überlegt.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bildiğim kadarıyla dokuzda başlıyor.",
+  "en": "As far as I know, it starts at nine.",
+  "de": "Soweit ich weiß, beginnt es um neun.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir şey değişirse haber ver.",
+  "en": "Let me know if anything changes.",
+  "de": "Sag Bescheid, falls sich etwas ändert.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Senin için dua edeceğim.",
+  "en": "I will keep my fingers crossed.",
+  "de": "Ich drücke dir die Daumen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seni tekrar görmek güzel.",
+  "en": "Nice to see you again.",
+  "de": "Schön, dich wieder zu sehen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Ailene selam söyle.",
+  "en": "Say hi to your family.",
+  "de": "Grüß deine Familie.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Dikkatli sür.",
+  "en": "Drive carefully.",
+  "de": "Fahr vorsichtig.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Eve varınca bana mesaj at.",
+  "en": "Text me when you get home.",
+  "de": "Schreib mir, wenn du zu Hause bist.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "İyi uykular.",
+  "en": "Sleep tight.",
+  "de": "Schlaf gut.",
+  "level": "DAILY"
  }
 ]

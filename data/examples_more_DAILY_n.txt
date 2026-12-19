@@ -1,0 +1,98 @@
+Can I get a refill?|Sure, one moment.|Tabii, bir saniye.
+I would like it medium, please.|Certainly, sir.|Tabii efendim.
+Does this dish contain nuts?|No, it is nut free.|Hayır, fındık içermiyor.
+We are just looking, thanks.|Let me know if you need help.|Yardım gerekirse haber verin.
+Do you have this in a larger size?|Let me check the back.|Arkaya bakayım.
+Can I try this on?|The fitting room is over there.|Deneme kabini şurada.
+It does not fit me.|Would you like another size?|Başka bir beden ister misiniz?
+Is there a discount on this?|Yes, twenty percent off.|Evet, yüzde yirmi indirimli.
+I would like to return this.|Do you have the receipt?|Fişiniz var mı?
+Do you deliver to my address?|Yes, within two days.|Evet, iki gün içinde.
+I have a reservation under Yilmaz.|Let me check, please.|Bir bakayım lütfen.
+Could you wake me up at seven?|Certainly, I will set a call.|Tabii, arama ayarlarım.
+The air conditioner is not working.|I will send someone right away.|Hemen birini gönderiyorum.
+How do I get to the station?|Go straight and turn left.|Dümdüz git ve sola dön.
+Which bus goes to the airport?|Take number ninety-one.|Doksan bir numaralıya bin.
+Does this train stop at Ankara?|Yes, at ten past six.|Evet, altıyı on geçe.
+I think I am lost.|Where are you trying to go?|Nereye gitmeye çalışıyorsun?
+Could you show me on the map?|Sure, we are here.|Tabii, biz buradayız.
+My luggage did not arrive.|Please fill in this form.|Lütfen bu formu doldurun.
+What time does the museum close?|At six in the evening.|Akşam altıda.
+I am allergic to penicillin.|Thank you for telling me.|Söylediğin için teşekkürler.
+How long have you had these symptoms?|Since three days ago.|Üç gündür.
+Take this twice a day after meals.|Okay, I understand.|Tamam, anladım.
+Could you speak more slowly?|Of course, sorry.|Tabii, kusura bakmayın.
+I did not catch that.|I said it is Tuesday.|Salı dedim.
+What does this word mean?|It means "friend".|"Arkadaş" demek.
+Could you spell that, please?|Sure, J-A-N-E.|Tabii, J-A-N-E.
+Hold on a second.|Take your time.|Acele etme.
+I will call you back.|Okay, talk later.|Tamam, sonra konuşuruz.
+Can I leave a message?|Sure, go ahead.|Tabii, buyurun.
+Do you have Wi-Fi here?|Yes, the password is on the wall.|Evet, şifre duvarda.
+The connection is very slow.|Let me restart the router.|Modemi yeniden başlatayım.
+I forgot my password.|Click on "reset password".|"Şifreyi sıfırla"ya tıkla.
+Let's meet at the entrance.|Sounds good, see you there.|Olur, orada görüşürüz.
+Are you free this weekend?|Yes, what do you have in mind?|Evet, aklında ne var?
+I am running a bit late.|No worries, we will wait.|Sorun değil, bekleriz.
+Sorry to keep you waiting.|It is okay.|Sorun değil.
+I am on my way.|Great, see you soon.|Harika, yakında görüşürüz.
+It is on me.|Thank you, that is kind.|Teşekkürler, çok naziksin.
+I am sorry for your loss.|Thank you for your support.|Desteğin için teşekkürler.
+Get well soon.|Thank you, I feel better.|Teşekkürler, daha iyiyim.
+Good luck with the exam.|I will need it.|Buna ihtiyacım olacak.
+Happy birthday to you!|Thank you so much!|Çok teşekkür ederim!
+Help yourself.|Thanks, it looks delicious.|Teşekkürler, çok lezzetli görünüyor.
+I am full, thank you.|Are you sure?|Emin misin?
+It was nice meeting you.|Likewise, see you again.|Bende, tekrar görüşürüz.
+What do you do for a living?|I am a teacher.|Öğretmenim.
+Where are you from originally?|I am from Izmir.|İzmirliyim.
+Do you have any siblings?|Yes, one sister.|Evet, bir kız kardeşim.
+What are your hobbies?|I like painting and swimming.|Resim yapmayı ve yüzmeyi severim.
+What are you up to?|Nothing much, just relaxing.|Pek bir şey değil, dinleniyorum.
+I have a lot on my plate.|Do you need any help?|Yardıma ihtiyacın var mı?
+Can you give me a hand?|Sure, what do you need?|Tabii, neye ihtiyacın var?
+Could you do me a favor?|Of course, what is it?|Tabii, nedir?
+Thanks a lot for your help.|Anytime.|Her zaman.
+I appreciate it.|It was nothing.|Bir şey değil.
+Excuse me, may I pass?|Sure, go ahead.|Tabii, buyurun.
+Pardon me.|No problem.|Sorun değil.
+I beg your pardon?|I said hello.|Merhaba dedim.
+That is not what I meant.|Oh, I misunderstood.|Ah, yanlış anlamışım.
+I totally agree with you.|I am glad we think alike.|Aynı düşündüğümüze sevindim.
+I am not sure about that.|Let's check it together.|Birlikte kontrol edelim.
+You have a point there.|Thanks for understanding.|Anladığın için teşekkürler.
+It depends.|On what?|Neye göre?
+No way!|Yes, it is true.|Evet, doğru.
+You must be joking.|I am serious.|Ciddiyim.
+Don't worry about it.|Thanks, I feel better.|Teşekkürler, daha iyi hissediyorum.
+It is a long story.|I have time.|Vaktim var.
+What a coincidence!|I was thinking about you.|Seni düşünüyordum.
+I am really looking forward to it.|Me too, it will be fun.|Ben de, eğlenceli olacak.
+I can not wait!|Only two more days.|Sadece iki gün kaldı.
+I am so tired today.|Get some rest.|Biraz dinlen.
+I could use some sleep.|Go to bed early tonight.|Bu gece erken yat.
+I am starving!|Let's order pizza.|Hadi pizza söyleyelim.
+I am dying for a coffee.|There is a cafe nearby.|Yakında bir kafe var.
+It is freezing outside.|Wear your coat.|Montunu giy.
+It is boiling hot today.|Let's go to the beach.|Hadi plaja gidelim.
+It looks like it is going to rain.|Take an umbrella.|Şemsiye al.
+What is the forecast for tomorrow?|Sunny and warm.|Güneşli ve ılık.
+I am saving up for a trip.|Where are you going?|Nereye gidiyorsun?
+I am on a diet.|Then skip the dessert.|O zaman tatlıyı geç.
+I work out three times a week.|That is great.|Bu harika.
+I am learning to cook.|What can you make?|Neler yapabiliyorsun?
+I am getting used to it.|It takes time.|Zaman alır.
+I am new here.|Welcome!|Hoş geldin!
+Please make yourself comfortable.|Thank you, I will.|Teşekkürler, bakarım.
+Do you mind if I open the window?|Not at all.|Hiç değil.
+Would you mind turning down the music?|Sorry, of course.|Pardon, tabii.
+That is none of your business.|I was just asking.|Sadece soruyordum.
+I have changed my mind.|Why is that?|Neden?
+As far as I know, it starts at nine.|Thanks for the info.|Bilgi için teşekkürler.
+Let me know if anything changes.|I will keep you posted.|Sana haber veririm.
+I will keep my fingers crossed.|Thank you!|Teşekkürler!
+Nice to see you again.|You too!|Sana da!
+Say hi to your family.|I will, thanks.|Söylerim, sağ ol.
+Drive carefully.|I will, do not worry.|Sürerim, merak etme.
+Text me when you get home.|Okay, goodnight.|Tamam, iyi geceler.
+Sleep tight.|You too, sweet dreams.|Sana da, tatlı rüyalar.
