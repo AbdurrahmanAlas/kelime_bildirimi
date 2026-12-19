@@ -1,0 +1,70 @@
+diamond|elmas (şekil)|Raute|The sign has a diamond shape.|Tabela eşkenar dörtgen şeklinde.|Das Schild hat eine Rautenform.
+crescent|hilal|Halbmond|The crescent moon is thin.|Hilal ince.|Der Halbmond ist dünn.
+spiral|sarmal|Spirale|The stairs form a spiral.|Merdiven bir sarmal oluşturur.|Die Treppe bildet eine Spirale.
+cone|koni|Kegel|The ice cream is in a cone.|Dondurma külahta.|Das Eis ist in einer Waffel.
+pyramid|piramit|Pyramide|The pyramid is very old.|Piramit çok eski.|Die Pyramide ist sehr alt.
+dot|nokta|Punkt|Draw a dot on the paper.|Kağıda bir nokta çiz.|Zeichne einen Punkt auf das Papier.
+zigzag|zikzak|Zickzack|The road goes in a zigzag.|Yol zikzak çiziyor.|Die Straße verläuft im Zickzack.
+scarlet|al (kırmızı)|scharlachrot|She wore a scarlet dress.|Al renkli bir elbise giydi.|Sie trug ein scharlachrotes Kleid.
+crimson|kızıl|purpurrot|The sky turned crimson at sunset.|Gün batımında gökyüzü kızıla döndü.|Der Himmel wurde bei Sonnenuntergang purpurrot.
+maroon|bordo|kastanienbraun|He bought a maroon sweater.|Bordo bir kazak aldı.|Er kaufte einen kastanienbraunen Pullover.
+turquoise|turkuaz|türkis|The sea is turquoise.|Deniz turkuaz.|Das Meer ist türkis.
+teal|petrol mavisi|blaugrün|The wall is painted teal.|Duvar petrol mavisine boyanmış.|Die Wand ist blaugrün gestrichen.
+beige|bej|beige|Her coat is beige.|Montu bej.|Ihr Mantel ist beige.
+ivory|fildişi rengi|elfenbeinfarben|The paper is ivory.|Kağıt fildişi rengi.|Das Papier ist elfenbeinfarben.
+khaki|haki|khakifarben|He wears khaki pants.|Haki pantolon giyiyor.|Er trägt eine khakifarbene Hose.
+indigo|çivit mavisi|indigoblau|Indigo is a deep blue.|Çivit mavisi koyu bir mavidir.|Indigo ist ein tiefes Blau.
+magenta|eflatun pembe|magentarot|The flower is magenta.|Çiçek eflatun pembe.|Die Blume ist magentarot.
+golden|altın renkli|golden|The wheat field looks golden.|Buğday tarlası altın renkli görünüyor.|Das Weizenfeld sieht golden aus.
+bronze|bronz|Bronze|He won a bronze medal.|Bronz madalya kazandı.|Er gewann eine Bronzemedaille.
+shiny|parlak|glänzend|The car is shiny and new.|Araba parlak ve yeni.|Das Auto ist glänzend und neu.
+glossy|ışıltılı (cilalı)|hochglänzend|The magazine has glossy pages.|Derginin cilalı sayfaları var.|Die Zeitschrift hat Hochglanzseiten.
+matte|mat|matt|I prefer a matte finish.|Mat bir yüzey tercih ediyorum.|Ich bevorzuge eine matte Oberfläche.
+lawn mower|çim biçme makinesi|Rasenmäher|Dad uses the lawn mower on Sundays.|Babam pazar günleri çim biçme makinesini kullanır.|Papa benutzt sonntags den Rasenmäher.
+watering can|sulama kabı|Gießkanne|Fill the watering can with water.|Sulama kabını suyla doldur.|Fülle die Gießkanne mit Wasser.
+garden hose|bahçe hortumu|Gartenschlauch|The garden hose is long.|Bahçe hortumu uzun.|Der Gartenschlauch ist lang.
+rake|tırmık|Harke|Use a rake for the leaves.|Yapraklar için tırmık kullan.|Benutze eine Harke für das Laub.
+spade|kürek (bahçe)|Spaten|He dug the hole with a spade.|Çukuru küreğiyle kazdı.|Er grub das Loch mit einem Spaten.
+wheelbarrow|el arabası|Schubkarre|Push the wheelbarrow to the garden.|El arabasını bahçeye it.|Schieb die Schubkarre in den Garten.
+hedge|çit (bitki)|Hecke|The hedge needs cutting.|Çalı çitin budanması gerekiyor.|Die Hecke muss geschnitten werden.
+compost heap|kompost yığını|Komposthaufen|Put the peels on the compost heap.|Kabukları kompost yığınına koy.|Wirf die Schalen auf den Komposthaufen.
+seedling|fide|Setzling|The seedling needs water.|Fidenin suya ihtiyacı var.|Der Setzling braucht Wasser.
+bulb|soğan (çiçek)|Blumenzwiebel|Plant the tulip bulbs in autumn.|Lale soğanlarını sonbaharda dik.|Pflanze die Tulpenzwiebeln im Herbst.
+petal|taç yaprağı|Blütenblatt|The rose has soft petals.|Gülün yumuşak taç yaprakları var.|Die Rose hat weiche Blütenblätter.
+bud|tomurcuk|Knospe|The tree has many buds.|Ağacın çok tomurcuğu var.|Der Baum hat viele Knospen.
+blossom|çiçek (ağaç)|Blüte|The apple blossom smells sweet.|Elma çiçeği tatlı kokar.|Die Apfelblüte duftet süß.
+vineyard|bağ|Weinberg|The vineyard is on the hill.|Bağ tepenin üstünde.|Der Weinberg liegt auf dem Hügel.
+olive grove|zeytinlik|Olivenhain|We walked through the olive grove.|Zeytinliğin içinden yürüdük.|Wir gingen durch den Olivenhain.
+wheat field|buğday tarlası|Weizenfeld|The wheat field is golden.|Buğday tarlası altın sarısı.|Das Weizenfeld ist golden.
+cornfield|mısır tarlası|Maisfeld|Children play in the cornfield.|Çocuklar mısır tarlasında oynuyor.|Kinder spielen im Maisfeld.
+rice paddy|çeltik tarlası|Reisfeld|Farmers work in the rice paddy.|Çiftçiler çeltik tarlasında çalışır.|Bauern arbeiten im Reisfeld.
+farmyard|çiftlik avlusu|Bauernhof (Hof)|Chickens walk around the farmyard.|Tavuklar çiftlik avlusunda dolaşır.|Hühner laufen auf dem Hof herum.
+plow|saban|Pflug|The farmer pulled the plow.|Çiftçi sabanı çekti.|Der Bauer zog den Pflug.
+sickle|orak|Sichel|He cut the grass with a sickle.|Otu orakla kesti.|Er schnitt das Gras mit einer Sichel.
+pitchfork|yabası|Heugabel|He moved the hay with a pitchfork.|Samanı yabayla taşıdı.|Er bewegte das Heu mit einer Heugabel.
+birthday cake|doğum günü pastası|Geburtstagskuchen|She baked a birthday cake.|Bir doğum günü pastası pişirdi.|Sie backte einen Geburtstagskuchen.
+party hat|parti şapkası|Partyhut|Every child wore a party hat.|Her çocuk bir parti şapkası taktı.|Jedes Kind trug einen Partyhut.
+balloon|balon|Luftballon|The child lost the balloon.|Çocuk balonu kaybetti.|Das Kind verlor den Luftballon.
+gift wrapping|hediye paketi|Geschenkverpackung|The gift wrapping is red.|Hediye paketi kırmızı.|Die Geschenkverpackung ist rot.
+greeting card|tebrik kartı|Grußkarte|I sent a greeting card.|Bir tebrik kartı gönderdim.|Ich schickte eine Grußkarte.
+invitation card|davetiye|Einladungskarte|We printed the invitation cards.|Davetiyeleri bastırdık.|Wir druckten die Einladungskarten.
+guest list|davetli listesi|Gästeliste|Add her to the guest list.|Onu davetli listesine ekle.|Setz sie auf die Gästeliste.
+dance floor|dans pisti|Tanzfläche|Everyone is on the dance floor.|Herkes dans pistinde.|Alle sind auf der Tanzfläche.
+DJ|DJ|DJ|The DJ plays great music.|DJ harika müzik çalıyor.|Der DJ spielt tolle Musik.
+buffet|açık büfe|Buffet|The hotel serves a breakfast buffet.|Otel açık büfe kahvaltı sunuyor.|Das Hotel bietet ein Frühstücksbuffet.
+champagne|şampanya|Champagner|They opened a bottle of champagne.|Bir şişe şampanya açtılar.|Sie öffneten eine Flasche Champagner.
+reunion|buluşma (eski dostlar)|Wiedersehen (Treffen)|We have a class reunion next week.|Gelecek hafta sınıf buluşmamız var.|Nächste Woche haben wir ein Klassentreffen.
+farewell party|veda partisi|Abschiedsfeier|They gave him a farewell party.|Ona bir veda partisi verdiler.|Sie gaben ihm eine Abschiedsfeier.
+housewarming|yeni ev partisi|Einweihungsparty|We are invited to a housewarming.|Bir yeni ev partisine davetliyiz.|Wir sind zu einer Einweihungsparty eingeladen.
+baby shower|bebek partisi|Babyparty|She had a baby shower.|Bir bebek partisi verdiler.|Sie hatte eine Babyparty.
+costume party|kostüm partisi|Kostümparty|He went to a costume party as a pirate.|Kostüm partisine korsan olarak gitti.|Er ging als Pirat auf eine Kostümparty.
+carnival parade|karnaval yürüyüşü|Karnevalsumzug|The carnival parade passed our street.|Karnaval yürüyüşü sokağımızdan geçti.|Der Karnevalsumzug zog durch unsere Straße.
+fireworks display|havai fişek gösterisi|Feuerwerk (Show)|The fireworks display lasted ten minutes.|Havai fişek gösterisi on dakika sürdü.|Die Feuerwerksshow dauerte zehn Minuten.
+picnic basket|piknik sepeti|Picknickkorb|She packed the picnic basket.|Piknik sepetini hazırladı.|Sie packte den Picknickkorb.
+tent pole|çadır direği|Zeltstange|One tent pole is broken.|Çadır direklerinden biri kırık.|Eine Zeltstange ist gebrochen.
+sleeping bag|uyku tulumu|Schlafsack|My sleeping bag is warm.|Uyku tulumum sıcak.|Mein Schlafsack ist warm.
+hiking boots|trekking botu|Wanderschuhe|Wear hiking boots on the trail.|Patikada trekking botu giy.|Trag auf dem Weg Wanderschuhe.
+trail map|patika haritası|Wanderkarte|Check the trail map.|Patika haritasına bak.|Schau auf die Wanderkarte.
+binoculars|dürbün|Fernglas|He watched birds with binoculars.|Kuşları dürbünle izledi.|Er beobachtete Vögel mit einem Fernglas.
+walking stick|baston|Wanderstock|The old man uses a walking stick.|Yaşlı adam baston kullanıyor.|Der alte Mann benutzt einen Wanderstock.
+canteen|su matarası|Feldflasche|Fill your canteen at the spring.|Matarana kaynaktan su doldur.|Fülle deine Feldflasche an der Quelle.

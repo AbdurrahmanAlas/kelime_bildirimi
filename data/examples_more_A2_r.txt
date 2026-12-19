@@ -1,0 +1,70 @@
+diamond|The sign has a diamond shape.|Tabela eşkenar dörtgen şeklinde.
+crescent|The crescent moon is thin.|Hilal ince.
+spiral|The stairs form a spiral.|Merdiven bir sarmal oluşturur.
+cone|The ice cream is in a cone.|Dondurma külahta.
+pyramid|The pyramid is very old.|Piramit çok eski.
+dot|Draw a dot on the paper.|Kağıda bir nokta çiz.
+zigzag|The road goes in a zigzag.|Yol zikzak çiziyor.
+scarlet|She wore a scarlet dress.|Al renkli bir elbise giydi.
+crimson|The sky turned crimson at sunset.|Gün batımında gökyüzü kızıla döndü.
+maroon|He bought a maroon sweater.|Bordo bir kazak aldı.
+turquoise|The sea is turquoise.|Deniz turkuaz.
+teal|The wall is painted teal.|Duvar petrol mavisine boyanmış.
+beige|Her coat is beige.|Montu bej.
+ivory|The paper is ivory.|Kağıt fildişi rengi.
+khaki|He wears khaki pants.|Haki pantolon giyiyor.
+indigo|Indigo is a deep blue.|Çivit mavisi koyu bir mavidir.
+magenta|The flower is magenta.|Çiçek eflatun pembe.
+golden|The wheat field looks golden.|Buğday tarlası altın renkli görünüyor.
+bronze|He won a bronze medal.|Bronz madalya kazandı.
+shiny|The car is shiny and new.|Araba parlak ve yeni.
+glossy|The magazine has glossy pages.|Derginin cilalı sayfaları var.
+matte|I prefer a matte finish.|Mat bir yüzey tercih ediyorum.
+lawn mower|Dad uses the lawn mower on Sundays.|Babam pazar günleri çim biçme makinesini kullanır.
+watering can|Fill the watering can with water.|Sulama kabını suyla doldur.
+garden hose|The garden hose is long.|Bahçe hortumu uzun.
+rake|Use a rake for the leaves.|Yapraklar için tırmık kullan.
+spade|He dug the hole with a spade.|Çukuru küreğiyle kazdı.
+wheelbarrow|Push the wheelbarrow to the garden.|El arabasını bahçeye it.
+hedge|The hedge needs cutting.|Çalı çitin budanması gerekiyor.
+compost heap|Put the peels on the compost heap.|Kabukları kompost yığınına koy.
+seedling|The seedling needs water.|Fidenin suya ihtiyacı var.
+bulb|Plant the tulip bulbs in autumn.|Lale soğanlarını sonbaharda dik.
+petal|The rose has soft petals.|Gülün yumuşak taç yaprakları var.
+bud|The tree has many buds.|Ağacın çok tomurcuğu var.
+blossom|The apple blossom smells sweet.|Elma çiçeği tatlı kokar.
+vineyard|The vineyard is on the hill.|Bağ tepenin üstünde.
+olive grove|We walked through the olive grove.|Zeytinliğin içinden yürüdük.
+wheat field|The wheat field is golden.|Buğday tarlası altın sarısı.
+cornfield|Children play in the cornfield.|Çocuklar mısır tarlasında oynuyor.
+rice paddy|Farmers work in the rice paddy.|Çiftçiler çeltik tarlasında çalışır.
+farmyard|Chickens walk around the farmyard.|Tavuklar çiftlik avlusunda dolaşır.
+plow|The farmer pulled the plow.|Çiftçi sabanı çekti.
+sickle|He cut the grass with a sickle.|Otu orakla kesti.
+pitchfork|He moved the hay with a pitchfork.|Samanı yabayla taşıdı.
+birthday cake|She baked a birthday cake.|Bir doğum günü pastası pişirdi.
+party hat|Every child wore a party hat.|Her çocuk bir parti şapkası taktı.
+balloon|The child lost the balloon.|Çocuk balonu kaybetti.
+gift wrapping|The gift wrapping is red.|Hediye paketi kırmızı.
+greeting card|I sent a greeting card.|Bir tebrik kartı gönderdim.
+invitation card|We printed the invitation cards.|Davetiyeleri bastırdık.
+guest list|Add her to the guest list.|Onu davetli listesine ekle.
+dance floor|Everyone is on the dance floor.|Herkes dans pistinde.
+DJ|The DJ plays great music.|DJ harika müzik çalıyor.
+buffet|The hotel serves a breakfast buffet.|Otel açık büfe kahvaltı sunuyor.
+champagne|They opened a bottle of champagne.|Bir şişe şampanya açtılar.
+reunion|We have a class reunion next week.|Gelecek hafta sınıf buluşmamız var.
+farewell party|They gave him a farewell party.|Ona bir veda partisi verdiler.
+housewarming|We are invited to a housewarming.|Bir yeni ev partisine davetliyiz.
+baby shower|She had a baby shower.|Bir bebek partisi verdiler.
+costume party|He went to a costume party as a pirate.|Kostüm partisine korsan olarak gitti.
+carnival parade|The carnival parade passed our street.|Karnaval yürüyüşü sokağımızdan geçti.
+fireworks display|The fireworks display lasted ten minutes.|Havai fişek gösterisi on dakika sürdü.
+picnic basket|She packed the picnic basket.|Piknik sepetini hazırladı.
+tent pole|One tent pole is broken.|Çadır direklerinden biri kırık.
+sleeping bag|My sleeping bag is warm.|Uyku tulumum sıcak.
+hiking boots|Wear hiking boots on the trail.|Patikada trekking botu giy.
+trail map|Check the trail map.|Patika haritasına bak.
+binoculars|He watched birds with binoculars.|Kuşları dürbünle izledi.
+walking stick|The old man uses a walking stick.|Yaşlı adam baston kullanıyor.
+canteen|Fill your canteen at the spring.|Matarana kaynaktan su doldur.

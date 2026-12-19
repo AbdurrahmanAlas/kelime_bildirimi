@@ -56687,5 +56687,1493 @@
   "en": "saliva",
   "de": "Speichel",
   "level": "B1"
+ },
+ {
+  "tr": "elmas (şekil)",
+  "en": "diamond",
+  "de": "Raute",
+  "level": "A2"
+ },
+ {
+  "tr": "hilal",
+  "en": "crescent",
+  "de": "Halbmond",
+  "level": "A2"
+ },
+ {
+  "tr": "sarmal",
+  "en": "spiral",
+  "de": "Spirale",
+  "level": "A2"
+ },
+ {
+  "tr": "koni",
+  "en": "cone",
+  "de": "Kegel",
+  "level": "A2"
+ },
+ {
+  "tr": "piramit",
+  "en": "pyramid",
+  "de": "Pyramide",
+  "level": "A2"
+ },
+ {
+  "tr": "nokta",
+  "en": "dot",
+  "de": "Punkt",
+  "level": "A2"
+ },
+ {
+  "tr": "zikzak",
+  "en": "zigzag",
+  "de": "Zickzack",
+  "level": "A2"
+ },
+ {
+  "tr": "al (kırmızı)",
+  "en": "scarlet",
+  "de": "scharlachrot",
+  "level": "A2"
+ },
+ {
+  "tr": "kızıl",
+  "en": "crimson",
+  "de": "purpurrot",
+  "level": "A2"
+ },
+ {
+  "tr": "bordo",
+  "en": "maroon",
+  "de": "kastanienbraun",
+  "level": "A2"
+ },
+ {
+  "tr": "turkuaz",
+  "en": "turquoise",
+  "de": "türkis",
+  "level": "A2"
+ },
+ {
+  "tr": "petrol mavisi",
+  "en": "teal",
+  "de": "blaugrün",
+  "level": "A2"
+ },
+ {
+  "tr": "bej",
+  "en": "beige",
+  "de": "beige",
+  "level": "A2"
+ },
+ {
+  "tr": "fildişi rengi",
+  "en": "ivory",
+  "de": "elfenbeinfarben",
+  "level": "A2"
+ },
+ {
+  "tr": "haki",
+  "en": "khaki",
+  "de": "khakifarben",
+  "level": "A2"
+ },
+ {
+  "tr": "çivit mavisi",
+  "en": "indigo",
+  "de": "indigoblau",
+  "level": "A2"
+ },
+ {
+  "tr": "eflatun pembe",
+  "en": "magenta",
+  "de": "magentarot",
+  "level": "A2"
+ },
+ {
+  "tr": "altın renkli",
+  "en": "golden",
+  "de": "golden",
+  "level": "A2"
+ },
+ {
+  "tr": "bronz",
+  "en": "bronze",
+  "de": "Bronze",
+  "level": "A2"
+ },
+ {
+  "tr": "parlak",
+  "en": "shiny",
+  "de": "glänzend",
+  "level": "A2"
+ },
+ {
+  "tr": "ışıltılı (cilalı)",
+  "en": "glossy",
+  "de": "hochglänzend",
+  "level": "A2"
+ },
+ {
+  "tr": "mat",
+  "en": "matte",
+  "de": "matt",
+  "level": "A2"
+ },
+ {
+  "tr": "çim biçme makinesi",
+  "en": "lawn mower",
+  "de": "Rasenmäher",
+  "level": "A2"
+ },
+ {
+  "tr": "sulama kabı",
+  "en": "watering can",
+  "de": "Gießkanne",
+  "level": "A2"
+ },
+ {
+  "tr": "bahçe hortumu",
+  "en": "garden hose",
+  "de": "Gartenschlauch",
+  "level": "A2"
+ },
+ {
+  "tr": "tırmık",
+  "en": "rake",
+  "de": "Harke",
+  "level": "A2"
+ },
+ {
+  "tr": "kürek (bahçe)",
+  "en": "spade",
+  "de": "Spaten",
+  "level": "A2"
+ },
+ {
+  "tr": "el arabası",
+  "en": "wheelbarrow",
+  "de": "Schubkarre",
+  "level": "A2"
+ },
+ {
+  "tr": "çit (bitki)",
+  "en": "hedge",
+  "de": "Hecke",
+  "level": "A2"
+ },
+ {
+  "tr": "kompost yığını",
+  "en": "compost heap",
+  "de": "Komposthaufen",
+  "level": "A2"
+ },
+ {
+  "tr": "fide",
+  "en": "seedling",
+  "de": "Setzling",
+  "level": "A2"
+ },
+ {
+  "tr": "soğan (çiçek)",
+  "en": "bulb",
+  "de": "Blumenzwiebel",
+  "level": "A2"
+ },
+ {
+  "tr": "taç yaprağı",
+  "en": "petal",
+  "de": "Blütenblatt",
+  "level": "A2"
+ },
+ {
+  "tr": "tomurcuk",
+  "en": "bud",
+  "de": "Knospe",
+  "level": "A2"
+ },
+ {
+  "tr": "çiçek (ağaç)",
+  "en": "blossom",
+  "de": "Blüte",
+  "level": "A2"
+ },
+ {
+  "tr": "bağ",
+  "en": "vineyard",
+  "de": "Weinberg",
+  "level": "A2"
+ },
+ {
+  "tr": "zeytinlik",
+  "en": "olive grove",
+  "de": "Olivenhain",
+  "level": "A2"
+ },
+ {
+  "tr": "buğday tarlası",
+  "en": "wheat field",
+  "de": "Weizenfeld",
+  "level": "A2"
+ },
+ {
+  "tr": "mısır tarlası",
+  "en": "cornfield",
+  "de": "Maisfeld",
+  "level": "A2"
+ },
+ {
+  "tr": "çeltik tarlası",
+  "en": "rice paddy",
+  "de": "Reisfeld",
+  "level": "A2"
+ },
+ {
+  "tr": "çiftlik avlusu",
+  "en": "farmyard",
+  "de": "Bauernhof (Hof)",
+  "level": "A2"
+ },
+ {
+  "tr": "saban",
+  "en": "plow",
+  "de": "Pflug",
+  "level": "A2"
+ },
+ {
+  "tr": "orak",
+  "en": "sickle",
+  "de": "Sichel",
+  "level": "A2"
+ },
+ {
+  "tr": "yabası",
+  "en": "pitchfork",
+  "de": "Heugabel",
+  "level": "A2"
+ },
+ {
+  "tr": "doğum günü pastası",
+  "en": "birthday cake",
+  "de": "Geburtstagskuchen",
+  "level": "A2"
+ },
+ {
+  "tr": "parti şapkası",
+  "en": "party hat",
+  "de": "Partyhut",
+  "level": "A2"
+ },
+ {
+  "tr": "balon",
+  "en": "balloon",
+  "de": "Luftballon",
+  "level": "A2"
+ },
+ {
+  "tr": "hediye paketi",
+  "en": "gift wrapping",
+  "de": "Geschenkverpackung",
+  "level": "A2"
+ },
+ {
+  "tr": "tebrik kartı",
+  "en": "greeting card",
+  "de": "Grußkarte",
+  "level": "A2"
+ },
+ {
+  "tr": "davetiye",
+  "en": "invitation card",
+  "de": "Einladungskarte",
+  "level": "A2"
+ },
+ {
+  "tr": "davetli listesi",
+  "en": "guest list",
+  "de": "Gästeliste",
+  "level": "A2"
+ },
+ {
+  "tr": "dans pisti",
+  "en": "dance floor",
+  "de": "Tanzfläche",
+  "level": "A2"
+ },
+ {
+  "tr": "DJ",
+  "en": "DJ",
+  "de": "DJ",
+  "level": "A2"
+ },
+ {
+  "tr": "açık büfe",
+  "en": "buffet",
+  "de": "Buffet",
+  "level": "A2"
+ },
+ {
+  "tr": "şampanya",
+  "en": "champagne",
+  "de": "Champagner",
+  "level": "A2"
+ },
+ {
+  "tr": "buluşma (eski dostlar)",
+  "en": "reunion",
+  "de": "Wiedersehen (Treffen)",
+  "level": "A2"
+ },
+ {
+  "tr": "veda partisi",
+  "en": "farewell party",
+  "de": "Abschiedsfeier",
+  "level": "A2"
+ },
+ {
+  "tr": "yeni ev partisi",
+  "en": "housewarming",
+  "de": "Einweihungsparty",
+  "level": "A2"
+ },
+ {
+  "tr": "bebek partisi",
+  "en": "baby shower",
+  "de": "Babyparty",
+  "level": "A2"
+ },
+ {
+  "tr": "kostüm partisi",
+  "en": "costume party",
+  "de": "Kostümparty",
+  "level": "A2"
+ },
+ {
+  "tr": "karnaval yürüyüşü",
+  "en": "carnival parade",
+  "de": "Karnevalsumzug",
+  "level": "A2"
+ },
+ {
+  "tr": "havai fişek gösterisi",
+  "en": "fireworks display",
+  "de": "Feuerwerk (Show)",
+  "level": "A2"
+ },
+ {
+  "tr": "piknik sepeti",
+  "en": "picnic basket",
+  "de": "Picknickkorb",
+  "level": "A2"
+ },
+ {
+  "tr": "çadır direği",
+  "en": "tent pole",
+  "de": "Zeltstange",
+  "level": "A2"
+ },
+ {
+  "tr": "uyku tulumu",
+  "en": "sleeping bag",
+  "de": "Schlafsack",
+  "level": "A2"
+ },
+ {
+  "tr": "trekking botu",
+  "en": "hiking boots",
+  "de": "Wanderschuhe",
+  "level": "A2"
+ },
+ {
+  "tr": "patika haritası",
+  "en": "trail map",
+  "de": "Wanderkarte",
+  "level": "A2"
+ },
+ {
+  "tr": "dürbün",
+  "en": "binoculars",
+  "de": "Fernglas",
+  "level": "A2"
+ },
+ {
+  "tr": "baston",
+  "en": "walking stick",
+  "de": "Wanderstock",
+  "level": "A2"
+ },
+ {
+  "tr": "su matarası",
+  "en": "canteen",
+  "de": "Feldflasche",
+  "level": "A2"
+ },
+ {
+  "tr": "araba motoru",
+  "en": "car engine",
+  "de": "Automotor",
+  "level": "B1"
+ },
+ {
+  "tr": "direksiyon",
+  "en": "steering wheel",
+  "de": "Lenkrad",
+  "level": "B1"
+ },
+ {
+  "tr": "vites kutusu",
+  "en": "gearbox",
+  "de": "Getriebe",
+  "level": "B1"
+ },
+ {
+  "tr": "fren pedalı",
+  "en": "brake pedal",
+  "de": "Bremspedal",
+  "level": "B1"
+ },
+ {
+  "tr": "gaz pedalı",
+  "en": "accelerator",
+  "de": "Gaspedal",
+  "level": "B1"
+ },
+ {
+  "tr": "silecek",
+  "en": "windshield wiper",
+  "de": "Scheibenwischer",
+  "level": "B1"
+ },
+ {
+  "tr": "tampon",
+  "en": "bumper",
+  "de": "Stoßstange",
+  "level": "B1"
+ },
+ {
+  "tr": "motor kaputu",
+  "en": "hood",
+  "de": "Motorhaube",
+  "level": "B1"
+ },
+ {
+  "tr": "bagaj (araba)",
+  "en": "trunk",
+  "de": "Kofferraum",
+  "level": "B1"
+ },
+ {
+  "tr": "stepne",
+  "en": "spare tire",
+  "de": "Reservereifen",
+  "level": "B1"
+ },
+ {
+  "tr": "plaka",
+  "en": "license plate",
+  "de": "Nummernschild",
+  "level": "B1"
+ },
+ {
+  "tr": "kilometre sayacı",
+  "en": "odometer",
+  "de": "Kilometerzähler",
+  "level": "B1"
+ },
+ {
+  "tr": "yakıt göstergesi",
+  "en": "fuel gauge",
+  "de": "Tankanzeige",
+  "level": "B1"
+ },
+ {
+  "tr": "egzoz borusu",
+  "en": "exhaust pipe",
+  "de": "Auspuff",
+  "level": "B1"
+ },
+ {
+  "tr": "çekici",
+  "en": "tow truck",
+  "de": "Abschleppwagen",
+  "level": "B1"
+ },
+ {
+  "tr": "trafik yoğunluğu saati",
+  "en": "rush hour",
+  "de": "Hauptverkehrszeit",
+  "level": "B1"
+ },
+ {
+  "tr": "sollamak",
+  "en": "overtake",
+  "de": "überholen",
+  "level": "B1"
+ },
+ {
+  "tr": "dörtlü flaşör",
+  "en": "hazard lights",
+  "de": "Warnblinker",
+  "level": "B1"
+ },
+ {
+  "tr": "dikiz aynası",
+  "en": "rear-view mirror",
+  "de": "Rückspiegel",
+  "level": "B1"
+ },
+ {
+  "tr": "emniyet kemeri",
+  "en": "seat belt",
+  "de": "Sicherheitsgurt",
+  "level": "B1"
+ },
+ {
+  "tr": "hava yastığı",
+  "en": "airbag",
+  "de": "Airbag",
+  "level": "B1"
+ },
+ {
+  "tr": "üstü açılır araba",
+  "en": "convertible",
+  "de": "Cabrio",
+  "level": "B1"
+ },
+ {
+  "tr": "sedan",
+  "en": "sedan",
+  "de": "Limousine (Pkw)",
+  "level": "B1"
+ },
+ {
+  "tr": "minivan",
+  "en": "minivan",
+  "de": "Minivan",
+  "level": "B1"
+ },
+ {
+  "tr": "kamyonet",
+  "en": "pickup truck",
+  "de": "Pick-up",
+  "level": "B1"
+ },
+ {
+  "tr": "cip",
+  "en": "jeep",
+  "de": "Geländewagen",
+  "level": "B1"
+ },
+ {
+  "tr": "forklift",
+  "en": "forklift",
+  "de": "Gabelstapler",
+  "level": "B1"
+ },
+ {
+  "tr": "lokomotif",
+  "en": "locomotive",
+  "de": "Lokomotive",
+  "level": "B1"
+ },
+ {
+  "tr": "vagon (at arabası)",
+  "en": "carriage",
+  "de": "Kutsche",
+  "level": "B1"
+ },
+ {
+  "tr": "yük treni",
+  "en": "freight train",
+  "de": "Güterzug",
+  "level": "B1"
+ },
+ {
+  "tr": "hızlı tren",
+  "en": "bullet train",
+  "de": "Hochgeschwindigkeitszug",
+  "level": "B1"
+ },
+ {
+  "tr": "monoray",
+  "en": "monorail",
+  "de": "Einschienenbahn",
+  "level": "B1"
+ },
+ {
+  "tr": "yürüyen merdiven",
+  "en": "escalator",
+  "de": "Rolltreppe",
+  "level": "B1"
+ },
+ {
+  "tr": "döner kapı",
+  "en": "revolving door",
+  "de": "Drehtür",
+  "level": "B1"
+ },
+ {
+  "tr": "sağanak",
+  "en": "downpour",
+  "de": "Platzregen",
+  "level": "B1"
+ },
+ {
+  "tr": "kapalı (hava)",
+  "en": "overcast",
+  "de": "bewölkt",
+  "level": "B1"
+ },
+ {
+  "tr": "bunaltıcı nemli",
+  "en": "muggy",
+  "de": "schwül",
+  "level": "B1"
+ },
+ {
+  "tr": "serin",
+  "en": "chilly",
+  "de": "kühl",
+  "level": "B1"
+ },
+ {
+  "tr": "esintili",
+  "en": "breezy",
+  "de": "windig (leicht)",
+  "level": "B1"
+ },
+ {
+  "tr": "kuvvetli rüzgar",
+  "en": "gale",
+  "de": "Sturm",
+  "level": "B1"
+ },
+ {
+  "tr": "gök gürültüsü",
+  "en": "thunderclap",
+  "de": "Donnerschlag",
+  "level": "B1"
+ },
+ {
+  "tr": "sulu kar",
+  "en": "sleet",
+  "de": "Schneeregen",
+  "level": "B1"
+ },
+ {
+  "tr": "sulu çamur kar",
+  "en": "slush",
+  "de": "Matsch",
+  "level": "B1"
+ },
+ {
+  "tr": "erimek (kar)",
+  "en": "thaw",
+  "de": "tauen",
+  "level": "B1"
+ },
+ {
+  "tr": "ince sis",
+  "en": "mist",
+  "de": "Dunst",
+  "level": "B1"
+ },
+ {
+  "tr": "hafif pus",
+  "en": "haze",
+  "de": "Dunst (Schleier)",
+  "level": "B1"
+ },
+ {
+  "tr": "güneş ışını",
+  "en": "sunbeam",
+  "de": "Sonnenstrahl",
+  "level": "B1"
+ },
+ {
+  "tr": "gün ışığı",
+  "en": "daylight",
+  "de": "Tageslicht",
+  "level": "B1"
+ },
+ {
+  "tr": "alacakaranlık",
+  "en": "twilight",
+  "de": "Dämmerung",
+  "level": "B1"
+ },
+ {
+  "tr": "akşam karanlığı",
+  "en": "dusk",
+  "de": "Abenddämmerung",
+  "level": "B1"
+ },
+ {
+  "tr": "şafak",
+  "en": "dawn",
+  "de": "Morgengrauen",
+  "level": "B1"
+ },
+ {
+  "tr": "ay ışığı",
+  "en": "moonlight",
+  "de": "Mondlicht",
+  "level": "B1"
+ },
+ {
+  "tr": "yıldız ışığı",
+  "en": "starlight",
+  "de": "Sternenlicht",
+  "level": "B1"
+ },
+ {
+  "tr": "kuyruklu yıldız",
+  "en": "comet",
+  "de": "Komet",
+  "level": "B1"
+ },
+ {
+  "tr": "takımyıldız",
+  "en": "constellation",
+  "de": "Sternbild",
+  "level": "B1"
+ },
+ {
+  "tr": "Mars",
+  "en": "Mars",
+  "de": "Mars",
+  "level": "B1"
+ },
+ {
+  "tr": "Jüpiter",
+  "en": "Jupiter",
+  "de": "Jupiter",
+  "level": "B1"
+ },
+ {
+  "tr": "Satürn",
+  "en": "Saturn",
+  "de": "Saturn",
+  "level": "B1"
+ },
+ {
+  "tr": "Venüs",
+  "en": "Venus",
+  "de": "Venus",
+  "level": "B1"
+ },
+ {
+  "tr": "Neptün",
+  "en": "Neptune",
+  "de": "Neptun",
+  "level": "B1"
+ },
+ {
+  "tr": "Plüton",
+  "en": "Pluto",
+  "de": "Pluto",
+  "level": "B1"
+ },
+ {
+  "tr": "asteroit",
+  "en": "asteroid",
+  "de": "Asteroid",
+  "level": "B1"
+ },
+ {
+  "tr": "uzay istasyonu",
+  "en": "space station",
+  "de": "Raumstation",
+  "level": "B1"
+ },
+ {
+  "tr": "milimetre",
+  "en": "millimeter",
+  "de": "Millimeter",
+  "level": "B1"
+ },
+ {
+  "tr": "santimetre",
+  "en": "centimeter",
+  "de": "Zentimeter",
+  "level": "B1"
+ },
+ {
+  "tr": "metre",
+  "en": "meter",
+  "de": "Meter",
+  "level": "B1"
+ },
+ {
+  "tr": "mil",
+  "en": "mile",
+  "de": "Meile",
+  "level": "B1"
+ },
+ {
+  "tr": "gram",
+  "en": "gram",
+  "de": "Gramm",
+  "level": "B1"
+ },
+ {
+  "tr": "kilogram",
+  "en": "kilogram",
+  "de": "Kilogramm",
+  "level": "B1"
+ },
+ {
+  "tr": "ton",
+  "en": "ton",
+  "de": "Tonne",
+  "level": "B1"
+ },
+ {
+  "tr": "ons",
+  "en": "ounce",
+  "de": "Unze",
+  "level": "B1"
+ },
+ {
+  "tr": "litre",
+  "en": "liter",
+  "de": "Liter",
+  "level": "B1"
+ },
+ {
+  "tr": "mililitre",
+  "en": "milliliter",
+  "de": "Milliliter",
+  "level": "B1"
+ },
+ {
+  "tr": "galon",
+  "en": "gallon",
+  "de": "Gallone",
+  "level": "B1"
+ },
+ {
+  "tr": "yarım litre (pint)",
+  "en": "pint",
+  "de": "Pint",
+  "level": "B1"
+ },
+ {
+  "tr": "çift katı",
+  "en": "double",
+  "de": "doppelt",
+  "level": "B1"
+ },
+ {
+  "tr": "üç katı",
+  "en": "triple",
+  "de": "dreifach",
+  "level": "B1"
+ },
+ {
+  "tr": "avuç dolusu",
+  "en": "handful",
+  "de": "Handvoll",
+  "level": "B1"
+ },
+ {
+  "tr": "paket (küçük)",
+  "en": "packet",
+  "de": "Päckchen",
+  "level": "B1"
+ },
+ {
+  "tr": "Toplantıyı başka bir zamana alabilir miyiz?",
+  "en": "Could we reschedule the meeting?",
+  "de": "Könnten wir das Meeting verschieben?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Raporu öğlene kadar sana göndereceğim.",
+  "en": "I will send you the report by noon.",
+  "de": "Ich schicke dir den Bericht bis mittags.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu konuda sana döneceğim.",
+  "en": "Let me get back to you on that.",
+  "de": "Ich komme darauf zurück.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Özel olarak konuşabilir miyiz?",
+  "en": "Can we talk in private?",
+  "de": "Können wir unter vier Augen sprechen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Maalesef katılamayacağım.",
+  "en": "I am afraid I cannot attend.",
+  "de": "Leider kann ich nicht teilnehmen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Burada kim sorumlu?",
+  "en": "Who is in charge here?",
+  "de": "Wer ist hier zuständig?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Lütfen bu formu doldurun.",
+  "en": "Please fill out this form.",
+  "de": "Bitte füllen Sie dieses Formular aus.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir hesap açmak istiyorum.",
+  "en": "I would like to open an account.",
+  "de": "Ich möchte ein Konto eröffnen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Biraz nakit çekmem lazım.",
+  "en": "I need to withdraw some cash.",
+  "de": "Ich muss etwas Bargeld abheben.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu paketi göndermek istiyorum.",
+  "en": "I would like to send this package.",
+  "de": "Ich möchte dieses Paket verschicken.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir pul alabilir miyim lütfen?",
+  "en": "Could I have a stamp, please?",
+  "de": "Könnte ich bitte eine Briefmarke haben?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Saçımı kestirmek istiyorum.",
+  "en": "I would like a haircut.",
+  "de": "Ich möchte einen Haarschnitt.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sadece ucundan alın lütfen.",
+  "en": "Just a trim, please.",
+  "de": "Nur etwas kürzen, bitte.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Aylık üyelik ne kadar?",
+  "en": "How much is a monthly membership?",
+  "de": "Wie viel kostet eine Monatsmitgliedschaft?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Soyunma odaları nerede?",
+  "en": "Where are the changing rooms?",
+  "de": "Wo sind die Umkleidekabinen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Dizüstü bilgisayarım açılmıyor.",
+  "en": "My laptop will not turn on.",
+  "de": "Mein Laptop geht nicht an.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Kapatıp açmayı denedin mi?",
+  "en": "Have you tried turning it off and on again?",
+  "de": "Hast du versucht, ihn aus- und wieder einzuschalten?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Ekran çatlak.",
+  "en": "The screen is cracked.",
+  "de": "Der Bildschirm ist gesprungen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Daire hâlâ müsait mi?",
+  "en": "Is the apartment still available?",
+  "de": "Ist die Wohnung noch frei?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Kira ne kadar?",
+  "en": "How much is the rent?",
+  "de": "Wie hoch ist die Miete?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Faturalar dahil mi?",
+  "en": "Are utilities included?",
+  "de": "Sind die Nebenkosten inklusive?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Komşular çok gürültülü.",
+  "en": "The neighbors are very noisy.",
+  "de": "Die Nachbarn sind sehr laut.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Biraz sessiz olabilir misiniz lütfen?",
+  "en": "Could you keep it down, please?",
+  "de": "Könnten Sie bitte leiser sein?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Üzgünüm, benim hatamdı.",
+  "en": "I am sorry, it was my fault.",
+  "de": "Es tut mir leid, es war mein Fehler.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Gecikme için özür dilerim.",
+  "en": "I apologize for the delay.",
+  "de": "Ich entschuldige mich für die Verspätung.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir şikayette bulunmak istiyorum.",
+  "en": "I would like to make a complaint.",
+  "de": "Ich möchte mich beschweren.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu sipariş ettiğim şey değil.",
+  "en": "This is not what I ordered.",
+  "de": "Das habe ich nicht bestellt.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Para iadesi alabilir miyim?",
+  "en": "Can I get a refund?",
+  "de": "Kann ich eine Rückerstattung bekommen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bence çok pahalı.",
+  "en": "In my opinion, it is too expensive.",
+  "de": "Meiner Meinung nach ist es zu teuer.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu fikir hakkında ne düşünüyorsun?",
+  "en": "What do you think about this idea?",
+  "de": "Was hältst du von dieser Idee?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Acılı yemeğin pek hayranı değilim.",
+  "en": "I am not a big fan of spicy food.",
+  "de": "Ich bin kein großer Fan von scharfem Essen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Çayı kahveye tercih ederim.",
+  "en": "I prefer tea to coffee.",
+  "de": "Ich mag Tee lieber als Kaffee.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yürüyüşe çıkmak ister misin?",
+  "en": "Do you feel like going for a walk?",
+  "de": "Hast du Lust, spazieren zu gehen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Pizza söylesek nasıl olur?",
+  "en": "What do you say we order pizza?",
+  "de": "Wie wäre es, wenn wir Pizza bestellen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sinemaya gitmeye ne dersin?",
+  "en": "How about going to the cinema?",
+  "de": "Wie wäre es mit Kino?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu akşam için planlarım var.",
+  "en": "I have plans for tonight.",
+  "de": "Ich habe heute Abend schon etwas vor.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Cumartesi bir şey yapıyor musun?",
+  "en": "Are you doing anything on Saturday?",
+  "de": "Hast du am Samstag etwas vor?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Temmuzda seyahat etmeyi planlıyorum.",
+  "en": "I am planning to travel in July.",
+  "de": "Ich plane im Juli zu verreisen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Daha fazla su içmelisin.",
+  "en": "You should drink more water.",
+  "de": "Du solltest mehr Wasser trinken.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir doktora görünsen iyi olur.",
+  "en": "You had better see a doctor.",
+  "de": "Du solltest besser zum Arzt gehen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Biraz dinlenmeye çalış.",
+  "en": "Try to get some rest.",
+  "de": "Versuch, dich etwas auszuruhen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Neden bir gün izin almıyorsun?",
+  "en": "Why don't you take a day off?",
+  "de": "Warum nimmst du dir nicht einen Tag frei?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "İki kişilik bir masa ayırtmak istiyorum.",
+  "en": "I would like to book a table for two.",
+  "de": "Ich möchte einen Tisch für zwei reservieren.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Vejetaryen seçenekleriniz var mı?",
+  "en": "Do you have any vegetarian options?",
+  "de": "Haben Sie vegetarische Gerichte?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Günün yemeği nedir?",
+  "en": "What is the special of the day?",
+  "de": "Was ist das Tagesgericht?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Tatlı menüsüne bakabilir miyim?",
+  "en": "Could I see the dessert menu?",
+  "de": "Könnte ich die Dessertkarte sehen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yemek mükemmeldi.",
+  "en": "The food was excellent.",
+  "de": "Das Essen war ausgezeichnet.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Buralarda banka var mı?",
+  "en": "Is there a bank around here?",
+  "de": "Gibt es hier in der Nähe eine Bank?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "İkinci sokaktan sağa dön.",
+  "en": "Take the second street on the right.",
+  "de": "Nehmen Sie die zweite Straße rechts.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Solunuzda.",
+  "en": "It is on your left.",
+  "de": "Es ist auf Ihrer linken Seite.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Kaçırmazsınız.",
+  "en": "You cannot miss it.",
+  "de": "Sie können es nicht verfehlen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu otobüs merkeze gidiyor mu?",
+  "en": "Does this bus go downtown?",
+  "de": "Fährt dieser Bus in die Innenstadt?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Trenler ne sıklıkla kalkıyor?",
+  "en": "How often do the trains run?",
+  "de": "Wie oft fahren die Züge?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Berlin için doğru peron burası mı?",
+  "en": "Is this the right platform for Berlin?",
+  "de": "Ist das der richtige Bahnsteig nach Berlin?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Lütfen emniyet kemerlerinizi bağlayın.",
+  "en": "Please fasten your seatbelts.",
+  "de": "Bitte schnallen Sie sich an.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Vizeye ihtiyacım var mı?",
+  "en": "Do I need a visa?",
+  "de": "Brauche ich ein Visum?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Buraya iş için geldim.",
+  "en": "I am here on business.",
+  "de": "Ich bin geschäftlich hier.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Cam kenarı istiyorum.",
+  "en": "I would like a window seat.",
+  "de": "Ich hätte gern einen Fensterplatz.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Euro kabul ediyor musunuz?",
+  "en": "Do you accept euros?",
+  "de": "Akzeptieren Sie Euro?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Nerede para bozdurabilirim?",
+  "en": "Where can I exchange money?",
+  "de": "Wo kann ich Geld wechseln?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bizim fotoğrafımızı çeker misiniz?",
+  "en": "Can you take our picture?",
+  "de": "Können Sie ein Foto von uns machen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Çok güzel bir manzara.",
+  "en": "It is a beautiful view.",
+  "de": "Es ist eine schöne Aussicht.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu gerçekten çok nazik bir davranış.",
+  "en": "That is really kind of you.",
+  "de": "Das ist wirklich nett von dir.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sana borçluyum.",
+  "en": "I owe you one.",
+  "de": "Ich schulde dir was.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Hayatımı kurtardın.",
+  "en": "You saved my life.",
+  "de": "Du hast mir das Leben gerettet.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seninle çok gurur duyuyorum.",
+  "en": "I am so proud of you.",
+  "de": "Ich bin so stolz auf dich.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Sen harikasın.",
+  "en": "You are the best.",
+  "de": "Du bist der Beste.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seni çok özledim.",
+  "en": "I miss you a lot.",
+  "de": "Ich vermisse dich sehr.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Seni düşünüyordum.",
+  "en": "I have been thinking about you.",
+  "de": "Ich habe an dich gedacht.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Utanma.",
+  "en": "Don't be shy.",
+  "de": "Sei nicht schüchtern.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Rahatla, her şey yolunda.",
+  "en": "Relax, everything is fine.",
+  "de": "Entspann dich, alles ist gut.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Tam çıkmak üzereyim.",
+  "en": "I am about to leave.",
+  "de": "Ich bin gerade im Begriff zu gehen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bu harika bir haber!",
+  "en": "That is amazing news!",
+  "de": "Das sind tolle Neuigkeiten!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Zor inanıyorum.",
+  "en": "I can hardly believe it.",
+  "de": "Ich kann es kaum glauben.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Güzel bir plana benziyor.",
+  "en": "That sounds like a plan.",
+  "de": "Das klingt nach einem Plan.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Aynı fikirdeyim.",
+  "en": "I am on the same page.",
+  "de": "Wir sind uns einig.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Hadi başlayalım.",
+  "en": "Let's get started.",
+  "de": "Fangen wir an.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bugünlük bitirelim.",
+  "en": "Let's wrap up for today.",
+  "de": "Lass uns für heute Schluss machen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Görüşürüz.",
+  "en": "See you around.",
+  "de": "Bis demnächst.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "İyi hafta sonları.",
+  "en": "Have a nice weekend.",
+  "de": "Schönes Wochenende.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Afiyet olsun.",
+  "en": "Enjoy your meal.",
+  "de": "Guten Appetit.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Dikkat et!",
+  "en": "Watch out!",
+  "de": "Pass auf!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "İmdat!",
+  "en": "Help!",
+  "de": "Hilfe!",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bir kaza oldu.",
+  "en": "There has been an accident.",
+  "de": "Es hat einen Unfall gegeben.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Cüzdanım çalındı.",
+  "en": "My wallet was stolen.",
+  "de": "Mein Geldbeutel wurde gestohlen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Anahtarlarımı kaybettim.",
+  "en": "I have lost my keys.",
+  "de": "Ich habe meine Schlüssel verloren.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Kendimi dışarıda kilitledim.",
+  "en": "I locked myself out.",
+  "de": "Ich habe mich ausgesperrt.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Mutfakta bir sızıntı var.",
+  "en": "There is a leak in the kitchen.",
+  "de": "In der Küche ist ein Leck.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Elektrik kesildi.",
+  "en": "The power is out.",
+  "de": "Der Strom ist ausgefallen.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Yeni bir pile ihtiyacım var.",
+  "en": "I need a new battery.",
+  "de": "Ich brauche eine neue Batterie.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Stokta yok.",
+  "en": "It is out of stock.",
+  "de": "Es ist nicht vorrätig.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Taksitle ödeyebilir miyim?",
+  "en": "Can I pay in installments?",
+  "de": "Kann ich in Raten zahlen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Lütfen buraya imza atın.",
+  "en": "Please sign here.",
+  "de": "Bitte unterschreiben Sie hier.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu yazabilir misiniz?",
+  "en": "Could you write that down?",
+  "de": "Könnten Sie das aufschreiben?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Tuvaletinizi kullanabilir miyim?",
+  "en": "Can I use your restroom?",
+  "de": "Darf ich Ihre Toilette benutzen?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Bunu nasıl açarım?",
+  "en": "How do I turn this on?",
+  "de": "Wie schalte ich das ein?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Hangisini önerirsiniz?",
+  "en": "Which one do you recommend?",
+  "de": "Welches empfehlen Sie?",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Üzerinde düşüneceğim.",
+  "en": "I will think it over.",
+  "de": "Ich überlege es mir.",
+  "level": "DAILY"
+ },
+ {
+  "tr": "Tam da ihtiyacım olan şey bu.",
+  "en": "That is exactly what I need.",
+  "de": "Genau das brauche ich.",
+  "level": "DAILY"
  }
 ]
