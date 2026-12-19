@@ -1,0 +1,79 @@
+car engine|The car engine is very loud.|Araba motoru çok gürültülü.
+steering wheel|Hold the steering wheel with both hands.|Direksiyonu iki elle tut.
+gearbox|The gearbox needs repair.|Vites kutusu tamir gerektiriyor.
+brake pedal|Press the brake pedal slowly.|Fren pedalına yavaşça bas.
+accelerator|He pressed the accelerator.|Gaz pedalına bastı.
+windshield wiper|Turn on the windshield wiper.|Silecekleri aç.
+bumper|The bumper is scratched.|Tampon çizilmiş.
+hood|Open the hood, please.|Motor kaputunu aç lütfen.
+trunk|Put the bags in the trunk.|Çantaları bagaja koy.
+spare tire|We have a spare tire.|Stepnemiz var.
+license plate|Write down the license plate.|Plakayı not et.
+odometer|The odometer shows 80,000 km.|Kilometre sayacı 80.000 km gösteriyor.
+fuel gauge|The fuel gauge is almost empty.|Yakıt göstergesi neredeyse boş.
+exhaust pipe|Smoke came from the exhaust pipe.|Egzoz borusundan duman çıktı.
+tow truck|A tow truck took the car away.|Bir çekici arabayı götürdü.
+rush hour|Avoid the rush hour.|Yoğunluk saatinden kaçın.
+overtake|Do not overtake on a curve.|Virajda sollama yapma.
+hazard lights|Turn on the hazard lights.|Dörtlü flaşörleri aç.
+rear-view mirror|Check the rear-view mirror.|Dikiz aynasına bak.
+seat belt|Always wear a seat belt.|Her zaman emniyet kemeri tak.
+airbag|The airbag opened in the crash.|Kazada hava yastığı açıldı.
+convertible|He drives a red convertible.|Kırmızı bir üstü açılır araba sürüyor.
+sedan|The family bought a sedan.|Aile bir sedan aldı.
+minivan|We travel in a minivan.|Minivanla seyahat ediyoruz.
+pickup truck|The farmer drives a pickup truck.|Çiftçi kamyonet kullanıyor.
+jeep|We crossed the desert in a jeep.|Çölü cipimizle geçtik.
+forklift|The forklift moved the boxes.|Forklift kutuları taşıdı.
+locomotive|The locomotive pulled twenty cars.|Lokomotif yirmi vagon çekti.
+carriage|They rode in a horse carriage.|At arabasına bindiler.
+freight train|A freight train passed slowly.|Bir yük treni yavaşça geçti.
+bullet train|The bullet train is very fast.|Hızlı tren çok hızlı.
+monorail|The monorail goes over the city.|Monoray şehrin üstünden geçer.
+escalator|Take the escalator up.|Yürüyen merdivenle yukarı çık.
+revolving door|He walked through the revolving door.|Döner kapıdan geçti.
+downpour|A sudden downpour soaked us.|Ani bir sağanak bizi ıslattı.
+overcast|The sky is overcast today.|Gökyüzü bugün kapalı.
+muggy|It is muggy this afternoon.|Bu öğleden sonra hava bunaltıcı nemli.
+chilly|It is a bit chilly tonight.|Bu gece biraz serin.
+breezy|It is a breezy day.|Esintili bir gün.
+gale|A gale blew down the fence.|Kuvvetli rüzgar çiti yıktı.
+thunderclap|A thunderclap shook the house.|Bir gök gürültüsü evi sarstı.
+sleet|Sleet fell all afternoon.|Bütün öğleden sonra sulu kar yağdı.
+slush|Slush covered the road.|Sulu çamur kar yolu kapladı.
+thaw|The snow began to thaw.|Kar erimeye başladı.
+mist|Mist covered the valley.|İnce sis vadiyi kapladı.
+haze|A haze hung over the city.|Şehrin üstünde hafif bir pus vardı.
+sunbeam|A sunbeam fell on the floor.|Bir güneş ışını zemine düştü.
+daylight|We have daylight until eight.|Sekize kadar gün ışığımız var.
+twilight|We walked home in the twilight.|Alacakaranlıkta eve yürüdük.
+dusk|Bats appear at dusk.|Yarasalar akşam karanlığında çıkar.
+dawn|We left at dawn.|Şafakta yola çıktık.
+moonlight|They walked in the moonlight.|Ay ışığında yürüdüler.
+starlight|The path glowed in the starlight.|Patika yıldız ışığında parladı.
+comet|We saw a comet last night.|Dün gece bir kuyruklu yıldız gördük.
+constellation|Orion is a famous constellation.|Orion ünlü bir takımyıldızdır.
+Mars|Mars is called the red planet.|Mars kızıl gezegen diye anılır.
+Jupiter|Jupiter is the biggest planet.|Jüpiter en büyük gezegendir.
+Saturn|Saturn has bright rings.|Satürn'ün parlak halkaları var.
+Venus|Venus is very hot.|Venüs çok sıcaktır.
+Neptune|Neptune is far from the sun.|Neptün güneşten uzaktır.
+Pluto|Pluto is a dwarf planet.|Plüton bir cüce gezegendir.
+asteroid|An asteroid passed near Earth.|Bir asteroit Dünya'nın yakınından geçti.
+space station|Astronauts live on the space station.|Astronotlar uzay istasyonunda yaşar.
+millimeter|The insect is two millimeters long.|Böcek iki milimetre uzunluğunda.
+centimeter|It is ten centimeters wide.|On santimetre genişliğinde.
+meter|The room is five meters long.|Oda beş metre uzunluğunda.
+mile|The shop is one mile away.|Dükkan bir mil uzakta.
+gram|Add fifty grams of sugar.|Elli gram şeker ekle.
+kilogram|I bought a kilogram of apples.|Bir kilogram elma aldım.
+ton|The truck carries ten tons.|Kamyon on ton taşır.
+ounce|One ounce is about 28 grams.|Bir ons yaklaşık 28 gramdır.
+liter|Drink two liters of water daily.|Günde iki litre su iç.
+milliliter|Take five milliliters of syrup.|Beş mililitre şurup al.
+gallon|The tank holds ten gallons.|Depo on galon alır.
+pint|He ordered a pint of beer.|Bir pint bira sipariş etti.
+double|I would like a double portion.|Çift porsiyon istiyorum.
+triple|The price is triple.|Fiyat üç katı.
+handful|Take a handful of nuts.|Bir avuç dolusu fındık al.
+packet|He bought a packet of tea.|Bir paket çay aldı.

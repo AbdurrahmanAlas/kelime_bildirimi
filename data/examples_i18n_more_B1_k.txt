@@ -1,0 +1,79 @@
+car engine|Der Automotor ist sehr laut.||
+steering wheel|Halte das Lenkrad mit beiden Händen.||
+gearbox|Das Getriebe muss repariert werden.||
+brake pedal|Tritt langsam auf das Bremspedal.||
+accelerator|Er trat aufs Gaspedal.||
+windshield wiper|Schalte den Scheibenwischer ein.||
+bumper|Die Stoßstange ist zerkratzt.||
+hood|Öffne bitte die Motorhaube.||
+trunk|Leg die Taschen in den Kofferraum.||
+spare tire|Wir haben einen Reservereifen.||
+license plate|Schreib das Nummernschild auf.||
+odometer|Der Kilometerzähler zeigt 80.000 km.||
+fuel gauge|Die Tankanzeige ist fast leer.||
+exhaust pipe|Rauch kam aus dem Auspuff.||
+tow truck|Ein Abschleppwagen holte das Auto ab.||
+rush hour|Meide die Hauptverkehrszeit.||
+overtake|Überhole nicht in einer Kurve.||
+hazard lights|Schalte den Warnblinker ein.||
+rear-view mirror|Schau in den Rückspiegel.||
+seat belt|Trage immer einen Sicherheitsgurt.||
+airbag|Der Airbag öffnete sich beim Unfall.||
+convertible|Er fährt ein rotes Cabrio.||
+sedan|Die Familie kaufte eine Limousine.||
+minivan|Wir reisen mit einem Minivan.||
+pickup truck|Der Bauer fährt einen Pick-up.||
+jeep|Wir durchquerten die Wüste im Geländewagen.||
+forklift|Der Gabelstapler bewegte die Kisten.||
+locomotive|Die Lokomotive zog zwanzig Waggons.||
+carriage|Sie fuhren in einer Pferdekutsche.||
+freight train|Ein Güterzug fuhr langsam vorbei.||
+bullet train|Der Hochgeschwindigkeitszug ist sehr schnell.||
+monorail|Die Einschienenbahn fährt über die Stadt.||
+escalator|Nimm die Rolltreppe nach oben.||
+revolving door|Er ging durch die Drehtür.||
+downpour|Ein plötzlicher Platzregen machte uns nass.||
+overcast|Der Himmel ist heute bedeckt.||
+muggy|Es ist heute Nachmittag schwül.||
+chilly|Heute Abend ist es etwas kühl.||
+breezy|Es ist ein leicht windiger Tag.||
+gale|Ein Sturm riss den Zaun um.||
+thunderclap|Ein Donnerschlag erschütterte das Haus.||
+sleet|Den ganzen Nachmittag fiel Schneeregen.||
+slush|Matsch bedeckte die Straße.||
+thaw|Der Schnee begann zu tauen.||
+mist|Dunst bedeckte das Tal.||
+haze|Ein Dunstschleier hing über der Stadt.||
+sunbeam|Ein Sonnenstrahl fiel auf den Boden.||
+daylight|Wir haben bis acht Uhr Tageslicht.||
+twilight|Wir gingen in der Dämmerung nach Hause.||
+dusk|Fledermäuse erscheinen in der Abenddämmerung.||
+dawn|Wir brachen im Morgengrauen auf.||
+moonlight|Sie gingen im Mondlicht spazieren.||
+starlight|Der Weg glänzte im Sternenlicht.||
+comet|Wir sahen gestern Nacht einen Kometen.||
+constellation|Orion ist ein berühmtes Sternbild.||
+Mars|Der Mars wird der rote Planet genannt.||
+Jupiter|Jupiter ist der größte Planet.||
+Saturn|Saturn hat helle Ringe.||
+Venus|Die Venus ist sehr heiß.||
+Neptune|Neptun ist weit von der Sonne entfernt.||
+Pluto|Pluto ist ein Zwergplanet.||
+asteroid|Ein Asteroid zog nahe der Erde vorbei.||
+space station|Astronauten leben auf der Raumstation.||
+millimeter|Das Insekt ist zwei Millimeter lang.||
+centimeter|Es ist zehn Zentimeter breit.||
+meter|Der Raum ist fünf Meter lang.||
+mile|Der Laden ist eine Meile entfernt.||
+gram|Gib fünfzig Gramm Zucker dazu.||
+kilogram|Ich kaufte ein Kilogramm Äpfel.||
+ton|Der Lastwagen transportiert zehn Tonnen.||
+ounce|Eine Unze sind etwa 28 Gramm.||
+liter|Trinke täglich zwei Liter Wasser.||
+milliliter|Nimm fünf Milliliter Sirup.||
+gallon|Der Tank fasst zehn Gallonen.||
+pint|Er bestellte ein Pint Bier.||
+double|Ich möchte eine doppelte Portion.||
+triple|Der Preis ist dreifach.||
+handful|Nimm eine Handvoll Nüsse.||
+packet|Er kaufte ein Päckchen Tee.||

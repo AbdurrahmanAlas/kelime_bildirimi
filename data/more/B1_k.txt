@@ -1,0 +1,79 @@
+car engine|araba motoru|Automotor|The car engine is very loud.|Araba motoru çok gürültülü.|Der Automotor ist sehr laut.
+steering wheel|direksiyon|Lenkrad|Hold the steering wheel with both hands.|Direksiyonu iki elle tut.|Halte das Lenkrad mit beiden Händen.
+gearbox|vites kutusu|Getriebe|The gearbox needs repair.|Vites kutusu tamir gerektiriyor.|Das Getriebe muss repariert werden.
+brake pedal|fren pedalı|Bremspedal|Press the brake pedal slowly.|Fren pedalına yavaşça bas.|Tritt langsam auf das Bremspedal.
+accelerator|gaz pedalı|Gaspedal|He pressed the accelerator.|Gaz pedalına bastı.|Er trat aufs Gaspedal.
+windshield wiper|silecek|Scheibenwischer|Turn on the windshield wiper.|Silecekleri aç.|Schalte den Scheibenwischer ein.
+bumper|tampon|Stoßstange|The bumper is scratched.|Tampon çizilmiş.|Die Stoßstange ist zerkratzt.
+hood|motor kaputu|Motorhaube|Open the hood, please.|Motor kaputunu aç lütfen.|Öffne bitte die Motorhaube.
+trunk|bagaj (araba)|Kofferraum|Put the bags in the trunk.|Çantaları bagaja koy.|Leg die Taschen in den Kofferraum.
+spare tire|stepne|Reservereifen|We have a spare tire.|Stepnemiz var.|Wir haben einen Reservereifen.
+license plate|plaka|Nummernschild|Write down the license plate.|Plakayı not et.|Schreib das Nummernschild auf.
+odometer|kilometre sayacı|Kilometerzähler|The odometer shows 80,000 km.|Kilometre sayacı 80.000 km gösteriyor.|Der Kilometerzähler zeigt 80.000 km.
+fuel gauge|yakıt göstergesi|Tankanzeige|The fuel gauge is almost empty.|Yakıt göstergesi neredeyse boş.|Die Tankanzeige ist fast leer.
+exhaust pipe|egzoz borusu|Auspuff|Smoke came from the exhaust pipe.|Egzoz borusundan duman çıktı.|Rauch kam aus dem Auspuff.
+tow truck|çekici|Abschleppwagen|A tow truck took the car away.|Bir çekici arabayı götürdü.|Ein Abschleppwagen holte das Auto ab.
+rush hour|trafik yoğunluğu saati|Hauptverkehrszeit|Avoid the rush hour.|Yoğunluk saatinden kaçın.|Meide die Hauptverkehrszeit.
+overtake|sollamak|überholen|Do not overtake on a curve.|Virajda sollama yapma.|Überhole nicht in einer Kurve.
+hazard lights|dörtlü flaşör|Warnblinker|Turn on the hazard lights.|Dörtlü flaşörleri aç.|Schalte den Warnblinker ein.
+rear-view mirror|dikiz aynası|Rückspiegel|Check the rear-view mirror.|Dikiz aynasına bak.|Schau in den Rückspiegel.
+seat belt|emniyet kemeri|Sicherheitsgurt|Always wear a seat belt.|Her zaman emniyet kemeri tak.|Trage immer einen Sicherheitsgurt.
+airbag|hava yastığı|Airbag|The airbag opened in the crash.|Kazada hava yastığı açıldı.|Der Airbag öffnete sich beim Unfall.
+convertible|üstü açılır araba|Cabrio|He drives a red convertible.|Kırmızı bir üstü açılır araba sürüyor.|Er fährt ein rotes Cabrio.
+sedan|sedan|Limousine (Pkw)|The family bought a sedan.|Aile bir sedan aldı.|Die Familie kaufte eine Limousine.
+minivan|minivan|Minivan|We travel in a minivan.|Minivanla seyahat ediyoruz.|Wir reisen mit einem Minivan.
+pickup truck|kamyonet|Pick-up|The farmer drives a pickup truck.|Çiftçi kamyonet kullanıyor.|Der Bauer fährt einen Pick-up.
+jeep|cip|Geländewagen|We crossed the desert in a jeep.|Çölü cipimizle geçtik.|Wir durchquerten die Wüste im Geländewagen.
+forklift|forklift|Gabelstapler|The forklift moved the boxes.|Forklift kutuları taşıdı.|Der Gabelstapler bewegte die Kisten.
+locomotive|lokomotif|Lokomotive|The locomotive pulled twenty cars.|Lokomotif yirmi vagon çekti.|Die Lokomotive zog zwanzig Waggons.
+carriage|vagon (at arabası)|Kutsche|They rode in a horse carriage.|At arabasına bindiler.|Sie fuhren in einer Pferdekutsche.
+freight train|yük treni|Güterzug|A freight train passed slowly.|Bir yük treni yavaşça geçti.|Ein Güterzug fuhr langsam vorbei.
+bullet train|hızlı tren|Hochgeschwindigkeitszug|The bullet train is very fast.|Hızlı tren çok hızlı.|Der Hochgeschwindigkeitszug ist sehr schnell.
+monorail|monoray|Einschienenbahn|The monorail goes over the city.|Monoray şehrin üstünden geçer.|Die Einschienenbahn fährt über die Stadt.
+escalator|yürüyen merdiven|Rolltreppe|Take the escalator up.|Yürüyen merdivenle yukarı çık.|Nimm die Rolltreppe nach oben.
+revolving door|döner kapı|Drehtür|He walked through the revolving door.|Döner kapıdan geçti.|Er ging durch die Drehtür.
+downpour|sağanak|Platzregen|A sudden downpour soaked us.|Ani bir sağanak bizi ıslattı.|Ein plötzlicher Platzregen machte uns nass.
+overcast|kapalı (hava)|bewölkt|The sky is overcast today.|Gökyüzü bugün kapalı.|Der Himmel ist heute bedeckt.
+muggy|bunaltıcı nemli|schwül|It is muggy this afternoon.|Bu öğleden sonra hava bunaltıcı nemli.|Es ist heute Nachmittag schwül.
+chilly|serin|kühl|It is a bit chilly tonight.|Bu gece biraz serin.|Heute Abend ist es etwas kühl.
+breezy|esintili|windig (leicht)|It is a breezy day.|Esintili bir gün.|Es ist ein leicht windiger Tag.
+gale|kuvvetli rüzgar|Sturm|A gale blew down the fence.|Kuvvetli rüzgar çiti yıktı.|Ein Sturm riss den Zaun um.
+thunderclap|gök gürültüsü|Donnerschlag|A thunderclap shook the house.|Bir gök gürültüsü evi sarstı.|Ein Donnerschlag erschütterte das Haus.
+sleet|sulu kar|Schneeregen|Sleet fell all afternoon.|Bütün öğleden sonra sulu kar yağdı.|Den ganzen Nachmittag fiel Schneeregen.
+slush|sulu çamur kar|Matsch|Slush covered the road.|Sulu çamur kar yolu kapladı.|Matsch bedeckte die Straße.
+thaw|erimek (kar)|tauen|The snow began to thaw.|Kar erimeye başladı.|Der Schnee begann zu tauen.
+mist|ince sis|Dunst|Mist covered the valley.|İnce sis vadiyi kapladı.|Dunst bedeckte das Tal.
+haze|hafif pus|Dunst (Schleier)|A haze hung over the city.|Şehrin üstünde hafif bir pus vardı.|Ein Dunstschleier hing über der Stadt.
+sunbeam|güneş ışını|Sonnenstrahl|A sunbeam fell on the floor.|Bir güneş ışını zemine düştü.|Ein Sonnenstrahl fiel auf den Boden.
+daylight|gün ışığı|Tageslicht|We have daylight until eight.|Sekize kadar gün ışığımız var.|Wir haben bis acht Uhr Tageslicht.
+twilight|alacakaranlık|Dämmerung|We walked home in the twilight.|Alacakaranlıkta eve yürüdük.|Wir gingen in der Dämmerung nach Hause.
+dusk|akşam karanlığı|Abenddämmerung|Bats appear at dusk.|Yarasalar akşam karanlığında çıkar.|Fledermäuse erscheinen in der Abenddämmerung.
+dawn|şafak|Morgengrauen|We left at dawn.|Şafakta yola çıktık.|Wir brachen im Morgengrauen auf.
+moonlight|ay ışığı|Mondlicht|They walked in the moonlight.|Ay ışığında yürüdüler.|Sie gingen im Mondlicht spazieren.
+starlight|yıldız ışığı|Sternenlicht|The path glowed in the starlight.|Patika yıldız ışığında parladı.|Der Weg glänzte im Sternenlicht.
+comet|kuyruklu yıldız|Komet|We saw a comet last night.|Dün gece bir kuyruklu yıldız gördük.|Wir sahen gestern Nacht einen Kometen.
+constellation|takımyıldız|Sternbild|Orion is a famous constellation.|Orion ünlü bir takımyıldızdır.|Orion ist ein berühmtes Sternbild.
+Mars|Mars|Mars|Mars is called the red planet.|Mars kızıl gezegen diye anılır.|Der Mars wird der rote Planet genannt.
+Jupiter|Jüpiter|Jupiter|Jupiter is the biggest planet.|Jüpiter en büyük gezegendir.|Jupiter ist der größte Planet.
+Saturn|Satürn|Saturn|Saturn has bright rings.|Satürn'ün parlak halkaları var.|Saturn hat helle Ringe.
+Venus|Venüs|Venus|Venus is very hot.|Venüs çok sıcaktır.|Die Venus ist sehr heiß.
+Neptune|Neptün|Neptun|Neptune is far from the sun.|Neptün güneşten uzaktır.|Neptun ist weit von der Sonne entfernt.
+Pluto|Plüton|Pluto|Pluto is a dwarf planet.|Plüton bir cüce gezegendir.|Pluto ist ein Zwergplanet.
+asteroid|asteroit|Asteroid|An asteroid passed near Earth.|Bir asteroit Dünya'nın yakınından geçti.|Ein Asteroid zog nahe der Erde vorbei.
+space station|uzay istasyonu|Raumstation|Astronauts live on the space station.|Astronotlar uzay istasyonunda yaşar.|Astronauten leben auf der Raumstation.
+millimeter|milimetre|Millimeter|The insect is two millimeters long.|Böcek iki milimetre uzunluğunda.|Das Insekt ist zwei Millimeter lang.
+centimeter|santimetre|Zentimeter|It is ten centimeters wide.|On santimetre genişliğinde.|Es ist zehn Zentimeter breit.
+meter|metre|Meter|The room is five meters long.|Oda beş metre uzunluğunda.|Der Raum ist fünf Meter lang.
+mile|mil|Meile|The shop is one mile away.|Dükkan bir mil uzakta.|Der Laden ist eine Meile entfernt.
+gram|gram|Gramm|Add fifty grams of sugar.|Elli gram şeker ekle.|Gib fünfzig Gramm Zucker dazu.
+kilogram|kilogram|Kilogramm|I bought a kilogram of apples.|Bir kilogram elma aldım.|Ich kaufte ein Kilogramm Äpfel.
+ton|ton|Tonne|The truck carries ten tons.|Kamyon on ton taşır.|Der Lastwagen transportiert zehn Tonnen.
+ounce|ons|Unze|One ounce is about 28 grams.|Bir ons yaklaşık 28 gramdır.|Eine Unze sind etwa 28 Gramm.
+liter|litre|Liter|Drink two liters of water daily.|Günde iki litre su iç.|Trinke täglich zwei Liter Wasser.
+milliliter|mililitre|Milliliter|Take five milliliters of syrup.|Beş mililitre şurup al.|Nimm fünf Milliliter Sirup.
+gallon|galon|Gallone|The tank holds ten gallons.|Depo on galon alır.|Der Tank fasst zehn Gallonen.
+pint|yarım litre (pint)|Pint|He ordered a pint of beer.|Bir pint bira sipariş etti.|Er bestellte ein Pint Bier.
+double|çift katı|doppelt|I would like a double portion.|Çift porsiyon istiyorum.|Ich möchte eine doppelte Portion.
+triple|üç katı|dreifach|The price is triple.|Fiyat üç katı.|Der Preis ist dreifach.
+handful|avuç dolusu|Handvoll|Take a handful of nuts.|Bir avuç dolusu fındık al.|Nimm eine Handvoll Nüsse.
+packet|paket (küçük)|Päckchen|He bought a packet of tea.|Bir paket çay aldı.|Er kaufte ein Päckchen Tee.

@@ -16517,6 +16517,1301 @@
   "tr": "Tükürük sindirime yardım eder.",
   "de": "Speichel hilft bei der Verdauung."
  },
+ "to admit": {
+  "en": "He admits his mistake.",
+  "tr": "O hatasını kabul ediyor.",
+  "de": "Er gibt seinen Fehler zu."
+ },
+ "to advise": {
+  "en": "The doctor advises me to rest.",
+  "tr": "Doktor bana dinlenmemi tavsiye ediyor.",
+  "de": "Der Arzt rät mir, mich auszuruhen."
+ },
+ "to agree": {
+  "en": "I agree with you.",
+  "tr": "Seninle aynı fikirdeyim.",
+  "de": "Ich stimme dir zu."
+ },
+ "to allow": {
+  "en": "They do not allow dogs here.",
+  "tr": "Burada köpeklere izin vermiyorlar.",
+  "de": "Hunde sind hier nicht erlaubt."
+ },
+ "to announce": {
+  "en": "They announce the winner.",
+  "tr": "Kazananı duyuruyorlar.",
+  "de": "Sie geben den Gewinner bekannt."
+ },
+ "to apply": {
+  "en": "I apply for a new job.",
+  "tr": "Yeni bir işe başvuruyorum.",
+  "de": "Ich bewerbe mich um eine neue Stelle."
+ },
+ "to argue": {
+  "en": "They argue about money.",
+  "tr": "Para konusunda tartışıyorlar.",
+  "de": "Sie streiten über Geld."
+ },
+ "to attack": {
+  "en": "The dog attacks the stranger.",
+  "tr": "Köpek yabancıya saldırıyor.",
+  "de": "Der Hund greift den Fremden an."
+ },
+ "to avoid": {
+  "en": "Avoid the busy streets.",
+  "tr": "Kalabalık sokaklardan kaçın.",
+  "de": "Vermeide die belebten Straßen."
+ },
+ "to belong": {
+  "en": "This book belongs to me.",
+  "tr": "Bu kitap bana ait.",
+  "de": "Dieses Buch gehört mir."
+ },
+ "to blame": {
+  "en": "Don't blame me.",
+  "tr": "Beni suçlama.",
+  "de": "Beschuldige mich nicht."
+ },
+ "to book": {
+  "en": "I book a room for two nights.",
+  "tr": "İki gece için bir oda ayırtıyorum.",
+  "de": "Ich buche ein Zimmer für zwei Nächte."
+ },
+ "to calm": {
+  "en": "She calms the baby.",
+  "tr": "O bebeği sakinleştiriyor.",
+  "de": "Sie beruhigt das Baby."
+ },
+ "to celebrate": {
+  "en": "We celebrate her birthday.",
+  "tr": "Onun doğum gününü kutluyoruz.",
+  "de": "Wir feiern ihren Geburtstag."
+ },
+ "to charge": {
+  "en": "I charge my phone at night.",
+  "tr": "Telefonumu geceleri şarj ediyorum.",
+  "de": "Ich lade mein Handy nachts auf."
+ },
+ "to check": {
+  "en": "Please check your bag.",
+  "tr": "Lütfen çantanı kontrol et.",
+  "de": "Bitte überprüfe deine Tasche."
+ },
+ "to clap": {
+  "en": "The audience claps loudly.",
+  "tr": "Seyirci yüksek sesle alkışlıyor.",
+  "de": "Das Publikum klatscht laut."
+ },
+ "to complete": {
+  "en": "I complete the form.",
+  "tr": "Formu tamamlıyorum.",
+  "de": "Ich fülle das Formular aus."
+ },
+ "to connect": {
+  "en": "Connect the phone to the charger.",
+  "tr": "Telefonu şarj aletine bağla.",
+  "de": "Verbinde das Handy mit dem Ladegerät."
+ },
+ "to consist": {
+  "en": "The team consists of five players.",
+  "tr": "Takım beş oyuncudan oluşuyor.",
+  "de": "Das Team besteht aus fünf Spielern."
+ },
+ "to continue": {
+  "en": "Please continue.",
+  "tr": "Lütfen devam et.",
+  "de": "Mach bitte weiter."
+ },
+ "to control": {
+  "en": "He cannot control his anger.",
+  "tr": "O öfkesini kontrol edemiyor.",
+  "de": "Er kann seine Wut nicht kontrollieren."
+ },
+ "to convince": {
+  "en": "I convince him to come.",
+  "tr": "Onu gelmeye ikna ediyorum.",
+  "de": "Ich überzeuge ihn zu kommen."
+ },
+ "to cope": {
+  "en": "She copes well with stress.",
+  "tr": "O stresle iyi başa çıkıyor.",
+  "de": "Sie kommt gut mit Stress zurecht."
+ },
+ "to cross": {
+  "en": "Cross the street carefully.",
+  "tr": "Sokağı dikkatlice geç.",
+  "de": "Überquere die Straße vorsichtig."
+ },
+ "to damage": {
+  "en": "The storm damages the roof.",
+  "tr": "Fırtına çatıya zarar veriyor.",
+  "de": "Der Sturm beschädigt das Dach."
+ },
+ "to deliver": {
+  "en": "They deliver the pizza at home.",
+  "tr": "Pizzayı eve getiriyorlar.",
+  "de": "Sie liefern die Pizza nach Hause."
+ },
+ "to deserve": {
+  "en": "You deserve a rest.",
+  "tr": "Dinlenmeyi hak ediyorsun.",
+  "de": "Du hast eine Pause verdient."
+ },
+ "to destroy": {
+  "en": "The fire destroys the house.",
+  "tr": "Yangın evi yok ediyor.",
+  "de": "Das Feuer zerstört das Haus."
+ },
+ "to disappear": {
+  "en": "The cat disappears at night.",
+  "tr": "Kedi geceleri kayboluyor.",
+  "de": "Die Katze verschwindet nachts."
+ },
+ "to discover": {
+  "en": "They discover a new island.",
+  "tr": "Yeni bir ada keşfediyorlar.",
+  "de": "Sie entdecken eine neue Insel."
+ },
+ "to divide": {
+  "en": "Divide the cake into four.",
+  "tr": "Pastayı dörde böl.",
+  "de": "Teile den Kuchen in vier Teile."
+ },
+ "to doubt": {
+  "en": "I doubt that he is right.",
+  "tr": "Haklı olduğundan şüpheliyim.",
+  "de": "Ich bezweifle, dass er recht hat."
+ },
+ "to dress": {
+  "en": "She dresses the child.",
+  "tr": "O çocuğu giydiriyor.",
+  "de": "Sie zieht das Kind an."
+ },
+ "to drop": {
+  "en": "Don't drop the glass.",
+  "tr": "Bardağı düşürme.",
+  "de": "Lass das Glas nicht fallen."
+ },
+ "to educate": {
+  "en": "Parents educate their children.",
+  "tr": "Ebeveynler çocuklarını eğitir.",
+  "de": "Eltern erziehen ihre Kinder."
+ },
+ "to employ": {
+  "en": "The company employs 200 people.",
+  "tr": "Şirket 200 kişi çalıştırıyor.",
+  "de": "Die Firma beschäftigt 200 Leute."
+ },
+ "to enter": {
+  "en": "Please enter.",
+  "tr": "Lütfen girin.",
+  "de": "Bitte treten Sie ein."
+ },
+ "to escape": {
+  "en": "The prisoner escapes.",
+  "tr": "Mahkûm kaçıyor.",
+  "de": "Der Gefangene entkommt."
+ },
+ "to examine": {
+  "en": "The doctor examines the patient.",
+  "tr": "Doktor hastayı muayene ediyor.",
+  "de": "Der Arzt untersucht den Patienten."
+ },
+ "to exist": {
+  "en": "Dinosaurs no longer exist.",
+  "tr": "Dinozorlar artık yok.",
+  "de": "Dinosaurier existieren nicht mehr."
+ },
+ "to expect": {
+  "en": "I expect a call today.",
+  "tr": "Bugün bir telefon bekliyorum.",
+  "de": "Ich erwarte heute einen Anruf."
+ },
+ "to express": {
+  "en": "She expresses her feelings.",
+  "tr": "O duygularını ifade ediyor.",
+  "de": "Sie drückt ihre Gefühle aus."
+ },
+ "to fail": {
+  "en": "He fails the exam.",
+  "tr": "O sınavdan kalıyor.",
+  "de": "Er fällt durch die Prüfung."
+ },
+ "to fight": {
+  "en": "The boys fight in the yard.",
+  "tr": "Çocuklar avluda kavga ediyor.",
+  "de": "Die Jungen kämpfen im Hof."
+ },
+ "to fit": {
+  "en": "The shoes fit well.",
+  "tr": "Ayakkabılar iyi oturuyor.",
+  "de": "Die Schuhe passen gut."
+ },
+ "to gain": {
+  "en": "I gain experience.",
+  "tr": "Deneyim kazanıyorum.",
+  "de": "Ich gewinne Erfahrung."
+ },
+ "to gather": {
+  "en": "People gather in the square.",
+  "tr": "İnsanlar meydanda toplanıyor.",
+  "de": "Die Leute versammeln sich auf dem Platz."
+ },
+ "to hate": {
+  "en": "I hate the cold.",
+  "tr": "Soğuktan nefret ederim.",
+  "de": "Ich hasse die Kälte."
+ },
+ "to hire": {
+  "en": "We hire a car for the trip.",
+  "tr": "Gezi için araba kiralıyoruz.",
+  "de": "Wir mieten ein Auto für die Reise."
+ },
+ "to hurt": {
+  "en": "My head hurts.",
+  "tr": "Başım ağrıyor.",
+  "de": "Mein Kopf tut weh."
+ },
+ "to ignore": {
+  "en": "He ignores my message.",
+  "tr": "O mesajımı görmezden geliyor.",
+  "de": "Er ignoriert meine Nachricht."
+ },
+ "to include": {
+  "en": "The price includes breakfast.",
+  "tr": "Fiyata kahvaltı dahil.",
+  "de": "Der Preis enthält Frühstück."
+ },
+ "to inform": {
+  "en": "Please inform me about the change.",
+  "tr": "Lütfen beni değişiklikten haberdar et.",
+  "de": "Bitte informiere mich über die Änderung."
+ },
+ "to introduce": {
+  "en": "Let me introduce my friend.",
+  "tr": "Arkadaşımı tanıştırayım.",
+  "de": "Lass mich meinen Freund vorstellen."
+ },
+ "to involve": {
+  "en": "The job involves a lot of travel.",
+  "tr": "İş çok seyahat içeriyor.",
+  "de": "Die Arbeit beinhaltet viel Reisen."
+ },
+ "to judge": {
+  "en": "Don't judge people by their clothes.",
+  "tr": "İnsanları kıyafetlerine göre yargılama.",
+  "de": "Beurteile Menschen nicht nach ihrer Kleidung."
+ },
+ "to kill": {
+  "en": "The cold kills the plants.",
+  "tr": "Soğuk bitkileri öldürür.",
+  "de": "Die Kälte tötet die Pflanzen."
+ },
+ "to lack": {
+  "en": "The team lacks experience.",
+  "tr": "Takımın deneyimi eksik.",
+  "de": "Dem Team fehlt Erfahrung."
+ },
+ "to last": {
+  "en": "The film lasts two hours.",
+  "tr": "Film iki saat sürüyor.",
+  "de": "Der Film dauert zwei Stunden."
+ },
+ "to lead": {
+  "en": "She leads the team.",
+  "tr": "O takımı yönetiyor.",
+  "de": "Sie führt das Team."
+ },
+ "to lean": {
+  "en": "He leans on the wall.",
+  "tr": "O duvara yaslanıyor.",
+  "de": "Er lehnt sich an die Wand."
+ },
+ "to limit": {
+  "en": "We limit the number of guests.",
+  "tr": "Misafir sayısını sınırlıyoruz.",
+  "de": "Wir begrenzen die Zahl der Gäste."
+ },
+ "to measure": {
+  "en": "He measures the room.",
+  "tr": "O odayı ölçüyor.",
+  "de": "Er misst das Zimmer."
+ },
+ "to mind": {
+  "en": "Do you mind if I open the window?",
+  "tr": "Pencereyi açsam sakıncası var mı?",
+  "de": "Macht es dir etwas aus, wenn ich das Fenster öffne?"
+ },
+ "to nod": {
+  "en": "She nods and smiles.",
+  "tr": "O başını sallayıp gülümsüyor.",
+  "de": "Sie nickt und lächelt."
+ },
+ "to obey": {
+  "en": "The dog obeys its owner.",
+  "tr": "Köpek sahibine itaat ediyor.",
+  "de": "Der Hund gehorcht seinem Besitzer."
+ },
+ "to offer": {
+  "en": "He offers me a cup of tea.",
+  "tr": "O bana bir fincan çay ikram ediyor.",
+  "de": "Er bietet mir eine Tasse Tee an."
+ },
+ "to operate": {
+  "en": "He operates the machine.",
+  "tr": "O makineyi çalıştırıyor.",
+  "de": "Er bedient die Maschine."
+ },
+ "to own": {
+  "en": "They own a small shop.",
+  "tr": "Onların küçük bir dükkânı var.",
+  "de": "Ihnen gehört ein kleiner Laden."
+ },
+ "to perform": {
+  "en": "The group performs tonight.",
+  "tr": "Grup bu gece sahne alıyor.",
+  "de": "Die Gruppe tritt heute Abend auf."
+ },
+ "to persuade": {
+  "en": "I persuade him to stay.",
+  "tr": "Onu kalması için ikna ediyorum.",
+  "de": "Ich überrede ihn zu bleiben."
+ },
+ "to point": {
+  "en": "She points at the map.",
+  "tr": "O haritayı gösteriyor.",
+  "de": "Sie zeigt auf die Karte."
+ },
+ "to practice": {
+  "en": "I practice English every day.",
+  "tr": "Her gün İngilizce pratik yapıyorum.",
+  "de": "Ich übe jeden Tag Englisch."
+ },
+ "to predict": {
+  "en": "Nobody can predict the future.",
+  "tr": "Hiç kimse geleceği tahmin edemez.",
+  "de": "Niemand kann die Zukunft vorhersagen."
+ },
+ "to prefer": {
+  "en": "I prefer tea to coffee.",
+  "tr": "Çayı kahveye tercih ederim.",
+  "de": "Ich bevorzuge Tee gegenüber Kaffee."
+ },
+ "to pretend": {
+  "en": "He pretends to be asleep.",
+  "tr": "O uyuyormuş gibi yapıyor.",
+  "de": "Er tut so, als ob er schliefe."
+ },
+ "to promise": {
+  "en": "I promise to call you.",
+  "tr": "Seni arayacağıma söz veriyorum.",
+  "de": "Ich verspreche, dich anzurufen."
+ },
+ "to publish": {
+  "en": "They publish a new book.",
+  "tr": "Yeni bir kitap yayımlıyorlar.",
+  "de": "Sie veröffentlichen ein neues Buch."
+ },
+ "to punish": {
+  "en": "They punish the thief.",
+  "tr": "Hırsızı cezalandırıyorlar.",
+  "de": "Sie bestrafen den Dieb."
+ },
+ "to quit": {
+  "en": "He quits smoking.",
+  "tr": "O sigarayı bırakıyor.",
+  "de": "Er hört mit dem Rauchen auf."
+ },
+ "to raise": {
+  "en": "They raise the prices.",
+  "tr": "Fiyatları yükseltiyorlar.",
+  "de": "Sie erhöhen die Preise."
+ },
+ "to rank": {
+  "en": "They rank the best films.",
+  "tr": "En iyi filmleri sıralıyorlar.",
+  "de": "Sie stufen die besten Filme ein."
+ },
+ "to react": {
+  "en": "How did he react?",
+  "tr": "O nasıl tepki verdi?",
+  "de": "Wie hat er reagiert?"
+ },
+ "to receive": {
+  "en": "I receive a letter today.",
+  "tr": "Bugün bir mektup alıyorum.",
+  "de": "Ich erhalte heute einen Brief."
+ },
+ "to record": {
+  "en": "She records a song.",
+  "tr": "O bir şarkı kaydediyor.",
+  "de": "Sie nimmt ein Lied auf."
+ },
+ "to refer": {
+  "en": "She refers to the book.",
+  "tr": "O kitaba atıfta bulunuyor.",
+  "de": "Sie verweist auf das Buch."
+ },
+ "to regret": {
+  "en": "I regret my words.",
+  "tr": "Sözlerimden pişmanım.",
+  "de": "Ich bereue meine Worte."
+ },
+ "to relax": {
+  "en": "I relax on the sofa.",
+  "tr": "Kanepede rahatlıyorum.",
+  "de": "Ich entspanne mich auf dem Sofa."
+ },
+ "to release": {
+  "en": "They release a new song.",
+  "tr": "Yeni bir şarkı çıkarıyorlar.",
+  "de": "Sie veröffentlichen ein neues Lied."
+ },
+ "to rent": {
+  "en": "We rent a flat in the city.",
+  "tr": "Şehirde bir daire kiralıyoruz.",
+  "de": "Wir mieten eine Wohnung in der Stadt."
+ },
+ "to repeat": {
+  "en": "Please repeat the question.",
+  "tr": "Lütfen soruyu tekrar et.",
+  "de": "Bitte wiederhole die Frage."
+ },
+ "to represent": {
+  "en": "He represents our country.",
+  "tr": "O ülkemizi temsil ediyor.",
+  "de": "Er vertritt unser Land."
+ },
+ "to rescue": {
+  "en": "They rescue the child.",
+  "tr": "Çocuğu kurtarıyorlar.",
+  "de": "Sie retten das Kind."
+ },
+ "to retire": {
+  "en": "My father retires next year.",
+  "tr": "Babam gelecek yıl emekli oluyor.",
+  "de": "Mein Vater geht nächstes Jahr in Rente."
+ },
+ "to reward": {
+  "en": "We reward good work.",
+  "tr": "İyi işi ödüllendiriyoruz.",
+  "de": "Wir belohnen gute Arbeit."
+ },
+ "to risk": {
+  "en": "He risks his life.",
+  "tr": "O hayatını riske atıyor.",
+  "de": "Er riskiert sein Leben."
+ },
+ "to rush": {
+  "en": "Don't rush.",
+  "tr": "Acele etme.",
+  "de": "Beeil dich nicht so."
+ },
+ "to satisfy": {
+  "en": "The service satisfies the customers.",
+  "tr": "Hizmet müşterileri memnun ediyor.",
+  "de": "Der Service stellt die Kunden zufrieden."
+ },
+ "to scream": {
+  "en": "The children scream with joy.",
+  "tr": "Çocuklar sevinçle çığlık atıyor.",
+  "de": "Die Kinder schreien vor Freude."
+ },
+ "to select": {
+  "en": "Select a color.",
+  "tr": "Bir renk seç.",
+  "de": "Wähle eine Farbe aus."
+ },
+ "to settle": {
+  "en": "They settle in a small town.",
+  "tr": "Küçük bir kasabaya yerleşiyorlar.",
+  "de": "Sie lassen sich in einer Kleinstadt nieder."
+ },
+ "to shake": {
+  "en": "Shake the bottle.",
+  "tr": "Şişeyi salla.",
+  "de": "Schüttle die Flasche."
+ },
+ "to shine": {
+  "en": "The sun shines brightly.",
+  "tr": "Güneş parlak parlıyor.",
+  "de": "Die Sonne scheint hell."
+ },
+ "to shoot": {
+  "en": "The player shoots the ball.",
+  "tr": "Oyuncu topa vuruyor.",
+  "de": "Der Spieler schießt den Ball."
+ },
+ "to sigh": {
+  "en": "She sighs with relief.",
+  "tr": "O rahatlayarak iç çekiyor.",
+  "de": "Sie seufzt erleichtert."
+ },
+ "to sink": {
+  "en": "The boat sinks.",
+  "tr": "Tekne batıyor.",
+  "de": "Das Boot sinkt."
+ },
+ "to slip": {
+  "en": "He slips on the ice.",
+  "tr": "O buzda kayıyor.",
+  "de": "Er rutscht auf dem Eis aus."
+ },
+ "to spread": {
+  "en": "The news spreads quickly.",
+  "tr": "Haber hızla yayılıyor.",
+  "de": "Die Nachricht verbreitet sich schnell."
+ },
+ "to steal": {
+  "en": "Someone steals my bike.",
+  "tr": "Biri bisikletimi çalıyor.",
+  "de": "Jemand stiehlt mein Fahrrad."
+ },
+ "to stretch": {
+  "en": "I stretch in the morning.",
+  "tr": "Sabahları esniyorum.",
+  "de": "Ich dehne mich am Morgen."
+ },
+ "to struggle": {
+  "en": "She struggles to learn German.",
+  "tr": "O Almanca öğrenmek için mücadele ediyor.",
+  "de": "Sie kämpft damit, Deutsch zu lernen."
+ },
+ "to supply": {
+  "en": "The farm supplies fresh milk.",
+  "tr": "Çiftlik taze süt tedarik ediyor.",
+  "de": "Der Hof liefert frische Milch."
+ },
+ "to support": {
+  "en": "My family supports me.",
+  "tr": "Ailem beni destekliyor.",
+  "de": "Meine Familie unterstützt mich."
+ },
+ "to suppose": {
+  "en": "I suppose he is right.",
+  "tr": "Sanırım haklı.",
+  "de": "Ich nehme an, er hat recht."
+ },
+ "to surprise": {
+  "en": "The gift surprises her.",
+  "tr": "Hediye onu şaşırtıyor.",
+  "de": "Das Geschenk überrascht sie."
+ },
+ "to surround": {
+  "en": "Mountains surround the village.",
+  "tr": "Dağlar köyü çevreliyor.",
+  "de": "Berge umgeben das Dorf."
+ },
+ "to suffer": {
+  "en": "He suffers from a headache.",
+  "tr": "O baş ağrısı çekiyor.",
+  "de": "Er leidet unter Kopfschmerzen."
+ },
+ "to tend": {
+  "en": "I tend to forget names.",
+  "tr": "İsimleri unutmaya meyilliyim.",
+  "de": "Ich neige dazu, Namen zu vergessen."
+ },
+ "to threaten": {
+  "en": "The storm threatens the coast.",
+  "tr": "Fırtına kıyıyı tehdit ediyor.",
+  "de": "Der Sturm bedroht die Küste."
+ },
+ "to translate": {
+  "en": "She translates the text.",
+  "tr": "O metni çeviriyor.",
+  "de": "Sie übersetzt den Text."
+ },
+ "to treat": {
+  "en": "The doctor treats the patient.",
+  "tr": "Doktor hastayı tedavi ediyor.",
+  "de": "Der Arzt behandelt den Patienten."
+ },
+ "to trust": {
+  "en": "I trust my friends.",
+  "tr": "Arkadaşlarıma güveniyorum.",
+  "de": "Ich vertraue meinen Freunden."
+ },
+ "to unite": {
+  "en": "Music unites people.",
+  "tr": "Müzik insanları birleştirir.",
+  "de": "Musik vereint Menschen."
+ },
+ "to upset": {
+  "en": "The news upsets her.",
+  "tr": "Haber onu üzüyor.",
+  "de": "Die Nachricht verärgert sie."
+ },
+ "to vote": {
+  "en": "We vote on Sunday.",
+  "tr": "Pazar günü oy kullanıyoruz.",
+  "de": "Wir wählen am Sonntag."
+ },
+ "to wander": {
+  "en": "We wander through the old town.",
+  "tr": "Eski şehirde dolaşıyoruz.",
+  "de": "Wir wandern durch die Altstadt."
+ },
+ "to whisper": {
+  "en": "She whispers a secret.",
+  "tr": "O bir sır fısıldıyor.",
+  "de": "Sie flüstert ein Geheimnis."
+ },
+ "to wonder": {
+  "en": "I wonder where he is.",
+  "tr": "Nerede olduğunu merak ediyorum.",
+  "de": "Ich frage mich, wo er ist."
+ },
+ "to yell": {
+  "en": "Don't yell at me.",
+  "tr": "Bana bağırma.",
+  "de": "Schrei mich nicht an."
+ },
+ "active": {
+  "en": "She is very active.",
+  "tr": "O çok hareketli.",
+  "de": "Sie ist sehr aktiv."
+ },
+ "actual": {
+  "en": "What is the actual price?",
+  "tr": "Gerçek fiyat nedir?",
+  "de": "Wie hoch ist der tatsächliche Preis?"
+ },
+ "additional": {
+  "en": "There is an additional fee.",
+  "tr": "Ek bir ücret var.",
+  "de": "Es gibt eine zusätzliche Gebühr."
+ },
+ "anxious": {
+  "en": "I feel anxious before the test.",
+  "tr": "Sınavdan önce endişeli hissediyorum.",
+  "de": "Vor dem Test fühle ich mich ängstlich."
+ },
+ "awful": {
+  "en": "The weather is awful.",
+  "tr": "Hava berbat.",
+  "de": "Das Wetter ist schrecklich."
+ },
+ "bitter": {
+  "en": "The coffee is bitter.",
+  "tr": "Kahve acı.",
+  "de": "Der Kaffee ist bitter."
+ },
+ "blind": {
+  "en": "He is blind in one eye.",
+  "tr": "O bir gözünden kör.",
+  "de": "Er ist auf einem Auge blind."
+ },
+ "brave": {
+  "en": "The firefighter is brave.",
+  "tr": "İtfaiyeci cesur.",
+  "de": "Der Feuerwehrmann ist mutig."
+ },
+ "brilliant": {
+  "en": "That is a brilliant idea.",
+  "tr": "Bu harika bir fikir.",
+  "de": "Das ist eine brillante Idee."
+ },
+ "calm": {
+  "en": "The sea is calm.",
+  "tr": "Deniz sakin.",
+  "de": "Das Meer ist ruhig."
+ },
+ "cheerful": {
+  "en": "She is a cheerful girl.",
+  "tr": "O neşeli bir kız.",
+  "de": "Sie ist ein fröhliches Mädchen."
+ },
+ "clumsy": {
+  "en": "I am clumsy with my hands.",
+  "tr": "Ellerimle sakarım.",
+  "de": "Ich bin ungeschickt mit den Händen."
+ },
+ "complicated": {
+  "en": "The rules are complicated.",
+  "tr": "Kurallar karmaşık.",
+  "de": "Die Regeln sind kompliziert."
+ },
+ "confident": {
+  "en": "She feels confident.",
+  "tr": "O kendinden emin hissediyor.",
+  "de": "Sie fühlt sich selbstbewusst."
+ },
+ "confused": {
+  "en": "I am confused.",
+  "tr": "Kafam karıştı.",
+  "de": "Ich bin verwirrt."
+ },
+ "convenient": {
+  "en": "The shop is convenient.",
+  "tr": "Dükkân elverişli.",
+  "de": "Der Laden ist praktisch."
+ },
+ "creative": {
+  "en": "She is a creative person.",
+  "tr": "O yaratıcı biri.",
+  "de": "Sie ist ein kreativer Mensch."
+ },
+ "curious": {
+  "en": "Children are curious.",
+  "tr": "Çocuklar meraklıdır.",
+  "de": "Kinder sind neugierig."
+ },
+ "cute": {
+  "en": "The baby is cute.",
+  "tr": "Bebek sevimli.",
+  "de": "Das Baby ist süß."
+ },
+ "daily": {
+  "en": "It is part of my daily life.",
+  "tr": "Bu günlük hayatımın bir parçası.",
+  "de": "Das gehört zu meinem täglichen Leben."
+ },
+ "delicious": {
+  "en": "The soup is delicious.",
+  "tr": "Çorba çok lezzetli.",
+  "de": "Die Suppe ist köstlich."
+ },
+ "digital": {
+  "en": "I have a digital watch.",
+  "tr": "Dijital bir saatim var.",
+  "de": "Ich habe eine Digitaluhr."
+ },
+ "direct": {
+  "en": "There is a direct flight to Berlin.",
+  "tr": "Berlin'e direkt bir uçuş var.",
+  "de": "Es gibt einen Direktflug nach Berlin."
+ },
+ "disabled": {
+  "en": "The building has access for disabled people.",
+  "tr": "Binada engelliler için erişim var.",
+  "de": "Das Gebäude hat Zugang für Behinderte."
+ },
+ "distant": {
+  "en": "A distant sound is heard.",
+  "tr": "Uzaktan bir ses duyuluyor.",
+  "de": "Ein entfernter Ton ist zu hören."
+ },
+ "due": {
+  "en": "The report is due on Friday.",
+  "tr": "Rapor cuma gününe kadar teslim edilmeli.",
+  "de": "Der Bericht ist am Freitag fällig."
+ },
+ "electric": {
+  "en": "He has an electric car.",
+  "tr": "Onun elektrikli bir arabası var.",
+  "de": "Er hat ein Elektroauto."
+ },
+ "embarrassed": {
+  "en": "I feel embarrassed.",
+  "tr": "Utanmış hissediyorum.",
+  "de": "Ich fühle mich verlegen."
+ },
+ "emotional": {
+  "en": "It was an emotional moment.",
+  "tr": "Duygusal bir andı.",
+  "de": "Es war ein emotionaler Moment."
+ },
+ "exact": {
+  "en": "What is the exact time?",
+  "tr": "Tam saat kaç?",
+  "de": "Wie spät ist es genau?"
+ },
+ "exciting": {
+  "en": "The match is exciting.",
+  "tr": "Maç heyecan verici.",
+  "de": "Das Spiel ist aufregend."
+ },
+ "exhausted": {
+  "en": "I am exhausted after work.",
+  "tr": "İşten sonra bitkinim.",
+  "de": "Nach der Arbeit bin ich erschöpft."
+ },
+ "familiar": {
+  "en": "Your face is familiar.",
+  "tr": "Yüzün tanıdık.",
+  "de": "Dein Gesicht kommt mir bekannt vor."
+ },
+ "fancy": {
+  "en": "It is a fancy restaurant.",
+  "tr": "Bu gösterişli bir restoran.",
+  "de": "Es ist ein schickes Restaurant."
+ },
+ "fierce": {
+  "en": "The dog looks fierce.",
+  "tr": "Köpek vahşi görünüyor.",
+  "de": "Der Hund sieht wild aus."
+ },
+ "flat": {
+  "en": "The road is flat.",
+  "tr": "Yol düz.",
+  "de": "Die Straße ist flach."
+ },
+ "foolish": {
+  "en": "It was a foolish mistake.",
+  "tr": "Aptalca bir hataydı.",
+  "de": "Es war ein törichter Fehler."
+ },
+ "formal": {
+  "en": "He wears formal clothes.",
+  "tr": "O resmî kıyafetler giyiyor.",
+  "de": "Er trägt formelle Kleidung."
+ },
+ "frightened": {
+  "en": "The child is frightened.",
+  "tr": "Çocuk korkmuş.",
+  "de": "Das Kind ist erschrocken."
+ },
+ "furious": {
+  "en": "He is furious.",
+  "tr": "O çok kızgın.",
+  "de": "Er ist außer sich vor Wut."
+ },
+ "gentle": {
+  "en": "The dog is gentle.",
+  "tr": "Köpek yumuşak huylu.",
+  "de": "Der Hund ist sanft."
+ },
+ "giant": {
+  "en": "We saw a giant tree.",
+  "tr": "Dev bir ağaç gördük.",
+  "de": "Wir sahen einen riesigen Baum."
+ },
+ "glad": {
+  "en": "I am glad to see you.",
+  "tr": "Seni gördüğüme memnunum.",
+  "de": "Ich bin froh, dich zu sehen."
+ },
+ "grateful": {
+  "en": "I am grateful for your help.",
+  "tr": "Yardımın için minnettarım.",
+  "de": "Ich bin dankbar für deine Hilfe."
+ },
+ "guilty": {
+  "en": "He feels guilty.",
+  "tr": "O suçlu hissediyor.",
+  "de": "Er fühlt sich schuldig."
+ },
+ "handsome": {
+  "en": "He is a handsome man.",
+  "tr": "O yakışıklı bir adam.",
+  "de": "Er ist ein gutaussehender Mann."
+ },
+ "helpless": {
+  "en": "The baby is helpless.",
+  "tr": "Bebek çaresiz.",
+  "de": "Das Baby ist hilflos."
+ },
+ "immediate": {
+  "en": "We need an immediate answer.",
+  "tr": "Acil bir cevaba ihtiyacımız var.",
+  "de": "Wir brauchen eine sofortige Antwort."
+ },
+ "innocent": {
+  "en": "The child is innocent.",
+  "tr": "Çocuk masum.",
+  "de": "Das Kind ist unschuldig."
+ },
+ "intelligent": {
+  "en": "She is an intelligent student.",
+  "tr": "O zeki bir öğrenci.",
+  "de": "Sie ist eine intelligente Schülerin."
+ },
+ "jealous": {
+  "en": "He is jealous of his brother.",
+  "tr": "O kardeşini kıskanıyor.",
+  "de": "Er ist eifersüchtig auf seinen Bruder."
+ },
+ "junior": {
+  "en": "He is a junior engineer.",
+  "tr": "O genç bir mühendis.",
+  "de": "Er ist ein junger Ingenieur."
+ },
+ "lazy": {
+  "en": "The cat is lazy.",
+  "tr": "Kedi tembel.",
+  "de": "Die Katze ist faul."
+ },
+ "literary": {
+  "en": "She likes literary works.",
+  "tr": "O edebî eserleri sever.",
+  "de": "Sie mag literarische Werke."
+ },
+ "lovely": {
+  "en": "What a lovely day!",
+  "tr": "Ne güzel bir gün!",
+  "de": "Was für ein schöner Tag!"
+ },
+ "mad": {
+  "en": "You are mad!",
+  "tr": "Sen çıldırmışsın!",
+  "de": "Du bist verrückt!"
+ },
+ "magic": {
+  "en": "It was a magic night.",
+  "tr": "Sihirli bir geceydi.",
+  "de": "Es war eine magische Nacht."
+ },
+ "massive": {
+  "en": "There is a massive tree here.",
+  "tr": "Burada devasa bir ağaç var.",
+  "de": "Hier steht ein riesiger Baum."
+ },
+ "mild": {
+  "en": "The winter is mild here.",
+  "tr": "Burada kış ılıman geçer.",
+  "de": "Der Winter ist hier mild."
+ },
+ "minor": {
+  "en": "It is a minor problem.",
+  "tr": "Bu küçük bir sorun.",
+  "de": "Es ist ein geringes Problem."
+ },
+ "modest": {
+  "en": "He is a modest man.",
+  "tr": "O alçakgönüllü bir adam.",
+  "de": "Er ist ein bescheidener Mann."
+ },
+ "moral": {
+  "en": "It is a moral question.",
+  "tr": "Bu ahlaki bir soru.",
+  "de": "Es ist eine moralische Frage."
+ },
+ "mysterious": {
+  "en": "The house looks mysterious.",
+  "tr": "Ev gizemli görünüyor.",
+  "de": "Das Haus wirkt geheimnisvoll."
+ },
+ "native": {
+  "en": "She is a native speaker of German.",
+  "tr": "O Almancanın ana dili konuşuru.",
+  "de": "Sie ist Muttersprachlerin im Deutschen."
+ },
+ "neat": {
+  "en": "His room is neat.",
+  "tr": "Onun odası düzenli.",
+  "de": "Sein Zimmer ist ordentlich."
+ },
+ "nearby": {
+  "en": "Is there a bank nearby?",
+  "tr": "Yakında bir banka var mı?",
+  "de": "Gibt es hier in der Nähe eine Bank?"
+ },
+ "normal": {
+  "en": "It is a normal day.",
+  "tr": "Normal bir gün.",
+  "de": "Es ist ein normaler Tag."
+ },
+ "odd": {
+  "en": "That is odd.",
+  "tr": "Bu tuhaf.",
+  "de": "Das ist seltsam."
+ },
+ "ordinary": {
+  "en": "It was an ordinary day.",
+  "tr": "Sıradan bir gündü.",
+  "de": "Es war ein gewöhnlicher Tag."
+ },
+ "original": {
+  "en": "This is the original price.",
+  "tr": "Bu orijinal fiyat.",
+  "de": "Das ist der ursprüngliche Preis."
+ },
+ "outdoor": {
+  "en": "We have an outdoor pool.",
+  "tr": "Açık havuzumuz var.",
+  "de": "Wir haben ein Außenbecken."
+ },
+ "pale": {
+  "en": "She looks pale.",
+  "tr": "O solgun görünüyor.",
+  "de": "Sie sieht blass aus."
+ },
+ "perfect": {
+  "en": "The weather is perfect.",
+  "tr": "Hava mükemmel.",
+  "de": "Das Wetter ist perfekt."
+ },
+ "permanent": {
+  "en": "He has a permanent job.",
+  "tr": "Onun kalıcı bir işi var.",
+  "de": "Er hat eine feste Stelle."
+ },
+ "plain": {
+  "en": "She wears a plain dress.",
+  "tr": "O sade bir elbise giyiyor.",
+  "de": "Sie trägt ein schlichtes Kleid."
+ },
+ "pleasant": {
+  "en": "It is a pleasant evening.",
+  "tr": "Hoş bir akşam.",
+  "de": "Es ist ein angenehmer Abend."
+ },
+ "powerful": {
+  "en": "It is a powerful engine.",
+  "tr": "Bu güçlü bir motor.",
+  "de": "Es ist ein starker Motor."
+ },
+ "practical": {
+  "en": "This bag is very practical.",
+  "tr": "Bu çanta çok pratik.",
+  "de": "Diese Tasche ist sehr praktisch."
+ },
+ "precious": {
+  "en": "Time is precious.",
+  "tr": "Zaman değerlidir.",
+  "de": "Zeit ist kostbar."
+ },
+ "primary": {
+  "en": "The primary school is near.",
+  "tr": "İlkokul yakın.",
+  "de": "Die Grundschule ist in der Nähe."
+ },
+ "principal": {
+  "en": "He is the principal of the school.",
+  "tr": "O okulun müdürü.",
+  "de": "Er ist der Direktor der Schule."
+ },
+ "proper": {
+  "en": "Use the proper tool.",
+  "tr": "Doğru aleti kullan.",
+  "de": "Benutze das richtige Werkzeug."
+ },
+ "pure": {
+  "en": "This is pure gold.",
+  "tr": "Bu saf altın.",
+  "de": "Das ist reines Gold."
+ },
+ "rare": {
+  "en": "It is a rare bird.",
+  "tr": "Bu nadir bir kuş.",
+  "de": "Es ist ein seltener Vogel."
+ },
+ "raw": {
+  "en": "Do not eat raw meat.",
+  "tr": "Çiğ et yeme.",
+  "de": "Iss kein rohes Fleisch."
+ },
+ "regular": {
+  "en": "Regular exercise is good.",
+  "tr": "Düzenli egzersiz iyidir.",
+  "de": "Regelmäßige Bewegung ist gut."
+ },
+ "relaxed": {
+  "en": "I feel relaxed.",
+  "tr": "Rahat hissediyorum.",
+  "de": "Ich fühle mich entspannt."
+ },
+ "remote": {
+  "en": "They live in a remote village.",
+  "tr": "Uzak bir köyde yaşıyorlar.",
+  "de": "Sie leben in einem abgelegenen Dorf."
+ },
+ "rude": {
+  "en": "It is rude to shout.",
+  "tr": "Bağırmak kabalıktır.",
+  "de": "Es ist unhöflich zu schreien."
+ },
+ "satisfied": {
+  "en": "I am satisfied with the service.",
+  "tr": "Hizmetten memnunum.",
+  "de": "Ich bin mit dem Service zufrieden."
+ },
+ "scared": {
+  "en": "I am scared of the dark.",
+  "tr": "Karanlıktan korkuyorum.",
+  "de": "Ich habe Angst vor der Dunkelheit."
+ },
+ "secure": {
+  "en": "The room is secure.",
+  "tr": "Oda güvenli.",
+  "de": "Das Zimmer ist sicher."
+ },
+ "sensible": {
+  "en": "It is a sensible idea.",
+  "tr": "Bu mantıklı bir fikir.",
+  "de": "Das ist eine vernünftige Idee."
+ },
+ "severe": {
+  "en": "There is a severe storm.",
+  "tr": "Şiddetli bir fırtına var.",
+  "de": "Es gibt einen schweren Sturm."
+ },
+ "shallow": {
+  "en": "The water is shallow here.",
+  "tr": "Burada su sığ.",
+  "de": "Das Wasser ist hier flach."
+ },
+ "silly": {
+  "en": "Don't be silly.",
+  "tr": "Saçmalama.",
+  "de": "Sei nicht albern."
+ },
+ "sincere": {
+  "en": "He is a sincere person.",
+  "tr": "O samimi biri.",
+  "de": "Er ist ein aufrichtiger Mensch."
+ },
+ "slight": {
+  "en": "There is a slight problem.",
+  "tr": "Hafif bir sorun var.",
+  "de": "Es gibt ein leichtes Problem."
+ },
+ "smart": {
+  "en": "She is a smart girl.",
+  "tr": "O akıllı bir kız.",
+  "de": "Sie ist ein schlaues Mädchen."
+ },
+ "solid": {
+  "en": "The table is solid.",
+  "tr": "Masa sağlam.",
+  "de": "Der Tisch ist stabil."
+ },
+ "sorry": {
+  "en": "I am sorry to hear that.",
+  "tr": "Bunu duyduğuma üzüldüm.",
+  "de": "Das tut mir leid."
+ },
+ "steady": {
+  "en": "He has a steady job.",
+  "tr": "Onun düzenli bir işi var.",
+  "de": "Er hat eine stetige Arbeit."
+ },
+ "stiff": {
+  "en": "My neck is stiff.",
+  "tr": "Boynum tutulmuş.",
+  "de": "Mein Nacken ist steif."
+ },
+ "strict": {
+  "en": "The teacher is strict.",
+  "tr": "Öğretmen katı.",
+  "de": "Der Lehrer ist streng."
+ },
+ "stupid": {
+  "en": "That was a stupid mistake.",
+  "tr": "Bu aptalca bir hataydı.",
+  "de": "Das war ein dummer Fehler."
+ },
+ "sudden": {
+  "en": "It was a sudden change.",
+  "tr": "Ani bir değişimdi.",
+  "de": "Es war eine plötzliche Veränderung."
+ },
+ "suitable": {
+  "en": "This dress is suitable for the party.",
+  "tr": "Bu elbise parti için uygun.",
+  "de": "Dieses Kleid ist für die Party geeignet."
+ },
+ "sunny": {
+  "en": "It is a sunny day.",
+  "tr": "Güneşli bir gün.",
+  "de": "Es ist ein sonniger Tag."
+ },
+ "super": {
+  "en": "The food is super.",
+  "tr": "Yemek süper.",
+  "de": "Das Essen ist super."
+ },
+ "tender": {
+  "en": "The meat is tender.",
+  "tr": "Et yumuşak.",
+  "de": "Das Fleisch ist zart."
+ },
+ "terrible": {
+  "en": "The traffic is terrible.",
+  "tr": "Trafik korkunç.",
+  "de": "Der Verkehr ist schrecklich."
+ },
+ "thick": {
+  "en": "The wall is thick.",
+  "tr": "Duvar kalın.",
+  "de": "Die Wand ist dick."
+ },
+ "thin": {
+  "en": "The book is thin.",
+  "tr": "Kitap ince.",
+  "de": "Das Buch ist dünn."
+ },
+ "thoughtful": {
+  "en": "It was a thoughtful gift.",
+  "tr": "Düşünceli bir hediyeydi.",
+  "de": "Es war ein aufmerksames Geschenk."
+ },
+ "typical": {
+  "en": "It is a typical summer day.",
+  "tr": "Tipik bir yaz günü.",
+  "de": "Es ist ein typischer Sommertag."
+ },
+ "unable": {
+  "en": "I am unable to come.",
+  "tr": "Gelemeyeceğim.",
+  "de": "Ich kann nicht kommen."
+ },
+ "unique": {
+  "en": "Every snowflake is unique.",
+  "tr": "Her kar tanesi eşsizdir.",
+  "de": "Jede Schneeflocke ist einzigartig."
+ },
+ "upper": {
+  "en": "My room is on the upper floor.",
+  "tr": "Odam üst katta.",
+  "de": "Mein Zimmer liegt im oberen Stock."
+ },
+ "urgent": {
+  "en": "It is an urgent message.",
+  "tr": "Acil bir mesaj.",
+  "de": "Es ist eine dringende Nachricht."
+ },
+ "useful": {
+  "en": "This app is very useful.",
+  "tr": "Bu uygulama çok yararlı.",
+  "de": "Diese App ist sehr nützlich."
+ },
+ "usual": {
+  "en": "I take my usual bus.",
+  "tr": "Her zamanki otobüse biniyorum.",
+  "de": "Ich nehme meinen üblichen Bus."
+ },
+ "vast": {
+  "en": "The desert is vast.",
+  "tr": "Çöl uçsuz bucaksız.",
+  "de": "Die Wüste ist riesig."
+ },
+ "violent": {
+  "en": "The film is too violent.",
+  "tr": "Film çok şiddetli.",
+  "de": "Der Film ist zu gewalttätig."
+ },
+ "visible": {
+  "en": "The mountain is visible from here.",
+  "tr": "Dağ buradan görünüyor.",
+  "de": "Der Berg ist von hier aus sichtbar."
+ },
+ "vital": {
+  "en": "Water is vital for life.",
+  "tr": "Su yaşam için hayatidir.",
+  "de": "Wasser ist lebenswichtig."
+ },
+ "weird": {
+  "en": "That is a weird noise.",
+  "tr": "Bu garip bir ses.",
+  "de": "Das ist ein seltsames Geräusch."
+ },
+ "wise": {
+  "en": "He is a wise old man.",
+  "tr": "O bilge yaşlı bir adam.",
+  "de": "Er ist ein weiser alter Mann."
+ },
+ "wonderful": {
+  "en": "We had a wonderful holiday.",
+  "tr": "Harika bir tatil geçirdik.",
+  "de": "Wir hatten einen wunderbaren Urlaub."
+ },
+ "worthwhile": {
+  "en": "It is a worthwhile trip.",
+  "tr": "Bu değerli bir gezi.",
+  "de": "Es ist eine lohnenswerte Reise."
+ },
  "car engine": {
   "en": "The car engine is very loud.",
   "tr": "Araba motoru çok gürültülü.",
