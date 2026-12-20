@@ -121,6 +121,23 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
   ent.setProFlag(true);
 }
 
+// ---- öğrenme yolculuğu (XP, seri, rozet)
+(async () => {
+  const pr = load(ROOT + '/src/progress.ts');
+  ok(pr.levelFor(0).level === 1 && pr.levelFor(100).level === 2 && pr.levelFor(99).level === 1, 'XP seviyesi eşikleri');
+  const d1 = new Date(2026, 0, 10, 12), d2 = new Date(2026, 0, 11, 12), d4 = new Date(2026, 0, 14, 12);
+  await pr.addXp(10, d1);
+  ok(pr.getProgress().streak === 1, 'ilk gün seri 1');
+  await pr.addXp(10, d1);
+  ok(pr.getProgress().streak === 1 && pr.getProgress().todayXp === 20, 'aynı gün seri artmaz, XP birikir');
+  await pr.addXp(5, d2);
+  ok(pr.getProgress().streak === 2 && pr.getProgress().todayXp === 5, 'ertesi gün seri 2, günlük XP sıfırdan');
+  await pr.addXp(5, d4);
+  ok(pr.getProgress().streak === 1 && pr.getProgress().bestStreak === 2, 'ara verince seri 1\'e döner, en iyi korunur');
+  const bd = pr.badgesFor(pr.getProgress());
+  ok(bd.find((b) => b.id === 'first').ok && !bd.find((b) => b.id === 's7').ok, 'rozetler doğru açılır');
+})();
+
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
 ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');

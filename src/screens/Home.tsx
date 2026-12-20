@@ -13,12 +13,16 @@ import { wordAt } from '../wordPicker';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
+import { levelFor, useProgress } from '../progress';
 
-export type Tab = 'home' | 'content' | 'look' | 'words' | 'quiz' | 'more';
+export type Tab = 'home' | 'content' | 'look' | 'words' | 'quiz' | 'learn' | 'journey' | 'more';
 
 /** "Bugün" ekranı: şu anki kelime + bildirim/widget anahtarları. Ayarlar İçerik ve Görünüm sekmelerinde. */
 export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: ScreenProps & { count: number; goTo: (tab: Tab) => void; lowPower: boolean }) {
   const trialLeft = useTrialLeft();
+  const prog = useProgress();
+  const lvl = levelFor(prog.xp);
+  const goalPct = Math.min(1, prog.todayXp / Math.max(1, prog.goal));
   const realPro = pro && trialLeft === 0;
   const w = wordAt(new Date(), st);
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
@@ -153,14 +157,28 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </View>
       )}
 
-      <Pressable onPress={() => goTo('quiz')} style={h.quizCard}>
-        <Text style={h.quizEmoji}>🎯</Text>
-        <View style={{ flex: 1 }}>
-          <Text style={h.quizTitle}>Kendini dene</Text>
-          <Text style={h.quizText}>10 soruluk kısa quiz. 2 dakika sürer.</Text>
-        </View>
-        <Text style={h.quizGo}>▶</Text>
+      <Pressable onPress={() => goTo('journey')}>
+        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.journey}>
+          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+            <View style={{ flex: 1 }}>
+              <Text style={h.jLvl}>Seviye {lvl.level} · {lvl.name}</Text>
+              <Text style={h.jGoal}>{goalPct >= 1 ? 'Bugünkü hedef tamam 🎉' : `Bugünkü hedef: ${prog.todayXp}/${prog.goal} XP`}</Text>
+            </View>
+            <View style={h.jStreak}><Text style={h.jStreakNum}>🔥 {prog.streak}</Text></View>
+          </View>
+          <View style={h.jBar}><View style={[h.jFill, { width: `${goalPct * 100}%` }]} /></View>
+        </LinearGradient>
       </Pressable>
+      <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
+        <Pressable onPress={() => goTo('learn')} style={[h.quizCard, { flex: 1, marginBottom: 0 }]}>
+          <Text style={h.quizEmoji}>🃏</Text>
+          <View style={{ flex: 1 }}><Text style={h.quizTitle}>Kartlar</Text><Text style={h.quizText}>Çevir, öğren</Text></View>
+        </Pressable>
+        <Pressable onPress={() => goTo('quiz')} style={[h.quizCard, { flex: 1, marginBottom: 0 }]}>
+          <Text style={h.quizEmoji}>🎯</Text>
+          <View style={{ flex: 1 }}><Text style={h.quizTitle}>Quiz</Text><Text style={h.quizText}>Kendini dene</Text></View>
+        </Pressable>
+      </View>
 
       {!realPro && (
         <Pressable onPress={onBuy}>
@@ -182,6 +200,13 @@ const h = StyleSheet.create({
   warn: { backgroundColor: 'rgba(255,170,0,0.16)', borderWidth: 1, borderColor: 'rgba(255,190,60,0.5)', borderRadius: 20, padding: 14, marginBottom: 14 },
   warnTitle: { color: '#fff', fontSize: 15, fontWeight: '800' },
   warnText: { color: 'rgba(255,255,255,0.88)', fontSize: 13, marginTop: 4, lineHeight: 19 },
+  journey: { borderRadius: 24, padding: 18, marginBottom: 14 },
+  jLvl: { color: 'rgba(255,255,255,0.9)', fontSize: 13, fontWeight: '700' },
+  jGoal: { color: '#fff', fontSize: 17, fontWeight: '800', marginTop: 2 },
+  jStreak: { backgroundColor: 'rgba(0,0,0,0.25)', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 8 },
+  jStreakNum: { color: '#fff', fontSize: 20, fontWeight: '800' },
+  jBar: { height: 10, borderRadius: 5, backgroundColor: 'rgba(0,0,0,0.25)', overflow: 'hidden', marginTop: 14 },
+  jFill: { height: 10, borderRadius: 5, backgroundColor: '#fff' },
   quizCard: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: 'rgba(255,255,255,0.1)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.22)', borderRadius: 22, padding: 16, marginBottom: 14 },
   quizEmoji: { fontSize: 30 },
   quizTitle: { color: '#fff', fontSize: 16, fontWeight: '800' },

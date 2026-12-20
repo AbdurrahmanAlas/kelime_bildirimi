@@ -114,3 +114,12 @@ export const roundsLeft = (s: QuizStats, pro: boolean): number => (pro ? 99 : Ma
 
 /** Bu seviyenin tadımlığı bugün kullanıldı mı? */
 export const tasteUsed = (s: QuizStats, lv: Level, now = new Date()): boolean => s.tastes?.[lv] === dayKey(now);
+
+/** Zayıf listesine ekle / çıkar (kart çalışması da kullanır). */
+export async function updateWeak(add: string[], remove: string[]): Promise<void> {
+  const s = await loadQuiz();
+  const weak = new Set(s.weak);
+  add.forEach((x) => weak.add(x));
+  remove.forEach((x) => weak.delete(x));
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, weak: [...weak].slice(-300) })); } catch {}
+}

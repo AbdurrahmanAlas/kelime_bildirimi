@@ -21,16 +21,18 @@ import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
 import { Look } from './src/screens/Look';
 import { Library } from './src/screens/Library';
-import { Quiz } from './src/screens/Quiz';
+import { Learn } from './src/screens/Learn';
+import { Journey } from './src/screens/Journey';
+import { Segmented } from './src/ui';
+import { loadProgress } from './src/progress';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
 
 const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [
   { id: 'home', label: 'Bugün', icon: 'sunny' },
-  { id: 'content', label: 'İçerik', icon: 'options' },
-  { id: 'look', label: 'Görünüm', icon: 'color-palette' },
+  { id: 'learn', label: 'Öğren', icon: 'game-controller' },
   { id: 'words', label: 'Kelimeler', icon: 'library' },
-  { id: 'quiz', label: 'Quiz', icon: 'game-controller' },
+  { id: 'journey', label: 'Yolculuk', icon: 'rocket' },
   { id: 'more', label: 'Ayarlar', icon: 'settings' },
 ];
 
@@ -62,7 +64,14 @@ function Main() {
   const insets = useSafeAreaInsets();
   const [st, setSt] = useState<Settings>(DEFAULTS);
   const [ready, setReady] = useState(false);
-  const [tab, setTab] = useState<Tab>('home');
+  const [tab, setTabRaw] = useState<Tab>('home');
+  const [sub, setSub] = useState<'content' | 'look' | 'more'>('content');
+  // İçerik ve Görünüm artık Ayarlar sekmesinin içinde; eski yönlendirmeler buraya düşer
+  const setTab = useCallback((x: Tab) => {
+    if (x === 'content' || x === 'look') { setSub(x); setTabRaw('more'); }
+    else if (x === 'quiz') setTabRaw('learn');
+    else { if (x === 'more') setSub('more'); setTabRaw(x); }
+  }, []);
   const pageAnim = useRef(new Animated.Value(1)).current;
   const scrollRef = useRef<any>(null);
   // Sekme değişince sayfa yumuşakça kayarak gelir ve en üste döner
@@ -126,6 +135,7 @@ function Main() {
       setSt(v);
       setReady(true);
       readyRef.current = true;
+      loadProgress();
       await refreshWidgets(v);
       await rescheduleAll(v);
       await refreshStatus();
@@ -187,7 +197,7 @@ function Main() {
   // "Pro'yu gör": kurulum bittiyse Ayarlar'daki Pro kartına götürür (orada seçenekler ve fiyatlar var)
   const onBuy = () => {
     if (!stRef.current.onboarded) Alert.alert('Kelime Pro', "Kurulumu bitirdikten sonra Ayarlar sekmesinden Pro'ya geçebilirsin.");
-    else setTab('more');
+    else { setSub('more'); setTabRaw('more'); }
   };
   const unavailable = () => Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.');
   const onBuyLifetime = async () => { try { await buyPro(); } catch { unavailable(); } };
@@ -220,11 +230,19 @@ function Main() {
       <ScrollView ref={scrollRef} contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
         <Animated.View style={{ opacity: pageAnim, transform: [{ translateX: pageAnim.interpolate({ inputRange: [0, 1], outputRange: [28, 0] }) }] }}>
         {tab === 'home' && <Home {...props} count={count} goTo={setTab} lowPower={lowPower} />}
-        {tab === 'content' && <Content {...props} />}
-        {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'quiz' && <Quiz {...props} />}
-        {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+        {tab === 'learn' && <Learn {...props} />}
+        {tab === 'journey' && <Journey {...props} />}
+        {tab === 'more' && (
+          <>
+            <View style={{ marginBottom: 14 }}>
+              <Segmented accent={t.accent} value={sub} onChange={setSub} options={[{ id: 'content', label: 'İçerik' }, { id: 'look', label: 'Görünüm' }, { id: 'more', label: 'Ayarlar' }]} />
+            </View>
+            {sub === 'content' && <Content {...props} />}
+            {sub === 'look' && <Look {...props} />}
+            {sub === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
+          </>
+        )}
         </Animated.View>
       </ScrollView>
 

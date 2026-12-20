@@ -7,6 +7,7 @@ import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
+import { recordQuiz } from '../progress';
 import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE } from '../quiz';
 
 type Dir = 'ab' | 'ba' | 'mix';
@@ -21,6 +22,7 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
   const [dir, setDir] = useState<Dir>('ab');
   const [lv, setLv] = useState<Level | 'ALL'>('ALL');
   const [taste, setTaste] = useState(false);
+  const [reward, setReward] = useState<{ xp: number; levelUp: boolean; goal: boolean } | null>(null);
   const [qs, setQs] = useState<Question[]>([]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -53,6 +55,7 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
     setTaste(isTasteLevel && !wordsOnly);
     setQs(round); setI(0); setPicked(null); setCorrect(0); setCombo(0); setWrongList([]); rightRef.current = [];
     prog.setValue(0);
+    setReward(null);
     setPhase('play');
   }, [stats, pool.length, pairFrom, pairTo, dir, lv, isTasteLevel]);
 
@@ -61,6 +64,7 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
       setPhase('end');
       const wrongWords = wl.map((q) => q.word.en);
       saveRound(wrongWords, rightRef.current, nCorrect, new Date(), taste && lv !== 'ALL' ? lv : undefined).then(setStats);
+      recordQuiz(nCorrect, qs.length, rightRef.current).then((r) => setReward({ xp: nCorrect * 5 + 15 + (nCorrect === qs.length ? 15 : 0), levelUp: r.levelUp, goal: r.goalReached }));
       return;
     }
     setPicked(null);
@@ -152,6 +156,7 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
           <Text style={s.stars}>{[0, 1, 2].map((k) => (k < stars ? '⭐' : '☆')).join(' ')}</Text>
           <Text style={s.heroBig}>{correct} / {qs.length}</Text>
           <Text style={s.heroSub}>{endMessage(stars)}</Text>
+          {reward && <Text style={s.xpPill}>+{reward.xp} XP{reward.levelUp ? '  ·  🎉 Seviye atladın!' : ''}{reward.goal ? '  ·  ✅ Günlük hedef tamam' : ''}</Text>}
         </LinearGradient>
         {wrongList.length > 0 && (
           <Card title="Tekrar bak" hint="Bunlar 🌱 listene eklendi, sonraki turlarda yine gelecek.">
@@ -236,6 +241,7 @@ const s = StyleSheet.create({
   hero: { borderRadius: 26, padding: 22, marginBottom: 14, alignItems: 'center' },
   heroBig: { color: '#fff', fontSize: 26, fontWeight: '800', textAlign: 'center' },
   heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, marginTop: 6, textAlign: 'center', lineHeight: 20 },
+  xpPill: { color: '#fff', fontWeight: '800', marginTop: 12, backgroundColor: 'rgba(0,0,0,0.28)', paddingHorizontal: 14, paddingVertical: 6, borderRadius: 14, overflow: 'hidden', textAlign: 'center' },
   stars: { fontSize: 36, marginBottom: 6 },
   go: { backgroundColor: 'rgba(0,0,0,0.28)', borderRadius: 18, paddingHorizontal: 34, paddingVertical: 14, marginTop: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
   goText: { color: '#fff', fontSize: 18, fontWeight: '800' },
