@@ -1,0 +1,109 @@
+cardiovascular|Herz-Kreislauf-Erkrankungen sind eine häufige Todesursache.||
+respiratory|Er hat eine Atemwegsinfektion.||
+gastrointestinal|Magen-Darm-Probleme sind häufig.||
+musculoskeletal|Muskuloskelettale Schmerzen betreffen Arbeitnehmer.||
+dermatological|Sie hat eine Hauterkrankung.||
+endocrine|Das endokrine System steuert die Hormone.||
+immune response|Der Impfstoff löst eine Immunantwort aus.||
+autoimmune|Lupus ist eine Autoimmunerkrankung.||
+allergen|Pollen ist ein häufiges Allergen.||
+anaphylaxis|Anaphylaxie braucht sofortige Behandlung.||
+hypertension|Bluthochdruck erhöht das Schlaganfallrisiko.||
+obesity epidemic|Die Adipositas-Epidemie beunruhigt Ärzte.||
+sedentary lifestyle|Ein bewegungsarmer Lebensstil schadet der Gesundheit.||
+nutrition label|Lies die Nährwertkennzeichnung.||
+dietary supplement|Er nimmt täglich ein Nahrungsergänzungsmittel.||
+calorie intake|Reduziere deine tägliche Kalorienaufnahme.||
+body mass index|Ihr Body-Mass-Index ist normal.||
+blood pressure|Die Schwester maß meinen Blutdruck.||
+heart rate|Ihre Herzfrequenz war normal.||
+pulse|Der Arzt fühlte seinen Puls.||
+oxygen saturation|Die Sauerstoffsättigung fiel unter neunzig.||
+blood count|Das Blutbild war normal.||
+blood sugar|Kontrolliere täglich deinen Blutzucker.||
+urine test|Ein Urintest zeigte eine Infektion.||
+x-ray|Das Röntgenbild zeigte eine gebrochene Rippe.||
+MRI scan|Er hatte eine MRT-Untersuchung des Knies.||
+CT scan|Eine CT-Untersuchung fand den Tumor.||
+ultrasound|Ein Ultraschall zeigte das Baby.||
+endoscopy|Sie unterzog sich einer Endoskopie.||
+angiography|Die Angiografie zeigt verstopfte Gefäße.||
+dialysis|Er braucht dreimal pro Woche Dialyse.||
+chemotherapy|Die Chemotherapie verursachte Haarausfall.||
+radiotherapy|Die Strahlentherapie zielt auf den Tumor.||
+immunotherapy|Die Immuntherapie hilft dem Körper, Krebs zu bekämpfen.||
+gene therapy|Die Gentherapie könnte seltene Krankheiten heilen.||
+organ donation|Organspenden retten Leben.||
+blood transfusion|Er brauchte eine Bluttransfusion.||
+bone marrow|Ein Knochenmarkspender wurde gefunden.||
+skin graft|Die Verbrennung brauchte eine Hauttransplantation.||
+prosthesis|Er geht mit einer Beinprothese.||
+implant|Ein Zahnimplantat ersetzte den Zahn.||
+pacemaker|Er bekam einen Herzschrittmacher.||
+ventilator|Der Patient wurde an ein Beatmungsgerät angeschlossen.||
+emergency room|Sie brachten ihn in die Notaufnahme.||
+triage|Pflegekräfte machen am Eingang die Triage.||
+ward round|Die Visite beginnt um acht Uhr.||
+bedside manner|Der Arzt hat einen freundlichen Umgang mit Patienten.||
+informed decision|Patienten sollten eine fundierte Entscheidung treffen.||
+patient confidentiality|Die ärztliche Schweigepflicht ist gesetzlich geschützt.||
+medical record|Ihre Krankenakte ist vertraulich.||
+referral letter|Der Hausarzt schrieb ein Überweisungsschreiben.||
+discharge summary|Nehmen Sie den Entlassungsbericht mit nach Hause.||
+follow-up appointment|Vereinbare einen Kontrolltermin.||
+side effect profile|Das Medikament hat ein mildes Nebenwirkungsprofil.||
+contraindication|Schwangerschaft ist eine Gegenanzeige.||
+withdrawal symptoms|Er litt unter Entzugserscheinungen.||
+eating disorder|Sie wird wegen einer Essstörung behandelt.||
+bipolar disorder|Die bipolare Störung verursacht Stimmungsschwankungen.||
+schizophrenia|Schizophrenie beeinträchtigt das Denken.||
+dementia|Demenz beeinträchtigt das Gedächtnis.||
+Alzheimer's disease|Die Alzheimer-Krankheit ist noch nicht heilbar.||
+Parkinson's disease|Die Parkinson-Krankheit verursacht Zittern.||
+epilepsy|Er kontrolliert seine Epilepsie mit Medikamenten.||
+spinal cord|Eine Rückenmarksverletzung verursachte Lähmung.||
+nerve damage|Der Unfall verursachte einen Nervenschaden.||
+paralysis|Er erholte sich von einer teilweisen Lähmung.||
+osteoporosis|Osteoporose schwächt die Knochen.||
+scoliosis|Das Mädchen hat eine leichte Skoliose.||
+tendon injury|Eine Sehnenverletzung beendete seine Saison.||
+ligament tear|Ein Bänderriss braucht eine Operation.||
+occupational therapy|Die Ergotherapie hilft bei alltäglichen Aufgaben.||
+speech therapy|Das Kind geht zur Logopädie.||
+public health campaign|Eine Gesundheitskampagne wirbt für Impfungen.||
+health literacy|Gesundheitskompetenz hilft bei guten Entscheidungen.||
+preventive care|Vorsorge spart Geld.||
+screening program|Ein Screening-Programm für Brustkrebs startete.||
+herd immunity|Herdenimmunität schützt Verletzliche.||
+contact tracing|Die Kontaktverfolgung bremste den Ausbruch.||
+incubation period|Die Inkubationszeit beträgt fünf Tage.||
+transmission rate|Die Übertragungsrate sinkt.||
+asymptomatic|Viele Träger sind asymptomatisch.||
+mutation rate|Das Virus hat eine hohe Mutationsrate.||
+antiviral|Ein antivirales Medikament wurde verschrieben.||
+antifungal|Verwende eine Antipilzcreme.||
+antiseptic|Reinige die Wunde mit Antiseptikum.||
+sterilization|Sterilisation tötet Keime ab.||
+malnourished|Die Kinder waren unterernährt.||
+stunting|Wachstumsverzögerung betrifft arme Regionen.||
+maternal mortality|Die Müttersterblichkeit ist gesunken.||
+infant mortality|Die Säuglingssterblichkeit ist ein wichtiger Gesundheitsindikator.||
+neonatal|Die Neugeborenenstation versorgt Babys.||
+prenatal|Pränatale Betreuung ist wichtig.||
+postnatal|Die Nachsorge unterstützt Mütter.||
+fertility rate|Die Fertilitätsrate sinkt.||
+contraception|Verhütungsmittel sind weit verbreitet.||
+abortion debate|Die Abtreibungsdebatte spaltet die Meinungen.||
+euthanasia|Sterbehilfe ist in vielen Ländern verboten.||
+bioethics|Die Bioethik debattiert über das Klonen.||
+cloning|Das Klonen wirft ethische Fragen auf.||
+genome|Das menschliche Genom wurde sequenziert.||
+gene editing|Genom-Editierung könnte Krankheiten behandeln.||
+CRISPR|CRISPR erlaubt präzise Änderungen an der DNA.||
+biomarker|Ein Biomarker kann Krebs früh erkennen.||
+personalized medicine|Personalisierte Medizin passt die Behandlung an die Gene an.||
+telemedicine|Telemedizin verringert Reisen.||
+wearable device|Ein tragbares Gerät verfolgt deinen Schlaf.||
+health app|Die Gesundheits-App zählt deine Schritte.||
+medical device|Jedes Medizinprodukt muss getestet werden.||
+clinical guideline|Ärzte befolgen die klinische Leitlinie.||

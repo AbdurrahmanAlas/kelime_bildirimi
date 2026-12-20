@@ -1,0 +1,116 @@
+archaeologist|arkeolog|Archäologe|The archaeologist found a Roman coin.|Arkeolog bir Roma parası buldu.|Der Archäologe fand eine römische Münze.
+sociologist|sosyolog|Soziologe|The sociologist studies urban life.|Sosyolog şehir hayatını inceler.|Der Soziologe untersucht das Stadtleben.
+linguist|dilbilimci|Linguist|The linguist studies how languages change.|Dilbilimci dillerin nasıl değiştiğini inceler.|Der Linguist untersucht den Sprachwandel.
+economist|ekonomist|Ökonom|The economist predicted a recession.|Ekonomist bir durgunluk öngördü.|Der Ökonom sagte eine Rezession voraus.
+geographer|coğrafyacı|Geograph|The geographer drew a new map.|Coğrafyacı yeni bir harita çizdi.|Der Geograph zeichnete eine neue Karte.
+philosopher|filozof|Philosoph|The philosopher asked what freedom means.|Filozof özgürlüğün ne demek olduğunu sordu.|Der Philosoph fragte, was Freiheit bedeutet.
+biologist|biyolog|Biologe|The biologist studies marine life.|Biyolog deniz yaşamını inceler.|Der Biologe erforscht das Meeresleben.
+chemist|kimyager|Chemiker|The chemist mixed two solutions.|Kimyager iki çözeltiyi karıştırdı.|Der Chemiker mischte zwei Lösungen.
+physicist|fizikçi|Physiker|The physicist explained gravity.|Fizikçi yer çekimini açıkladı.|Der Physiker erklärte die Schwerkraft.
+mathematician|matematikçi|Mathematiker|The mathematician solved the problem.|Matematikçi problemi çözdü.|Der Mathematiker löste das Problem.
+statistician|istatistikçi|Statistiker|The statistician checked the numbers.|İstatistikçi sayıları kontrol etti.|Der Statistiker prüfte die Zahlen.
+ecologist|ekolog|Ökologe|The ecologist monitors the forest.|Ekolog ormanı izler.|Der Ökologe überwacht den Wald.
+geneticist|genetikçi|Genetiker|The geneticist studies inherited diseases.|Genetikçi kalıtsal hastalıkları inceler.|Der Genetiker erforscht Erbkrankheiten.
+neuroscientist|nörobilimci|Neurowissenschaftler|The neuroscientist studies the brain.|Nörobilimci beyni inceler.|Der Neurowissenschaftler erforscht das Gehirn.
+epidemiologist|epidemiyolog|Epidemiologe|The epidemiologist tracked the outbreak.|Epidemiyolog salgını takip etti.|Der Epidemiologe verfolgte den Ausbruch.
+demographer|demograf|Demograf|The demographer analyzed population change.|Demograf nüfus değişimini analiz etti.|Der Demograf analysierte den Bevölkerungswandel.
+theorist|kuramcı|Theoretiker|The theorist proposed a new model.|Kuramcı yeni bir model önerdi.|Der Theoretiker schlug ein neues Modell vor.
+scholar|bilgin|Gelehrter|The scholar spent years on the text.|Bilgin yıllarını metne verdi.|Der Gelehrte widmete dem Text Jahre.
+researcher|araştırmacı|Forscher|The researcher published her results.|Araştırmacı sonuçlarını yayımladı.|Die Forscherin veröffentlichte ihre Ergebnisse.
+professor emeritus|emekli profesör|emeritierter Professor|The professor emeritus still gives lectures.|Emekli profesör hâlâ ders veriyor.|Der emeritierte Professor hält noch Vorlesungen.
+curator|küratör|Kurator|The curator arranged the exhibition.|Küratör sergiyi düzenledi.|Der Kurator gestaltete die Ausstellung.
+anthropological|antropolojik|anthropologisch|It is an anthropological study of villages.|Köyler üzerine antropolojik bir çalışma.|Es ist eine anthropologische Studie über Dörfer.
+archaeological|arkeolojik|archäologisch|An archaeological site was discovered.|Arkeolojik bir alan keşfedildi.|Eine archäologische Stätte wurde entdeckt.
+sociological|sosyolojik|soziologisch|The paper offers a sociological view.|Makale sosyolojik bir bakış sunuyor.|Die Arbeit bietet eine soziologische Sicht.
+linguistic|dilsel|sprachlich|Linguistic diversity is declining.|Dilsel çeşitlilik azalıyor.|Die sprachliche Vielfalt nimmt ab.
+historical|tarihsel|historisch|This is a historical document.|Bu tarihsel bir belge.|Dies ist ein historisches Dokument.
+geographical|coğrafi|geografisch|The geographical location matters.|Coğrafi konum önemlidir.|Die geografische Lage ist wichtig.
+philosophical|felsefi|philosophisch|It raises a philosophical question.|Felsefi bir soru ortaya atıyor.|Es wirft eine philosophische Frage auf.
+psychological|psikolojik|psychologisch|Stress has psychological effects.|Stresin psikolojik etkileri vardır.|Stress hat psychologische Auswirkungen.
+biological|biyolojik|biologisch|A biological process takes place.|Biyolojik bir süreç yaşanır.|Ein biologischer Prozess findet statt.
+mathematical|matematiksel|mathematisch|They built a mathematical model.|Matematiksel bir model kurdular.|Sie bauten ein mathematisches Modell.
+statistical|istatistiksel|statistisch|A statistical test was applied.|İstatistiksel bir test uygulandı.|Ein statistischer Test wurde angewendet.
+ecological|ekolojik|ökologisch|Mining caused ecological damage.|Madencilik ekolojik zarara yol açtı.|Der Bergbau verursachte ökologische Schäden.
+neurological|nörolojik|neurologisch|He has a neurological disorder.|Nörolojik bir rahatsızlığı var.|Er hat eine neurologische Störung.
+epidemiological|epidemiyolojik|epidemiologisch|An epidemiological survey began.|Epidemiyolojik bir anket başladı.|Eine epidemiologische Untersuchung begann.
+empirical research|deneysel araştırma|empirische Forschung|Empirical research relies on observation.|Deneysel araştırma gözleme dayanır.|Empirische Forschung beruht auf Beobachtung.
+qualitative research|nitel araştırma|qualitative Forschung|Qualitative research uses interviews.|Nitel araştırma görüşmeler kullanır.|Qualitative Forschung nutzt Interviews.
+quantitative research|nicel araştırma|quantitative Forschung|Quantitative research uses numbers.|Nicel araştırma sayıları kullanır.|Quantitative Forschung nutzt Zahlen.
+experimental design|deney tasarımı|Versuchsplanung|Good experimental design avoids bias.|İyi deney tasarımı yanlılığı önler.|Gute Versuchsplanung vermeidet Verzerrungen.
+observational study|gözlemsel çalışma|Beobachtungsstudie|It was an observational study.|Gözlemsel bir çalışmaydı.|Es war eine Beobachtungsstudie.
+randomized trial|rastgele kontrollü deney|randomisierte Studie|A randomized trial tested the drug.|Rastgele kontrollü bir deney ilacı test etti.|Eine randomisierte Studie testete das Medikament.
+systematic review|sistematik derleme|systematische Übersichtsarbeit|A systematic review combined 40 studies.|Sistematik bir derleme 40 çalışmayı birleştirdi.|Eine systematische Übersichtsarbeit fasste 40 Studien zusammen.
+meta-analysis|meta analiz|Metaanalyse|The meta-analysis confirmed the effect.|Meta analiz etkiyi doğruladı.|Die Metaanalyse bestätigte den Effekt.
+peer-reviewed journal|hakemli dergi|begutachtete Fachzeitschrift|The paper appeared in a peer-reviewed journal.|Makale hakemli bir dergide çıktı.|Der Artikel erschien in einer begutachteten Fachzeitschrift.
+impact factor|etki faktörü|Impact-Faktor|This journal has a high impact factor.|Bu derginin etki faktörü yüksek.|Diese Zeitschrift hat einen hohen Impact-Faktor.
+citation index|atıf dizini|Zitationsindex|Check the citation index.|Atıf dizinine bak.|Prüfe den Zitationsindex.
+open access|açık erişim|Open Access|The article is open access.|Makale açık erişimli.|Der Artikel ist Open Access.
+preprint|ön baskı|Preprint|The preprint is online.|Ön baskı çevrimiçi.|Der Preprint ist online.
+conference paper|konferans bildirisi|Konferenzbeitrag|She presented a conference paper.|Bir konferans bildirisi sundu.|Sie stellte einen Konferenzbeitrag vor.
+keynote speech|açılış konuşması|Grundsatzrede|The keynote speech opened the congress.|Açılış konuşması kongreyi başlattı.|Die Grundsatzrede eröffnete den Kongress.
+poster presentation|poster sunumu|Posterpräsentation|My poster presentation is at noon.|Poster sunumum öğlen.|Meine Posterpräsentation ist mittags.
+literature search|literatür taraması|Literaturrecherche|A literature search came first.|Önce literatür taraması yapıldı.|Zuerst erfolgte eine Literaturrecherche.
+annotated bibliography|açıklamalı kaynakça|kommentierte Bibliografie|Write an annotated bibliography.|Açıklamalı bir kaynakça yaz.|Schreibe eine kommentierte Bibliografie.
+research question|araştırma sorusu|Forschungsfrage|State your research question clearly.|Araştırma sorunu açıkça belirt.|Formuliere deine Forschungsfrage klar.
+aim and objectives|amaç ve hedefler|Ziel und Zielsetzung|Define the aim and objectives.|Amaç ve hedefleri tanımla.|Definiere Ziel und Zielsetzung.
+scope and limitations|kapsam ve sınırlılıklar|Umfang und Grenzen|The paper lists its scope and limitations.|Makale kapsam ve sınırlılıklarını sıralıyor.|Die Arbeit nennt Umfang und Grenzen.
+ethical approval|etik kurul onayı|Ethikvotum|Ethical approval was granted.|Etik kurul onayı alındı.|Das Ethikvotum wurde erteilt.
+anonymity|anonimlik|Anonymität|Anonymity of participants is guaranteed.|Katılımcıların anonimliği garanti edilir.|Die Anonymität der Teilnehmer ist garantiert.
+confidentiality|gizlilik|Vertraulichkeit|Confidentiality is a basic rule.|Gizlilik temel bir kuraldır.|Vertraulichkeit ist eine Grundregel.
+bias reduction|yanlılığı azaltma|Verzerrungsreduktion|Blinding supports bias reduction.|Körleme yanlılığı azaltmaya yardım eder.|Verblindung unterstützt die Verzerrungsreduktion.
+reproducibility|tekrarlanabilirlik|Reproduzierbarkeit|Reproducibility is key in science.|Tekrarlanabilirlik bilimde anahtardır.|Reproduzierbarkeit ist in der Wissenschaft zentral.
+generalizability|genellenebilirlik|Verallgemeinerbarkeit|The generalizability of the results is limited.|Sonuçların genellenebilirliği sınırlı.|Die Verallgemeinerbarkeit der Ergebnisse ist begrenzt.
+external validity|dış geçerlik|externe Validität|The study has low external validity.|Çalışmanın dış geçerliği düşük.|Die Studie hat geringe externe Validität.
+internal validity|iç geçerlik|interne Validität|Randomization improves internal validity.|Rastgeleleştirme iç geçerliği artırır.|Randomisierung verbessert die interne Validität.
+construct validity|yapı geçerliği|Konstruktvalidität|The scale has good construct validity.|Ölçeğin yapı geçerliği iyi.|Die Skala hat eine gute Konstruktvalidität.
+reliability test|güvenilirlik testi|Reliabilitätstest|A reliability test was run.|Bir güvenilirlik testi yapıldı.|Ein Reliabilitätstest wurde durchgeführt.
+pilot test|pilot test|Pilottest|A pilot test preceded the survey.|Ankete pilot test öncülük etti.|Dem Fragebogen ging ein Pilottest voraus.
+trial run|deneme çalıştırması|Probelauf|They did a trial run first.|Önce bir deneme çalıştırması yaptılar.|Sie machten zuerst einen Probelauf.
+baseline|başlangıç düzeyi|Ausgangswert|Compare with the baseline.|Başlangıç düzeyiyle karşılaştır.|Vergleiche mit dem Ausgangswert.
+dropout rate|bırakma oranı|Abbruchquote|The dropout rate was ten percent.|Bırakma oranı yüzde ondu.|Die Abbruchquote lag bei zehn Prozent.
+response rate|yanıt oranı|Rücklaufquote|The response rate was low.|Yanıt oranı düşüktü.|Die Rücklaufquote war niedrig.
+sample population|örneklem popülasyonu|Stichprobenpopulation|The sample population was mixed.|Örneklem popülasyonu karışıktı.|Die Stichprobenpopulation war gemischt.
+target population|hedef kitle|Zielpopulation|The target population is teenagers.|Hedef kitle gençlerdir.|Die Zielpopulation sind Jugendliche.
+inclusion criteria|dahil etme ölçütleri|Einschlusskriterien|Check the inclusion criteria.|Dahil etme ölçütlerini kontrol et.|Prüfe die Einschlusskriterien.
+exclusion criteria|dışlama ölçütleri|Ausschlusskriterien|Smokers met the exclusion criteria.|Sigara içenler dışlama ölçütlerine uyuyordu.|Raucher erfüllten die Ausschlusskriterien.
+demographic variable|demografik değişken|demografische Variable|Age is a demographic variable.|Yaş demografik bir değişkendir.|Alter ist eine demografische Variable.
+socioeconomic status|sosyoekonomik durum|sozioökonomischer Status|Socioeconomic status affects health.|Sosyoekonomik durum sağlığı etkiler.|Der sozioökonomische Status beeinflusst die Gesundheit.
+household income|hane geliri|Haushaltseinkommen|Household income rose slightly.|Hane geliri hafif arttı.|Das Haushaltseinkommen stieg leicht.
+educational attainment|eğitim düzeyi|Bildungsstand|Educational attainment varies by region.|Eğitim düzeyi bölgeye göre değişir.|Der Bildungsstand variiert nach Region.
+labor force|işgücü|Erwerbsbevölkerung|The labor force is shrinking.|İşgücü küçülüyor.|Die Erwerbsbevölkerung schrumpft.
+workforce participation|işgücüne katılım|Erwerbsbeteiligung|Women's workforce participation increased.|Kadınların işgücüne katılımı arttı.|Die Erwerbsbeteiligung der Frauen stieg.
+gender gap|cinsiyet farkı|Geschlechterlücke|The gender gap in pay remains.|Ücretteki cinsiyet farkı sürüyor.|Die Geschlechterlücke bei der Bezahlung besteht fort.
+wage gap|ücret farkı|Lohnlücke|The wage gap is narrowing.|Ücret farkı daralıyor.|Die Lohnlücke wird kleiner.
+glass ceiling|cam tavan|gläserne Decke|Many women face a glass ceiling.|Birçok kadın cam tavanla karşılaşır.|Viele Frauen stoßen an die gläserne Decke.
+absenteeism|işe devamsızlık|Fehlzeiten|Absenteeism costs companies money.|Devamsızlık şirketlere para kaybettirir.|Fehlzeiten kosten Unternehmen Geld.
+productivity growth|verimlilik artışı|Produktivitätswachstum|Productivity growth slowed down.|Verimlilik artışı yavaşladı.|Das Produktivitätswachstum verlangsamte sich.
+technological change|teknolojik değişim|technologischer Wandel|Technological change affects jobs.|Teknolojik değişim işleri etkiler.|Technologischer Wandel beeinflusst Arbeitsplätze.
+digital divide|dijital uçurum|digitale Kluft|The digital divide separates rich and poor.|Dijital uçurum zengin ile yoksulu ayırır.|Die digitale Kluft trennt Arm und Reich.
+automation risk|otomasyon riski|Automatisierungsrisiko|Some jobs face high automation risk.|Bazı işler yüksek otomasyon riskiyle karşı karşıya.|Manche Jobs haben ein hohes Automatisierungsrisiko.
+platform economy|platform ekonomisi|Plattformökonomie|The platform economy is growing.|Platform ekonomisi büyüyor.|Die Plattformökonomie wächst.
+gig economy|geçici işler ekonomisi|Gig-Economy|Many drivers work in the gig economy.|Birçok sürücü geçici işler ekonomisinde çalışır.|Viele Fahrer arbeiten in der Gig-Economy.
+sharing economy|paylaşım ekonomisi|Sharing Economy|The sharing economy reduces waste.|Paylaşım ekonomisi israfı azaltır.|Die Sharing Economy verringert Verschwendung.
+circular economy|döngüsel ekonomi|Kreislaufwirtschaft|A circular economy reuses materials.|Döngüsel ekonomi malzemeleri yeniden kullanır.|Eine Kreislaufwirtschaft verwendet Materialien wieder.
+green economy|yeşil ekonomi|grüne Wirtschaft|The green economy creates jobs.|Yeşil ekonomi iş yaratır.|Die grüne Wirtschaft schafft Arbeitsplätze.
+informal economy|kayıt dışı ekonomi|informelle Wirtschaft|The informal economy is large.|Kayıt dışı ekonomi büyük.|Die informelle Wirtschaft ist groß.
+black market|karaborsa|Schwarzmarkt|Goods were sold on the black market.|Mallar karaborsada satıldı.|Die Waren wurden auf dem Schwarzmarkt verkauft.
+transparency|şeffaflık|Transparenz|Transparency builds trust.|Şeffaflık güven yaratır.|Transparenz schafft Vertrauen.
+good governance|iyi yönetişim|gute Regierungsführung|Good governance attracts investment.|İyi yönetişim yatırım çeker.|Gute Regierungsführung zieht Investitionen an.
+rule of law|hukuk devleti|Rechtsstaatlichkeit|The rule of law protects citizens.|Hukuk devleti vatandaşları korur.|Die Rechtsstaatlichkeit schützt die Bürger.
+separation of powers|güçler ayrılığı|Gewaltenteilung|Separation of powers limits abuse.|Güçler ayrılığı kötüye kullanımı sınırlar.|Die Gewaltenteilung begrenzt Missbrauch.
+checks and balances|denge ve denetim|Gewaltenkontrolle|Checks and balances prevent tyranny.|Denge ve denetim tiranlığı önler.|Die Gewaltenkontrolle verhindert Tyrannei.
+judicial independence|yargı bağımsızlığı|richterliche Unabhängigkeit|Judicial independence is vital.|Yargı bağımsızlığı hayati.|Die richterliche Unabhängigkeit ist entscheidend.
+electoral system|seçim sistemi|Wahlsystem|The electoral system was reformed.|Seçim sistemi reforme edildi.|Das Wahlsystem wurde reformiert.
+proportional representation|nispi temsil|Verhältniswahlrecht|Many countries use proportional representation.|Birçok ülke nispi temsil kullanır.|Viele Länder nutzen das Verhältniswahlrecht.
+majority rule|çoğunluk yönetimi|Mehrheitsprinzip|Majority rule has limits.|Çoğunluk yönetiminin sınırları vardır.|Das Mehrheitsprinzip hat Grenzen.
+voter turnout|seçmen katılımı|Wahlbeteiligung|Voter turnout was low.|Seçmen katılımı düşüktü.|Die Wahlbeteiligung war niedrig.
+political party|siyasi parti|politische Partei|He joined a political party.|Bir siyasi partiye katıldı.|Er trat einer politischen Partei bei.
+opposition|muhalefet|Opposition|The opposition criticized the plan.|Muhalefet planı eleştirdi.|Die Opposition kritisierte den Plan.
+prime minister|başbakan|Premierminister|The prime minister gave a speech.|Başbakan bir konuşma yaptı.|Der Premierminister hielt eine Rede.
+head of state|devlet başkanı|Staatsoberhaupt|The head of state visited the capital.|Devlet başkanı başkenti ziyaret etti.|Das Staatsoberhaupt besuchte die Hauptstadt.
+civil service|kamu hizmeti|öffentlicher Dienst|He works in the civil service.|Kamu hizmetinde çalışıyor.|Er arbeitet im öffentlichen Dienst.
+public administration|kamu yönetimi|öffentliche Verwaltung|She studies public administration.|Kamu yönetimi okuyor.|Sie studiert öffentliche Verwaltung.
+decentralization|yerelleşme|Dezentralisierung|Decentralization gave towns more power.|Yerelleşme kasabalara daha çok güç verdi.|Die Dezentralisierung gab Städten mehr Macht.
+federalism|federalizm|Föderalismus|Federalism divides power between levels.|Federalizm gücü kademeler arasında böler.|Der Föderalismus teilt die Macht zwischen Ebenen.
+local government|yerel yönetim|Kommunalverwaltung|Local government runs the schools.|Yerel yönetim okulları işletir.|Die Kommunalverwaltung betreibt die Schulen.
+municipality|belediye|Gemeinde|The municipality collects the waste.|Belediye çöpleri toplar.|Die Gemeinde sammelt den Müll ein.

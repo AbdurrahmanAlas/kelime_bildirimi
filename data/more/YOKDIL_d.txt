@@ -1,0 +1,109 @@
+cardiovascular|kalp-damar|kardiovaskulär|Cardiovascular disease is a leading cause of death.|Kalp-damar hastalığı önde gelen ölüm nedenidir.|Herz-Kreislauf-Erkrankungen sind eine häufige Todesursache.
+respiratory|solunum|respiratorisch|He has a respiratory infection.|Solunum yolu enfeksiyonu var.|Er hat eine Atemwegsinfektion.
+gastrointestinal|sindirim sistemi|gastrointestinal|Gastrointestinal problems are common.|Sindirim sistemi sorunları yaygındır.|Magen-Darm-Probleme sind häufig.
+musculoskeletal|kas-iskelet|muskuloskelettal|Musculoskeletal pain affects workers.|Kas-iskelet ağrısı çalışanları etkiler.|Muskuloskelettale Schmerzen betreffen Arbeitnehmer.
+dermatological|cildiyeyle ilgili|dermatologisch|She has a dermatological condition.|Cilt hastalığı var.|Sie hat eine Hauterkrankung.
+endocrine|endokrin|endokrin|The endocrine system controls hormones.|Endokrin sistem hormonları kontrol eder.|Das endokrine System steuert die Hormone.
+immune response|bağışıklık tepkisi|Immunantwort|The vaccine triggers an immune response.|Aşı bir bağışıklık tepkisi uyarır.|Der Impfstoff löst eine Immunantwort aus.
+autoimmune|otoimmün|Autoimmun-|Lupus is an autoimmune disease.|Lupus otoimmün bir hastalıktır.|Lupus ist eine Autoimmunerkrankung.
+allergen|alerjen|Allergen|Pollen is a common allergen.|Polen yaygın bir alerjendir.|Pollen ist ein häufiges Allergen.
+anaphylaxis|anafilaksi|Anaphylaxie|Anaphylaxis needs immediate treatment.|Anafilaksi acil tedavi gerektirir.|Anaphylaxie braucht sofortige Behandlung.
+hypertension|yüksek tansiyon|Bluthochdruck|Hypertension raises the risk of stroke.|Yüksek tansiyon felç riskini artırır.|Bluthochdruck erhöht das Schlaganfallrisiko.
+obesity epidemic|obezite salgını|Adipositas-Epidemie|The obesity epidemic worries doctors.|Obezite salgını doktorları endişelendiriyor.|Die Adipositas-Epidemie beunruhigt Ärzte.
+sedentary lifestyle|hareketsiz yaşam|bewegungsarmer Lebensstil|A sedentary lifestyle harms health.|Hareketsiz yaşam sağlığa zarar verir.|Ein bewegungsarmer Lebensstil schadet der Gesundheit.
+nutrition label|besin etiketi|Nährwertkennzeichnung|Read the nutrition label.|Besin etiketini oku.|Lies die Nährwertkennzeichnung.
+dietary supplement|gıda takviyesi|Nahrungsergänzungsmittel|He takes a dietary supplement daily.|Her gün gıda takviyesi alıyor.|Er nimmt täglich ein Nahrungsergänzungsmittel.
+calorie intake|kalori alımı|Kalorienaufnahme|Reduce your daily calorie intake.|Günlük kalori alımını azalt.|Reduziere deine tägliche Kalorienaufnahme.
+body mass index|beden kitle indeksi|Body-Mass-Index|Your body mass index is normal.|Beden kitle indeksin normal.|Ihr Body-Mass-Index ist normal.
+blood pressure|kan basıncı|Blutdruck|The nurse checked my blood pressure.|Hemşire kan basıncımı ölçtü.|Die Schwester maß meinen Blutdruck.
+heart rate|kalp atış hızı|Herzfrequenz|Her heart rate was normal.|Kalp atış hızı normaldi.|Ihre Herzfrequenz war normal.
+pulse|nabız|Puls|The doctor felt his pulse.|Doktor nabzını yokladı.|Der Arzt fühlte seinen Puls.
+oxygen saturation|oksijen satürasyonu|Sauerstoffsättigung|Oxygen saturation fell below ninety.|Oksijen satürasyonu doksanın altına düştü.|Die Sauerstoffsättigung fiel unter neunzig.
+blood count|kan sayımı|Blutbild|The blood count was normal.|Kan sayımı normaldi.|Das Blutbild war normal.
+blood sugar|kan şekeri|Blutzucker|Check your blood sugar daily.|Kan şekerini her gün kontrol et.|Kontrolliere täglich deinen Blutzucker.
+urine test|idrar tahlili|Urintest|A urine test showed an infection.|İdrar tahlili enfeksiyon gösterdi.|Ein Urintest zeigte eine Infektion.
+x-ray|röntgen|Röntgenbild|The x-ray showed a broken rib.|Röntgen kırık bir kaburga gösterdi.|Das Röntgenbild zeigte eine gebrochene Rippe.
+MRI scan|MR görüntüleme|MRT-Untersuchung|He had an MRI scan of the knee.|Dizinin MR görüntülemesini yaptırdı.|Er hatte eine MRT-Untersuchung des Knies.
+CT scan|bilgisayarlı tomografi|CT-Untersuchung|A CT scan found the tumor.|Tomografi tümörü buldu.|Eine CT-Untersuchung fand den Tumor.
+ultrasound|ultrason|Ultraschall|An ultrasound showed the baby.|Ultrason bebeği gösterdi.|Ein Ultraschall zeigte das Baby.
+endoscopy|endoskopi|Endoskopie|She underwent an endoscopy.|Endoskopi geçirdi.|Sie unterzog sich einer Endoskopie.
+angiography|anjiyografi|Angiografie|Angiography shows blocked vessels.|Anjiyografi tıkalı damarları gösterir.|Die Angiografie zeigt verstopfte Gefäße.
+dialysis|diyaliz|Dialyse|He needs dialysis three times a week.|Haftada üç kez diyalize ihtiyacı var.|Er braucht dreimal pro Woche Dialyse.
+chemotherapy|kemoterapi|Chemotherapie|Chemotherapy caused hair loss.|Kemoterapi saç dökülmesine yol açtı.|Die Chemotherapie verursachte Haarausfall.
+radiotherapy|radyoterapi|Strahlentherapie|Radiotherapy targets the tumor.|Radyoterapi tümörü hedefler.|Die Strahlentherapie zielt auf den Tumor.
+immunotherapy|immünoterapi|Immuntherapie|Immunotherapy helps the body fight cancer.|İmmünoterapi vücudun kanserle savaşmasına yardım eder.|Die Immuntherapie hilft dem Körper, Krebs zu bekämpfen.
+gene therapy|gen tedavisi|Gentherapie|Gene therapy may cure rare diseases.|Gen tedavisi nadir hastalıkları iyileştirebilir.|Die Gentherapie könnte seltene Krankheiten heilen.
+organ donation|organ bağışı|Organspende|Organ donation saves lives.|Organ bağışı hayat kurtarır.|Organspenden retten Leben.
+blood transfusion|kan nakli|Bluttransfusion|He needed a blood transfusion.|Kan nakline ihtiyacı vardı.|Er brauchte eine Bluttransfusion.
+bone marrow|kemik iliği|Knochenmark|A bone marrow donor was found.|Bir kemik iliği donörü bulundu.|Ein Knochenmarkspender wurde gefunden.
+skin graft|deri grefti|Hauttransplantation|The burn needed a skin graft.|Yanık deri grefti gerektirdi.|Die Verbrennung brauchte eine Hauttransplantation.
+prosthesis|protez|Prothese|He walks with a leg prosthesis.|Bacak protezi ile yürüyor.|Er geht mit einer Beinprothese.
+implant|implant|Implantat|A dental implant replaced the tooth.|Diş implantı dişin yerini aldı.|Ein Zahnimplantat ersetzte den Zahn.
+pacemaker|kalp pili|Herzschrittmacher|He received a pacemaker.|Kalp pili taktırdı.|Er bekam einen Herzschrittmacher.
+ventilator|solunum cihazı|Beatmungsgerät|The patient was placed on a ventilator.|Hasta solunum cihazına bağlandı.|Der Patient wurde an ein Beatmungsgerät angeschlossen.
+emergency room|acil servis|Notaufnahme|They rushed him to the emergency room.|Onu acil servise yetiştirdiler.|Sie brachten ihn in die Notaufnahme.
+triage|aciliyet sıralaması|Triage|Nurses do triage at the entrance.|Hemşireler girişte aciliyet sıralaması yapar.|Pflegekräfte machen am Eingang die Triage.
+ward round|vizit|Visite|The ward round starts at eight.|Vizit sekizde başlar.|Die Visite beginnt um acht Uhr.
+bedside manner|hasta ile iletişim tarzı|Umgang mit Patienten|The doctor has a kind bedside manner.|Doktorun hastayla iletişimi nazik.|Der Arzt hat einen freundlichen Umgang mit Patienten.
+informed decision|bilinçli karar|fundierte Entscheidung|Patients should make an informed decision.|Hastalar bilinçli bir karar vermeli.|Patienten sollten eine fundierte Entscheidung treffen.
+patient confidentiality|hasta gizliliği|ärztliche Schweigepflicht|Patient confidentiality is protected by law.|Hasta gizliliği yasayla korunur.|Die ärztliche Schweigepflicht ist gesetzlich geschützt.
+medical record|tıbbi kayıt|Krankenakte|Your medical record is private.|Tıbbi kaydın özeldir.|Ihre Krankenakte ist vertraulich.
+referral letter|sevk mektubu|Überweisungsschreiben|The GP wrote a referral letter.|Pratisyen sevk mektubu yazdı.|Der Hausarzt schrieb ein Überweisungsschreiben.
+discharge summary|taburcu özeti|Entlassungsbericht|Take the discharge summary home.|Taburcu özetini eve götür.|Nehmen Sie den Entlassungsbericht mit nach Hause.
+follow-up appointment|kontrol randevusu|Kontrolltermin|Book a follow-up appointment.|Kontrol randevusu al.|Vereinbare einen Kontrolltermin.
+side effect profile|yan etki profili|Nebenwirkungsprofil|The drug has a mild side effect profile.|İlacın hafif bir yan etki profili var.|Das Medikament hat ein mildes Nebenwirkungsprofil.
+contraindication|kontrendikasyon|Gegenanzeige|Pregnancy is a contraindication.|Hamilelik bir kontrendikasyondur.|Schwangerschaft ist eine Gegenanzeige.
+withdrawal symptoms|yoksunluk belirtileri|Entzugserscheinungen|He suffered withdrawal symptoms.|Yoksunluk belirtileri yaşadı.|Er litt unter Entzugserscheinungen.
+eating disorder|yeme bozukluğu|Essstörung|She is treated for an eating disorder.|Yeme bozukluğu nedeniyle tedavi görüyor.|Sie wird wegen einer Essstörung behandelt.
+bipolar disorder|bipolar bozukluk|bipolare Störung|Bipolar disorder causes mood swings.|Bipolar bozukluk duygu durum dalgalanmaları yapar.|Die bipolare Störung verursacht Stimmungsschwankungen.
+schizophrenia|şizofreni|Schizophrenie|Schizophrenia affects thinking.|Şizofreni düşünceyi etkiler.|Schizophrenie beeinträchtigt das Denken.
+dementia|bunama|Demenz|Dementia affects memory.|Bunama belleği etkiler.|Demenz beeinträchtigt das Gedächtnis.
+Alzheimer's disease|Alzheimer hastalığı|Alzheimer-Krankheit|Alzheimer's disease has no cure yet.|Alzheimer hastalığının henüz tedavisi yok.|Die Alzheimer-Krankheit ist noch nicht heilbar.
+Parkinson's disease|Parkinson hastalığı|Parkinson-Krankheit|Parkinson's disease causes tremors.|Parkinson hastalığı titremeye yol açar.|Die Parkinson-Krankheit verursacht Zittern.
+epilepsy|epilepsi|Epilepsie|He controls his epilepsy with medication.|Epilepsisini ilaçla kontrol ediyor.|Er kontrolliert seine Epilepsie mit Medikamenten.
+spinal cord|omurilik|Rückenmark|A spinal cord injury caused paralysis.|Omurilik yaralanması felce yol açtı.|Eine Rückenmarksverletzung verursachte Lähmung.
+nerve damage|sinir hasarı|Nervenschaden|The accident caused nerve damage.|Kaza sinir hasarına yol açtı.|Der Unfall verursachte einen Nervenschaden.
+paralysis|felç|Lähmung|He recovered from partial paralysis.|Kısmi felçten iyileşti.|Er erholte sich von einer teilweisen Lähmung.
+osteoporosis|kemik erimesi|Osteoporose|Osteoporosis weakens the bones.|Kemik erimesi kemikleri zayıflatır.|Osteoporose schwächt die Knochen.
+scoliosis|skolyoz|Skoliose|The girl has mild scoliosis.|Kızın hafif skolyozu var.|Das Mädchen hat eine leichte Skoliose.
+tendon injury|tendon yaralanması|Sehnenverletzung|A tendon injury ended his season.|Tendon yaralanması sezonunu bitirdi.|Eine Sehnenverletzung beendete seine Saison.
+ligament tear|bağ yırtığı|Bänderriss|A ligament tear needs surgery.|Bağ yırtığı ameliyat gerektirir.|Ein Bänderriss braucht eine Operation.
+occupational therapy|iş uğraşı tedavisi|Ergotherapie|Occupational therapy helps daily tasks.|İş uğraşı tedavisi günlük işlere yardım eder.|Die Ergotherapie hilft bei alltäglichen Aufgaben.
+speech therapy|konuşma terapisi|Logopädie|The child goes to speech therapy.|Çocuk konuşma terapisine gidiyor.|Das Kind geht zur Logopädie.
+public health campaign|halk sağlığı kampanyası|Gesundheitskampagne|A public health campaign promotes vaccines.|Halk sağlığı kampanyası aşıları teşvik eder.|Eine Gesundheitskampagne wirbt für Impfungen.
+health literacy|sağlık okuryazarlığı|Gesundheitskompetenz|Health literacy helps people choose well.|Sağlık okuryazarlığı doğru seçim yapmaya yardım eder.|Gesundheitskompetenz hilft bei guten Entscheidungen.
+preventive care|koruyucu sağlık hizmeti|Vorsorge|Preventive care saves money.|Koruyucu sağlık hizmeti para kazandırır.|Vorsorge spart Geld.
+screening program|tarama programı|Screening-Programm|A breast cancer screening program started.|Meme kanseri tarama programı başladı.|Ein Screening-Programm für Brustkrebs startete.
+herd immunity|sürü bağışıklığı|Herdenimmunität|Herd immunity protects the vulnerable.|Sürü bağışıklığı savunmasızları korur.|Herdenimmunität schützt Verletzliche.
+contact tracing|temas takibi|Kontaktverfolgung|Contact tracing slowed the outbreak.|Temas takibi salgını yavaşlattı.|Die Kontaktverfolgung bremste den Ausbruch.
+incubation period|kuluçka dönemi|Inkubationszeit|The incubation period is five days.|Kuluçka dönemi beş gün.|Die Inkubationszeit beträgt fünf Tage.
+transmission rate|bulaş oranı|Übertragungsrate|The transmission rate is falling.|Bulaş oranı düşüyor.|Die Übertragungsrate sinkt.
+asymptomatic|belirtisiz|asymptomatisch|Many carriers are asymptomatic.|Birçok taşıyıcı belirtisizdir.|Viele Träger sind asymptomatisch.
+mutation rate|mutasyon hızı|Mutationsrate|The virus has a high mutation rate.|Virüsün mutasyon hızı yüksek.|Das Virus hat eine hohe Mutationsrate.
+antiviral|antiviral|antiviral|An antiviral drug was prescribed.|Antiviral bir ilaç yazıldı.|Ein antivirales Medikament wurde verschrieben.
+antifungal|mantar önleyici|Antimykotikum|Use an antifungal cream.|Mantar önleyici krem kullan.|Verwende eine Antipilzcreme.
+antiseptic|antiseptik|Antiseptikum|Clean the wound with antiseptic.|Yarayı antiseptikle temizle.|Reinige die Wunde mit Antiseptikum.
+sterilization|sterilizasyon|Sterilisation|Sterilization kills germs.|Sterilizasyon mikropları öldürür.|Sterilisation tötet Keime ab.
+malnourished|yetersiz beslenmiş|unterernährt|The children were malnourished.|Çocuklar yetersiz beslenmişti.|Die Kinder waren unterernährt.
+stunting|bodur kalma|Wachstumsverzögerung|Stunting affects poor regions.|Bodur kalma yoksul bölgeleri etkiler.|Wachstumsverzögerung betrifft arme Regionen.
+maternal mortality|anne ölümleri|Müttersterblichkeit|Maternal mortality has fallen.|Anne ölümleri azaldı.|Die Müttersterblichkeit ist gesunken.
+infant mortality|bebek ölümleri|Säuglingssterblichkeit|Infant mortality is a key health measure.|Bebek ölümleri önemli bir sağlık ölçütüdür.|Die Säuglingssterblichkeit ist ein wichtiger Gesundheitsindikator.
+neonatal|yenidoğan|neonatal|The neonatal unit cares for newborns.|Yenidoğan ünitesi bebekleri bakar.|Die Neugeborenenstation versorgt Babys.
+prenatal|doğum öncesi|pränatal|Prenatal care is important.|Doğum öncesi bakım önemlidir.|Pränatale Betreuung ist wichtig.
+postnatal|doğum sonrası|postnatal|Postnatal care supports mothers.|Doğum sonrası bakım annelere destek olur.|Die Nachsorge unterstützt Mütter.
+fertility rate|doğurganlık oranı|Geburtenrate (Fertilität)|The fertility rate is falling.|Doğurganlık oranı düşüyor.|Die Fertilitätsrate sinkt.
+contraception|doğum kontrolü|Verhütung|Contraception is widely available.|Doğum kontrolü yaygın olarak erişilebilir.|Verhütungsmittel sind weit verbreitet.
+abortion debate|kürtaj tartışması|Abtreibungsdebatte|The abortion debate divides opinion.|Kürtaj tartışması görüşleri böler.|Die Abtreibungsdebatte spaltet die Meinungen.
+euthanasia|ötanazi|Sterbehilfe|Euthanasia is illegal in many countries.|Ötanazi birçok ülkede yasadışıdır.|Sterbehilfe ist in vielen Ländern verboten.
+bioethics|biyoetik|Bioethik|Bioethics debates cloning.|Biyoetik klonlamayı tartışır.|Die Bioethik debattiert über das Klonen.
+cloning|klonlama|Klonen|Cloning raises ethical questions.|Klonlama etik sorular doğurur.|Das Klonen wirft ethische Fragen auf.
+genome|genom|Genom|The human genome was sequenced.|İnsan genomu dizilendi.|Das menschliche Genom wurde sequenziert.
+gene editing|gen düzenleme|Genom-Editierung|Gene editing could treat disease.|Gen düzenleme hastalığı tedavi edebilir.|Genom-Editierung könnte Krankheiten behandeln.
+CRISPR|CRISPR (gen düzenleme aracı)|CRISPR|CRISPR allows precise changes to DNA.|CRISPR DNA'da hassas değişikliklere izin verir.|CRISPR erlaubt präzise Änderungen an der DNA.
+biomarker|biyobelirteç|Biomarker|A biomarker can detect cancer early.|Biyobelirteç kanseri erken yakalayabilir.|Ein Biomarker kann Krebs früh erkennen.
+personalized medicine|kişiselleştirilmiş tıp|personalisierte Medizin|Personalized medicine fits treatment to genes.|Kişiselleştirilmiş tıp tedaviyi genlere uyarlar.|Personalisierte Medizin passt die Behandlung an die Gene an.
+telemedicine|tele tıp|Telemedizin|Telemedicine reduces travel.|Tele tıp yolculuğu azaltır.|Telemedizin verringert Reisen.
+wearable device|giyilebilir cihaz|tragbares Gerät|A wearable device tracks your sleep.|Giyilebilir cihaz uykunu takip eder.|Ein tragbares Gerät verfolgt deinen Schlaf.
+health app|sağlık uygulaması|Gesundheits-App|The health app counts your steps.|Sağlık uygulaması adımlarını sayar.|Die Gesundheits-App zählt deine Schritte.
+medical device|tıbbi cihaz|Medizinprodukt|Every medical device must be tested.|Her tıbbi cihaz test edilmelidir.|Jedes Medizinprodukt muss getestet werden.
+clinical guideline|klinik kılavuz|klinische Leitlinie|Doctors follow the clinical guideline.|Doktorlar klinik kılavuza uyar.|Ärzte befolgen die klinische Leitlinie.

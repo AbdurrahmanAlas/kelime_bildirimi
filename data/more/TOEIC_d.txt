@@ -1,0 +1,92 @@
+agenda setting|gündem belirleme|Festlegung der Tagesordnung|Agenda setting comes before the meeting.|Gündem belirleme toplantıdan önce gelir.|Die Festlegung der Tagesordnung kommt vor der Sitzung.
+action plan|eylem planı|Aktionsplan|We need a clear action plan.|Net bir eylem planına ihtiyacımız var.|Wir brauchen einen klaren Aktionsplan.
+follow-up meeting|takip toplantısı|Folgetermin|A follow-up meeting is on Friday.|Takip toplantısı cuma günü.|Ein Folgetermin ist am Freitag.
+brainstorming session|beyin fırtınası oturumu|Brainstorming-Sitzung|Join the brainstorming session at three.|Saat üçteki beyin fırtınası oturumuna katıl.|Nimm um drei an der Brainstorming-Sitzung teil.
+status update|durum güncellemesi|Statusupdate|Please send a status update.|Lütfen bir durum güncellemesi gönderin.|Bitte schicken Sie ein Statusupdate.
+progress report|ilerleme raporu|Fortschrittsbericht|The progress report is due Monday.|İlerleme raporu pazartesi teslim.|Der Fortschrittsbericht ist Montag fällig.
+performance indicator|performans göstergesi|Leistungskennzahl|Sales is a key performance indicator.|Satış önemli bir performans göstergesidir.|Der Umsatz ist eine wichtige Leistungskennzahl.
+key figure|temel rakam|Kennzahl|Check the key figures in the report.|Rapordaki temel rakamlara bak.|Prüfe die Kennzahlen im Bericht.
+market segment|pazar bölümü|Marktsegment|We target a young market segment.|Genç bir pazar bölümünü hedefliyoruz.|Wir zielen auf ein junges Marktsegment.
+niche market|niş pazar|Nischenmarkt|They serve a niche market.|Niş bir pazara hizmet veriyorlar.|Sie bedienen einen Nischenmarkt.
+customer base|müşteri tabanı|Kundenstamm|Our customer base is growing.|Müşteri tabanımız büyüyor.|Unser Kundenstamm wächst.
+customer retention|müşteri elde tutma|Kundenbindung|Customer retention is cheaper than acquisition.|Müşteriyi elde tutmak yeni müşteri bulmaktan ucuz.|Kundenbindung ist günstiger als Neukundengewinnung.
+customer acquisition|müşteri kazanımı|Kundengewinnung|Customer acquisition costs are rising.|Müşteri kazanım maliyetleri artıyor.|Die Kosten der Kundengewinnung steigen.
+lead generation|potansiyel müşteri bulma|Lead-Generierung|Lead generation starts with a good website.|Potansiyel müşteri bulma iyi bir web sitesiyle başlar.|Lead-Generierung beginnt mit einer guten Website.
+sales funnel|satış hunisi|Verkaufstrichter|Optimize every step of the sales funnel.|Satış hunisinin her adımını iyileştir.|Optimiere jeden Schritt des Verkaufstrichters.
+click-through rate|tıklama oranı|Klickrate|The click-through rate doubled.|Tıklama oranı iki katına çıktı.|Die Klickrate hat sich verdoppelt.
+return on investment|yatırım getirisi|Kapitalrendite|The return on investment was high.|Yatırım getirisi yüksekti.|Die Kapitalrendite war hoch.
+cost-benefit analysis|maliyet-fayda analizi|Kosten-Nutzen-Analyse|We ran a cost-benefit analysis.|Bir maliyet-fayda analizi yaptık.|Wir führten eine Kosten-Nutzen-Analyse durch.
+risk assessment|risk değerlendirmesi|Risikobewertung|A risk assessment is required.|Risk değerlendirmesi gereklidir.|Eine Risikobewertung ist erforderlich.
+contingency plan|acil durum planı|Notfallplan|Prepare a contingency plan.|Bir acil durum planı hazırla.|Bereite einen Notfallplan vor.
+business continuity|iş sürekliliği|Geschäftskontinuität|Business continuity was tested.|İş sürekliliği test edildi.|Die Geschäftskontinuität wurde getestet.
+due diligence|detaylı inceleme|Sorgfaltsprüfung|Due diligence took six weeks.|Detaylı inceleme altı hafta sürdü.|Die Sorgfaltsprüfung dauerte sechs Wochen.
+regulatory approval|yasal onay|behördliche Genehmigung|The product awaits regulatory approval.|Ürün yasal onayı bekliyor.|Das Produkt wartet auf die behördliche Genehmigung.
+license fee|lisans ücreti|Lizenzgebühr|The license fee is paid yearly.|Lisans ücreti yıllık ödenir.|Die Lizenzgebühr wird jährlich gezahlt.
+patent application|patent başvurusu|Patentanmeldung|We filed a patent application.|Bir patent başvurusu yaptık.|Wir haben eine Patentanmeldung eingereicht.
+product recall|ürün geri çağırma|Rückruf|The firm announced a product recall.|Firma bir ürün geri çağırma duyurdu.|Die Firma kündigte einen Rückruf an.
+quality control|kalite kontrol|Qualitätskontrolle|Quality control checks every batch.|Kalite kontrol her partiyi denetler.|Die Qualitätskontrolle prüft jede Charge.
+quality assurance|kalite güvencesi|Qualitätssicherung|She works in quality assurance.|Kalite güvencesinde çalışıyor.|Sie arbeitet in der Qualitätssicherung.
+defect|kusur|Defekt|The product has a defect.|Ürünün bir kusuru var.|Das Produkt hat einen Defekt.
+production line|üretim hattı|Produktionslinie|The production line stopped.|Üretim hattı durdu.|Die Produktionslinie stand still.
+shift supervisor|vardiya amiri|Schichtleiter|The shift supervisor signs the report.|Vardiya amiri raporu imzalar.|Der Schichtleiter unterschreibt den Bericht.
+factory floor|fabrika zemini|Produktionshalle|He walked across the factory floor.|Fabrika zemininde yürüdü.|Er ging durch die Produktionshalle.
+maintenance schedule|bakım programı|Wartungsplan|Follow the maintenance schedule.|Bakım programına uy.|Halte dich an den Wartungsplan.
+spare parts|yedek parça|Ersatzteile|We keep spare parts in stock.|Stokta yedek parça tutarız.|Wir halten Ersatzteile auf Lager.
+machinery|makine parkı|Maschinen|The machinery is old.|Makine parkı eski.|Die Maschinen sind alt.
+equipment lease|ekipman kiralama|Gerätemiete|An equipment lease saves capital.|Ekipman kiralama sermayeden tasarruf sağlar.|Eine Gerätemiete spart Kapital.
+inventory turnover|stok devir hızı|Lagerumschlag|Inventory turnover improved.|Stok devir hızı iyileşti.|Der Lagerumschlag hat sich verbessert.
+just-in-time|tam zamanında (üretim)|Just-in-time|Just-in-time delivery reduces storage.|Tam zamanında teslimat depolamayı azaltır.|Just-in-time-Lieferung reduziert die Lagerhaltung.
+lead time|tedarik süresi|Vorlaufzeit|The lead time is three weeks.|Tedarik süresi üç hafta.|Die Vorlaufzeit beträgt drei Wochen.
+order confirmation|sipariş onayı|Auftragsbestätigung|You will receive an order confirmation.|Bir sipariş onayı alacaksınız.|Sie erhalten eine Auftragsbestätigung.
+packing list|çeki listesi|Packliste|Attach the packing list.|Çeki listesini ekle.|Füge die Packliste bei.
+bill of lading|konşimento|Frachtbrief|The bill of lading was signed.|Konşimento imzalandı.|Der Frachtbrief wurde unterschrieben.
+shipping container|nakliye konteyneri|Schiffscontainer|A shipping container arrived at the port.|Limana bir nakliye konteyneri geldi.|Ein Schiffscontainer kam im Hafen an.
+port authority|liman idaresi|Hafenbehörde|The port authority closed the dock.|Liman idaresi rıhtımı kapattı.|Die Hafenbehörde sperrte den Kai.
+customs broker|gümrük müşaviri|Zollagent|A customs broker handled the papers.|Bir gümrük müşaviri evrakı hallederdi.|Ein Zollagent kümmerte sich um die Papiere.
+trade barrier|ticaret engeli|Handelshemmnis|Trade barriers raise prices.|Ticaret engelleri fiyatları artırır.|Handelshemmnisse erhöhen die Preise.
+import quota|ithalat kotası|Einfuhrquote|An import quota limits steel.|Bir ithalat kotası çeliği sınırlıyor.|Eine Einfuhrquote begrenzt Stahl.
+free trade zone|serbest ticaret bölgesi|Freihandelszone|The factory sits in a free trade zone.|Fabrika serbest ticaret bölgesinde.|Die Fabrik liegt in einer Freihandelszone.
+exchange rate risk|kur riski|Wechselkursrisiko|Exchange rate risk worries exporters.|Kur riski ihracatçıları endişelendirir.|Das Wechselkursrisiko beunruhigt Exporteure.
+hedging|riskten korunma|Absicherung|Hedging protects against price swings.|Riskten korunma fiyat dalgalanmalarına karşı korur.|Absicherung schützt vor Preisschwankungen.
+credit rating|kredi notu|Bonität|The firm has a good credit rating.|Firmanın kredi notu iyi.|Die Firma hat eine gute Bonität.
+bond yield|tahvil getirisi|Anleiherendite|Bond yields rose.|Tahvil getirileri yükseldi.|Die Anleiherenditen stiegen.
+capital gains|sermaye kazancı|Kapitalerträge|Capital gains are taxed.|Sermaye kazancı vergilendirilir.|Kapitalerträge werden besteuert.
+equity investment|hisse yatırımı|Beteiligungsinvestition|It was a long-term equity investment.|Uzun vadeli bir hisse yatırımıydı.|Es war eine langfristige Beteiligungsinvestition.
+private equity|özel sermaye|Private Equity|A private equity firm bought the chain.|Bir özel sermaye firması zinciri satın aldı.|Eine Private-Equity-Firma kaufte die Kette.
+start-up funding|girişim finansmanı|Startup-Finanzierung|Start-up funding is hard to find.|Girişim finansmanı bulmak zor.|Startup-Finanzierung ist schwer zu finden.
+seed funding|tohum yatırımı|Anschubfinanzierung|They raised seed funding.|Tohum yatırımı topladılar.|Sie sammelten Anschubfinanzierung ein.
+business angel|melek yatırımcı|Business Angel|A business angel backed the idea.|Bir melek yatırımcı fikre destek oldu.|Ein Business Angel unterstützte die Idee.
+initial public offering|halka arz|Börsengang|The initial public offering raised millions.|Halka arz milyonlar topladı.|Der Börsengang brachte Millionen ein.
+takeover bid|devralma teklifi|Übernahmeangebot|A takeover bid was rejected.|Bir devralma teklifi reddedildi.|Ein Übernahmeangebot wurde abgelehnt.
+hostile takeover|düşmanca devralma|feindliche Übernahme|The board fought the hostile takeover.|Yönetim düşmanca devralmaya karşı çıktı.|Der Vorstand wehrte die feindliche Übernahme ab.
+joint venture|ortak girişim|Joint Venture|They formed a joint venture in China.|Çin'de ortak bir girişim kurdular.|Sie gründeten ein Joint Venture in China.
+strategic alliance|stratejik ittifak|strategische Allianz|A strategic alliance opened new markets.|Stratejik ittifak yeni pazarlar açtı.|Eine strategische Allianz erschloss neue Märkte.
+business partner|iş ortağı|Geschäftspartner|My business partner lives in Vienna.|İş ortağım Viyana'da yaşıyor.|Mein Geschäftspartner lebt in Wien.
+silent partner|sessiz ortak|stiller Teilhaber|He is a silent partner in the firm.|Firmada sessiz ortaktır.|Er ist stiller Teilhaber der Firma.
+sole proprietor|tek sahipli işletme|Einzelunternehmer|A sole proprietor runs the shop.|Tek sahipli işletmeci dükkanı yürütür.|Ein Einzelunternehmer führt den Laden.
+limited company|limited şirket|Gesellschaft mit beschränkter Haftung|He founded a limited company.|Bir limited şirket kurdu.|Er gründete eine Gesellschaft mit beschränkter Haftung.
+partnership agreement|ortaklık sözleşmesi|Gesellschaftsvertrag|Sign the partnership agreement.|Ortaklık sözleşmesini imzala.|Unterschreibe den Gesellschaftsvertrag.
+articles of association|esas sözleşme|Satzung|The articles of association define the rules.|Esas sözleşme kuralları belirler.|Die Satzung legt die Regeln fest.
+board resolution|yönetim kurulu kararı|Vorstandsbeschluss|A board resolution approved the sale.|Yönetim kurulu kararı satışı onayladı.|Ein Vorstandsbeschluss genehmigte den Verkauf.
+annual accounts|yıllık hesaplar|Jahresabschluss|The annual accounts were published.|Yıllık hesaplar yayımlandı.|Der Jahresabschluss wurde veröffentlicht.
+audit report|denetim raporu|Prüfbericht|The audit report found no errors.|Denetim raporu hata bulmadı.|Der Prüfbericht fand keine Fehler.
+tax filing|vergi beyanı|Steuererklärung (Abgabe)|Tax filing is due in July.|Vergi beyanı temmuzda.|Die Steuererklärung ist im Juli fällig.
+value-added tax|katma değer vergisi|Mehrwertsteuer|Value-added tax is 19 percent here.|Burada katma değer vergisi yüzde 19.|Die Mehrwertsteuer beträgt hier 19 Prozent.
+sales tax|satış vergisi|Umsatzsteuer|Sales tax is added at checkout.|Satış vergisi ödemede eklenir.|Die Umsatzsteuer wird an der Kasse addiert.
+withholding tax|stopaj|Quellensteuer|Withholding tax is deducted at source.|Stopaj kaynağında kesilir.|Die Quellensteuer wird an der Quelle abgezogen.
+tax refund|vergi iadesi|Steuerrückerstattung|He got a tax refund.|Vergi iadesi aldı.|Er bekam eine Steuerrückerstattung.
+payroll tax|bordro vergisi|Lohnsteuer|Payroll tax is paid monthly.|Bordro vergisi aylık ödenir.|Die Lohnsteuer wird monatlich gezahlt.
+social contributions|sosyal güvenlik primleri|Sozialabgaben|Social contributions rose.|Sosyal güvenlik primleri arttı.|Die Sozialabgaben stiegen.
+employee stock option|çalışan hisse opsiyonu|Mitarbeiteraktienoption|She received an employee stock option.|Çalışan hisse opsiyonu aldı.|Sie erhielt eine Mitarbeiteraktienoption.
+bonus scheme|prim sistemi|Prämiensystem|The bonus scheme rewards teamwork.|Prim sistemi ekip çalışmasını ödüllendirir.|Das Prämiensystem belohnt Teamarbeit.
+performance bonus|performans primi|Leistungsprämie|He earned a performance bonus.|Performans primi kazandı.|Er verdiente eine Leistungsprämie.
+employee turnover|personel devir hızı|Mitarbeiterfluktuation|Employee turnover is high in retail.|Perakendede personel devir hızı yüksek.|Die Mitarbeiterfluktuation ist im Einzelhandel hoch.
+job rotation|görev rotasyonu|Jobrotation|Job rotation builds skills.|Görev rotasyonu beceri kazandırır.|Jobrotation fördert Fähigkeiten.
+promotion criteria|terfi ölçütleri|Beförderungskriterien|The promotion criteria are clear.|Terfi ölçütleri açık.|Die Beförderungskriterien sind klar.
+succession planning|halef planlaması|Nachfolgeplanung|Succession planning protects the firm.|Halef planlaması firmayı korur.|Nachfolgeplanung schützt die Firma.
+skills gap|beceri açığı|Qualifikationslücke|A skills gap slows hiring.|Beceri açığı işe alımı yavaşlatır.|Eine Qualifikationslücke bremst die Einstellung.
+upskilling|beceri geliştirme|Weiterqualifizierung|Upskilling keeps staff competitive.|Beceri geliştirme çalışanları rekabetçi tutar.|Weiterqualifizierung hält Mitarbeiter wettbewerbsfähig.
+on-the-job training|iş başında eğitim|Training on the Job|On-the-job training lasts a month.|İş başında eğitim bir ay sürer.|Das Training on the Job dauert einen Monat.
+mentoring program|mentorluk programı|Mentoring-Programm|The mentoring program pairs juniors with seniors.|Mentorluk programı yeni çalışanları kıdemlilerle eşleştirir.|Das Mentoring-Programm verbindet Junioren mit Senioren.
+exit interview|ayrılış görüşmesi|Austrittsgespräch|HR holds an exit interview.|İK bir ayrılış görüşmesi yapar.|Die Personalabteilung führt ein Austrittsgespräch.
+notice of resignation|istifa bildirimi|Kündigungsschreiben|He handed in a notice of resignation.|İstifa bildirimini verdi.|Er reichte ein Kündigungsschreiben ein.

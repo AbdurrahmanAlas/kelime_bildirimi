@@ -1,0 +1,116 @@
+archaeologist|The archaeologist found a Roman coin.|Arkeolog bir Roma parası buldu.
+sociologist|The sociologist studies urban life.|Sosyolog şehir hayatını inceler.
+linguist|The linguist studies how languages change.|Dilbilimci dillerin nasıl değiştiğini inceler.
+economist|The economist predicted a recession.|Ekonomist bir durgunluk öngördü.
+geographer|The geographer drew a new map.|Coğrafyacı yeni bir harita çizdi.
+philosopher|The philosopher asked what freedom means.|Filozof özgürlüğün ne demek olduğunu sordu.
+biologist|The biologist studies marine life.|Biyolog deniz yaşamını inceler.
+chemist|The chemist mixed two solutions.|Kimyager iki çözeltiyi karıştırdı.
+physicist|The physicist explained gravity.|Fizikçi yer çekimini açıkladı.
+mathematician|The mathematician solved the problem.|Matematikçi problemi çözdü.
+statistician|The statistician checked the numbers.|İstatistikçi sayıları kontrol etti.
+ecologist|The ecologist monitors the forest.|Ekolog ormanı izler.
+geneticist|The geneticist studies inherited diseases.|Genetikçi kalıtsal hastalıkları inceler.
+neuroscientist|The neuroscientist studies the brain.|Nörobilimci beyni inceler.
+epidemiologist|The epidemiologist tracked the outbreak.|Epidemiyolog salgını takip etti.
+demographer|The demographer analyzed population change.|Demograf nüfus değişimini analiz etti.
+theorist|The theorist proposed a new model.|Kuramcı yeni bir model önerdi.
+scholar|The scholar spent years on the text.|Bilgin yıllarını metne verdi.
+researcher|The researcher published her results.|Araştırmacı sonuçlarını yayımladı.
+professor emeritus|The professor emeritus still gives lectures.|Emekli profesör hâlâ ders veriyor.
+curator|The curator arranged the exhibition.|Küratör sergiyi düzenledi.
+anthropological|It is an anthropological study of villages.|Köyler üzerine antropolojik bir çalışma.
+archaeological|An archaeological site was discovered.|Arkeolojik bir alan keşfedildi.
+sociological|The paper offers a sociological view.|Makale sosyolojik bir bakış sunuyor.
+linguistic|Linguistic diversity is declining.|Dilsel çeşitlilik azalıyor.
+historical|This is a historical document.|Bu tarihsel bir belge.
+geographical|The geographical location matters.|Coğrafi konum önemlidir.
+philosophical|It raises a philosophical question.|Felsefi bir soru ortaya atıyor.
+psychological|Stress has psychological effects.|Stresin psikolojik etkileri vardır.
+biological|A biological process takes place.|Biyolojik bir süreç yaşanır.
+mathematical|They built a mathematical model.|Matematiksel bir model kurdular.
+statistical|A statistical test was applied.|İstatistiksel bir test uygulandı.
+ecological|Mining caused ecological damage.|Madencilik ekolojik zarara yol açtı.
+neurological|He has a neurological disorder.|Nörolojik bir rahatsızlığı var.
+epidemiological|An epidemiological survey began.|Epidemiyolojik bir anket başladı.
+empirical research|Empirical research relies on observation.|Deneysel araştırma gözleme dayanır.
+qualitative research|Qualitative research uses interviews.|Nitel araştırma görüşmeler kullanır.
+quantitative research|Quantitative research uses numbers.|Nicel araştırma sayıları kullanır.
+experimental design|Good experimental design avoids bias.|İyi deney tasarımı yanlılığı önler.
+observational study|It was an observational study.|Gözlemsel bir çalışmaydı.
+randomized trial|A randomized trial tested the drug.|Rastgele kontrollü bir deney ilacı test etti.
+systematic review|A systematic review combined 40 studies.|Sistematik bir derleme 40 çalışmayı birleştirdi.
+meta-analysis|The meta-analysis confirmed the effect.|Meta analiz etkiyi doğruladı.
+peer-reviewed journal|The paper appeared in a peer-reviewed journal.|Makale hakemli bir dergide çıktı.
+impact factor|This journal has a high impact factor.|Bu derginin etki faktörü yüksek.
+citation index|Check the citation index.|Atıf dizinine bak.
+open access|The article is open access.|Makale açık erişimli.
+preprint|The preprint is online.|Ön baskı çevrimiçi.
+conference paper|She presented a conference paper.|Bir konferans bildirisi sundu.
+keynote speech|The keynote speech opened the congress.|Açılış konuşması kongreyi başlattı.
+poster presentation|My poster presentation is at noon.|Poster sunumum öğlen.
+literature search|A literature search came first.|Önce literatür taraması yapıldı.
+annotated bibliography|Write an annotated bibliography.|Açıklamalı bir kaynakça yaz.
+research question|State your research question clearly.|Araştırma sorunu açıkça belirt.
+aim and objectives|Define the aim and objectives.|Amaç ve hedefleri tanımla.
+scope and limitations|The paper lists its scope and limitations.|Makale kapsam ve sınırlılıklarını sıralıyor.
+ethical approval|Ethical approval was granted.|Etik kurul onayı alındı.
+anonymity|Anonymity of participants is guaranteed.|Katılımcıların anonimliği garanti edilir.
+confidentiality|Confidentiality is a basic rule.|Gizlilik temel bir kuraldır.
+bias reduction|Blinding supports bias reduction.|Körleme yanlılığı azaltmaya yardım eder.
+reproducibility|Reproducibility is key in science.|Tekrarlanabilirlik bilimde anahtardır.
+generalizability|The generalizability of the results is limited.|Sonuçların genellenebilirliği sınırlı.
+external validity|The study has low external validity.|Çalışmanın dış geçerliği düşük.
+internal validity|Randomization improves internal validity.|Rastgeleleştirme iç geçerliği artırır.
+construct validity|The scale has good construct validity.|Ölçeğin yapı geçerliği iyi.
+reliability test|A reliability test was run.|Bir güvenilirlik testi yapıldı.
+pilot test|A pilot test preceded the survey.|Ankete pilot test öncülük etti.
+trial run|They did a trial run first.|Önce bir deneme çalıştırması yaptılar.
+baseline|Compare with the baseline.|Başlangıç düzeyiyle karşılaştır.
+dropout rate|The dropout rate was ten percent.|Bırakma oranı yüzde ondu.
+response rate|The response rate was low.|Yanıt oranı düşüktü.
+sample population|The sample population was mixed.|Örneklem popülasyonu karışıktı.
+target population|The target population is teenagers.|Hedef kitle gençlerdir.
+inclusion criteria|Check the inclusion criteria.|Dahil etme ölçütlerini kontrol et.
+exclusion criteria|Smokers met the exclusion criteria.|Sigara içenler dışlama ölçütlerine uyuyordu.
+demographic variable|Age is a demographic variable.|Yaş demografik bir değişkendir.
+socioeconomic status|Socioeconomic status affects health.|Sosyoekonomik durum sağlığı etkiler.
+household income|Household income rose slightly.|Hane geliri hafif arttı.
+educational attainment|Educational attainment varies by region.|Eğitim düzeyi bölgeye göre değişir.
+labor force|The labor force is shrinking.|İşgücü küçülüyor.
+workforce participation|Women's workforce participation increased.|Kadınların işgücüne katılımı arttı.
+gender gap|The gender gap in pay remains.|Ücretteki cinsiyet farkı sürüyor.
+wage gap|The wage gap is narrowing.|Ücret farkı daralıyor.
+glass ceiling|Many women face a glass ceiling.|Birçok kadın cam tavanla karşılaşır.
+absenteeism|Absenteeism costs companies money.|Devamsızlık şirketlere para kaybettirir.
+productivity growth|Productivity growth slowed down.|Verimlilik artışı yavaşladı.
+technological change|Technological change affects jobs.|Teknolojik değişim işleri etkiler.
+digital divide|The digital divide separates rich and poor.|Dijital uçurum zengin ile yoksulu ayırır.
+automation risk|Some jobs face high automation risk.|Bazı işler yüksek otomasyon riskiyle karşı karşıya.
+platform economy|The platform economy is growing.|Platform ekonomisi büyüyor.
+gig economy|Many drivers work in the gig economy.|Birçok sürücü geçici işler ekonomisinde çalışır.
+sharing economy|The sharing economy reduces waste.|Paylaşım ekonomisi israfı azaltır.
+circular economy|A circular economy reuses materials.|Döngüsel ekonomi malzemeleri yeniden kullanır.
+green economy|The green economy creates jobs.|Yeşil ekonomi iş yaratır.
+informal economy|The informal economy is large.|Kayıt dışı ekonomi büyük.
+black market|Goods were sold on the black market.|Mallar karaborsada satıldı.
+transparency|Transparency builds trust.|Şeffaflık güven yaratır.
+good governance|Good governance attracts investment.|İyi yönetişim yatırım çeker.
+rule of law|The rule of law protects citizens.|Hukuk devleti vatandaşları korur.
+separation of powers|Separation of powers limits abuse.|Güçler ayrılığı kötüye kullanımı sınırlar.
+checks and balances|Checks and balances prevent tyranny.|Denge ve denetim tiranlığı önler.
+judicial independence|Judicial independence is vital.|Yargı bağımsızlığı hayati.
+electoral system|The electoral system was reformed.|Seçim sistemi reforme edildi.
+proportional representation|Many countries use proportional representation.|Birçok ülke nispi temsil kullanır.
+majority rule|Majority rule has limits.|Çoğunluk yönetiminin sınırları vardır.
+voter turnout|Voter turnout was low.|Seçmen katılımı düşüktü.
+political party|He joined a political party.|Bir siyasi partiye katıldı.
+opposition|The opposition criticized the plan.|Muhalefet planı eleştirdi.
+prime minister|The prime minister gave a speech.|Başbakan bir konuşma yaptı.
+head of state|The head of state visited the capital.|Devlet başkanı başkenti ziyaret etti.
+civil service|He works in the civil service.|Kamu hizmetinde çalışıyor.
+public administration|She studies public administration.|Kamu yönetimi okuyor.
+decentralization|Decentralization gave towns more power.|Yerelleşme kasabalara daha çok güç verdi.
+federalism|Federalism divides power between levels.|Federalizm gücü kademeler arasında böler.
+local government|Local government runs the schools.|Yerel yönetim okulları işletir.
+municipality|The municipality collects the waste.|Belediye çöpleri toplar.

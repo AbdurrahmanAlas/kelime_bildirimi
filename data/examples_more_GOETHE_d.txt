@@ -1,0 +1,89 @@
+birth registration|Birth registration takes place at the registry office.|Doğum kaydı nüfus müdürlüğünde yapılır.
+marriage registration|We did the marriage registration in May.|Evlilik kaydını mayısta yaptık.
+name change|A name change needs an official form.|İsim değişikliği resmi bir form gerektirir.
+divorce papers|He signed the divorce papers.|Boşanma belgelerini imzaladı.
+custody hearing|The custody hearing is on Thursday.|Velayet duruşması perşembe.
+court date|My court date is next month.|Duruşma tarihim gelecek ay.
+lawyer fee|The lawyer fee is high.|Avukat ücreti yüksek.
+legal aid|He applied for legal aid.|Adli yardım için başvurdu.
+notary appointment|The notary appointment is at ten.|Noter randevusu saat onda.
+power of attorney|She gave him a power of attorney.|Ona vekaletname verdi.
+certified copy|Bring a certified copy of the certificate.|Belgenin onaylı suretini getir.
+apostille|The document needs an apostille.|Belge apostil gerektirir.
+translation certificate|A translation certificate is required.|Tercüme onayı gereklidir.
+residence registration|Do your residence registration within two weeks.|İkamet kaydını iki hafta içinde yap.
+deregistration|Deregistration is needed when you move abroad.|Yurtdışına taşınırken kayıt silme gerekir.
+tax identification|You get a tax identification by mail.|Vergi kimlik numaranı posta ile alırsın.
+tax office|The tax office sent a letter.|Vergi dairesi bir mektup gönderdi.
+tax advisor|A tax advisor prepares my return.|Bir vergi danışmanı beyannamemi hazırlar.
+income tax return|Submit the income tax return by July.|Gelir vergisi beyannamesini temmuza kadar ver.
+church tax|Church tax is deducted from the salary.|Kilise vergisi maaştan kesilir.
+broadcasting fee|Every household pays the broadcasting fee.|Her hane yayın ücreti öder.
+radio license|The old radio license was abolished.|Eski radyo ruhsatı kaldırıldı.
+waste fee|The waste fee is on the bill.|Çöp ücreti faturada.
+dog tax|You have to pay dog tax in Germany.|Almanya'da köpek vergisi ödemelisin.
+property registration|Property registration takes weeks.|Tapu kaydı haftalar sürer.
+land registry|Check the land registry for the owner.|Sahibi için tapu sicilini kontrol et.
+building authority|The building authority approved the plans.|Yapı denetim dairesi planları onayladı.
+planning permission|We have planning permission for the extension.|Ek bina için imar iznimiz var.
+neighborhood council|The neighborhood council meets monthly.|Mahalle meclisi aylık toplanır.
+voting card|Bring your voting card to the polling station.|Seçmen kartını sandığa getir.
+polling station|The polling station opens at eight.|Oy verme yeri sekizde açılır.
+postal vote|I voted by postal vote.|Posta ile oy kullandım.
+citizenship application|His citizenship application was approved.|Vatandaşlık başvurusu onaylandı.
+naturalization|Naturalization requires eight years of residence.|Vatandaşlığa geçme sekiz yıllık ikamet ister.
+dual citizenship|Dual citizenship is now allowed.|Çifte vatandaşlığa artık izin veriliyor.
+passport renewal|Passport renewal takes four weeks.|Pasaport yenileme dört hafta sürer.
+identity card|Show your identity card, please.|Lütfen kimlik kartını göster.
+ID photo|You need an ID photo for the form.|Form için vesikalık fotoğraf lazım.
+appointment booking|Appointment booking is online only.|Randevu alma sadece çevrimiçi.
+queue number|Take a queue number at the entrance.|Girişte bir sıra numarası al.
+counter number|Go to counter number five.|Beş numaralı gişeye gidin.
+form to fill in|This is the form to fill in.|Bu doldurulacak form.
+signature|Your signature is missing.|İmzan eksik.
+official seal|The letter bears the official seal.|Mektupta resmi mühür var.
+processing time|The processing time is six weeks.|İşlem süresi altı hafta.
+application fee|The application fee is 80 euros.|Başvuru ücreti 80 euro.
+rejection letter|He received a rejection letter.|Ret mektubu aldı.
+appeal period|The appeal period is one month.|İtiraz süresi bir ay.
+deadline reminder|I got a deadline reminder by mail.|Posta ile süre hatırlatması aldım.
+reminder fee|A reminder fee was added.|Bir hatırlatma ücreti eklendi.
+payment reminder|We sent a payment reminder.|Bir ödeme hatırlatması gönderdik.
+final notice|This is the final notice.|Bu son ihtardır.
+debt collection|The debt went to debt collection.|Borç tahsile devredildi.
+credit check|The bank did a credit check.|Banka kredi sorgulaması yaptı.
+credit agency|The credit agency stores your data.|Kredi kayıt bürosu verilerini saklar.
+bank transfer|Pay by bank transfer.|Havale ile öde.
+direct debit mandate|I signed a direct debit mandate.|Otomatik ödeme talimatı imzaladım.
+overdraft fee|An overdraft fee was charged.|Hesap açığı ücreti kesildi.
+fixed deposit|She put her money in a fixed deposit.|Parasını vadeli mevduata koydu.
+building society|A building society offers cheap loans.|Konut tasarruf bankası ucuz kredi sunar.
+home loan|They took out a home loan.|Konut kredisi çektiler.
+repayment plan|Ask for a repayment plan.|Bir geri ödeme planı iste.
+liability insurance|Everyone should have liability insurance.|Herkesin sorumluluk sigortası olmalı.
+household insurance|Household insurance covers theft.|Ev eşyası sigortası hırsızlığı karşılar.
+car insurance|Car insurance is mandatory.|Araç sigortası zorunludur.
+legal protection insurance|Legal protection insurance pays lawyers.|Hukuki koruma sigortası avukat masrafını öder.
+accident insurance|Accident insurance covers injuries.|Kaza sigortası yaralanmaları karşılar.
+disability insurance|Disability insurance protects your income.|İş göremezlik sigortası gelirini korur.
+life insurance|He took out life insurance.|Hayat sigortası yaptırdı.
+pension insurance|Pension insurance is compulsory.|Emeklilik sigortası zorunludur.
+damage report|File a damage report within a week.|Bir hafta içinde hasar raporu ver.
+insurance claim|The insurance claim was accepted.|Sigorta tazminat talebi kabul edildi.
+deductible amount|The deductible amount is 150 euros.|Muafiyet tutarı 150 euro.
+sick pay|Sick pay starts after six weeks.|Hastalık ödeneği altı hafta sonra başlar.
+unemployment insurance|Unemployment insurance supports you after a layoff.|İşsizlik sigortası işten çıkarıldıktan sonra seni destekler.
+job seeker|Job seekers register at the agency.|İş arayanlar kuruma kaydolur.
+reintegration|Reintegration into work took time.|İşe yeniden entegrasyon zaman aldı.
+retraining|He chose retraining as a nurse.|Hemşire olarak yeniden eğitimi seçti.
+language certificate B1|You need a language certificate B1.|B1 dil sertifikasına ihtiyacın var.
+language certificate B2|The university asks for a language certificate B2.|Üniversite B2 dil sertifikası istiyor.
+university admission|University admission depends on grades.|Üniversite kabulü notlara bağlı.
+application deadline|The application deadline is July 15th.|Başvuru son tarihi 15 Temmuz.
+enrollment fee|The enrollment fee is low.|Kayıt ücreti düşük.
+semester contribution|The semester contribution includes a ticket.|Dönem katkı payı bilet içerir.
+semester ticket|With a semester ticket you travel for free.|Dönemlik bilet ile ücretsiz seyahat edersin.
+student ID|Show your student ID at the entrance.|Girişte öğrenci kimliğini göster.
+lecture schedule|Check the lecture schedule online.|Ders programına çevrimiçi bak.
+seminar room|The seminar room is on the third floor.|Seminer odası üçüncü katta.
+thesis supervisor|My thesis supervisor is very helpful.|Tez danışmanım çok yardımsever.

@@ -69233,5 +69233,2945 @@
   "en": "receipt by email",
   "de": "der Beleg per E-Mail",
   "level": "TOEIC"
+ },
+ {
+  "tr": "doğum kaydı",
+  "en": "birth registration",
+  "de": "die Geburtsanmeldung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "evlilik kaydı",
+  "en": "marriage registration",
+  "de": "die Eheschließungsanmeldung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "isim değişikliği",
+  "en": "name change",
+  "de": "die Namensänderung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "boşanma belgeleri",
+  "en": "divorce papers",
+  "de": "die Scheidungsunterlagen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "velayet duruşması",
+  "en": "custody hearing",
+  "de": "der Sorgerechtstermin",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "duruşma tarihi",
+  "en": "court date",
+  "de": "der Gerichtstermin",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "avukat ücreti",
+  "en": "lawyer fee",
+  "de": "das Anwaltshonorar",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "adli yardım",
+  "en": "legal aid",
+  "de": "die Prozesskostenhilfe",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "noter randevusu",
+  "en": "notary appointment",
+  "de": "der Notartermin",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vekaletname",
+  "en": "power of attorney",
+  "de": "die Vollmacht",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "onaylı suret",
+  "en": "certified copy",
+  "de": "die beglaubigte Kopie",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "apostil",
+  "en": "apostille",
+  "de": "die Apostille",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tercüme onayı",
+  "en": "translation certificate",
+  "de": "die beglaubigte Übersetzung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ikamet kaydı",
+  "en": "residence registration",
+  "de": "die Wohnsitzanmeldung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kayıt silme",
+  "en": "deregistration",
+  "de": "die Abmeldung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vergi kimlik numarası",
+  "en": "tax identification",
+  "de": "die Steuer-Identifikationsnummer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vergi dairesi",
+  "en": "tax office",
+  "de": "das Finanzamt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vergi danışmanı",
+  "en": "tax advisor",
+  "de": "der Steuerberater",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gelir vergisi beyannamesi",
+  "en": "income tax return",
+  "de": "die Einkommensteuererklärung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kilise vergisi",
+  "en": "church tax",
+  "de": "die Kirchensteuer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yayın ücreti",
+  "en": "broadcasting fee",
+  "de": "der Rundfunkbeitrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "radyo ruhsatı",
+  "en": "radio license",
+  "de": "die Rundfunkgebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çöp ücreti",
+  "en": "waste fee",
+  "de": "die Müllgebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "köpek vergisi",
+  "en": "dog tax",
+  "de": "die Hundesteuer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tapu kaydı",
+  "en": "property registration",
+  "de": "die Grundbucheintragung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tapu sicili",
+  "en": "land registry",
+  "de": "das Grundbuchamt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yapı denetim dairesi",
+  "en": "building authority",
+  "de": "das Bauamt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "imar izni",
+  "en": "planning permission",
+  "de": "die Baugenehmigung (Planung)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "mahalle meclisi",
+  "en": "neighborhood council",
+  "de": "der Ortsbeirat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "seçmen kartı",
+  "en": "voting card",
+  "de": "die Wahlbenachrichtigung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "oy verme yeri",
+  "en": "polling station",
+  "de": "das Wahllokal",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "posta ile oy",
+  "en": "postal vote",
+  "de": "die Briefwahl",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vatandaşlık başvurusu",
+  "en": "citizenship application",
+  "de": "der Einbürgerungsantrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vatandaşlığa geçme",
+  "en": "naturalization",
+  "de": "die Einbürgerung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çifte vatandaşlık",
+  "en": "dual citizenship",
+  "de": "die doppelte Staatsbürgerschaft",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "pasaport yenileme",
+  "en": "passport renewal",
+  "de": "die Passverlängerung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kimlik kartı",
+  "en": "identity card",
+  "de": "der Personalausweis",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vesikalık fotoğraf",
+  "en": "ID photo",
+  "de": "das Passfoto",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "randevu alma",
+  "en": "appointment booking",
+  "de": "die Terminvereinbarung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sıra numarası",
+  "en": "queue number",
+  "de": "die Wartenummer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gişe numarası",
+  "en": "counter number",
+  "de": "die Schalternummer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "doldurulacak form",
+  "en": "form to fill in",
+  "de": "das auszufüllende Formular",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "imza",
+  "en": "signature",
+  "de": "die Unterschrift",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "resmi mühür",
+  "en": "official seal",
+  "de": "das Dienstsiegel",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "işlem süresi",
+  "en": "processing time",
+  "de": "die Bearbeitungszeit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "başvuru ücreti",
+  "en": "application fee",
+  "de": "die Antragsgebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ret mektubu",
+  "en": "rejection letter",
+  "de": "der Ablehnungsbescheid",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "itiraz süresi",
+  "en": "appeal period",
+  "de": "die Widerspruchsfrist",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "süre hatırlatması",
+  "en": "deadline reminder",
+  "de": "die Fristerinnerung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hatırlatma ücreti",
+  "en": "reminder fee",
+  "de": "die Mahngebühr (Erinnerung)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ödeme hatırlatması",
+  "en": "payment reminder",
+  "de": "die Zahlungserinnerung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "son ihtar",
+  "en": "final notice",
+  "de": "die letzte Mahnung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "borç tahsili",
+  "en": "debt collection",
+  "de": "das Inkasso",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kredi sorgulaması",
+  "en": "credit check",
+  "de": "die Bonitätsprüfung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kredi kayıt bürosu",
+  "en": "credit agency",
+  "de": "die Auskunftei",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "havale",
+  "en": "bank transfer",
+  "de": "die Überweisung (Bank)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "otomatik ödeme talimatı",
+  "en": "direct debit mandate",
+  "de": "das SEPA-Lastschriftmandat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hesap açığı ücreti",
+  "en": "overdraft fee",
+  "de": "die Überziehungsgebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vadeli mevduat",
+  "en": "fixed deposit",
+  "de": "das Festgeld",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "konut tasarruf bankası",
+  "en": "building society",
+  "de": "die Bausparkasse",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "konut kredisi",
+  "en": "home loan",
+  "de": "der Immobilienkredit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "geri ödeme planı",
+  "en": "repayment plan",
+  "de": "der Tilgungsplan",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sorumluluk sigortası",
+  "en": "liability insurance",
+  "de": "die Haftpflichtversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ev eşyası sigortası",
+  "en": "household insurance",
+  "de": "die Hausratversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "araç sigortası",
+  "en": "car insurance",
+  "de": "die Kfz-Versicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hukuki koruma sigortası",
+  "en": "legal protection insurance",
+  "de": "die Rechtsschutzversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kaza sigortası",
+  "en": "accident insurance",
+  "de": "die Unfallversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "iş göremezlik sigortası",
+  "en": "disability insurance",
+  "de": "die Berufsunfähigkeitsversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hayat sigortası",
+  "en": "life insurance",
+  "de": "die Lebensversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "emeklilik sigortası",
+  "en": "pension insurance",
+  "de": "die Rentenversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hasar raporu",
+  "en": "damage report",
+  "de": "die Schadensmeldung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sigorta tazminat talebi",
+  "en": "insurance claim",
+  "de": "der Versicherungsanspruch",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "muafiyet tutarı",
+  "en": "deductible amount",
+  "de": "der Selbstbehalt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hastalık ödeneği",
+  "en": "sick pay",
+  "de": "das Krankengeld",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "işsizlik sigortası",
+  "en": "unemployment insurance",
+  "de": "die Arbeitslosenversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "iş arayan",
+  "en": "job seeker",
+  "de": "der Arbeitssuchende",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yeniden entegrasyon",
+  "en": "reintegration",
+  "de": "die Wiedereingliederung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yeniden eğitim",
+  "en": "retraining",
+  "de": "die Umschulung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "B1 dil sertifikası",
+  "en": "language certificate B1",
+  "de": "das Sprachzertifikat B1",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "B2 dil sertifikası",
+  "en": "language certificate B2",
+  "de": "das Sprachzertifikat B2",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "üniversite kabulü",
+  "en": "university admission",
+  "de": "die Zulassung zur Universität",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "başvuru son tarihi",
+  "en": "application deadline",
+  "de": "die Bewerbungsfrist",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kayıt ücreti",
+  "en": "enrollment fee",
+  "de": "die Einschreibegebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "dönem katkı payı",
+  "en": "semester contribution",
+  "de": "der Semesterbeitrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "dönemlik ulaşım bileti",
+  "en": "semester ticket",
+  "de": "das Semesterticket",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "öğrenci kimliği",
+  "en": "student ID",
+  "de": "der Studentenausweis",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ders programı",
+  "en": "lecture schedule",
+  "de": "der Vorlesungsplan",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "seminer odası",
+  "en": "seminar room",
+  "de": "der Seminarraum",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tez danışmanı",
+  "en": "thesis supervisor",
+  "de": "der Betreuer (Abschlussarbeit)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "beyin göçü",
+  "en": "brain drain",
+  "de": "Brain-Drain",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yaşlanan toplum",
+  "en": "aging society",
+  "de": "alternde Gesellschaft",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yaşam süresi farkı",
+  "en": "life expectancy gap",
+  "de": "Lebenserwartungslücke",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "toplu taşıma sistemi",
+  "en": "public transport system",
+  "de": "öffentliches Verkehrssystem",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "trafik sıkışıklığı",
+  "en": "traffic congestion",
+  "de": "Verkehrsstau",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "araç paylaşımı",
+  "en": "carpooling",
+  "de": "Fahrgemeinschaft",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "trafik sıkışıklığı ücreti",
+  "en": "congestion charge",
+  "de": "Citymaut",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "şarj istasyonu",
+  "en": "charging station",
+  "de": "Ladestation",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "hibrit araba",
+  "en": "hybrid car",
+  "de": "Hybridauto",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yakıt verimliliği",
+  "en": "fuel efficiency",
+  "de": "Kraftstoffeffizienz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "emisyon standardı",
+  "en": "emission standard",
+  "de": "Abgasnorm",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "hava kalitesi",
+  "en": "air quality",
+  "de": "Luftqualität",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gürültü kirliliği",
+  "en": "noise pollution",
+  "de": "Lärmbelastung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ışık kirliliği",
+  "en": "light pollution",
+  "de": "Lichtverschmutzung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "su kıtlığı",
+  "en": "water scarcity",
+  "de": "Wasserknappheit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "su arıtma",
+  "en": "water treatment",
+  "de": "Wasseraufbereitung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kanalizasyon sistemi",
+  "en": "sewage system",
+  "de": "Abwassersystem",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yakma (atık)",
+  "en": "incineration",
+  "de": "Verbrennung (Müll)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kompost yapma",
+  "en": "composting",
+  "de": "Kompostierung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "plastik yasağı",
+  "en": "plastic ban",
+  "de": "Plastikverbot",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tek kullanımlık plastik",
+  "en": "single-use plastic",
+  "de": "Einwegplastik",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "mikroplastik",
+  "en": "microplastic",
+  "de": "Mikroplastik",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "okyanus asitlenmesi",
+  "en": "ocean acidification",
+  "de": "Ozeanversauerung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "deniz seviyesi yükselmesi",
+  "en": "sea level rise",
+  "de": "Meeresspiegelanstieg",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sel bariyeri",
+  "en": "flood barrier",
+  "de": "Flutschutzwand",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fırtına dalgası",
+  "en": "storm surge",
+  "de": "Sturmflut",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ısı adası",
+  "en": "heat island",
+  "de": "Wärmeinsel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yeşil çatı",
+  "en": "green roof",
+  "de": "Gründach",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kentsel tarım",
+  "en": "urban farming",
+  "de": "urbane Landwirtschaft",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dikey çiftlik",
+  "en": "vertical farm",
+  "de": "vertikale Farm",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gıda israfı",
+  "en": "food waste",
+  "de": "Lebensmittelverschwendung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kıtlık yardımı",
+  "en": "famine relief",
+  "de": "Hungerhilfe",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "geçimlik tarım",
+  "en": "subsistence farming",
+  "de": "Subsistenzwirtschaft",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "nakit ürün",
+  "en": "cash crop",
+  "de": "Verkaufsfrucht",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tek tip tarım",
+  "en": "monoculture",
+  "de": "Monokultur",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tarım sübvansiyonu",
+  "en": "agricultural subsidy",
+  "de": "Agrarsubvention",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "toprak reformu",
+  "en": "land reform",
+  "de": "Bodenreform",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kırdan kente göç",
+  "en": "rural exodus",
+  "de": "Landflucht",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dev şehir",
+  "en": "megacity",
+  "de": "Megastadt",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gecekondu bölgesi",
+  "en": "informal settlement",
+  "de": "informelle Siedlung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "uygun fiyatlı konut",
+  "en": "affordable housing",
+  "de": "bezahlbarer Wohnraum",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "evsizlik",
+  "en": "homelessness",
+  "de": "Obdachlosigkeit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sosyal konut",
+  "en": "social housing",
+  "de": "Sozialwohnung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kira kontrolü",
+  "en": "rent control",
+  "de": "Mietpreisbremse",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "banliyö kuşağı",
+  "en": "commuter belt",
+  "de": "Pendlergürtel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kamusal alan",
+  "en": "public space",
+  "de": "öffentlicher Raum",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yayalaştırma",
+  "en": "pedestrianization",
+  "de": "Fußgängerzonenbildung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bisiklet altyapısı",
+  "en": "cycling infrastructure",
+  "de": "Radinfrastruktur",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "akıllı şehir",
+  "en": "smart city",
+  "de": "Smart City",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "büyük veri",
+  "en": "big data",
+  "de": "Big Data",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "nesnelerin interneti",
+  "en": "internet of things",
+  "de": "Internet der Dinge",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "5G ağı",
+  "en": "5G network",
+  "de": "5G-Netz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "veri merkezi",
+  "en": "data center",
+  "de": "Rechenzentrum",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sunucu çiftliği",
+  "en": "server farm",
+  "de": "Serverfarm",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yazılım lisansı",
+  "en": "software license",
+  "de": "Softwarelizenz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "telif hakkı ihlali",
+  "en": "copyright infringement",
+  "de": "Urheberrechtsverletzung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fikri mülkiyet",
+  "en": "intellectual property",
+  "de": "geistiges Eigentum",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "telif ücreti",
+  "en": "royalty",
+  "de": "Tantieme",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "korsanlık",
+  "en": "piracy",
+  "de": "Piraterie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dijital haklar",
+  "en": "digital rights",
+  "de": "digitale Rechte",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ağ tarafsızlığı",
+  "en": "net neutrality",
+  "de": "Netzneutralität",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "çevrimiçi gizlilik",
+  "en": "online privacy",
+  "de": "Online-Privatsphäre",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yüz tanıma",
+  "en": "facial recognition",
+  "de": "Gesichtserkennung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "biyometri",
+  "en": "biometrics",
+  "de": "Biometrie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "derin sahte (video)",
+  "en": "deepfake",
+  "de": "Deepfake",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "doğrulama",
+  "en": "fact-checking",
+  "de": "Faktencheck",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "medya okuryazarlığı",
+  "en": "media literacy",
+  "de": "Medienkompetenz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yankı odası",
+  "en": "echo chamber",
+  "de": "Echokammer",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "filtre balonu",
+  "en": "filter bubble",
+  "de": "Filterblase",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "viral içerik",
+  "en": "viral content",
+  "de": "virale Inhalte",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kullanıcı içeriği",
+  "en": "user-generated content",
+  "de": "nutzergenerierte Inhalte",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "vatandaş gazeteciliği",
+  "en": "citizen journalism",
+  "de": "Bürgerjournalismus",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ihbarcı",
+  "en": "whistleblower",
+  "de": "Whistleblower",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "araştırmacı gazetecilik",
+  "en": "investigative reporting",
+  "de": "investigativer Journalismus",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kamuoyu anketi",
+  "en": "public opinion poll",
+  "de": "Meinungsumfrage",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kanaat önderi",
+  "en": "opinion leader",
+  "de": "Meinungsführer",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "toplumsal hareket",
+  "en": "social movement",
+  "de": "soziale Bewegung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "taban hareketi",
+  "en": "grassroots",
+  "de": "Basisbewegung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "aktivizm",
+  "en": "activism",
+  "de": "Aktivismus",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "lobi faaliyeti",
+  "en": "lobbying",
+  "de": "Lobbyarbeit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "düşünce kuruluşu",
+  "en": "think tank",
+  "de": "Denkfabrik",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sivil toplum kuruluşu",
+  "en": "nongovernmental organization",
+  "de": "Nichtregierungsorganisation",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gönüllülük",
+  "en": "volunteerism",
+  "de": "Ehrenamt",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "toplumsal katılım",
+  "en": "civic engagement",
+  "de": "bürgerschaftliches Engagement",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gündem belirleme",
+  "en": "agenda setting",
+  "de": "Festlegung der Tagesordnung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "eylem planı",
+  "en": "action plan",
+  "de": "Aktionsplan",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "takip toplantısı",
+  "en": "follow-up meeting",
+  "de": "Folgetermin",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "beyin fırtınası oturumu",
+  "en": "brainstorming session",
+  "de": "Brainstorming-Sitzung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "durum güncellemesi",
+  "en": "status update",
+  "de": "Statusupdate",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ilerleme raporu",
+  "en": "progress report",
+  "de": "Fortschrittsbericht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "performans göstergesi",
+  "en": "performance indicator",
+  "de": "Leistungskennzahl",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "temel rakam",
+  "en": "key figure",
+  "de": "Kennzahl",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "pazar bölümü",
+  "en": "market segment",
+  "de": "Marktsegment",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "niş pazar",
+  "en": "niche market",
+  "de": "Nischenmarkt",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müşteri tabanı",
+  "en": "customer base",
+  "de": "Kundenstamm",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müşteri elde tutma",
+  "en": "customer retention",
+  "de": "Kundenbindung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müşteri kazanımı",
+  "en": "customer acquisition",
+  "de": "Kundengewinnung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "potansiyel müşteri bulma",
+  "en": "lead generation",
+  "de": "Lead-Generierung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "satış hunisi",
+  "en": "sales funnel",
+  "de": "Verkaufstrichter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tıklama oranı",
+  "en": "click-through rate",
+  "de": "Klickrate",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yatırım getirisi",
+  "en": "return on investment",
+  "de": "Kapitalrendite",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "maliyet-fayda analizi",
+  "en": "cost-benefit analysis",
+  "de": "Kosten-Nutzen-Analyse",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "risk değerlendirmesi",
+  "en": "risk assessment",
+  "de": "Risikobewertung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "acil durum planı",
+  "en": "contingency plan",
+  "de": "Notfallplan",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iş sürekliliği",
+  "en": "business continuity",
+  "de": "Geschäftskontinuität",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "detaylı inceleme",
+  "en": "due diligence",
+  "de": "Sorgfaltsprüfung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yasal onay",
+  "en": "regulatory approval",
+  "de": "behördliche Genehmigung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "lisans ücreti",
+  "en": "license fee",
+  "de": "Lizenzgebühr",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "patent başvurusu",
+  "en": "patent application",
+  "de": "Patentanmeldung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ürün geri çağırma",
+  "en": "product recall",
+  "de": "Rückruf",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kalite kontrol",
+  "en": "quality control",
+  "de": "Qualitätskontrolle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kalite güvencesi",
+  "en": "quality assurance",
+  "de": "Qualitätssicherung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kusur",
+  "en": "defect",
+  "de": "Defekt",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "üretim hattı",
+  "en": "production line",
+  "de": "Produktionslinie",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "vardiya amiri",
+  "en": "shift supervisor",
+  "de": "Schichtleiter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fabrika zemini",
+  "en": "factory floor",
+  "de": "Produktionshalle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bakım programı",
+  "en": "maintenance schedule",
+  "de": "Wartungsplan",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yedek parça",
+  "en": "spare parts",
+  "de": "Ersatzteile",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "makine parkı",
+  "en": "machinery",
+  "de": "Maschinen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ekipman kiralama",
+  "en": "equipment lease",
+  "de": "Gerätemiete",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stok devir hızı",
+  "en": "inventory turnover",
+  "de": "Lagerumschlag",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tam zamanında (üretim)",
+  "en": "just-in-time",
+  "de": "Just-in-time",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tedarik süresi",
+  "en": "lead time",
+  "de": "Vorlaufzeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sipariş onayı",
+  "en": "order confirmation",
+  "de": "Auftragsbestätigung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "çeki listesi",
+  "en": "packing list",
+  "de": "Packliste",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "konşimento",
+  "en": "bill of lading",
+  "de": "Frachtbrief",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "nakliye konteyneri",
+  "en": "shipping container",
+  "de": "Schiffscontainer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "liman idaresi",
+  "en": "port authority",
+  "de": "Hafenbehörde",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gümrük müşaviri",
+  "en": "customs broker",
+  "de": "Zollagent",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ticaret engeli",
+  "en": "trade barrier",
+  "de": "Handelshemmnis",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ithalat kotası",
+  "en": "import quota",
+  "de": "Einfuhrquote",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "serbest ticaret bölgesi",
+  "en": "free trade zone",
+  "de": "Freihandelszone",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kur riski",
+  "en": "exchange rate risk",
+  "de": "Wechselkursrisiko",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "riskten korunma",
+  "en": "hedging",
+  "de": "Absicherung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kredi notu",
+  "en": "credit rating",
+  "de": "Bonität",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tahvil getirisi",
+  "en": "bond yield",
+  "de": "Anleiherendite",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sermaye kazancı",
+  "en": "capital gains",
+  "de": "Kapitalerträge",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "hisse yatırımı",
+  "en": "equity investment",
+  "de": "Beteiligungsinvestition",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "özel sermaye",
+  "en": "private equity",
+  "de": "Private Equity",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "girişim finansmanı",
+  "en": "start-up funding",
+  "de": "Startup-Finanzierung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tohum yatırımı",
+  "en": "seed funding",
+  "de": "Anschubfinanzierung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "melek yatırımcı",
+  "en": "business angel",
+  "de": "Business Angel",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "halka arz",
+  "en": "initial public offering",
+  "de": "Börsengang",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "devralma teklifi",
+  "en": "takeover bid",
+  "de": "Übernahmeangebot",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "düşmanca devralma",
+  "en": "hostile takeover",
+  "de": "feindliche Übernahme",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ortak girişim",
+  "en": "joint venture",
+  "de": "Joint Venture",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stratejik ittifak",
+  "en": "strategic alliance",
+  "de": "strategische Allianz",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iş ortağı",
+  "en": "business partner",
+  "de": "Geschäftspartner",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sessiz ortak",
+  "en": "silent partner",
+  "de": "stiller Teilhaber",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tek sahipli işletme",
+  "en": "sole proprietor",
+  "de": "Einzelunternehmer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "limited şirket",
+  "en": "limited company",
+  "de": "Gesellschaft mit beschränkter Haftung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ortaklık sözleşmesi",
+  "en": "partnership agreement",
+  "de": "Gesellschaftsvertrag",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "esas sözleşme",
+  "en": "articles of association",
+  "de": "Satzung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yönetim kurulu kararı",
+  "en": "board resolution",
+  "de": "Vorstandsbeschluss",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yıllık hesaplar",
+  "en": "annual accounts",
+  "de": "Jahresabschluss",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "denetim raporu",
+  "en": "audit report",
+  "de": "Prüfbericht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "vergi beyanı",
+  "en": "tax filing",
+  "de": "Steuererklärung (Abgabe)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "katma değer vergisi",
+  "en": "value-added tax",
+  "de": "Mehrwertsteuer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "satış vergisi",
+  "en": "sales tax",
+  "de": "Umsatzsteuer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stopaj",
+  "en": "withholding tax",
+  "de": "Quellensteuer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "vergi iadesi",
+  "en": "tax refund",
+  "de": "Steuerrückerstattung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bordro vergisi",
+  "en": "payroll tax",
+  "de": "Lohnsteuer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sosyal güvenlik primleri",
+  "en": "social contributions",
+  "de": "Sozialabgaben",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "çalışan hisse opsiyonu",
+  "en": "employee stock option",
+  "de": "Mitarbeiteraktienoption",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "prim sistemi",
+  "en": "bonus scheme",
+  "de": "Prämiensystem",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "performans primi",
+  "en": "performance bonus",
+  "de": "Leistungsprämie",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "personel devir hızı",
+  "en": "employee turnover",
+  "de": "Mitarbeiterfluktuation",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "görev rotasyonu",
+  "en": "job rotation",
+  "de": "Jobrotation",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "terfi ölçütleri",
+  "en": "promotion criteria",
+  "de": "Beförderungskriterien",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "halef planlaması",
+  "en": "succession planning",
+  "de": "Nachfolgeplanung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "beceri açığı",
+  "en": "skills gap",
+  "de": "Qualifikationslücke",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "beceri geliştirme",
+  "en": "upskilling",
+  "de": "Weiterqualifizierung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iş başında eğitim",
+  "en": "on-the-job training",
+  "de": "Training on the Job",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "mentorluk programı",
+  "en": "mentoring program",
+  "de": "Mentoring-Programm",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ayrılış görüşmesi",
+  "en": "exit interview",
+  "de": "Austrittsgespräch",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "istifa bildirimi",
+  "en": "notice of resignation",
+  "de": "Kündigungsschreiben",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "arkeolog",
+  "en": "archaeologist",
+  "de": "Archäologe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sosyolog",
+  "en": "sociologist",
+  "de": "Soziologe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dilbilimci",
+  "en": "linguist",
+  "de": "Linguist",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ekonomist",
+  "en": "economist",
+  "de": "Ökonom",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "coğrafyacı",
+  "en": "geographer",
+  "de": "Geograph",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "filozof",
+  "en": "philosopher",
+  "de": "Philosoph",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biyolog",
+  "en": "biologist",
+  "de": "Biologe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kimyager",
+  "en": "chemist",
+  "de": "Chemiker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "fizikçi",
+  "en": "physicist",
+  "de": "Physiker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "matematikçi",
+  "en": "mathematician",
+  "de": "Mathematiker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "istatistikçi",
+  "en": "statistician",
+  "de": "Statistiker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ekolog",
+  "en": "ecologist",
+  "de": "Ökologe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "genetikçi",
+  "en": "geneticist",
+  "de": "Genetiker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nörobilimci",
+  "en": "neuroscientist",
+  "de": "Neurowissenschaftler",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "epidemiyolog",
+  "en": "epidemiologist",
+  "de": "Epidemiologe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "demograf",
+  "en": "demographer",
+  "de": "Demograf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kuramcı",
+  "en": "theorist",
+  "de": "Theoretiker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bilgin",
+  "en": "scholar",
+  "de": "Gelehrter",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "araştırmacı",
+  "en": "researcher",
+  "de": "Forscher",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "emekli profesör",
+  "en": "professor emeritus",
+  "de": "emeritierter Professor",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "küratör",
+  "en": "curator",
+  "de": "Kurator",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "antropolojik",
+  "en": "anthropological",
+  "de": "anthropologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "arkeolojik",
+  "en": "archaeological",
+  "de": "archäologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sosyolojik",
+  "en": "sociological",
+  "de": "soziologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dilsel",
+  "en": "linguistic",
+  "de": "sprachlich",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tarihsel",
+  "en": "historical",
+  "de": "historisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "coğrafi",
+  "en": "geographical",
+  "de": "geografisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "felsefi",
+  "en": "philosophical",
+  "de": "philosophisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "psikolojik",
+  "en": "psychological",
+  "de": "psychologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biyolojik",
+  "en": "biological",
+  "de": "biologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "matematiksel",
+  "en": "mathematical",
+  "de": "mathematisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "istatistiksel",
+  "en": "statistical",
+  "de": "statistisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ekolojik",
+  "en": "ecological",
+  "de": "ökologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nörolojik",
+  "en": "neurological",
+  "de": "neurologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "epidemiyolojik",
+  "en": "epidemiological",
+  "de": "epidemiologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "deneysel araştırma",
+  "en": "empirical research",
+  "de": "empirische Forschung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nitel araştırma",
+  "en": "qualitative research",
+  "de": "qualitative Forschung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nicel araştırma",
+  "en": "quantitative research",
+  "de": "quantitative Forschung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "deney tasarımı",
+  "en": "experimental design",
+  "de": "Versuchsplanung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gözlemsel çalışma",
+  "en": "observational study",
+  "de": "Beobachtungsstudie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "rastgele kontrollü deney",
+  "en": "randomized trial",
+  "de": "randomisierte Studie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sistematik derleme",
+  "en": "systematic review",
+  "de": "systematische Übersichtsarbeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "meta analiz",
+  "en": "meta-analysis",
+  "de": "Metaanalyse",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hakemli dergi",
+  "en": "peer-reviewed journal",
+  "de": "begutachtete Fachzeitschrift",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "etki faktörü",
+  "en": "impact factor",
+  "de": "Impact-Faktor",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "atıf dizini",
+  "en": "citation index",
+  "de": "Zitationsindex",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "açık erişim",
+  "en": "open access",
+  "de": "Open Access",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ön baskı",
+  "en": "preprint",
+  "de": "Preprint",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "konferans bildirisi",
+  "en": "conference paper",
+  "de": "Konferenzbeitrag",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "açılış konuşması",
+  "en": "keynote speech",
+  "de": "Grundsatzrede",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "poster sunumu",
+  "en": "poster presentation",
+  "de": "Posterpräsentation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "literatür taraması",
+  "en": "literature search",
+  "de": "Literaturrecherche",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "açıklamalı kaynakça",
+  "en": "annotated bibliography",
+  "de": "kommentierte Bibliografie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "araştırma sorusu",
+  "en": "research question",
+  "de": "Forschungsfrage",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "amaç ve hedefler",
+  "en": "aim and objectives",
+  "de": "Ziel und Zielsetzung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kapsam ve sınırlılıklar",
+  "en": "scope and limitations",
+  "de": "Umfang und Grenzen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "etik kurul onayı",
+  "en": "ethical approval",
+  "de": "Ethikvotum",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anonimlik",
+  "en": "anonymity",
+  "de": "Anonymität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gizlilik",
+  "en": "confidentiality",
+  "de": "Vertraulichkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yanlılığı azaltma",
+  "en": "bias reduction",
+  "de": "Verzerrungsreduktion",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tekrarlanabilirlik",
+  "en": "reproducibility",
+  "de": "Reproduzierbarkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "genellenebilirlik",
+  "en": "generalizability",
+  "de": "Verallgemeinerbarkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dış geçerlik",
+  "en": "external validity",
+  "de": "externe Validität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "iç geçerlik",
+  "en": "internal validity",
+  "de": "interne Validität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yapı geçerliği",
+  "en": "construct validity",
+  "de": "Konstruktvalidität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "güvenilirlik testi",
+  "en": "reliability test",
+  "de": "Reliabilitätstest",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "pilot test",
+  "en": "pilot test",
+  "de": "Pilottest",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "deneme çalıştırması",
+  "en": "trial run",
+  "de": "Probelauf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "başlangıç düzeyi",
+  "en": "baseline",
+  "de": "Ausgangswert",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bırakma oranı",
+  "en": "dropout rate",
+  "de": "Abbruchquote",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yanıt oranı",
+  "en": "response rate",
+  "de": "Rücklaufquote",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "örneklem popülasyonu",
+  "en": "sample population",
+  "de": "Stichprobenpopulation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hedef kitle",
+  "en": "target population",
+  "de": "Zielpopulation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dahil etme ölçütleri",
+  "en": "inclusion criteria",
+  "de": "Einschlusskriterien",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dışlama ölçütleri",
+  "en": "exclusion criteria",
+  "de": "Ausschlusskriterien",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "demografik değişken",
+  "en": "demographic variable",
+  "de": "demografische Variable",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sosyoekonomik durum",
+  "en": "socioeconomic status",
+  "de": "sozioökonomischer Status",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hane geliri",
+  "en": "household income",
+  "de": "Haushaltseinkommen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "eğitim düzeyi",
+  "en": "educational attainment",
+  "de": "Bildungsstand",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "işgücü",
+  "en": "labor force",
+  "de": "Erwerbsbevölkerung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "işgücüne katılım",
+  "en": "workforce participation",
+  "de": "Erwerbsbeteiligung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "cinsiyet farkı",
+  "en": "gender gap",
+  "de": "Geschlechterlücke",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ücret farkı",
+  "en": "wage gap",
+  "de": "Lohnlücke",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "cam tavan",
+  "en": "glass ceiling",
+  "de": "gläserne Decke",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "işe devamsızlık",
+  "en": "absenteeism",
+  "de": "Fehlzeiten",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "verimlilik artışı",
+  "en": "productivity growth",
+  "de": "Produktivitätswachstum",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "teknolojik değişim",
+  "en": "technological change",
+  "de": "technologischer Wandel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dijital uçurum",
+  "en": "digital divide",
+  "de": "digitale Kluft",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "otomasyon riski",
+  "en": "automation risk",
+  "de": "Automatisierungsrisiko",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "platform ekonomisi",
+  "en": "platform economy",
+  "de": "Plattformökonomie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "geçici işler ekonomisi",
+  "en": "gig economy",
+  "de": "Gig-Economy",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "paylaşım ekonomisi",
+  "en": "sharing economy",
+  "de": "Sharing Economy",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "döngüsel ekonomi",
+  "en": "circular economy",
+  "de": "Kreislaufwirtschaft",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yeşil ekonomi",
+  "en": "green economy",
+  "de": "grüne Wirtschaft",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kayıt dışı ekonomi",
+  "en": "informal economy",
+  "de": "informelle Wirtschaft",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "karaborsa",
+  "en": "black market",
+  "de": "Schwarzmarkt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "şeffaflık",
+  "en": "transparency",
+  "de": "Transparenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "iyi yönetişim",
+  "en": "good governance",
+  "de": "gute Regierungsführung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hukuk devleti",
+  "en": "rule of law",
+  "de": "Rechtsstaatlichkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "güçler ayrılığı",
+  "en": "separation of powers",
+  "de": "Gewaltenteilung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "denge ve denetim",
+  "en": "checks and balances",
+  "de": "Gewaltenkontrolle",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yargı bağımsızlığı",
+  "en": "judicial independence",
+  "de": "richterliche Unabhängigkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "seçim sistemi",
+  "en": "electoral system",
+  "de": "Wahlsystem",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nispi temsil",
+  "en": "proportional representation",
+  "de": "Verhältniswahlrecht",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "çoğunluk yönetimi",
+  "en": "majority rule",
+  "de": "Mehrheitsprinzip",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "seçmen katılımı",
+  "en": "voter turnout",
+  "de": "Wahlbeteiligung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "siyasi parti",
+  "en": "political party",
+  "de": "politische Partei",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "muhalefet",
+  "en": "opposition",
+  "de": "Opposition",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "başbakan",
+  "en": "prime minister",
+  "de": "Premierminister",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "devlet başkanı",
+  "en": "head of state",
+  "de": "Staatsoberhaupt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kamu hizmeti",
+  "en": "civil service",
+  "de": "öffentlicher Dienst",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kamu yönetimi",
+  "en": "public administration",
+  "de": "öffentliche Verwaltung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yerelleşme",
+  "en": "decentralization",
+  "de": "Dezentralisierung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "federalizm",
+  "en": "federalism",
+  "de": "Föderalismus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yerel yönetim",
+  "en": "local government",
+  "de": "Kommunalverwaltung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "belediye",
+  "en": "municipality",
+  "de": "Gemeinde",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kalp-damar",
+  "en": "cardiovascular",
+  "de": "kardiovaskulär",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "solunum",
+  "en": "respiratory",
+  "de": "respiratorisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sindirim sistemi",
+  "en": "gastrointestinal",
+  "de": "gastrointestinal",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kas-iskelet",
+  "en": "musculoskeletal",
+  "de": "muskuloskelettal",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "cildiyeyle ilgili",
+  "en": "dermatological",
+  "de": "dermatologisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "endokrin",
+  "en": "endocrine",
+  "de": "endokrin",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bağışıklık tepkisi",
+  "en": "immune response",
+  "de": "Immunantwort",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "otoimmün",
+  "en": "autoimmune",
+  "de": "Autoimmun-",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "alerjen",
+  "en": "allergen",
+  "de": "Allergen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anafilaksi",
+  "en": "anaphylaxis",
+  "de": "Anaphylaxie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yüksek tansiyon",
+  "en": "hypertension",
+  "de": "Bluthochdruck",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "obezite salgını",
+  "en": "obesity epidemic",
+  "de": "Adipositas-Epidemie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hareketsiz yaşam",
+  "en": "sedentary lifestyle",
+  "de": "bewegungsarmer Lebensstil",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "besin etiketi",
+  "en": "nutrition label",
+  "de": "Nährwertkennzeichnung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gıda takviyesi",
+  "en": "dietary supplement",
+  "de": "Nahrungsergänzungsmittel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kalori alımı",
+  "en": "calorie intake",
+  "de": "Kalorienaufnahme",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "beden kitle indeksi",
+  "en": "body mass index",
+  "de": "Body-Mass-Index",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kan basıncı",
+  "en": "blood pressure",
+  "de": "Blutdruck",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kalp atış hızı",
+  "en": "heart rate",
+  "de": "Herzfrequenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nabız",
+  "en": "pulse",
+  "de": "Puls",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "oksijen satürasyonu",
+  "en": "oxygen saturation",
+  "de": "Sauerstoffsättigung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kan sayımı",
+  "en": "blood count",
+  "de": "Blutbild",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kan şekeri",
+  "en": "blood sugar",
+  "de": "Blutzucker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "idrar tahlili",
+  "en": "urine test",
+  "de": "Urintest",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "röntgen",
+  "en": "x-ray",
+  "de": "Röntgenbild",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "MR görüntüleme",
+  "en": "MRI scan",
+  "de": "MRT-Untersuchung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bilgisayarlı tomografi",
+  "en": "CT scan",
+  "de": "CT-Untersuchung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ultrason",
+  "en": "ultrasound",
+  "de": "Ultraschall",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "endoskopi",
+  "en": "endoscopy",
+  "de": "Endoskopie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anjiyografi",
+  "en": "angiography",
+  "de": "Angiografie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "diyaliz",
+  "en": "dialysis",
+  "de": "Dialyse",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kemoterapi",
+  "en": "chemotherapy",
+  "de": "Chemotherapie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "radyoterapi",
+  "en": "radiotherapy",
+  "de": "Strahlentherapie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "immünoterapi",
+  "en": "immunotherapy",
+  "de": "Immuntherapie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gen tedavisi",
+  "en": "gene therapy",
+  "de": "Gentherapie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "organ bağışı",
+  "en": "organ donation",
+  "de": "Organspende",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kan nakli",
+  "en": "blood transfusion",
+  "de": "Bluttransfusion",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kemik iliği",
+  "en": "bone marrow",
+  "de": "Knochenmark",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "deri grefti",
+  "en": "skin graft",
+  "de": "Hauttransplantation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "protez",
+  "en": "prosthesis",
+  "de": "Prothese",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "implant",
+  "en": "implant",
+  "de": "Implantat",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kalp pili",
+  "en": "pacemaker",
+  "de": "Herzschrittmacher",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "solunum cihazı",
+  "en": "ventilator",
+  "de": "Beatmungsgerät",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "acil servis",
+  "en": "emergency room",
+  "de": "Notaufnahme",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "aciliyet sıralaması",
+  "en": "triage",
+  "de": "Triage",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "vizit",
+  "en": "ward round",
+  "de": "Visite",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hasta ile iletişim tarzı",
+  "en": "bedside manner",
+  "de": "Umgang mit Patienten",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bilinçli karar",
+  "en": "informed decision",
+  "de": "fundierte Entscheidung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hasta gizliliği",
+  "en": "patient confidentiality",
+  "de": "ärztliche Schweigepflicht",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tıbbi kayıt",
+  "en": "medical record",
+  "de": "Krankenakte",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sevk mektubu",
+  "en": "referral letter",
+  "de": "Überweisungsschreiben",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "taburcu özeti",
+  "en": "discharge summary",
+  "de": "Entlassungsbericht",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kontrol randevusu",
+  "en": "follow-up appointment",
+  "de": "Kontrolltermin",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yan etki profili",
+  "en": "side effect profile",
+  "de": "Nebenwirkungsprofil",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kontrendikasyon",
+  "en": "contraindication",
+  "de": "Gegenanzeige",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yoksunluk belirtileri",
+  "en": "withdrawal symptoms",
+  "de": "Entzugserscheinungen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yeme bozukluğu",
+  "en": "eating disorder",
+  "de": "Essstörung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bipolar bozukluk",
+  "en": "bipolar disorder",
+  "de": "bipolare Störung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "şizofreni",
+  "en": "schizophrenia",
+  "de": "Schizophrenie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bunama",
+  "en": "dementia",
+  "de": "Demenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "Alzheimer hastalığı",
+  "en": "Alzheimer's disease",
+  "de": "Alzheimer-Krankheit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "Parkinson hastalığı",
+  "en": "Parkinson's disease",
+  "de": "Parkinson-Krankheit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "epilepsi",
+  "en": "epilepsy",
+  "de": "Epilepsie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "omurilik",
+  "en": "spinal cord",
+  "de": "Rückenmark",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sinir hasarı",
+  "en": "nerve damage",
+  "de": "Nervenschaden",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "felç",
+  "en": "paralysis",
+  "de": "Lähmung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kemik erimesi",
+  "en": "osteoporosis",
+  "de": "Osteoporose",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "skolyoz",
+  "en": "scoliosis",
+  "de": "Skoliose",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tendon yaralanması",
+  "en": "tendon injury",
+  "de": "Sehnenverletzung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bağ yırtığı",
+  "en": "ligament tear",
+  "de": "Bänderriss",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "iş uğraşı tedavisi",
+  "en": "occupational therapy",
+  "de": "Ergotherapie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "konuşma terapisi",
+  "en": "speech therapy",
+  "de": "Logopädie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "halk sağlığı kampanyası",
+  "en": "public health campaign",
+  "de": "Gesundheitskampagne",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sağlık okuryazarlığı",
+  "en": "health literacy",
+  "de": "Gesundheitskompetenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "koruyucu sağlık hizmeti",
+  "en": "preventive care",
+  "de": "Vorsorge",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tarama programı",
+  "en": "screening program",
+  "de": "Screening-Programm",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sürü bağışıklığı",
+  "en": "herd immunity",
+  "de": "Herdenimmunität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "temas takibi",
+  "en": "contact tracing",
+  "de": "Kontaktverfolgung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kuluçka dönemi",
+  "en": "incubation period",
+  "de": "Inkubationszeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bulaş oranı",
+  "en": "transmission rate",
+  "de": "Übertragungsrate",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "belirtisiz",
+  "en": "asymptomatic",
+  "de": "asymptomatisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "mutasyon hızı",
+  "en": "mutation rate",
+  "de": "Mutationsrate",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "antiviral",
+  "en": "antiviral",
+  "de": "antiviral",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "mantar önleyici",
+  "en": "antifungal",
+  "de": "Antimykotikum",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "antiseptik",
+  "en": "antiseptic",
+  "de": "Antiseptikum",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sterilizasyon",
+  "en": "sterilization",
+  "de": "Sterilisation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yetersiz beslenmiş",
+  "en": "malnourished",
+  "de": "unterernährt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bodur kalma",
+  "en": "stunting",
+  "de": "Wachstumsverzögerung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anne ölümleri",
+  "en": "maternal mortality",
+  "de": "Müttersterblichkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bebek ölümleri",
+  "en": "infant mortality",
+  "de": "Säuglingssterblichkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yenidoğan",
+  "en": "neonatal",
+  "de": "neonatal",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğum öncesi",
+  "en": "prenatal",
+  "de": "pränatal",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğum sonrası",
+  "en": "postnatal",
+  "de": "postnatal",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğurganlık oranı",
+  "en": "fertility rate",
+  "de": "Geburtenrate (Fertilität)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğum kontrolü",
+  "en": "contraception",
+  "de": "Verhütung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kürtaj tartışması",
+  "en": "abortion debate",
+  "de": "Abtreibungsdebatte",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ötanazi",
+  "en": "euthanasia",
+  "de": "Sterbehilfe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biyoetik",
+  "en": "bioethics",
+  "de": "Bioethik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "klonlama",
+  "en": "cloning",
+  "de": "Klonen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "genom",
+  "en": "genome",
+  "de": "Genom",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gen düzenleme",
+  "en": "gene editing",
+  "de": "Genom-Editierung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "CRISPR (gen düzenleme aracı)",
+  "en": "CRISPR",
+  "de": "CRISPR",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biyobelirteç",
+  "en": "biomarker",
+  "de": "Biomarker",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kişiselleştirilmiş tıp",
+  "en": "personalized medicine",
+  "de": "personalisierte Medizin",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tele tıp",
+  "en": "telemedicine",
+  "de": "Telemedizin",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "giyilebilir cihaz",
+  "en": "wearable device",
+  "de": "tragbares Gerät",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sağlık uygulaması",
+  "en": "health app",
+  "de": "Gesundheits-App",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tıbbi cihaz",
+  "en": "medical device",
+  "de": "Medizinprodukt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "klinik kılavuz",
+  "en": "clinical guideline",
+  "de": "klinische Leitlinie",
+  "level": "YOKDIL"
  }
 ]

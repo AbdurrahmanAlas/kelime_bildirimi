@@ -1,0 +1,84 @@
+brain drain|beyin göçü|Brain-Drain|The country suffers from brain drain.|Ülke beyin göçünden zarar görüyor.|Das Land leidet unter dem Brain-Drain.
+aging society|yaşlanan toplum|alternde Gesellschaft|An aging society needs more care workers.|Yaşlanan toplum daha çok bakım çalışanına ihtiyaç duyar.|Eine alternde Gesellschaft braucht mehr Pflegekräfte.
+life expectancy gap|yaşam süresi farkı|Lebenserwartungslücke|A life expectancy gap exists between regions.|Bölgeler arasında yaşam süresi farkı var.|Zwischen den Regionen besteht eine Lebenserwartungslücke.
+public transport system|toplu taşıma sistemi|öffentliches Verkehrssystem|The city has a good public transport system.|Şehrin iyi bir toplu taşıma sistemi var.|Die Stadt hat ein gutes öffentliches Verkehrssystem.
+traffic congestion|trafik sıkışıklığı|Verkehrsstau|Traffic congestion wastes time.|Trafik sıkışıklığı zaman kaybettirir.|Verkehrsstau verschwendet Zeit.
+carpooling|araç paylaşımı|Fahrgemeinschaft|Carpooling cuts costs.|Araç paylaşımı masrafı azaltır.|Fahrgemeinschaften senken die Kosten.
+congestion charge|trafik sıkışıklığı ücreti|Citymaut|London has a congestion charge.|Londra'da trafik sıkışıklığı ücreti var.|London erhebt eine Citymaut.
+charging station|şarj istasyonu|Ladestation|There is a charging station nearby.|Yakında bir şarj istasyonu var.|In der Nähe gibt es eine Ladestation.
+hybrid car|hibrit araba|Hybridauto|A hybrid car uses less fuel.|Hibrit araba daha az yakıt kullanır.|Ein Hybridauto verbraucht weniger Kraftstoff.
+fuel efficiency|yakıt verimliliği|Kraftstoffeffizienz|Fuel efficiency matters to drivers.|Yakıt verimliliği sürücüler için önemlidir.|Kraftstoffeffizienz ist Fahrern wichtig.
+emission standard|emisyon standardı|Abgasnorm|The new emission standard is strict.|Yeni emisyon standardı sıkı.|Die neue Abgasnorm ist streng.
+air quality|hava kalitesi|Luftqualität|Air quality is poor in winter.|Hava kalitesi kışın kötü.|Die Luftqualität ist im Winter schlecht.
+noise pollution|gürültü kirliliği|Lärmbelastung|Noise pollution harms sleep.|Gürültü kirliliği uykuya zarar verir.|Lärmbelastung schadet dem Schlaf.
+light pollution|ışık kirliliği|Lichtverschmutzung|Light pollution hides the stars.|Işık kirliliği yıldızları gizler.|Lichtverschmutzung verdeckt die Sterne.
+water scarcity|su kıtlığı|Wasserknappheit|Water scarcity affects millions.|Su kıtlığı milyonları etkiler.|Wasserknappheit betrifft Millionen.
+water treatment|su arıtma|Wasseraufbereitung|The water treatment plant cleans the supply.|Su arıtma tesisi şebeke suyunu temizler.|Die Wasseraufbereitungsanlage reinigt das Wasser.
+sewage system|kanalizasyon sistemi|Abwassersystem|The sewage system is old.|Kanalizasyon sistemi eski.|Das Abwassersystem ist alt.
+incineration|yakma (atık)|Verbrennung (Müll)|Incineration reduces waste volume.|Yakma atık hacmini azaltır.|Die Müllverbrennung verringert das Abfallvolumen.
+composting|kompost yapma|Kompostierung|Composting turns scraps into soil.|Kompost yapma artıkları toprağa çevirir.|Kompostierung macht aus Resten Erde.
+plastic ban|plastik yasağı|Plastikverbot|A plastic ban started in January.|Ocakta bir plastik yasağı başladı.|Im Januar trat ein Plastikverbot in Kraft.
+single-use plastic|tek kullanımlık plastik|Einwegplastik|Single-use plastic pollutes the sea.|Tek kullanımlık plastik denizi kirletir.|Einwegplastik verschmutzt das Meer.
+microplastic|mikroplastik|Mikroplastik|Microplastics were found in fish.|Balıklarda mikroplastik bulundu.|In Fischen wurde Mikroplastik gefunden.
+ocean acidification|okyanus asitlenmesi|Ozeanversauerung|Ocean acidification harms coral.|Okyanus asitlenmesi mercana zarar verir.|Die Ozeanversauerung schadet Korallen.
+sea level rise|deniz seviyesi yükselmesi|Meeresspiegelanstieg|Sea level rise threatens coastal cities.|Deniz seviyesi yükselmesi kıyı şehirlerini tehdit eder.|Der Meeresspiegelanstieg bedroht Küstenstädte.
+flood barrier|sel bariyeri|Flutschutzwand|A flood barrier protects the town.|Sel bariyeri kasabayı korur.|Eine Flutschutzwand schützt die Stadt.
+storm surge|fırtına dalgası|Sturmflut|A storm surge hit the coast.|Bir fırtına dalgası kıyıyı vurdu.|Eine Sturmflut traf die Küste.
+heat island|ısı adası|Wärmeinsel|Cities form a heat island.|Şehirler bir ısı adası oluşturur.|Städte bilden eine Wärmeinsel.
+green roof|yeşil çatı|Gründach|The building has a green roof.|Binanın yeşil çatısı var.|Das Gebäude hat ein Gründach.
+urban farming|kentsel tarım|urbane Landwirtschaft|Urban farming brings food closer.|Kentsel tarım gıdayı yakınlaştırır.|Urbane Landwirtschaft bringt Lebensmittel näher.
+vertical farm|dikey çiftlik|vertikale Farm|A vertical farm grows lettuce indoors.|Dikey çiftlik içeride marul yetiştirir.|Eine vertikale Farm baut drinnen Salat an.
+food waste|gıda israfı|Lebensmittelverschwendung|Food waste is a huge problem.|Gıda israfı büyük bir sorun.|Lebensmittelverschwendung ist ein großes Problem.
+famine relief|kıtlık yardımı|Hungerhilfe|Famine relief reached the region.|Kıtlık yardımı bölgeye ulaştı.|Die Hungerhilfe erreichte die Region.
+subsistence farming|geçimlik tarım|Subsistenzwirtschaft|Subsistence farming feeds the family only.|Geçimlik tarım sadece aileyi doyurur.|Subsistenzwirtschaft ernährt nur die Familie.
+cash crop|nakit ürün|Verkaufsfrucht|Coffee is a cash crop here.|Kahve burada bir nakit üründür.|Kaffee ist hier eine Verkaufsfrucht.
+monoculture|tek tip tarım|Monokultur|Monoculture weakens the soil.|Tek tip tarım toprağı zayıflatır.|Monokultur schwächt den Boden.
+agricultural subsidy|tarım sübvansiyonu|Agrarsubvention|Agricultural subsidies support farmers.|Tarım sübvansiyonları çiftçileri destekler.|Agrarsubventionen unterstützen Landwirte.
+land reform|toprak reformu|Bodenreform|Land reform divided large estates.|Toprak reformu büyük arazileri böldü.|Die Bodenreform teilte große Güter auf.
+rural exodus|kırdan kente göç|Landflucht|Rural exodus emptied the villages.|Kırdan kente göç köyleri boşalttı.|Die Landflucht leerte die Dörfer.
+megacity|dev şehir|Megastadt|Istanbul is a megacity.|İstanbul bir dev şehirdir.|Istanbul ist eine Megastadt.
+informal settlement|gecekondu bölgesi|informelle Siedlung|An informal settlement grew near the port.|Limanın yakınında bir gecekondu bölgesi büyüdü.|Nahe dem Hafen wuchs eine informelle Siedlung.
+affordable housing|uygun fiyatlı konut|bezahlbarer Wohnraum|The city needs affordable housing.|Şehrin uygun fiyatlı konuta ihtiyacı var.|Die Stadt braucht bezahlbaren Wohnraum.
+homelessness|evsizlik|Obdachlosigkeit|Homelessness increased in winter.|Evsizlik kışın arttı.|Die Obdachlosigkeit nahm im Winter zu.
+social housing|sosyal konut|Sozialwohnung|Social housing helps low earners.|Sosyal konut düşük gelirlilere yardım eder.|Sozialwohnungen helfen Geringverdienern.
+rent control|kira kontrolü|Mietpreisbremse|Rent control limits increases.|Kira kontrolü artışları sınırlar.|Die Mietpreisbremse begrenzt Erhöhungen.
+commuter belt|banliyö kuşağı|Pendlergürtel|Many live in the commuter belt.|Birçok kişi banliyö kuşağında yaşıyor.|Viele leben im Pendlergürtel.
+public space|kamusal alan|öffentlicher Raum|Parks are valuable public spaces.|Parklar değerli kamusal alanlardır.|Parks sind wertvolle öffentliche Räume.
+pedestrianization|yayalaştırma|Fußgängerzonenbildung|Pedestrianization boosted local shops.|Yayalaştırma yerel dükkanları canlandırdı.|Die Schaffung von Fußgängerzonen belebte lokale Läden.
+cycling infrastructure|bisiklet altyapısı|Radinfrastruktur|Cycling infrastructure is improving.|Bisiklet altyapısı gelişiyor.|Die Radinfrastruktur verbessert sich.
+smart city|akıllı şehir|Smart City|A smart city uses sensors.|Akıllı şehir sensörler kullanır.|Eine Smart City nutzt Sensoren.
+big data|büyük veri|Big Data|Big data reveals hidden patterns.|Büyük veri gizli örüntüleri ortaya çıkarır.|Big Data enthüllt verborgene Muster.
+internet of things|nesnelerin interneti|Internet der Dinge|The internet of things connects devices.|Nesnelerin interneti cihazları bağlar.|Das Internet der Dinge verbindet Geräte.
+5G network|5G ağı|5G-Netz|The 5G network is much faster.|5G ağı çok daha hızlı.|Das 5G-Netz ist viel schneller.
+data center|veri merkezi|Rechenzentrum|The data center uses lots of power.|Veri merkezi çok elektrik kullanır.|Das Rechenzentrum verbraucht viel Strom.
+server farm|sunucu çiftliği|Serverfarm|A server farm stores the data.|Bir sunucu çiftliği verileri saklar.|Eine Serverfarm speichert die Daten.
+software license|yazılım lisansı|Softwarelizenz|Buy a software license first.|Önce bir yazılım lisansı al.|Kaufe zuerst eine Softwarelizenz.
+copyright infringement|telif hakkı ihlali|Urheberrechtsverletzung|Copying music is copyright infringement.|Müzik kopyalamak telif hakkı ihlalidir.|Musik zu kopieren ist eine Urheberrechtsverletzung.
+intellectual property|fikri mülkiyet|geistiges Eigentum|Protect your intellectual property.|Fikri mülkiyetini koru.|Schütze dein geistiges Eigentum.
+royalty|telif ücreti|Tantieme|The author earns a royalty on each book.|Yazar her kitaptan telif ücreti alır.|Der Autor erhält für jedes Buch eine Tantieme.
+piracy|korsanlık|Piraterie|Software piracy costs billions.|Yazılım korsanlığı milyarlara mal olur.|Softwarepiraterie kostet Milliarden.
+digital rights|dijital haklar|digitale Rechte|Digital rights protect users online.|Dijital haklar kullanıcıları çevrimiçi korur.|Digitale Rechte schützen Nutzer im Netz.
+net neutrality|ağ tarafsızlığı|Netzneutralität|Net neutrality treats all traffic equally.|Ağ tarafsızlığı tüm trafiğe eşit davranır.|Netzneutralität behandelt jeden Datenverkehr gleich.
+online privacy|çevrimiçi gizlilik|Online-Privatsphäre|Online privacy matters to everyone.|Çevrimiçi gizlilik herkes için önemlidir.|Online-Privatsphäre ist für alle wichtig.
+facial recognition|yüz tanıma|Gesichtserkennung|Facial recognition unlocks the phone.|Yüz tanıma telefonun kilidini açar.|Die Gesichtserkennung entsperrt das Telefon.
+biometrics|biyometri|Biometrie|Biometrics verify your identity.|Biyometri kimliğini doğrular.|Biometrie überprüft Ihre Identität.
+deepfake|derin sahte (video)|Deepfake|A deepfake video fooled many people.|Bir deepfake video birçok kişiyi kandırdı.|Ein Deepfake-Video täuschte viele Menschen.
+fact-checking|doğrulama|Faktencheck|Fact-checking prevents false news.|Doğrulama yanlış haberi önler.|Faktenchecks verhindern Falschmeldungen.
+media literacy|medya okuryazarlığı|Medienkompetenz|Schools teach media literacy.|Okullar medya okuryazarlığı öğretir.|Schulen vermitteln Medienkompetenz.
+echo chamber|yankı odası|Echokammer|Social media can be an echo chamber.|Sosyal medya bir yankı odası olabilir.|Soziale Medien können eine Echokammer sein.
+filter bubble|filtre balonu|Filterblase|A filter bubble limits your views.|Filtre balonu bakış açını sınırlar.|Eine Filterblase begrenzt deine Sichtweise.
+viral content|viral içerik|virale Inhalte|Viral content spreads in hours.|Viral içerik saatler içinde yayılır.|Virale Inhalte verbreiten sich in Stunden.
+user-generated content|kullanıcı içeriği|nutzergenerierte Inhalte|The site relies on user-generated content.|Site kullanıcı içeriğine dayanır.|Die Seite lebt von nutzergenerierten Inhalten.
+citizen journalism|vatandaş gazeteciliği|Bürgerjournalismus|Citizen journalism shows events live.|Vatandaş gazeteciliği olayları canlı gösterir.|Bürgerjournalismus zeigt Ereignisse live.
+whistleblower|ihbarcı|Whistleblower|The whistleblower exposed the fraud.|İhbarcı yolsuzluğu ortaya çıkardı.|Der Whistleblower deckte den Betrug auf.
+investigative reporting|araştırmacı gazetecilik|investigativer Journalismus|Investigative reporting uncovered the scandal.|Araştırmacı gazetecilik skandalı ortaya çıkardı.|Investigativer Journalismus deckte den Skandal auf.
+public opinion poll|kamuoyu anketi|Meinungsumfrage|A public opinion poll showed a shift.|Bir kamuoyu anketi bir kayma gösterdi.|Eine Meinungsumfrage zeigte eine Verschiebung.
+opinion leader|kanaat önderi|Meinungsführer|An opinion leader shaped the debate.|Bir kanaat önderi tartışmayı şekillendirdi.|Ein Meinungsführer prägte die Debatte.
+social movement|toplumsal hareket|soziale Bewegung|A social movement demanded change.|Bir toplumsal hareket değişim talep etti.|Eine soziale Bewegung forderte Veränderung.
+grassroots|taban hareketi|Basisbewegung|The campaign began at the grassroots.|Kampanya tabandan başladı.|Die Kampagne begann an der Basis.
+activism|aktivizm|Aktivismus|Online activism is growing.|Çevrimiçi aktivizm büyüyor.|Der Online-Aktivismus wächst.
+lobbying|lobi faaliyeti|Lobbyarbeit|Lobbying influences new laws.|Lobi faaliyeti yeni yasaları etkiler.|Lobbyarbeit beeinflusst neue Gesetze.
+think tank|düşünce kuruluşu|Denkfabrik|A think tank published the report.|Bir düşünce kuruluşu raporu yayımladı.|Eine Denkfabrik veröffentlichte den Bericht.
+nongovernmental organization|sivil toplum kuruluşu|Nichtregierungsorganisation|The nongovernmental organization helps refugees.|Sivil toplum kuruluşu mültecilere yardım eder.|Die Nichtregierungsorganisation hilft Flüchtlingen.
+volunteerism|gönüllülük|Ehrenamt|Volunteerism strengthens communities.|Gönüllülük toplulukları güçlendirir.|Ehrenamt stärkt Gemeinschaften.
+civic engagement|toplumsal katılım|bürgerschaftliches Engagement|Civic engagement improves local life.|Toplumsal katılım yerel yaşamı iyileştirir.|Bürgerschaftliches Engagement verbessert das lokale Leben.

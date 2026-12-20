@@ -1,0 +1,89 @@
+birth registration|Die Geburtsanmeldung erfolgt beim Standesamt.||
+marriage registration|Wir haben die Eheschließung im Mai angemeldet.||
+name change|Eine Namensänderung braucht ein offizielles Formular.||
+divorce papers|Er unterschrieb die Scheidungsunterlagen.||
+custody hearing|Der Sorgerechtstermin ist am Donnerstag.||
+court date|Mein Gerichtstermin ist nächsten Monat.||
+lawyer fee|Das Anwaltshonorar ist hoch.||
+legal aid|Er beantragte Prozesskostenhilfe.||
+notary appointment|Der Notartermin ist um zehn Uhr.||
+power of attorney|Sie gab ihm eine Vollmacht.||
+certified copy|Bringen Sie eine beglaubigte Kopie der Urkunde mit.||
+apostille|Das Dokument braucht eine Apostille.||
+translation certificate|Eine beglaubigte Übersetzung ist erforderlich.||
+residence registration|Erledige die Wohnsitzanmeldung innerhalb von zwei Wochen.||
+deregistration|Die Abmeldung ist beim Umzug ins Ausland nötig.||
+tax identification|Sie erhalten die Steuer-Identifikationsnummer per Post.||
+tax office|Das Finanzamt hat einen Brief geschickt.||
+tax advisor|Ein Steuerberater erstellt meine Steuererklärung.||
+income tax return|Geben Sie die Einkommensteuererklärung bis Juli ab.||
+church tax|Die Kirchensteuer wird vom Gehalt abgezogen.||
+broadcasting fee|Jeder Haushalt zahlt den Rundfunkbeitrag.||
+radio license|Die alte Rundfunkgebühr wurde abgeschafft.||
+waste fee|Die Müllgebühr steht auf der Rechnung.||
+dog tax|In Deutschland muss man Hundesteuer zahlen.||
+property registration|Die Grundbucheintragung dauert Wochen.||
+land registry|Prüfe im Grundbuchamt, wem das Grundstück gehört.||
+building authority|Das Bauamt genehmigte die Pläne.||
+planning permission|Wir haben die Baugenehmigung für den Anbau.||
+neighborhood council|Der Ortsbeirat trifft sich monatlich.||
+voting card|Bringen Sie Ihre Wahlbenachrichtigung ins Wahllokal mit.||
+polling station|Das Wahllokal öffnet um acht Uhr.||
+postal vote|Ich habe per Briefwahl gewählt.||
+citizenship application|Sein Einbürgerungsantrag wurde genehmigt.||
+naturalization|Die Einbürgerung setzt acht Jahre Aufenthalt voraus.||
+dual citizenship|Die doppelte Staatsbürgerschaft ist jetzt erlaubt.||
+passport renewal|Die Passverlängerung dauert vier Wochen.||
+identity card|Zeigen Sie bitte Ihren Personalausweis.||
+ID photo|Für das Formular brauchen Sie ein Passfoto.||
+appointment booking|Die Terminvereinbarung ist nur online möglich.||
+queue number|Ziehen Sie am Eingang eine Wartenummer.||
+counter number|Gehen Sie zu Schalter fünf.||
+form to fill in|Das ist das auszufüllende Formular.||
+signature|Ihre Unterschrift fehlt.||
+official seal|Der Brief trägt das Dienstsiegel.||
+processing time|Die Bearbeitungszeit beträgt sechs Wochen.||
+application fee|Die Antragsgebühr beträgt 80 Euro.||
+rejection letter|Er erhielt einen Ablehnungsbescheid.||
+appeal period|Die Widerspruchsfrist beträgt einen Monat.||
+deadline reminder|Ich bekam eine Fristerinnerung per Post.||
+reminder fee|Eine Mahngebühr wurde aufgeschlagen.||
+payment reminder|Wir haben eine Zahlungserinnerung geschickt.||
+final notice|Dies ist die letzte Mahnung.||
+debt collection|Die Schuld ging ans Inkasso.||
+credit check|Die Bank führte eine Bonitätsprüfung durch.||
+credit agency|Die Auskunftei speichert Ihre Daten.||
+bank transfer|Zahlen Sie per Überweisung.||
+direct debit mandate|Ich habe ein SEPA-Lastschriftmandat unterschrieben.||
+overdraft fee|Es wurde eine Überziehungsgebühr berechnet.||
+fixed deposit|Sie legte ihr Geld als Festgeld an.||
+building society|Eine Bausparkasse bietet günstige Kredite.||
+home loan|Sie nahmen einen Immobilienkredit auf.||
+repayment plan|Fordern Sie einen Tilgungsplan an.||
+liability insurance|Jeder sollte eine Haftpflichtversicherung haben.||
+household insurance|Die Hausratversicherung deckt Diebstahl ab.||
+car insurance|Eine Kfz-Versicherung ist Pflicht.||
+legal protection insurance|Die Rechtsschutzversicherung zahlt Anwälte.||
+accident insurance|Die Unfallversicherung deckt Verletzungen ab.||
+disability insurance|Die Berufsunfähigkeitsversicherung schützt Ihr Einkommen.||
+life insurance|Er schloss eine Lebensversicherung ab.||
+pension insurance|Die Rentenversicherung ist Pflicht.||
+damage report|Reichen Sie die Schadensmeldung innerhalb einer Woche ein.||
+insurance claim|Der Versicherungsanspruch wurde anerkannt.||
+deductible amount|Der Selbstbehalt beträgt 150 Euro.||
+sick pay|Das Krankengeld beginnt nach sechs Wochen.||
+unemployment insurance|Die Arbeitslosenversicherung unterstützt Sie nach einer Kündigung.||
+job seeker|Arbeitssuchende melden sich bei der Agentur.||
+reintegration|Die Wiedereingliederung in die Arbeit dauerte.||
+retraining|Er wählte eine Umschulung zum Krankenpfleger.||
+language certificate B1|Sie brauchen ein Sprachzertifikat B1.||
+language certificate B2|Die Universität verlangt ein Sprachzertifikat B2.||
+university admission|Die Zulassung zur Universität hängt von den Noten ab.||
+application deadline|Die Bewerbungsfrist endet am 15. Juli.||
+enrollment fee|Die Einschreibegebühr ist niedrig.||
+semester contribution|Der Semesterbeitrag beinhaltet ein Ticket.||
+semester ticket|Mit dem Semesterticket fährst du kostenlos.||
+student ID|Zeigen Sie am Eingang Ihren Studentenausweis.||
+lecture schedule|Sieh dir den Vorlesungsplan online an.||
+seminar room|Der Seminarraum liegt im dritten Stock.||
+thesis supervisor|Mein Betreuer der Abschlussarbeit ist sehr hilfsbereit.||

@@ -1,0 +1,116 @@
+archaeologist|Der Archäologe fand eine römische Münze.||
+sociologist|Der Soziologe untersucht das Stadtleben.||
+linguist|Der Linguist untersucht den Sprachwandel.||
+economist|Der Ökonom sagte eine Rezession voraus.||
+geographer|Der Geograph zeichnete eine neue Karte.||
+philosopher|Der Philosoph fragte, was Freiheit bedeutet.||
+biologist|Der Biologe erforscht das Meeresleben.||
+chemist|Der Chemiker mischte zwei Lösungen.||
+physicist|Der Physiker erklärte die Schwerkraft.||
+mathematician|Der Mathematiker löste das Problem.||
+statistician|Der Statistiker prüfte die Zahlen.||
+ecologist|Der Ökologe überwacht den Wald.||
+geneticist|Der Genetiker erforscht Erbkrankheiten.||
+neuroscientist|Der Neurowissenschaftler erforscht das Gehirn.||
+epidemiologist|Der Epidemiologe verfolgte den Ausbruch.||
+demographer|Der Demograf analysierte den Bevölkerungswandel.||
+theorist|Der Theoretiker schlug ein neues Modell vor.||
+scholar|Der Gelehrte widmete dem Text Jahre.||
+researcher|Die Forscherin veröffentlichte ihre Ergebnisse.||
+professor emeritus|Der emeritierte Professor hält noch Vorlesungen.||
+curator|Der Kurator gestaltete die Ausstellung.||
+anthropological|Es ist eine anthropologische Studie über Dörfer.||
+archaeological|Eine archäologische Stätte wurde entdeckt.||
+sociological|Die Arbeit bietet eine soziologische Sicht.||
+linguistic|Die sprachliche Vielfalt nimmt ab.||
+historical|Dies ist ein historisches Dokument.||
+geographical|Die geografische Lage ist wichtig.||
+philosophical|Es wirft eine philosophische Frage auf.||
+psychological|Stress hat psychologische Auswirkungen.||
+biological|Ein biologischer Prozess findet statt.||
+mathematical|Sie bauten ein mathematisches Modell.||
+statistical|Ein statistischer Test wurde angewendet.||
+ecological|Der Bergbau verursachte ökologische Schäden.||
+neurological|Er hat eine neurologische Störung.||
+epidemiological|Eine epidemiologische Untersuchung begann.||
+empirical research|Empirische Forschung beruht auf Beobachtung.||
+qualitative research|Qualitative Forschung nutzt Interviews.||
+quantitative research|Quantitative Forschung nutzt Zahlen.||
+experimental design|Gute Versuchsplanung vermeidet Verzerrungen.||
+observational study|Es war eine Beobachtungsstudie.||
+randomized trial|Eine randomisierte Studie testete das Medikament.||
+systematic review|Eine systematische Übersichtsarbeit fasste 40 Studien zusammen.||
+meta-analysis|Die Metaanalyse bestätigte den Effekt.||
+peer-reviewed journal|Der Artikel erschien in einer begutachteten Fachzeitschrift.||
+impact factor|Diese Zeitschrift hat einen hohen Impact-Faktor.||
+citation index|Prüfe den Zitationsindex.||
+open access|Der Artikel ist Open Access.||
+preprint|Der Preprint ist online.||
+conference paper|Sie stellte einen Konferenzbeitrag vor.||
+keynote speech|Die Grundsatzrede eröffnete den Kongress.||
+poster presentation|Meine Posterpräsentation ist mittags.||
+literature search|Zuerst erfolgte eine Literaturrecherche.||
+annotated bibliography|Schreibe eine kommentierte Bibliografie.||
+research question|Formuliere deine Forschungsfrage klar.||
+aim and objectives|Definiere Ziel und Zielsetzung.||
+scope and limitations|Die Arbeit nennt Umfang und Grenzen.||
+ethical approval|Das Ethikvotum wurde erteilt.||
+anonymity|Die Anonymität der Teilnehmer ist garantiert.||
+confidentiality|Vertraulichkeit ist eine Grundregel.||
+bias reduction|Verblindung unterstützt die Verzerrungsreduktion.||
+reproducibility|Reproduzierbarkeit ist in der Wissenschaft zentral.||
+generalizability|Die Verallgemeinerbarkeit der Ergebnisse ist begrenzt.||
+external validity|Die Studie hat geringe externe Validität.||
+internal validity|Randomisierung verbessert die interne Validität.||
+construct validity|Die Skala hat eine gute Konstruktvalidität.||
+reliability test|Ein Reliabilitätstest wurde durchgeführt.||
+pilot test|Dem Fragebogen ging ein Pilottest voraus.||
+trial run|Sie machten zuerst einen Probelauf.||
+baseline|Vergleiche mit dem Ausgangswert.||
+dropout rate|Die Abbruchquote lag bei zehn Prozent.||
+response rate|Die Rücklaufquote war niedrig.||
+sample population|Die Stichprobenpopulation war gemischt.||
+target population|Die Zielpopulation sind Jugendliche.||
+inclusion criteria|Prüfe die Einschlusskriterien.||
+exclusion criteria|Raucher erfüllten die Ausschlusskriterien.||
+demographic variable|Alter ist eine demografische Variable.||
+socioeconomic status|Der sozioökonomische Status beeinflusst die Gesundheit.||
+household income|Das Haushaltseinkommen stieg leicht.||
+educational attainment|Der Bildungsstand variiert nach Region.||
+labor force|Die Erwerbsbevölkerung schrumpft.||
+workforce participation|Die Erwerbsbeteiligung der Frauen stieg.||
+gender gap|Die Geschlechterlücke bei der Bezahlung besteht fort.||
+wage gap|Die Lohnlücke wird kleiner.||
+glass ceiling|Viele Frauen stoßen an die gläserne Decke.||
+absenteeism|Fehlzeiten kosten Unternehmen Geld.||
+productivity growth|Das Produktivitätswachstum verlangsamte sich.||
+technological change|Technologischer Wandel beeinflusst Arbeitsplätze.||
+digital divide|Die digitale Kluft trennt Arm und Reich.||
+automation risk|Manche Jobs haben ein hohes Automatisierungsrisiko.||
+platform economy|Die Plattformökonomie wächst.||
+gig economy|Viele Fahrer arbeiten in der Gig-Economy.||
+sharing economy|Die Sharing Economy verringert Verschwendung.||
+circular economy|Eine Kreislaufwirtschaft verwendet Materialien wieder.||
+green economy|Die grüne Wirtschaft schafft Arbeitsplätze.||
+informal economy|Die informelle Wirtschaft ist groß.||
+black market|Die Waren wurden auf dem Schwarzmarkt verkauft.||
+transparency|Transparenz schafft Vertrauen.||
+good governance|Gute Regierungsführung zieht Investitionen an.||
+rule of law|Die Rechtsstaatlichkeit schützt die Bürger.||
+separation of powers|Die Gewaltenteilung begrenzt Missbrauch.||
+checks and balances|Die Gewaltenkontrolle verhindert Tyrannei.||
+judicial independence|Die richterliche Unabhängigkeit ist entscheidend.||
+electoral system|Das Wahlsystem wurde reformiert.||
+proportional representation|Viele Länder nutzen das Verhältniswahlrecht.||
+majority rule|Das Mehrheitsprinzip hat Grenzen.||
+voter turnout|Die Wahlbeteiligung war niedrig.||
+political party|Er trat einer politischen Partei bei.||
+opposition|Die Opposition kritisierte den Plan.||
+prime minister|Der Premierminister hielt eine Rede.||
+head of state|Das Staatsoberhaupt besuchte die Hauptstadt.||
+civil service|Er arbeitet im öffentlichen Dienst.||
+public administration|Sie studiert öffentliche Verwaltung.||
+decentralization|Die Dezentralisierung gab Städten mehr Macht.||
+federalism|Der Föderalismus teilt die Macht zwischen Ebenen.||
+local government|Die Kommunalverwaltung betreibt die Schulen.||
+municipality|Die Gemeinde sammelt den Müll ein.||

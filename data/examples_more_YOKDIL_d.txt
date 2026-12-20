@@ -1,0 +1,109 @@
+cardiovascular|Cardiovascular disease is a leading cause of death.|Kalp-damar hastalığı önde gelen ölüm nedenidir.
+respiratory|He has a respiratory infection.|Solunum yolu enfeksiyonu var.
+gastrointestinal|Gastrointestinal problems are common.|Sindirim sistemi sorunları yaygındır.
+musculoskeletal|Musculoskeletal pain affects workers.|Kas-iskelet ağrısı çalışanları etkiler.
+dermatological|She has a dermatological condition.|Cilt hastalığı var.
+endocrine|The endocrine system controls hormones.|Endokrin sistem hormonları kontrol eder.
+immune response|The vaccine triggers an immune response.|Aşı bir bağışıklık tepkisi uyarır.
+autoimmune|Lupus is an autoimmune disease.|Lupus otoimmün bir hastalıktır.
+allergen|Pollen is a common allergen.|Polen yaygın bir alerjendir.
+anaphylaxis|Anaphylaxis needs immediate treatment.|Anafilaksi acil tedavi gerektirir.
+hypertension|Hypertension raises the risk of stroke.|Yüksek tansiyon felç riskini artırır.
+obesity epidemic|The obesity epidemic worries doctors.|Obezite salgını doktorları endişelendiriyor.
+sedentary lifestyle|A sedentary lifestyle harms health.|Hareketsiz yaşam sağlığa zarar verir.
+nutrition label|Read the nutrition label.|Besin etiketini oku.
+dietary supplement|He takes a dietary supplement daily.|Her gün gıda takviyesi alıyor.
+calorie intake|Reduce your daily calorie intake.|Günlük kalori alımını azalt.
+body mass index|Your body mass index is normal.|Beden kitle indeksin normal.
+blood pressure|The nurse checked my blood pressure.|Hemşire kan basıncımı ölçtü.
+heart rate|Her heart rate was normal.|Kalp atış hızı normaldi.
+pulse|The doctor felt his pulse.|Doktor nabzını yokladı.
+oxygen saturation|Oxygen saturation fell below ninety.|Oksijen satürasyonu doksanın altına düştü.
+blood count|The blood count was normal.|Kan sayımı normaldi.
+blood sugar|Check your blood sugar daily.|Kan şekerini her gün kontrol et.
+urine test|A urine test showed an infection.|İdrar tahlili enfeksiyon gösterdi.
+x-ray|The x-ray showed a broken rib.|Röntgen kırık bir kaburga gösterdi.
+MRI scan|He had an MRI scan of the knee.|Dizinin MR görüntülemesini yaptırdı.
+CT scan|A CT scan found the tumor.|Tomografi tümörü buldu.
+ultrasound|An ultrasound showed the baby.|Ultrason bebeği gösterdi.
+endoscopy|She underwent an endoscopy.|Endoskopi geçirdi.
+angiography|Angiography shows blocked vessels.|Anjiyografi tıkalı damarları gösterir.
+dialysis|He needs dialysis three times a week.|Haftada üç kez diyalize ihtiyacı var.
+chemotherapy|Chemotherapy caused hair loss.|Kemoterapi saç dökülmesine yol açtı.
+radiotherapy|Radiotherapy targets the tumor.|Radyoterapi tümörü hedefler.
+immunotherapy|Immunotherapy helps the body fight cancer.|İmmünoterapi vücudun kanserle savaşmasına yardım eder.
+gene therapy|Gene therapy may cure rare diseases.|Gen tedavisi nadir hastalıkları iyileştirebilir.
+organ donation|Organ donation saves lives.|Organ bağışı hayat kurtarır.
+blood transfusion|He needed a blood transfusion.|Kan nakline ihtiyacı vardı.
+bone marrow|A bone marrow donor was found.|Bir kemik iliği donörü bulundu.
+skin graft|The burn needed a skin graft.|Yanık deri grefti gerektirdi.
+prosthesis|He walks with a leg prosthesis.|Bacak protezi ile yürüyor.
+implant|A dental implant replaced the tooth.|Diş implantı dişin yerini aldı.
+pacemaker|He received a pacemaker.|Kalp pili taktırdı.
+ventilator|The patient was placed on a ventilator.|Hasta solunum cihazına bağlandı.
+emergency room|They rushed him to the emergency room.|Onu acil servise yetiştirdiler.
+triage|Nurses do triage at the entrance.|Hemşireler girişte aciliyet sıralaması yapar.
+ward round|The ward round starts at eight.|Vizit sekizde başlar.
+bedside manner|The doctor has a kind bedside manner.|Doktorun hastayla iletişimi nazik.
+informed decision|Patients should make an informed decision.|Hastalar bilinçli bir karar vermeli.
+patient confidentiality|Patient confidentiality is protected by law.|Hasta gizliliği yasayla korunur.
+medical record|Your medical record is private.|Tıbbi kaydın özeldir.
+referral letter|The GP wrote a referral letter.|Pratisyen sevk mektubu yazdı.
+discharge summary|Take the discharge summary home.|Taburcu özetini eve götür.
+follow-up appointment|Book a follow-up appointment.|Kontrol randevusu al.
+side effect profile|The drug has a mild side effect profile.|İlacın hafif bir yan etki profili var.
+contraindication|Pregnancy is a contraindication.|Hamilelik bir kontrendikasyondur.
+withdrawal symptoms|He suffered withdrawal symptoms.|Yoksunluk belirtileri yaşadı.
+eating disorder|She is treated for an eating disorder.|Yeme bozukluğu nedeniyle tedavi görüyor.
+bipolar disorder|Bipolar disorder causes mood swings.|Bipolar bozukluk duygu durum dalgalanmaları yapar.
+schizophrenia|Schizophrenia affects thinking.|Şizofreni düşünceyi etkiler.
+dementia|Dementia affects memory.|Bunama belleği etkiler.
+Alzheimer's disease|Alzheimer's disease has no cure yet.|Alzheimer hastalığının henüz tedavisi yok.
+Parkinson's disease|Parkinson's disease causes tremors.|Parkinson hastalığı titremeye yol açar.
+epilepsy|He controls his epilepsy with medication.|Epilepsisini ilaçla kontrol ediyor.
+spinal cord|A spinal cord injury caused paralysis.|Omurilik yaralanması felce yol açtı.
+nerve damage|The accident caused nerve damage.|Kaza sinir hasarına yol açtı.
+paralysis|He recovered from partial paralysis.|Kısmi felçten iyileşti.
+osteoporosis|Osteoporosis weakens the bones.|Kemik erimesi kemikleri zayıflatır.
+scoliosis|The girl has mild scoliosis.|Kızın hafif skolyozu var.
+tendon injury|A tendon injury ended his season.|Tendon yaralanması sezonunu bitirdi.
+ligament tear|A ligament tear needs surgery.|Bağ yırtığı ameliyat gerektirir.
+occupational therapy|Occupational therapy helps daily tasks.|İş uğraşı tedavisi günlük işlere yardım eder.
+speech therapy|The child goes to speech therapy.|Çocuk konuşma terapisine gidiyor.
+public health campaign|A public health campaign promotes vaccines.|Halk sağlığı kampanyası aşıları teşvik eder.
+health literacy|Health literacy helps people choose well.|Sağlık okuryazarlığı doğru seçim yapmaya yardım eder.
+preventive care|Preventive care saves money.|Koruyucu sağlık hizmeti para kazandırır.
+screening program|A breast cancer screening program started.|Meme kanseri tarama programı başladı.
+herd immunity|Herd immunity protects the vulnerable.|Sürü bağışıklığı savunmasızları korur.
+contact tracing|Contact tracing slowed the outbreak.|Temas takibi salgını yavaşlattı.
+incubation period|The incubation period is five days.|Kuluçka dönemi beş gün.
+transmission rate|The transmission rate is falling.|Bulaş oranı düşüyor.
+asymptomatic|Many carriers are asymptomatic.|Birçok taşıyıcı belirtisizdir.
+mutation rate|The virus has a high mutation rate.|Virüsün mutasyon hızı yüksek.
+antiviral|An antiviral drug was prescribed.|Antiviral bir ilaç yazıldı.
+antifungal|Use an antifungal cream.|Mantar önleyici krem kullan.
+antiseptic|Clean the wound with antiseptic.|Yarayı antiseptikle temizle.
+sterilization|Sterilization kills germs.|Sterilizasyon mikropları öldürür.
+malnourished|The children were malnourished.|Çocuklar yetersiz beslenmişti.
+stunting|Stunting affects poor regions.|Bodur kalma yoksul bölgeleri etkiler.
+maternal mortality|Maternal mortality has fallen.|Anne ölümleri azaldı.
+infant mortality|Infant mortality is a key health measure.|Bebek ölümleri önemli bir sağlık ölçütüdür.
+neonatal|The neonatal unit cares for newborns.|Yenidoğan ünitesi bebekleri bakar.
+prenatal|Prenatal care is important.|Doğum öncesi bakım önemlidir.
+postnatal|Postnatal care supports mothers.|Doğum sonrası bakım annelere destek olur.
+fertility rate|The fertility rate is falling.|Doğurganlık oranı düşüyor.
+contraception|Contraception is widely available.|Doğum kontrolü yaygın olarak erişilebilir.
+abortion debate|The abortion debate divides opinion.|Kürtaj tartışması görüşleri böler.
+euthanasia|Euthanasia is illegal in many countries.|Ötanazi birçok ülkede yasadışıdır.
+bioethics|Bioethics debates cloning.|Biyoetik klonlamayı tartışır.
+cloning|Cloning raises ethical questions.|Klonlama etik sorular doğurur.
+genome|The human genome was sequenced.|İnsan genomu dizilendi.
+gene editing|Gene editing could treat disease.|Gen düzenleme hastalığı tedavi edebilir.
+CRISPR|CRISPR allows precise changes to DNA.|CRISPR DNA'da hassas değişikliklere izin verir.
+biomarker|A biomarker can detect cancer early.|Biyobelirteç kanseri erken yakalayabilir.
+personalized medicine|Personalized medicine fits treatment to genes.|Kişiselleştirilmiş tıp tedaviyi genlere uyarlar.
+telemedicine|Telemedicine reduces travel.|Tele tıp yolculuğu azaltır.
+wearable device|A wearable device tracks your sleep.|Giyilebilir cihaz uykunu takip eder.
+health app|The health app counts your steps.|Sağlık uygulaması adımlarını sayar.
+medical device|Every medical device must be tested.|Her tıbbi cihaz test edilmelidir.
+clinical guideline|Doctors follow the clinical guideline.|Doktorlar klinik kılavuza uyar.

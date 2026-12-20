@@ -1,0 +1,89 @@
+birth registration|doğum kaydı|die Geburtsanmeldung|Birth registration takes place at the registry office.|Doğum kaydı nüfus müdürlüğünde yapılır.|Die Geburtsanmeldung erfolgt beim Standesamt.
+marriage registration|evlilik kaydı|die Eheschließungsanmeldung|We did the marriage registration in May.|Evlilik kaydını mayısta yaptık.|Wir haben die Eheschließung im Mai angemeldet.
+name change|isim değişikliği|die Namensänderung|A name change needs an official form.|İsim değişikliği resmi bir form gerektirir.|Eine Namensänderung braucht ein offizielles Formular.
+divorce papers|boşanma belgeleri|die Scheidungsunterlagen|He signed the divorce papers.|Boşanma belgelerini imzaladı.|Er unterschrieb die Scheidungsunterlagen.
+custody hearing|velayet duruşması|der Sorgerechtstermin|The custody hearing is on Thursday.|Velayet duruşması perşembe.|Der Sorgerechtstermin ist am Donnerstag.
+court date|duruşma tarihi|der Gerichtstermin|My court date is next month.|Duruşma tarihim gelecek ay.|Mein Gerichtstermin ist nächsten Monat.
+lawyer fee|avukat ücreti|das Anwaltshonorar|The lawyer fee is high.|Avukat ücreti yüksek.|Das Anwaltshonorar ist hoch.
+legal aid|adli yardım|die Prozesskostenhilfe|He applied for legal aid.|Adli yardım için başvurdu.|Er beantragte Prozesskostenhilfe.
+notary appointment|noter randevusu|der Notartermin|The notary appointment is at ten.|Noter randevusu saat onda.|Der Notartermin ist um zehn Uhr.
+power of attorney|vekaletname|die Vollmacht|She gave him a power of attorney.|Ona vekaletname verdi.|Sie gab ihm eine Vollmacht.
+certified copy|onaylı suret|die beglaubigte Kopie|Bring a certified copy of the certificate.|Belgenin onaylı suretini getir.|Bringen Sie eine beglaubigte Kopie der Urkunde mit.
+apostille|apostil|die Apostille|The document needs an apostille.|Belge apostil gerektirir.|Das Dokument braucht eine Apostille.
+translation certificate|tercüme onayı|die beglaubigte Übersetzung|A translation certificate is required.|Tercüme onayı gereklidir.|Eine beglaubigte Übersetzung ist erforderlich.
+residence registration|ikamet kaydı|die Wohnsitzanmeldung|Do your residence registration within two weeks.|İkamet kaydını iki hafta içinde yap.|Erledige die Wohnsitzanmeldung innerhalb von zwei Wochen.
+deregistration|kayıt silme|die Abmeldung|Deregistration is needed when you move abroad.|Yurtdışına taşınırken kayıt silme gerekir.|Die Abmeldung ist beim Umzug ins Ausland nötig.
+tax identification|vergi kimlik numarası|die Steuer-Identifikationsnummer|You get a tax identification by mail.|Vergi kimlik numaranı posta ile alırsın.|Sie erhalten die Steuer-Identifikationsnummer per Post.
+tax office|vergi dairesi|das Finanzamt|The tax office sent a letter.|Vergi dairesi bir mektup gönderdi.|Das Finanzamt hat einen Brief geschickt.
+tax advisor|vergi danışmanı|der Steuerberater|A tax advisor prepares my return.|Bir vergi danışmanı beyannamemi hazırlar.|Ein Steuerberater erstellt meine Steuererklärung.
+income tax return|gelir vergisi beyannamesi|die Einkommensteuererklärung|Submit the income tax return by July.|Gelir vergisi beyannamesini temmuza kadar ver.|Geben Sie die Einkommensteuererklärung bis Juli ab.
+church tax|kilise vergisi|die Kirchensteuer|Church tax is deducted from the salary.|Kilise vergisi maaştan kesilir.|Die Kirchensteuer wird vom Gehalt abgezogen.
+broadcasting fee|yayın ücreti|der Rundfunkbeitrag|Every household pays the broadcasting fee.|Her hane yayın ücreti öder.|Jeder Haushalt zahlt den Rundfunkbeitrag.
+radio license|radyo ruhsatı|die Rundfunkgebühr|The old radio license was abolished.|Eski radyo ruhsatı kaldırıldı.|Die alte Rundfunkgebühr wurde abgeschafft.
+waste fee|çöp ücreti|die Müllgebühr|The waste fee is on the bill.|Çöp ücreti faturada.|Die Müllgebühr steht auf der Rechnung.
+dog tax|köpek vergisi|die Hundesteuer|You have to pay dog tax in Germany.|Almanya'da köpek vergisi ödemelisin.|In Deutschland muss man Hundesteuer zahlen.
+property registration|tapu kaydı|die Grundbucheintragung|Property registration takes weeks.|Tapu kaydı haftalar sürer.|Die Grundbucheintragung dauert Wochen.
+land registry|tapu sicili|das Grundbuchamt|Check the land registry for the owner.|Sahibi için tapu sicilini kontrol et.|Prüfe im Grundbuchamt, wem das Grundstück gehört.
+building authority|yapı denetim dairesi|das Bauamt|The building authority approved the plans.|Yapı denetim dairesi planları onayladı.|Das Bauamt genehmigte die Pläne.
+planning permission|imar izni|die Baugenehmigung (Planung)|We have planning permission for the extension.|Ek bina için imar iznimiz var.|Wir haben die Baugenehmigung für den Anbau.
+neighborhood council|mahalle meclisi|der Ortsbeirat|The neighborhood council meets monthly.|Mahalle meclisi aylık toplanır.|Der Ortsbeirat trifft sich monatlich.
+voting card|seçmen kartı|die Wahlbenachrichtigung|Bring your voting card to the polling station.|Seçmen kartını sandığa getir.|Bringen Sie Ihre Wahlbenachrichtigung ins Wahllokal mit.
+polling station|oy verme yeri|das Wahllokal|The polling station opens at eight.|Oy verme yeri sekizde açılır.|Das Wahllokal öffnet um acht Uhr.
+postal vote|posta ile oy|die Briefwahl|I voted by postal vote.|Posta ile oy kullandım.|Ich habe per Briefwahl gewählt.
+citizenship application|vatandaşlık başvurusu|der Einbürgerungsantrag|His citizenship application was approved.|Vatandaşlık başvurusu onaylandı.|Sein Einbürgerungsantrag wurde genehmigt.
+naturalization|vatandaşlığa geçme|die Einbürgerung|Naturalization requires eight years of residence.|Vatandaşlığa geçme sekiz yıllık ikamet ister.|Die Einbürgerung setzt acht Jahre Aufenthalt voraus.
+dual citizenship|çifte vatandaşlık|die doppelte Staatsbürgerschaft|Dual citizenship is now allowed.|Çifte vatandaşlığa artık izin veriliyor.|Die doppelte Staatsbürgerschaft ist jetzt erlaubt.
+passport renewal|pasaport yenileme|die Passverlängerung|Passport renewal takes four weeks.|Pasaport yenileme dört hafta sürer.|Die Passverlängerung dauert vier Wochen.
+identity card|kimlik kartı|der Personalausweis|Show your identity card, please.|Lütfen kimlik kartını göster.|Zeigen Sie bitte Ihren Personalausweis.
+ID photo|vesikalık fotoğraf|das Passfoto|You need an ID photo for the form.|Form için vesikalık fotoğraf lazım.|Für das Formular brauchen Sie ein Passfoto.
+appointment booking|randevu alma|die Terminvereinbarung|Appointment booking is online only.|Randevu alma sadece çevrimiçi.|Die Terminvereinbarung ist nur online möglich.
+queue number|sıra numarası|die Wartenummer|Take a queue number at the entrance.|Girişte bir sıra numarası al.|Ziehen Sie am Eingang eine Wartenummer.
+counter number|gişe numarası|die Schalternummer|Go to counter number five.|Beş numaralı gişeye gidin.|Gehen Sie zu Schalter fünf.
+form to fill in|doldurulacak form|das auszufüllende Formular|This is the form to fill in.|Bu doldurulacak form.|Das ist das auszufüllende Formular.
+signature|imza|die Unterschrift|Your signature is missing.|İmzan eksik.|Ihre Unterschrift fehlt.
+official seal|resmi mühür|das Dienstsiegel|The letter bears the official seal.|Mektupta resmi mühür var.|Der Brief trägt das Dienstsiegel.
+processing time|işlem süresi|die Bearbeitungszeit|The processing time is six weeks.|İşlem süresi altı hafta.|Die Bearbeitungszeit beträgt sechs Wochen.
+application fee|başvuru ücreti|die Antragsgebühr|The application fee is 80 euros.|Başvuru ücreti 80 euro.|Die Antragsgebühr beträgt 80 Euro.
+rejection letter|ret mektubu|der Ablehnungsbescheid|He received a rejection letter.|Ret mektubu aldı.|Er erhielt einen Ablehnungsbescheid.
+appeal period|itiraz süresi|die Widerspruchsfrist|The appeal period is one month.|İtiraz süresi bir ay.|Die Widerspruchsfrist beträgt einen Monat.
+deadline reminder|süre hatırlatması|die Fristerinnerung|I got a deadline reminder by mail.|Posta ile süre hatırlatması aldım.|Ich bekam eine Fristerinnerung per Post.
+reminder fee|hatırlatma ücreti|die Mahngebühr (Erinnerung)|A reminder fee was added.|Bir hatırlatma ücreti eklendi.|Eine Mahngebühr wurde aufgeschlagen.
+payment reminder|ödeme hatırlatması|die Zahlungserinnerung|We sent a payment reminder.|Bir ödeme hatırlatması gönderdik.|Wir haben eine Zahlungserinnerung geschickt.
+final notice|son ihtar|die letzte Mahnung|This is the final notice.|Bu son ihtardır.|Dies ist die letzte Mahnung.
+debt collection|borç tahsili|das Inkasso|The debt went to debt collection.|Borç tahsile devredildi.|Die Schuld ging ans Inkasso.
+credit check|kredi sorgulaması|die Bonitätsprüfung|The bank did a credit check.|Banka kredi sorgulaması yaptı.|Die Bank führte eine Bonitätsprüfung durch.
+credit agency|kredi kayıt bürosu|die Auskunftei|The credit agency stores your data.|Kredi kayıt bürosu verilerini saklar.|Die Auskunftei speichert Ihre Daten.
+bank transfer|havale|die Überweisung (Bank)|Pay by bank transfer.|Havale ile öde.|Zahlen Sie per Überweisung.
+direct debit mandate|otomatik ödeme talimatı|das SEPA-Lastschriftmandat|I signed a direct debit mandate.|Otomatik ödeme talimatı imzaladım.|Ich habe ein SEPA-Lastschriftmandat unterschrieben.
+overdraft fee|hesap açığı ücreti|die Überziehungsgebühr|An overdraft fee was charged.|Hesap açığı ücreti kesildi.|Es wurde eine Überziehungsgebühr berechnet.
+fixed deposit|vadeli mevduat|das Festgeld|She put her money in a fixed deposit.|Parasını vadeli mevduata koydu.|Sie legte ihr Geld als Festgeld an.
+building society|konut tasarruf bankası|die Bausparkasse|A building society offers cheap loans.|Konut tasarruf bankası ucuz kredi sunar.|Eine Bausparkasse bietet günstige Kredite.
+home loan|konut kredisi|der Immobilienkredit|They took out a home loan.|Konut kredisi çektiler.|Sie nahmen einen Immobilienkredit auf.
+repayment plan|geri ödeme planı|der Tilgungsplan|Ask for a repayment plan.|Bir geri ödeme planı iste.|Fordern Sie einen Tilgungsplan an.
+liability insurance|sorumluluk sigortası|die Haftpflichtversicherung|Everyone should have liability insurance.|Herkesin sorumluluk sigortası olmalı.|Jeder sollte eine Haftpflichtversicherung haben.
+household insurance|ev eşyası sigortası|die Hausratversicherung|Household insurance covers theft.|Ev eşyası sigortası hırsızlığı karşılar.|Die Hausratversicherung deckt Diebstahl ab.
+car insurance|araç sigortası|die Kfz-Versicherung|Car insurance is mandatory.|Araç sigortası zorunludur.|Eine Kfz-Versicherung ist Pflicht.
+legal protection insurance|hukuki koruma sigortası|die Rechtsschutzversicherung|Legal protection insurance pays lawyers.|Hukuki koruma sigortası avukat masrafını öder.|Die Rechtsschutzversicherung zahlt Anwälte.
+accident insurance|kaza sigortası|die Unfallversicherung|Accident insurance covers injuries.|Kaza sigortası yaralanmaları karşılar.|Die Unfallversicherung deckt Verletzungen ab.
+disability insurance|iş göremezlik sigortası|die Berufsunfähigkeitsversicherung|Disability insurance protects your income.|İş göremezlik sigortası gelirini korur.|Die Berufsunfähigkeitsversicherung schützt Ihr Einkommen.
+life insurance|hayat sigortası|die Lebensversicherung|He took out life insurance.|Hayat sigortası yaptırdı.|Er schloss eine Lebensversicherung ab.
+pension insurance|emeklilik sigortası|die Rentenversicherung|Pension insurance is compulsory.|Emeklilik sigortası zorunludur.|Die Rentenversicherung ist Pflicht.
+damage report|hasar raporu|die Schadensmeldung|File a damage report within a week.|Bir hafta içinde hasar raporu ver.|Reichen Sie die Schadensmeldung innerhalb einer Woche ein.
+insurance claim|sigorta tazminat talebi|der Versicherungsanspruch|The insurance claim was accepted.|Sigorta tazminat talebi kabul edildi.|Der Versicherungsanspruch wurde anerkannt.
+deductible amount|muafiyet tutarı|der Selbstbehalt|The deductible amount is 150 euros.|Muafiyet tutarı 150 euro.|Der Selbstbehalt beträgt 150 Euro.
+sick pay|hastalık ödeneği|das Krankengeld|Sick pay starts after six weeks.|Hastalık ödeneği altı hafta sonra başlar.|Das Krankengeld beginnt nach sechs Wochen.
+unemployment insurance|işsizlik sigortası|die Arbeitslosenversicherung|Unemployment insurance supports you after a layoff.|İşsizlik sigortası işten çıkarıldıktan sonra seni destekler.|Die Arbeitslosenversicherung unterstützt Sie nach einer Kündigung.
+job seeker|iş arayan|der Arbeitssuchende|Job seekers register at the agency.|İş arayanlar kuruma kaydolur.|Arbeitssuchende melden sich bei der Agentur.
+reintegration|yeniden entegrasyon|die Wiedereingliederung|Reintegration into work took time.|İşe yeniden entegrasyon zaman aldı.|Die Wiedereingliederung in die Arbeit dauerte.
+retraining|yeniden eğitim|die Umschulung|He chose retraining as a nurse.|Hemşire olarak yeniden eğitimi seçti.|Er wählte eine Umschulung zum Krankenpfleger.
+language certificate B1|B1 dil sertifikası|das Sprachzertifikat B1|You need a language certificate B1.|B1 dil sertifikasına ihtiyacın var.|Sie brauchen ein Sprachzertifikat B1.
+language certificate B2|B2 dil sertifikası|das Sprachzertifikat B2|The university asks for a language certificate B2.|Üniversite B2 dil sertifikası istiyor.|Die Universität verlangt ein Sprachzertifikat B2.
+university admission|üniversite kabulü|die Zulassung zur Universität|University admission depends on grades.|Üniversite kabulü notlara bağlı.|Die Zulassung zur Universität hängt von den Noten ab.
+application deadline|başvuru son tarihi|die Bewerbungsfrist|The application deadline is July 15th.|Başvuru son tarihi 15 Temmuz.|Die Bewerbungsfrist endet am 15. Juli.
+enrollment fee|kayıt ücreti|die Einschreibegebühr|The enrollment fee is low.|Kayıt ücreti düşük.|Die Einschreibegebühr ist niedrig.
+semester contribution|dönem katkı payı|der Semesterbeitrag|The semester contribution includes a ticket.|Dönem katkı payı bilet içerir.|Der Semesterbeitrag beinhaltet ein Ticket.
+semester ticket|dönemlik ulaşım bileti|das Semesterticket|With a semester ticket you travel for free.|Dönemlik bilet ile ücretsiz seyahat edersin.|Mit dem Semesterticket fährst du kostenlos.
+student ID|öğrenci kimliği|der Studentenausweis|Show your student ID at the entrance.|Girişte öğrenci kimliğini göster.|Zeigen Sie am Eingang Ihren Studentenausweis.
+lecture schedule|ders programı|der Vorlesungsplan|Check the lecture schedule online.|Ders programına çevrimiçi bak.|Sieh dir den Vorlesungsplan online an.
+seminar room|seminer odası|der Seminarraum|The seminar room is on the third floor.|Seminer odası üçüncü katta.|Der Seminarraum liegt im dritten Stock.
+thesis supervisor|tez danışmanı|der Betreuer (Abschlussarbeit)|My thesis supervisor is very helpful.|Tez danışmanım çok yardımsever.|Mein Betreuer der Abschlussarbeit ist sehr hilfsbereit.

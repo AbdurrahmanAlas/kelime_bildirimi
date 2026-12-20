@@ -1,0 +1,84 @@
+brain drain|The country suffers from brain drain.|Ülke beyin göçünden zarar görüyor.
+aging society|An aging society needs more care workers.|Yaşlanan toplum daha çok bakım çalışanına ihtiyaç duyar.
+life expectancy gap|A life expectancy gap exists between regions.|Bölgeler arasında yaşam süresi farkı var.
+public transport system|The city has a good public transport system.|Şehrin iyi bir toplu taşıma sistemi var.
+traffic congestion|Traffic congestion wastes time.|Trafik sıkışıklığı zaman kaybettirir.
+carpooling|Carpooling cuts costs.|Araç paylaşımı masrafı azaltır.
+congestion charge|London has a congestion charge.|Londra'da trafik sıkışıklığı ücreti var.
+charging station|There is a charging station nearby.|Yakında bir şarj istasyonu var.
+hybrid car|A hybrid car uses less fuel.|Hibrit araba daha az yakıt kullanır.
+fuel efficiency|Fuel efficiency matters to drivers.|Yakıt verimliliği sürücüler için önemlidir.
+emission standard|The new emission standard is strict.|Yeni emisyon standardı sıkı.
+air quality|Air quality is poor in winter.|Hava kalitesi kışın kötü.
+noise pollution|Noise pollution harms sleep.|Gürültü kirliliği uykuya zarar verir.
+light pollution|Light pollution hides the stars.|Işık kirliliği yıldızları gizler.
+water scarcity|Water scarcity affects millions.|Su kıtlığı milyonları etkiler.
+water treatment|The water treatment plant cleans the supply.|Su arıtma tesisi şebeke suyunu temizler.
+sewage system|The sewage system is old.|Kanalizasyon sistemi eski.
+incineration|Incineration reduces waste volume.|Yakma atık hacmini azaltır.
+composting|Composting turns scraps into soil.|Kompost yapma artıkları toprağa çevirir.
+plastic ban|A plastic ban started in January.|Ocakta bir plastik yasağı başladı.
+single-use plastic|Single-use plastic pollutes the sea.|Tek kullanımlık plastik denizi kirletir.
+microplastic|Microplastics were found in fish.|Balıklarda mikroplastik bulundu.
+ocean acidification|Ocean acidification harms coral.|Okyanus asitlenmesi mercana zarar verir.
+sea level rise|Sea level rise threatens coastal cities.|Deniz seviyesi yükselmesi kıyı şehirlerini tehdit eder.
+flood barrier|A flood barrier protects the town.|Sel bariyeri kasabayı korur.
+storm surge|A storm surge hit the coast.|Bir fırtına dalgası kıyıyı vurdu.
+heat island|Cities form a heat island.|Şehirler bir ısı adası oluşturur.
+green roof|The building has a green roof.|Binanın yeşil çatısı var.
+urban farming|Urban farming brings food closer.|Kentsel tarım gıdayı yakınlaştırır.
+vertical farm|A vertical farm grows lettuce indoors.|Dikey çiftlik içeride marul yetiştirir.
+food waste|Food waste is a huge problem.|Gıda israfı büyük bir sorun.
+famine relief|Famine relief reached the region.|Kıtlık yardımı bölgeye ulaştı.
+subsistence farming|Subsistence farming feeds the family only.|Geçimlik tarım sadece aileyi doyurur.
+cash crop|Coffee is a cash crop here.|Kahve burada bir nakit üründür.
+monoculture|Monoculture weakens the soil.|Tek tip tarım toprağı zayıflatır.
+agricultural subsidy|Agricultural subsidies support farmers.|Tarım sübvansiyonları çiftçileri destekler.
+land reform|Land reform divided large estates.|Toprak reformu büyük arazileri böldü.
+rural exodus|Rural exodus emptied the villages.|Kırdan kente göç köyleri boşalttı.
+megacity|Istanbul is a megacity.|İstanbul bir dev şehirdir.
+informal settlement|An informal settlement grew near the port.|Limanın yakınında bir gecekondu bölgesi büyüdü.
+affordable housing|The city needs affordable housing.|Şehrin uygun fiyatlı konuta ihtiyacı var.
+homelessness|Homelessness increased in winter.|Evsizlik kışın arttı.
+social housing|Social housing helps low earners.|Sosyal konut düşük gelirlilere yardım eder.
+rent control|Rent control limits increases.|Kira kontrolü artışları sınırlar.
+commuter belt|Many live in the commuter belt.|Birçok kişi banliyö kuşağında yaşıyor.
+public space|Parks are valuable public spaces.|Parklar değerli kamusal alanlardır.
+pedestrianization|Pedestrianization boosted local shops.|Yayalaştırma yerel dükkanları canlandırdı.
+cycling infrastructure|Cycling infrastructure is improving.|Bisiklet altyapısı gelişiyor.
+smart city|A smart city uses sensors.|Akıllı şehir sensörler kullanır.
+big data|Big data reveals hidden patterns.|Büyük veri gizli örüntüleri ortaya çıkarır.
+internet of things|The internet of things connects devices.|Nesnelerin interneti cihazları bağlar.
+5G network|The 5G network is much faster.|5G ağı çok daha hızlı.
+data center|The data center uses lots of power.|Veri merkezi çok elektrik kullanır.
+server farm|A server farm stores the data.|Bir sunucu çiftliği verileri saklar.
+software license|Buy a software license first.|Önce bir yazılım lisansı al.
+copyright infringement|Copying music is copyright infringement.|Müzik kopyalamak telif hakkı ihlalidir.
+intellectual property|Protect your intellectual property.|Fikri mülkiyetini koru.
+royalty|The author earns a royalty on each book.|Yazar her kitaptan telif ücreti alır.
+piracy|Software piracy costs billions.|Yazılım korsanlığı milyarlara mal olur.
+digital rights|Digital rights protect users online.|Dijital haklar kullanıcıları çevrimiçi korur.
+net neutrality|Net neutrality treats all traffic equally.|Ağ tarafsızlığı tüm trafiğe eşit davranır.
+online privacy|Online privacy matters to everyone.|Çevrimiçi gizlilik herkes için önemlidir.
+facial recognition|Facial recognition unlocks the phone.|Yüz tanıma telefonun kilidini açar.
+biometrics|Biometrics verify your identity.|Biyometri kimliğini doğrular.
+deepfake|A deepfake video fooled many people.|Bir deepfake video birçok kişiyi kandırdı.
+fact-checking|Fact-checking prevents false news.|Doğrulama yanlış haberi önler.
+media literacy|Schools teach media literacy.|Okullar medya okuryazarlığı öğretir.
+echo chamber|Social media can be an echo chamber.|Sosyal medya bir yankı odası olabilir.
+filter bubble|A filter bubble limits your views.|Filtre balonu bakış açını sınırlar.
+viral content|Viral content spreads in hours.|Viral içerik saatler içinde yayılır.
+user-generated content|The site relies on user-generated content.|Site kullanıcı içeriğine dayanır.
+citizen journalism|Citizen journalism shows events live.|Vatandaş gazeteciliği olayları canlı gösterir.
+whistleblower|The whistleblower exposed the fraud.|İhbarcı yolsuzluğu ortaya çıkardı.
+investigative reporting|Investigative reporting uncovered the scandal.|Araştırmacı gazetecilik skandalı ortaya çıkardı.
+public opinion poll|A public opinion poll showed a shift.|Bir kamuoyu anketi bir kayma gösterdi.
+opinion leader|An opinion leader shaped the debate.|Bir kanaat önderi tartışmayı şekillendirdi.
+social movement|A social movement demanded change.|Bir toplumsal hareket değişim talep etti.
+grassroots|The campaign began at the grassroots.|Kampanya tabandan başladı.
+activism|Online activism is growing.|Çevrimiçi aktivizm büyüyor.
+lobbying|Lobbying influences new laws.|Lobi faaliyeti yeni yasaları etkiler.
+think tank|A think tank published the report.|Bir düşünce kuruluşu raporu yayımladı.
+nongovernmental organization|The nongovernmental organization helps refugees.|Sivil toplum kuruluşu mültecilere yardım eder.
+volunteerism|Volunteerism strengthens communities.|Gönüllülük toplulukları güçlendirir.
+civic engagement|Civic engagement improves local life.|Toplumsal katılım yerel yaşamı iyileştirir.

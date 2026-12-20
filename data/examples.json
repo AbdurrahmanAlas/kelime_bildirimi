@@ -44008,6 +44008,451 @@
   "tr": "Tüketici danışma merkezinden yardım iste.",
   "de": "Bitten Sie die Verbraucherzentrale um Hilfe."
  },
+ "birth registration": {
+  "en": "Birth registration takes place at the registry office.",
+  "tr": "Doğum kaydı nüfus müdürlüğünde yapılır.",
+  "de": "Die Geburtsanmeldung erfolgt beim Standesamt."
+ },
+ "marriage registration": {
+  "en": "We did the marriage registration in May.",
+  "tr": "Evlilik kaydını mayısta yaptık.",
+  "de": "Wir haben die Eheschließung im Mai angemeldet."
+ },
+ "name change": {
+  "en": "A name change needs an official form.",
+  "tr": "İsim değişikliği resmi bir form gerektirir.",
+  "de": "Eine Namensänderung braucht ein offizielles Formular."
+ },
+ "divorce papers": {
+  "en": "He signed the divorce papers.",
+  "tr": "Boşanma belgelerini imzaladı.",
+  "de": "Er unterschrieb die Scheidungsunterlagen."
+ },
+ "custody hearing": {
+  "en": "The custody hearing is on Thursday.",
+  "tr": "Velayet duruşması perşembe.",
+  "de": "Der Sorgerechtstermin ist am Donnerstag."
+ },
+ "court date": {
+  "en": "My court date is next month.",
+  "tr": "Duruşma tarihim gelecek ay.",
+  "de": "Mein Gerichtstermin ist nächsten Monat."
+ },
+ "lawyer fee": {
+  "en": "The lawyer fee is high.",
+  "tr": "Avukat ücreti yüksek.",
+  "de": "Das Anwaltshonorar ist hoch."
+ },
+ "legal aid": {
+  "en": "He applied for legal aid.",
+  "tr": "Adli yardım için başvurdu.",
+  "de": "Er beantragte Prozesskostenhilfe."
+ },
+ "notary appointment": {
+  "en": "The notary appointment is at ten.",
+  "tr": "Noter randevusu saat onda.",
+  "de": "Der Notartermin ist um zehn Uhr."
+ },
+ "power of attorney": {
+  "en": "She gave him a power of attorney.",
+  "tr": "Ona vekaletname verdi.",
+  "de": "Sie gab ihm eine Vollmacht."
+ },
+ "certified copy": {
+  "en": "Bring a certified copy of the certificate.",
+  "tr": "Belgenin onaylı suretini getir.",
+  "de": "Bringen Sie eine beglaubigte Kopie der Urkunde mit."
+ },
+ "apostille": {
+  "en": "The document needs an apostille.",
+  "tr": "Belge apostil gerektirir.",
+  "de": "Das Dokument braucht eine Apostille."
+ },
+ "translation certificate": {
+  "en": "A translation certificate is required.",
+  "tr": "Tercüme onayı gereklidir.",
+  "de": "Eine beglaubigte Übersetzung ist erforderlich."
+ },
+ "residence registration": {
+  "en": "Do your residence registration within two weeks.",
+  "tr": "İkamet kaydını iki hafta içinde yap.",
+  "de": "Erledige die Wohnsitzanmeldung innerhalb von zwei Wochen."
+ },
+ "deregistration": {
+  "en": "Deregistration is needed when you move abroad.",
+  "tr": "Yurtdışına taşınırken kayıt silme gerekir.",
+  "de": "Die Abmeldung ist beim Umzug ins Ausland nötig."
+ },
+ "tax identification": {
+  "en": "You get a tax identification by mail.",
+  "tr": "Vergi kimlik numaranı posta ile alırsın.",
+  "de": "Sie erhalten die Steuer-Identifikationsnummer per Post."
+ },
+ "tax office": {
+  "en": "The tax office sent a letter.",
+  "tr": "Vergi dairesi bir mektup gönderdi.",
+  "de": "Das Finanzamt hat einen Brief geschickt."
+ },
+ "tax advisor": {
+  "en": "A tax advisor prepares my return.",
+  "tr": "Bir vergi danışmanı beyannamemi hazırlar.",
+  "de": "Ein Steuerberater erstellt meine Steuererklärung."
+ },
+ "income tax return": {
+  "en": "Submit the income tax return by July.",
+  "tr": "Gelir vergisi beyannamesini temmuza kadar ver.",
+  "de": "Geben Sie die Einkommensteuererklärung bis Juli ab."
+ },
+ "church tax": {
+  "en": "Church tax is deducted from the salary.",
+  "tr": "Kilise vergisi maaştan kesilir.",
+  "de": "Die Kirchensteuer wird vom Gehalt abgezogen."
+ },
+ "broadcasting fee": {
+  "en": "Every household pays the broadcasting fee.",
+  "tr": "Her hane yayın ücreti öder.",
+  "de": "Jeder Haushalt zahlt den Rundfunkbeitrag."
+ },
+ "radio license": {
+  "en": "The old radio license was abolished.",
+  "tr": "Eski radyo ruhsatı kaldırıldı.",
+  "de": "Die alte Rundfunkgebühr wurde abgeschafft."
+ },
+ "waste fee": {
+  "en": "The waste fee is on the bill.",
+  "tr": "Çöp ücreti faturada.",
+  "de": "Die Müllgebühr steht auf der Rechnung."
+ },
+ "dog tax": {
+  "en": "You have to pay dog tax in Germany.",
+  "tr": "Almanya'da köpek vergisi ödemelisin.",
+  "de": "In Deutschland muss man Hundesteuer zahlen."
+ },
+ "property registration": {
+  "en": "Property registration takes weeks.",
+  "tr": "Tapu kaydı haftalar sürer.",
+  "de": "Die Grundbucheintragung dauert Wochen."
+ },
+ "land registry": {
+  "en": "Check the land registry for the owner.",
+  "tr": "Sahibi için tapu sicilini kontrol et.",
+  "de": "Prüfe im Grundbuchamt, wem das Grundstück gehört."
+ },
+ "building authority": {
+  "en": "The building authority approved the plans.",
+  "tr": "Yapı denetim dairesi planları onayladı.",
+  "de": "Das Bauamt genehmigte die Pläne."
+ },
+ "planning permission": {
+  "en": "We have planning permission for the extension.",
+  "tr": "Ek bina için imar iznimiz var.",
+  "de": "Wir haben die Baugenehmigung für den Anbau."
+ },
+ "neighborhood council": {
+  "en": "The neighborhood council meets monthly.",
+  "tr": "Mahalle meclisi aylık toplanır.",
+  "de": "Der Ortsbeirat trifft sich monatlich."
+ },
+ "voting card": {
+  "en": "Bring your voting card to the polling station.",
+  "tr": "Seçmen kartını sandığa getir.",
+  "de": "Bringen Sie Ihre Wahlbenachrichtigung ins Wahllokal mit."
+ },
+ "polling station": {
+  "en": "The polling station opens at eight.",
+  "tr": "Oy verme yeri sekizde açılır.",
+  "de": "Das Wahllokal öffnet um acht Uhr."
+ },
+ "postal vote": {
+  "en": "I voted by postal vote.",
+  "tr": "Posta ile oy kullandım.",
+  "de": "Ich habe per Briefwahl gewählt."
+ },
+ "citizenship application": {
+  "en": "His citizenship application was approved.",
+  "tr": "Vatandaşlık başvurusu onaylandı.",
+  "de": "Sein Einbürgerungsantrag wurde genehmigt."
+ },
+ "naturalization": {
+  "en": "Naturalization requires eight years of residence.",
+  "tr": "Vatandaşlığa geçme sekiz yıllık ikamet ister.",
+  "de": "Die Einbürgerung setzt acht Jahre Aufenthalt voraus."
+ },
+ "dual citizenship": {
+  "en": "Dual citizenship is now allowed.",
+  "tr": "Çifte vatandaşlığa artık izin veriliyor.",
+  "de": "Die doppelte Staatsbürgerschaft ist jetzt erlaubt."
+ },
+ "passport renewal": {
+  "en": "Passport renewal takes four weeks.",
+  "tr": "Pasaport yenileme dört hafta sürer.",
+  "de": "Die Passverlängerung dauert vier Wochen."
+ },
+ "identity card": {
+  "en": "Show your identity card, please.",
+  "tr": "Lütfen kimlik kartını göster.",
+  "de": "Zeigen Sie bitte Ihren Personalausweis."
+ },
+ "id photo": {
+  "en": "You need an ID photo for the form.",
+  "tr": "Form için vesikalık fotoğraf lazım.",
+  "de": "Für das Formular brauchen Sie ein Passfoto."
+ },
+ "appointment booking": {
+  "en": "Appointment booking is online only.",
+  "tr": "Randevu alma sadece çevrimiçi.",
+  "de": "Die Terminvereinbarung ist nur online möglich."
+ },
+ "queue number": {
+  "en": "Take a queue number at the entrance.",
+  "tr": "Girişte bir sıra numarası al.",
+  "de": "Ziehen Sie am Eingang eine Wartenummer."
+ },
+ "counter number": {
+  "en": "Go to counter number five.",
+  "tr": "Beş numaralı gişeye gidin.",
+  "de": "Gehen Sie zu Schalter fünf."
+ },
+ "form to fill in": {
+  "en": "This is the form to fill in.",
+  "tr": "Bu doldurulacak form.",
+  "de": "Das ist das auszufüllende Formular."
+ },
+ "signature": {
+  "en": "Your signature is missing.",
+  "tr": "İmzan eksik.",
+  "de": "Ihre Unterschrift fehlt."
+ },
+ "official seal": {
+  "en": "The letter bears the official seal.",
+  "tr": "Mektupta resmi mühür var.",
+  "de": "Der Brief trägt das Dienstsiegel."
+ },
+ "processing time": {
+  "en": "The processing time is six weeks.",
+  "tr": "İşlem süresi altı hafta.",
+  "de": "Die Bearbeitungszeit beträgt sechs Wochen."
+ },
+ "application fee": {
+  "en": "The application fee is 80 euros.",
+  "tr": "Başvuru ücreti 80 euro.",
+  "de": "Die Antragsgebühr beträgt 80 Euro."
+ },
+ "rejection letter": {
+  "en": "He received a rejection letter.",
+  "tr": "Ret mektubu aldı.",
+  "de": "Er erhielt einen Ablehnungsbescheid."
+ },
+ "appeal period": {
+  "en": "The appeal period is one month.",
+  "tr": "İtiraz süresi bir ay.",
+  "de": "Die Widerspruchsfrist beträgt einen Monat."
+ },
+ "deadline reminder": {
+  "en": "I got a deadline reminder by mail.",
+  "tr": "Posta ile süre hatırlatması aldım.",
+  "de": "Ich bekam eine Fristerinnerung per Post."
+ },
+ "reminder fee": {
+  "en": "A reminder fee was added.",
+  "tr": "Bir hatırlatma ücreti eklendi.",
+  "de": "Eine Mahngebühr wurde aufgeschlagen."
+ },
+ "payment reminder": {
+  "en": "We sent a payment reminder.",
+  "tr": "Bir ödeme hatırlatması gönderdik.",
+  "de": "Wir haben eine Zahlungserinnerung geschickt."
+ },
+ "final notice": {
+  "en": "This is the final notice.",
+  "tr": "Bu son ihtardır.",
+  "de": "Dies ist die letzte Mahnung."
+ },
+ "debt collection": {
+  "en": "The debt went to debt collection.",
+  "tr": "Borç tahsile devredildi.",
+  "de": "Die Schuld ging ans Inkasso."
+ },
+ "credit check": {
+  "en": "The bank did a credit check.",
+  "tr": "Banka kredi sorgulaması yaptı.",
+  "de": "Die Bank führte eine Bonitätsprüfung durch."
+ },
+ "credit agency": {
+  "en": "The credit agency stores your data.",
+  "tr": "Kredi kayıt bürosu verilerini saklar.",
+  "de": "Die Auskunftei speichert Ihre Daten."
+ },
+ "bank transfer": {
+  "en": "Pay by bank transfer.",
+  "tr": "Havale ile öde.",
+  "de": "Zahlen Sie per Überweisung."
+ },
+ "direct debit mandate": {
+  "en": "I signed a direct debit mandate.",
+  "tr": "Otomatik ödeme talimatı imzaladım.",
+  "de": "Ich habe ein SEPA-Lastschriftmandat unterschrieben."
+ },
+ "overdraft fee": {
+  "en": "An overdraft fee was charged.",
+  "tr": "Hesap açığı ücreti kesildi.",
+  "de": "Es wurde eine Überziehungsgebühr berechnet."
+ },
+ "fixed deposit": {
+  "en": "She put her money in a fixed deposit.",
+  "tr": "Parasını vadeli mevduata koydu.",
+  "de": "Sie legte ihr Geld als Festgeld an."
+ },
+ "building society": {
+  "en": "A building society offers cheap loans.",
+  "tr": "Konut tasarruf bankası ucuz kredi sunar.",
+  "de": "Eine Bausparkasse bietet günstige Kredite."
+ },
+ "home loan": {
+  "en": "They took out a home loan.",
+  "tr": "Konut kredisi çektiler.",
+  "de": "Sie nahmen einen Immobilienkredit auf."
+ },
+ "repayment plan": {
+  "en": "Ask for a repayment plan.",
+  "tr": "Bir geri ödeme planı iste.",
+  "de": "Fordern Sie einen Tilgungsplan an."
+ },
+ "liability insurance": {
+  "en": "Everyone should have liability insurance.",
+  "tr": "Herkesin sorumluluk sigortası olmalı.",
+  "de": "Jeder sollte eine Haftpflichtversicherung haben."
+ },
+ "household insurance": {
+  "en": "Household insurance covers theft.",
+  "tr": "Ev eşyası sigortası hırsızlığı karşılar.",
+  "de": "Die Hausratversicherung deckt Diebstahl ab."
+ },
+ "car insurance": {
+  "en": "Car insurance is mandatory.",
+  "tr": "Araç sigortası zorunludur.",
+  "de": "Eine Kfz-Versicherung ist Pflicht."
+ },
+ "legal protection insurance": {
+  "en": "Legal protection insurance pays lawyers.",
+  "tr": "Hukuki koruma sigortası avukat masrafını öder.",
+  "de": "Die Rechtsschutzversicherung zahlt Anwälte."
+ },
+ "accident insurance": {
+  "en": "Accident insurance covers injuries.",
+  "tr": "Kaza sigortası yaralanmaları karşılar.",
+  "de": "Die Unfallversicherung deckt Verletzungen ab."
+ },
+ "disability insurance": {
+  "en": "Disability insurance protects your income.",
+  "tr": "İş göremezlik sigortası gelirini korur.",
+  "de": "Die Berufsunfähigkeitsversicherung schützt Ihr Einkommen."
+ },
+ "life insurance": {
+  "en": "He took out life insurance.",
+  "tr": "Hayat sigortası yaptırdı.",
+  "de": "Er schloss eine Lebensversicherung ab."
+ },
+ "pension insurance": {
+  "en": "Pension insurance is compulsory.",
+  "tr": "Emeklilik sigortası zorunludur.",
+  "de": "Die Rentenversicherung ist Pflicht."
+ },
+ "damage report": {
+  "en": "File a damage report within a week.",
+  "tr": "Bir hafta içinde hasar raporu ver.",
+  "de": "Reichen Sie die Schadensmeldung innerhalb einer Woche ein."
+ },
+ "insurance claim": {
+  "en": "The insurance claim was accepted.",
+  "tr": "Sigorta tazminat talebi kabul edildi.",
+  "de": "Der Versicherungsanspruch wurde anerkannt."
+ },
+ "deductible amount": {
+  "en": "The deductible amount is 150 euros.",
+  "tr": "Muafiyet tutarı 150 euro.",
+  "de": "Der Selbstbehalt beträgt 150 Euro."
+ },
+ "sick pay": {
+  "en": "Sick pay starts after six weeks.",
+  "tr": "Hastalık ödeneği altı hafta sonra başlar.",
+  "de": "Das Krankengeld beginnt nach sechs Wochen."
+ },
+ "unemployment insurance": {
+  "en": "Unemployment insurance supports you after a layoff.",
+  "tr": "İşsizlik sigortası işten çıkarıldıktan sonra seni destekler.",
+  "de": "Die Arbeitslosenversicherung unterstützt Sie nach einer Kündigung."
+ },
+ "job seeker": {
+  "en": "Job seekers register at the agency.",
+  "tr": "İş arayanlar kuruma kaydolur.",
+  "de": "Arbeitssuchende melden sich bei der Agentur."
+ },
+ "reintegration": {
+  "en": "Reintegration into work took time.",
+  "tr": "İşe yeniden entegrasyon zaman aldı.",
+  "de": "Die Wiedereingliederung in die Arbeit dauerte."
+ },
+ "retraining": {
+  "en": "He chose retraining as a nurse.",
+  "tr": "Hemşire olarak yeniden eğitimi seçti.",
+  "de": "Er wählte eine Umschulung zum Krankenpfleger."
+ },
+ "language certificate b1": {
+  "en": "You need a language certificate B1.",
+  "tr": "B1 dil sertifikasına ihtiyacın var.",
+  "de": "Sie brauchen ein Sprachzertifikat B1."
+ },
+ "language certificate b2": {
+  "en": "The university asks for a language certificate B2.",
+  "tr": "Üniversite B2 dil sertifikası istiyor.",
+  "de": "Die Universität verlangt ein Sprachzertifikat B2."
+ },
+ "university admission": {
+  "en": "University admission depends on grades.",
+  "tr": "Üniversite kabulü notlara bağlı.",
+  "de": "Die Zulassung zur Universität hängt von den Noten ab."
+ },
+ "application deadline": {
+  "en": "The application deadline is July 15th.",
+  "tr": "Başvuru son tarihi 15 Temmuz.",
+  "de": "Die Bewerbungsfrist endet am 15. Juli."
+ },
+ "enrollment fee": {
+  "en": "The enrollment fee is low.",
+  "tr": "Kayıt ücreti düşük.",
+  "de": "Die Einschreibegebühr ist niedrig."
+ },
+ "semester contribution": {
+  "en": "The semester contribution includes a ticket.",
+  "tr": "Dönem katkı payı bilet içerir.",
+  "de": "Der Semesterbeitrag beinhaltet ein Ticket."
+ },
+ "semester ticket": {
+  "en": "With a semester ticket you travel for free.",
+  "tr": "Dönemlik bilet ile ücretsiz seyahat edersin.",
+  "de": "Mit dem Semesterticket fährst du kostenlos."
+ },
+ "student id": {
+  "en": "Show your student ID at the entrance.",
+  "tr": "Girişte öğrenci kimliğini göster.",
+  "de": "Zeigen Sie am Eingang Ihren Studentenausweis."
+ },
+ "lecture schedule": {
+  "en": "Check the lecture schedule online.",
+  "tr": "Ders programına çevrimiçi bak.",
+  "de": "Sieh dir den Vorlesungsplan online an."
+ },
+ "seminar room": {
+  "en": "The seminar room is on the third floor.",
+  "tr": "Seminer odası üçüncü katta.",
+  "de": "Der Seminarraum liegt im dritten Stock."
+ },
+ "thesis supervisor": {
+  "en": "My thesis supervisor is very helpful.",
+  "tr": "Tez danışmanım çok yardımsever.",
+  "de": "Mein Betreuer der Abschlussarbeit ist sehr hilfsbereit."
+ },
  "abroad": {
   "en": "She studied abroad for two years.",
   "tr": "İki yıl yurt dışında okudu.",
@@ -48268,6 +48713,426 @@
   "tr": "Mikroskobun büyütmesi yüksek.",
   "de": "Das Mikroskop hat eine starke Vergrößerung."
  },
+ "brain drain": {
+  "en": "The country suffers from brain drain.",
+  "tr": "Ülke beyin göçünden zarar görüyor.",
+  "de": "Das Land leidet unter dem Brain-Drain."
+ },
+ "aging society": {
+  "en": "An aging society needs more care workers.",
+  "tr": "Yaşlanan toplum daha çok bakım çalışanına ihtiyaç duyar.",
+  "de": "Eine alternde Gesellschaft braucht mehr Pflegekräfte."
+ },
+ "life expectancy gap": {
+  "en": "A life expectancy gap exists between regions.",
+  "tr": "Bölgeler arasında yaşam süresi farkı var.",
+  "de": "Zwischen den Regionen besteht eine Lebenserwartungslücke."
+ },
+ "public transport system": {
+  "en": "The city has a good public transport system.",
+  "tr": "Şehrin iyi bir toplu taşıma sistemi var.",
+  "de": "Die Stadt hat ein gutes öffentliches Verkehrssystem."
+ },
+ "traffic congestion": {
+  "en": "Traffic congestion wastes time.",
+  "tr": "Trafik sıkışıklığı zaman kaybettirir.",
+  "de": "Verkehrsstau verschwendet Zeit."
+ },
+ "carpooling": {
+  "en": "Carpooling cuts costs.",
+  "tr": "Araç paylaşımı masrafı azaltır.",
+  "de": "Fahrgemeinschaften senken die Kosten."
+ },
+ "congestion charge": {
+  "en": "London has a congestion charge.",
+  "tr": "Londra'da trafik sıkışıklığı ücreti var.",
+  "de": "London erhebt eine Citymaut."
+ },
+ "charging station": {
+  "en": "There is a charging station nearby.",
+  "tr": "Yakında bir şarj istasyonu var.",
+  "de": "In der Nähe gibt es eine Ladestation."
+ },
+ "hybrid car": {
+  "en": "A hybrid car uses less fuel.",
+  "tr": "Hibrit araba daha az yakıt kullanır.",
+  "de": "Ein Hybridauto verbraucht weniger Kraftstoff."
+ },
+ "fuel efficiency": {
+  "en": "Fuel efficiency matters to drivers.",
+  "tr": "Yakıt verimliliği sürücüler için önemlidir.",
+  "de": "Kraftstoffeffizienz ist Fahrern wichtig."
+ },
+ "emission standard": {
+  "en": "The new emission standard is strict.",
+  "tr": "Yeni emisyon standardı sıkı.",
+  "de": "Die neue Abgasnorm ist streng."
+ },
+ "air quality": {
+  "en": "Air quality is poor in winter.",
+  "tr": "Hava kalitesi kışın kötü.",
+  "de": "Die Luftqualität ist im Winter schlecht."
+ },
+ "noise pollution": {
+  "en": "Noise pollution harms sleep.",
+  "tr": "Gürültü kirliliği uykuya zarar verir.",
+  "de": "Lärmbelastung schadet dem Schlaf."
+ },
+ "light pollution": {
+  "en": "Light pollution hides the stars.",
+  "tr": "Işık kirliliği yıldızları gizler.",
+  "de": "Lichtverschmutzung verdeckt die Sterne."
+ },
+ "water scarcity": {
+  "en": "Water scarcity affects millions.",
+  "tr": "Su kıtlığı milyonları etkiler.",
+  "de": "Wasserknappheit betrifft Millionen."
+ },
+ "water treatment": {
+  "en": "The water treatment plant cleans the supply.",
+  "tr": "Su arıtma tesisi şebeke suyunu temizler.",
+  "de": "Die Wasseraufbereitungsanlage reinigt das Wasser."
+ },
+ "sewage system": {
+  "en": "The sewage system is old.",
+  "tr": "Kanalizasyon sistemi eski.",
+  "de": "Das Abwassersystem ist alt."
+ },
+ "incineration": {
+  "en": "Incineration reduces waste volume.",
+  "tr": "Yakma atık hacmini azaltır.",
+  "de": "Die Müllverbrennung verringert das Abfallvolumen."
+ },
+ "composting": {
+  "en": "Composting turns scraps into soil.",
+  "tr": "Kompost yapma artıkları toprağa çevirir.",
+  "de": "Kompostierung macht aus Resten Erde."
+ },
+ "plastic ban": {
+  "en": "A plastic ban started in January.",
+  "tr": "Ocakta bir plastik yasağı başladı.",
+  "de": "Im Januar trat ein Plastikverbot in Kraft."
+ },
+ "single-use plastic": {
+  "en": "Single-use plastic pollutes the sea.",
+  "tr": "Tek kullanımlık plastik denizi kirletir.",
+  "de": "Einwegplastik verschmutzt das Meer."
+ },
+ "microplastic": {
+  "en": "Microplastics were found in fish.",
+  "tr": "Balıklarda mikroplastik bulundu.",
+  "de": "In Fischen wurde Mikroplastik gefunden."
+ },
+ "ocean acidification": {
+  "en": "Ocean acidification harms coral.",
+  "tr": "Okyanus asitlenmesi mercana zarar verir.",
+  "de": "Die Ozeanversauerung schadet Korallen."
+ },
+ "sea level rise": {
+  "en": "Sea level rise threatens coastal cities.",
+  "tr": "Deniz seviyesi yükselmesi kıyı şehirlerini tehdit eder.",
+  "de": "Der Meeresspiegelanstieg bedroht Küstenstädte."
+ },
+ "flood barrier": {
+  "en": "A flood barrier protects the town.",
+  "tr": "Sel bariyeri kasabayı korur.",
+  "de": "Eine Flutschutzwand schützt die Stadt."
+ },
+ "storm surge": {
+  "en": "A storm surge hit the coast.",
+  "tr": "Bir fırtına dalgası kıyıyı vurdu.",
+  "de": "Eine Sturmflut traf die Küste."
+ },
+ "heat island": {
+  "en": "Cities form a heat island.",
+  "tr": "Şehirler bir ısı adası oluşturur.",
+  "de": "Städte bilden eine Wärmeinsel."
+ },
+ "green roof": {
+  "en": "The building has a green roof.",
+  "tr": "Binanın yeşil çatısı var.",
+  "de": "Das Gebäude hat ein Gründach."
+ },
+ "urban farming": {
+  "en": "Urban farming brings food closer.",
+  "tr": "Kentsel tarım gıdayı yakınlaştırır.",
+  "de": "Urbane Landwirtschaft bringt Lebensmittel näher."
+ },
+ "vertical farm": {
+  "en": "A vertical farm grows lettuce indoors.",
+  "tr": "Dikey çiftlik içeride marul yetiştirir.",
+  "de": "Eine vertikale Farm baut drinnen Salat an."
+ },
+ "food waste": {
+  "en": "Food waste is a huge problem.",
+  "tr": "Gıda israfı büyük bir sorun.",
+  "de": "Lebensmittelverschwendung ist ein großes Problem."
+ },
+ "famine relief": {
+  "en": "Famine relief reached the region.",
+  "tr": "Kıtlık yardımı bölgeye ulaştı.",
+  "de": "Die Hungerhilfe erreichte die Region."
+ },
+ "subsistence farming": {
+  "en": "Subsistence farming feeds the family only.",
+  "tr": "Geçimlik tarım sadece aileyi doyurur.",
+  "de": "Subsistenzwirtschaft ernährt nur die Familie."
+ },
+ "cash crop": {
+  "en": "Coffee is a cash crop here.",
+  "tr": "Kahve burada bir nakit üründür.",
+  "de": "Kaffee ist hier eine Verkaufsfrucht."
+ },
+ "monoculture": {
+  "en": "Monoculture weakens the soil.",
+  "tr": "Tek tip tarım toprağı zayıflatır.",
+  "de": "Monokultur schwächt den Boden."
+ },
+ "agricultural subsidy": {
+  "en": "Agricultural subsidies support farmers.",
+  "tr": "Tarım sübvansiyonları çiftçileri destekler.",
+  "de": "Agrarsubventionen unterstützen Landwirte."
+ },
+ "land reform": {
+  "en": "Land reform divided large estates.",
+  "tr": "Toprak reformu büyük arazileri böldü.",
+  "de": "Die Bodenreform teilte große Güter auf."
+ },
+ "rural exodus": {
+  "en": "Rural exodus emptied the villages.",
+  "tr": "Kırdan kente göç köyleri boşalttı.",
+  "de": "Die Landflucht leerte die Dörfer."
+ },
+ "megacity": {
+  "en": "Istanbul is a megacity.",
+  "tr": "İstanbul bir dev şehirdir.",
+  "de": "Istanbul ist eine Megastadt."
+ },
+ "informal settlement": {
+  "en": "An informal settlement grew near the port.",
+  "tr": "Limanın yakınında bir gecekondu bölgesi büyüdü.",
+  "de": "Nahe dem Hafen wuchs eine informelle Siedlung."
+ },
+ "affordable housing": {
+  "en": "The city needs affordable housing.",
+  "tr": "Şehrin uygun fiyatlı konuta ihtiyacı var.",
+  "de": "Die Stadt braucht bezahlbaren Wohnraum."
+ },
+ "homelessness": {
+  "en": "Homelessness increased in winter.",
+  "tr": "Evsizlik kışın arttı.",
+  "de": "Die Obdachlosigkeit nahm im Winter zu."
+ },
+ "social housing": {
+  "en": "Social housing helps low earners.",
+  "tr": "Sosyal konut düşük gelirlilere yardım eder.",
+  "de": "Sozialwohnungen helfen Geringverdienern."
+ },
+ "rent control": {
+  "en": "Rent control limits increases.",
+  "tr": "Kira kontrolü artışları sınırlar.",
+  "de": "Die Mietpreisbremse begrenzt Erhöhungen."
+ },
+ "commuter belt": {
+  "en": "Many live in the commuter belt.",
+  "tr": "Birçok kişi banliyö kuşağında yaşıyor.",
+  "de": "Viele leben im Pendlergürtel."
+ },
+ "public space": {
+  "en": "Parks are valuable public spaces.",
+  "tr": "Parklar değerli kamusal alanlardır.",
+  "de": "Parks sind wertvolle öffentliche Räume."
+ },
+ "pedestrianization": {
+  "en": "Pedestrianization boosted local shops.",
+  "tr": "Yayalaştırma yerel dükkanları canlandırdı.",
+  "de": "Die Schaffung von Fußgängerzonen belebte lokale Läden."
+ },
+ "cycling infrastructure": {
+  "en": "Cycling infrastructure is improving.",
+  "tr": "Bisiklet altyapısı gelişiyor.",
+  "de": "Die Radinfrastruktur verbessert sich."
+ },
+ "smart city": {
+  "en": "A smart city uses sensors.",
+  "tr": "Akıllı şehir sensörler kullanır.",
+  "de": "Eine Smart City nutzt Sensoren."
+ },
+ "big data": {
+  "en": "Big data reveals hidden patterns.",
+  "tr": "Büyük veri gizli örüntüleri ortaya çıkarır.",
+  "de": "Big Data enthüllt verborgene Muster."
+ },
+ "internet of things": {
+  "en": "The internet of things connects devices.",
+  "tr": "Nesnelerin interneti cihazları bağlar.",
+  "de": "Das Internet der Dinge verbindet Geräte."
+ },
+ "5g network": {
+  "en": "The 5G network is much faster.",
+  "tr": "5G ağı çok daha hızlı.",
+  "de": "Das 5G-Netz ist viel schneller."
+ },
+ "data center": {
+  "en": "The data center uses lots of power.",
+  "tr": "Veri merkezi çok elektrik kullanır.",
+  "de": "Das Rechenzentrum verbraucht viel Strom."
+ },
+ "server farm": {
+  "en": "A server farm stores the data.",
+  "tr": "Bir sunucu çiftliği verileri saklar.",
+  "de": "Eine Serverfarm speichert die Daten."
+ },
+ "software license": {
+  "en": "Buy a software license first.",
+  "tr": "Önce bir yazılım lisansı al.",
+  "de": "Kaufe zuerst eine Softwarelizenz."
+ },
+ "copyright infringement": {
+  "en": "Copying music is copyright infringement.",
+  "tr": "Müzik kopyalamak telif hakkı ihlalidir.",
+  "de": "Musik zu kopieren ist eine Urheberrechtsverletzung."
+ },
+ "intellectual property": {
+  "en": "Protect your intellectual property.",
+  "tr": "Fikri mülkiyetini koru.",
+  "de": "Schütze dein geistiges Eigentum."
+ },
+ "royalty": {
+  "en": "The author earns a royalty on each book.",
+  "tr": "Yazar her kitaptan telif ücreti alır.",
+  "de": "Der Autor erhält für jedes Buch eine Tantieme."
+ },
+ "piracy": {
+  "en": "Software piracy costs billions.",
+  "tr": "Yazılım korsanlığı milyarlara mal olur.",
+  "de": "Softwarepiraterie kostet Milliarden."
+ },
+ "digital rights": {
+  "en": "Digital rights protect users online.",
+  "tr": "Dijital haklar kullanıcıları çevrimiçi korur.",
+  "de": "Digitale Rechte schützen Nutzer im Netz."
+ },
+ "net neutrality": {
+  "en": "Net neutrality treats all traffic equally.",
+  "tr": "Ağ tarafsızlığı tüm trafiğe eşit davranır.",
+  "de": "Netzneutralität behandelt jeden Datenverkehr gleich."
+ },
+ "online privacy": {
+  "en": "Online privacy matters to everyone.",
+  "tr": "Çevrimiçi gizlilik herkes için önemlidir.",
+  "de": "Online-Privatsphäre ist für alle wichtig."
+ },
+ "facial recognition": {
+  "en": "Facial recognition unlocks the phone.",
+  "tr": "Yüz tanıma telefonun kilidini açar.",
+  "de": "Die Gesichtserkennung entsperrt das Telefon."
+ },
+ "biometrics": {
+  "en": "Biometrics verify your identity.",
+  "tr": "Biyometri kimliğini doğrular.",
+  "de": "Biometrie überprüft Ihre Identität."
+ },
+ "deepfake": {
+  "en": "A deepfake video fooled many people.",
+  "tr": "Bir deepfake video birçok kişiyi kandırdı.",
+  "de": "Ein Deepfake-Video täuschte viele Menschen."
+ },
+ "fact-checking": {
+  "en": "Fact-checking prevents false news.",
+  "tr": "Doğrulama yanlış haberi önler.",
+  "de": "Faktenchecks verhindern Falschmeldungen."
+ },
+ "media literacy": {
+  "en": "Schools teach media literacy.",
+  "tr": "Okullar medya okuryazarlığı öğretir.",
+  "de": "Schulen vermitteln Medienkompetenz."
+ },
+ "echo chamber": {
+  "en": "Social media can be an echo chamber.",
+  "tr": "Sosyal medya bir yankı odası olabilir.",
+  "de": "Soziale Medien können eine Echokammer sein."
+ },
+ "filter bubble": {
+  "en": "A filter bubble limits your views.",
+  "tr": "Filtre balonu bakış açını sınırlar.",
+  "de": "Eine Filterblase begrenzt deine Sichtweise."
+ },
+ "viral content": {
+  "en": "Viral content spreads in hours.",
+  "tr": "Viral içerik saatler içinde yayılır.",
+  "de": "Virale Inhalte verbreiten sich in Stunden."
+ },
+ "user-generated content": {
+  "en": "The site relies on user-generated content.",
+  "tr": "Site kullanıcı içeriğine dayanır.",
+  "de": "Die Seite lebt von nutzergenerierten Inhalten."
+ },
+ "citizen journalism": {
+  "en": "Citizen journalism shows events live.",
+  "tr": "Vatandaş gazeteciliği olayları canlı gösterir.",
+  "de": "Bürgerjournalismus zeigt Ereignisse live."
+ },
+ "whistleblower": {
+  "en": "The whistleblower exposed the fraud.",
+  "tr": "İhbarcı yolsuzluğu ortaya çıkardı.",
+  "de": "Der Whistleblower deckte den Betrug auf."
+ },
+ "investigative reporting": {
+  "en": "Investigative reporting uncovered the scandal.",
+  "tr": "Araştırmacı gazetecilik skandalı ortaya çıkardı.",
+  "de": "Investigativer Journalismus deckte den Skandal auf."
+ },
+ "public opinion poll": {
+  "en": "A public opinion poll showed a shift.",
+  "tr": "Bir kamuoyu anketi bir kayma gösterdi.",
+  "de": "Eine Meinungsumfrage zeigte eine Verschiebung."
+ },
+ "opinion leader": {
+  "en": "An opinion leader shaped the debate.",
+  "tr": "Bir kanaat önderi tartışmayı şekillendirdi.",
+  "de": "Ein Meinungsführer prägte die Debatte."
+ },
+ "social movement": {
+  "en": "A social movement demanded change.",
+  "tr": "Bir toplumsal hareket değişim talep etti.",
+  "de": "Eine soziale Bewegung forderte Veränderung."
+ },
+ "grassroots": {
+  "en": "The campaign began at the grassroots.",
+  "tr": "Kampanya tabandan başladı.",
+  "de": "Die Kampagne begann an der Basis."
+ },
+ "activism": {
+  "en": "Online activism is growing.",
+  "tr": "Çevrimiçi aktivizm büyüyor.",
+  "de": "Der Online-Aktivismus wächst."
+ },
+ "lobbying": {
+  "en": "Lobbying influences new laws.",
+  "tr": "Lobi faaliyeti yeni yasaları etkiler.",
+  "de": "Lobbyarbeit beeinflusst neue Gesetze."
+ },
+ "think tank": {
+  "en": "A think tank published the report.",
+  "tr": "Bir düşünce kuruluşu raporu yayımladı.",
+  "de": "Eine Denkfabrik veröffentlichte den Bericht."
+ },
+ "nongovernmental organization": {
+  "en": "The nongovernmental organization helps refugees.",
+  "tr": "Sivil toplum kuruluşu mültecilere yardım eder.",
+  "de": "Die Nichtregierungsorganisation hilft Flüchtlingen."
+ },
+ "volunteerism": {
+  "en": "Volunteerism strengthens communities.",
+  "tr": "Gönüllülük toplulukları güçlendirir.",
+  "de": "Ehrenamt stärkt Gemeinschaften."
+ },
+ "civic engagement": {
+  "en": "Civic engagement improves local life.",
+  "tr": "Toplumsal katılım yerel yaşamı iyileştirir.",
+  "de": "Bürgerschaftliches Engagement verbessert das lokale Leben."
+ },
  "conference call": {
   "en": "We have a conference call at ten.",
   "tr": "Saat onda telekonferansımız var.",
@@ -49282,6 +50147,466 @@
   "en": "Would you like the receipt by email?",
   "tr": "Fişi e-postayla ister misiniz?",
   "de": "Möchten Sie den Beleg per E-Mail?"
+ },
+ "agenda setting": {
+  "en": "Agenda setting comes before the meeting.",
+  "tr": "Gündem belirleme toplantıdan önce gelir.",
+  "de": "Die Festlegung der Tagesordnung kommt vor der Sitzung."
+ },
+ "action plan": {
+  "en": "We need a clear action plan.",
+  "tr": "Net bir eylem planına ihtiyacımız var.",
+  "de": "Wir brauchen einen klaren Aktionsplan."
+ },
+ "follow-up meeting": {
+  "en": "A follow-up meeting is on Friday.",
+  "tr": "Takip toplantısı cuma günü.",
+  "de": "Ein Folgetermin ist am Freitag."
+ },
+ "brainstorming session": {
+  "en": "Join the brainstorming session at three.",
+  "tr": "Saat üçteki beyin fırtınası oturumuna katıl.",
+  "de": "Nimm um drei an der Brainstorming-Sitzung teil."
+ },
+ "status update": {
+  "en": "Please send a status update.",
+  "tr": "Lütfen bir durum güncellemesi gönderin.",
+  "de": "Bitte schicken Sie ein Statusupdate."
+ },
+ "progress report": {
+  "en": "The progress report is due Monday.",
+  "tr": "İlerleme raporu pazartesi teslim.",
+  "de": "Der Fortschrittsbericht ist Montag fällig."
+ },
+ "performance indicator": {
+  "en": "Sales is a key performance indicator.",
+  "tr": "Satış önemli bir performans göstergesidir.",
+  "de": "Der Umsatz ist eine wichtige Leistungskennzahl."
+ },
+ "key figure": {
+  "en": "Check the key figures in the report.",
+  "tr": "Rapordaki temel rakamlara bak.",
+  "de": "Prüfe die Kennzahlen im Bericht."
+ },
+ "market segment": {
+  "en": "We target a young market segment.",
+  "tr": "Genç bir pazar bölümünü hedefliyoruz.",
+  "de": "Wir zielen auf ein junges Marktsegment."
+ },
+ "niche market": {
+  "en": "They serve a niche market.",
+  "tr": "Niş bir pazara hizmet veriyorlar.",
+  "de": "Sie bedienen einen Nischenmarkt."
+ },
+ "customer base": {
+  "en": "Our customer base is growing.",
+  "tr": "Müşteri tabanımız büyüyor.",
+  "de": "Unser Kundenstamm wächst."
+ },
+ "customer retention": {
+  "en": "Customer retention is cheaper than acquisition.",
+  "tr": "Müşteriyi elde tutmak yeni müşteri bulmaktan ucuz.",
+  "de": "Kundenbindung ist günstiger als Neukundengewinnung."
+ },
+ "customer acquisition": {
+  "en": "Customer acquisition costs are rising.",
+  "tr": "Müşteri kazanım maliyetleri artıyor.",
+  "de": "Die Kosten der Kundengewinnung steigen."
+ },
+ "lead generation": {
+  "en": "Lead generation starts with a good website.",
+  "tr": "Potansiyel müşteri bulma iyi bir web sitesiyle başlar.",
+  "de": "Lead-Generierung beginnt mit einer guten Website."
+ },
+ "sales funnel": {
+  "en": "Optimize every step of the sales funnel.",
+  "tr": "Satış hunisinin her adımını iyileştir.",
+  "de": "Optimiere jeden Schritt des Verkaufstrichters."
+ },
+ "click-through rate": {
+  "en": "The click-through rate doubled.",
+  "tr": "Tıklama oranı iki katına çıktı.",
+  "de": "Die Klickrate hat sich verdoppelt."
+ },
+ "return on investment": {
+  "en": "The return on investment was high.",
+  "tr": "Yatırım getirisi yüksekti.",
+  "de": "Die Kapitalrendite war hoch."
+ },
+ "cost-benefit analysis": {
+  "en": "We ran a cost-benefit analysis.",
+  "tr": "Bir maliyet-fayda analizi yaptık.",
+  "de": "Wir führten eine Kosten-Nutzen-Analyse durch."
+ },
+ "risk assessment": {
+  "en": "A risk assessment is required.",
+  "tr": "Risk değerlendirmesi gereklidir.",
+  "de": "Eine Risikobewertung ist erforderlich."
+ },
+ "contingency plan": {
+  "en": "Prepare a contingency plan.",
+  "tr": "Bir acil durum planı hazırla.",
+  "de": "Bereite einen Notfallplan vor."
+ },
+ "business continuity": {
+  "en": "Business continuity was tested.",
+  "tr": "İş sürekliliği test edildi.",
+  "de": "Die Geschäftskontinuität wurde getestet."
+ },
+ "due diligence": {
+  "en": "Due diligence took six weeks.",
+  "tr": "Detaylı inceleme altı hafta sürdü.",
+  "de": "Die Sorgfaltsprüfung dauerte sechs Wochen."
+ },
+ "regulatory approval": {
+  "en": "The product awaits regulatory approval.",
+  "tr": "Ürün yasal onayı bekliyor.",
+  "de": "Das Produkt wartet auf die behördliche Genehmigung."
+ },
+ "license fee": {
+  "en": "The license fee is paid yearly.",
+  "tr": "Lisans ücreti yıllık ödenir.",
+  "de": "Die Lizenzgebühr wird jährlich gezahlt."
+ },
+ "patent application": {
+  "en": "We filed a patent application.",
+  "tr": "Bir patent başvurusu yaptık.",
+  "de": "Wir haben eine Patentanmeldung eingereicht."
+ },
+ "product recall": {
+  "en": "The firm announced a product recall.",
+  "tr": "Firma bir ürün geri çağırma duyurdu.",
+  "de": "Die Firma kündigte einen Rückruf an."
+ },
+ "quality control": {
+  "en": "Quality control checks every batch.",
+  "tr": "Kalite kontrol her partiyi denetler.",
+  "de": "Die Qualitätskontrolle prüft jede Charge."
+ },
+ "quality assurance": {
+  "en": "She works in quality assurance.",
+  "tr": "Kalite güvencesinde çalışıyor.",
+  "de": "Sie arbeitet in der Qualitätssicherung."
+ },
+ "defect": {
+  "en": "The product has a defect.",
+  "tr": "Ürünün bir kusuru var.",
+  "de": "Das Produkt hat einen Defekt."
+ },
+ "production line": {
+  "en": "The production line stopped.",
+  "tr": "Üretim hattı durdu.",
+  "de": "Die Produktionslinie stand still."
+ },
+ "shift supervisor": {
+  "en": "The shift supervisor signs the report.",
+  "tr": "Vardiya amiri raporu imzalar.",
+  "de": "Der Schichtleiter unterschreibt den Bericht."
+ },
+ "factory floor": {
+  "en": "He walked across the factory floor.",
+  "tr": "Fabrika zemininde yürüdü.",
+  "de": "Er ging durch die Produktionshalle."
+ },
+ "maintenance schedule": {
+  "en": "Follow the maintenance schedule.",
+  "tr": "Bakım programına uy.",
+  "de": "Halte dich an den Wartungsplan."
+ },
+ "spare parts": {
+  "en": "We keep spare parts in stock.",
+  "tr": "Stokta yedek parça tutarız.",
+  "de": "Wir halten Ersatzteile auf Lager."
+ },
+ "machinery": {
+  "en": "The machinery is old.",
+  "tr": "Makine parkı eski.",
+  "de": "Die Maschinen sind alt."
+ },
+ "equipment lease": {
+  "en": "An equipment lease saves capital.",
+  "tr": "Ekipman kiralama sermayeden tasarruf sağlar.",
+  "de": "Eine Gerätemiete spart Kapital."
+ },
+ "inventory turnover": {
+  "en": "Inventory turnover improved.",
+  "tr": "Stok devir hızı iyileşti.",
+  "de": "Der Lagerumschlag hat sich verbessert."
+ },
+ "just-in-time": {
+  "en": "Just-in-time delivery reduces storage.",
+  "tr": "Tam zamanında teslimat depolamayı azaltır.",
+  "de": "Just-in-time-Lieferung reduziert die Lagerhaltung."
+ },
+ "lead time": {
+  "en": "The lead time is three weeks.",
+  "tr": "Tedarik süresi üç hafta.",
+  "de": "Die Vorlaufzeit beträgt drei Wochen."
+ },
+ "order confirmation": {
+  "en": "You will receive an order confirmation.",
+  "tr": "Bir sipariş onayı alacaksınız.",
+  "de": "Sie erhalten eine Auftragsbestätigung."
+ },
+ "packing list": {
+  "en": "Attach the packing list.",
+  "tr": "Çeki listesini ekle.",
+  "de": "Füge die Packliste bei."
+ },
+ "bill of lading": {
+  "en": "The bill of lading was signed.",
+  "tr": "Konşimento imzalandı.",
+  "de": "Der Frachtbrief wurde unterschrieben."
+ },
+ "shipping container": {
+  "en": "A shipping container arrived at the port.",
+  "tr": "Limana bir nakliye konteyneri geldi.",
+  "de": "Ein Schiffscontainer kam im Hafen an."
+ },
+ "port authority": {
+  "en": "The port authority closed the dock.",
+  "tr": "Liman idaresi rıhtımı kapattı.",
+  "de": "Die Hafenbehörde sperrte den Kai."
+ },
+ "customs broker": {
+  "en": "A customs broker handled the papers.",
+  "tr": "Bir gümrük müşaviri evrakı hallederdi.",
+  "de": "Ein Zollagent kümmerte sich um die Papiere."
+ },
+ "trade barrier": {
+  "en": "Trade barriers raise prices.",
+  "tr": "Ticaret engelleri fiyatları artırır.",
+  "de": "Handelshemmnisse erhöhen die Preise."
+ },
+ "import quota": {
+  "en": "An import quota limits steel.",
+  "tr": "Bir ithalat kotası çeliği sınırlıyor.",
+  "de": "Eine Einfuhrquote begrenzt Stahl."
+ },
+ "free trade zone": {
+  "en": "The factory sits in a free trade zone.",
+  "tr": "Fabrika serbest ticaret bölgesinde.",
+  "de": "Die Fabrik liegt in einer Freihandelszone."
+ },
+ "exchange rate risk": {
+  "en": "Exchange rate risk worries exporters.",
+  "tr": "Kur riski ihracatçıları endişelendirir.",
+  "de": "Das Wechselkursrisiko beunruhigt Exporteure."
+ },
+ "hedging": {
+  "en": "Hedging protects against price swings.",
+  "tr": "Riskten korunma fiyat dalgalanmalarına karşı korur.",
+  "de": "Absicherung schützt vor Preisschwankungen."
+ },
+ "credit rating": {
+  "en": "The firm has a good credit rating.",
+  "tr": "Firmanın kredi notu iyi.",
+  "de": "Die Firma hat eine gute Bonität."
+ },
+ "bond yield": {
+  "en": "Bond yields rose.",
+  "tr": "Tahvil getirileri yükseldi.",
+  "de": "Die Anleiherenditen stiegen."
+ },
+ "capital gains": {
+  "en": "Capital gains are taxed.",
+  "tr": "Sermaye kazancı vergilendirilir.",
+  "de": "Kapitalerträge werden besteuert."
+ },
+ "equity investment": {
+  "en": "It was a long-term equity investment.",
+  "tr": "Uzun vadeli bir hisse yatırımıydı.",
+  "de": "Es war eine langfristige Beteiligungsinvestition."
+ },
+ "private equity": {
+  "en": "A private equity firm bought the chain.",
+  "tr": "Bir özel sermaye firması zinciri satın aldı.",
+  "de": "Eine Private-Equity-Firma kaufte die Kette."
+ },
+ "start-up funding": {
+  "en": "Start-up funding is hard to find.",
+  "tr": "Girişim finansmanı bulmak zor.",
+  "de": "Startup-Finanzierung ist schwer zu finden."
+ },
+ "seed funding": {
+  "en": "They raised seed funding.",
+  "tr": "Tohum yatırımı topladılar.",
+  "de": "Sie sammelten Anschubfinanzierung ein."
+ },
+ "business angel": {
+  "en": "A business angel backed the idea.",
+  "tr": "Bir melek yatırımcı fikre destek oldu.",
+  "de": "Ein Business Angel unterstützte die Idee."
+ },
+ "initial public offering": {
+  "en": "The initial public offering raised millions.",
+  "tr": "Halka arz milyonlar topladı.",
+  "de": "Der Börsengang brachte Millionen ein."
+ },
+ "takeover bid": {
+  "en": "A takeover bid was rejected.",
+  "tr": "Bir devralma teklifi reddedildi.",
+  "de": "Ein Übernahmeangebot wurde abgelehnt."
+ },
+ "hostile takeover": {
+  "en": "The board fought the hostile takeover.",
+  "tr": "Yönetim düşmanca devralmaya karşı çıktı.",
+  "de": "Der Vorstand wehrte die feindliche Übernahme ab."
+ },
+ "joint venture": {
+  "en": "They formed a joint venture in China.",
+  "tr": "Çin'de ortak bir girişim kurdular.",
+  "de": "Sie gründeten ein Joint Venture in China."
+ },
+ "strategic alliance": {
+  "en": "A strategic alliance opened new markets.",
+  "tr": "Stratejik ittifak yeni pazarlar açtı.",
+  "de": "Eine strategische Allianz erschloss neue Märkte."
+ },
+ "business partner": {
+  "en": "My business partner lives in Vienna.",
+  "tr": "İş ortağım Viyana'da yaşıyor.",
+  "de": "Mein Geschäftspartner lebt in Wien."
+ },
+ "silent partner": {
+  "en": "He is a silent partner in the firm.",
+  "tr": "Firmada sessiz ortaktır.",
+  "de": "Er ist stiller Teilhaber der Firma."
+ },
+ "sole proprietor": {
+  "en": "A sole proprietor runs the shop.",
+  "tr": "Tek sahipli işletmeci dükkanı yürütür.",
+  "de": "Ein Einzelunternehmer führt den Laden."
+ },
+ "limited company": {
+  "en": "He founded a limited company.",
+  "tr": "Bir limited şirket kurdu.",
+  "de": "Er gründete eine Gesellschaft mit beschränkter Haftung."
+ },
+ "partnership agreement": {
+  "en": "Sign the partnership agreement.",
+  "tr": "Ortaklık sözleşmesini imzala.",
+  "de": "Unterschreibe den Gesellschaftsvertrag."
+ },
+ "articles of association": {
+  "en": "The articles of association define the rules.",
+  "tr": "Esas sözleşme kuralları belirler.",
+  "de": "Die Satzung legt die Regeln fest."
+ },
+ "board resolution": {
+  "en": "A board resolution approved the sale.",
+  "tr": "Yönetim kurulu kararı satışı onayladı.",
+  "de": "Ein Vorstandsbeschluss genehmigte den Verkauf."
+ },
+ "annual accounts": {
+  "en": "The annual accounts were published.",
+  "tr": "Yıllık hesaplar yayımlandı.",
+  "de": "Der Jahresabschluss wurde veröffentlicht."
+ },
+ "audit report": {
+  "en": "The audit report found no errors.",
+  "tr": "Denetim raporu hata bulmadı.",
+  "de": "Der Prüfbericht fand keine Fehler."
+ },
+ "tax filing": {
+  "en": "Tax filing is due in July.",
+  "tr": "Vergi beyanı temmuzda.",
+  "de": "Die Steuererklärung ist im Juli fällig."
+ },
+ "value-added tax": {
+  "en": "Value-added tax is 19 percent here.",
+  "tr": "Burada katma değer vergisi yüzde 19.",
+  "de": "Die Mehrwertsteuer beträgt hier 19 Prozent."
+ },
+ "sales tax": {
+  "en": "Sales tax is added at checkout.",
+  "tr": "Satış vergisi ödemede eklenir.",
+  "de": "Die Umsatzsteuer wird an der Kasse addiert."
+ },
+ "withholding tax": {
+  "en": "Withholding tax is deducted at source.",
+  "tr": "Stopaj kaynağında kesilir.",
+  "de": "Die Quellensteuer wird an der Quelle abgezogen."
+ },
+ "tax refund": {
+  "en": "He got a tax refund.",
+  "tr": "Vergi iadesi aldı.",
+  "de": "Er bekam eine Steuerrückerstattung."
+ },
+ "payroll tax": {
+  "en": "Payroll tax is paid monthly.",
+  "tr": "Bordro vergisi aylık ödenir.",
+  "de": "Die Lohnsteuer wird monatlich gezahlt."
+ },
+ "social contributions": {
+  "en": "Social contributions rose.",
+  "tr": "Sosyal güvenlik primleri arttı.",
+  "de": "Die Sozialabgaben stiegen."
+ },
+ "employee stock option": {
+  "en": "She received an employee stock option.",
+  "tr": "Çalışan hisse opsiyonu aldı.",
+  "de": "Sie erhielt eine Mitarbeiteraktienoption."
+ },
+ "bonus scheme": {
+  "en": "The bonus scheme rewards teamwork.",
+  "tr": "Prim sistemi ekip çalışmasını ödüllendirir.",
+  "de": "Das Prämiensystem belohnt Teamarbeit."
+ },
+ "performance bonus": {
+  "en": "He earned a performance bonus.",
+  "tr": "Performans primi kazandı.",
+  "de": "Er verdiente eine Leistungsprämie."
+ },
+ "employee turnover": {
+  "en": "Employee turnover is high in retail.",
+  "tr": "Perakendede personel devir hızı yüksek.",
+  "de": "Die Mitarbeiterfluktuation ist im Einzelhandel hoch."
+ },
+ "job rotation": {
+  "en": "Job rotation builds skills.",
+  "tr": "Görev rotasyonu beceri kazandırır.",
+  "de": "Jobrotation fördert Fähigkeiten."
+ },
+ "promotion criteria": {
+  "en": "The promotion criteria are clear.",
+  "tr": "Terfi ölçütleri açık.",
+  "de": "Die Beförderungskriterien sind klar."
+ },
+ "succession planning": {
+  "en": "Succession planning protects the firm.",
+  "tr": "Halef planlaması firmayı korur.",
+  "de": "Nachfolgeplanung schützt die Firma."
+ },
+ "skills gap": {
+  "en": "A skills gap slows hiring.",
+  "tr": "Beceri açığı işe alımı yavaşlatır.",
+  "de": "Eine Qualifikationslücke bremst die Einstellung."
+ },
+ "upskilling": {
+  "en": "Upskilling keeps staff competitive.",
+  "tr": "Beceri geliştirme çalışanları rekabetçi tutar.",
+  "de": "Weiterqualifizierung hält Mitarbeiter wettbewerbsfähig."
+ },
+ "on-the-job training": {
+  "en": "On-the-job training lasts a month.",
+  "tr": "İş başında eğitim bir ay sürer.",
+  "de": "Das Training on the Job dauert einen Monat."
+ },
+ "mentoring program": {
+  "en": "The mentoring program pairs juniors with seniors.",
+  "tr": "Mentorluk programı yeni çalışanları kıdemlilerle eşleştirir.",
+  "de": "Das Mentoring-Programm verbindet Junioren mit Senioren."
+ },
+ "exit interview": {
+  "en": "HR holds an exit interview.",
+  "tr": "İK bir ayrılış görüşmesi yapar.",
+  "de": "Die Personalabteilung führt ein Austrittsgespräch."
+ },
+ "notice of resignation": {
+  "en": "He handed in a notice of resignation.",
+  "tr": "İstifa bildirimini verdi.",
+  "de": "Er reichte ein Kündigungsschreiben ein."
  },
  "adapt": {
   "en": "Animals adapt to cold climates.",
@@ -53002,6 +54327,1131 @@
   "en": "The doctor was sued for malpractice.",
   "tr": "Doktora görev ihmali nedeniyle dava açıldı.",
   "de": "Der Arzt wurde wegen eines Kunstfehlers verklagt."
+ },
+ "archaeologist": {
+  "en": "The archaeologist found a Roman coin.",
+  "tr": "Arkeolog bir Roma parası buldu.",
+  "de": "Der Archäologe fand eine römische Münze."
+ },
+ "sociologist": {
+  "en": "The sociologist studies urban life.",
+  "tr": "Sosyolog şehir hayatını inceler.",
+  "de": "Der Soziologe untersucht das Stadtleben."
+ },
+ "linguist": {
+  "en": "The linguist studies how languages change.",
+  "tr": "Dilbilimci dillerin nasıl değiştiğini inceler.",
+  "de": "Der Linguist untersucht den Sprachwandel."
+ },
+ "economist": {
+  "en": "The economist predicted a recession.",
+  "tr": "Ekonomist bir durgunluk öngördü.",
+  "de": "Der Ökonom sagte eine Rezession voraus."
+ },
+ "geographer": {
+  "en": "The geographer drew a new map.",
+  "tr": "Coğrafyacı yeni bir harita çizdi.",
+  "de": "Der Geograph zeichnete eine neue Karte."
+ },
+ "philosopher": {
+  "en": "The philosopher asked what freedom means.",
+  "tr": "Filozof özgürlüğün ne demek olduğunu sordu.",
+  "de": "Der Philosoph fragte, was Freiheit bedeutet."
+ },
+ "biologist": {
+  "en": "The biologist studies marine life.",
+  "tr": "Biyolog deniz yaşamını inceler.",
+  "de": "Der Biologe erforscht das Meeresleben."
+ },
+ "chemist": {
+  "en": "The chemist mixed two solutions.",
+  "tr": "Kimyager iki çözeltiyi karıştırdı.",
+  "de": "Der Chemiker mischte zwei Lösungen."
+ },
+ "physicist": {
+  "en": "The physicist explained gravity.",
+  "tr": "Fizikçi yer çekimini açıkladı.",
+  "de": "Der Physiker erklärte die Schwerkraft."
+ },
+ "mathematician": {
+  "en": "The mathematician solved the problem.",
+  "tr": "Matematikçi problemi çözdü.",
+  "de": "Der Mathematiker löste das Problem."
+ },
+ "statistician": {
+  "en": "The statistician checked the numbers.",
+  "tr": "İstatistikçi sayıları kontrol etti.",
+  "de": "Der Statistiker prüfte die Zahlen."
+ },
+ "ecologist": {
+  "en": "The ecologist monitors the forest.",
+  "tr": "Ekolog ormanı izler.",
+  "de": "Der Ökologe überwacht den Wald."
+ },
+ "geneticist": {
+  "en": "The geneticist studies inherited diseases.",
+  "tr": "Genetikçi kalıtsal hastalıkları inceler.",
+  "de": "Der Genetiker erforscht Erbkrankheiten."
+ },
+ "neuroscientist": {
+  "en": "The neuroscientist studies the brain.",
+  "tr": "Nörobilimci beyni inceler.",
+  "de": "Der Neurowissenschaftler erforscht das Gehirn."
+ },
+ "epidemiologist": {
+  "en": "The epidemiologist tracked the outbreak.",
+  "tr": "Epidemiyolog salgını takip etti.",
+  "de": "Der Epidemiologe verfolgte den Ausbruch."
+ },
+ "demographer": {
+  "en": "The demographer analyzed population change.",
+  "tr": "Demograf nüfus değişimini analiz etti.",
+  "de": "Der Demograf analysierte den Bevölkerungswandel."
+ },
+ "theorist": {
+  "en": "The theorist proposed a new model.",
+  "tr": "Kuramcı yeni bir model önerdi.",
+  "de": "Der Theoretiker schlug ein neues Modell vor."
+ },
+ "scholar": {
+  "en": "The scholar spent years on the text.",
+  "tr": "Bilgin yıllarını metne verdi.",
+  "de": "Der Gelehrte widmete dem Text Jahre."
+ },
+ "researcher": {
+  "en": "The researcher published her results.",
+  "tr": "Araştırmacı sonuçlarını yayımladı.",
+  "de": "Die Forscherin veröffentlichte ihre Ergebnisse."
+ },
+ "professor emeritus": {
+  "en": "The professor emeritus still gives lectures.",
+  "tr": "Emekli profesör hâlâ ders veriyor.",
+  "de": "Der emeritierte Professor hält noch Vorlesungen."
+ },
+ "curator": {
+  "en": "The curator arranged the exhibition.",
+  "tr": "Küratör sergiyi düzenledi.",
+  "de": "Der Kurator gestaltete die Ausstellung."
+ },
+ "anthropological": {
+  "en": "It is an anthropological study of villages.",
+  "tr": "Köyler üzerine antropolojik bir çalışma.",
+  "de": "Es ist eine anthropologische Studie über Dörfer."
+ },
+ "archaeological": {
+  "en": "An archaeological site was discovered.",
+  "tr": "Arkeolojik bir alan keşfedildi.",
+  "de": "Eine archäologische Stätte wurde entdeckt."
+ },
+ "sociological": {
+  "en": "The paper offers a sociological view.",
+  "tr": "Makale sosyolojik bir bakış sunuyor.",
+  "de": "Die Arbeit bietet eine soziologische Sicht."
+ },
+ "linguistic": {
+  "en": "Linguistic diversity is declining.",
+  "tr": "Dilsel çeşitlilik azalıyor.",
+  "de": "Die sprachliche Vielfalt nimmt ab."
+ },
+ "historical": {
+  "en": "This is a historical document.",
+  "tr": "Bu tarihsel bir belge.",
+  "de": "Dies ist ein historisches Dokument."
+ },
+ "geographical": {
+  "en": "The geographical location matters.",
+  "tr": "Coğrafi konum önemlidir.",
+  "de": "Die geografische Lage ist wichtig."
+ },
+ "philosophical": {
+  "en": "It raises a philosophical question.",
+  "tr": "Felsefi bir soru ortaya atıyor.",
+  "de": "Es wirft eine philosophische Frage auf."
+ },
+ "psychological": {
+  "en": "Stress has psychological effects.",
+  "tr": "Stresin psikolojik etkileri vardır.",
+  "de": "Stress hat psychologische Auswirkungen."
+ },
+ "biological": {
+  "en": "A biological process takes place.",
+  "tr": "Biyolojik bir süreç yaşanır.",
+  "de": "Ein biologischer Prozess findet statt."
+ },
+ "mathematical": {
+  "en": "They built a mathematical model.",
+  "tr": "Matematiksel bir model kurdular.",
+  "de": "Sie bauten ein mathematisches Modell."
+ },
+ "statistical": {
+  "en": "A statistical test was applied.",
+  "tr": "İstatistiksel bir test uygulandı.",
+  "de": "Ein statistischer Test wurde angewendet."
+ },
+ "ecological": {
+  "en": "Mining caused ecological damage.",
+  "tr": "Madencilik ekolojik zarara yol açtı.",
+  "de": "Der Bergbau verursachte ökologische Schäden."
+ },
+ "neurological": {
+  "en": "He has a neurological disorder.",
+  "tr": "Nörolojik bir rahatsızlığı var.",
+  "de": "Er hat eine neurologische Störung."
+ },
+ "epidemiological": {
+  "en": "An epidemiological survey began.",
+  "tr": "Epidemiyolojik bir anket başladı.",
+  "de": "Eine epidemiologische Untersuchung begann."
+ },
+ "empirical research": {
+  "en": "Empirical research relies on observation.",
+  "tr": "Deneysel araştırma gözleme dayanır.",
+  "de": "Empirische Forschung beruht auf Beobachtung."
+ },
+ "qualitative research": {
+  "en": "Qualitative research uses interviews.",
+  "tr": "Nitel araştırma görüşmeler kullanır.",
+  "de": "Qualitative Forschung nutzt Interviews."
+ },
+ "quantitative research": {
+  "en": "Quantitative research uses numbers.",
+  "tr": "Nicel araştırma sayıları kullanır.",
+  "de": "Quantitative Forschung nutzt Zahlen."
+ },
+ "experimental design": {
+  "en": "Good experimental design avoids bias.",
+  "tr": "İyi deney tasarımı yanlılığı önler.",
+  "de": "Gute Versuchsplanung vermeidet Verzerrungen."
+ },
+ "observational study": {
+  "en": "It was an observational study.",
+  "tr": "Gözlemsel bir çalışmaydı.",
+  "de": "Es war eine Beobachtungsstudie."
+ },
+ "randomized trial": {
+  "en": "A randomized trial tested the drug.",
+  "tr": "Rastgele kontrollü bir deney ilacı test etti.",
+  "de": "Eine randomisierte Studie testete das Medikament."
+ },
+ "systematic review": {
+  "en": "A systematic review combined 40 studies.",
+  "tr": "Sistematik bir derleme 40 çalışmayı birleştirdi.",
+  "de": "Eine systematische Übersichtsarbeit fasste 40 Studien zusammen."
+ },
+ "meta-analysis": {
+  "en": "The meta-analysis confirmed the effect.",
+  "tr": "Meta analiz etkiyi doğruladı.",
+  "de": "Die Metaanalyse bestätigte den Effekt."
+ },
+ "peer-reviewed journal": {
+  "en": "The paper appeared in a peer-reviewed journal.",
+  "tr": "Makale hakemli bir dergide çıktı.",
+  "de": "Der Artikel erschien in einer begutachteten Fachzeitschrift."
+ },
+ "impact factor": {
+  "en": "This journal has a high impact factor.",
+  "tr": "Bu derginin etki faktörü yüksek.",
+  "de": "Diese Zeitschrift hat einen hohen Impact-Faktor."
+ },
+ "citation index": {
+  "en": "Check the citation index.",
+  "tr": "Atıf dizinine bak.",
+  "de": "Prüfe den Zitationsindex."
+ },
+ "open access": {
+  "en": "The article is open access.",
+  "tr": "Makale açık erişimli.",
+  "de": "Der Artikel ist Open Access."
+ },
+ "preprint": {
+  "en": "The preprint is online.",
+  "tr": "Ön baskı çevrimiçi.",
+  "de": "Der Preprint ist online."
+ },
+ "conference paper": {
+  "en": "She presented a conference paper.",
+  "tr": "Bir konferans bildirisi sundu.",
+  "de": "Sie stellte einen Konferenzbeitrag vor."
+ },
+ "keynote speech": {
+  "en": "The keynote speech opened the congress.",
+  "tr": "Açılış konuşması kongreyi başlattı.",
+  "de": "Die Grundsatzrede eröffnete den Kongress."
+ },
+ "poster presentation": {
+  "en": "My poster presentation is at noon.",
+  "tr": "Poster sunumum öğlen.",
+  "de": "Meine Posterpräsentation ist mittags."
+ },
+ "literature search": {
+  "en": "A literature search came first.",
+  "tr": "Önce literatür taraması yapıldı.",
+  "de": "Zuerst erfolgte eine Literaturrecherche."
+ },
+ "annotated bibliography": {
+  "en": "Write an annotated bibliography.",
+  "tr": "Açıklamalı bir kaynakça yaz.",
+  "de": "Schreibe eine kommentierte Bibliografie."
+ },
+ "research question": {
+  "en": "State your research question clearly.",
+  "tr": "Araştırma sorunu açıkça belirt.",
+  "de": "Formuliere deine Forschungsfrage klar."
+ },
+ "aim and objectives": {
+  "en": "Define the aim and objectives.",
+  "tr": "Amaç ve hedefleri tanımla.",
+  "de": "Definiere Ziel und Zielsetzung."
+ },
+ "scope and limitations": {
+  "en": "The paper lists its scope and limitations.",
+  "tr": "Makale kapsam ve sınırlılıklarını sıralıyor.",
+  "de": "Die Arbeit nennt Umfang und Grenzen."
+ },
+ "ethical approval": {
+  "en": "Ethical approval was granted.",
+  "tr": "Etik kurul onayı alındı.",
+  "de": "Das Ethikvotum wurde erteilt."
+ },
+ "anonymity": {
+  "en": "Anonymity of participants is guaranteed.",
+  "tr": "Katılımcıların anonimliği garanti edilir.",
+  "de": "Die Anonymität der Teilnehmer ist garantiert."
+ },
+ "confidentiality": {
+  "en": "Confidentiality is a basic rule.",
+  "tr": "Gizlilik temel bir kuraldır.",
+  "de": "Vertraulichkeit ist eine Grundregel."
+ },
+ "bias reduction": {
+  "en": "Blinding supports bias reduction.",
+  "tr": "Körleme yanlılığı azaltmaya yardım eder.",
+  "de": "Verblindung unterstützt die Verzerrungsreduktion."
+ },
+ "reproducibility": {
+  "en": "Reproducibility is key in science.",
+  "tr": "Tekrarlanabilirlik bilimde anahtardır.",
+  "de": "Reproduzierbarkeit ist in der Wissenschaft zentral."
+ },
+ "generalizability": {
+  "en": "The generalizability of the results is limited.",
+  "tr": "Sonuçların genellenebilirliği sınırlı.",
+  "de": "Die Verallgemeinerbarkeit der Ergebnisse ist begrenzt."
+ },
+ "external validity": {
+  "en": "The study has low external validity.",
+  "tr": "Çalışmanın dış geçerliği düşük.",
+  "de": "Die Studie hat geringe externe Validität."
+ },
+ "internal validity": {
+  "en": "Randomization improves internal validity.",
+  "tr": "Rastgeleleştirme iç geçerliği artırır.",
+  "de": "Randomisierung verbessert die interne Validität."
+ },
+ "construct validity": {
+  "en": "The scale has good construct validity.",
+  "tr": "Ölçeğin yapı geçerliği iyi.",
+  "de": "Die Skala hat eine gute Konstruktvalidität."
+ },
+ "reliability test": {
+  "en": "A reliability test was run.",
+  "tr": "Bir güvenilirlik testi yapıldı.",
+  "de": "Ein Reliabilitätstest wurde durchgeführt."
+ },
+ "pilot test": {
+  "en": "A pilot test preceded the survey.",
+  "tr": "Ankete pilot test öncülük etti.",
+  "de": "Dem Fragebogen ging ein Pilottest voraus."
+ },
+ "trial run": {
+  "en": "They did a trial run first.",
+  "tr": "Önce bir deneme çalıştırması yaptılar.",
+  "de": "Sie machten zuerst einen Probelauf."
+ },
+ "baseline": {
+  "en": "Compare with the baseline.",
+  "tr": "Başlangıç düzeyiyle karşılaştır.",
+  "de": "Vergleiche mit dem Ausgangswert."
+ },
+ "dropout rate": {
+  "en": "The dropout rate was ten percent.",
+  "tr": "Bırakma oranı yüzde ondu.",
+  "de": "Die Abbruchquote lag bei zehn Prozent."
+ },
+ "response rate": {
+  "en": "The response rate was low.",
+  "tr": "Yanıt oranı düşüktü.",
+  "de": "Die Rücklaufquote war niedrig."
+ },
+ "sample population": {
+  "en": "The sample population was mixed.",
+  "tr": "Örneklem popülasyonu karışıktı.",
+  "de": "Die Stichprobenpopulation war gemischt."
+ },
+ "target population": {
+  "en": "The target population is teenagers.",
+  "tr": "Hedef kitle gençlerdir.",
+  "de": "Die Zielpopulation sind Jugendliche."
+ },
+ "inclusion criteria": {
+  "en": "Check the inclusion criteria.",
+  "tr": "Dahil etme ölçütlerini kontrol et.",
+  "de": "Prüfe die Einschlusskriterien."
+ },
+ "exclusion criteria": {
+  "en": "Smokers met the exclusion criteria.",
+  "tr": "Sigara içenler dışlama ölçütlerine uyuyordu.",
+  "de": "Raucher erfüllten die Ausschlusskriterien."
+ },
+ "demographic variable": {
+  "en": "Age is a demographic variable.",
+  "tr": "Yaş demografik bir değişkendir.",
+  "de": "Alter ist eine demografische Variable."
+ },
+ "socioeconomic status": {
+  "en": "Socioeconomic status affects health.",
+  "tr": "Sosyoekonomik durum sağlığı etkiler.",
+  "de": "Der sozioökonomische Status beeinflusst die Gesundheit."
+ },
+ "household income": {
+  "en": "Household income rose slightly.",
+  "tr": "Hane geliri hafif arttı.",
+  "de": "Das Haushaltseinkommen stieg leicht."
+ },
+ "educational attainment": {
+  "en": "Educational attainment varies by region.",
+  "tr": "Eğitim düzeyi bölgeye göre değişir.",
+  "de": "Der Bildungsstand variiert nach Region."
+ },
+ "labor force": {
+  "en": "The labor force is shrinking.",
+  "tr": "İşgücü küçülüyor.",
+  "de": "Die Erwerbsbevölkerung schrumpft."
+ },
+ "workforce participation": {
+  "en": "Women's workforce participation increased.",
+  "tr": "Kadınların işgücüne katılımı arttı.",
+  "de": "Die Erwerbsbeteiligung der Frauen stieg."
+ },
+ "gender gap": {
+  "en": "The gender gap in pay remains.",
+  "tr": "Ücretteki cinsiyet farkı sürüyor.",
+  "de": "Die Geschlechterlücke bei der Bezahlung besteht fort."
+ },
+ "wage gap": {
+  "en": "The wage gap is narrowing.",
+  "tr": "Ücret farkı daralıyor.",
+  "de": "Die Lohnlücke wird kleiner."
+ },
+ "glass ceiling": {
+  "en": "Many women face a glass ceiling.",
+  "tr": "Birçok kadın cam tavanla karşılaşır.",
+  "de": "Viele Frauen stoßen an die gläserne Decke."
+ },
+ "absenteeism": {
+  "en": "Absenteeism costs companies money.",
+  "tr": "Devamsızlık şirketlere para kaybettirir.",
+  "de": "Fehlzeiten kosten Unternehmen Geld."
+ },
+ "productivity growth": {
+  "en": "Productivity growth slowed down.",
+  "tr": "Verimlilik artışı yavaşladı.",
+  "de": "Das Produktivitätswachstum verlangsamte sich."
+ },
+ "technological change": {
+  "en": "Technological change affects jobs.",
+  "tr": "Teknolojik değişim işleri etkiler.",
+  "de": "Technologischer Wandel beeinflusst Arbeitsplätze."
+ },
+ "digital divide": {
+  "en": "The digital divide separates rich and poor.",
+  "tr": "Dijital uçurum zengin ile yoksulu ayırır.",
+  "de": "Die digitale Kluft trennt Arm und Reich."
+ },
+ "automation risk": {
+  "en": "Some jobs face high automation risk.",
+  "tr": "Bazı işler yüksek otomasyon riskiyle karşı karşıya.",
+  "de": "Manche Jobs haben ein hohes Automatisierungsrisiko."
+ },
+ "platform economy": {
+  "en": "The platform economy is growing.",
+  "tr": "Platform ekonomisi büyüyor.",
+  "de": "Die Plattformökonomie wächst."
+ },
+ "gig economy": {
+  "en": "Many drivers work in the gig economy.",
+  "tr": "Birçok sürücü geçici işler ekonomisinde çalışır.",
+  "de": "Viele Fahrer arbeiten in der Gig-Economy."
+ },
+ "sharing economy": {
+  "en": "The sharing economy reduces waste.",
+  "tr": "Paylaşım ekonomisi israfı azaltır.",
+  "de": "Die Sharing Economy verringert Verschwendung."
+ },
+ "circular economy": {
+  "en": "A circular economy reuses materials.",
+  "tr": "Döngüsel ekonomi malzemeleri yeniden kullanır.",
+  "de": "Eine Kreislaufwirtschaft verwendet Materialien wieder."
+ },
+ "green economy": {
+  "en": "The green economy creates jobs.",
+  "tr": "Yeşil ekonomi iş yaratır.",
+  "de": "Die grüne Wirtschaft schafft Arbeitsplätze."
+ },
+ "informal economy": {
+  "en": "The informal economy is large.",
+  "tr": "Kayıt dışı ekonomi büyük.",
+  "de": "Die informelle Wirtschaft ist groß."
+ },
+ "black market": {
+  "en": "Goods were sold on the black market.",
+  "tr": "Mallar karaborsada satıldı.",
+  "de": "Die Waren wurden auf dem Schwarzmarkt verkauft."
+ },
+ "transparency": {
+  "en": "Transparency builds trust.",
+  "tr": "Şeffaflık güven yaratır.",
+  "de": "Transparenz schafft Vertrauen."
+ },
+ "good governance": {
+  "en": "Good governance attracts investment.",
+  "tr": "İyi yönetişim yatırım çeker.",
+  "de": "Gute Regierungsführung zieht Investitionen an."
+ },
+ "rule of law": {
+  "en": "The rule of law protects citizens.",
+  "tr": "Hukuk devleti vatandaşları korur.",
+  "de": "Die Rechtsstaatlichkeit schützt die Bürger."
+ },
+ "separation of powers": {
+  "en": "Separation of powers limits abuse.",
+  "tr": "Güçler ayrılığı kötüye kullanımı sınırlar.",
+  "de": "Die Gewaltenteilung begrenzt Missbrauch."
+ },
+ "checks and balances": {
+  "en": "Checks and balances prevent tyranny.",
+  "tr": "Denge ve denetim tiranlığı önler.",
+  "de": "Die Gewaltenkontrolle verhindert Tyrannei."
+ },
+ "judicial independence": {
+  "en": "Judicial independence is vital.",
+  "tr": "Yargı bağımsızlığı hayati.",
+  "de": "Die richterliche Unabhängigkeit ist entscheidend."
+ },
+ "electoral system": {
+  "en": "The electoral system was reformed.",
+  "tr": "Seçim sistemi reforme edildi.",
+  "de": "Das Wahlsystem wurde reformiert."
+ },
+ "proportional representation": {
+  "en": "Many countries use proportional representation.",
+  "tr": "Birçok ülke nispi temsil kullanır.",
+  "de": "Viele Länder nutzen das Verhältniswahlrecht."
+ },
+ "majority rule": {
+  "en": "Majority rule has limits.",
+  "tr": "Çoğunluk yönetiminin sınırları vardır.",
+  "de": "Das Mehrheitsprinzip hat Grenzen."
+ },
+ "voter turnout": {
+  "en": "Voter turnout was low.",
+  "tr": "Seçmen katılımı düşüktü.",
+  "de": "Die Wahlbeteiligung war niedrig."
+ },
+ "political party": {
+  "en": "He joined a political party.",
+  "tr": "Bir siyasi partiye katıldı.",
+  "de": "Er trat einer politischen Partei bei."
+ },
+ "opposition": {
+  "en": "The opposition criticized the plan.",
+  "tr": "Muhalefet planı eleştirdi.",
+  "de": "Die Opposition kritisierte den Plan."
+ },
+ "prime minister": {
+  "en": "The prime minister gave a speech.",
+  "tr": "Başbakan bir konuşma yaptı.",
+  "de": "Der Premierminister hielt eine Rede."
+ },
+ "head of state": {
+  "en": "The head of state visited the capital.",
+  "tr": "Devlet başkanı başkenti ziyaret etti.",
+  "de": "Das Staatsoberhaupt besuchte die Hauptstadt."
+ },
+ "civil service": {
+  "en": "He works in the civil service.",
+  "tr": "Kamu hizmetinde çalışıyor.",
+  "de": "Er arbeitet im öffentlichen Dienst."
+ },
+ "public administration": {
+  "en": "She studies public administration.",
+  "tr": "Kamu yönetimi okuyor.",
+  "de": "Sie studiert öffentliche Verwaltung."
+ },
+ "decentralization": {
+  "en": "Decentralization gave towns more power.",
+  "tr": "Yerelleşme kasabalara daha çok güç verdi.",
+  "de": "Die Dezentralisierung gab Städten mehr Macht."
+ },
+ "federalism": {
+  "en": "Federalism divides power between levels.",
+  "tr": "Federalizm gücü kademeler arasında böler.",
+  "de": "Der Föderalismus teilt die Macht zwischen Ebenen."
+ },
+ "local government": {
+  "en": "Local government runs the schools.",
+  "tr": "Yerel yönetim okulları işletir.",
+  "de": "Die Kommunalverwaltung betreibt die Schulen."
+ },
+ "municipality": {
+  "en": "The municipality collects the waste.",
+  "tr": "Belediye çöpleri toplar.",
+  "de": "Die Gemeinde sammelt den Müll ein."
+ },
+ "cardiovascular": {
+  "en": "Cardiovascular disease is a leading cause of death.",
+  "tr": "Kalp-damar hastalığı önde gelen ölüm nedenidir.",
+  "de": "Herz-Kreislauf-Erkrankungen sind eine häufige Todesursache."
+ },
+ "respiratory": {
+  "en": "He has a respiratory infection.",
+  "tr": "Solunum yolu enfeksiyonu var.",
+  "de": "Er hat eine Atemwegsinfektion."
+ },
+ "gastrointestinal": {
+  "en": "Gastrointestinal problems are common.",
+  "tr": "Sindirim sistemi sorunları yaygındır.",
+  "de": "Magen-Darm-Probleme sind häufig."
+ },
+ "musculoskeletal": {
+  "en": "Musculoskeletal pain affects workers.",
+  "tr": "Kas-iskelet ağrısı çalışanları etkiler.",
+  "de": "Muskuloskelettale Schmerzen betreffen Arbeitnehmer."
+ },
+ "dermatological": {
+  "en": "She has a dermatological condition.",
+  "tr": "Cilt hastalığı var.",
+  "de": "Sie hat eine Hauterkrankung."
+ },
+ "endocrine": {
+  "en": "The endocrine system controls hormones.",
+  "tr": "Endokrin sistem hormonları kontrol eder.",
+  "de": "Das endokrine System steuert die Hormone."
+ },
+ "immune response": {
+  "en": "The vaccine triggers an immune response.",
+  "tr": "Aşı bir bağışıklık tepkisi uyarır.",
+  "de": "Der Impfstoff löst eine Immunantwort aus."
+ },
+ "autoimmune": {
+  "en": "Lupus is an autoimmune disease.",
+  "tr": "Lupus otoimmün bir hastalıktır.",
+  "de": "Lupus ist eine Autoimmunerkrankung."
+ },
+ "allergen": {
+  "en": "Pollen is a common allergen.",
+  "tr": "Polen yaygın bir alerjendir.",
+  "de": "Pollen ist ein häufiges Allergen."
+ },
+ "anaphylaxis": {
+  "en": "Anaphylaxis needs immediate treatment.",
+  "tr": "Anafilaksi acil tedavi gerektirir.",
+  "de": "Anaphylaxie braucht sofortige Behandlung."
+ },
+ "hypertension": {
+  "en": "Hypertension raises the risk of stroke.",
+  "tr": "Yüksek tansiyon felç riskini artırır.",
+  "de": "Bluthochdruck erhöht das Schlaganfallrisiko."
+ },
+ "obesity epidemic": {
+  "en": "The obesity epidemic worries doctors.",
+  "tr": "Obezite salgını doktorları endişelendiriyor.",
+  "de": "Die Adipositas-Epidemie beunruhigt Ärzte."
+ },
+ "sedentary lifestyle": {
+  "en": "A sedentary lifestyle harms health.",
+  "tr": "Hareketsiz yaşam sağlığa zarar verir.",
+  "de": "Ein bewegungsarmer Lebensstil schadet der Gesundheit."
+ },
+ "nutrition label": {
+  "en": "Read the nutrition label.",
+  "tr": "Besin etiketini oku.",
+  "de": "Lies die Nährwertkennzeichnung."
+ },
+ "dietary supplement": {
+  "en": "He takes a dietary supplement daily.",
+  "tr": "Her gün gıda takviyesi alıyor.",
+  "de": "Er nimmt täglich ein Nahrungsergänzungsmittel."
+ },
+ "calorie intake": {
+  "en": "Reduce your daily calorie intake.",
+  "tr": "Günlük kalori alımını azalt.",
+  "de": "Reduziere deine tägliche Kalorienaufnahme."
+ },
+ "body mass index": {
+  "en": "Your body mass index is normal.",
+  "tr": "Beden kitle indeksin normal.",
+  "de": "Ihr Body-Mass-Index ist normal."
+ },
+ "blood pressure": {
+  "en": "The nurse checked my blood pressure.",
+  "tr": "Hemşire kan basıncımı ölçtü.",
+  "de": "Die Schwester maß meinen Blutdruck."
+ },
+ "heart rate": {
+  "en": "Her heart rate was normal.",
+  "tr": "Kalp atış hızı normaldi.",
+  "de": "Ihre Herzfrequenz war normal."
+ },
+ "pulse": {
+  "en": "The doctor felt his pulse.",
+  "tr": "Doktor nabzını yokladı.",
+  "de": "Der Arzt fühlte seinen Puls."
+ },
+ "oxygen saturation": {
+  "en": "Oxygen saturation fell below ninety.",
+  "tr": "Oksijen satürasyonu doksanın altına düştü.",
+  "de": "Die Sauerstoffsättigung fiel unter neunzig."
+ },
+ "blood count": {
+  "en": "The blood count was normal.",
+  "tr": "Kan sayımı normaldi.",
+  "de": "Das Blutbild war normal."
+ },
+ "blood sugar": {
+  "en": "Check your blood sugar daily.",
+  "tr": "Kan şekerini her gün kontrol et.",
+  "de": "Kontrolliere täglich deinen Blutzucker."
+ },
+ "urine test": {
+  "en": "A urine test showed an infection.",
+  "tr": "İdrar tahlili enfeksiyon gösterdi.",
+  "de": "Ein Urintest zeigte eine Infektion."
+ },
+ "x-ray": {
+  "en": "The x-ray showed a broken rib.",
+  "tr": "Röntgen kırık bir kaburga gösterdi.",
+  "de": "Das Röntgenbild zeigte eine gebrochene Rippe."
+ },
+ "mri scan": {
+  "en": "He had an MRI scan of the knee.",
+  "tr": "Dizinin MR görüntülemesini yaptırdı.",
+  "de": "Er hatte eine MRT-Untersuchung des Knies."
+ },
+ "ct scan": {
+  "en": "A CT scan found the tumor.",
+  "tr": "Tomografi tümörü buldu.",
+  "de": "Eine CT-Untersuchung fand den Tumor."
+ },
+ "ultrasound": {
+  "en": "An ultrasound showed the baby.",
+  "tr": "Ultrason bebeği gösterdi.",
+  "de": "Ein Ultraschall zeigte das Baby."
+ },
+ "endoscopy": {
+  "en": "She underwent an endoscopy.",
+  "tr": "Endoskopi geçirdi.",
+  "de": "Sie unterzog sich einer Endoskopie."
+ },
+ "angiography": {
+  "en": "Angiography shows blocked vessels.",
+  "tr": "Anjiyografi tıkalı damarları gösterir.",
+  "de": "Die Angiografie zeigt verstopfte Gefäße."
+ },
+ "dialysis": {
+  "en": "He needs dialysis three times a week.",
+  "tr": "Haftada üç kez diyalize ihtiyacı var.",
+  "de": "Er braucht dreimal pro Woche Dialyse."
+ },
+ "chemotherapy": {
+  "en": "Chemotherapy caused hair loss.",
+  "tr": "Kemoterapi saç dökülmesine yol açtı.",
+  "de": "Die Chemotherapie verursachte Haarausfall."
+ },
+ "radiotherapy": {
+  "en": "Radiotherapy targets the tumor.",
+  "tr": "Radyoterapi tümörü hedefler.",
+  "de": "Die Strahlentherapie zielt auf den Tumor."
+ },
+ "immunotherapy": {
+  "en": "Immunotherapy helps the body fight cancer.",
+  "tr": "İmmünoterapi vücudun kanserle savaşmasına yardım eder.",
+  "de": "Die Immuntherapie hilft dem Körper, Krebs zu bekämpfen."
+ },
+ "gene therapy": {
+  "en": "Gene therapy may cure rare diseases.",
+  "tr": "Gen tedavisi nadir hastalıkları iyileştirebilir.",
+  "de": "Die Gentherapie könnte seltene Krankheiten heilen."
+ },
+ "organ donation": {
+  "en": "Organ donation saves lives.",
+  "tr": "Organ bağışı hayat kurtarır.",
+  "de": "Organspenden retten Leben."
+ },
+ "blood transfusion": {
+  "en": "He needed a blood transfusion.",
+  "tr": "Kan nakline ihtiyacı vardı.",
+  "de": "Er brauchte eine Bluttransfusion."
+ },
+ "bone marrow": {
+  "en": "A bone marrow donor was found.",
+  "tr": "Bir kemik iliği donörü bulundu.",
+  "de": "Ein Knochenmarkspender wurde gefunden."
+ },
+ "skin graft": {
+  "en": "The burn needed a skin graft.",
+  "tr": "Yanık deri grefti gerektirdi.",
+  "de": "Die Verbrennung brauchte eine Hauttransplantation."
+ },
+ "prosthesis": {
+  "en": "He walks with a leg prosthesis.",
+  "tr": "Bacak protezi ile yürüyor.",
+  "de": "Er geht mit einer Beinprothese."
+ },
+ "implant": {
+  "en": "A dental implant replaced the tooth.",
+  "tr": "Diş implantı dişin yerini aldı.",
+  "de": "Ein Zahnimplantat ersetzte den Zahn."
+ },
+ "pacemaker": {
+  "en": "He received a pacemaker.",
+  "tr": "Kalp pili taktırdı.",
+  "de": "Er bekam einen Herzschrittmacher."
+ },
+ "ventilator": {
+  "en": "The patient was placed on a ventilator.",
+  "tr": "Hasta solunum cihazına bağlandı.",
+  "de": "Der Patient wurde an ein Beatmungsgerät angeschlossen."
+ },
+ "emergency room": {
+  "en": "They rushed him to the emergency room.",
+  "tr": "Onu acil servise yetiştirdiler.",
+  "de": "Sie brachten ihn in die Notaufnahme."
+ },
+ "triage": {
+  "en": "Nurses do triage at the entrance.",
+  "tr": "Hemşireler girişte aciliyet sıralaması yapar.",
+  "de": "Pflegekräfte machen am Eingang die Triage."
+ },
+ "ward round": {
+  "en": "The ward round starts at eight.",
+  "tr": "Vizit sekizde başlar.",
+  "de": "Die Visite beginnt um acht Uhr."
+ },
+ "bedside manner": {
+  "en": "The doctor has a kind bedside manner.",
+  "tr": "Doktorun hastayla iletişimi nazik.",
+  "de": "Der Arzt hat einen freundlichen Umgang mit Patienten."
+ },
+ "informed decision": {
+  "en": "Patients should make an informed decision.",
+  "tr": "Hastalar bilinçli bir karar vermeli.",
+  "de": "Patienten sollten eine fundierte Entscheidung treffen."
+ },
+ "patient confidentiality": {
+  "en": "Patient confidentiality is protected by law.",
+  "tr": "Hasta gizliliği yasayla korunur.",
+  "de": "Die ärztliche Schweigepflicht ist gesetzlich geschützt."
+ },
+ "medical record": {
+  "en": "Your medical record is private.",
+  "tr": "Tıbbi kaydın özeldir.",
+  "de": "Ihre Krankenakte ist vertraulich."
+ },
+ "referral letter": {
+  "en": "The GP wrote a referral letter.",
+  "tr": "Pratisyen sevk mektubu yazdı.",
+  "de": "Der Hausarzt schrieb ein Überweisungsschreiben."
+ },
+ "discharge summary": {
+  "en": "Take the discharge summary home.",
+  "tr": "Taburcu özetini eve götür.",
+  "de": "Nehmen Sie den Entlassungsbericht mit nach Hause."
+ },
+ "follow-up appointment": {
+  "en": "Book a follow-up appointment.",
+  "tr": "Kontrol randevusu al.",
+  "de": "Vereinbare einen Kontrolltermin."
+ },
+ "side effect profile": {
+  "en": "The drug has a mild side effect profile.",
+  "tr": "İlacın hafif bir yan etki profili var.",
+  "de": "Das Medikament hat ein mildes Nebenwirkungsprofil."
+ },
+ "contraindication": {
+  "en": "Pregnancy is a contraindication.",
+  "tr": "Hamilelik bir kontrendikasyondur.",
+  "de": "Schwangerschaft ist eine Gegenanzeige."
+ },
+ "withdrawal symptoms": {
+  "en": "He suffered withdrawal symptoms.",
+  "tr": "Yoksunluk belirtileri yaşadı.",
+  "de": "Er litt unter Entzugserscheinungen."
+ },
+ "eating disorder": {
+  "en": "She is treated for an eating disorder.",
+  "tr": "Yeme bozukluğu nedeniyle tedavi görüyor.",
+  "de": "Sie wird wegen einer Essstörung behandelt."
+ },
+ "bipolar disorder": {
+  "en": "Bipolar disorder causes mood swings.",
+  "tr": "Bipolar bozukluk duygu durum dalgalanmaları yapar.",
+  "de": "Die bipolare Störung verursacht Stimmungsschwankungen."
+ },
+ "schizophrenia": {
+  "en": "Schizophrenia affects thinking.",
+  "tr": "Şizofreni düşünceyi etkiler.",
+  "de": "Schizophrenie beeinträchtigt das Denken."
+ },
+ "dementia": {
+  "en": "Dementia affects memory.",
+  "tr": "Bunama belleği etkiler.",
+  "de": "Demenz beeinträchtigt das Gedächtnis."
+ },
+ "alzheimer's disease": {
+  "en": "Alzheimer's disease has no cure yet.",
+  "tr": "Alzheimer hastalığının henüz tedavisi yok.",
+  "de": "Die Alzheimer-Krankheit ist noch nicht heilbar."
+ },
+ "parkinson's disease": {
+  "en": "Parkinson's disease causes tremors.",
+  "tr": "Parkinson hastalığı titremeye yol açar.",
+  "de": "Die Parkinson-Krankheit verursacht Zittern."
+ },
+ "epilepsy": {
+  "en": "He controls his epilepsy with medication.",
+  "tr": "Epilepsisini ilaçla kontrol ediyor.",
+  "de": "Er kontrolliert seine Epilepsie mit Medikamenten."
+ },
+ "spinal cord": {
+  "en": "A spinal cord injury caused paralysis.",
+  "tr": "Omurilik yaralanması felce yol açtı.",
+  "de": "Eine Rückenmarksverletzung verursachte Lähmung."
+ },
+ "nerve damage": {
+  "en": "The accident caused nerve damage.",
+  "tr": "Kaza sinir hasarına yol açtı.",
+  "de": "Der Unfall verursachte einen Nervenschaden."
+ },
+ "paralysis": {
+  "en": "He recovered from partial paralysis.",
+  "tr": "Kısmi felçten iyileşti.",
+  "de": "Er erholte sich von einer teilweisen Lähmung."
+ },
+ "osteoporosis": {
+  "en": "Osteoporosis weakens the bones.",
+  "tr": "Kemik erimesi kemikleri zayıflatır.",
+  "de": "Osteoporose schwächt die Knochen."
+ },
+ "scoliosis": {
+  "en": "The girl has mild scoliosis.",
+  "tr": "Kızın hafif skolyozu var.",
+  "de": "Das Mädchen hat eine leichte Skoliose."
+ },
+ "tendon injury": {
+  "en": "A tendon injury ended his season.",
+  "tr": "Tendon yaralanması sezonunu bitirdi.",
+  "de": "Eine Sehnenverletzung beendete seine Saison."
+ },
+ "ligament tear": {
+  "en": "A ligament tear needs surgery.",
+  "tr": "Bağ yırtığı ameliyat gerektirir.",
+  "de": "Ein Bänderriss braucht eine Operation."
+ },
+ "occupational therapy": {
+  "en": "Occupational therapy helps daily tasks.",
+  "tr": "İş uğraşı tedavisi günlük işlere yardım eder.",
+  "de": "Die Ergotherapie hilft bei alltäglichen Aufgaben."
+ },
+ "speech therapy": {
+  "en": "The child goes to speech therapy.",
+  "tr": "Çocuk konuşma terapisine gidiyor.",
+  "de": "Das Kind geht zur Logopädie."
+ },
+ "public health campaign": {
+  "en": "A public health campaign promotes vaccines.",
+  "tr": "Halk sağlığı kampanyası aşıları teşvik eder.",
+  "de": "Eine Gesundheitskampagne wirbt für Impfungen."
+ },
+ "health literacy": {
+  "en": "Health literacy helps people choose well.",
+  "tr": "Sağlık okuryazarlığı doğru seçim yapmaya yardım eder.",
+  "de": "Gesundheitskompetenz hilft bei guten Entscheidungen."
+ },
+ "preventive care": {
+  "en": "Preventive care saves money.",
+  "tr": "Koruyucu sağlık hizmeti para kazandırır.",
+  "de": "Vorsorge spart Geld."
+ },
+ "screening program": {
+  "en": "A breast cancer screening program started.",
+  "tr": "Meme kanseri tarama programı başladı.",
+  "de": "Ein Screening-Programm für Brustkrebs startete."
+ },
+ "herd immunity": {
+  "en": "Herd immunity protects the vulnerable.",
+  "tr": "Sürü bağışıklığı savunmasızları korur.",
+  "de": "Herdenimmunität schützt Verletzliche."
+ },
+ "contact tracing": {
+  "en": "Contact tracing slowed the outbreak.",
+  "tr": "Temas takibi salgını yavaşlattı.",
+  "de": "Die Kontaktverfolgung bremste den Ausbruch."
+ },
+ "incubation period": {
+  "en": "The incubation period is five days.",
+  "tr": "Kuluçka dönemi beş gün.",
+  "de": "Die Inkubationszeit beträgt fünf Tage."
+ },
+ "transmission rate": {
+  "en": "The transmission rate is falling.",
+  "tr": "Bulaş oranı düşüyor.",
+  "de": "Die Übertragungsrate sinkt."
+ },
+ "asymptomatic": {
+  "en": "Many carriers are asymptomatic.",
+  "tr": "Birçok taşıyıcı belirtisizdir.",
+  "de": "Viele Träger sind asymptomatisch."
+ },
+ "mutation rate": {
+  "en": "The virus has a high mutation rate.",
+  "tr": "Virüsün mutasyon hızı yüksek.",
+  "de": "Das Virus hat eine hohe Mutationsrate."
+ },
+ "antiviral": {
+  "en": "An antiviral drug was prescribed.",
+  "tr": "Antiviral bir ilaç yazıldı.",
+  "de": "Ein antivirales Medikament wurde verschrieben."
+ },
+ "antifungal": {
+  "en": "Use an antifungal cream.",
+  "tr": "Mantar önleyici krem kullan.",
+  "de": "Verwende eine Antipilzcreme."
+ },
+ "antiseptic": {
+  "en": "Clean the wound with antiseptic.",
+  "tr": "Yarayı antiseptikle temizle.",
+  "de": "Reinige die Wunde mit Antiseptikum."
+ },
+ "sterilization": {
+  "en": "Sterilization kills germs.",
+  "tr": "Sterilizasyon mikropları öldürür.",
+  "de": "Sterilisation tötet Keime ab."
+ },
+ "malnourished": {
+  "en": "The children were malnourished.",
+  "tr": "Çocuklar yetersiz beslenmişti.",
+  "de": "Die Kinder waren unterernährt."
+ },
+ "stunting": {
+  "en": "Stunting affects poor regions.",
+  "tr": "Bodur kalma yoksul bölgeleri etkiler.",
+  "de": "Wachstumsverzögerung betrifft arme Regionen."
+ },
+ "maternal mortality": {
+  "en": "Maternal mortality has fallen.",
+  "tr": "Anne ölümleri azaldı.",
+  "de": "Die Müttersterblichkeit ist gesunken."
+ },
+ "infant mortality": {
+  "en": "Infant mortality is a key health measure.",
+  "tr": "Bebek ölümleri önemli bir sağlık ölçütüdür.",
+  "de": "Die Säuglingssterblichkeit ist ein wichtiger Gesundheitsindikator."
+ },
+ "neonatal": {
+  "en": "The neonatal unit cares for newborns.",
+  "tr": "Yenidoğan ünitesi bebekleri bakar.",
+  "de": "Die Neugeborenenstation versorgt Babys."
+ },
+ "prenatal": {
+  "en": "Prenatal care is important.",
+  "tr": "Doğum öncesi bakım önemlidir.",
+  "de": "Pränatale Betreuung ist wichtig."
+ },
+ "postnatal": {
+  "en": "Postnatal care supports mothers.",
+  "tr": "Doğum sonrası bakım annelere destek olur.",
+  "de": "Die Nachsorge unterstützt Mütter."
+ },
+ "fertility rate": {
+  "en": "The fertility rate is falling.",
+  "tr": "Doğurganlık oranı düşüyor.",
+  "de": "Die Fertilitätsrate sinkt."
+ },
+ "contraception": {
+  "en": "Contraception is widely available.",
+  "tr": "Doğum kontrolü yaygın olarak erişilebilir.",
+  "de": "Verhütungsmittel sind weit verbreitet."
+ },
+ "abortion debate": {
+  "en": "The abortion debate divides opinion.",
+  "tr": "Kürtaj tartışması görüşleri böler.",
+  "de": "Die Abtreibungsdebatte spaltet die Meinungen."
+ },
+ "euthanasia": {
+  "en": "Euthanasia is illegal in many countries.",
+  "tr": "Ötanazi birçok ülkede yasadışıdır.",
+  "de": "Sterbehilfe ist in vielen Ländern verboten."
+ },
+ "bioethics": {
+  "en": "Bioethics debates cloning.",
+  "tr": "Biyoetik klonlamayı tartışır.",
+  "de": "Die Bioethik debattiert über das Klonen."
+ },
+ "cloning": {
+  "en": "Cloning raises ethical questions.",
+  "tr": "Klonlama etik sorular doğurur.",
+  "de": "Das Klonen wirft ethische Fragen auf."
+ },
+ "genome": {
+  "en": "The human genome was sequenced.",
+  "tr": "İnsan genomu dizilendi.",
+  "de": "Das menschliche Genom wurde sequenziert."
+ },
+ "gene editing": {
+  "en": "Gene editing could treat disease.",
+  "tr": "Gen düzenleme hastalığı tedavi edebilir.",
+  "de": "Genom-Editierung könnte Krankheiten behandeln."
+ },
+ "crispr": {
+  "en": "CRISPR allows precise changes to DNA.",
+  "tr": "CRISPR DNA'da hassas değişikliklere izin verir.",
+  "de": "CRISPR erlaubt präzise Änderungen an der DNA."
+ },
+ "biomarker": {
+  "en": "A biomarker can detect cancer early.",
+  "tr": "Biyobelirteç kanseri erken yakalayabilir.",
+  "de": "Ein Biomarker kann Krebs früh erkennen."
+ },
+ "personalized medicine": {
+  "en": "Personalized medicine fits treatment to genes.",
+  "tr": "Kişiselleştirilmiş tıp tedaviyi genlere uyarlar.",
+  "de": "Personalisierte Medizin passt die Behandlung an die Gene an."
+ },
+ "telemedicine": {
+  "en": "Telemedicine reduces travel.",
+  "tr": "Tele tıp yolculuğu azaltır.",
+  "de": "Telemedizin verringert Reisen."
+ },
+ "wearable device": {
+  "en": "A wearable device tracks your sleep.",
+  "tr": "Giyilebilir cihaz uykunu takip eder.",
+  "de": "Ein tragbares Gerät verfolgt deinen Schlaf."
+ },
+ "health app": {
+  "en": "The health app counts your steps.",
+  "tr": "Sağlık uygulaması adımlarını sayar.",
+  "de": "Die Gesundheits-App zählt deine Schritte."
+ },
+ "medical device": {
+  "en": "Every medical device must be tested.",
+  "tr": "Her tıbbi cihaz test edilmelidir.",
+  "de": "Jedes Medizinprodukt muss getestet werden."
+ },
+ "clinical guideline": {
+  "en": "Doctors follow the clinical guideline.",
+  "tr": "Doktorlar klinik kılavuza uyar.",
+  "de": "Ärzte befolgen die klinische Leitlinie."
  },
  "clearly": {
   "en": "He speaks very clearly.",
