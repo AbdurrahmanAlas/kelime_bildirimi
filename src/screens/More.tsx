@@ -50,7 +50,7 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
         {!realPro && (
           <View style={s.perks}>
             <Text style={s.perk}>✓ Tüm {WORDS.length} kelime ve cümle, örnek cümleleriyle</Text>
-            <Text style={s.perk}>✓ A1 ve A2'nin tamamı, B1, B2, C1, C2, YDS, IELTS</Text>
+            <Text style={s.perk}>✓ A1 ve A2'nin tamamı, B1, B2, C1, C2, YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca sınavları</Text>
             <Text style={s.perk}>✓ 💬 Günlük konuşma cümleleri</Text>
             <Text style={s.perk}>✓ Bildirim ve widget için ayrı seviye seçimi</Text>
             <Text style={s.perk}>✓ Reklamsız deneyim</Text>

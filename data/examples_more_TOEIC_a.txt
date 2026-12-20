@@ -1,0 +1,110 @@
+conference call|We have a conference call at ten.|Saat onda telekonferansımız var.
+minutes of the meeting|Please send me the minutes of the meeting.|Lütfen toplantı tutanağını bana gönder.
+quarterly report|The quarterly report shows growth.|Üç aylık rapor büyüme gösteriyor.
+annual report|The annual report is published in March.|Yıllık rapor mart ayında yayımlanır.
+profit and loss|Check the profit and loss statement.|Kâr ve zarar tablosuna bak.
+budget forecast|The budget forecast is optimistic.|Bütçe tahmini iyimser.
+expense report|Submit your expense report by Friday.|Masraf raporunu cumaya kadar ver.
+reimbursement|You will get reimbursement for the taxi.|Taksi için geri ödeme alacaksın.
+delivery date|What is the delivery date?|Teslim tarihi nedir?
+shipping address|Enter your shipping address.|Gönderim adresini gir.
+tracking number|I will send you the tracking number.|Sana takip numarasını göndereceğim.
+inventory|We take inventory every month.|Her ay envanter sayımı yaparız.
+stock level|Check the stock level before ordering.|Sipariş vermeden önce stok seviyesine bak.
+out of stock|This item is out of stock.|Bu ürün stokta yok.
+back order|The item is on back order.|Ürün stok gelince gönderilecek.
+supplier|Our supplier raised prices.|Tedarikçimiz fiyatları artırdı.
+vendor|We changed our software vendor.|Yazılım satıcımızı değiştirdik.
+contract renewal|The contract renewal is due in June.|Sözleşme yenileme haziranda.
+terms and conditions|Read the terms and conditions first.|Önce şartlar ve koşulları oku.
+warranty period|The warranty period is two years.|Garanti süresi iki yıl.
+return policy|What is your return policy?|İade politikanız nedir?
+help desk|Call the help desk for support.|Destek için yardım masasını ara.
+complaint handling|Complaint handling must be fast.|Şikayet yönetimi hızlı olmalı.
+service charge|A service charge is added to the bill.|Hesaba servis ücreti eklendi.
+discount code|Enter the discount code at checkout.|Ödemede indirim kodunu gir.
+bulk order|We get a discount on bulk orders.|Toplu siparişlerde indirim alırız.
+wholesale|They buy at wholesale prices.|Toptan fiyattan alıyorlar.
+retail price|The retail price is thirty euros.|Perakende fiyat otuz euro.
+price list|Send me your latest price list.|Bana son fiyat listeni gönder.
+quotation|We need a quotation for the repairs.|Onarımlar için fiyat teklifi lazım.
+deliverable|The first deliverable is due in May.|İlk teslim edilecek ürün mayısta.
+stakeholder|All stakeholders attended the meeting.|Tüm paydaşlar toplantıya katıldı.
+department head|The department head approved the plan.|Bölüm müdürü planı onayladı.
+job vacancy|There is a job vacancy in sales.|Satışta boş bir kadro var.
+résumé|Attach your résumé to the email.|Özgeçmişini e-postaya ekle.
+reference check|They did a reference check.|Referans kontrolü yaptılar.
+probation period|The probation period is three months.|Deneme süresi üç ay.
+salary negotiation|Prepare for the salary negotiation.|Maaş pazarlığına hazırlan.
+pay raise|She asked for a pay raise.|Zam istedi.
+benefits package|The benefits package includes insurance.|Yan haklar paketi sigortayı içerir.
+paid leave|Staff get twenty days of paid leave.|Çalışanlar yirmi gün ücretli izin alır.
+parental leave|He took parental leave after the birth.|Doğumdan sonra ebeveyn izni aldı.
+business trip|I am on a business trip next week.|Haftaya iş seyahatindeyim.
+travel itinerary|Please check your travel itinerary.|Lütfen seyahat programını kontrol et.
+connecting flight|I missed my connecting flight.|Aktarmalı uçuşumu kaçırdım.
+flight delay|A flight delay ruined our schedule.|Uçuş gecikmesi programımızı bozdu.
+booking confirmation|Print the booking confirmation.|Rezervasyon onayını yazdır.
+car rental|Car rental is cheaper at the airport.|Araç kiralama havalimanında daha ucuz.
+hotel reservation|I made a hotel reservation for three nights.|Üç gece için otel rezervasyonu yaptım.
+room service|We ordered breakfast from room service.|Kahvaltıyı oda servisinden istedik.
+conference room|The conference room is booked until noon.|Toplantı odası öğlene kadar dolu.
+photocopier|The photocopier is out of paper.|Fotokopi makinesinin kağıdı bitti.
+stationery|Order more stationery for the office.|Ofis için daha fazla kırtasiye sipariş et.
+filing cabinet|The contracts are in the filing cabinet.|Sözleşmeler dosya dolabında.
+office supplies|We ran out of office supplies.|Ofis malzemelerimiz bitti.
+memo|She sent a memo to all staff.|Tüm personele bir not gönderdi.
+email attachment|Open the email attachment.|E-posta ekini aç.
+voicemail|He left a voicemail.|Sesli mesaj bıraktı.
+extension number|What is your extension number?|Dahili numaranız kaç?
+switchboard|The switchboard connected my call.|Santral görüşmemi bağladı.
+receptionist desk|Sign in at the receptionist desk.|Resepsiyon masasında kayıt yaptır.
+visitor badge|Wear your visitor badge at all times.|Ziyaretçi kartını her zaman tak.
+security check|There is a security check at the entrance.|Girişte güvenlik kontrolü var.
+dress code|The dress code is business casual.|Kıyafet kuralı yarı resmi.
+team building|We have a team building day on Friday.|Cuma günü ekip etkinliğimiz var.
+training session|A training session starts at two.|Bir eğitim oturumu ikide başlıyor.
+workshop|She runs a writing workshop.|Bir yazı atölyesi yürütüyor.
+seminar registration|Seminar registration closes tomorrow.|Seminer kaydı yarın kapanıyor.
+trade fair|We will attend the trade fair in Berlin.|Berlin'deki ticaret fuarına katılacağız.
+exhibition booth|Our exhibition booth is near the entrance.|Fuar standımız girişe yakın.
+press release|The company issued a press release.|Şirket bir basın bülteni yayımladı.
+social media campaign|The social media campaign went viral.|Sosyal medya kampanyası viral oldu.
+customer feedback|Customer feedback helps us improve.|Müşteri geri bildirimi gelişmemize yardımcı olur.
+satisfaction survey|Please complete the satisfaction survey.|Lütfen memnuniyet anketini doldurun.
+loyalty program|Join our loyalty program for rewards.|Ödüller için sadakat programımıza katılın.
+free trial|Start your free trial today.|Ücretsiz denemene bugün başla.
+subscription|Cancel your subscription anytime.|Aboneliğini istediğin zaman iptal et.
+renewal notice|We sent a renewal notice by mail.|Posta ile yenileme bildirimi gönderdik.
+late fee|A late fee applies after the due date.|Vade tarihinden sonra gecikme ücreti uygulanır.
+overdue payment|Please settle the overdue payment.|Lütfen gecikmiş ödemeyi yapın.
+payment terms|The payment terms are thirty days.|Ödeme koşulları otuz gün.
+loan application|His loan application was approved.|Kredi başvurusu onaylandı.
+interest payment|The interest payment is due monthly.|Faiz ödemesi aylık.
+merger and acquisition|He works in mergers and acquisitions.|Birleşme ve satın almalar alanında çalışıyor.
+headquarters|The company headquarters is in Munich.|Şirketin genel merkezi Münih'te.
+branch office|We opened a branch office in Izmir.|İzmir'de bir şube açtık.
+franchise owner|The franchise owner trains new staff.|Bayi sahibi yeni personeli eğitir.
+brand loyalty|Quality builds brand loyalty.|Kalite marka bağlılığı yaratır.
+consumer behavior|Consumer behavior changes with trends.|Tüketici davranışı modalarla değişir.
+advertising campaign|The advertising campaign starts in May.|Reklam kampanyası mayısta başlıyor.
+pricing strategy|A smart pricing strategy increases sales.|Akıllı fiyatlandırma stratejisi satışları artırır.
+product launch|The product launch is next week.|Ürün lansmanı gelecek hafta.
+competitive advantage|Speed is our competitive advantage.|Hız bizim rekabet avantajımız.
+supply chain|The supply chain was disrupted.|Tedarik zinciri aksadı.
+outsourcing|Outsourcing reduced our costs.|Dış kaynak kullanımı maliyetlerimizi düşürdü.
+mass production|Mass production lowered the price.|Seri üretim fiyatı düşürdü.
+assembly line|Workers stand along the assembly line.|İşçiler montaj hattı boyunca durur.
+labor union|The labor union called a meeting.|İşçi sendikası bir toplantı çağrısı yaptı.
+break-even point|We reach the break-even point in June.|Haziranda başa baş noktasına ulaşıyoruz.
+depreciation|Depreciation lowers the value of equipment.|Amortisman ekipmanın değerini düşürür.
+inflation rate|The inflation rate hit five percent.|Enflasyon oranı yüzde beşe ulaştı.
+stock market crash|The stock market crash shocked investors.|Borsa çöküşü yatırımcıları şoke etti.
+mutual fund|She invests in a mutual fund.|Bir yatırım fonuna yatırım yapıyor.
+tax bracket|He moved into a higher tax bracket.|Daha yüksek bir vergi dilimine geçti.
+tax evasion|Tax evasion is a crime.|Vergi kaçırma bir suçtur.
+firewall|The firewall blocked the attack.|Güvenlik duvarı saldırıyı engelledi.
+cybersecurity|Cybersecurity is a priority.|Siber güvenlik bir önceliktir.
+data breach|The data breach exposed thousands of accounts.|Veri ihlali binlerce hesabı açığa çıkardı.
+cloud storage|Save the file in cloud storage.|Dosyayı bulut depolamaya kaydet.
+wireless network|Connect to the wireless network.|Kablosuz ağa bağlan.

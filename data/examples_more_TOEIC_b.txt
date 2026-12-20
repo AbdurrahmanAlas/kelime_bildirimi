@@ -1,0 +1,73 @@
+shortlist|She made the shortlist for the job.|İş için ön eleme listesine girdi.
+headhunter|A headhunter called me about a position.|Bir yetenek avcısı bir pozisyon için aradı.
+layoff|The company announced layoffs.|Şirket işten çıkarmaları duyurdu.
+severance|He received a severance package.|Kıdem tazminatı aldı.
+overtime pay|Overtime pay is time and a half.|Fazla mesai ücreti bir buçuk katı.
+night shift|She works the night shift.|Gece vardiyasında çalışıyor.
+part-time|He has a part-time job.|Yarı zamanlı bir işi var.
+full-time|She is looking for full-time work.|Tam zamanlı iş arıyor.
+contractor|The contractor finished the work on time.|Yüklenici işi zamanında bitirdi.
+temp agency|A temp agency found him the job.|Geçici istihdam bürosu ona işi buldu.
+trainee|The trainee shadows the senior engineer.|Stajyer kıdemli mühendisi gölgeler.
+intern|The intern made the coffee.|Stajyer kahveyi yaptı.
+CEO|The CEO spoke at the meeting.|Genel müdür toplantıda konuştu.
+board of directors|The board of directors approved the budget.|Yönetim kurulu bütçeyi onayladı.
+shareholder meeting|The shareholder meeting is in April.|Hissedarlar toplantısı nisanda.
+annual general meeting|The annual general meeting elects the board.|Genel kurul toplantısı yönetim kurulunu seçer.
+agenda item|The next agenda item is the budget.|Sıradaki gündem maddesi bütçe.
+quorum|We do not have a quorum yet.|Henüz toplantı yeter sayımız yok.
+chairperson|The chairperson opened the meeting.|Başkan toplantıyı açtı.
+treasurer|The treasurer reported the accounts.|Sayman hesapları sundu.
+auditor|The auditor found a mistake.|Denetçi bir hata buldu.
+analyst|A market analyst predicts growth.|Bir piyasa analisti büyüme öngörüyor.
+administrator|The administrator manages the system.|Yönetici sistemi yönetir.
+coordinator|The event coordinator arranged everything.|Etkinlik koordinatörü her şeyi ayarladı.
+assistant manager|The assistant manager handles complaints.|Müdür yardımcısı şikayetlerle ilgilenir.
+sales representative|A sales representative visited our office.|Bir satış temsilcisi ofisimizi ziyaret etti.
+account manager|Your account manager will call you.|Müşteri yöneticiniz sizi arayacak.
+customer representative|Speak to a customer representative.|Bir müşteri temsilcisiyle konuşun.
+technician|The technician fixed the machine.|Teknisyen makineyi tamir etti.
+developer|The developer fixed the bug.|Geliştirici hatayı düzeltti.
+bookkeeper|The bookkeeper records all payments.|Defter tutan tüm ödemeleri kaydeder.
+payroll clerk|The payroll clerk prints the pay slips.|Bordro memuru maaş pusulalarını basar.
+store clerk|The store clerk helped me find a shirt.|Mağaza görevlisi gömlek bulmama yardım etti.
+shop assistant|The shop assistant was very friendly.|Tezgahtar çok güler yüzlüydü.
+warehouse worker|The warehouse worker loaded the boxes.|Depo çalışanı kutuları yükledi.
+loading dock|The truck is at the loading dock.|Kamyon yükleme rampasında.
+delivery truck|The delivery truck arrives at noon.|Teslimat kamyonu öğlen gelir.
+courier service|Use a courier service for urgent parcels.|Acil paketler için kurye hizmeti kullan.
+express delivery|Express delivery costs extra.|Hızlı teslimat ek ücretlidir.
+overnight shipping|Choose overnight shipping for tomorrow.|Yarın için ertesi gün gönderimi seç.
+freight|The freight arrives by train.|Yük trenle gelir.
+customs clearance|Customs clearance took two days.|Gümrük işlemi iki gün sürdü.
+import duty|Import duty applies to this product.|Bu ürüne ithalat vergisi uygulanır.
+export license|We need an export license.|İhracat lisansına ihtiyacımız var.
+trade agreement|The trade agreement lowers tariffs.|Ticaret anlaşması tarifeleri düşürür.
+tariff barrier|Tariff barriers hurt small exporters.|Gümrük engelleri küçük ihracatçılara zarar verir.
+relocation|The company offered relocation support.|Şirket taşınma desteği sundu.
+moving company|A moving company carried our furniture.|Bir nakliye şirketi mobilyalarımızı taşıdı.
+lease agreement|Sign the lease agreement today.|Kira sözleşmesini bugün imzala.
+rent increase|The landlord announced a rent increase.|Ev sahibi kira artışı duyurdu.
+security deposit|The security deposit is one month's rent.|Güvence bedeli bir aylık kira.
+utility bill|The utility bill arrived today.|Fatura bugün geldi.
+maintenance request|Submit a maintenance request online.|Bakım talebini çevrimiçi gönder.
+repair service|Call the repair service for the dishwasher.|Bulaşık makinesi için tamir hizmetini ara.
+plumbing|The plumbing needs repair.|Tesisatın onarıma ihtiyacı var.
+electrician service|We booked an electrician service.|Elektrikçi hizmeti ayarladık.
+construction site|Wear a helmet on the construction site.|İnşaat alanında kask tak.
+building permit|They applied for a building permit.|Yapı ruhsatı için başvurdular.
+floor plan|The floor plan shows four rooms.|Kat planı dört oda gösteriyor.
+architect firm|An architect firm designed the museum.|Bir mimarlık ofisi müzeyi tasarladı.
+property tax|Property tax is due in July.|Emlak vergisi temmuzda ödenir.
+mortgage payment|The monthly mortgage payment is high.|Aylık konut kredisi taksiti yüksek.
+appraisal value|The appraisal value is higher than the price.|Ekspertiz değeri fiyattan yüksek.
+listing|The listing includes photos.|İlan fotoğrafları içeriyor.
+open house|There is an open house on Sunday.|Pazar günü açık ev günü var.
+vacancy rate|The vacancy rate fell in the city.|Şehirde boşluk oranı düştü.
+parking permit|You need a parking permit here.|Burada park izni gerekiyor.
+public notice|A public notice was posted on the door.|Kapıya resmi bir duyuru asıldı.
+city council|The city council voted on the plan.|Belediye meclisi plan için oy kullandı.
+environmental impact|Assess the environmental impact first.|Önce çevresel etkiyi değerlendir.
+recycling program|The city started a recycling program.|Şehir bir geri dönüşüm programı başlattı.
+energy saving|Energy saving lowers the bills.|Enerji tasarrufu faturaları düşürür.
+waste disposal|Waste disposal is organized weekly.|Atık bertarafı haftalık düzenlenir.

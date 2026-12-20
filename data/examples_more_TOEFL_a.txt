@@ -1,0 +1,86 @@
+teaching assistant|The teaching assistant graded the papers.|Asistan kağıtları notlandırdı.
+office hours|Visit my office hours if you need help.|Yardıma ihtiyacın olursa görüşme saatlerime gel.
+term paper|The term paper is due in May.|Dönem ödevi mayısta teslim.
+final exam|The final exam covers all chapters.|Final sınavı tüm bölümleri kapsıyor.
+grade point average|She has a high grade point average.|Not ortalaması yüksek.
+credit hour|This course is worth three credit hours.|Bu ders üç kredi saatlik.
+graduate student|The graduate student defended his thesis.|Yüksek lisans öğrencisi tezini savundu.
+dean|The dean announced the new program.|Dekan yeni programı duyurdu.
+registrar|Go to the registrar to enroll.|Kayıt için öğrenci işlerine git.
+admissions|The admissions office is open until five.|Kayıt ofisi beşe kadar açık.
+application form|Fill out the application form online.|Başvuru formunu çevrimiçi doldur.
+recommendation letter|My professor wrote a recommendation letter.|Hocam bir referans mektubu yazdı.
+personal statement|Her personal statement impressed the committee.|Niyet mektubu komiteyi etkiledi.
+campus housing|Campus housing is cheaper than renting.|Yurt kiralamaktan ucuz.
+meal plan|I bought the full meal plan.|Tam yemek paketini aldım.
+student union|The student union organizes events.|Öğrenci birliği etkinlikler düzenler.
+tuition waiver|He received a tuition waiver.|Harç muafiyeti aldı.
+financial aid|Financial aid is available for students.|Öğrenciler için maddi yardım var.
+work-study|She joined a work-study program.|Çalışarak okuma programına katıldı.
+internship program|The internship program lasts three months.|Staj programı üç ay sürüyor.
+research assistant|He works as a research assistant.|Araştırma görevlisi olarak çalışıyor.
+lab report|Write a lab report for each experiment.|Her deney için laboratuvar raporu yaz.
+fieldwork|The students did fieldwork in a village.|Öğrenciler bir köyde saha çalışması yaptı.
+group project|We have a group project due Friday.|Cuma teslim bir grup projemiz var.
+presentation|Her presentation lasted ten minutes.|Sunumu on dakika sürdü.
+handout|The professor gave us a handout.|Hoca bize bir not dağıttı.
+deadline extension|He asked for a deadline extension.|Süre uzatımı istedi.
+late submission|Late submissions lose ten percent.|Geç teslimler yüzde on puan kaybeder.
+plagiarism policy|Read the plagiarism policy carefully.|İntihal politikasını dikkatle oku.
+citation style|APA is a common citation style.|APA yaygın bir atıf biçimidir.
+reference list|Add a reference list at the end.|Sonuna kaynakça listesi ekle.
+abstract summary|Write an abstract summary of 150 words.|150 kelimelik bir özet yaz.
+geology lecture|The geology lecture covered volcanoes.|Jeoloji dersi yanardağları kapsadı.
+anthropology class|The anthropology class studies human cultures.|Antropoloji dersi insan kültürlerini inceler.
+astronomy lecture|The astronomy lecture was about black holes.|Astronomi dersi kara delikler hakkındaydı.
+biology lab|We dissected frogs in the biology lab.|Biyoloji laboratuvarında kurbağa diseksiyonu yaptık.
+physics problem|Solve the physics problem on page ten.|Onuncu sayfadaki fizik problemini çöz.
+art history|She majors in art history.|Sanat tarihi okuyor.
+renaissance art|Renaissance art values realism.|Rönesans sanatı gerçekçiliğe değer verir.
+cubism|Picasso helped start cubism.|Picasso kübizmin başlamasına yardım etti.
+mural|A huge mural covers the wall.|Büyük bir duvar resmi duvarı kaplıyor.
+fresco|The fresco was painted on wet plaster.|Fresk ıslak sıva üzerine yapıldı.
+textile|The textile industry employs many people.|Tekstil sektörü çok kişiyi istihdam eder.
+weaving|Weaving is an ancient craft.|Dokumacılık eski bir zanaattır.
+cuneiform|Cuneiform is one of the oldest writing systems.|Çivi yazısı en eski yazı sistemlerinden biridir.
+hieroglyph|Scholars decoded the hieroglyphs.|Bilginler hiyerogliflerin şifresini çözdü.
+excavation|The excavation revealed an ancient city.|Kazı eski bir şehri ortaya çıkardı.
+ruins|Tourists visit the ruins of Ephesus.|Turistler Efes kalıntılarını ziyaret eder.
+ancient Egypt|Ancient Egypt built great pyramids.|Antik Mısır büyük piramitler inşa etti.
+Mesopotamia|Writing began in Mesopotamia.|Yazı Mezopotamya'da başladı.
+Roman Empire|The Roman Empire controlled the Mediterranean.|Roma İmparatorluğu Akdeniz'e hakimdi.
+feudalism|Feudalism shaped medieval Europe.|Feodalizm ortaçağ Avrupa'sını şekillendirdi.
+monarchy|The country is a constitutional monarchy.|Ülke anayasal bir monarşi.
+voyage|The voyage took three months.|Yolculuk üç ay sürdü.
+settlement|A small settlement grew by the river.|Nehir kenarında küçük bir yerleşim büyüdü.
+trade route|Merchants used the trade route for centuries.|Tüccarlar ticaret yolunu yüzyıllarca kullandı.
+silk road|The Silk Road linked East and West.|İpek Yolu Doğu ile Batı'yı bağladı.
+bartering|Bartering was common before money.|Para öncesinde takas yaygındı.
+mint|The mint produces coins.|Darphane madeni para basar.
+tax collector|The tax collector visited every village.|Vergi tahsildarı her köyü ziyaret etti.
+glacier retreat|Glacier retreat raises sea levels.|Buzulların geri çekilmesi deniz seviyesini yükseltir.
+ice age|Mammoths lived in the ice age.|Mamutlar buzul çağında yaşadı.
+fossil record|The fossil record shows gradual change.|Fosil kayıtları yavaş değişimi gösteriyor.
+migration pattern|Scientists track bird migration patterns.|Bilim insanları kuş göç düzenlerini izler.
+pollination|Bees help with pollination.|Arılar tozlaşmaya yardım eder.
+germination|Warmth speeds up germination.|Sıcaklık çimlenmeyi hızlandırır.
+photosynthesis process|The photosynthesis process needs sunlight.|Fotosentez süreci güneş ışığı ister.
+ecosystem balance|Predators keep ecosystem balance.|Yırtıcılar ekosistem dengesini korur.
+symbiosis|Bees and flowers live in symbiosis.|Arılar ve çiçekler simbiyoz içinde yaşar.
+parasite|The parasite lives inside its host.|Parazit konağının içinde yaşar.
+host organism|The virus needs a host organism.|Virüsün bir konak organizmaya ihtiyacı var.
+natural selection|Natural selection favors strong traits.|Doğal seçilim güçlü özellikleri kayırır.
+adaptation process|The adaptation process takes generations.|Uyum süreci nesiller alır.
+territory|Wolves defend their territory.|Kurtlar bölgelerini savunur.
+vertebrate|A fish is a vertebrate.|Balık bir omurgalıdır.
+invertebrate|A jellyfish is an invertebrate.|Denizanası bir omurgasızdır.
+crustacean|A crab is a crustacean.|Yengeç bir kabukludur.
+mollusk|A snail is a mollusk.|Salyangoz bir yumuşakçadır.
+plankton|Whales feed on plankton.|Balinalar planktonla beslenir.
+coral reef|Coral reefs shelter many fish.|Mercan resifleri birçok balığa barınak olur.
+tide pool|Crabs hide in the tide pool.|Yengeçler gel-git havuzunda saklanır.
+estuary|The estuary is rich in wildlife.|Nehir ağzı yaban hayatı açısından zengin.
+wetlands|Wetlands filter the water.|Sulak alanlar suyu süzer.
+tundra ecosystem|The tundra ecosystem is fragile.|Tundra ekosistemi kırılgandır.
+rainforest canopy|Many species live in the rainforest canopy.|Birçok tür yağmur ormanı çatısında yaşar.
+understory|Little light reaches the understory.|Alt tabakaya az ışık ulaşır.

@@ -64055,5 +64055,5183 @@
   "en": "flap",
   "de": "flattern (mit den Flügeln)",
   "level": "B1"
+ },
+ {
+  "tr": "soyutlama",
+  "en": "abstraction",
+  "de": "Abstraktion",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bağlılık, uyum",
+  "en": "adherence",
+  "de": "Einhaltung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "savunuculuk",
+  "en": "advocacy",
+  "de": "Fürsprache",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tahsis, dağıtım",
+  "en": "allocation",
+  "de": "Zuteilung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "öncül, önceki olay",
+  "en": "antecedent",
+  "de": "Vorläufer",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "özümseme, uyum sağlama",
+  "en": "assimilation",
+  "de": "Assimilation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "erişilebilirlik",
+  "en": "availability",
+  "de": "Verfügbarkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "davranışsal",
+  "en": "behavioral",
+  "de": "Verhaltens-",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biliş",
+  "en": "cognition",
+  "de": "Kognition",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tutarlılık",
+  "en": "coherence",
+  "de": "Kohärenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kohort, deney grubu",
+  "en": "cohort",
+  "de": "Kohorte",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uyumluluk",
+  "en": "compatibility",
+  "de": "Kompatibilität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "pekiştirme, birleştirme",
+  "en": "consolidation",
+  "de": "Konsolidierung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "çıkarım, kesinti",
+  "en": "deduction",
+  "de": "Schlussfolgerung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sapma",
+  "en": "deviation",
+  "de": "Abweichung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yayma, yayılma",
+  "en": "dissemination",
+  "de": "Verbreitung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dinamikler",
+  "en": "dynamics",
+  "de": "Dynamik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "geliştirme, artırma",
+  "en": "enhancement",
+  "de": "Verbesserung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tırmanma",
+  "en": "escalation",
+  "de": "Eskalation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dışlama",
+  "en": "exclusion",
+  "de": "Ausschluss",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dışdeğerlemek, tahmin etmek",
+  "en": "extrapolate",
+  "de": "extrapolieren",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uygulanabilirlik",
+  "en": "feasibility",
+  "de": "Machbarkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dalgalanma",
+  "en": "fluctuation",
+  "de": "Schwankung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gösterge",
+  "en": "indicator",
+  "de": "Indikator",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "müdahale",
+  "en": "intervention",
+  "de": "Eingriff",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "değişiklik",
+  "en": "modification",
+  "de": "Änderung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yaygınlık",
+  "en": "prevalence",
+  "de": "Verbreitung (Häufigkeit)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "öncelik vermek",
+  "en": "prioritize",
+  "de": "priorisieren",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gerekçe",
+  "en": "rationale",
+  "de": "Begründung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ilgililik, uygunluk",
+  "en": "relevance",
+  "de": "Relevanz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "güvenilirlik",
+  "en": "reliability",
+  "de": "Zuverlässigkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tekrarlamak (deney)",
+  "en": "replicate",
+  "de": "replizieren",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kısıtlama",
+  "en": "restriction",
+  "de": "Einschränkung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gözden geçirme",
+  "en": "revision",
+  "de": "Überarbeitung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "simülasyon",
+  "en": "simulation",
+  "de": "Simulation",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "spektrum",
+  "en": "spectrum",
+  "de": "Spektrum",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uyaran",
+  "en": "stimulus",
+  "de": "Reiz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sentez",
+  "en": "synthesis",
+  "de": "Synthese",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sistematik",
+  "en": "systematic",
+  "de": "systematisch",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sona erdirme",
+  "en": "termination",
+  "de": "Beendigung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "geçerlilik",
+  "en": "validity",
+  "de": "Gültigkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "risk faktörü",
+  "en": "risk factor",
+  "de": "Risikofaktor",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ölüm oranı",
+  "en": "mortality rate",
+  "de": "Sterblichkeitsrate",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "genetik bozukluk",
+  "en": "genetic disorder",
+  "de": "Erbkrankheit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kronik hastalık",
+  "en": "chronic disease",
+  "de": "chronische Krankheit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ilaç direnci",
+  "en": "drug resistance",
+  "de": "Medikamentenresistenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "epidemiyoloji",
+  "en": "epidemiology",
+  "de": "Epidemiologie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "patojen",
+  "en": "pathogen",
+  "de": "Krankheitserreger",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ayakta tedavi gören hasta",
+  "en": "outpatient",
+  "de": "ambulanter Patient",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yatan hasta",
+  "en": "inpatient",
+  "de": "stationärer Patient",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "zehirlilik",
+  "en": "toxicity",
+  "de": "Toxizität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yenilenme",
+  "en": "regeneration",
+  "de": "Regeneration",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kromozom",
+  "en": "chromosome",
+  "de": "Chromosom",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "evrimsel",
+  "en": "evolutionary",
+  "de": "evolutionär",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "karbon salımı",
+  "en": "carbon emission",
+  "de": "Kohlenstoffemission",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yoksulluk sınırı",
+  "en": "poverty line",
+  "de": "Armutsgrenze",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "toplumsal sınıf",
+  "en": "social class",
+  "de": "soziale Klasse",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "gayrisafi yurtiçi hasıla",
+  "en": "gross domestic product",
+  "de": "Bruttoinlandsprodukt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dış ticaret açığı",
+  "en": "trade deficit",
+  "de": "Handelsdefizit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "döviz kuru",
+  "en": "exchange rate",
+  "de": "Wechselkurs",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "para politikası",
+  "en": "monetary policy",
+  "de": "Geldpolitik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "maliye politikası",
+  "en": "fiscal policy",
+  "de": "Fiskalpolitik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "arz ve talep",
+  "en": "supply and demand",
+  "de": "Angebot und Nachfrage",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tüketici harcaması",
+  "en": "consumer spending",
+  "de": "Konsumausgaben",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "egemenlik",
+  "en": "sovereignty",
+  "de": "Souveränität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anayasa",
+  "en": "constitution",
+  "de": "Verfassung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yasama organı",
+  "en": "legislature",
+  "de": "Legislative",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "koalisyon",
+  "en": "coalition",
+  "de": "Koalition",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "diplomasi",
+  "en": "diplomacy",
+  "de": "Diplomatie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "antlaşma",
+  "en": "treaty",
+  "de": "Vertrag (Staatsvertrag)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "milliyetçilik",
+  "en": "nationalism",
+  "de": "Nationalismus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sömürgecilik",
+  "en": "colonialism",
+  "de": "Kolonialismus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "emperyalizm",
+  "en": "imperialism",
+  "de": "Imperialismus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "medeni haklar",
+  "en": "civil rights",
+  "de": "Bürgerrechte",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "insan hakları",
+  "en": "human rights",
+  "de": "Menschenrechte",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "akademik başarı",
+  "en": "academic achievement",
+  "de": "akademische Leistung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hipotez testi",
+  "en": "hypothesis testing",
+  "de": "Hypothesentest",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "istatistiksel anlamlılık",
+  "en": "statistical significance",
+  "de": "statistische Signifikanz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "standart sapma",
+  "en": "standard deviation",
+  "de": "Standardabweichung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "korelasyon katsayısı",
+  "en": "correlation coefficient",
+  "de": "Korrelationskoeffizient",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "niteliksel",
+  "en": "qualitative",
+  "de": "qualitativ",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "niceliksel",
+  "en": "quantitative",
+  "de": "quantitativ",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "vaka çalışması",
+  "en": "case study",
+  "de": "Fallstudie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "boylamsal",
+  "en": "longitudinal",
+  "de": "Längsschnitt-",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kesitsel",
+  "en": "cross-sectional",
+  "de": "Querschnitts-",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yol açmak",
+  "en": "give rise to",
+  "de": "hervorrufen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "... gerekçesiyle",
+  "en": "on the grounds that",
+  "de": "mit der Begründung, dass",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-e uygun olarak",
+  "en": "in accordance with",
+  "de": "in Übereinstimmung mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sayesinde, gereği",
+  "en": "by virtue of",
+  "de": "aufgrund",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ışığında",
+  "en": "in the light of",
+  "de": "angesichts",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bir dereceye kadar",
+  "en": "to some degree",
+  "de": "bis zu einem gewissen Grad",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uzun vadede",
+  "en": "in the long term",
+  "de": "langfristig",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yokluğunda",
+  "en": "in the absence of",
+  "de": "in Ermangelung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "pahasına",
+  "en": "at the expense of",
+  "de": "auf Kosten von",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "lehine",
+  "en": "in favor of",
+  "de": "zugunsten von",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-in aksine",
+  "en": "in contrast to",
+  "de": "im Gegensatz zu",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ile birlikte",
+  "en": "in conjunction with",
+  "de": "in Verbindung mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "karşılık olarak",
+  "en": "in response to",
+  "de": "als Reaktion auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sayesinde",
+  "en": "thanks to",
+  "de": "dank",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bu nedenle",
+  "en": "therefore",
+  "de": "deshalb",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ölçüde",
+  "en": "insofar as",
+  "de": "insofern als",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-diği ölçüde",
+  "en": "inasmuch as",
+  "de": "insofern als (da)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "... olup olmadığı",
+  "en": "whether",
+  "de": "ob",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-den ziyade",
+  "en": "rather than",
+  "de": "anstatt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "... amacıyla",
+  "en": "so as to",
+  "de": "um zu",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "... için, ... amacıyla",
+  "en": "in order to",
+  "de": "um zu",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-e yol açmak",
+  "en": "lead to",
+  "de": "führen zu",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sonuçlanmak",
+  "en": "result in",
+  "de": "zur Folge haben",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-den kaynaklanmak",
+  "en": "result from",
+  "de": "sich ergeben aus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-den kaynaklanmak",
+  "en": "stem from",
+  "de": "herrühren von",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-den doğmak",
+  "en": "arise from",
+  "de": "entstehen aus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-den türemek",
+  "en": "derive from",
+  "de": "abstammen von",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-den kaynaklanmak",
+  "en": "originate from",
+  "de": "stammen aus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "katkıda bulunmak",
+  "en": "contribute to",
+  "de": "beitragen zu",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "-e atfetmek",
+  "en": "attribute to",
+  "de": "zuschreiben",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "değinmek, başvurmak",
+  "en": "refer to",
+  "de": "sich beziehen auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ilgili olmak",
+  "en": "relate to",
+  "de": "sich beziehen auf (zusammenhängen)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uygulanmak, başvurmak",
+  "en": "apply to",
+  "de": "gelten für",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uymak, bağlı kalmak",
+  "en": "adhere to",
+  "de": "sich halten an",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uymak",
+  "en": "conform to",
+  "de": "entsprechen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "karşılık gelmek",
+  "en": "correspond to",
+  "de": "entsprechen (zuordnen)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "toplamak, varmak",
+  "en": "amount to",
+  "de": "sich belaufen auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "özetle ... olmak",
+  "en": "boil down to",
+  "de": "hinauslaufen auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "... meselesi olmak",
+  "en": "come down to",
+  "de": "ankommen auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hesaba katmak",
+  "en": "take into account",
+  "de": "berücksichtigen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "rol oynamak",
+  "en": "play a role in",
+  "de": "eine Rolle spielen bei",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "aydınlatmak",
+  "en": "shed light on",
+  "de": "Licht auf etwas werfen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dikkat çekmek",
+  "en": "draw attention to",
+  "de": "aufmerksam machen auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sonuç çıkarmak",
+  "en": "draw a conclusion",
+  "de": "einen Schluss ziehen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "vurgu yapmak",
+  "en": "lay emphasis on",
+  "de": "Wert legen auf",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sorgulamak",
+  "en": "call into question",
+  "de": "infrage stellen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kabullenmek",
+  "en": "come to terms with",
+  "de": "sich abfinden mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anlam vermek",
+  "en": "make sense of",
+  "de": "etwas verstehen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ayak uydurmak",
+  "en": "keep pace with",
+  "de": "Schritt halten mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yetersiz kalmak",
+  "en": "fall short of",
+  "de": "nicht erreichen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "başa çıkmak",
+  "en": "cope with",
+  "de": "zurechtkommen mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uymak",
+  "en": "comply with",
+  "de": "einhalten",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "karışmak, engel olmak",
+  "en": "interfere with",
+  "de": "stören",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "çakışmak",
+  "en": "coincide with",
+  "de": "zusammenfallen mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "işbirliği yapmak",
+  "en": "collaborate with",
+  "de": "zusammenarbeiten mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "rekabet etmek",
+  "en": "compete with",
+  "de": "konkurrieren mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ilişkilendirmek",
+  "en": "associate with",
+  "de": "in Verbindung bringen mit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biyokimya",
+  "en": "biochemistry",
+  "de": "Biochemie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "haritacılık",
+  "en": "cartography",
+  "de": "Kartografie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kriminoloji",
+  "en": "criminology",
+  "de": "Kriminologie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ekonometri",
+  "en": "econometrics",
+  "de": "Ökonometrie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "jeoloji",
+  "en": "geology",
+  "de": "Geologie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "göz hastalıkları",
+  "en": "ophthalmology",
+  "de": "Augenheilkunde",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ortopedi",
+  "en": "orthopedics",
+  "de": "Orthopädie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "farmakoloji",
+  "en": "pharmacology",
+  "de": "Pharmakologie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "radyoloji",
+  "en": "radiology",
+  "de": "Radiologie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "termodinamik",
+  "en": "thermodynamics",
+  "de": "Thermodynamik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "şifreleme",
+  "en": "encryption",
+  "de": "Verschlüsselung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bant genişliği",
+  "en": "bandwidth",
+  "de": "Bandbreite",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "süper iletken",
+  "en": "superconductor",
+  "de": "Supraleiter",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nükleer fisyon",
+  "en": "nuclear fission",
+  "de": "Kernspaltung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nükleer füzyon",
+  "en": "nuclear fusion",
+  "de": "Kernfusion",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "radyoaktif",
+  "en": "radioactive",
+  "de": "radioaktiv",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yarılanma ömrü",
+  "en": "half-life",
+  "de": "Halbwertszeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kuantum",
+  "en": "quantum",
+  "de": "Quanten-",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "görelilik",
+  "en": "relativity",
+  "de": "Relativität",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dalga boyu",
+  "en": "wavelength",
+  "de": "Wellenlänge",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "genlik",
+  "en": "amplitude",
+  "de": "Amplitude",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "polimer",
+  "en": "polymer",
+  "de": "Polymer",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "korozyon",
+  "en": "corrosion",
+  "de": "Korrosion",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "fermantasyon",
+  "en": "fermentation",
+  "de": "Gärung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "metabolizma",
+  "en": "metabolism",
+  "de": "Stoffwechsel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "enzim",
+  "en": "enzyme",
+  "de": "Enzym",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "besin öğesi",
+  "en": "nutrient",
+  "de": "Nährstoff",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "vitamin eksikliği",
+  "en": "vitamin deficiency",
+  "de": "Vitaminmangel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "antibiyotik direnci",
+  "en": "antibiotic resistance",
+  "de": "Antibiotikaresistenz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anestezik",
+  "en": "anesthetic",
+  "de": "Betäubungsmittel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "plasebo etkisi",
+  "en": "placebo effect",
+  "de": "Placeboeffekt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "çift kör",
+  "en": "double-blind",
+  "de": "doppelblind",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "remisyon",
+  "en": "remission",
+  "de": "Remission",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "nüks",
+  "en": "relapse",
+  "de": "Rückfall",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "palyatif bakım",
+  "en": "palliative care",
+  "de": "Palliativpflege",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hayati tehlike taşıyan",
+  "en": "life-threatening",
+  "de": "lebensbedrohlich",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ölümcül hastalık",
+  "en": "terminal illness",
+  "de": "unheilbare Krankheit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kalıtsal",
+  "en": "hereditary",
+  "de": "erblich",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğuştan",
+  "en": "congenital",
+  "de": "angeboren",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kötü huylu",
+  "en": "malignant",
+  "de": "bösartig",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "bulaşıcı",
+  "en": "infectious",
+  "de": "ansteckend",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "öldürücü",
+  "en": "lethal",
+  "de": "tödlich",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dirençli",
+  "en": "resistant",
+  "de": "resistent",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hoşgörülü, toleranslı",
+  "en": "tolerant",
+  "de": "tolerant",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "paradigma değişimi",
+  "en": "paradigm shift",
+  "de": "Paradigmenwechsel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "akademik",
+  "en": "scholarly",
+  "de": "wissenschaftlich",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tez cümlesi",
+  "en": "thesis statement",
+  "de": "These (Kernaussage)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "araştırma boşluğu",
+  "en": "research gap",
+  "de": "Forschungslücke",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "deneysel kanıt",
+  "en": "empirical evidence",
+  "de": "empirischer Beweis",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kuramsal çerçeve",
+  "en": "theoretical framework",
+  "de": "theoretischer Rahmen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kavramsal",
+  "en": "conceptual",
+  "de": "konzeptionell",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tümevarımsal",
+  "en": "inductive",
+  "de": "induktiv",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "tümdengelimsel",
+  "en": "deductive",
+  "de": "deduktiv",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "çürütmek, yanlışlamak",
+  "en": "falsify",
+  "de": "widerlegen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kanıtlarla desteklemek",
+  "en": "substantiate",
+  "de": "belegen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "varsaymak",
+  "en": "postulate",
+  "de": "postulieren",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "hipotez kurmak",
+  "en": "hypothesize",
+  "de": "eine Hypothese aufstellen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğal sonuç",
+  "en": "corollary",
+  "de": "Folgesatz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "anlambilim",
+  "en": "semantics",
+  "de": "Semantik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sözdizimi",
+  "en": "syntax",
+  "de": "Syntax",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "biçimbilim",
+  "en": "morphology",
+  "de": "Morphologie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ses bilgisi",
+  "en": "phonetics",
+  "de": "Phonetik",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "iki dillilik",
+  "en": "bilingualism",
+  "de": "Zweisprachigkeit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yükseköğretim",
+  "en": "higher education",
+  "de": "Hochschulbildung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "okulu bırakan",
+  "en": "dropout",
+  "de": "Abbrecher",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "mesleki eğitim",
+  "en": "vocational training",
+  "de": "Berufsausbildung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yaşam boyu öğrenme",
+  "en": "lifelong learning",
+  "de": "lebenslanges Lernen",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "uzaktan eğitim",
+  "en": "distance education",
+  "de": "Fernunterricht",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "burslu öğrenci",
+  "en": "scholarship holder",
+  "de": "Stipendiat",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "disiplinler arası",
+  "en": "interdisciplinary",
+  "de": "interdisziplinär",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "çok disiplinli",
+  "en": "multidisciplinary",
+  "de": "multidisziplinär",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kültürler arası",
+  "en": "cross-cultural",
+  "de": "interkulturell (kulturübergreifend)",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "kültürlerarası",
+  "en": "intercultural",
+  "de": "interkulturell",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "etnosentrizm",
+  "en": "ethnocentrism",
+  "de": "Ethnozentrismus",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "ötekileştirilmiş",
+  "en": "marginalized",
+  "de": "marginalisiert",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "dezavantajlı",
+  "en": "disadvantaged",
+  "de": "benachteiligt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yoksun, imkansız",
+  "en": "underprivileged",
+  "de": "unterprivilegiert",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "yoksullaşmış",
+  "en": "impoverished",
+  "de": "verarmt",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "zengin",
+  "en": "wealthy",
+  "de": "wohlhabend",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "savaş sonrası",
+  "en": "post-war",
+  "de": "Nachkriegs-",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sanayi öncesi",
+  "en": "pre-industrial",
+  "de": "vorindustriell",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sanayi devrimi",
+  "en": "industrial revolution",
+  "de": "industrielle Revolution",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "soğuk savaş",
+  "en": "cold war",
+  "de": "Kalter Krieg",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "soykırım",
+  "en": "genocide",
+  "de": "Völkermord",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "mülteci krizi",
+  "en": "refugee crisis",
+  "de": "Flüchtlingskrise",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sığınmacı",
+  "en": "asylum seeker",
+  "de": "Asylbewerber",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "insani yardım",
+  "en": "humanitarian aid",
+  "de": "humanitäre Hilfe",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "deprem bölgesi",
+  "en": "earthquake zone",
+  "de": "Erdbebengebiet",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "acil müdahale",
+  "en": "emergency response",
+  "de": "Notfalleinsatz",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "konut sıkıntısı",
+  "en": "housing shortage",
+  "de": "Wohnungsmangel",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "soylulaştırma",
+  "en": "gentrification",
+  "de": "Gentrifizierung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "doğum kontrolü",
+  "en": "birth control",
+  "de": "Empfängnisverhütung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sosyal güvenlik",
+  "en": "social security",
+  "de": "soziale Sicherheit",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sağlık sistemi",
+  "en": "healthcare system",
+  "de": "Gesundheitssystem",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "evrensel sağlık hizmeti",
+  "en": "universal healthcare",
+  "de": "allgemeine Gesundheitsversorgung",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "sigorta primi",
+  "en": "insurance premium",
+  "de": "Versicherungsprämie",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "görev ihmali, hatalı uygulama",
+  "en": "malpractice",
+  "de": "Kunstfehler",
+  "level": "YOKDIL"
+ },
+ {
+  "tr": "asistan, yardımcı eğitmen",
+  "en": "teaching assistant",
+  "de": "Lehrassistent",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "görüşme saatleri",
+  "en": "office hours",
+  "de": "Sprechstunde",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dönem ödevi",
+  "en": "term paper",
+  "de": "Seminararbeit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "final sınavı",
+  "en": "final exam",
+  "de": "Abschlussprüfung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "not ortalaması",
+  "en": "grade point average",
+  "de": "Notendurchschnitt",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kredi saati",
+  "en": "credit hour",
+  "de": "Semesterwochenstunde",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yüksek lisans öğrencisi",
+  "en": "graduate student",
+  "de": "Doktorand",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dekan",
+  "en": "dean",
+  "de": "Dekan",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "öğrenci işleri",
+  "en": "registrar",
+  "de": "Studentensekretariat",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kabul, kayıt",
+  "en": "admissions",
+  "de": "Zulassung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "başvuru formu",
+  "en": "application form",
+  "de": "Bewerbungsformular",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "referans mektubu",
+  "en": "recommendation letter",
+  "de": "Empfehlungsschreiben",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kişisel yazı (niyet mektubu)",
+  "en": "personal statement",
+  "de": "persönliches Statement",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yurt",
+  "en": "campus housing",
+  "de": "Wohnheim",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yemek paketi",
+  "en": "meal plan",
+  "de": "Verpflegungsplan",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "öğrenci birliği",
+  "en": "student union",
+  "de": "Studentenvertretung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "harç muafiyeti",
+  "en": "tuition waiver",
+  "de": "Studiengebührenerlass",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "maddi yardım",
+  "en": "financial aid",
+  "de": "finanzielle Unterstützung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "çalışarak okuma programı",
+  "en": "work-study",
+  "de": "Werkstudium",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "staj programı",
+  "en": "internship program",
+  "de": "Praktikumsprogramm",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "araştırma görevlisi",
+  "en": "research assistant",
+  "de": "wissenschaftlicher Mitarbeiter",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "laboratuvar raporu",
+  "en": "lab report",
+  "de": "Laborbericht",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "saha çalışması",
+  "en": "fieldwork",
+  "de": "Feldarbeit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "grup projesi",
+  "en": "group project",
+  "de": "Gruppenprojekt",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sunum",
+  "en": "presentation",
+  "de": "Präsentation",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dağıtılan not",
+  "en": "handout",
+  "de": "Handout",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "süre uzatımı",
+  "en": "deadline extension",
+  "de": "Fristverlängerung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "geç teslim",
+  "en": "late submission",
+  "de": "verspätete Abgabe",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "intihal politikası",
+  "en": "plagiarism policy",
+  "de": "Plagiatsrichtlinie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "atıf biçimi",
+  "en": "citation style",
+  "de": "Zitierstil",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kaynakça listesi",
+  "en": "reference list",
+  "de": "Literaturverzeichnis",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "özet",
+  "en": "abstract summary",
+  "de": "Zusammenfassung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "jeoloji dersi",
+  "en": "geology lecture",
+  "de": "Geologievorlesung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "antropoloji dersi",
+  "en": "anthropology class",
+  "de": "Anthropologiekurs",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "astronomi dersi",
+  "en": "astronomy lecture",
+  "de": "Astronomievorlesung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "biyoloji laboratuvarı",
+  "en": "biology lab",
+  "de": "Biologielabor",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fizik problemi",
+  "en": "physics problem",
+  "de": "Physikaufgabe",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sanat tarihi",
+  "en": "art history",
+  "de": "Kunstgeschichte",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "rönesans sanatı",
+  "en": "renaissance art",
+  "de": "Kunst der Renaissance",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kübizm",
+  "en": "cubism",
+  "de": "Kubismus",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "duvar resmi",
+  "en": "mural",
+  "de": "Wandgemälde",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fresk",
+  "en": "fresco",
+  "de": "Fresko",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tekstil",
+  "en": "textile",
+  "de": "Textil",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dokumacılık",
+  "en": "weaving",
+  "de": "Weberei",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "çivi yazısı",
+  "en": "cuneiform",
+  "de": "Keilschrift",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "hiyeroglif",
+  "en": "hieroglyph",
+  "de": "Hieroglyphe",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kazı",
+  "en": "excavation",
+  "de": "Ausgrabung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kalıntılar",
+  "en": "ruins",
+  "de": "Ruinen",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "Antik Mısır",
+  "en": "ancient Egypt",
+  "de": "das alte Ägypten",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "Mezopotamya",
+  "en": "Mesopotamia",
+  "de": "Mesopotamien",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "Roma İmparatorluğu",
+  "en": "Roman Empire",
+  "de": "Römisches Reich",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "feodalizm",
+  "en": "feudalism",
+  "de": "Feudalismus",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "monarşi",
+  "en": "monarchy",
+  "de": "Monarchie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "deniz yolculuğu",
+  "en": "voyage",
+  "de": "Seereise",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yerleşim",
+  "en": "settlement",
+  "de": "Siedlung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ticaret yolu",
+  "en": "trade route",
+  "de": "Handelsroute",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "İpek Yolu",
+  "en": "silk road",
+  "de": "Seidenstraße",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "takas",
+  "en": "bartering",
+  "de": "Tauschhandel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "darphane",
+  "en": "mint",
+  "de": "Münzprägeanstalt",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "vergi tahsildarı",
+  "en": "tax collector",
+  "de": "Steuereintreiber",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "buzulların geri çekilmesi",
+  "en": "glacier retreat",
+  "de": "Gletscherrückgang",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "buzul çağı",
+  "en": "ice age",
+  "de": "Eiszeit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fosil kayıtları",
+  "en": "fossil record",
+  "de": "Fossilienbestand",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "göç düzeni",
+  "en": "migration pattern",
+  "de": "Wanderungsmuster",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tozlaşma",
+  "en": "pollination",
+  "de": "Bestäubung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "çimlenme",
+  "en": "germination",
+  "de": "Keimung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fotosentez süreci",
+  "en": "photosynthesis process",
+  "de": "Photosyntheseprozess",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ekosistem dengesi",
+  "en": "ecosystem balance",
+  "de": "ökologisches Gleichgewicht",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "simbiyoz",
+  "en": "symbiosis",
+  "de": "Symbiose",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "parazit",
+  "en": "parasite",
+  "de": "Parasit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "konak organizma",
+  "en": "host organism",
+  "de": "Wirtsorganismus",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "doğal seçilim",
+  "en": "natural selection",
+  "de": "natürliche Selektion",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "uyum süreci",
+  "en": "adaptation process",
+  "de": "Anpassungsprozess",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bölge, toprak",
+  "en": "territory",
+  "de": "Revier",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "omurgalı",
+  "en": "vertebrate",
+  "de": "Wirbeltier",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "omurgasız",
+  "en": "invertebrate",
+  "de": "wirbelloses Tier",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kabuklu deniz canlısı",
+  "en": "crustacean",
+  "de": "Krebstier",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yumuşakça",
+  "en": "mollusk",
+  "de": "Weichtier",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "plankton",
+  "en": "plankton",
+  "de": "Plankton",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "mercan resifi",
+  "en": "coral reef",
+  "de": "Korallenriff",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gel-git havuzu",
+  "en": "tide pool",
+  "de": "Gezeitentümpel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "haliç, nehir ağzı",
+  "en": "estuary",
+  "de": "Flussmündung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sulak alanlar",
+  "en": "wetlands",
+  "de": "Feuchtgebiete",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tundra ekosistemi",
+  "en": "tundra ecosystem",
+  "de": "Tundra-Ökosystem",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yağmur ormanı çatısı",
+  "en": "rainforest canopy",
+  "de": "Blätterdach des Regenwalds",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "alt tabaka (orman)",
+  "en": "understory",
+  "de": "Unterholz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "koşullanma",
+  "en": "conditioning",
+  "de": "Konditionierung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "pekiştirme",
+  "en": "reinforcement",
+  "de": "Verstärkung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "refleks",
+  "en": "reflex",
+  "de": "Reflex",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kısa süreli bellek",
+  "en": "short-term memory",
+  "de": "Kurzzeitgedächtnis",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "uzun süreli bellek",
+  "en": "long-term memory",
+  "de": "Langzeitgedächtnis",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bilişsel gelişim",
+  "en": "cognitive development",
+  "de": "kognitive Entwicklung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "özsaygı",
+  "en": "self-esteem",
+  "de": "Selbstwertgefühl",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kişilik özelliği",
+  "en": "personality trait",
+  "de": "Persönlichkeitsmerkmal",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "içe dönük kişi",
+  "en": "introvert",
+  "de": "Introvertierter",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dışa dönük kişi",
+  "en": "extrovert",
+  "de": "Extrovertierter",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bilinçaltı",
+  "en": "subconscious",
+  "de": "Unterbewusstsein",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "halüsinasyon",
+  "en": "hallucination",
+  "de": "Halluzination",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fobi",
+  "en": "phobia",
+  "de": "Phobie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "danışmanlık",
+  "en": "counseling",
+  "de": "Beratung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "uyum",
+  "en": "conformity",
+  "de": "Konformität",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "itaat",
+  "en": "obedience",
+  "de": "Gehorsam",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "içsel motivasyon",
+  "en": "intrinsic motivation",
+  "de": "intrinsische Motivation",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dışsal motivasyon",
+  "en": "extrinsic motivation",
+  "de": "extrinsische Motivation",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "öğrenme stili",
+  "en": "learning style",
+  "de": "Lernstil",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "eleştirel düşünme",
+  "en": "critical thinking",
+  "de": "kritisches Denken",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "problem çözme",
+  "en": "problem solving",
+  "de": "Problemlösung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "beyin fırtınası",
+  "en": "brainstorming",
+  "de": "Brainstorming",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "şiir",
+  "en": "poetry",
+  "de": "Poesie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ton, üslup",
+  "en": "tone",
+  "de": "Ton (Stil)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "önceden sezdirme",
+  "en": "foreshadowing",
+  "de": "Vorausdeutung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "konçerto",
+  "en": "concerto",
+  "de": "Konzert (Musikstück)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tempo",
+  "en": "tempo",
+  "de": "Tempo",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "akor",
+  "en": "chord",
+  "de": "Akkord",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "doğaçlama",
+  "en": "improvisation",
+  "de": "Improvisation",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "halk müziği",
+  "en": "folk music",
+  "de": "Volksmusik",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dil edinimi",
+  "en": "language acquisition",
+  "de": "Spracherwerb",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kelime dağarcığı geliştirme",
+  "en": "vocabulary building",
+  "de": "Wortschatzaufbau",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dilbilgisi kuralı",
+  "en": "grammar rule",
+  "de": "Grammatikregel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "aksan, şive",
+  "en": "accent",
+  "de": "Akzent",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "işaret dili",
+  "en": "sign language",
+  "de": "Gebärdensprache",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "Braille alfabesi",
+  "en": "braille",
+  "de": "Brailleschrift",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yazı sistemi",
+  "en": "writing system",
+  "de": "Schriftsystem",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "matbaa",
+  "en": "printing press",
+  "de": "Druckerpresse",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "üst toprak",
+  "en": "topsoil",
+  "de": "Mutterboden",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "erozyon kontrolü",
+  "en": "erosion control",
+  "de": "Erosionsschutz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yeraltı su tabakası",
+  "en": "aquifer",
+  "de": "Grundwasserleiter",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "su havzası",
+  "en": "watershed",
+  "de": "Wasserscheide",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yeraltı suyu",
+  "en": "groundwater",
+  "de": "Grundwasser",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tortul",
+  "en": "sediment",
+  "de": "Sediment",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tektonik plakalar",
+  "en": "tectonic plates",
+  "de": "tektonische Platten",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sismik dalga",
+  "en": "seismic wave",
+  "de": "Erdbebenwelle",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "şiddet ölçeği",
+  "en": "magnitude scale",
+  "de": "Magnitudenskala",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kül bulutu",
+  "en": "ash cloud",
+  "de": "Aschewolke",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tsunami uyarısı",
+  "en": "tsunami warning",
+  "de": "Tsunamiwarnung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kasırga mevsimi",
+  "en": "hurricane season",
+  "de": "Hurrikansaison",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sıcak hava dalgası",
+  "en": "heat wave",
+  "de": "Hitzewelle",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "soğuk cephe",
+  "en": "cold front",
+  "de": "Kaltfront",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "atmosfer basıncı",
+  "en": "atmospheric pressure",
+  "de": "Luftdruck",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "partikül",
+  "en": "particulate",
+  "de": "Feinstaub",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "rüzgar çiftliği",
+  "en": "wind farm",
+  "de": "Windpark",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "nükleer santral",
+  "en": "nuclear plant",
+  "de": "Kernkraftwerk",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "elektrik şebekesi",
+  "en": "power grid",
+  "de": "Stromnetz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "enerji verimliliği",
+  "en": "energy efficiency",
+  "de": "Energieeffizienz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "milli park",
+  "en": "national park",
+  "de": "Nationalpark",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "su ürünleri yetiştiriciliği",
+  "en": "aquaculture",
+  "de": "Aquakultur",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ürün rotasyonu",
+  "en": "crop rotation",
+  "de": "Fruchtfolge",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "hasat verimi",
+  "en": "harvest yield",
+  "de": "Ernteertrag",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "genetiği değiştirilmiş",
+  "en": "genetically modified",
+  "de": "gentechnisch verändert",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "gıda güvenliği",
+  "en": "food security",
+  "de": "Ernährungssicherheit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yetersiz beslenme oranı",
+  "en": "malnutrition rate",
+  "de": "Mangelernährungsrate",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "telekonferans",
+  "en": "conference call",
+  "de": "Telefonkonferenz",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "toplantı tutanağı",
+  "en": "minutes of the meeting",
+  "de": "Sitzungsprotokoll",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "üç aylık rapor",
+  "en": "quarterly report",
+  "de": "Quartalsbericht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yıllık rapor",
+  "en": "annual report",
+  "de": "Jahresbericht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kâr ve zarar",
+  "en": "profit and loss",
+  "de": "Gewinn und Verlust",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bütçe tahmini",
+  "en": "budget forecast",
+  "de": "Budgetprognose",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "masraf raporu",
+  "en": "expense report",
+  "de": "Spesenabrechnung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "geri ödeme",
+  "en": "reimbursement",
+  "de": "Kostenerstattung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "teslim tarihi",
+  "en": "delivery date",
+  "de": "Liefertermin",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gönderim adresi",
+  "en": "shipping address",
+  "de": "Lieferadresse",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "takip numarası",
+  "en": "tracking number",
+  "de": "Sendungsnummer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "envanter, stok",
+  "en": "inventory",
+  "de": "Inventar",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stok seviyesi",
+  "en": "stock level",
+  "de": "Lagerbestand",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stokta yok",
+  "en": "out of stock",
+  "de": "nicht vorrätig",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stok gelince gönderilecek sipariş",
+  "en": "back order",
+  "de": "Nachbestellung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tedarikçi",
+  "en": "supplier",
+  "de": "Lieferant",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "satıcı",
+  "en": "vendor",
+  "de": "Anbieter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sözleşme yenileme",
+  "en": "contract renewal",
+  "de": "Vertragsverlängerung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "şartlar ve koşullar",
+  "en": "terms and conditions",
+  "de": "Geschäftsbedingungen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "garanti süresi",
+  "en": "warranty period",
+  "de": "Garantiezeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iade politikası",
+  "en": "return policy",
+  "de": "Rückgaberecht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yardım masası",
+  "en": "help desk",
+  "de": "Helpdesk",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "şikayet yönetimi",
+  "en": "complaint handling",
+  "de": "Beschwerdemanagement",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "servis ücreti",
+  "en": "service charge",
+  "de": "Servicegebühr",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "indirim kodu",
+  "en": "discount code",
+  "de": "Rabattcode",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "toplu sipariş",
+  "en": "bulk order",
+  "de": "Großbestellung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "toptan",
+  "en": "wholesale",
+  "de": "Großhandel",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "perakende fiyat",
+  "en": "retail price",
+  "de": "Verkaufspreis",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fiyat listesi",
+  "en": "price list",
+  "de": "Preisliste",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fiyat teklifi",
+  "en": "quotation",
+  "de": "Kostenvoranschlag",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "teslim edilecek ürün",
+  "en": "deliverable",
+  "de": "Liefergegenstand",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "paydaş",
+  "en": "stakeholder",
+  "de": "Stakeholder",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bölüm müdürü",
+  "en": "department head",
+  "de": "Abteilungsleiter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iş ilanı, boş kadro",
+  "en": "job vacancy",
+  "de": "offene Stelle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "özgeçmiş",
+  "en": "résumé",
+  "de": "Lebenslauf",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "referans kontrolü",
+  "en": "reference check",
+  "de": "Referenzprüfung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "deneme süresi",
+  "en": "probation period",
+  "de": "Probezeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "maaş pazarlığı",
+  "en": "salary negotiation",
+  "de": "Gehaltsverhandlung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "zam",
+  "en": "pay raise",
+  "de": "Gehaltserhöhung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yan haklar paketi",
+  "en": "benefits package",
+  "de": "Sozialleistungen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ücretli izin",
+  "en": "paid leave",
+  "de": "bezahlter Urlaub",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ebeveyn izni",
+  "en": "parental leave",
+  "de": "Elternzeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iş seyahati",
+  "en": "business trip",
+  "de": "Geschäftsreise",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "seyahat programı",
+  "en": "travel itinerary",
+  "de": "Reiseplan",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "aktarmalı uçuş",
+  "en": "connecting flight",
+  "de": "Anschlussflug",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "uçuş gecikmesi",
+  "en": "flight delay",
+  "de": "Flugverspätung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "rezervasyon onayı",
+  "en": "booking confirmation",
+  "de": "Buchungsbestätigung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "araç kiralama",
+  "en": "car rental",
+  "de": "Autovermietung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "otel rezervasyonu",
+  "en": "hotel reservation",
+  "de": "Hotelreservierung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "oda servisi",
+  "en": "room service",
+  "de": "Zimmerservice",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "toplantı odası",
+  "en": "conference room",
+  "de": "Konferenzraum",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fotokopi makinesi",
+  "en": "photocopier",
+  "de": "Kopierer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kırtasiye",
+  "en": "stationery",
+  "de": "Schreibwaren",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "dosya dolabı",
+  "en": "filing cabinet",
+  "de": "Aktenschrank",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ofis malzemeleri",
+  "en": "office supplies",
+  "de": "Büromaterial",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "not, dahili yazı",
+  "en": "memo",
+  "de": "Mitteilung (intern)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "e-posta eki",
+  "en": "email attachment",
+  "de": "E-Mail-Anhang",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sesli mesaj",
+  "en": "voicemail",
+  "de": "Mailbox",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "dahili numara",
+  "en": "extension number",
+  "de": "Durchwahl",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "santral",
+  "en": "switchboard",
+  "de": "Telefonzentrale",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "resepsiyon masası",
+  "en": "receptionist desk",
+  "de": "Empfangstresen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ziyaretçi kartı",
+  "en": "visitor badge",
+  "de": "Besucherausweis",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "güvenlik kontrolü",
+  "en": "security check",
+  "de": "Sicherheitskontrolle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kıyafet kuralı",
+  "en": "dress code",
+  "de": "Kleiderordnung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ekip çalışması etkinliği",
+  "en": "team building",
+  "de": "Teambuilding",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "eğitim oturumu",
+  "en": "training session",
+  "de": "Schulung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "atölye",
+  "en": "workshop",
+  "de": "Workshop",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "seminer kaydı",
+  "en": "seminar registration",
+  "de": "Seminaranmeldung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ticaret fuarı",
+  "en": "trade fair",
+  "de": "Messe",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fuar standı",
+  "en": "exhibition booth",
+  "de": "Messestand",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "basın bülteni",
+  "en": "press release",
+  "de": "Pressemitteilung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sosyal medya kampanyası",
+  "en": "social media campaign",
+  "de": "Social-Media-Kampagne",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müşteri geri bildirimi",
+  "en": "customer feedback",
+  "de": "Kundenfeedback",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "memnuniyet anketi",
+  "en": "satisfaction survey",
+  "de": "Zufriedenheitsumfrage",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sadakat programı",
+  "en": "loyalty program",
+  "de": "Treueprogramm",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ücretsiz deneme",
+  "en": "free trial",
+  "de": "kostenlose Testphase",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "abonelik",
+  "en": "subscription",
+  "de": "Abonnement",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yenileme bildirimi",
+  "en": "renewal notice",
+  "de": "Verlängerungshinweis",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gecikme ücreti",
+  "en": "late fee",
+  "de": "Mahngebühr",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gecikmiş ödeme",
+  "en": "overdue payment",
+  "de": "überfälliger Betrag",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ödeme koşulları",
+  "en": "payment terms",
+  "de": "Zahlungsbedingungen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kredi başvurusu",
+  "en": "loan application",
+  "de": "Kreditantrag",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "faiz ödemesi",
+  "en": "interest payment",
+  "de": "Zinszahlung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "birleşme ve satın alma",
+  "en": "merger and acquisition",
+  "de": "Fusionen und Übernahmen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "genel merkez",
+  "en": "headquarters",
+  "de": "Hauptsitz",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "şube",
+  "en": "branch office",
+  "de": "Zweigstelle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bayi sahibi",
+  "en": "franchise owner",
+  "de": "Franchisenehmer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "marka bağlılığı",
+  "en": "brand loyalty",
+  "de": "Markentreue",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tüketici davranışı",
+  "en": "consumer behavior",
+  "de": "Konsumentenverhalten",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "reklam kampanyası",
+  "en": "advertising campaign",
+  "de": "Werbekampagne",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fiyatlandırma stratejisi",
+  "en": "pricing strategy",
+  "de": "Preisstrategie",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ürün lansmanı",
+  "en": "product launch",
+  "de": "Produkteinführung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "rekabet avantajı",
+  "en": "competitive advantage",
+  "de": "Wettbewerbsvorteil",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tedarik zinciri",
+  "en": "supply chain",
+  "de": "Lieferkette",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "dış kaynak kullanımı",
+  "en": "outsourcing",
+  "de": "Outsourcing",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "seri üretim",
+  "en": "mass production",
+  "de": "Massenproduktion",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "montaj hattı",
+  "en": "assembly line",
+  "de": "Fließband",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "işçi sendikası",
+  "en": "labor union",
+  "de": "Gewerkschaft",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "başa baş noktası",
+  "en": "break-even point",
+  "de": "Gewinnschwelle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "değer kaybı, amortisman",
+  "en": "depreciation",
+  "de": "Abschreibung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "enflasyon oranı",
+  "en": "inflation rate",
+  "de": "Inflationsrate",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "borsa çöküşü",
+  "en": "stock market crash",
+  "de": "Börsencrash",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yatırım fonu",
+  "en": "mutual fund",
+  "de": "Investmentfonds",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "vergi dilimi",
+  "en": "tax bracket",
+  "de": "Steuerklasse",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "vergi kaçırma",
+  "en": "tax evasion",
+  "de": "Steuerhinterziehung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "güvenlik duvarı",
+  "en": "firewall",
+  "de": "Firewall",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "siber güvenlik",
+  "en": "cybersecurity",
+  "de": "Cybersicherheit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "veri ihlali",
+  "en": "data breach",
+  "de": "Datenleck",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bulut depolama",
+  "en": "cloud storage",
+  "de": "Cloud-Speicher",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kablosuz ağ",
+  "en": "wireless network",
+  "de": "WLAN-Netzwerk",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ön eleme listesi",
+  "en": "shortlist",
+  "de": "engere Auswahl",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yetenek avcısı",
+  "en": "headhunter",
+  "de": "Headhunter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "işten çıkarma",
+  "en": "layoff",
+  "de": "Entlassung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kıdem tazminatı",
+  "en": "severance",
+  "de": "Abfindung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fazla mesai ücreti",
+  "en": "overtime pay",
+  "de": "Überstundenvergütung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gece vardiyası",
+  "en": "night shift",
+  "de": "Nachtschicht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yarı zamanlı",
+  "en": "part-time",
+  "de": "Teilzeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tam zamanlı",
+  "en": "full-time",
+  "de": "Vollzeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müteahhit, yüklenici",
+  "en": "contractor",
+  "de": "Auftragnehmer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "geçici istihdam bürosu",
+  "en": "temp agency",
+  "de": "Zeitarbeitsfirma",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stajyer, eğitim gören",
+  "en": "trainee",
+  "de": "Auszubildender",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "stajyer",
+  "en": "intern",
+  "de": "Praktikant",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "genel müdür",
+  "en": "CEO",
+  "de": "Geschäftsführer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yönetim kurulu",
+  "en": "board of directors",
+  "de": "Vorstand",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "hissedarlar toplantısı",
+  "en": "shareholder meeting",
+  "de": "Aktionärsversammlung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "genel kurul toplantısı",
+  "en": "annual general meeting",
+  "de": "Jahreshauptversammlung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gündem maddesi",
+  "en": "agenda item",
+  "de": "Tagesordnungspunkt",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "toplantı yeter sayısı",
+  "en": "quorum",
+  "de": "Beschlussfähigkeit",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "başkan",
+  "en": "chairperson",
+  "de": "Vorsitzender",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "saymanı",
+  "en": "treasurer",
+  "de": "Schatzmeister",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "denetçi",
+  "en": "auditor",
+  "de": "Prüfer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "analist",
+  "en": "analyst",
+  "de": "Analyst",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yönetici, idareci",
+  "en": "administrator",
+  "de": "Verwalter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "koordinatör",
+  "en": "coordinator",
+  "de": "Koordinator",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müdür yardımcısı",
+  "en": "assistant manager",
+  "de": "stellvertretender Leiter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "satış temsilcisi",
+  "en": "sales representative",
+  "de": "Handelsvertreter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müşteri yöneticisi",
+  "en": "account manager",
+  "de": "Kundenbetreuer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "müşteri temsilcisi",
+  "en": "customer representative",
+  "de": "Kundenberater",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "teknisyen",
+  "en": "technician",
+  "de": "Techniker",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "geliştirici",
+  "en": "developer",
+  "de": "Entwickler",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "defter tutan",
+  "en": "bookkeeper",
+  "de": "Buchhalter (Buchführung)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bordro memuru",
+  "en": "payroll clerk",
+  "de": "Lohnbuchhalter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "mağaza görevlisi",
+  "en": "store clerk",
+  "de": "Verkäufer (Laden)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tezgahtar",
+  "en": "shop assistant",
+  "de": "Verkaufshilfe",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "depo çalışanı",
+  "en": "warehouse worker",
+  "de": "Lagerarbeiter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yükleme rampası",
+  "en": "loading dock",
+  "de": "Laderampe",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "teslimat kamyonu",
+  "en": "delivery truck",
+  "de": "Lieferwagen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kurye hizmeti",
+  "en": "courier service",
+  "de": "Kurierdienst",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "hızlı teslimat",
+  "en": "express delivery",
+  "de": "Expresslieferung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ertesi gün gönderim",
+  "en": "overnight shipping",
+  "de": "Übernachtversand",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yük taşımacılığı",
+  "en": "freight",
+  "de": "Fracht",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gümrük işlemi",
+  "en": "customs clearance",
+  "de": "Zollabfertigung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ithalat vergisi",
+  "en": "import duty",
+  "de": "Einfuhrzoll",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ihracat lisansı",
+  "en": "export license",
+  "de": "Exportlizenz",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ticaret anlaşması",
+  "en": "trade agreement",
+  "de": "Handelsabkommen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gümrük engeli",
+  "en": "tariff barrier",
+  "de": "Zollschranke",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "taşınma, yer değiştirme",
+  "en": "relocation",
+  "de": "Umzug (Versetzung)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "nakliye şirketi",
+  "en": "moving company",
+  "de": "Umzugsfirma",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kira sözleşmesi",
+  "en": "lease agreement",
+  "de": "Mietvertrag",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kira artışı",
+  "en": "rent increase",
+  "de": "Mieterhöhung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "güvence bedeli",
+  "en": "security deposit",
+  "de": "Kaution (Miete)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fatura (elektrik, su)",
+  "en": "utility bill",
+  "de": "Nebenkostenabrechnung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "bakım talebi",
+  "en": "maintenance request",
+  "de": "Wartungsanfrage",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tamir hizmeti",
+  "en": "repair service",
+  "de": "Reparaturdienst",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "tesisat",
+  "en": "plumbing",
+  "de": "Sanitärinstallation",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "elektrikçi hizmeti",
+  "en": "electrician service",
+  "de": "Elektrikerdienst",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "inşaat alanı",
+  "en": "construction site",
+  "de": "Baustelle",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yapı ruhsatı",
+  "en": "building permit",
+  "de": "Baugenehmigung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kat planı",
+  "en": "floor plan",
+  "de": "Grundriss",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "mimarlık ofisi",
+  "en": "architect firm",
+  "de": "Architekturbüro",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "emlak vergisi",
+  "en": "property tax",
+  "de": "Grundsteuer",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "konut kredisi taksiti",
+  "en": "mortgage payment",
+  "de": "Hypothekenzahlung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ekspertiz değeri",
+  "en": "appraisal value",
+  "de": "Schätzwert",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ilan",
+  "en": "listing",
+  "de": "Inserat",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "açık ev günü",
+  "en": "open house",
+  "de": "Tag der offenen Tür (Immobilie)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "boşluk oranı",
+  "en": "vacancy rate",
+  "de": "Leerstandsquote",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "park izni",
+  "en": "parking permit",
+  "de": "Parkausweis",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "resmi duyuru",
+  "en": "public notice",
+  "de": "öffentliche Bekanntmachung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "belediye meclisi",
+  "en": "city council",
+  "de": "Stadtrat",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "çevresel etki",
+  "en": "environmental impact",
+  "de": "Umweltauswirkung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "geri dönüşüm programı",
+  "en": "recycling program",
+  "de": "Recyclingprogramm",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "enerji tasarrufu",
+  "en": "energy saving",
+  "de": "Energiesparen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "atık bertarafı",
+  "en": "waste disposal",
+  "de": "Abfallentsorgung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "oturma izni",
+  "en": "residence permit",
+  "de": "die Aufenthaltserlaubnis",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "nüfus/ikamet kayıt dairesi",
+  "en": "registration office",
+  "de": "das Einwohnermeldeamt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ikamet belgesi",
+  "en": "registration certificate",
+  "de": "die Meldebescheinigung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vergi numarası",
+  "en": "tax number",
+  "de": "die Steuernummer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sağlık sigortası kartı",
+  "en": "health insurance card",
+  "de": "die Krankenversicherungskarte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sosyal sigorta",
+  "en": "social insurance",
+  "de": "die Sozialversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çocuk parası",
+  "en": "child benefit",
+  "de": "das Kindergeld",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ebeveyn ödeneği",
+  "en": "parental allowance",
+  "de": "das Elterngeld",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "entegrasyon kursu",
+  "en": "integration course",
+  "de": "der Integrationskurs",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "dil kursu belgesi",
+  "en": "language course certificate",
+  "de": "das Sprachzertifikat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vatandaşlık sınavı",
+  "en": "citizenship test",
+  "de": "der Einbürgerungstest",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çalışma izni",
+  "en": "work permit",
+  "de": "die Arbeitserlaubnis",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vize başvurusu",
+  "en": "visa application",
+  "de": "der Visumantrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gelir belgesi",
+  "en": "proof of income",
+  "de": "der Einkommensnachweis",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kira sözleşmesi (kiracı)",
+  "en": "rental contract",
+  "de": "der Mietvertrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ek giderler",
+  "en": "additional costs",
+  "de": "die Nebenkosten",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ısınma giderleri",
+  "en": "heating costs",
+  "de": "die Heizkosten",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "fesih bildirimi",
+  "en": "notice of termination",
+  "de": "die Kündigung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "taşınıp çıkma",
+  "en": "moving out",
+  "de": "der Auszug",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "taşınıp girme",
+  "en": "moving in",
+  "de": "der Einzug",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "komşu şikayeti",
+  "en": "neighbor complaint",
+  "de": "die Nachbarbeschwerde",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "apartman kuralları",
+  "en": "house rules",
+  "de": "die Hausordnung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "atık ayrıştırma",
+  "en": "waste separation",
+  "de": "die Mülltrennung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hacimli atık",
+  "en": "bulky waste",
+  "de": "der Sperrmüll",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "depozitolu şişe",
+  "en": "deposit bottle",
+  "de": "die Pfandflasche",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "toplu taşıma kartı",
+  "en": "public transport pass",
+  "de": "die Fahrkarte (Dauerkarte)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "aylık bilet",
+  "en": "monthly ticket",
+  "de": "die Monatskarte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kaçak yolculuk cezası",
+  "en": "fine for fare dodging",
+  "de": "das erhöhte Beförderungsentgelt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ehliyet",
+  "en": "driver's license",
+  "de": "der Führerschein",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yol çalışması",
+  "en": "road construction",
+  "de": "die Baustelle (Straße)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "park cezası",
+  "en": "parking ticket",
+  "de": "der Strafzettel",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bisiklet yolu",
+  "en": "bicycle path",
+  "de": "der Fahrradweg",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yaya bölgesi",
+  "en": "pedestrian zone",
+  "de": "die Fußgängerzone",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "vatandaş hizmetleri ofisi",
+  "en": "citizen's office",
+  "de": "das Bürgeramt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "postane gişesi",
+  "en": "post office counter",
+  "de": "der Postschalter",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "taahhütlü mektup",
+  "en": "registered letter",
+  "de": "der Einschreibebrief",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "paket bildirimi",
+  "en": "parcel notification",
+  "de": "die Paketbenachrichtigung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "banka hesabı",
+  "en": "bank account",
+  "de": "das Bankkonto",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hesap numarası",
+  "en": "account number",
+  "de": "die Kontonummer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bankamatik",
+  "en": "cash machine",
+  "de": "der Geldautomat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "maaş bordrosu",
+  "en": "pay slip",
+  "de": "die Gehaltsabrechnung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "iş sözleşmesi",
+  "en": "employment contract",
+  "de": "der Arbeitsvertrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "deneme süresi (iş)",
+  "en": "trial period",
+  "de": "die Probezeit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "toplu sözleşme",
+  "en": "collective agreement",
+  "de": "der Tarifvertrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "işyeri çalışan temsilciliği",
+  "en": "works council",
+  "de": "der Betriebsrat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "iş kurumu",
+  "en": "job center",
+  "de": "das Jobcenter",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "iş başvurusu",
+  "en": "job application",
+  "de": "die Bewerbung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "mülakat daveti",
+  "en": "interview invitation",
+  "de": "die Einladung zum Vorstellungsgespräch",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çıraklık yeri",
+  "en": "apprenticeship place",
+  "de": "der Ausbildungsplatz",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "meslek okulu",
+  "en": "vocational school",
+  "de": "die Berufsschule",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "lise (Gymnasium)",
+  "en": "grammar school",
+  "de": "das Gymnasium",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "veli toplantısı",
+  "en": "parent-teacher meeting",
+  "de": "der Elternabend",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "karne",
+  "en": "school report",
+  "de": "das Zeugnis",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sınıf gezisi",
+  "en": "class trip",
+  "de": "die Klassenfahrt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "anaokulu kontenjanı",
+  "en": "kindergarten place",
+  "de": "der Kindergartenplatz",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kreş",
+  "en": "daycare",
+  "de": "die Kita",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "uzman doktor",
+  "en": "specialist doctor",
+  "de": "der Facharzt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sevk belgesi",
+  "en": "referral",
+  "de": "die Überweisung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sağlık raporu",
+  "en": "medical certificate",
+  "de": "das ärztliche Attest",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hastalık raporu (iş)",
+  "en": "sick note",
+  "de": "die Krankschreibung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "reçete ücreti",
+  "en": "prescription fee",
+  "de": "die Rezeptgebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "acil servis",
+  "en": "emergency service",
+  "de": "der Notdienst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "nöbetçi eczane",
+  "en": "pharmacy night service",
+  "de": "der Apothekennotdienst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "aşı kartı",
+  "en": "vaccination card",
+  "de": "der Impfpass",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "diş kontrolü",
+  "en": "dental check-up",
+  "de": "die Zahnvorsorge",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sağlık sigortası kurumu",
+  "en": "health insurance fund",
+  "de": "die Krankenkasse",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ek sigorta",
+  "en": "supplementary insurance",
+  "de": "die Zusatzversicherung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bakım hizmeti",
+  "en": "nursing care",
+  "de": "die Pflege",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "rehabilitasyon kliniği",
+  "en": "rehabilitation clinic",
+  "de": "die Rehaklinik",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "randevu hatırlatması",
+  "en": "appointment reminder",
+  "de": "die Terminerinnerung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bekleme odası",
+  "en": "waiting room",
+  "de": "das Wartezimmer",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çalışma saatleri",
+  "en": "opening hours",
+  "de": "die Öffnungszeiten",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "köprü günü",
+  "en": "bridge day",
+  "de": "der Brückentag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "haftalık pazar",
+  "en": "weekly market",
+  "de": "der Wochenmarkt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "büyük mağaza",
+  "en": "department store",
+  "de": "das Kaufhaus",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "indirim marketi",
+  "en": "discount store",
+  "de": "der Discounter",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "özel teklif",
+  "en": "special offer",
+  "de": "das Sonderangebot",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "satış fişi",
+  "en": "sales slip",
+  "de": "der Kassenzettel",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "teslimat hizmeti",
+  "en": "delivery service",
+  "de": "der Lieferservice",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çevrimiçi sipariş",
+  "en": "online order",
+  "de": "die Online-Bestellung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kapıda ödeme",
+  "en": "cash on delivery",
+  "de": "die Nachnahme",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "iade etiketi",
+  "en": "return label",
+  "de": "das Retourenlabel",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "müşteri kartı",
+  "en": "customer card",
+  "de": "die Kundenkarte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sadakat puanları",
+  "en": "loyalty points",
+  "de": "die Bonuspunkte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sabit menü",
+  "en": "set menu",
+  "de": "das Menü (Gericht)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "müdavim masası",
+  "en": "regular table",
+  "de": "der Stammtisch",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bira bahçesi",
+  "en": "beer garden",
+  "de": "der Biergarten",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sosisli standı",
+  "en": "sausage stand",
+  "de": "die Würstchenbude",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kasap tezgahı",
+  "en": "butcher counter",
+  "de": "die Fleischtheke",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şarküteri",
+  "en": "delicatessen",
+  "de": "das Feinkostgeschäft",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "Sayın yetkili",
+  "en": "Dear Sir or Madam",
+  "de": "Sehr geehrte Damen und Herren",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "saygılarımla",
+  "en": "Yours sincerely",
+  "de": "Mit freundlichen Grüßen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sevgi ve saygılarla",
+  "en": "Kind regards",
+  "de": "Viele Grüße",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "en iyi dileklerimle",
+  "en": "Best wishes",
+  "de": "Alles Gute",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bilgi almak için yazıyorum",
+  "en": "I am writing to inquire",
+  "de": "Ich schreibe, um mich zu erkundigen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "başvurmak istiyorum",
+  "en": "I would like to apply",
+  "de": "Ich möchte mich bewerben",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şikayet etmek için yazıyorum",
+  "en": "I am writing to complain",
+  "de": "Ich schreibe, um mich zu beschweren",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şimdiden teşekkürler",
+  "en": "Thank you in advance",
+  "de": "Vielen Dank im Voraus",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "cevabınızı bekliyorum",
+  "en": "I look forward to hearing from you",
+  "de": "Ich freue mich auf Ihre Antwort",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ekte bulabilirsiniz",
+  "en": "Please find attached",
+  "de": "Anbei finden Sie",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ekte bulacaksınız",
+  "en": "Enclosed you will find",
+  "de": "Beigefügt finden Sie",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "mektubunuza istinaden",
+  "en": "with reference to your letter",
+  "de": "Bezugnehmend auf Ihr Schreiben",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "üzülerek bildiririm",
+  "en": "I regret to inform you",
+  "de": "Leider muss ich Ihnen mitteilen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "... rica ederim",
+  "en": "I would be grateful if",
+  "de": "Ich wäre dankbar, wenn",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bir yandan",
+  "en": "on the one hand",
+  "de": "einerseits",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bence",
+  "en": "in my opinion",
+  "de": "meiner Meinung nach",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "benim bakış açımdan",
+  "en": "from my point of view",
+  "de": "aus meiner Sicht",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "katılıyorum",
+  "en": "I agree with",
+  "de": "Ich stimme zu",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "katılmıyorum",
+  "en": "I disagree with",
+  "de": "Ich bin anderer Meinung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "... olduğuna ikna oldum",
+  "en": "I am convinced that",
+  "de": "Ich bin überzeugt, dass",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "lehindeyim",
+  "en": "I am in favor of",
+  "de": "Ich bin dafür",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "aleyhindeyim",
+  "en": "I am against",
+  "de": "Ich bin dagegen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bana gelince",
+  "en": "as far as I am concerned",
+  "de": "was mich betrifft",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "öncelikle",
+  "en": "to begin with",
+  "de": "zunächst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "her şeyden önce",
+  "en": "first of all",
+  "de": "zuallererst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sonuç olarak",
+  "en": "in conclusion",
+  "de": "abschließend",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "özetlemek gerekirse",
+  "en": "to sum up",
+  "de": "zusammenfassend",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "örneğin",
+  "en": "for example",
+  "de": "zum Beispiel",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "mesela",
+  "en": "for instance",
+  "de": "beispielsweise",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "başka bir deyişle",
+  "en": "in other words",
+  "de": "mit anderen Worten",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "her halükarda",
+  "en": "in any case",
+  "de": "auf jeden Fall",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bu arada",
+  "en": "by the way",
+  "de": "übrigens",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bu arada, şimdilik",
+  "en": "in the meantime",
+  "de": "inzwischen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şu anda",
+  "en": "at the moment",
+  "de": "im Moment",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "önce, başlangıçta",
+  "en": "at first",
+  "de": "zuerst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sonunda",
+  "en": "in the end",
+  "de": "am Ende",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "er ya da geç",
+  "en": "sooner or later",
+  "de": "früher oder später",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ara sıra",
+  "en": "from time to time",
+  "de": "von Zeit zu Zeit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "arada bir",
+  "en": "once in a while",
+  "de": "ab und zu",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "önceden",
+  "en": "in advance",
+  "de": "im Voraus",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "mümkün olan en kısa sürede",
+  "en": "as soon as possible",
+  "de": "so bald wie möglich",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "genel olarak",
+  "en": "in general",
+  "de": "im Allgemeinen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "özellikle",
+  "en": "in particular",
+  "de": "insbesondere",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "her şeyden önce, özellikle",
+  "en": "above all",
+  "de": "vor allem",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "sonuçta",
+  "en": "after all",
+  "de": "schließlich",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "genel olarak, toplamda",
+  "en": "all in all",
+  "de": "alles in allem",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "en azından",
+  "en": "at least",
+  "de": "mindestens",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "en fazla",
+  "en": "at most",
+  "de": "höchstens",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "aşağı yukarı",
+  "en": "more or less",
+  "de": "mehr oder weniger",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şimdiye kadar",
+  "en": "so far",
+  "de": "bisher",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şimdiye kadar",
+  "en": "up to now",
+  "de": "bis jetzt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bundan sonra",
+  "en": "from now on",
+  "de": "ab jetzt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gelecekte",
+  "en": "in future",
+  "de": "in Zukunft",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "geçmişte",
+  "en": "in the past",
+  "de": "in der Vergangenheit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "günümüzde",
+  "en": "nowadays",
+  "de": "heutzutage",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "son zamanlarda",
+  "en": "lately",
+  "de": "in letzter Zeit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "önceden",
+  "en": "beforehand",
+  "de": "vorher",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "görünüşe göre",
+  "en": "apparently",
+  "de": "anscheinend",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "açıkça",
+  "en": "obviously",
+  "de": "offensichtlich",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kesinlikle",
+  "en": "definitely",
+  "de": "auf jeden Fall (bestimmt)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "muhtemelen, belki",
+  "en": "possibly",
+  "de": "möglicherweise",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ne yazık ki",
+  "en": "unfortunately",
+  "de": "leider",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "neyse ki",
+  "en": "fortunately",
+  "de": "zum Glück",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şans eseri",
+  "en": "luckily",
+  "de": "glücklicherweise",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şaşırtıcı biçimde",
+  "en": "surprisingly",
+  "de": "überraschenderweise",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "temelde",
+  "en": "basically",
+  "de": "im Grunde",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "esasen",
+  "en": "essentially",
+  "de": "im Wesentlichen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kabaca",
+  "en": "roughly",
+  "de": "grob",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "zar zor",
+  "en": "scarcely",
+  "de": "kaum (gerade noch)",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "son derece",
+  "en": "extremely",
+  "de": "äußerst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kesinlikle, tamamen",
+  "en": "absolutely",
+  "de": "absolut",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tamamen",
+  "en": "entirely",
+  "de": "völlig",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tamamen",
+  "en": "totally",
+  "de": "total",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hafifçe",
+  "en": "slightly",
+  "de": "geringfügig",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "esas olarak",
+  "en": "mainly",
+  "de": "hauptsächlich",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çoğunlukla",
+  "en": "mostly",
+  "de": "meistens",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kısmen",
+  "en": "partly",
+  "de": "teilweise",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "hatta",
+  "en": "even",
+  "de": "sogar",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "mahalle partisi",
+  "en": "neighborhood party",
+  "de": "das Nachbarschaftsfest",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "daire gezme",
+  "en": "apartment viewing",
+  "de": "die Wohnungsbesichtigung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ortak ev",
+  "en": "shared flat",
+  "de": "die Wohngemeinschaft",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ev arkadaşı",
+  "en": "flatmate",
+  "de": "der Mitbewohner",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "temizlik programı",
+  "en": "cleaning schedule",
+  "de": "der Putzplan",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "çamaşır odası",
+  "en": "laundry room",
+  "de": "der Waschkeller",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "anahtar teslimi",
+  "en": "key handover",
+  "de": "die Schlüsselübergabe",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "posta kutusu anahtarı",
+  "en": "mailbox key",
+  "de": "der Briefkastenschlüssel",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "asansör arızalı",
+  "en": "lift out of order",
+  "de": "der Aufzug ist defekt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "pazar sessizliği",
+  "en": "Sunday rest",
+  "de": "die Sonntagsruhe",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "şişe depozito makinesi",
+  "en": "bottle deposit machine",
+  "de": "der Pfandautomat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tren tarifesi",
+  "en": "train timetable",
+  "de": "der Fahrplan",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "peron değişikliği",
+  "en": "platform change",
+  "de": "die Gleisänderung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yer ayırtma",
+  "en": "seat reservation",
+  "de": "die Sitzplatzreservierung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tren kartı",
+  "en": "rail pass",
+  "de": "der Bahnpass",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "bölgesel tren",
+  "en": "regional train",
+  "de": "der Regionalzug",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gecikme anonsu",
+  "en": "delay announcement",
+  "de": "die Verspätungsansage",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ikame otobüs",
+  "en": "replacement bus",
+  "de": "der Schienenersatzverkehr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kayıp eşya bürosu",
+  "en": "lost property office",
+  "de": "das Fundbüro",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "turist danışma",
+  "en": "tourist information",
+  "de": "die Touristeninformation",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "rehberli tur",
+  "en": "guided tour",
+  "de": "die Führung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "müze bileti",
+  "en": "museum ticket",
+  "de": "die Museumskarte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "öğrenci indirimi",
+  "en": "student discount",
+  "de": "der Studentenrabatt",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "aile bileti",
+  "en": "family ticket",
+  "de": "die Familienkarte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gençlik yurdu",
+  "en": "youth hostel",
+  "de": "die Jugendherberge",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tatil dairesi",
+  "en": "holiday apartment",
+  "de": "die Ferienwohnung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yarım pansiyon",
+  "en": "half board",
+  "de": "die Halbpension",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tam pansiyon",
+  "en": "full board",
+  "de": "die Vollpension",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "otelden çıkış saati",
+  "en": "check-out time",
+  "de": "die Abreisezeit",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "aşı sertifikası",
+  "en": "vaccination certificate",
+  "de": "das Impfzertifikat",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gümrük beyanı",
+  "en": "customs declaration",
+  "de": "die Zollerklärung",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "gümrüksüz mağaza",
+  "en": "duty-free shop",
+  "de": "der Duty-free-Shop",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "döviz bürosu",
+  "en": "currency exchange",
+  "de": "die Wechselstube",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "araç muayenesi",
+  "en": "car inspection",
+  "de": "der TÜV",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "kış lastiği",
+  "en": "winter tires",
+  "de": "die Winterreifen",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "yol yardım hizmeti",
+  "en": "breakdown service",
+  "de": "der Pannendienst",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "otoyol ücreti",
+  "en": "motorway toll",
+  "de": "die Autobahngebühr",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "cep telefonu sözleşmesi",
+  "en": "mobile phone contract",
+  "de": "der Handyvertrag",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ön ödemeli kart",
+  "en": "prepaid card",
+  "de": "die Prepaid-Karte",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "tüketici danışma merkezi",
+  "en": "consumer advice center",
+  "de": "die Verbraucherzentrale",
+  "level": "GOETHE"
+ },
+ {
+  "tr": "ders notu alma",
+  "en": "lecture note-taking",
+  "de": "Mitschreiben (Vorlesung)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "akademik dürüstlük",
+  "en": "academic integrity",
+  "de": "akademische Integrität",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "akran eğitimi",
+  "en": "peer tutoring",
+  "de": "Peer-Tutoring",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yurtdışında okumak",
+  "en": "study abroad",
+  "de": "Auslandsstudium",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "değişim programı",
+  "en": "exchange program",
+  "de": "Austauschprogramm",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "onur listesi",
+  "en": "honor roll",
+  "de": "Bestenliste",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "tez savunması",
+  "en": "thesis defense",
+  "de": "Verteidigung der Abschlussarbeit",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "doktora adayı",
+  "en": "doctoral candidate",
+  "de": "Doktorand (Kandidat)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "doktora sonrası",
+  "en": "postdoctoral",
+  "de": "Postdoc-",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kadro (akademik)",
+  "en": "tenure",
+  "de": "feste Anstellung (Professur)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "akademik izin yılı",
+  "en": "sabbatical",
+  "de": "Forschungssemester",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "hibe önerisi",
+  "en": "grant proposal",
+  "de": "Förderantrag",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "fon sağlayıcı kurum",
+  "en": "funding body",
+  "de": "Förderinstitution",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "araştırma etiği",
+  "en": "research ethics",
+  "de": "Forschungsethik",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bilgilendirilmiş onam",
+  "en": "informed consent",
+  "de": "informierte Einwilligung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kontrol deneyi",
+  "en": "control experiment",
+  "de": "Kontrollversuch",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "pilot çalışma",
+  "en": "pilot study",
+  "de": "Pilotstudie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "veri toplama",
+  "en": "data collection",
+  "de": "Datenerhebung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "veri analizi",
+  "en": "data analysis",
+  "de": "Datenanalyse",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "aykırı değer",
+  "en": "outlier",
+  "de": "Ausreißer",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "güven aralığı",
+  "en": "confidence interval",
+  "de": "Konfidenzintervall",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "rastgele örneklem",
+  "en": "random sample",
+  "de": "Zufallsstichprobe",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "örnekleme yanlılığı",
+  "en": "sampling bias",
+  "de": "Stichprobenverzerrung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "korelasyon ile nedensellik",
+  "en": "correlation versus causation",
+  "de": "Korrelation und Kausalität",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "nedensel ilişki",
+  "en": "causal relationship",
+  "de": "Kausalzusammenhang",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bağımsız değişken",
+  "en": "independent variable",
+  "de": "unabhängige Variable",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "bağımlı değişken",
+  "en": "dependent variable",
+  "de": "abhängige Variable",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "sıfır hipotezi",
+  "en": "null hypothesis",
+  "de": "Nullhypothese",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "p değeri",
+  "en": "p-value",
+  "de": "p-Wert",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "regresyon analizi",
+  "en": "regression analysis",
+  "de": "Regressionsanalyse",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kişi başına",
+  "en": "per capita",
+  "de": "pro Kopf",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yüzde puanı",
+  "en": "percentage point",
+  "de": "Prozentpunkt",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ortanca",
+  "en": "median",
+  "de": "Median",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ihtimal, oran",
+  "en": "odds",
+  "de": "Chancen",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yaklaşık değer",
+  "en": "approximation",
+  "de": "Näherung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yuvarlama",
+  "en": "rounding",
+  "de": "Rundung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "trigonometri",
+  "en": "trigonometry",
+  "de": "Trigonometrie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "üs",
+  "en": "exponent",
+  "de": "Exponent",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "karekök",
+  "en": "square root",
+  "de": "Quadratwurzel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "çizge kuramı",
+  "en": "graph theory",
+  "de": "Graphentheorie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "asal sayı",
+  "en": "prime number",
+  "de": "Primzahl",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "geometri teoremi",
+  "en": "geometry theorem",
+  "de": "geometrischer Satz",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "paralel doğrular",
+  "en": "parallel lines",
+  "de": "parallele Linien",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "dik",
+  "en": "perpendicular",
+  "de": "senkrecht",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yüzey alanı",
+  "en": "surface area",
+  "de": "Oberfläche (Fläche)",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kinetik enerji",
+  "en": "kinetic energy",
+  "de": "kinetische Energie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "potansiyel enerji",
+  "en": "potential energy",
+  "de": "potenzielle Energie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ısıl enerji",
+  "en": "thermal energy",
+  "de": "Wärmeenergie",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ısı transferi",
+  "en": "heat transfer",
+  "de": "Wärmeübertragung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "iletim",
+  "en": "conduction",
+  "de": "Wärmeleitung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "taşınım (konveksiyon)",
+  "en": "convection",
+  "de": "Konvektion",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "elektromanyetik dalga",
+  "en": "electromagnetic wave",
+  "de": "elektromagnetische Welle",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "görünür ışık",
+  "en": "visible light",
+  "de": "sichtbares Licht",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "morötesi",
+  "en": "ultraviolet",
+  "de": "ultraviolett",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kızılötesi",
+  "en": "infrared",
+  "de": "Infrarot",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ses dalgası",
+  "en": "sound wave",
+  "de": "Schallwelle",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "ses perdesi",
+  "en": "pitch",
+  "de": "Tonhöhe",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "desibel",
+  "en": "decibel",
+  "de": "Dezibel",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "yansıma",
+  "en": "reflection",
+  "de": "Reflexion",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "kırılma",
+  "en": "refraction",
+  "de": "Brechung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "prizma",
+  "en": "prism",
+  "de": "Prisma",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "büyütme",
+  "en": "magnification",
+  "de": "Vergrößerung",
+  "level": "TOEFL"
+ },
+ {
+  "tr": "seyahat sigortası",
+  "en": "travel insurance",
+  "de": "die Reiseversicherung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kredi kartı ücreti",
+  "en": "credit card fee",
+  "de": "die Kreditkartengebühr",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yurtdışı işlem",
+  "en": "foreign transaction",
+  "de": "der Auslandseinsatz (Karte)",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "uyandırma servisi",
+  "en": "wake-up call",
+  "de": "der Weckruf",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "grup rezervasyonu",
+  "en": "group reservation",
+  "de": "die Gruppenreservierung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "veri kotası",
+  "en": "data volume",
+  "de": "das Datenvolumen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "dolaşım ücreti",
+  "en": "roaming charge",
+  "de": "die Roaminggebühr",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "internet sağlayıcı",
+  "en": "internet provider",
+  "de": "der Internetanbieter",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "yönlendirici (modem)",
+  "en": "router",
+  "de": "der Router",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "kablolu bağlantı",
+  "en": "cable connection",
+  "de": "der Kabelanschluss",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "sözleşme iptali",
+  "en": "contract cancellation",
+  "de": "die Vertragskündigung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "fiyat karşılaştırması",
+  "en": "price comparison",
+  "de": "der Preisvergleich",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "gizlilik politikası",
+  "en": "privacy policy",
+  "de": "die Datenschutzerklärung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "istenmeyen e-posta",
+  "en": "spam mail",
+  "de": "die Spam-Mail",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "şifre sıfırlama",
+  "en": "password reset",
+  "de": "das Zurücksetzen des Passworts",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "iki adımlı giriş",
+  "en": "two-factor login",
+  "de": "die Zwei-Faktor-Anmeldung",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "ödeme uygulaması",
+  "en": "payment app",
+  "de": "die Bezahl-App",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "temassız ödeme",
+  "en": "contactless payment",
+  "de": "das kontaktlose Bezahlen",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "e-bilet",
+  "en": "e-ticket",
+  "de": "das E-Ticket",
+  "level": "TOEIC"
+ },
+ {
+  "tr": "e-posta ile fiş",
+  "en": "receipt by email",
+  "de": "der Beleg per E-Mail",
+  "level": "TOEIC"
  }
 ]

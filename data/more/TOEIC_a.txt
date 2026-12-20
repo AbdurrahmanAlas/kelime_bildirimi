@@ -1,0 +1,110 @@
+conference call|telekonferans|Telefonkonferenz|We have a conference call at ten.|Saat onda telekonferansımız var.|Wir haben um zehn eine Telefonkonferenz.
+minutes of the meeting|toplantı tutanağı|Sitzungsprotokoll|Please send me the minutes of the meeting.|Lütfen toplantı tutanağını bana gönder.|Bitte schick mir das Sitzungsprotokoll.
+quarterly report|üç aylık rapor|Quartalsbericht|The quarterly report shows growth.|Üç aylık rapor büyüme gösteriyor.|Der Quartalsbericht zeigt Wachstum.
+annual report|yıllık rapor|Jahresbericht|The annual report is published in March.|Yıllık rapor mart ayında yayımlanır.|Der Jahresbericht erscheint im März.
+profit and loss|kâr ve zarar|Gewinn und Verlust|Check the profit and loss statement.|Kâr ve zarar tablosuna bak.|Prüfe die Gewinn- und Verlustrechnung.
+budget forecast|bütçe tahmini|Budgetprognose|The budget forecast is optimistic.|Bütçe tahmini iyimser.|Die Budgetprognose ist optimistisch.
+expense report|masraf raporu|Spesenabrechnung|Submit your expense report by Friday.|Masraf raporunu cumaya kadar ver.|Reiche deine Spesenabrechnung bis Freitag ein.
+reimbursement|geri ödeme|Kostenerstattung|You will get reimbursement for the taxi.|Taksi için geri ödeme alacaksın.|Du bekommst eine Kostenerstattung für das Taxi.
+delivery date|teslim tarihi|Liefertermin|What is the delivery date?|Teslim tarihi nedir?|Wie lautet der Liefertermin?
+shipping address|gönderim adresi|Lieferadresse|Enter your shipping address.|Gönderim adresini gir.|Gib deine Lieferadresse ein.
+tracking number|takip numarası|Sendungsnummer|I will send you the tracking number.|Sana takip numarasını göndereceğim.|Ich schicke dir die Sendungsnummer.
+inventory|envanter, stok|Inventar|We take inventory every month.|Her ay envanter sayımı yaparız.|Wir machen jeden Monat Inventur.
+stock level|stok seviyesi|Lagerbestand|Check the stock level before ordering.|Sipariş vermeden önce stok seviyesine bak.|Prüfe den Lagerbestand vor der Bestellung.
+out of stock|stokta yok|nicht vorrätig|This item is out of stock.|Bu ürün stokta yok.|Dieser Artikel ist nicht vorrätig.
+back order|stok gelince gönderilecek sipariş|Nachbestellung|The item is on back order.|Ürün stok gelince gönderilecek.|Der Artikel ist nachbestellt.
+supplier|tedarikçi|Lieferant|Our supplier raised prices.|Tedarikçimiz fiyatları artırdı.|Unser Lieferant hat die Preise erhöht.
+vendor|satıcı|Anbieter|We changed our software vendor.|Yazılım satıcımızı değiştirdik.|Wir haben unseren Softwareanbieter gewechselt.
+contract renewal|sözleşme yenileme|Vertragsverlängerung|The contract renewal is due in June.|Sözleşme yenileme haziranda.|Die Vertragsverlängerung steht im Juni an.
+terms and conditions|şartlar ve koşullar|Geschäftsbedingungen|Read the terms and conditions first.|Önce şartlar ve koşulları oku.|Lies zuerst die Geschäftsbedingungen.
+warranty period|garanti süresi|Garantiezeit|The warranty period is two years.|Garanti süresi iki yıl.|Die Garantiezeit beträgt zwei Jahre.
+return policy|iade politikası|Rückgaberecht|What is your return policy?|İade politikanız nedir?|Wie ist Ihr Rückgaberecht?
+help desk|yardım masası|Helpdesk|Call the help desk for support.|Destek için yardım masasını ara.|Rufen Sie den Helpdesk an.
+complaint handling|şikayet yönetimi|Beschwerdemanagement|Complaint handling must be fast.|Şikayet yönetimi hızlı olmalı.|Das Beschwerdemanagement muss schnell sein.
+service charge|servis ücreti|Servicegebühr|A service charge is added to the bill.|Hesaba servis ücreti eklendi.|Eine Servicegebühr wird zur Rechnung addiert.
+discount code|indirim kodu|Rabattcode|Enter the discount code at checkout.|Ödemede indirim kodunu gir.|Gib den Rabattcode an der Kasse ein.
+bulk order|toplu sipariş|Großbestellung|We get a discount on bulk orders.|Toplu siparişlerde indirim alırız.|Bei Großbestellungen erhalten wir Rabatt.
+wholesale|toptan|Großhandel|They buy at wholesale prices.|Toptan fiyattan alıyorlar.|Sie kaufen zu Großhandelspreisen.
+retail price|perakende fiyat|Verkaufspreis|The retail price is thirty euros.|Perakende fiyat otuz euro.|Der Verkaufspreis beträgt dreißig Euro.
+price list|fiyat listesi|Preisliste|Send me your latest price list.|Bana son fiyat listeni gönder.|Schick mir deine aktuelle Preisliste.
+quotation|fiyat teklifi|Kostenvoranschlag|We need a quotation for the repairs.|Onarımlar için fiyat teklifi lazım.|Wir brauchen einen Kostenvoranschlag für die Reparaturen.
+deliverable|teslim edilecek ürün|Liefergegenstand|The first deliverable is due in May.|İlk teslim edilecek ürün mayısta.|Das erste Arbeitsergebnis ist im Mai fällig.
+stakeholder|paydaş|Stakeholder|All stakeholders attended the meeting.|Tüm paydaşlar toplantıya katıldı.|Alle Stakeholder nahmen an der Sitzung teil.
+department head|bölüm müdürü|Abteilungsleiter|The department head approved the plan.|Bölüm müdürü planı onayladı.|Der Abteilungsleiter genehmigte den Plan.
+job vacancy|iş ilanı, boş kadro|offene Stelle|There is a job vacancy in sales.|Satışta boş bir kadro var.|Es gibt eine offene Stelle im Vertrieb.
+résumé|özgeçmiş|Lebenslauf|Attach your résumé to the email.|Özgeçmişini e-postaya ekle.|Füge deinen Lebenslauf der E-Mail bei.
+reference check|referans kontrolü|Referenzprüfung|They did a reference check.|Referans kontrolü yaptılar.|Sie führten eine Referenzprüfung durch.
+probation period|deneme süresi|Probezeit|The probation period is three months.|Deneme süresi üç ay.|Die Probezeit beträgt drei Monate.
+salary negotiation|maaş pazarlığı|Gehaltsverhandlung|Prepare for the salary negotiation.|Maaş pazarlığına hazırlan.|Bereite dich auf die Gehaltsverhandlung vor.
+pay raise|zam|Gehaltserhöhung|She asked for a pay raise.|Zam istedi.|Sie bat um eine Gehaltserhöhung.
+benefits package|yan haklar paketi|Sozialleistungen|The benefits package includes insurance.|Yan haklar paketi sigortayı içerir.|Die Sozialleistungen umfassen eine Versicherung.
+paid leave|ücretli izin|bezahlter Urlaub|Staff get twenty days of paid leave.|Çalışanlar yirmi gün ücretli izin alır.|Mitarbeiter erhalten zwanzig Tage bezahlten Urlaub.
+parental leave|ebeveyn izni|Elternzeit|He took parental leave after the birth.|Doğumdan sonra ebeveyn izni aldı.|Er nahm nach der Geburt Elternzeit.
+business trip|iş seyahati|Geschäftsreise|I am on a business trip next week.|Haftaya iş seyahatindeyim.|Nächste Woche bin ich auf Geschäftsreise.
+travel itinerary|seyahat programı|Reiseplan|Please check your travel itinerary.|Lütfen seyahat programını kontrol et.|Bitte prüfe deinen Reiseplan.
+connecting flight|aktarmalı uçuş|Anschlussflug|I missed my connecting flight.|Aktarmalı uçuşumu kaçırdım.|Ich habe meinen Anschlussflug verpasst.
+flight delay|uçuş gecikmesi|Flugverspätung|A flight delay ruined our schedule.|Uçuş gecikmesi programımızı bozdu.|Eine Flugverspätung ruinierte unseren Zeitplan.
+booking confirmation|rezervasyon onayı|Buchungsbestätigung|Print the booking confirmation.|Rezervasyon onayını yazdır.|Drucke die Buchungsbestätigung aus.
+car rental|araç kiralama|Autovermietung|Car rental is cheaper at the airport.|Araç kiralama havalimanında daha ucuz.|Die Autovermietung ist am Flughafen billiger.
+hotel reservation|otel rezervasyonu|Hotelreservierung|I made a hotel reservation for three nights.|Üç gece için otel rezervasyonu yaptım.|Ich habe eine Hotelreservierung für drei Nächte gemacht.
+room service|oda servisi|Zimmerservice|We ordered breakfast from room service.|Kahvaltıyı oda servisinden istedik.|Wir bestellten das Frühstück beim Zimmerservice.
+conference room|toplantı odası|Konferenzraum|The conference room is booked until noon.|Toplantı odası öğlene kadar dolu.|Der Konferenzraum ist bis mittags gebucht.
+photocopier|fotokopi makinesi|Kopierer|The photocopier is out of paper.|Fotokopi makinesinin kağıdı bitti.|Dem Kopierer ist das Papier ausgegangen.
+stationery|kırtasiye|Schreibwaren|Order more stationery for the office.|Ofis için daha fazla kırtasiye sipariş et.|Bestelle mehr Schreibwaren für das Büro.
+filing cabinet|dosya dolabı|Aktenschrank|The contracts are in the filing cabinet.|Sözleşmeler dosya dolabında.|Die Verträge liegen im Aktenschrank.
+office supplies|ofis malzemeleri|Büromaterial|We ran out of office supplies.|Ofis malzemelerimiz bitti.|Uns ist das Büromaterial ausgegangen.
+memo|not, dahili yazı|Mitteilung (intern)|She sent a memo to all staff.|Tüm personele bir not gönderdi.|Sie schickte allen Mitarbeitern eine interne Mitteilung.
+email attachment|e-posta eki|E-Mail-Anhang|Open the email attachment.|E-posta ekini aç.|Öffne den E-Mail-Anhang.
+voicemail|sesli mesaj|Mailbox|He left a voicemail.|Sesli mesaj bıraktı.|Er hinterließ eine Nachricht auf der Mailbox.
+extension number|dahili numara|Durchwahl|What is your extension number?|Dahili numaranız kaç?|Wie lautet Ihre Durchwahl?
+switchboard|santral|Telefonzentrale|The switchboard connected my call.|Santral görüşmemi bağladı.|Die Telefonzentrale verband meinen Anruf.
+receptionist desk|resepsiyon masası|Empfangstresen|Sign in at the receptionist desk.|Resepsiyon masasında kayıt yaptır.|Melde dich am Empfangstresen an.
+visitor badge|ziyaretçi kartı|Besucherausweis|Wear your visitor badge at all times.|Ziyaretçi kartını her zaman tak.|Trage immer deinen Besucherausweis.
+security check|güvenlik kontrolü|Sicherheitskontrolle|There is a security check at the entrance.|Girişte güvenlik kontrolü var.|Am Eingang gibt es eine Sicherheitskontrolle.
+dress code|kıyafet kuralı|Kleiderordnung|The dress code is business casual.|Kıyafet kuralı yarı resmi.|Die Kleiderordnung ist Business Casual.
+team building|ekip çalışması etkinliği|Teambuilding|We have a team building day on Friday.|Cuma günü ekip etkinliğimiz var.|Am Freitag haben wir einen Teambuilding-Tag.
+training session|eğitim oturumu|Schulung|A training session starts at two.|Bir eğitim oturumu ikide başlıyor.|Eine Schulung beginnt um zwei.
+workshop|atölye|Workshop|She runs a writing workshop.|Bir yazı atölyesi yürütüyor.|Sie leitet einen Schreibworkshop.
+seminar registration|seminer kaydı|Seminaranmeldung|Seminar registration closes tomorrow.|Seminer kaydı yarın kapanıyor.|Die Seminaranmeldung endet morgen.
+trade fair|ticaret fuarı|Messe|We will attend the trade fair in Berlin.|Berlin'deki ticaret fuarına katılacağız.|Wir besuchen die Messe in Berlin.
+exhibition booth|fuar standı|Messestand|Our exhibition booth is near the entrance.|Fuar standımız girişe yakın.|Unser Messestand ist in der Nähe des Eingangs.
+press release|basın bülteni|Pressemitteilung|The company issued a press release.|Şirket bir basın bülteni yayımladı.|Das Unternehmen gab eine Pressemitteilung heraus.
+social media campaign|sosyal medya kampanyası|Social-Media-Kampagne|The social media campaign went viral.|Sosyal medya kampanyası viral oldu.|Die Social-Media-Kampagne ging viral.
+customer feedback|müşteri geri bildirimi|Kundenfeedback|Customer feedback helps us improve.|Müşteri geri bildirimi gelişmemize yardımcı olur.|Kundenfeedback hilft uns, besser zu werden.
+satisfaction survey|memnuniyet anketi|Zufriedenheitsumfrage|Please complete the satisfaction survey.|Lütfen memnuniyet anketini doldurun.|Bitte füllen Sie die Zufriedenheitsumfrage aus.
+loyalty program|sadakat programı|Treueprogramm|Join our loyalty program for rewards.|Ödüller için sadakat programımıza katılın.|Nehmen Sie an unserem Treueprogramm teil.
+free trial|ücretsiz deneme|kostenlose Testphase|Start your free trial today.|Ücretsiz denemene bugün başla.|Starte heute deine kostenlose Testphase.
+subscription|abonelik|Abonnement|Cancel your subscription anytime.|Aboneliğini istediğin zaman iptal et.|Kündige dein Abonnement jederzeit.
+renewal notice|yenileme bildirimi|Verlängerungshinweis|We sent a renewal notice by mail.|Posta ile yenileme bildirimi gönderdik.|Wir schickten einen Verlängerungshinweis per Post.
+late fee|gecikme ücreti|Mahngebühr|A late fee applies after the due date.|Vade tarihinden sonra gecikme ücreti uygulanır.|Nach dem Fälligkeitsdatum fällt eine Mahngebühr an.
+overdue payment|gecikmiş ödeme|überfälliger Betrag|Please settle the overdue payment.|Lütfen gecikmiş ödemeyi yapın.|Bitte begleichen Sie den überfälligen Betrag.
+payment terms|ödeme koşulları|Zahlungsbedingungen|The payment terms are thirty days.|Ödeme koşulları otuz gün.|Die Zahlungsbedingungen betragen dreißig Tage.
+loan application|kredi başvurusu|Kreditantrag|His loan application was approved.|Kredi başvurusu onaylandı.|Sein Kreditantrag wurde genehmigt.
+interest payment|faiz ödemesi|Zinszahlung|The interest payment is due monthly.|Faiz ödemesi aylık.|Die Zinszahlung ist monatlich fällig.
+merger and acquisition|birleşme ve satın alma|Fusionen und Übernahmen|He works in mergers and acquisitions.|Birleşme ve satın almalar alanında çalışıyor.|Er arbeitet im Bereich Fusionen und Übernahmen.
+headquarters|genel merkez|Hauptsitz|The company headquarters is in Munich.|Şirketin genel merkezi Münih'te.|Der Hauptsitz der Firma ist in München.
+branch office|şube|Zweigstelle|We opened a branch office in Izmir.|İzmir'de bir şube açtık.|Wir haben eine Zweigstelle in Izmir eröffnet.
+franchise owner|bayi sahibi|Franchisenehmer|The franchise owner trains new staff.|Bayi sahibi yeni personeli eğitir.|Der Franchisenehmer schult neue Mitarbeiter.
+brand loyalty|marka bağlılığı|Markentreue|Quality builds brand loyalty.|Kalite marka bağlılığı yaratır.|Qualität schafft Markentreue.
+consumer behavior|tüketici davranışı|Konsumentenverhalten|Consumer behavior changes with trends.|Tüketici davranışı modalarla değişir.|Das Konsumentenverhalten ändert sich mit Trends.
+advertising campaign|reklam kampanyası|Werbekampagne|The advertising campaign starts in May.|Reklam kampanyası mayısta başlıyor.|Die Werbekampagne startet im Mai.
+pricing strategy|fiyatlandırma stratejisi|Preisstrategie|A smart pricing strategy increases sales.|Akıllı fiyatlandırma stratejisi satışları artırır.|Eine kluge Preisstrategie steigert den Umsatz.
+product launch|ürün lansmanı|Produkteinführung|The product launch is next week.|Ürün lansmanı gelecek hafta.|Die Produkteinführung ist nächste Woche.
+competitive advantage|rekabet avantajı|Wettbewerbsvorteil|Speed is our competitive advantage.|Hız bizim rekabet avantajımız.|Geschwindigkeit ist unser Wettbewerbsvorteil.
+supply chain|tedarik zinciri|Lieferkette|The supply chain was disrupted.|Tedarik zinciri aksadı.|Die Lieferkette wurde gestört.
+outsourcing|dış kaynak kullanımı|Outsourcing|Outsourcing reduced our costs.|Dış kaynak kullanımı maliyetlerimizi düşürdü.|Outsourcing senkte unsere Kosten.
+mass production|seri üretim|Massenproduktion|Mass production lowered the price.|Seri üretim fiyatı düşürdü.|Die Massenproduktion senkte den Preis.
+assembly line|montaj hattı|Fließband|Workers stand along the assembly line.|İşçiler montaj hattı boyunca durur.|Arbeiter stehen am Fließband.
+labor union|işçi sendikası|Gewerkschaft|The labor union called a meeting.|İşçi sendikası bir toplantı çağrısı yaptı.|Die Gewerkschaft berief eine Versammlung ein.
+break-even point|başa baş noktası|Gewinnschwelle|We reach the break-even point in June.|Haziranda başa baş noktasına ulaşıyoruz.|Im Juni erreichen wir die Gewinnschwelle.
+depreciation|değer kaybı, amortisman|Abschreibung|Depreciation lowers the value of equipment.|Amortisman ekipmanın değerini düşürür.|Die Abschreibung mindert den Wert der Ausrüstung.
+inflation rate|enflasyon oranı|Inflationsrate|The inflation rate hit five percent.|Enflasyon oranı yüzde beşe ulaştı.|Die Inflationsrate erreichte fünf Prozent.
+stock market crash|borsa çöküşü|Börsencrash|The stock market crash shocked investors.|Borsa çöküşü yatırımcıları şoke etti.|Der Börsencrash schockierte die Anleger.
+mutual fund|yatırım fonu|Investmentfonds|She invests in a mutual fund.|Bir yatırım fonuna yatırım yapıyor.|Sie investiert in einen Investmentfonds.
+tax bracket|vergi dilimi|Steuerklasse|He moved into a higher tax bracket.|Daha yüksek bir vergi dilimine geçti.|Er rutschte in eine höhere Steuerklasse.
+tax evasion|vergi kaçırma|Steuerhinterziehung|Tax evasion is a crime.|Vergi kaçırma bir suçtur.|Steuerhinterziehung ist eine Straftat.
+firewall|güvenlik duvarı|Firewall|The firewall blocked the attack.|Güvenlik duvarı saldırıyı engelledi.|Die Firewall blockierte den Angriff.
+cybersecurity|siber güvenlik|Cybersicherheit|Cybersecurity is a priority.|Siber güvenlik bir önceliktir.|Cybersicherheit hat Priorität.
+data breach|veri ihlali|Datenleck|The data breach exposed thousands of accounts.|Veri ihlali binlerce hesabı açığa çıkardı.|Das Datenleck legte tausende Konten offen.
+cloud storage|bulut depolama|Cloud-Speicher|Save the file in cloud storage.|Dosyayı bulut depolamaya kaydet.|Speichere die Datei im Cloud-Speicher.
+wireless network|kablosuz ağ|WLAN-Netzwerk|Connect to the wireless network.|Kablosuz ağa bağlan.|Verbinde dich mit dem WLAN-Netzwerk.

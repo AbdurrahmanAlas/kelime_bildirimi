@@ -12,8 +12,8 @@ export const LANGS: { code: Lang; name: string; flag: string }[] = [
 import data from '../data/words.json';
 import examplesData from '../data/examples.json';
 
-export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'IELTS' | 'DAILY';
-export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'DAILY'];
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'IELTS' | 'YOKDIL' | 'TOEFL' | 'TOEIC' | 'GOETHE' | 'DAILY';
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE', 'DAILY'];
 export const LEVEL_LABEL: Record<Level, string> = {
   A1: 'Başlangıç · A1',
   A2: 'Temel · A2',
@@ -23,16 +23,20 @@ export const LEVEL_LABEL: Record<Level, string> = {
   C2: 'Uzman · C2',
   YDS: 'YDS',
   IELTS: 'IELTS',
+  YOKDIL: 'YÖKDİL / ÜDS',
+  TOEFL: 'TOEFL',
+  TOEIC: 'TOEIC · iş İngilizcesi',
+  GOETHE: 'Almanca sınavları',
   DAILY: 'Günlük konuşma',
 };
 /** Kısa gösterim (özet satırlarında). */
 export const LEVEL_SHORT: Record<Level, string> = {
-  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', IELTS: 'IELTS', DAILY: 'Konuşma',
+  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', IELTS: 'IELTS', YOKDIL: 'YÖKDİL', TOEFL: 'TOEFL', TOEIC: 'TOEIC', GOETHE: 'Almanca', DAILY: 'Konuşma',
 };
 /** Seviye seçicide gruplar. */
 export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
   { title: 'Genel seviyeler', levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
-  { title: 'Sınav hazırlığı', levels: ['YDS', 'IELTS'] },
+  { title: 'Sınav hazırlığı', levels: ['YDS', 'YOKDIL', 'IELTS', 'TOEFL', 'TOEIC', 'GOETHE'] },
   { title: 'Konuşma', levels: ['DAILY'] },
 ];
 

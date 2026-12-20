@@ -1,0 +1,62 @@
+lecture note-taking|ders notu alma|Mitschreiben (Vorlesung)|Good lecture note-taking helps you study.|İyi ders notu almak çalışmana yardım eder.|Gutes Mitschreiben hilft beim Lernen.
+academic integrity|akademik dürüstlük|akademische Integrität|Academic integrity is taken seriously.|Akademik dürüstlüğe önem verilir.|Akademische Integrität wird ernst genommen.
+peer tutoring|akran eğitimi|Peer-Tutoring|Peer tutoring helps weaker students.|Akran eğitimi zayıf öğrencilere yardım eder.|Peer-Tutoring hilft schwächeren Studenten.
+study abroad|yurtdışında okumak|Auslandsstudium|She plans to study abroad next year.|Gelecek yıl yurtdışında okumayı planlıyor.|Sie plant, nächstes Jahr im Ausland zu studieren.
+exchange program|değişim programı|Austauschprogramm|He joined an exchange program in Spain.|İspanya'da bir değişim programına katıldı.|Er nahm an einem Austauschprogramm in Spanien teil.
+honor roll|onur listesi|Bestenliste|She is on the honor roll.|Onur listesinde.|Sie steht auf der Bestenliste.
+thesis defense|tez savunması|Verteidigung der Abschlussarbeit|His thesis defense is on Monday.|Tez savunması pazartesi.|Seine Verteidigung der Abschlussarbeit ist am Montag.
+doctoral candidate|doktora adayı|Doktorand (Kandidat)|The doctoral candidate presented her findings.|Doktora adayı bulgularını sundu.|Die Doktorandin stellte ihre Ergebnisse vor.
+postdoctoral|doktora sonrası|Postdoc-|She holds a postdoctoral position.|Doktora sonrası bir pozisyonda.|Sie hat eine Postdoc-Stelle.
+tenure|kadro (akademik)|feste Anstellung (Professur)|The professor received tenure.|Profesör kadro aldı.|Der Professor erhielt eine feste Anstellung.
+sabbatical|akademik izin yılı|Forschungssemester|He is on sabbatical this year.|Bu yıl akademik izinde.|Er hat dieses Jahr ein Forschungssemester.
+grant proposal|hibe önerisi|Förderantrag|The grant proposal was approved.|Hibe önerisi onaylandı.|Der Förderantrag wurde genehmigt.
+funding body|fon sağlayıcı kurum|Förderinstitution|The funding body cut the budget.|Fon sağlayıcı kurum bütçeyi kıstı.|Die Förderinstitution kürzte das Budget.
+research ethics|araştırma etiği|Forschungsethik|Research ethics protect participants.|Araştırma etiği katılımcıları korur.|Forschungsethik schützt die Teilnehmer.
+informed consent|bilgilendirilmiş onam|informierte Einwilligung|Participants gave informed consent.|Katılımcılar bilgilendirilmiş onam verdi.|Die Teilnehmer gaben ihre informierte Einwilligung.
+control experiment|kontrol deneyi|Kontrollversuch|A control experiment confirmed the result.|Bir kontrol deneyi sonucu doğruladı.|Ein Kontrollversuch bestätigte das Ergebnis.
+pilot study|pilot çalışma|Pilotstudie|A pilot study came first.|Önce bir pilot çalışma yapıldı.|Zuerst gab es eine Pilotstudie.
+data collection|veri toplama|Datenerhebung|Data collection took six months.|Veri toplama altı ay sürdü.|Die Datenerhebung dauerte sechs Monate.
+data analysis|veri analizi|Datenanalyse|Data analysis revealed a pattern.|Veri analizi bir örüntü ortaya çıkardı.|Die Datenanalyse zeigte ein Muster.
+outlier|aykırı değer|Ausreißer|Remove the outlier from the data.|Aykırı değeri verilerden çıkar.|Entferne den Ausreißer aus den Daten.
+confidence interval|güven aralığı|Konfidenzintervall|The confidence interval is ninety-five percent.|Güven aralığı yüzde doksan beş.|Das Konfidenzintervall beträgt fünfundneunzig Prozent.
+random sample|rastgele örneklem|Zufallsstichprobe|They drew a random sample of 500 people.|500 kişilik rastgele bir örneklem seçtiler.|Sie zogen eine Zufallsstichprobe von 500 Personen.
+sampling bias|örnekleme yanlılığı|Stichprobenverzerrung|Sampling bias distorted the results.|Örnekleme yanlılığı sonuçları bozdu.|Stichprobenverzerrung verfälschte die Ergebnisse.
+correlation versus causation|korelasyon ile nedensellik|Korrelation und Kausalität|Do not confuse correlation versus causation.|Korelasyon ile nedenselliği karıştırma.|Verwechsle nicht Korrelation und Kausalität.
+causal relationship|nedensel ilişki|Kausalzusammenhang|There is a causal relationship between the two.|İkisi arasında nedensel ilişki var.|Es besteht ein Kausalzusammenhang zwischen beiden.
+independent variable|bağımsız değişken|unabhängige Variable|Time is the independent variable.|Zaman bağımsız değişkendir.|Die Zeit ist die unabhängige Variable.
+dependent variable|bağımlı değişken|abhängige Variable|Test score is the dependent variable.|Sınav puanı bağımlı değişkendir.|Die Testpunktzahl ist die abhängige Variable.
+null hypothesis|sıfır hipotezi|Nullhypothese|We rejected the null hypothesis.|Sıfır hipotezini reddettik.|Wir verwarfen die Nullhypothese.
+p-value|p değeri|p-Wert|The p-value was below 0.05.|P değeri 0,05'in altındaydı.|Der p-Wert lag unter 0,05.
+regression analysis|regresyon analizi|Regressionsanalyse|Regression analysis predicts trends.|Regresyon analizi eğilimleri öngörür.|Die Regressionsanalyse sagt Trends voraus.
+per capita|kişi başına|pro Kopf|Income per capita has doubled.|Kişi başına gelir ikiye katlandı.|Das Pro-Kopf-Einkommen hat sich verdoppelt.
+percentage point|yüzde puanı|Prozentpunkt|Unemployment fell by two percentage points.|İşsizlik iki yüzde puanı düştü.|Die Arbeitslosigkeit sank um zwei Prozentpunkte.
+median|ortanca|Median|The median age is thirty-five.|Ortanca yaş otuz beş.|Das Medianalter beträgt fünfunddreißig.
+odds|ihtimal, oran|Chancen|The odds of winning are low.|Kazanma ihtimali düşük.|Die Gewinnchancen sind gering.
+approximation|yaklaşık değer|Näherung|Pi is an approximation here.|Burada pi yaklaşık bir değerdir.|Pi ist hier eine Näherung.
+rounding|yuvarlama|Rundung|Rounding errors can add up.|Yuvarlama hataları birikebilir.|Rundungsfehler können sich summieren.
+trigonometry|trigonometri|Trigonometrie|Trigonometry uses sine and cosine.|Trigonometri sinüs ve kosinüs kullanır.|Die Trigonometrie nutzt Sinus und Kosinus.
+exponent|üs|Exponent|Two squared has the exponent two.|İkinin karesinde üs ikidir.|Zwei zum Quadrat hat den Exponenten zwei.
+square root|karekök|Quadratwurzel|The square root of nine is three.|Dokuzun karekökü üçtür.|Die Quadratwurzel von neun ist drei.
+graph theory|çizge kuramı|Graphentheorie|Graph theory helps design networks.|Çizge kuramı ağ tasarlamaya yardım eder.|Die Graphentheorie hilft beim Entwerfen von Netzwerken.
+prime number|asal sayı|Primzahl|Seven is a prime number.|Yedi bir asal sayıdır.|Sieben ist eine Primzahl.
+geometry theorem|geometri teoremi|geometrischer Satz|He proved a geometry theorem.|Bir geometri teoremini kanıtladı.|Er bewies einen geometrischen Satz.
+parallel lines|paralel doğrular|parallele Linien|Parallel lines never meet.|Paralel doğrular asla kesişmez.|Parallele Linien schneiden sich nie.
+perpendicular|dik|senkrecht|The wall is perpendicular to the floor.|Duvar zemine diktir.|Die Wand steht senkrecht zum Boden.
+surface area|yüzey alanı|Oberfläche (Fläche)|Calculate the surface area of the cube.|Küpün yüzey alanını hesapla.|Berechne die Oberfläche des Würfels.
+kinetic energy|kinetik enerji|kinetische Energie|A moving car has kinetic energy.|Hareket eden bir arabanın kinetik enerjisi vardır.|Ein fahrendes Auto hat kinetische Energie.
+potential energy|potansiyel enerji|potenzielle Energie|A raised weight has potential energy.|Yükseltilmiş bir ağırlığın potansiyel enerjisi vardır.|Ein angehobenes Gewicht hat potenzielle Energie.
+thermal energy|ısıl enerji|Wärmeenergie|Thermal energy flows from hot to cold.|Isıl enerji sıcaktan soğuğa akar.|Wärmeenergie fließt von warm nach kalt.
+heat transfer|ısı transferi|Wärmeübertragung|Heat transfer happens in three ways.|Isı transferi üç yolla olur.|Wärmeübertragung geschieht auf drei Arten.
+conduction|iletim|Wärmeleitung|Metal spreads heat by conduction.|Metal ısıyı iletimle yayar.|Metall verteilt Wärme durch Leitung.
+convection|taşınım (konveksiyon)|Konvektion|Convection moves warm air upward.|Konveksiyon sıcak havayı yukarı taşır.|Konvektion bewegt warme Luft nach oben.
+electromagnetic wave|elektromanyetik dalga|elektromagnetische Welle|Light is an electromagnetic wave.|Işık bir elektromanyetik dalgadır.|Licht ist eine elektromagnetische Welle.
+visible light|görünür ışık|sichtbares Licht|Visible light has many colors.|Görünür ışığın birçok rengi vardır.|Sichtbares Licht hat viele Farben.
+ultraviolet|morötesi|ultraviolett|Ultraviolet rays can burn skin.|Morötesi ışınlar cildi yakabilir.|Ultraviolette Strahlen können die Haut verbrennen.
+infrared|kızılötesi|Infrarot|Remote controls use infrared.|Kumandalar kızılötesi kullanır.|Fernbedienungen nutzen Infrarot.
+sound wave|ses dalgası|Schallwelle|A sound wave needs air to travel.|Ses dalgası yayılmak için havaya ihtiyaç duyar.|Eine Schallwelle braucht Luft, um sich auszubreiten.
+pitch|ses perdesi|Tonhöhe|The pitch of her voice is high.|Sesinin perdesi yüksek.|Die Tonhöhe ihrer Stimme ist hoch.
+decibel|desibel|Dezibel|Noise above eighty decibels is harmful.|Seksen desibelin üstündeki gürültü zararlıdır.|Lärm über achtzig Dezibel ist schädlich.
+reflection|yansıma|Reflexion|The reflection in the lake was perfect.|Gölün yansıması mükemmeldi.|Die Spiegelung im See war perfekt.
+refraction|kırılma|Brechung|Refraction bends light in water.|Kırılma ışığı suda büker.|Die Brechung lenkt Licht im Wasser ab.
+prism|prizma|Prisma|A prism splits light into colors.|Prizma ışığı renklere ayırır.|Ein Prisma zerlegt Licht in Farben.
+magnification|büyütme|Vergrößerung|The microscope has high magnification.|Mikroskobun büyütmesi yüksek.|Das Mikroskop hat eine starke Vergrößerung.

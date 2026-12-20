@@ -1,0 +1,90 @@
+residence permit|I need to extend my residence permit.|Oturma iznimi uzatmam gerekiyor.
+registration office|Please go to the registration office.|Lütfen kayıt dairesine gidin.
+registration certificate|You need a registration certificate for the bank.|Banka için ikamet belgesi gerekir.
+tax number|Write your tax number on the form.|Vergi numaranı forma yaz.
+health insurance card|Bring your health insurance card.|Sağlık sigortası kartını getir.
+social insurance|Social insurance is deducted from the salary.|Sosyal sigorta maaştan kesilir.
+child benefit|She receives child benefit every month.|Her ay çocuk parası alıyor.
+parental allowance|He applied for parental allowance.|Ebeveyn ödeneği için başvurdu.
+integration course|She attends an integration course.|Bir entegrasyon kursuna gidiyor.
+language course certificate|I passed and got the language course certificate.|Geçtim ve dil kursu belgesini aldım.
+citizenship test|The citizenship test has thirty questions.|Vatandaşlık sınavında otuz soru var.
+work permit|He has a work permit for two years.|İki yıllık çalışma izni var.
+visa application|Submit the visa application at the embassy.|Vize başvurusunu büyükelçilikte yap.
+proof of income|The landlord wants proof of income.|Ev sahibi gelir belgesi istiyor.
+rental contract|Read the rental contract carefully.|Kira sözleşmesini dikkatle oku.
+additional costs|The additional costs are 150 euros.|Ek giderler 150 euro.
+heating costs|Heating costs rose this winter.|Isınma giderleri bu kış arttı.
+notice of termination|He received notice of termination.|Fesih bildirimi aldı.
+moving out|The moving out is on Friday.|Taşınıp çıkma cuma günü.
+moving in|Moving in is possible from the first.|Taşınıp girmek birinden itibaren mümkün.
+neighbor complaint|There was a neighbor complaint about noise.|Gürültü hakkında komşu şikayeti oldu.
+house rules|Please follow the house rules.|Lütfen apartman kurallarına uyun.
+waste separation|Waste separation is important in Germany.|Almanya'da atık ayrıştırma önemlidir.
+bulky waste|Bulky waste is collected monthly.|Hacimli atık aylık toplanır.
+deposit bottle|Return the deposit bottles to the shop.|Depozitolu şişeleri mağazaya geri ver.
+public transport pass|I bought a public transport pass for the year.|Bir yıllık toplu taşıma kartı aldım.
+monthly ticket|A monthly ticket costs fifty euros.|Aylık bilet elli euro.
+fine for fare dodging|The fine for fare dodging is sixty euros.|Kaçak yolculuk cezası altmış euro.
+driver's license|He is learning for his driver's license.|Ehliyeti için çalışıyor.
+road construction|Road construction blocks the main street.|Yol çalışması ana caddeyi kapatıyor.
+parking ticket|I got a parking ticket.|Park cezası yedim.
+bicycle path|Use the bicycle path, not the sidewalk.|Kaldırımı değil bisiklet yolunu kullan.
+pedestrian zone|The shops are in the pedestrian zone.|Dükkanlar yaya bölgesinde.
+citizen's office|Make an appointment at the citizen's office.|Vatandaş hizmetleri ofisinden randevu al.
+post office counter|Please go to the post office counter.|Lütfen postane gişesine gidin.
+registered letter|Send it as a registered letter.|Taahhütlü mektup olarak gönder.
+parcel notification|I found a parcel notification in the mailbox.|Posta kutusunda paket bildirimi buldum.
+bank account|I want to open a bank account.|Banka hesabı açmak istiyorum.
+account number|Please enter your account number.|Lütfen hesap numaranızı girin.
+cash machine|The cash machine is out of order.|Bankamatik arızalı.
+pay slip|Keep your pay slips for the tax office.|Vergi dairesi için maaş bordrolarını sakla.
+employment contract|I signed the employment contract.|İş sözleşmesini imzaladım.
+trial period|The trial period lasts six months.|Deneme süresi altı ay sürer.
+collective agreement|Wages follow the collective agreement.|Ücretler toplu sözleşmeye göre belirlenir.
+works council|The works council protects employees.|İşyeri temsilciliği çalışanları korur.
+job center|He registered at the job center.|İş kurumuna kaydoldu.
+job application|I wrote a job application today.|Bugün bir iş başvurusu yazdım.
+interview invitation|She got an interview invitation.|Mülakat daveti aldı.
+apprenticeship place|He found an apprenticeship place as a mechanic.|Tamirci olarak bir çıraklık yeri buldu.
+vocational school|Apprentices attend vocational school twice a week.|Çıraklar haftada iki gün meslek okuluna gider.
+grammar school|She goes to the grammar school.|Gymnasium'a gidiyor.
+parent-teacher meeting|The parent-teacher meeting is on Tuesday.|Veli toplantısı salı günü.
+school report|He got a good school report.|İyi bir karne aldı.
+class trip|The class trip goes to Berlin.|Sınıf gezisi Berlin'e gidiyor.
+kindergarten place|It is hard to find a kindergarten place.|Anaokulu kontenjanı bulmak zor.
+daycare|Our son goes to daycare.|Oğlumuz kreşe gidiyor.
+specialist doctor|I need an appointment with a specialist doctor.|Uzman doktordan randevu almam gerek.
+referral|You need a referral from your doctor.|Doktorundan sevk belgesi gerekiyor.
+medical certificate|Please bring a medical certificate.|Lütfen bir sağlık raporu getirin.
+sick note|The doctor gave me a sick note for three days.|Doktor bana üç günlük rapor verdi.
+prescription fee|The prescription fee is five euros.|Reçete ücreti beş euro.
+emergency service|Call the emergency service at night.|Geceleri acil servisi ara.
+pharmacy night service|Where is the pharmacy night service?|Nöbetçi eczane nerede?
+vaccination card|Bring your vaccination card.|Aşı kartını getir.
+dental check-up|I have a dental check-up tomorrow.|Yarın diş kontrolüm var.
+health insurance fund|Which health insurance fund are you with?|Hangi sağlık sigortası kurumundasın?
+supplementary insurance|Supplementary insurance covers glasses.|Ek sigorta gözlüğü karşılar.
+nursing care|Nursing care is expensive.|Bakım hizmeti pahalı.
+rehabilitation clinic|He spent a month in a rehabilitation clinic.|Bir ay rehabilitasyon kliniğinde kaldı.
+appointment reminder|I got an appointment reminder by SMS.|SMS ile randevu hatırlatması aldım.
+waiting room|The waiting room was full.|Bekleme odası doluydu.
+opening hours|What are the opening hours?|Çalışma saatleri nedir?
+bridge day|Friday is a bridge day.|Cuma bir köprü günü.
+weekly market|I buy vegetables at the weekly market.|Sebzeleri haftalık pazardan alırım.
+department store|The department store has five floors.|Büyük mağaza beş katlı.
+discount store|Food is cheaper at the discount store.|Yiyecek indirim marketinde daha ucuz.
+special offer|Today there is a special offer on apples.|Bugün elmada özel teklif var.
+sales slip|Keep the sales slip for returns.|İade için satış fişini sakla.
+delivery service|The pizza delivery service is fast.|Pizza teslimat hizmeti hızlı.
+online order|My online order has not arrived.|Çevrimiçi siparişim gelmedi.
+cash on delivery|I paid cash on delivery.|Kapıda ödeme yaptım.
+return label|Print the return label and stick it on the parcel.|İade etiketini yazdır ve pakete yapıştır.
+customer card|Do you have a customer card?|Müşteri kartınız var mı?
+loyalty points|You collect loyalty points with every purchase.|Her alışverişte sadakat puanı toplarsın.
+set menu|I will take the set menu.|Sabit menüyü alacağım.
+regular table|The regulars meet at the regular table.|Müdavimler müdavim masasında buluşur.
+beer garden|We sat in the beer garden.|Bira bahçesinde oturduk.
+sausage stand|The sausage stand is next to the station.|Sosisli standı istasyonun yanında.
+butcher counter|Ask at the butcher counter.|Kasap tezgahında sor.
+delicatessen|The delicatessen sells fine cheese.|Şarküteri kaliteli peynir satıyor.

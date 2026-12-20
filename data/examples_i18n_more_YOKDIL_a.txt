@@ -1,0 +1,186 @@
+abstraction|Abstraktion hilft Wissenschaftlern, komplexe Ideen zu vereinfachen.||
+adherence|Die strikte Einhaltung des Protokolls ist erforderlich.||
+advocacy|Die Gruppe ist für ihr Eintreten für Kinderrechte bekannt.||
+allocation|Die Zuteilung der Mittel wurde kritisiert.||
+antecedent|Die Studie untersuchte die Vorläufer des Konflikts.||
+assimilation|Kulturelle Assimilation dauert Jahre.||
+availability|Die Verfügbarkeit von sauberem Wasser ist begrenzt.||
+behavioral|Bei den Probanden wurden Verhaltensänderungen beobachtet.||
+cognition|Das Medikament kann die Kognition älterer Erwachsener verbessern.||
+coherence|Dem Aufsatz fehlt es an Kohärenz.||
+cohort|Die Kohorte wurde zehn Jahre lang beobachtet.||
+compatibility|Prüfen Sie die Kompatibilität der beiden Systeme.||
+consolidation|Schlaf fördert die Gedächtniskonsolidierung.||
+deduction|Seine Schlussfolgerung erwies sich als richtig.||
+deviation|Die Abweichung vom Plan war gering.||
+dissemination|Die Verbreitung von Wissen ist lebenswichtig.||
+dynamics|Gruppendynamik beeinflusst die Leistung.||
+enhancement|Die Software-Verbesserung erhöhte die Geschwindigkeit.||
+escalation|Die Eskalation der Spannungen beunruhigte alle.||
+exclusion|Soziale Ausgrenzung schadet der Gesundheit.||
+extrapolate|Von einer so kleinen Stichprobe können wir nicht extrapolieren.||
+feasibility|Sie untersuchten die Machbarkeit des Projekts.||
+fluctuation|Die Preise zeigen tägliche Schwankungen.||
+indicator|Die Inflation ist ein wichtiger Wirtschaftsindikator.||
+intervention|Frühzeitiges Eingreifen verbessert die Ergebnisse.||
+modification|Das Design braucht eine kleine Änderung.||
+prevalence|Die Verbreitung von Diabetes nimmt zu.||
+prioritize|Regierungen müssen Bildung priorisieren.||
+rationale|Erkläre die Begründung deiner Entscheidung.||
+relevance|Die Relevanz dieser Daten ist unklar.||
+reliability|Der Test hat eine hohe Zuverlässigkeit.||
+replicate|Andere Labore konnten die Ergebnisse nicht replizieren.||
+restriction|Die Reisebeschränkungen wurden aufgehoben.||
+revision|Der Text wurde mehrfach überarbeitet.||
+simulation|Eine Computersimulation sagte das Ergebnis voraus.||
+spectrum|Die Störung betrifft ein breites Spektrum von Menschen.||
+stimulus|Die Ratte reagierte auf den Reiz.||
+synthesis|Die Synthese der Verbindung dauerte Wochen.||
+systematic|Es wurde eine systematische Übersichtsarbeit durchgeführt.||
+termination|Die Beendigung des Vertrags war plötzlich.||
+validity|Die Gültigkeit der Ergebnisse wird infrage gestellt.||
+risk factor|Rauchen ist ein wichtiger Risikofaktor.||
+mortality rate|Die Sterblichkeitsrate sank stark.||
+genetic disorder|Das Kind hat eine seltene Erbkrankheit.||
+chronic disease|Chronische Krankheiten brauchen langfristige Pflege.||
+drug resistance|Medikamentenresistenz ist ein wachsendes Problem.||
+epidemiology|Die Epidemiologie untersucht, wie sich Krankheiten ausbreiten.||
+pathogen|Der Krankheitserreger verbreitet sich über Wasser.||
+outpatient|Ambulante Patienten können am selben Tag nach Hause.||
+inpatient|Stationäre Patienten bleiben über Nacht.||
+toxicity|Die Toxizität der Chemikalie ist hoch.||
+regeneration|Lebergewebe ist zur Regeneration fähig.||
+chromosome|Menschen haben 46 Chromosomen.||
+evolutionary|Die Evolutionstheorie erklärt die Anpassung.||
+carbon emission|Kohlenstoffemissionen müssen reduziert werden.||
+poverty line|Millionen leben unterhalb der Armutsgrenze.||
+social class|Die soziale Klasse beeinflusst den Zugang zu Bildung.||
+gross domestic product|Das Bruttoinlandsprodukt misst die Wirtschaftsleistung.||
+trade deficit|Das Handelsdefizit hat sich letztes Jahr vergrößert.||
+exchange rate|Der Wechselkurs ändert sich täglich.||
+monetary policy|Die Bank straffte ihre Geldpolitik.||
+fiscal policy|Die Fiskalpolitik beeinflusst die öffentlichen Ausgaben.||
+supply and demand|Die Preise hängen von Angebot und Nachfrage ab.||
+consumer spending|Die Konsumausgaben stiegen im Dezember.||
+sovereignty|Das Land verteidigte seine Souveränität.||
+constitution|Die Verfassung schützt die Meinungsfreiheit.||
+legislature|Die Legislative verabschiedete das Gesetz.||
+coalition|Die Koalitionsregierung ist zerbrochen.||
+diplomacy|Die Diplomatie verhinderte den Krieg.||
+treaty|Die beiden Nationen unterzeichneten einen Vertrag.||
+nationalism|Der Nationalismus wuchs im 19. Jahrhundert.||
+colonialism|Der Kolonialismus prägte die moderne Welt.||
+imperialism|Der Imperialismus führte zu vielen Konflikten.||
+civil rights|Er kämpfte für Bürgerrechte.||
+human rights|Menschenrechte müssen respektiert werden.||
+academic achievement|Schlaf beeinflusst die akademische Leistung.||
+hypothesis testing|Der Hypothesentest ist zentral in der Statistik.||
+statistical significance|Das Ergebnis erreichte statistische Signifikanz.||
+standard deviation|Berechnen Sie die Standardabweichung.||
+correlation coefficient|Der Korrelationskoeffizient betrug 0,8.||
+qualitative|Sie verwendeten qualitative Forschungsmethoden.||
+quantitative|Quantitative Daten stammten aus einer Umfrage.||
+case study|Der Artikel ist eine Fallstudie über eine Schule.||
+longitudinal|Eine Längsschnittstudie verfolgt Menschen über die Zeit.||
+cross-sectional|Es war eine Querschnittsumfrage.||
+give rise to|Armut kann Kriminalität hervorrufen.||
+on the grounds that|Er lehnte mit der Begründung ab, es sei unsicher.||
+in accordance with|Handle in Übereinstimmung mit den Regeln.||
+by virtue of|Sie gewann aufgrund ihrer Erfahrung.||
+in the light of|Angesichts neuer Beweise wurde der Fall wieder aufgerollt.||
+to some degree|Bis zu einem gewissen Grad ist die Theorie richtig.||
+in the long term|Die Politik wird sich langfristig auszahlen.||
+in the absence of|In Ermangelung von Beweisen wurde er freigelassen.||
+at the expense of|Das Wachstum ging auf Kosten der Natur.||
+in favor of|Die meisten stimmten für den Plan.||
+in contrast to|Im Gegensatz zu seinem Bruder ist er schüchtern.||
+in conjunction with|Verwenden Sie dieses Medikament in Verbindung mit Bewegung.||
+in response to|Das Gesetz kam als Reaktion auf die Wut der Öffentlichkeit.||
+thanks to|Dank des Impfstoffs sanken die Fälle.||
+therefore|Die Daten sind begrenzt; deshalb ist Vorsicht geboten.||
+insofar as|Der Plan funktioniert insofern, als er Geld spart.||
+inasmuch as|Es ist nützlich, da es billig ist.||
+whether|Sie zweifelten, ob es funktionieren würde.||
+rather than|Er wählte Wissenschaft statt Jura.||
+so as to|Sprich langsam, um verstanden zu werden.||
+in order to|Er lernte fleißig, um zu bestehen.||
+lead to|Stress kann zu Krankheit führen.||
+result in|Der Fehler hatte eine Verzögerung zur Folge.||
+result from|Die Verletzung ergab sich aus einem Sturz.||
+stem from|Seine Angst rührt aus der Kindheit her.||
+arise from|Probleme entstehen aus schlechter Planung.||
+derive from|Viele englische Wörter stammen aus dem Lateinischen.||
+originate from|Der Brauch stammt aus Asien.||
+contribute to|Ernährung trägt zur Gesundheit bei.||
+attribute to|Er schreibt seinen Erfolg harter Arbeit zu.||
+refer to|Der Bericht bezieht sich auf frühere Studien.||
+relate to|Die Frage hängt mit Ethik zusammen.||
+apply to|Die Regel gilt für alle.||
+adhere to|Alle Mitarbeiter müssen sich an die Richtlinie halten.||
+conform to|Das Produkt entspricht den Sicherheitsstandards.||
+correspond to|Jede Zahl entspricht einem Buchstaben.||
+amount to|Die Kosten belaufen sich auf zehntausend Euro.||
+boil down to|Es läuft alles auf Geld hinaus.||
+come down to|Es kommt auf eine einfache Wahl an.||
+take into account|Berücksichtige die Risiken.||
+play a role in|Gene spielen bei der Körpergröße eine Rolle.||
+shed light on|Die Studie wirft Licht auf die Ursache.||
+draw attention to|Der Artikel macht auf das Problem aufmerksam.||
+draw a conclusion|Es ist zu früh, einen Schluss zu ziehen.||
+lay emphasis on|Die Schule legt Wert auf Sprachen.||
+call into question|Die Ergebnisse stellen die Theorie infrage.||
+come to terms with|Sie fand sich mit ihrem Verlust ab.||
+make sense of|Es ist schwer, die Daten zu verstehen.||
+keep pace with|Die Löhne müssen mit den Preisen Schritt halten.||
+fall short of|Das Ergebnis blieb hinter den Erwartungen zurück.||
+cope with|Patienten müssen mit Schmerzen zurechtkommen.||
+comply with|Unternehmen müssen das Gesetz einhalten.||
+interfere with|Lärm stört den Schlaf.||
+coincide with|Das Fest fällt mit der Ernte zusammen.||
+collaborate with|Die Universität arbeitet mit der Industrie zusammen.||
+compete with|Kleine Läden können nicht mit Riesen konkurrieren.||
+associate with|Wir verbinden Rot mit Gefahr.||
+biochemistry|Sie studiert Biochemie.||
+cartography|Kartografie ist die Kunst, Karten zu erstellen.||
+criminology|Die Kriminologie erforscht die Ursachen von Kriminalität.||
+econometrics|Die Ökonometrie nutzt Statistik in der Wirtschaft.||
+geology|Die Geologie erklärt, wie Berge entstehen.||
+ophthalmology|Er arbeitet in der Augenheilkunde.||
+orthopedics|Die Orthopädie befasst sich mit Knochen und Gelenken.||
+pharmacology|Die Pharmakologie erforscht die Wirkung von Medikamenten.||
+radiology|Die Radiologie liegt im zweiten Stock.||
+thermodynamics|Die Gesetze der Thermodynamik beschreiben Energie.||
+encryption|Verschlüsselung schützt Ihre Daten.||
+bandwidth|Das Netzwerk hat eine begrenzte Bandbreite.||
+superconductor|Ein Supraleiter hat keinen elektrischen Widerstand.||
+nuclear fission|Kernspaltung setzt Energie frei.||
+nuclear fusion|Die Sonne wird durch Kernfusion angetrieben.||
+radioactive|Radioaktiver Abfall ist gefährlich.||
+half-life|Die Halbwertszeit dieses Elements ist lang.||
+quantum|Die Quantenphysik ist schwer vorstellbar.||
+relativity|Einstein entwickelte die Relativitätstheorie.||
+wavelength|Rotes Licht hat eine lange Wellenlänge.||
+amplitude|Die Amplitude der Welle nahm zu.||
+polymer|Kunststoff ist eine Art Polymer.||
+corrosion|Korrosion beschädigte die Rohre.||
+fermentation|Die Gärung wandelt Zucker in Alkohol um.||
+metabolism|Sport kurbelt den Stoffwechsel an.||
+enzyme|Enzyme beschleunigen chemische Reaktionen.||
+nutrient|Pflanzen nehmen Nährstoffe aus dem Boden auf.||
+vitamin deficiency|Vitaminmangel kann Müdigkeit verursachen.||
+antibiotic resistance|Antibiotikaresistenz bedroht die öffentliche Gesundheit.||
+anesthetic|Der Zahnarzt gab eine lokale Betäubung.||
+placebo effect|Der Placeboeffekt ist bekannt.||
+double-blind|Es war eine Doppelblindstudie.||
+remission|Der Krebs ist in Remission.||
+relapse|Er erlitt nach der Behandlung einen Rückfall.||
+palliative care|Palliativpflege lindert Schmerzen.||
+life-threatening|Es war eine lebensbedrohliche Verletzung.||
+terminal illness|Er lebt mit einer unheilbaren Krankheit.||
+hereditary|Die Krankheit ist erblich.||
+congenital|Er hat einen angeborenen Herzfehler.||
+malignant|Der Tumor war bösartig.||
+infectious|Es ist eine hochansteckende Krankheit.||
+lethal|Es wurde eine tödliche Dosis des Medikaments gefunden.||
+resistant|Die Bakterien sind resistent gegen Antibiotika.||
+tolerant|Eine tolerante Gesellschaft akzeptiert Unterschiede.||

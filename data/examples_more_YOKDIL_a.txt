@@ -1,0 +1,186 @@
+abstraction|Abstraction helps scientists simplify complex ideas.|Soyutlama bilim insanlarının karmaşık fikirleri basitleştirmesine yardım eder.
+adherence|Strict adherence to the protocol is required.|Protokole sıkı uyum gereklidir.
+advocacy|The group is known for its advocacy of children's rights.|Grup çocuk haklarını savunmasıyla tanınır.
+allocation|The allocation of funds was criticized.|Fonların tahsisi eleştirildi.
+antecedent|The study examined the antecedents of the conflict.|Çalışma çatışmanın öncüllerini inceledi.
+assimilation|Cultural assimilation takes years.|Kültürel uyum yıllar alır.
+availability|The availability of clean water is limited.|Temiz suya erişilebilirlik sınırlıdır.
+behavioral|Behavioral changes were observed in the subjects.|Deneklerde davranışsal değişiklikler gözlendi.
+cognition|The drug may improve cognition in older adults.|İlaç yaşlılarda bilişi iyileştirebilir.
+coherence|The essay lacks coherence.|Denemede tutarlılık yok.
+cohort|The cohort was followed for ten years.|Kohort on yıl boyunca izlendi.
+compatibility|Check the compatibility of the two systems.|İki sistemin uyumluluğunu kontrol edin.
+consolidation|Sleep helps memory consolidation.|Uyku bellek pekiştirmesine yardımcı olur.
+deduction|His deduction proved correct.|Çıkarımı doğru çıktı.
+deviation|The deviation from the plan was small.|Plandan sapma küçüktü.
+dissemination|The dissemination of knowledge is vital.|Bilginin yayılması hayati önem taşır.
+dynamics|Group dynamics affect performance.|Grup dinamikleri performansı etkiler.
+enhancement|The software enhancement increased speed.|Yazılım iyileştirmesi hızı artırdı.
+escalation|The escalation of tensions worried everyone.|Gerilimin tırmanması herkesi endişelendirdi.
+exclusion|Social exclusion harms health.|Toplumsal dışlanma sağlığa zarar verir.
+extrapolate|We cannot extrapolate from such a small sample.|Böyle küçük bir örneklemden tahmin yürütemeyiz.
+feasibility|They studied the feasibility of the project.|Projenin uygulanabilirliğini incelediler.
+fluctuation|Prices show daily fluctuation.|Fiyatlar günlük dalgalanma gösteriyor.
+indicator|Inflation is a key economic indicator.|Enflasyon önemli bir ekonomik göstergedir.
+intervention|Early intervention improves results.|Erken müdahale sonuçları iyileştirir.
+modification|The design needs a slight modification.|Tasarımın küçük bir değişikliğe ihtiyacı var.
+prevalence|The prevalence of diabetes is rising.|Diyabetin yaygınlığı artıyor.
+prioritize|Governments must prioritize education.|Hükümetler eğitime öncelik vermeli.
+rationale|Explain the rationale behind your decision.|Kararının arkasındaki gerekçeyi açıkla.
+relevance|The relevance of this data is unclear.|Bu verinin ilgililiği belirsiz.
+reliability|The test has high reliability.|Testin güvenilirliği yüksek.
+replicate|Other labs could not replicate the results.|Diğer laboratuvarlar sonuçları tekrar edemedi.
+restriction|Travel restrictions were lifted.|Seyahat kısıtlamaları kaldırıldı.
+revision|The text went through several revisions.|Metin birkaç gözden geçirmeden geçti.
+simulation|A computer simulation predicted the outcome.|Bir bilgisayar simülasyonu sonucu tahmin etti.
+spectrum|The disorder affects a broad spectrum of people.|Bozukluk geniş bir kesimi etkiler.
+stimulus|The rat reacted to the stimulus.|Fare uyarana tepki verdi.
+synthesis|The synthesis of the compound took weeks.|Bileşiğin sentezi haftalar sürdü.
+systematic|A systematic review was carried out.|Sistematik bir derleme yapıldı.
+termination|The termination of the contract was sudden.|Sözleşmenin sona ermesi ani oldu.
+validity|The validity of the findings is questioned.|Bulguların geçerliliği sorgulanıyor.
+risk factor|Smoking is a major risk factor.|Sigara önemli bir risk faktörüdür.
+mortality rate|The mortality rate fell sharply.|Ölüm oranı keskin biçimde düştü.
+genetic disorder|The child has a rare genetic disorder.|Çocuğun nadir bir genetik bozukluğu var.
+chronic disease|Chronic diseases need long-term care.|Kronik hastalıklar uzun süreli bakım gerektirir.
+drug resistance|Drug resistance is a growing problem.|İlaç direnci büyüyen bir sorun.
+epidemiology|Epidemiology studies how diseases spread.|Epidemiyoloji hastalıkların nasıl yayıldığını inceler.
+pathogen|The pathogen spreads through water.|Patojen su yoluyla yayılır.
+outpatient|Outpatients can go home the same day.|Ayakta tedavi görenler aynı gün eve gidebilir.
+inpatient|Inpatients stay overnight.|Yatan hastalar geceyi hastanede geçirir.
+toxicity|The toxicity of the chemical is high.|Kimyasalın zehirliliği yüksek.
+regeneration|Liver tissue is capable of regeneration.|Karaciğer dokusu yenilenebilir.
+chromosome|Humans have 46 chromosomes.|İnsanlarda 46 kromozom vardır.
+evolutionary|Evolutionary theory explains adaptation.|Evrim kuramı uyumu açıklar.
+carbon emission|Carbon emissions must be reduced.|Karbon salımları azaltılmalı.
+poverty line|Millions live below the poverty line.|Milyonlar yoksulluk sınırının altında yaşıyor.
+social class|Social class affects access to education.|Toplumsal sınıf eğitime erişimi etkiler.
+gross domestic product|GDP is a measure of economic output.|GSYH ekonomik üretimin ölçüsüdür.
+trade deficit|The trade deficit widened last year.|Dış ticaret açığı geçen yıl genişledi.
+exchange rate|The exchange rate changes daily.|Döviz kuru her gün değişir.
+monetary policy|The bank tightened its monetary policy.|Banka para politikasını sıkılaştırdı.
+fiscal policy|Fiscal policy affects public spending.|Maliye politikası kamu harcamalarını etkiler.
+supply and demand|Prices depend on supply and demand.|Fiyatlar arz ve talebe bağlıdır.
+consumer spending|Consumer spending rose in December.|Tüketici harcamaları Aralık'ta arttı.
+sovereignty|The country defended its sovereignty.|Ülke egemenliğini savundu.
+constitution|The constitution protects free speech.|Anayasa ifade özgürlüğünü korur.
+legislature|The legislature passed the law.|Yasama organı yasayı kabul etti.
+coalition|The coalition government collapsed.|Koalisyon hükümeti çöktü.
+diplomacy|Diplomacy prevented the war.|Diplomasi savaşı önledi.
+treaty|The two nations signed a treaty.|İki ülke bir antlaşma imzaladı.
+nationalism|Nationalism grew in the 19th century.|Milliyetçilik 19. yüzyılda yükseldi.
+colonialism|Colonialism shaped the modern world.|Sömürgecilik modern dünyayı şekillendirdi.
+imperialism|Imperialism led to many conflicts.|Emperyalizm birçok çatışmaya yol açtı.
+civil rights|He fought for civil rights.|Medeni haklar için mücadele etti.
+human rights|Human rights must be respected.|İnsan haklarına saygı gösterilmelidir.
+academic achievement|Sleep affects academic achievement.|Uyku akademik başarıyı etkiler.
+hypothesis testing|Hypothesis testing is central to statistics.|Hipotez testi istatistiğin merkezindedir.
+statistical significance|The result reached statistical significance.|Sonuç istatistiksel anlamlılığa ulaştı.
+standard deviation|Calculate the standard deviation.|Standart sapmayı hesaplayın.
+correlation coefficient|The correlation coefficient was 0.8.|Korelasyon katsayısı 0,8 idi.
+qualitative|They used qualitative research methods.|Niteliksel araştırma yöntemleri kullandılar.
+quantitative|Quantitative data came from a survey.|Niceliksel veriler bir anketten geldi.
+case study|The article is a case study of one school.|Makale tek bir okulun vaka çalışmasıdır.
+longitudinal|A longitudinal study tracks people over time.|Boylamsal çalışma insanları zaman içinde izler.
+cross-sectional|It was a cross-sectional survey.|Kesitsel bir anketti.
+give rise to|Poverty can give rise to crime.|Yoksulluk suça yol açabilir.
+on the grounds that|He refused on the grounds that it was unsafe.|Güvenli olmadığı gerekçesiyle reddetti.
+in accordance with|Act in accordance with the rules.|Kurallara uygun hareket et.
+by virtue of|She won by virtue of experience.|Deneyimi sayesinde kazandı.
+in the light of|In the light of new evidence, the case was reopened.|Yeni kanıtlar ışığında dava yeniden açıldı.
+to some degree|To some degree, the theory is correct.|Bir dereceye kadar kuram doğru.
+in the long term|The policy will pay off in the long term.|Politika uzun vadede karşılığını verecek.
+in the absence of|In the absence of proof, he was freed.|Kanıt yokluğunda serbest bırakıldı.
+at the expense of|Growth came at the expense of nature.|Büyüme doğanın pahasına geldi.
+in favor of|Most voted in favor of the plan.|Çoğu plan lehine oy kullandı.
+in contrast to|In contrast to his brother, he is shy.|Kardeşinin aksine o utangaç.
+in conjunction with|Use this drug in conjunction with exercise.|Bu ilacı egzersizle birlikte kullanın.
+in response to|The law came in response to public anger.|Yasa halkın öfkesine karşılık olarak geldi.
+thanks to|Thanks to the vaccine, cases fell.|Aşı sayesinde vakalar düştü.
+therefore|The data is limited; therefore, caution is needed.|Veri sınırlı; bu nedenle dikkatli olmak gerek.
+insofar as|The plan works insofar as it saves money.|Plan para tasarruf ettiği ölçüde işe yarıyor.
+inasmuch as|It is useful inasmuch as it is cheap.|Ucuz olduğu ölçüde işe yarar.
+whether|They doubted whether it would work.|İşe yarayıp yaramayacağından şüphe ettiler.
+rather than|He chose science rather than law.|Hukuk yerine bilimi seçti.
+so as to|Speak slowly so as to be understood.|Anlaşılmak için yavaş konuş.
+in order to|He studied hard in order to pass.|Geçmek için çok çalıştı.
+lead to|Stress can lead to illness.|Stres hastalığa yol açabilir.
+result in|The error resulted in a delay.|Hata gecikmeyle sonuçlandı.
+result from|The injury resulted from a fall.|Yaralanma bir düşmeden kaynaklandı.
+stem from|His fear stems from childhood.|Korkusu çocukluğundan kaynaklanıyor.
+arise from|Problems arise from poor planning.|Sorunlar kötü planlamadan doğar.
+derive from|Many English words derive from Latin.|Birçok İngilizce kelime Latince'den türer.
+originate from|The custom originates from Asia.|Gelenek Asya'dan gelir.
+contribute to|Diet contributes to health.|Beslenme sağlığa katkıda bulunur.
+attribute to|He attributes his success to hard work.|Başarısını çok çalışmaya bağlıyor.
+refer to|The report refers to earlier studies.|Rapor önceki çalışmalara değiniyor.
+relate to|The question relates to ethics.|Soru etikle ilgili.
+apply to|The rule applies to everyone.|Kural herkes için geçerli.
+adhere to|All staff must adhere to the policy.|Tüm çalışanlar politikaya uymalı.
+conform to|The product conforms to safety standards.|Ürün güvenlik standartlarına uyar.
+correspond to|Each number corresponds to a letter.|Her sayı bir harfe karşılık gelir.
+amount to|The costs amount to ten thousand euros.|Maliyetler on bin euroyu buluyor.
+boil down to|It all boils down to money.|Hepsi paraya çıkıyor.
+come down to|It comes down to a simple choice.|Mesele basit bir seçime geliyor.
+take into account|Take the risks into account.|Riskleri hesaba kat.
+play a role in|Genes play a role in height.|Genler boyda rol oynar.
+shed light on|The study sheds light on the cause.|Çalışma nedeni aydınlatıyor.
+draw attention to|The article draws attention to the problem.|Makale soruna dikkat çekiyor.
+draw a conclusion|It is too early to draw a conclusion.|Sonuç çıkarmak için çok erken.
+lay emphasis on|The school lays emphasis on languages.|Okul dillere vurgu yapar.
+call into question|The results call the theory into question.|Sonuçlar kuramı sorguluyor.
+come to terms with|She came to terms with her loss.|Kaybını kabullendi.
+make sense of|It is hard to make sense of the data.|Verilere anlam vermek zor.
+keep pace with|Wages must keep pace with prices.|Maaşlar fiyatlara ayak uydurmalı.
+fall short of|The result fell short of expectations.|Sonuç beklentilerin altında kaldı.
+cope with|Patients must cope with pain.|Hastalar ağrıyla başa çıkmak zorunda.
+comply with|Companies must comply with the law.|Şirketler yasaya uymak zorunda.
+interfere with|Noise interferes with sleep.|Gürültü uykuya engel olur.
+coincide with|The festival coincides with the harvest.|Festival hasatla çakışıyor.
+collaborate with|The university collaborates with industry.|Üniversite sanayiyle işbirliği yapıyor.
+compete with|Small shops cannot compete with giants.|Küçük dükkanlar devlerle rekabet edemez.
+associate with|We associate red with danger.|Kırmızıyı tehlikeyle ilişkilendiririz.
+biochemistry|She studies biochemistry.|Biyokimya okuyor.
+cartography|Cartography is the art of making maps.|Haritacılık harita yapma sanatıdır.
+criminology|Criminology studies the causes of crime.|Kriminoloji suçun nedenlerini inceler.
+econometrics|Econometrics uses statistics in economics.|Ekonometri ekonomide istatistik kullanır.
+geology|Geology explains how mountains form.|Jeoloji dağların nasıl oluştuğunu açıklar.
+ophthalmology|He works in ophthalmology.|Göz hastalıkları alanında çalışıyor.
+orthopedics|Orthopedics deals with bones and joints.|Ortopedi kemik ve eklemlerle ilgilenir.
+pharmacology|Pharmacology studies how drugs act.|Farmakoloji ilaçların nasıl etki ettiğini inceler.
+radiology|The radiology department is on the second floor.|Radyoloji bölümü ikinci katta.
+thermodynamics|The laws of thermodynamics describe energy.|Termodinamik yasaları enerjiyi tanımlar.
+encryption|Encryption protects your data.|Şifreleme verilerinizi korur.
+bandwidth|The network has limited bandwidth.|Ağın bant genişliği sınırlı.
+superconductor|A superconductor has no electrical resistance.|Süper iletkenin elektrik direnci yoktur.
+nuclear fission|Nuclear fission releases energy.|Nükleer fisyon enerji açığa çıkarır.
+nuclear fusion|The sun is powered by nuclear fusion.|Güneş nükleer füzyonla çalışır.
+radioactive|Radioactive waste is dangerous.|Radyoaktif atık tehlikelidir.
+half-life|The half-life of this element is long.|Bu elementin yarılanma ömrü uzun.
+quantum|Quantum physics is hard to imagine.|Kuantum fiziğini hayal etmek zor.
+relativity|Einstein developed the theory of relativity.|Einstein görelilik kuramını geliştirdi.
+wavelength|Red light has a long wavelength.|Kırmızı ışığın dalga boyu uzundur.
+amplitude|The amplitude of the wave increased.|Dalganın genliği arttı.
+polymer|Plastic is a type of polymer.|Plastik bir polimer türüdür.
+corrosion|Corrosion damaged the pipes.|Korozyon boruları bozdu.
+fermentation|Fermentation turns sugar into alcohol.|Fermantasyon şekeri alkole çevirir.
+metabolism|Exercise boosts your metabolism.|Egzersiz metabolizmanı hızlandırır.
+enzyme|Enzymes speed up chemical reactions.|Enzimler kimyasal tepkimeleri hızlandırır.
+nutrient|Plants absorb nutrients from the soil.|Bitkiler besin öğelerini topraktan alır.
+vitamin deficiency|Vitamin deficiency can cause fatigue.|Vitamin eksikliği yorgunluğa yol açabilir.
+antibiotic resistance|Antibiotic resistance threatens public health.|Antibiyotik direnci halk sağlığını tehdit ediyor.
+anesthetic|The dentist gave a local anesthetic.|Dişçi lokal anestezik yaptı.
+placebo effect|The placebo effect is well known.|Plasebo etkisi iyi bilinir.
+double-blind|It was a double-blind trial.|Çift kör bir deneydi.
+remission|The cancer is in remission.|Kanser remisyonda.
+relapse|He suffered a relapse after treatment.|Tedaviden sonra nüks yaşadı.
+palliative care|Palliative care eases pain.|Palyatif bakım ağrıyı hafifletir.
+life-threatening|It was a life-threatening injury.|Hayati tehlike taşıyan bir yaralanmaydı.
+terminal illness|He lives with a terminal illness.|Ölümcül bir hastalıkla yaşıyor.
+hereditary|The disease is hereditary.|Hastalık kalıtsaldır.
+congenital|He has a congenital heart defect.|Doğuştan kalp kusuru var.
+malignant|The tumor was malignant.|Tümör kötü huyluydu.
+infectious|It is a highly infectious disease.|Çok bulaşıcı bir hastalık.
+lethal|A lethal dose of the drug was found.|İlacın öldürücü dozu bulundu.
+resistant|The bacteria are resistant to antibiotics.|Bakteriler antibiyotiklere dirençli.
+tolerant|A tolerant society accepts differences.|Hoşgörülü toplum farklılıkları kabul eder.

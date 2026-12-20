@@ -46,7 +46,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
       {lockedCount > 0 && (
         <Pressable onPress={onBuy} style={s.upsell}>
           <Text style={s.upsellTitle}>🔒 {lockedCount} kelime ve cümle daha seni bekliyor</Text>
-          <Text style={s.upsellText}>A1 ve A2'nin devamı, B1, B2, C1, C2, YDS, IELTS ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.</Text>
+          <Text style={s.upsellText}>A1 ve A2'nin devamı, B1, B2, C1, C2, sınav paketleri (YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca) ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.</Text>
         </Pressable>
       )}
       <AdBanner pro={pro} />

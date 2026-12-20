@@ -1,0 +1,40 @@
+neighborhood party|mahalle partisi|das Nachbarschaftsfest|There is a neighborhood party on Saturday.|Cumartesi günü mahalle partisi var.|Am Samstag gibt es ein Nachbarschaftsfest.
+apartment viewing|daire gezme|die Wohnungsbesichtigung|The apartment viewing is at five.|Daire gezme saat beşte.|Die Wohnungsbesichtigung ist um fünf Uhr.
+shared flat|ortak ev|die Wohngemeinschaft|She lives in a shared flat.|Ortak bir evde yaşıyor.|Sie lebt in einer Wohngemeinschaft.
+flatmate|ev arkadaşı|der Mitbewohner|My flatmate cooks very well.|Ev arkadaşım çok iyi yemek yapıyor.|Mein Mitbewohner kocht sehr gut.
+cleaning schedule|temizlik programı|der Putzplan|It is my turn on the cleaning schedule.|Temizlik programında sıra bende.|Ich bin im Putzplan an der Reihe.
+laundry room|çamaşır odası|der Waschkeller|The laundry room is in the basement.|Çamaşır odası bodrumda.|Der Waschkeller ist im Keller.
+key handover|anahtar teslimi|die Schlüsselübergabe|The key handover is on Monday.|Anahtar teslimi pazartesi.|Die Schlüsselübergabe ist am Montag.
+mailbox key|posta kutusu anahtarı|der Briefkastenschlüssel|I lost my mailbox key.|Posta kutusu anahtarımı kaybettim.|Ich habe meinen Briefkastenschlüssel verloren.
+lift out of order|asansör arızalı|der Aufzug ist defekt|The lift is out of order again.|Asansör yine arızalı.|Der Aufzug ist schon wieder defekt.
+Sunday rest|pazar sessizliği|die Sonntagsruhe|Sunday rest is strictly respected.|Pazar sessizliğine sıkı uyulur.|Die Sonntagsruhe wird streng eingehalten.
+bottle deposit machine|şişe depozito makinesi|der Pfandautomat|Put the bottles into the deposit machine.|Şişeleri depozito makinesine koy.|Wirf die Flaschen in den Pfandautomaten.
+train timetable|tren tarifesi|der Fahrplan|Check the train timetable online.|Tren tarifesine çevrimiçi bak.|Sieh dir den Fahrplan online an.
+platform change|peron değişikliği|die Gleisänderung|There is a platform change for the ICE.|ICE için peron değişikliği var.|Es gibt eine Gleisänderung für den ICE.
+seat reservation|yer ayırtma|die Sitzplatzreservierung|A seat reservation is recommended.|Yer ayırtma önerilir.|Eine Sitzplatzreservierung wird empfohlen.
+rail pass|tren kartı|der Bahnpass|He bought a rail pass for Europe.|Avrupa için bir tren kartı aldı.|Er kaufte einen Bahnpass für Europa.
+regional train|bölgesel tren|der Regionalzug|The regional train stops everywhere.|Bölgesel tren her yerde durur.|Der Regionalzug hält überall.
+delay announcement|gecikme anonsu|die Verspätungsansage|I heard a delay announcement.|Bir gecikme anonsu duydum.|Ich hörte eine Verspätungsansage.
+replacement bus|ikame otobüs|der Schienenersatzverkehr|A replacement bus runs between the stations.|İstasyonlar arasında ikame otobüs çalışıyor.|Zwischen den Bahnhöfen fährt ein Schienenersatzverkehr.
+lost property office|kayıp eşya bürosu|das Fundbüro|I left my bag, call the lost property office.|Çantamı unuttum, kayıp eşya bürosunu ara.|Ich habe meine Tasche vergessen, ruf das Fundbüro an.
+tourist information|turist danışma|die Touristeninformation|Ask at the tourist information.|Turist danışmadan sor.|Fragen Sie in der Touristeninformation.
+guided tour|rehberli tur|die Führung|We joined a guided tour of the old town.|Eski şehirde rehberli bir tura katıldık.|Wir nahmen an einer Führung durch die Altstadt teil.
+museum ticket|müze bileti|die Museumskarte|A museum ticket costs ten euros.|Müze bileti on euro.|Eine Museumskarte kostet zehn Euro.
+student discount|öğrenci indirimi|der Studentenrabatt|Is there a student discount?|Öğrenci indirimi var mı?|Gibt es einen Studentenrabatt?
+family ticket|aile bileti|die Familienkarte|The family ticket is cheaper.|Aile bileti daha ucuz.|Die Familienkarte ist günstiger.
+youth hostel|gençlik yurdu|die Jugendherberge|We stayed in a youth hostel.|Bir gençlik yurdunda kaldık.|Wir übernachteten in einer Jugendherberge.
+holiday apartment|tatil dairesi|die Ferienwohnung|We rented a holiday apartment by the sea.|Deniz kenarında bir tatil dairesi kiraladık.|Wir mieteten eine Ferienwohnung am Meer.
+half board|yarım pansiyon|die Halbpension|The price includes half board.|Fiyata yarım pansiyon dahil.|Der Preis enthält Halbpension.
+full board|tam pansiyon|die Vollpension|We booked full board.|Tam pansiyon ayırttık.|Wir haben Vollpension gebucht.
+check-out time|otelden çıkış saati|die Abreisezeit|Check-out time is eleven.|Otelden çıkış saati on bir.|Die Abreisezeit ist elf Uhr.
+vaccination certificate|aşı sertifikası|das Impfzertifikat|Show your vaccination certificate.|Aşı sertifikanı göster.|Zeigen Sie Ihr Impfzertifikat vor.
+customs declaration|gümrük beyanı|die Zollerklärung|Fill out the customs declaration.|Gümrük beyanını doldur.|Füllen Sie die Zollerklärung aus.
+duty-free shop|gümrüksüz mağaza|der Duty-free-Shop|We bought perfume at the duty-free shop.|Gümrüksüz mağazadan parfüm aldık.|Wir kauften Parfüm im Duty-free-Shop.
+currency exchange|döviz bürosu|die Wechselstube|The currency exchange is at the airport.|Döviz bürosu havalimanında.|Die Wechselstube ist am Flughafen.
+car inspection|araç muayenesi|der TÜV|My car inspection is due in June.|Araç muayenem haziranda.|Mein TÜV ist im Juni fällig.
+winter tires|kış lastiği|die Winterreifen|Winter tires are required in snow.|Karda kış lastiği zorunludur.|Bei Schnee sind Winterreifen vorgeschrieben.
+breakdown service|yol yardım hizmeti|der Pannendienst|I called the breakdown service.|Yol yardım hizmetini aradım.|Ich rief den Pannendienst an.
+motorway toll|otoyol ücreti|die Autobahngebühr|Austria charges a motorway toll.|Avusturya otoyol ücreti alır.|Österreich erhebt eine Autobahngebühr.
+mobile phone contract|cep telefonu sözleşmesi|der Handyvertrag|I have a two-year mobile phone contract.|İki yıllık bir cep telefonu sözleşmem var.|Ich habe einen Handyvertrag für zwei Jahre.
+prepaid card|ön ödemeli kart|die Prepaid-Karte|He uses a prepaid card.|Ön ödemeli kart kullanıyor.|Er benutzt eine Prepaid-Karte.
+consumer advice center|tüketici danışma merkezi|die Verbraucherzentrale|Ask the consumer advice center for help.|Tüketici danışma merkezinden yardım iste.|Bitten Sie die Verbraucherzentrale um Hilfe.

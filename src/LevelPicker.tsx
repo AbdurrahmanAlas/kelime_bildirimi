@@ -7,7 +7,7 @@ import { allowedLevels, freeCount, isFreeLevel } from './entitlement';
 
 const SUB: Record<string, string> = {
   A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'İleri', C1: 'Üst düzey', C2: 'Uzman',
-  YDS: 'Sınav hazırlığı', IELTS: 'Sınav hazırlığı', DAILY: 'Günlük konuşma',
+  YDS: 'Sınav hazırlığı', IELTS: 'Sınav hazırlığı', YOKDIL: 'Akademik', TOEFL: 'Üniversite', TOEIC: 'İş hayatı', GOETHE: 'Goethe · TestDaF · telc', DAILY: 'Günlük konuşma',
 };
 
 /** Tek bir seviye kartı: kod, ad, kelime sayısı (kısmen ücretsizse ilerleme çubuğu) ve durum simgesi. */

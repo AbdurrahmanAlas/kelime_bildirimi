@@ -1,0 +1,62 @@
+lecture note-taking|Good lecture note-taking helps you study.|İyi ders notu almak çalışmana yardım eder.
+academic integrity|Academic integrity is taken seriously.|Akademik dürüstlüğe önem verilir.
+peer tutoring|Peer tutoring helps weaker students.|Akran eğitimi zayıf öğrencilere yardım eder.
+study abroad|She plans to study abroad next year.|Gelecek yıl yurtdışında okumayı planlıyor.
+exchange program|He joined an exchange program in Spain.|İspanya'da bir değişim programına katıldı.
+honor roll|She is on the honor roll.|Onur listesinde.
+thesis defense|His thesis defense is on Monday.|Tez savunması pazartesi.
+doctoral candidate|The doctoral candidate presented her findings.|Doktora adayı bulgularını sundu.
+postdoctoral|She holds a postdoctoral position.|Doktora sonrası bir pozisyonda.
+tenure|The professor received tenure.|Profesör kadro aldı.
+sabbatical|He is on sabbatical this year.|Bu yıl akademik izinde.
+grant proposal|The grant proposal was approved.|Hibe önerisi onaylandı.
+funding body|The funding body cut the budget.|Fon sağlayıcı kurum bütçeyi kıstı.
+research ethics|Research ethics protect participants.|Araştırma etiği katılımcıları korur.
+informed consent|Participants gave informed consent.|Katılımcılar bilgilendirilmiş onam verdi.
+control experiment|A control experiment confirmed the result.|Bir kontrol deneyi sonucu doğruladı.
+pilot study|A pilot study came first.|Önce bir pilot çalışma yapıldı.
+data collection|Data collection took six months.|Veri toplama altı ay sürdü.
+data analysis|Data analysis revealed a pattern.|Veri analizi bir örüntü ortaya çıkardı.
+outlier|Remove the outlier from the data.|Aykırı değeri verilerden çıkar.
+confidence interval|The confidence interval is ninety-five percent.|Güven aralığı yüzde doksan beş.
+random sample|They drew a random sample of 500 people.|500 kişilik rastgele bir örneklem seçtiler.
+sampling bias|Sampling bias distorted the results.|Örnekleme yanlılığı sonuçları bozdu.
+correlation versus causation|Do not confuse correlation versus causation.|Korelasyon ile nedenselliği karıştırma.
+causal relationship|There is a causal relationship between the two.|İkisi arasında nedensel ilişki var.
+independent variable|Time is the independent variable.|Zaman bağımsız değişkendir.
+dependent variable|Test score is the dependent variable.|Sınav puanı bağımlı değişkendir.
+null hypothesis|We rejected the null hypothesis.|Sıfır hipotezini reddettik.
+p-value|The p-value was below 0.05.|P değeri 0,05'in altındaydı.
+regression analysis|Regression analysis predicts trends.|Regresyon analizi eğilimleri öngörür.
+per capita|Income per capita has doubled.|Kişi başına gelir ikiye katlandı.
+percentage point|Unemployment fell by two percentage points.|İşsizlik iki yüzde puanı düştü.
+median|The median age is thirty-five.|Ortanca yaş otuz beş.
+odds|The odds of winning are low.|Kazanma ihtimali düşük.
+approximation|Pi is an approximation here.|Burada pi yaklaşık bir değerdir.
+rounding|Rounding errors can add up.|Yuvarlama hataları birikebilir.
+trigonometry|Trigonometry uses sine and cosine.|Trigonometri sinüs ve kosinüs kullanır.
+exponent|Two squared has the exponent two.|İkinin karesinde üs ikidir.
+square root|The square root of nine is three.|Dokuzun karekökü üçtür.
+graph theory|Graph theory helps design networks.|Çizge kuramı ağ tasarlamaya yardım eder.
+prime number|Seven is a prime number.|Yedi bir asal sayıdır.
+geometry theorem|He proved a geometry theorem.|Bir geometri teoremini kanıtladı.
+parallel lines|Parallel lines never meet.|Paralel doğrular asla kesişmez.
+perpendicular|The wall is perpendicular to the floor.|Duvar zemine diktir.
+surface area|Calculate the surface area of the cube.|Küpün yüzey alanını hesapla.
+kinetic energy|A moving car has kinetic energy.|Hareket eden bir arabanın kinetik enerjisi vardır.
+potential energy|A raised weight has potential energy.|Yükseltilmiş bir ağırlığın potansiyel enerjisi vardır.
+thermal energy|Thermal energy flows from hot to cold.|Isıl enerji sıcaktan soğuğa akar.
+heat transfer|Heat transfer happens in three ways.|Isı transferi üç yolla olur.
+conduction|Metal spreads heat by conduction.|Metal ısıyı iletimle yayar.
+convection|Convection moves warm air upward.|Konveksiyon sıcak havayı yukarı taşır.
+electromagnetic wave|Light is an electromagnetic wave.|Işık bir elektromanyetik dalgadır.
+visible light|Visible light has many colors.|Görünür ışığın birçok rengi vardır.
+ultraviolet|Ultraviolet rays can burn skin.|Morötesi ışınlar cildi yakabilir.
+infrared|Remote controls use infrared.|Kumandalar kızılötesi kullanır.
+sound wave|A sound wave needs air to travel.|Ses dalgası yayılmak için havaya ihtiyaç duyar.
+pitch|The pitch of her voice is high.|Sesinin perdesi yüksek.
+decibel|Noise above eighty decibels is harmful.|Seksen desibelin üstündeki gürültü zararlıdır.
+reflection|The reflection in the lake was perfect.|Gölün yansıması mükemmeldi.
+refraction|Refraction bends light in water.|Kırılma ışığı suda büker.
+prism|A prism splits light into colors.|Prizma ışığı renklere ayırır.
+magnification|The microscope has high magnification.|Mikroskobun büyütmesi yüksek.

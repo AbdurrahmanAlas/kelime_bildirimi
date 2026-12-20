@@ -1,0 +1,65 @@
+conditioning|koşullanma|Konditionierung|Classical conditioning was shown with dogs.|Klasik koşullanma köpeklerle gösterildi.|Die klassische Konditionierung wurde an Hunden gezeigt.
+reinforcement|pekiştirme|Verstärkung|Positive reinforcement encourages good behavior.|Olumlu pekiştirme iyi davranışı teşvik eder.|Positive Verstärkung fördert gutes Verhalten.
+reflex|refleks|Reflex|The doctor tested his knee reflex.|Doktor diz refleksini test etti.|Der Arzt testete seinen Kniereflex.
+short-term memory|kısa süreli bellek|Kurzzeitgedächtnis|Short-term memory holds a few items.|Kısa süreli bellek birkaç şeyi tutar.|Das Kurzzeitgedächtnis hält nur wenige Dinge.
+long-term memory|uzun süreli bellek|Langzeitgedächtnis|Repetition moves facts into long-term memory.|Tekrar bilgileri uzun süreli belleğe taşır.|Wiederholung bringt Fakten ins Langzeitgedächtnis.
+cognitive development|bilişsel gelişim|kognitive Entwicklung|Play supports cognitive development.|Oyun bilişsel gelişimi destekler.|Spielen fördert die kognitive Entwicklung.
+self-esteem|özsaygı|Selbstwertgefühl|Praise builds children's self-esteem.|Övgü çocukların özsaygısını geliştirir.|Lob stärkt das Selbstwertgefühl von Kindern.
+personality trait|kişilik özelliği|Persönlichkeitsmerkmal|Honesty is a valuable personality trait.|Dürüstlük değerli bir kişilik özelliğidir.|Ehrlichkeit ist ein wertvolles Persönlichkeitsmerkmal.
+introvert|içe dönük kişi|Introvertierter|An introvert prefers quiet places.|İçe dönük kişi sessiz yerleri tercih eder.|Ein Introvertierter bevorzugt ruhige Orte.
+extrovert|dışa dönük kişi|Extrovertierter|An extrovert enjoys big parties.|Dışa dönük kişi büyük partilerden hoşlanır.|Ein Extrovertierter mag große Partys.
+subconscious|bilinçaltı|Unterbewusstsein|Dreams come from the subconscious.|Rüyalar bilinçaltından gelir.|Träume kommen aus dem Unterbewusstsein.
+hallucination|halüsinasyon|Halluzination|The fever caused hallucinations.|Ateş halüsinasyonlara yol açtı.|Das Fieber verursachte Halluzinationen.
+phobia|fobi|Phobie|She has a phobia of spiders.|Örümcek fobisi var.|Sie hat eine Spinnenphobie.
+counseling|danışmanlık|Beratung|Students can get free counseling.|Öğrenciler ücretsiz danışmanlık alabilir.|Studenten können kostenlose Beratung bekommen.
+conformity|uyum|Konformität|Peer pressure increases conformity.|Akran baskısı uyumu artırır.|Gruppendruck erhöht die Konformität.
+obedience|itaat|Gehorsam|The experiment tested obedience to authority.|Deney otoriteye itaati test etti.|Das Experiment testete den Gehorsam gegenüber Autorität.
+intrinsic motivation|içsel motivasyon|intrinsische Motivation|Curiosity drives intrinsic motivation.|Merak içsel motivasyonu yönlendirir.|Neugier treibt die intrinsische Motivation an.
+extrinsic motivation|dışsal motivasyon|extrinsische Motivation|Money is a form of extrinsic motivation.|Para dışsal motivasyon türüdür.|Geld ist eine Form extrinsischer Motivation.
+learning style|öğrenme stili|Lernstil|Everyone has a different learning style.|Herkesin farklı bir öğrenme stili var.|Jeder hat einen anderen Lernstil.
+critical thinking|eleştirel düşünme|kritisches Denken|Schools should teach critical thinking.|Okullar eleştirel düşünmeyi öğretmeli.|Schulen sollten kritisches Denken lehren.
+problem solving|problem çözme|Problemlösung|Problem solving is a key skill.|Problem çözme önemli bir beceridir.|Problemlösung ist eine Schlüsselkompetenz.
+brainstorming|beyin fırtınası|Brainstorming|We used brainstorming to find ideas.|Fikir bulmak için beyin fırtınası yaptık.|Wir nutzten Brainstorming, um Ideen zu finden.
+poetry|şiir|Poesie|She writes poetry in her free time.|Boş zamanında şiir yazar.|Sie schreibt in ihrer Freizeit Gedichte.
+tone|ton, üslup|Ton (Stil)|The tone of the letter was formal.|Mektubun üslubu resmiydi.|Der Ton des Briefes war förmlich.
+foreshadowing|önceden sezdirme|Vorausdeutung|Foreshadowing builds suspense in the story.|Önceden sezdirme hikayede merak yaratır.|Vorausdeutung erzeugt Spannung in der Geschichte.
+concerto|konçerto|Konzert (Musikstück)|He played a piano concerto.|Bir piyano konçertosu çaldı.|Er spielte ein Klavierkonzert.
+tempo|tempo|Tempo|The tempo of the song is fast.|Şarkının temposu hızlı.|Das Tempo des Liedes ist schnell.
+chord|akor|Akkord|He learned three guitar chords.|Üç gitar akoru öğrendi.|Er lernte drei Gitarrenakkorde.
+improvisation|doğaçlama|Improvisation|Jazz relies on improvisation.|Caz doğaçlamaya dayanır.|Jazz beruht auf Improvisation.
+folk music|halk müziği|Volksmusik|Folk music tells the stories of a people.|Halk müziği bir halkın hikayelerini anlatır.|Volksmusik erzählt die Geschichten eines Volkes.
+language acquisition|dil edinimi|Spracherwerb|Children's language acquisition is rapid.|Çocukların dil edinimi hızlıdır.|Der Spracherwerb von Kindern verläuft schnell.
+vocabulary building|kelime dağarcığı geliştirme|Wortschatzaufbau|Reading helps vocabulary building.|Okumak kelime dağarcığını geliştirir.|Lesen hilft beim Wortschatzaufbau.
+grammar rule|dilbilgisi kuralı|Grammatikregel|Every grammar rule has exceptions.|Her dilbilgisi kuralının istisnası var.|Jede Grammatikregel hat Ausnahmen.
+accent|aksan, şive|Akzent|He speaks English with a Turkish accent.|İngilizceyi Türk aksanıyla konuşuyor.|Er spricht Englisch mit türkischem Akzent.
+sign language|işaret dili|Gebärdensprache|She teaches sign language.|İşaret dili öğretiyor.|Sie unterrichtet Gebärdensprache.
+braille|Braille alfabesi|Brailleschrift|Braille helps blind people read.|Braille görme engellilerin okumasına yardım eder.|Die Brailleschrift hilft blinden Menschen beim Lesen.
+writing system|yazı sistemi|Schriftsystem|Chinese uses a different writing system.|Çince farklı bir yazı sistemi kullanır.|Chinesisch verwendet ein anderes Schriftsystem.
+printing press|matbaa|Druckerpresse|The printing press spread ideas quickly.|Matbaa fikirleri hızla yaydı.|Die Druckerpresse verbreitete Ideen schnell.
+topsoil|üst toprak|Mutterboden|Erosion removes the topsoil.|Erozyon üst toprağı taşır.|Erosion trägt den Mutterboden ab.
+erosion control|erozyon kontrolü|Erosionsschutz|Trees help with erosion control.|Ağaçlar erozyon kontrolüne yardım eder.|Bäume helfen beim Erosionsschutz.
+aquifer|yeraltı su tabakası|Grundwasserleiter|The city draws water from an aquifer.|Şehir suyunu yeraltı su tabakasından çeker.|Die Stadt bezieht Wasser aus einem Grundwasserleiter.
+watershed|su havzası|Wasserscheide|The watershed supplies the whole region.|Su havzası bütün bölgeyi besler.|Das Einzugsgebiet versorgt die ganze Region.
+groundwater|yeraltı suyu|Grundwasser|Groundwater is becoming polluted.|Yeraltı suyu kirleniyor.|Das Grundwasser wird verschmutzt.
+sediment|tortul|Sediment|The river carries sediment to the sea.|Nehir tortuyu denize taşır.|Der Fluss trägt Sediment ins Meer.
+tectonic plates|tektonik plakalar|tektonische Platten|Tectonic plates move slowly.|Tektonik plakalar yavaş hareket eder.|Tektonische Platten bewegen sich langsam.
+seismic wave|sismik dalga|Erdbebenwelle|A seismic wave travelled through the rock.|Bir sismik dalga kayanın içinden geçti.|Eine Erdbebenwelle lief durch das Gestein.
+magnitude scale|şiddet ölçeği|Magnitudenskala|The magnitude scale measures earthquakes.|Şiddet ölçeği depremleri ölçer.|Die Magnitudenskala misst Erdbeben.
+ash cloud|kül bulutu|Aschewolke|An ash cloud closed the airports.|Bir kül bulutu havalimanlarını kapattı.|Eine Aschewolke legte die Flughäfen lahm.
+tsunami warning|tsunami uyarısı|Tsunamiwarnung|A tsunami warning was issued.|Tsunami uyarısı yapıldı.|Eine Tsunamiwarnung wurde ausgegeben.
+hurricane season|kasırga mevsimi|Hurrikansaison|The hurricane season starts in June.|Kasırga mevsimi haziranda başlar.|Die Hurrikansaison beginnt im Juni.
+heat wave|sıcak hava dalgası|Hitzewelle|The heat wave lasted two weeks.|Sıcak hava dalgası iki hafta sürdü.|Die Hitzewelle dauerte zwei Wochen.
+cold front|soğuk cephe|Kaltfront|A cold front brings snow.|Soğuk cephe kar getirir.|Eine Kaltfront bringt Schnee.
+atmospheric pressure|atmosfer basıncı|Luftdruck|Atmospheric pressure falls before a storm.|Atmosfer basıncı fırtınadan önce düşer.|Der Luftdruck fällt vor einem Sturm.
+particulate|partikül|Feinstaub|Particulate pollution harms the lungs.|Partikül kirliliği akciğerlere zarar verir.|Feinstaubbelastung schadet der Lunge.
+wind farm|rüzgar çiftliği|Windpark|A new wind farm opened offshore.|Açık denizde yeni bir rüzgar çiftliği açıldı.|Ein neuer Windpark wurde vor der Küste eröffnet.
+nuclear plant|nükleer santral|Kernkraftwerk|The nuclear plant produces electricity.|Nükleer santral elektrik üretir.|Das Kernkraftwerk erzeugt Strom.
+power grid|elektrik şebekesi|Stromnetz|The storm damaged the power grid.|Fırtına elektrik şebekesine zarar verdi.|Der Sturm beschädigte das Stromnetz.
+energy efficiency|enerji verimliliği|Energieeffizienz|Energy efficiency saves money.|Enerji verimliliği para kazandırır.|Energieeffizienz spart Geld.
+national park|milli park|Nationalpark|We camped in a national park.|Milli parkta kamp yaptık.|Wir zelteten in einem Nationalpark.
+aquaculture|su ürünleri yetiştiriciliği|Aquakultur|Aquaculture supplies half of our fish.|Su ürünleri yetiştiriciliği balığımızın yarısını sağlar.|Die Aquakultur liefert die Hälfte unseres Fischs.
+crop rotation|ürün rotasyonu|Fruchtfolge|Crop rotation keeps soil healthy.|Ürün rotasyonu toprağı sağlıklı tutar.|Die Fruchtfolge hält den Boden gesund.
+harvest yield|hasat verimi|Ernteertrag|Drought reduced the harvest yield.|Kuraklık hasat verimini düşürdü.|Die Dürre verringerte den Ernteertrag.
+genetically modified|genetiği değiştirilmiş|gentechnisch verändert|Genetically modified crops are debated.|Genetiği değiştirilmiş ürünler tartışılıyor.|Gentechnisch veränderte Pflanzen sind umstritten.
+food security|gıda güvenliği|Ernährungssicherheit|Food security is a global concern.|Gıda güvenliği küresel bir endişedir.|Ernährungssicherheit ist ein globales Anliegen.
+malnutrition rate|yetersiz beslenme oranı|Mangelernährungsrate|The malnutrition rate dropped.|Yetersiz beslenme oranı düştü.|Die Mangelernährungsrate sank.

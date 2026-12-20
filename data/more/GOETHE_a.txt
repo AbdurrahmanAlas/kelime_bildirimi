@@ -1,0 +1,90 @@
+residence permit|oturma izni|die Aufenthaltserlaubnis|I need to extend my residence permit.|Oturma iznimi uzatmam gerekiyor.|Ich muss meine Aufenthaltserlaubnis verlängern.
+registration office|nüfus/ikamet kayıt dairesi|das Einwohnermeldeamt|Please go to the registration office.|Lütfen kayıt dairesine gidin.|Bitte gehen Sie zum Einwohnermeldeamt.
+registration certificate|ikamet belgesi|die Meldebescheinigung|You need a registration certificate for the bank.|Banka için ikamet belgesi gerekir.|Für die Bank brauchen Sie eine Meldebescheinigung.
+tax number|vergi numarası|die Steuernummer|Write your tax number on the form.|Vergi numaranı forma yaz.|Schreiben Sie Ihre Steuernummer auf das Formular.
+health insurance card|sağlık sigortası kartı|die Krankenversicherungskarte|Bring your health insurance card.|Sağlık sigortası kartını getir.|Bringen Sie Ihre Krankenversicherungskarte mit.
+social insurance|sosyal sigorta|die Sozialversicherung|Social insurance is deducted from the salary.|Sosyal sigorta maaştan kesilir.|Die Sozialversicherung wird vom Gehalt abgezogen.
+child benefit|çocuk parası|das Kindergeld|She receives child benefit every month.|Her ay çocuk parası alıyor.|Sie bekommt jeden Monat Kindergeld.
+parental allowance|ebeveyn ödeneği|das Elterngeld|He applied for parental allowance.|Ebeveyn ödeneği için başvurdu.|Er hat Elterngeld beantragt.
+integration course|entegrasyon kursu|der Integrationskurs|She attends an integration course.|Bir entegrasyon kursuna gidiyor.|Sie besucht einen Integrationskurs.
+language course certificate|dil kursu belgesi|das Sprachzertifikat|I passed and got the language course certificate.|Geçtim ve dil kursu belgesini aldım.|Ich habe bestanden und das Sprachzertifikat bekommen.
+citizenship test|vatandaşlık sınavı|der Einbürgerungstest|The citizenship test has thirty questions.|Vatandaşlık sınavında otuz soru var.|Der Einbürgerungstest hat dreißig Fragen.
+work permit|çalışma izni|die Arbeitserlaubnis|He has a work permit for two years.|İki yıllık çalışma izni var.|Er hat eine Arbeitserlaubnis für zwei Jahre.
+visa application|vize başvurusu|der Visumantrag|Submit the visa application at the embassy.|Vize başvurusunu büyükelçilikte yap.|Reichen Sie den Visumantrag bei der Botschaft ein.
+proof of income|gelir belgesi|der Einkommensnachweis|The landlord wants proof of income.|Ev sahibi gelir belgesi istiyor.|Der Vermieter verlangt einen Einkommensnachweis.
+rental contract|kira sözleşmesi (kiracı)|der Mietvertrag|Read the rental contract carefully.|Kira sözleşmesini dikkatle oku.|Lesen Sie den Mietvertrag sorgfältig.
+additional costs|ek giderler|die Nebenkosten|The additional costs are 150 euros.|Ek giderler 150 euro.|Die Nebenkosten betragen 150 Euro.
+heating costs|ısınma giderleri|die Heizkosten|Heating costs rose this winter.|Isınma giderleri bu kış arttı.|Die Heizkosten sind diesen Winter gestiegen.
+notice of termination|fesih bildirimi|die Kündigung|He received notice of termination.|Fesih bildirimi aldı.|Er erhielt eine Kündigung.
+moving out|taşınıp çıkma|der Auszug|The moving out is on Friday.|Taşınıp çıkma cuma günü.|Der Auszug ist am Freitag.
+moving in|taşınıp girme|der Einzug|Moving in is possible from the first.|Taşınıp girmek birinden itibaren mümkün.|Der Einzug ist ab dem Ersten möglich.
+neighbor complaint|komşu şikayeti|die Nachbarbeschwerde|There was a neighbor complaint about noise.|Gürültü hakkında komşu şikayeti oldu.|Es gab eine Nachbarbeschwerde wegen Lärm.
+house rules|apartman kuralları|die Hausordnung|Please follow the house rules.|Lütfen apartman kurallarına uyun.|Bitte beachten Sie die Hausordnung.
+waste separation|atık ayrıştırma|die Mülltrennung|Waste separation is important in Germany.|Almanya'da atık ayrıştırma önemlidir.|Mülltrennung ist in Deutschland wichtig.
+bulky waste|hacimli atık|der Sperrmüll|Bulky waste is collected monthly.|Hacimli atık aylık toplanır.|Der Sperrmüll wird monatlich abgeholt.
+deposit bottle|depozitolu şişe|die Pfandflasche|Return the deposit bottles to the shop.|Depozitolu şişeleri mağazaya geri ver.|Gib die Pfandflaschen im Laden zurück.
+public transport pass|toplu taşıma kartı|die Fahrkarte (Dauerkarte)|I bought a public transport pass for the year.|Bir yıllık toplu taşıma kartı aldım.|Ich habe eine Jahreskarte für den Nahverkehr gekauft.
+monthly ticket|aylık bilet|die Monatskarte|A monthly ticket costs fifty euros.|Aylık bilet elli euro.|Eine Monatskarte kostet fünfzig Euro.
+fine for fare dodging|kaçak yolculuk cezası|das erhöhte Beförderungsentgelt|The fine for fare dodging is sixty euros.|Kaçak yolculuk cezası altmış euro.|Das erhöhte Beförderungsentgelt beträgt sechzig Euro.
+driver's license|ehliyet|der Führerschein|He is learning for his driver's license.|Ehliyeti için çalışıyor.|Er lernt für den Führerschein.
+road construction|yol çalışması|die Baustelle (Straße)|Road construction blocks the main street.|Yol çalışması ana caddeyi kapatıyor.|Eine Baustelle blockiert die Hauptstraße.
+parking ticket|park cezası|der Strafzettel|I got a parking ticket.|Park cezası yedim.|Ich habe einen Strafzettel bekommen.
+bicycle path|bisiklet yolu|der Fahrradweg|Use the bicycle path, not the sidewalk.|Kaldırımı değil bisiklet yolunu kullan.|Benutze den Fahrradweg, nicht den Gehweg.
+pedestrian zone|yaya bölgesi|die Fußgängerzone|The shops are in the pedestrian zone.|Dükkanlar yaya bölgesinde.|Die Geschäfte liegen in der Fußgängerzone.
+citizen's office|vatandaş hizmetleri ofisi|das Bürgeramt|Make an appointment at the citizen's office.|Vatandaş hizmetleri ofisinden randevu al.|Machen Sie einen Termin im Bürgeramt.
+post office counter|postane gişesi|der Postschalter|Please go to the post office counter.|Lütfen postane gişesine gidin.|Bitte gehen Sie zum Postschalter.
+registered letter|taahhütlü mektup|der Einschreibebrief|Send it as a registered letter.|Taahhütlü mektup olarak gönder.|Schicken Sie es als Einschreibebrief.
+parcel notification|paket bildirimi|die Paketbenachrichtigung|I found a parcel notification in the mailbox.|Posta kutusunda paket bildirimi buldum.|Ich fand eine Paketbenachrichtigung im Briefkasten.
+bank account|banka hesabı|das Bankkonto|I want to open a bank account.|Banka hesabı açmak istiyorum.|Ich möchte ein Bankkonto eröffnen.
+account number|hesap numarası|die Kontonummer|Please enter your account number.|Lütfen hesap numaranızı girin.|Bitte geben Sie Ihre Kontonummer ein.
+cash machine|bankamatik|der Geldautomat|The cash machine is out of order.|Bankamatik arızalı.|Der Geldautomat ist außer Betrieb.
+pay slip|maaş bordrosu|die Gehaltsabrechnung|Keep your pay slips for the tax office.|Vergi dairesi için maaş bordrolarını sakla.|Bewahre deine Gehaltsabrechnungen für das Finanzamt auf.
+employment contract|iş sözleşmesi|der Arbeitsvertrag|I signed the employment contract.|İş sözleşmesini imzaladım.|Ich habe den Arbeitsvertrag unterschrieben.
+trial period|deneme süresi (iş)|die Probezeit|The trial period lasts six months.|Deneme süresi altı ay sürer.|Die Probezeit dauert sechs Monate.
+collective agreement|toplu sözleşme|der Tarifvertrag|Wages follow the collective agreement.|Ücretler toplu sözleşmeye göre belirlenir.|Die Löhne richten sich nach dem Tarifvertrag.
+works council|işyeri çalışan temsilciliği|der Betriebsrat|The works council protects employees.|İşyeri temsilciliği çalışanları korur.|Der Betriebsrat schützt die Arbeitnehmer.
+job center|iş kurumu|das Jobcenter|He registered at the job center.|İş kurumuna kaydoldu.|Er hat sich beim Jobcenter gemeldet.
+job application|iş başvurusu|die Bewerbung|I wrote a job application today.|Bugün bir iş başvurusu yazdım.|Ich habe heute eine Bewerbung geschrieben.
+interview invitation|mülakat daveti|die Einladung zum Vorstellungsgespräch|She got an interview invitation.|Mülakat daveti aldı.|Sie bekam eine Einladung zum Vorstellungsgespräch.
+apprenticeship place|çıraklık yeri|der Ausbildungsplatz|He found an apprenticeship place as a mechanic.|Tamirci olarak bir çıraklık yeri buldu.|Er fand einen Ausbildungsplatz als Mechaniker.
+vocational school|meslek okulu|die Berufsschule|Apprentices attend vocational school twice a week.|Çıraklar haftada iki gün meslek okuluna gider.|Auszubildende besuchen zweimal pro Woche die Berufsschule.
+grammar school|lise (Gymnasium)|das Gymnasium|She goes to the grammar school.|Gymnasium'a gidiyor.|Sie geht aufs Gymnasium.
+parent-teacher meeting|veli toplantısı|der Elternabend|The parent-teacher meeting is on Tuesday.|Veli toplantısı salı günü.|Der Elternabend ist am Dienstag.
+school report|karne|das Zeugnis|He got a good school report.|İyi bir karne aldı.|Er hat ein gutes Zeugnis bekommen.
+class trip|sınıf gezisi|die Klassenfahrt|The class trip goes to Berlin.|Sınıf gezisi Berlin'e gidiyor.|Die Klassenfahrt geht nach Berlin.
+kindergarten place|anaokulu kontenjanı|der Kindergartenplatz|It is hard to find a kindergarten place.|Anaokulu kontenjanı bulmak zor.|Es ist schwer, einen Kindergartenplatz zu finden.
+daycare|kreş|die Kita|Our son goes to daycare.|Oğlumuz kreşe gidiyor.|Unser Sohn geht in die Kita.
+specialist doctor|uzman doktor|der Facharzt|I need an appointment with a specialist doctor.|Uzman doktordan randevu almam gerek.|Ich brauche einen Termin beim Facharzt.
+referral|sevk belgesi|die Überweisung|You need a referral from your doctor.|Doktorundan sevk belgesi gerekiyor.|Sie brauchen eine Überweisung von Ihrem Arzt.
+medical certificate|sağlık raporu|das ärztliche Attest|Please bring a medical certificate.|Lütfen bir sağlık raporu getirin.|Bitte bringen Sie ein ärztliches Attest mit.
+sick note|hastalık raporu (iş)|die Krankschreibung|The doctor gave me a sick note for three days.|Doktor bana üç günlük rapor verdi.|Der Arzt schrieb mich drei Tage krank.
+prescription fee|reçete ücreti|die Rezeptgebühr|The prescription fee is five euros.|Reçete ücreti beş euro.|Die Rezeptgebühr beträgt fünf Euro.
+emergency service|acil servis|der Notdienst|Call the emergency service at night.|Geceleri acil servisi ara.|Rufen Sie nachts den Notdienst an.
+pharmacy night service|nöbetçi eczane|der Apothekennotdienst|Where is the pharmacy night service?|Nöbetçi eczane nerede?|Wo ist der Apothekennotdienst?
+vaccination card|aşı kartı|der Impfpass|Bring your vaccination card.|Aşı kartını getir.|Bring deinen Impfpass mit.
+dental check-up|diş kontrolü|die Zahnvorsorge|I have a dental check-up tomorrow.|Yarın diş kontrolüm var.|Ich habe morgen eine Zahnvorsorge.
+health insurance fund|sağlık sigortası kurumu|die Krankenkasse|Which health insurance fund are you with?|Hangi sağlık sigortası kurumundasın?|Bei welcher Krankenkasse sind Sie?
+supplementary insurance|ek sigorta|die Zusatzversicherung|Supplementary insurance covers glasses.|Ek sigorta gözlüğü karşılar.|Die Zusatzversicherung übernimmt die Brille.
+nursing care|bakım hizmeti|die Pflege|Nursing care is expensive.|Bakım hizmeti pahalı.|Die Pflege ist teuer.
+rehabilitation clinic|rehabilitasyon kliniği|die Rehaklinik|He spent a month in a rehabilitation clinic.|Bir ay rehabilitasyon kliniğinde kaldı.|Er verbrachte einen Monat in einer Rehaklinik.
+appointment reminder|randevu hatırlatması|die Terminerinnerung|I got an appointment reminder by SMS.|SMS ile randevu hatırlatması aldım.|Ich bekam eine Terminerinnerung per SMS.
+waiting room|bekleme odası|das Wartezimmer|The waiting room was full.|Bekleme odası doluydu.|Das Wartezimmer war voll.
+opening hours|çalışma saatleri|die Öffnungszeiten|What are the opening hours?|Çalışma saatleri nedir?|Wie sind die Öffnungszeiten?
+bridge day|köprü günü|der Brückentag|Friday is a bridge day.|Cuma bir köprü günü.|Der Freitag ist ein Brückentag.
+weekly market|haftalık pazar|der Wochenmarkt|I buy vegetables at the weekly market.|Sebzeleri haftalık pazardan alırım.|Ich kaufe Gemüse auf dem Wochenmarkt.
+department store|büyük mağaza|das Kaufhaus|The department store has five floors.|Büyük mağaza beş katlı.|Das Kaufhaus hat fünf Stockwerke.
+discount store|indirim marketi|der Discounter|Food is cheaper at the discount store.|Yiyecek indirim marketinde daha ucuz.|Lebensmittel sind beim Discounter billiger.
+special offer|özel teklif|das Sonderangebot|Today there is a special offer on apples.|Bugün elmada özel teklif var.|Heute gibt es ein Sonderangebot für Äpfel.
+sales slip|satış fişi|der Kassenzettel|Keep the sales slip for returns.|İade için satış fişini sakla.|Bewahre den Kassenzettel für Rückgaben auf.
+delivery service|teslimat hizmeti|der Lieferservice|The pizza delivery service is fast.|Pizza teslimat hizmeti hızlı.|Der Pizza-Lieferservice ist schnell.
+online order|çevrimiçi sipariş|die Online-Bestellung|My online order has not arrived.|Çevrimiçi siparişim gelmedi.|Meine Online-Bestellung ist nicht angekommen.
+cash on delivery|kapıda ödeme|die Nachnahme|I paid cash on delivery.|Kapıda ödeme yaptım.|Ich habe per Nachnahme bezahlt.
+return label|iade etiketi|das Retourenlabel|Print the return label and stick it on the parcel.|İade etiketini yazdır ve pakete yapıştır.|Drucke das Retourenlabel aus und klebe es auf das Paket.
+customer card|müşteri kartı|die Kundenkarte|Do you have a customer card?|Müşteri kartınız var mı?|Haben Sie eine Kundenkarte?
+loyalty points|sadakat puanları|die Bonuspunkte|You collect loyalty points with every purchase.|Her alışverişte sadakat puanı toplarsın.|Bei jedem Einkauf sammelst du Bonuspunkte.
+set menu|sabit menü|das Menü (Gericht)|I will take the set menu.|Sabit menüyü alacağım.|Ich nehme das Menü.
+regular table|müdavim masası|der Stammtisch|The regulars meet at the regular table.|Müdavimler müdavim masasında buluşur.|Die Stammgäste treffen sich am Stammtisch.
+beer garden|bira bahçesi|der Biergarten|We sat in the beer garden.|Bira bahçesinde oturduk.|Wir saßen im Biergarten.
+sausage stand|sosisli standı|die Würstchenbude|The sausage stand is next to the station.|Sosisli standı istasyonun yanında.|Die Würstchenbude ist neben dem Bahnhof.
+butcher counter|kasap tezgahı|die Fleischtheke|Ask at the butcher counter.|Kasap tezgahında sor.|Fragen Sie an der Fleischtheke.
+delicatessen|şarküteri|das Feinkostgeschäft|The delicatessen sells fine cheese.|Şarküteri kaliteli peynir satıyor.|Das Feinkostgeschäft verkauft feinen Käse.

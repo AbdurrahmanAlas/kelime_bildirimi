@@ -1,0 +1,65 @@
+conditioning|Classical conditioning was shown with dogs.|Klasik koşullanma köpeklerle gösterildi.
+reinforcement|Positive reinforcement encourages good behavior.|Olumlu pekiştirme iyi davranışı teşvik eder.
+reflex|The doctor tested his knee reflex.|Doktor diz refleksini test etti.
+short-term memory|Short-term memory holds a few items.|Kısa süreli bellek birkaç şeyi tutar.
+long-term memory|Repetition moves facts into long-term memory.|Tekrar bilgileri uzun süreli belleğe taşır.
+cognitive development|Play supports cognitive development.|Oyun bilişsel gelişimi destekler.
+self-esteem|Praise builds children's self-esteem.|Övgü çocukların özsaygısını geliştirir.
+personality trait|Honesty is a valuable personality trait.|Dürüstlük değerli bir kişilik özelliğidir.
+introvert|An introvert prefers quiet places.|İçe dönük kişi sessiz yerleri tercih eder.
+extrovert|An extrovert enjoys big parties.|Dışa dönük kişi büyük partilerden hoşlanır.
+subconscious|Dreams come from the subconscious.|Rüyalar bilinçaltından gelir.
+hallucination|The fever caused hallucinations.|Ateş halüsinasyonlara yol açtı.
+phobia|She has a phobia of spiders.|Örümcek fobisi var.
+counseling|Students can get free counseling.|Öğrenciler ücretsiz danışmanlık alabilir.
+conformity|Peer pressure increases conformity.|Akran baskısı uyumu artırır.
+obedience|The experiment tested obedience to authority.|Deney otoriteye itaati test etti.
+intrinsic motivation|Curiosity drives intrinsic motivation.|Merak içsel motivasyonu yönlendirir.
+extrinsic motivation|Money is a form of extrinsic motivation.|Para dışsal motivasyon türüdür.
+learning style|Everyone has a different learning style.|Herkesin farklı bir öğrenme stili var.
+critical thinking|Schools should teach critical thinking.|Okullar eleştirel düşünmeyi öğretmeli.
+problem solving|Problem solving is a key skill.|Problem çözme önemli bir beceridir.
+brainstorming|We used brainstorming to find ideas.|Fikir bulmak için beyin fırtınası yaptık.
+poetry|She writes poetry in her free time.|Boş zamanında şiir yazar.
+tone|The tone of the letter was formal.|Mektubun üslubu resmiydi.
+foreshadowing|Foreshadowing builds suspense in the story.|Önceden sezdirme hikayede merak yaratır.
+concerto|He played a piano concerto.|Bir piyano konçertosu çaldı.
+tempo|The tempo of the song is fast.|Şarkının temposu hızlı.
+chord|He learned three guitar chords.|Üç gitar akoru öğrendi.
+improvisation|Jazz relies on improvisation.|Caz doğaçlamaya dayanır.
+folk music|Folk music tells the stories of a people.|Halk müziği bir halkın hikayelerini anlatır.
+language acquisition|Children's language acquisition is rapid.|Çocukların dil edinimi hızlıdır.
+vocabulary building|Reading helps vocabulary building.|Okumak kelime dağarcığını geliştirir.
+grammar rule|Every grammar rule has exceptions.|Her dilbilgisi kuralının istisnası var.
+accent|He speaks English with a Turkish accent.|İngilizceyi Türk aksanıyla konuşuyor.
+sign language|She teaches sign language.|İşaret dili öğretiyor.
+braille|Braille helps blind people read.|Braille görme engellilerin okumasına yardım eder.
+writing system|Chinese uses a different writing system.|Çince farklı bir yazı sistemi kullanır.
+printing press|The printing press spread ideas quickly.|Matbaa fikirleri hızla yaydı.
+topsoil|Erosion removes the topsoil.|Erozyon üst toprağı taşır.
+erosion control|Trees help with erosion control.|Ağaçlar erozyon kontrolüne yardım eder.
+aquifer|The city draws water from an aquifer.|Şehir suyunu yeraltı su tabakasından çeker.
+watershed|The watershed supplies the whole region.|Su havzası bütün bölgeyi besler.
+groundwater|Groundwater is becoming polluted.|Yeraltı suyu kirleniyor.
+sediment|The river carries sediment to the sea.|Nehir tortuyu denize taşır.
+tectonic plates|Tectonic plates move slowly.|Tektonik plakalar yavaş hareket eder.
+seismic wave|A seismic wave travelled through the rock.|Bir sismik dalga kayanın içinden geçti.
+magnitude scale|The magnitude scale measures earthquakes.|Şiddet ölçeği depremleri ölçer.
+ash cloud|An ash cloud closed the airports.|Bir kül bulutu havalimanlarını kapattı.
+tsunami warning|A tsunami warning was issued.|Tsunami uyarısı yapıldı.
+hurricane season|The hurricane season starts in June.|Kasırga mevsimi haziranda başlar.
+heat wave|The heat wave lasted two weeks.|Sıcak hava dalgası iki hafta sürdü.
+cold front|A cold front brings snow.|Soğuk cephe kar getirir.
+atmospheric pressure|Atmospheric pressure falls before a storm.|Atmosfer basıncı fırtınadan önce düşer.
+particulate|Particulate pollution harms the lungs.|Partikül kirliliği akciğerlere zarar verir.
+wind farm|A new wind farm opened offshore.|Açık denizde yeni bir rüzgar çiftliği açıldı.
+nuclear plant|The nuclear plant produces electricity.|Nükleer santral elektrik üretir.
+power grid|The storm damaged the power grid.|Fırtına elektrik şebekesine zarar verdi.
+energy efficiency|Energy efficiency saves money.|Enerji verimliliği para kazandırır.
+national park|We camped in a national park.|Milli parkta kamp yaptık.
+aquaculture|Aquaculture supplies half of our fish.|Su ürünleri yetiştiriciliği balığımızın yarısını sağlar.
+crop rotation|Crop rotation keeps soil healthy.|Ürün rotasyonu toprağı sağlıklı tutar.
+harvest yield|Drought reduced the harvest yield.|Kuraklık hasat verimini düşürdü.
+genetically modified|Genetically modified crops are debated.|Genetiği değiştirilmiş ürünler tartışılıyor.
+food security|Food security is a global concern.|Gıda güvenliği küresel bir endişedir.
+malnutrition rate|The malnutrition rate dropped.|Yetersiz beslenme oranı düştü.

@@ -1,0 +1,90 @@
+residence permit|Ich muss meine Aufenthaltserlaubnis verlängern.||
+registration office|Bitte gehen Sie zum Einwohnermeldeamt.||
+registration certificate|Für die Bank brauchen Sie eine Meldebescheinigung.||
+tax number|Schreiben Sie Ihre Steuernummer auf das Formular.||
+health insurance card|Bringen Sie Ihre Krankenversicherungskarte mit.||
+social insurance|Die Sozialversicherung wird vom Gehalt abgezogen.||
+child benefit|Sie bekommt jeden Monat Kindergeld.||
+parental allowance|Er hat Elterngeld beantragt.||
+integration course|Sie besucht einen Integrationskurs.||
+language course certificate|Ich habe bestanden und das Sprachzertifikat bekommen.||
+citizenship test|Der Einbürgerungstest hat dreißig Fragen.||
+work permit|Er hat eine Arbeitserlaubnis für zwei Jahre.||
+visa application|Reichen Sie den Visumantrag bei der Botschaft ein.||
+proof of income|Der Vermieter verlangt einen Einkommensnachweis.||
+rental contract|Lesen Sie den Mietvertrag sorgfältig.||
+additional costs|Die Nebenkosten betragen 150 Euro.||
+heating costs|Die Heizkosten sind diesen Winter gestiegen.||
+notice of termination|Er erhielt eine Kündigung.||
+moving out|Der Auszug ist am Freitag.||
+moving in|Der Einzug ist ab dem Ersten möglich.||
+neighbor complaint|Es gab eine Nachbarbeschwerde wegen Lärm.||
+house rules|Bitte beachten Sie die Hausordnung.||
+waste separation|Mülltrennung ist in Deutschland wichtig.||
+bulky waste|Der Sperrmüll wird monatlich abgeholt.||
+deposit bottle|Gib die Pfandflaschen im Laden zurück.||
+public transport pass|Ich habe eine Jahreskarte für den Nahverkehr gekauft.||
+monthly ticket|Eine Monatskarte kostet fünfzig Euro.||
+fine for fare dodging|Das erhöhte Beförderungsentgelt beträgt sechzig Euro.||
+driver's license|Er lernt für den Führerschein.||
+road construction|Eine Baustelle blockiert die Hauptstraße.||
+parking ticket|Ich habe einen Strafzettel bekommen.||
+bicycle path|Benutze den Fahrradweg, nicht den Gehweg.||
+pedestrian zone|Die Geschäfte liegen in der Fußgängerzone.||
+citizen's office|Machen Sie einen Termin im Bürgeramt.||
+post office counter|Bitte gehen Sie zum Postschalter.||
+registered letter|Schicken Sie es als Einschreibebrief.||
+parcel notification|Ich fand eine Paketbenachrichtigung im Briefkasten.||
+bank account|Ich möchte ein Bankkonto eröffnen.||
+account number|Bitte geben Sie Ihre Kontonummer ein.||
+cash machine|Der Geldautomat ist außer Betrieb.||
+pay slip|Bewahre deine Gehaltsabrechnungen für das Finanzamt auf.||
+employment contract|Ich habe den Arbeitsvertrag unterschrieben.||
+trial period|Die Probezeit dauert sechs Monate.||
+collective agreement|Die Löhne richten sich nach dem Tarifvertrag.||
+works council|Der Betriebsrat schützt die Arbeitnehmer.||
+job center|Er hat sich beim Jobcenter gemeldet.||
+job application|Ich habe heute eine Bewerbung geschrieben.||
+interview invitation|Sie bekam eine Einladung zum Vorstellungsgespräch.||
+apprenticeship place|Er fand einen Ausbildungsplatz als Mechaniker.||
+vocational school|Auszubildende besuchen zweimal pro Woche die Berufsschule.||
+grammar school|Sie geht aufs Gymnasium.||
+parent-teacher meeting|Der Elternabend ist am Dienstag.||
+school report|Er hat ein gutes Zeugnis bekommen.||
+class trip|Die Klassenfahrt geht nach Berlin.||
+kindergarten place|Es ist schwer, einen Kindergartenplatz zu finden.||
+daycare|Unser Sohn geht in die Kita.||
+specialist doctor|Ich brauche einen Termin beim Facharzt.||
+referral|Sie brauchen eine Überweisung von Ihrem Arzt.||
+medical certificate|Bitte bringen Sie ein ärztliches Attest mit.||
+sick note|Der Arzt schrieb mich drei Tage krank.||
+prescription fee|Die Rezeptgebühr beträgt fünf Euro.||
+emergency service|Rufen Sie nachts den Notdienst an.||
+pharmacy night service|Wo ist der Apothekennotdienst?||
+vaccination card|Bring deinen Impfpass mit.||
+dental check-up|Ich habe morgen eine Zahnvorsorge.||
+health insurance fund|Bei welcher Krankenkasse sind Sie?||
+supplementary insurance|Die Zusatzversicherung übernimmt die Brille.||
+nursing care|Die Pflege ist teuer.||
+rehabilitation clinic|Er verbrachte einen Monat in einer Rehaklinik.||
+appointment reminder|Ich bekam eine Terminerinnerung per SMS.||
+waiting room|Das Wartezimmer war voll.||
+opening hours|Wie sind die Öffnungszeiten?||
+bridge day|Der Freitag ist ein Brückentag.||
+weekly market|Ich kaufe Gemüse auf dem Wochenmarkt.||
+department store|Das Kaufhaus hat fünf Stockwerke.||
+discount store|Lebensmittel sind beim Discounter billiger.||
+special offer|Heute gibt es ein Sonderangebot für Äpfel.||
+sales slip|Bewahre den Kassenzettel für Rückgaben auf.||
+delivery service|Der Pizza-Lieferservice ist schnell.||
+online order|Meine Online-Bestellung ist nicht angekommen.||
+cash on delivery|Ich habe per Nachnahme bezahlt.||
+return label|Drucke das Retourenlabel aus und klebe es auf das Paket.||
+customer card|Haben Sie eine Kundenkarte?||
+loyalty points|Bei jedem Einkauf sammelst du Bonuspunkte.||
+set menu|Ich nehme das Menü.||
+regular table|Die Stammgäste treffen sich am Stammtisch.||
+beer garden|Wir saßen im Biergarten.||
+sausage stand|Die Würstchenbude ist neben dem Bahnhof.||
+butcher counter|Fragen Sie an der Fleischtheke.||
+delicatessen|Das Feinkostgeschäft verkauft feinen Käse.||

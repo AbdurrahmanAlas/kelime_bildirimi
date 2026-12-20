@@ -1,0 +1,86 @@
+teaching assistant|asistan, yardımcı eğitmen|Lehrassistent|The teaching assistant graded the papers.|Asistan kağıtları notlandırdı.|Der Lehrassistent benotete die Arbeiten.
+office hours|görüşme saatleri|Sprechstunde|Visit my office hours if you need help.|Yardıma ihtiyacın olursa görüşme saatlerime gel.|Komm in meine Sprechstunde, wenn du Hilfe brauchst.
+term paper|dönem ödevi|Seminararbeit|The term paper is due in May.|Dönem ödevi mayısta teslim.|Die Seminararbeit ist im Mai fällig.
+final exam|final sınavı|Abschlussprüfung|The final exam covers all chapters.|Final sınavı tüm bölümleri kapsıyor.|Die Abschlussprüfung deckt alle Kapitel ab.
+grade point average|not ortalaması|Notendurchschnitt|She has a high grade point average.|Not ortalaması yüksek.|Sie hat einen guten Notendurchschnitt.
+credit hour|kredi saati|Semesterwochenstunde|This course is worth three credit hours.|Bu ders üç kredi saatlik.|Dieser Kurs hat drei Semesterwochenstunden.
+graduate student|yüksek lisans öğrencisi|Doktorand|The graduate student defended his thesis.|Yüksek lisans öğrencisi tezini savundu.|Der Doktorand verteidigte seine Arbeit.
+dean|dekan|Dekan|The dean announced the new program.|Dekan yeni programı duyurdu.|Der Dekan kündigte das neue Programm an.
+registrar|öğrenci işleri|Studentensekretariat|Go to the registrar to enroll.|Kayıt için öğrenci işlerine git.|Gehe zum Studentensekretariat, um dich einzuschreiben.
+admissions|kabul, kayıt|Zulassung|The admissions office is open until five.|Kayıt ofisi beşe kadar açık.|Das Zulassungsbüro ist bis fünf Uhr geöffnet.
+application form|başvuru formu|Bewerbungsformular|Fill out the application form online.|Başvuru formunu çevrimiçi doldur.|Fülle das Bewerbungsformular online aus.
+recommendation letter|referans mektubu|Empfehlungsschreiben|My professor wrote a recommendation letter.|Hocam bir referans mektubu yazdı.|Mein Professor schrieb ein Empfehlungsschreiben.
+personal statement|kişisel yazı (niyet mektubu)|persönliches Statement|Her personal statement impressed the committee.|Niyet mektubu komiteyi etkiledi.|Ihr persönliches Statement beeindruckte das Komitee.
+campus housing|yurt|Wohnheim|Campus housing is cheaper than renting.|Yurt kiralamaktan ucuz.|Das Wohnheim ist billiger als eine Mietwohnung.
+meal plan|yemek paketi|Verpflegungsplan|I bought the full meal plan.|Tam yemek paketini aldım.|Ich habe den vollen Verpflegungsplan gekauft.
+student union|öğrenci birliği|Studentenvertretung|The student union organizes events.|Öğrenci birliği etkinlikler düzenler.|Die Studentenvertretung organisiert Veranstaltungen.
+tuition waiver|harç muafiyeti|Studiengebührenerlass|He received a tuition waiver.|Harç muafiyeti aldı.|Er erhielt einen Studiengebührenerlass.
+financial aid|maddi yardım|finanzielle Unterstützung|Financial aid is available for students.|Öğrenciler için maddi yardım var.|Für Studenten gibt es finanzielle Unterstützung.
+work-study|çalışarak okuma programı|Werkstudium|She joined a work-study program.|Çalışarak okuma programına katıldı.|Sie nahm an einem Werkstudium teil.
+internship program|staj programı|Praktikumsprogramm|The internship program lasts three months.|Staj programı üç ay sürüyor.|Das Praktikumsprogramm dauert drei Monate.
+research assistant|araştırma görevlisi|wissenschaftlicher Mitarbeiter|He works as a research assistant.|Araştırma görevlisi olarak çalışıyor.|Er arbeitet als wissenschaftlicher Mitarbeiter.
+lab report|laboratuvar raporu|Laborbericht|Write a lab report for each experiment.|Her deney için laboratuvar raporu yaz.|Schreibe für jedes Experiment einen Laborbericht.
+fieldwork|saha çalışması|Feldarbeit|The students did fieldwork in a village.|Öğrenciler bir köyde saha çalışması yaptı.|Die Studenten machten Feldarbeit in einem Dorf.
+group project|grup projesi|Gruppenprojekt|We have a group project due Friday.|Cuma teslim bir grup projemiz var.|Wir haben ein Gruppenprojekt, das am Freitag fällig ist.
+presentation|sunum|Präsentation|Her presentation lasted ten minutes.|Sunumu on dakika sürdü.|Ihre Präsentation dauerte zehn Minuten.
+handout|dağıtılan not|Handout|The professor gave us a handout.|Hoca bize bir not dağıttı.|Der Professor gab uns ein Handout.
+deadline extension|süre uzatımı|Fristverlängerung|He asked for a deadline extension.|Süre uzatımı istedi.|Er bat um eine Fristverlängerung.
+late submission|geç teslim|verspätete Abgabe|Late submissions lose ten percent.|Geç teslimler yüzde on puan kaybeder.|Verspätete Abgaben verlieren zehn Prozent.
+plagiarism policy|intihal politikası|Plagiatsrichtlinie|Read the plagiarism policy carefully.|İntihal politikasını dikkatle oku.|Lies die Plagiatsrichtlinie sorgfältig.
+citation style|atıf biçimi|Zitierstil|APA is a common citation style.|APA yaygın bir atıf biçimidir.|APA ist ein gängiger Zitierstil.
+reference list|kaynakça listesi|Literaturverzeichnis|Add a reference list at the end.|Sonuna kaynakça listesi ekle.|Füge am Ende ein Literaturverzeichnis hinzu.
+abstract summary|özet|Zusammenfassung|Write an abstract summary of 150 words.|150 kelimelik bir özet yaz.|Schreibe eine Zusammenfassung von 150 Wörtern.
+geology lecture|jeoloji dersi|Geologievorlesung|The geology lecture covered volcanoes.|Jeoloji dersi yanardağları kapsadı.|Die Geologievorlesung behandelte Vulkane.
+anthropology class|antropoloji dersi|Anthropologiekurs|The anthropology class studies human cultures.|Antropoloji dersi insan kültürlerini inceler.|Der Anthropologiekurs untersucht menschliche Kulturen.
+astronomy lecture|astronomi dersi|Astronomievorlesung|The astronomy lecture was about black holes.|Astronomi dersi kara delikler hakkındaydı.|Die Astronomievorlesung handelte von Schwarzen Löchern.
+biology lab|biyoloji laboratuvarı|Biologielabor|We dissected frogs in the biology lab.|Biyoloji laboratuvarında kurbağa diseksiyonu yaptık.|Im Biologielabor sezierten wir Frösche.
+physics problem|fizik problemi|Physikaufgabe|Solve the physics problem on page ten.|Onuncu sayfadaki fizik problemini çöz.|Löse die Physikaufgabe auf Seite zehn.
+art history|sanat tarihi|Kunstgeschichte|She majors in art history.|Sanat tarihi okuyor.|Sie studiert Kunstgeschichte.
+renaissance art|rönesans sanatı|Kunst der Renaissance|Renaissance art values realism.|Rönesans sanatı gerçekçiliğe değer verir.|Die Kunst der Renaissance schätzt Realismus.
+cubism|kübizm|Kubismus|Picasso helped start cubism.|Picasso kübizmin başlamasına yardım etti.|Picasso half, den Kubismus zu begründen.
+mural|duvar resmi|Wandgemälde|A huge mural covers the wall.|Büyük bir duvar resmi duvarı kaplıyor.|Ein riesiges Wandgemälde bedeckt die Wand.
+fresco|fresk|Fresko|The fresco was painted on wet plaster.|Fresk ıslak sıva üzerine yapıldı.|Das Fresko wurde auf feuchten Putz gemalt.
+textile|tekstil|Textil|The textile industry employs many people.|Tekstil sektörü çok kişiyi istihdam eder.|Die Textilindustrie beschäftigt viele Menschen.
+weaving|dokumacılık|Weberei|Weaving is an ancient craft.|Dokumacılık eski bir zanaattır.|Weben ist ein altes Handwerk.
+cuneiform|çivi yazısı|Keilschrift|Cuneiform is one of the oldest writing systems.|Çivi yazısı en eski yazı sistemlerinden biridir.|Die Keilschrift ist eines der ältesten Schriftsysteme.
+hieroglyph|hiyeroglif|Hieroglyphe|Scholars decoded the hieroglyphs.|Bilginler hiyerogliflerin şifresini çözdü.|Gelehrte entzifferten die Hieroglyphen.
+excavation|kazı|Ausgrabung|The excavation revealed an ancient city.|Kazı eski bir şehri ortaya çıkardı.|Die Ausgrabung brachte eine antike Stadt zutage.
+ruins|kalıntılar|Ruinen|Tourists visit the ruins of Ephesus.|Turistler Efes kalıntılarını ziyaret eder.|Touristen besuchen die Ruinen von Ephesos.
+ancient Egypt|Antik Mısır|das alte Ägypten|Ancient Egypt built great pyramids.|Antik Mısır büyük piramitler inşa etti.|Das alte Ägypten baute große Pyramiden.
+Mesopotamia|Mezopotamya|Mesopotamien|Writing began in Mesopotamia.|Yazı Mezopotamya'da başladı.|Die Schrift entstand in Mesopotamien.
+Roman Empire|Roma İmparatorluğu|Römisches Reich|The Roman Empire controlled the Mediterranean.|Roma İmparatorluğu Akdeniz'e hakimdi.|Das Römische Reich beherrschte das Mittelmeer.
+feudalism|feodalizm|Feudalismus|Feudalism shaped medieval Europe.|Feodalizm ortaçağ Avrupa'sını şekillendirdi.|Der Feudalismus prägte das mittelalterliche Europa.
+monarchy|monarşi|Monarchie|The country is a constitutional monarchy.|Ülke anayasal bir monarşi.|Das Land ist eine konstitutionelle Monarchie.
+voyage|deniz yolculuğu|Seereise|The voyage took three months.|Yolculuk üç ay sürdü.|Die Seereise dauerte drei Monate.
+settlement|yerleşim|Siedlung|A small settlement grew by the river.|Nehir kenarında küçük bir yerleşim büyüdü.|Eine kleine Siedlung wuchs am Fluss.
+trade route|ticaret yolu|Handelsroute|Merchants used the trade route for centuries.|Tüccarlar ticaret yolunu yüzyıllarca kullandı.|Händler nutzten die Handelsroute jahrhundertelang.
+silk road|İpek Yolu|Seidenstraße|The Silk Road linked East and West.|İpek Yolu Doğu ile Batı'yı bağladı.|Die Seidenstraße verband Ost und West.
+bartering|takas|Tauschhandel|Bartering was common before money.|Para öncesinde takas yaygındı.|Tauschhandel war vor dem Geld üblich.
+mint|darphane|Münzprägeanstalt|The mint produces coins.|Darphane madeni para basar.|Die Münzprägeanstalt stellt Münzen her.
+tax collector|vergi tahsildarı|Steuereintreiber|The tax collector visited every village.|Vergi tahsildarı her köyü ziyaret etti.|Der Steuereintreiber besuchte jedes Dorf.
+glacier retreat|buzulların geri çekilmesi|Gletscherrückgang|Glacier retreat raises sea levels.|Buzulların geri çekilmesi deniz seviyesini yükseltir.|Der Gletscherrückgang lässt den Meeresspiegel steigen.
+ice age|buzul çağı|Eiszeit|Mammoths lived in the ice age.|Mamutlar buzul çağında yaşadı.|Mammuts lebten in der Eiszeit.
+fossil record|fosil kayıtları|Fossilienbestand|The fossil record shows gradual change.|Fosil kayıtları yavaş değişimi gösteriyor.|Der Fossilienbestand zeigt allmählichen Wandel.
+migration pattern|göç düzeni|Wanderungsmuster|Scientists track bird migration patterns.|Bilim insanları kuş göç düzenlerini izler.|Wissenschaftler verfolgen die Zugmuster von Vögeln.
+pollination|tozlaşma|Bestäubung|Bees help with pollination.|Arılar tozlaşmaya yardım eder.|Bienen helfen bei der Bestäubung.
+germination|çimlenme|Keimung|Warmth speeds up germination.|Sıcaklık çimlenmeyi hızlandırır.|Wärme beschleunigt die Keimung.
+photosynthesis process|fotosentez süreci|Photosyntheseprozess|The photosynthesis process needs sunlight.|Fotosentez süreci güneş ışığı ister.|Der Photosyntheseprozess braucht Sonnenlicht.
+ecosystem balance|ekosistem dengesi|ökologisches Gleichgewicht|Predators keep ecosystem balance.|Yırtıcılar ekosistem dengesini korur.|Raubtiere erhalten das ökologische Gleichgewicht.
+symbiosis|simbiyoz|Symbiose|Bees and flowers live in symbiosis.|Arılar ve çiçekler simbiyoz içinde yaşar.|Bienen und Blumen leben in Symbiose.
+parasite|parazit|Parasit|The parasite lives inside its host.|Parazit konağının içinde yaşar.|Der Parasit lebt in seinem Wirt.
+host organism|konak organizma|Wirtsorganismus|The virus needs a host organism.|Virüsün bir konak organizmaya ihtiyacı var.|Das Virus braucht einen Wirtsorganismus.
+natural selection|doğal seçilim|natürliche Selektion|Natural selection favors strong traits.|Doğal seçilim güçlü özellikleri kayırır.|Die natürliche Selektion begünstigt starke Merkmale.
+adaptation process|uyum süreci|Anpassungsprozess|The adaptation process takes generations.|Uyum süreci nesiller alır.|Der Anpassungsprozess dauert Generationen.
+territory|bölge, toprak|Revier|Wolves defend their territory.|Kurtlar bölgelerini savunur.|Wölfe verteidigen ihr Revier.
+vertebrate|omurgalı|Wirbeltier|A fish is a vertebrate.|Balık bir omurgalıdır.|Ein Fisch ist ein Wirbeltier.
+invertebrate|omurgasız|wirbelloses Tier|A jellyfish is an invertebrate.|Denizanası bir omurgasızdır.|Eine Qualle ist ein wirbelloses Tier.
+crustacean|kabuklu deniz canlısı|Krebstier|A crab is a crustacean.|Yengeç bir kabukludur.|Eine Krabbe ist ein Krebstier.
+mollusk|yumuşakça|Weichtier|A snail is a mollusk.|Salyangoz bir yumuşakçadır.|Eine Schnecke ist ein Weichtier.
+plankton|plankton|Plankton|Whales feed on plankton.|Balinalar planktonla beslenir.|Wale ernähren sich von Plankton.
+coral reef|mercan resifi|Korallenriff|Coral reefs shelter many fish.|Mercan resifleri birçok balığa barınak olur.|Korallenriffe bieten vielen Fischen Schutz.
+tide pool|gel-git havuzu|Gezeitentümpel|Crabs hide in the tide pool.|Yengeçler gel-git havuzunda saklanır.|Krabben verstecken sich im Gezeitentümpel.
+estuary|haliç, nehir ağzı|Flussmündung|The estuary is rich in wildlife.|Nehir ağzı yaban hayatı açısından zengin.|Die Flussmündung ist reich an Wildtieren.
+wetlands|sulak alanlar|Feuchtgebiete|Wetlands filter the water.|Sulak alanlar suyu süzer.|Feuchtgebiete filtern das Wasser.
+tundra ecosystem|tundra ekosistemi|Tundra-Ökosystem|The tundra ecosystem is fragile.|Tundra ekosistemi kırılgandır.|Das Tundra-Ökosystem ist empfindlich.
+rainforest canopy|yağmur ormanı çatısı|Blätterdach des Regenwalds|Many species live in the rainforest canopy.|Birçok tür yağmur ormanı çatısında yaşar.|Viele Arten leben im Blätterdach des Regenwalds.
+understory|alt tabaka (orman)|Unterholz|Little light reaches the understory.|Alt tabakaya az ışık ulaşır.|Nur wenig Licht erreicht das Unterholz.

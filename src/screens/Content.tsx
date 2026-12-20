@@ -59,7 +59,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
       <Card icon="stats-chart" title={st.widgetSeparate && pro ? 'Bildirim seviyesi' : 'Seviye'}
         hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr' || l === 'ar')
           ? 'İspanyolca, Fransızca ve Arapça seçiliyken yalnızca çevirisi hazır olanlar gelir. Arapça şimdilik A1-B1 seviyelerinin yaygın kelimelerinde var; diğerleri zamanla eklenir.'
-          : pro ? 'Bir ya da birkaç seviye seç. YDS ve IELTS sınav hazırlığı için.' : `Ücretsiz pakette A1'den ${getFree('A1')}, A2'den ${getFree('A2')} kelime açık. 🔒 ve kısmen kilitli seviyeler Pro ile tamamen açılır.`}>
+          : pro ? 'Bir ya da birkaç seviye seç. YDS, YÖKDİL, TOEFL, TOEIC, IELTS ve Almanca sınavları için.' : `Ücretsiz pakette A1'den ${getFree('A1')}, A2'den ${getFree('A2')} kelime açık. 🔒 ve kısmen kilitli seviyeler Pro ile tamamen açılır.`}>
         <LevelPicker levels={st.levels} pro={pro} accent={t.accent} onChange={(levels) => { const r = levelsPatch(levels, st.langs); if (poolFor({ ...st, ...r.patch }).length === 0) { Alert.alert('Kelime kalmıyor', 'Seçili dillerde bu seviyelerde kelime yok. Arapça, İspanyolca ve Fransızca için A1-B1 seviyelerini seç ya da bu dilleri kapat.'); return; } update(r.patch); if (r.droppedLangs) Alert.alert('Günlük konuşma', 'Bu cümleler Türkçe, İngilizce ve Almancadır. İspanyolca ve Fransızca seçimin kaldırıldı.'); }} onBuy={onBuy} />
         {admin && <AdminFreeCount accent={t.accent} onChange={onAdminChange} />}
       </Card>

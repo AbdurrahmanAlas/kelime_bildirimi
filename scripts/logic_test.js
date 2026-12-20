@@ -114,7 +114,7 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
 ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');
-ok(LEVELS.every((l) => WORDS.filter((w) => w.level === l).length >= 500), 'her seviyede en az 500 kelime var');
+ok(LEVELS.every((l) => WORDS.filter((w) => w.level === l).length >= (['YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE'].includes(l) ? 200 : 500)), 'her seviyede yeterli kelime var');
 
 // ---- kısaltma
 ok(shortGloss('yapmak, uygulamak, yerine getirmek') === 'yapmak, uygulamak', 'shortGloss uzun karşılığı kısaltıyor');

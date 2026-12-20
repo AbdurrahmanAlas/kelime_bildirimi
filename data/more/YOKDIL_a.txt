@@ -1,0 +1,186 @@
+abstraction|soyutlama|Abstraktion|Abstraction helps scientists simplify complex ideas.|Soyutlama bilim insanlarının karmaşık fikirleri basitleştirmesine yardım eder.|Abstraktion hilft Wissenschaftlern, komplexe Ideen zu vereinfachen.
+adherence|bağlılık, uyum|Einhaltung|Strict adherence to the protocol is required.|Protokole sıkı uyum gereklidir.|Die strikte Einhaltung des Protokolls ist erforderlich.
+advocacy|savunuculuk|Fürsprache|The group is known for its advocacy of children's rights.|Grup çocuk haklarını savunmasıyla tanınır.|Die Gruppe ist für ihr Eintreten für Kinderrechte bekannt.
+allocation|tahsis, dağıtım|Zuteilung|The allocation of funds was criticized.|Fonların tahsisi eleştirildi.|Die Zuteilung der Mittel wurde kritisiert.
+antecedent|öncül, önceki olay|Vorläufer|The study examined the antecedents of the conflict.|Çalışma çatışmanın öncüllerini inceledi.|Die Studie untersuchte die Vorläufer des Konflikts.
+assimilation|özümseme, uyum sağlama|Assimilation|Cultural assimilation takes years.|Kültürel uyum yıllar alır.|Kulturelle Assimilation dauert Jahre.
+availability|erişilebilirlik|Verfügbarkeit|The availability of clean water is limited.|Temiz suya erişilebilirlik sınırlıdır.|Die Verfügbarkeit von sauberem Wasser ist begrenzt.
+behavioral|davranışsal|Verhaltens-|Behavioral changes were observed in the subjects.|Deneklerde davranışsal değişiklikler gözlendi.|Bei den Probanden wurden Verhaltensänderungen beobachtet.
+cognition|biliş|Kognition|The drug may improve cognition in older adults.|İlaç yaşlılarda bilişi iyileştirebilir.|Das Medikament kann die Kognition älterer Erwachsener verbessern.
+coherence|tutarlılık|Kohärenz|The essay lacks coherence.|Denemede tutarlılık yok.|Dem Aufsatz fehlt es an Kohärenz.
+cohort|kohort, deney grubu|Kohorte|The cohort was followed for ten years.|Kohort on yıl boyunca izlendi.|Die Kohorte wurde zehn Jahre lang beobachtet.
+compatibility|uyumluluk|Kompatibilität|Check the compatibility of the two systems.|İki sistemin uyumluluğunu kontrol edin.|Prüfen Sie die Kompatibilität der beiden Systeme.
+consolidation|pekiştirme, birleştirme|Konsolidierung|Sleep helps memory consolidation.|Uyku bellek pekiştirmesine yardımcı olur.|Schlaf fördert die Gedächtniskonsolidierung.
+deduction|çıkarım, kesinti|Schlussfolgerung|His deduction proved correct.|Çıkarımı doğru çıktı.|Seine Schlussfolgerung erwies sich als richtig.
+deviation|sapma|Abweichung|The deviation from the plan was small.|Plandan sapma küçüktü.|Die Abweichung vom Plan war gering.
+dissemination|yayma, yayılma|Verbreitung|The dissemination of knowledge is vital.|Bilginin yayılması hayati önem taşır.|Die Verbreitung von Wissen ist lebenswichtig.
+dynamics|dinamikler|Dynamik|Group dynamics affect performance.|Grup dinamikleri performansı etkiler.|Gruppendynamik beeinflusst die Leistung.
+enhancement|geliştirme, artırma|Verbesserung|The software enhancement increased speed.|Yazılım iyileştirmesi hızı artırdı.|Die Software-Verbesserung erhöhte die Geschwindigkeit.
+escalation|tırmanma|Eskalation|The escalation of tensions worried everyone.|Gerilimin tırmanması herkesi endişelendirdi.|Die Eskalation der Spannungen beunruhigte alle.
+exclusion|dışlama|Ausschluss|Social exclusion harms health.|Toplumsal dışlanma sağlığa zarar verir.|Soziale Ausgrenzung schadet der Gesundheit.
+extrapolate|dışdeğerlemek, tahmin etmek|extrapolieren|We cannot extrapolate from such a small sample.|Böyle küçük bir örneklemden tahmin yürütemeyiz.|Von einer so kleinen Stichprobe können wir nicht extrapolieren.
+feasibility|uygulanabilirlik|Machbarkeit|They studied the feasibility of the project.|Projenin uygulanabilirliğini incelediler.|Sie untersuchten die Machbarkeit des Projekts.
+fluctuation|dalgalanma|Schwankung|Prices show daily fluctuation.|Fiyatlar günlük dalgalanma gösteriyor.|Die Preise zeigen tägliche Schwankungen.
+indicator|gösterge|Indikator|Inflation is a key economic indicator.|Enflasyon önemli bir ekonomik göstergedir.|Die Inflation ist ein wichtiger Wirtschaftsindikator.
+intervention|müdahale|Eingriff|Early intervention improves results.|Erken müdahale sonuçları iyileştirir.|Frühzeitiges Eingreifen verbessert die Ergebnisse.
+modification|değişiklik|Änderung|The design needs a slight modification.|Tasarımın küçük bir değişikliğe ihtiyacı var.|Das Design braucht eine kleine Änderung.
+prevalence|yaygınlık|Verbreitung (Häufigkeit)|The prevalence of diabetes is rising.|Diyabetin yaygınlığı artıyor.|Die Verbreitung von Diabetes nimmt zu.
+prioritize|öncelik vermek|priorisieren|Governments must prioritize education.|Hükümetler eğitime öncelik vermeli.|Regierungen müssen Bildung priorisieren.
+rationale|gerekçe|Begründung|Explain the rationale behind your decision.|Kararının arkasındaki gerekçeyi açıkla.|Erkläre die Begründung deiner Entscheidung.
+relevance|ilgililik, uygunluk|Relevanz|The relevance of this data is unclear.|Bu verinin ilgililiği belirsiz.|Die Relevanz dieser Daten ist unklar.
+reliability|güvenilirlik|Zuverlässigkeit|The test has high reliability.|Testin güvenilirliği yüksek.|Der Test hat eine hohe Zuverlässigkeit.
+replicate|tekrarlamak (deney)|replizieren|Other labs could not replicate the results.|Diğer laboratuvarlar sonuçları tekrar edemedi.|Andere Labore konnten die Ergebnisse nicht replizieren.
+restriction|kısıtlama|Einschränkung|Travel restrictions were lifted.|Seyahat kısıtlamaları kaldırıldı.|Die Reisebeschränkungen wurden aufgehoben.
+revision|gözden geçirme|Überarbeitung|The text went through several revisions.|Metin birkaç gözden geçirmeden geçti.|Der Text wurde mehrfach überarbeitet.
+simulation|simülasyon|Simulation|A computer simulation predicted the outcome.|Bir bilgisayar simülasyonu sonucu tahmin etti.|Eine Computersimulation sagte das Ergebnis voraus.
+spectrum|spektrum|Spektrum|The disorder affects a broad spectrum of people.|Bozukluk geniş bir kesimi etkiler.|Die Störung betrifft ein breites Spektrum von Menschen.
+stimulus|uyaran|Reiz|The rat reacted to the stimulus.|Fare uyarana tepki verdi.|Die Ratte reagierte auf den Reiz.
+synthesis|sentez|Synthese|The synthesis of the compound took weeks.|Bileşiğin sentezi haftalar sürdü.|Die Synthese der Verbindung dauerte Wochen.
+systematic|sistematik|systematisch|A systematic review was carried out.|Sistematik bir derleme yapıldı.|Es wurde eine systematische Übersichtsarbeit durchgeführt.
+termination|sona erdirme|Beendigung|The termination of the contract was sudden.|Sözleşmenin sona ermesi ani oldu.|Die Beendigung des Vertrags war plötzlich.
+validity|geçerlilik|Gültigkeit|The validity of the findings is questioned.|Bulguların geçerliliği sorgulanıyor.|Die Gültigkeit der Ergebnisse wird infrage gestellt.
+risk factor|risk faktörü|Risikofaktor|Smoking is a major risk factor.|Sigara önemli bir risk faktörüdür.|Rauchen ist ein wichtiger Risikofaktor.
+mortality rate|ölüm oranı|Sterblichkeitsrate|The mortality rate fell sharply.|Ölüm oranı keskin biçimde düştü.|Die Sterblichkeitsrate sank stark.
+genetic disorder|genetik bozukluk|Erbkrankheit|The child has a rare genetic disorder.|Çocuğun nadir bir genetik bozukluğu var.|Das Kind hat eine seltene Erbkrankheit.
+chronic disease|kronik hastalık|chronische Krankheit|Chronic diseases need long-term care.|Kronik hastalıklar uzun süreli bakım gerektirir.|Chronische Krankheiten brauchen langfristige Pflege.
+drug resistance|ilaç direnci|Medikamentenresistenz|Drug resistance is a growing problem.|İlaç direnci büyüyen bir sorun.|Medikamentenresistenz ist ein wachsendes Problem.
+epidemiology|epidemiyoloji|Epidemiologie|Epidemiology studies how diseases spread.|Epidemiyoloji hastalıkların nasıl yayıldığını inceler.|Die Epidemiologie untersucht, wie sich Krankheiten ausbreiten.
+pathogen|patojen|Krankheitserreger|The pathogen spreads through water.|Patojen su yoluyla yayılır.|Der Krankheitserreger verbreitet sich über Wasser.
+outpatient|ayakta tedavi gören hasta|ambulanter Patient|Outpatients can go home the same day.|Ayakta tedavi görenler aynı gün eve gidebilir.|Ambulante Patienten können am selben Tag nach Hause.
+inpatient|yatan hasta|stationärer Patient|Inpatients stay overnight.|Yatan hastalar geceyi hastanede geçirir.|Stationäre Patienten bleiben über Nacht.
+toxicity|zehirlilik|Toxizität|The toxicity of the chemical is high.|Kimyasalın zehirliliği yüksek.|Die Toxizität der Chemikalie ist hoch.
+regeneration|yenilenme|Regeneration|Liver tissue is capable of regeneration.|Karaciğer dokusu yenilenebilir.|Lebergewebe ist zur Regeneration fähig.
+chromosome|kromozom|Chromosom|Humans have 46 chromosomes.|İnsanlarda 46 kromozom vardır.|Menschen haben 46 Chromosomen.
+evolutionary|evrimsel|evolutionär|Evolutionary theory explains adaptation.|Evrim kuramı uyumu açıklar.|Die Evolutionstheorie erklärt die Anpassung.
+carbon emission|karbon salımı|Kohlenstoffemission|Carbon emissions must be reduced.|Karbon salımları azaltılmalı.|Kohlenstoffemissionen müssen reduziert werden.
+poverty line|yoksulluk sınırı|Armutsgrenze|Millions live below the poverty line.|Milyonlar yoksulluk sınırının altında yaşıyor.|Millionen leben unterhalb der Armutsgrenze.
+social class|toplumsal sınıf|soziale Klasse|Social class affects access to education.|Toplumsal sınıf eğitime erişimi etkiler.|Die soziale Klasse beeinflusst den Zugang zu Bildung.
+gross domestic product|gayrisafi yurtiçi hasıla|Bruttoinlandsprodukt|GDP is a measure of economic output.|GSYH ekonomik üretimin ölçüsüdür.|Das Bruttoinlandsprodukt misst die Wirtschaftsleistung.
+trade deficit|dış ticaret açığı|Handelsdefizit|The trade deficit widened last year.|Dış ticaret açığı geçen yıl genişledi.|Das Handelsdefizit hat sich letztes Jahr vergrößert.
+exchange rate|döviz kuru|Wechselkurs|The exchange rate changes daily.|Döviz kuru her gün değişir.|Der Wechselkurs ändert sich täglich.
+monetary policy|para politikası|Geldpolitik|The bank tightened its monetary policy.|Banka para politikasını sıkılaştırdı.|Die Bank straffte ihre Geldpolitik.
+fiscal policy|maliye politikası|Fiskalpolitik|Fiscal policy affects public spending.|Maliye politikası kamu harcamalarını etkiler.|Die Fiskalpolitik beeinflusst die öffentlichen Ausgaben.
+supply and demand|arz ve talep|Angebot und Nachfrage|Prices depend on supply and demand.|Fiyatlar arz ve talebe bağlıdır.|Die Preise hängen von Angebot und Nachfrage ab.
+consumer spending|tüketici harcaması|Konsumausgaben|Consumer spending rose in December.|Tüketici harcamaları Aralık'ta arttı.|Die Konsumausgaben stiegen im Dezember.
+sovereignty|egemenlik|Souveränität|The country defended its sovereignty.|Ülke egemenliğini savundu.|Das Land verteidigte seine Souveränität.
+constitution|anayasa|Verfassung|The constitution protects free speech.|Anayasa ifade özgürlüğünü korur.|Die Verfassung schützt die Meinungsfreiheit.
+legislature|yasama organı|Legislative|The legislature passed the law.|Yasama organı yasayı kabul etti.|Die Legislative verabschiedete das Gesetz.
+coalition|koalisyon|Koalition|The coalition government collapsed.|Koalisyon hükümeti çöktü.|Die Koalitionsregierung ist zerbrochen.
+diplomacy|diplomasi|Diplomatie|Diplomacy prevented the war.|Diplomasi savaşı önledi.|Die Diplomatie verhinderte den Krieg.
+treaty|antlaşma|Vertrag (Staatsvertrag)|The two nations signed a treaty.|İki ülke bir antlaşma imzaladı.|Die beiden Nationen unterzeichneten einen Vertrag.
+nationalism|milliyetçilik|Nationalismus|Nationalism grew in the 19th century.|Milliyetçilik 19. yüzyılda yükseldi.|Der Nationalismus wuchs im 19. Jahrhundert.
+colonialism|sömürgecilik|Kolonialismus|Colonialism shaped the modern world.|Sömürgecilik modern dünyayı şekillendirdi.|Der Kolonialismus prägte die moderne Welt.
+imperialism|emperyalizm|Imperialismus|Imperialism led to many conflicts.|Emperyalizm birçok çatışmaya yol açtı.|Der Imperialismus führte zu vielen Konflikten.
+civil rights|medeni haklar|Bürgerrechte|He fought for civil rights.|Medeni haklar için mücadele etti.|Er kämpfte für Bürgerrechte.
+human rights|insan hakları|Menschenrechte|Human rights must be respected.|İnsan haklarına saygı gösterilmelidir.|Menschenrechte müssen respektiert werden.
+academic achievement|akademik başarı|akademische Leistung|Sleep affects academic achievement.|Uyku akademik başarıyı etkiler.|Schlaf beeinflusst die akademische Leistung.
+hypothesis testing|hipotez testi|Hypothesentest|Hypothesis testing is central to statistics.|Hipotez testi istatistiğin merkezindedir.|Der Hypothesentest ist zentral in der Statistik.
+statistical significance|istatistiksel anlamlılık|statistische Signifikanz|The result reached statistical significance.|Sonuç istatistiksel anlamlılığa ulaştı.|Das Ergebnis erreichte statistische Signifikanz.
+standard deviation|standart sapma|Standardabweichung|Calculate the standard deviation.|Standart sapmayı hesaplayın.|Berechnen Sie die Standardabweichung.
+correlation coefficient|korelasyon katsayısı|Korrelationskoeffizient|The correlation coefficient was 0.8.|Korelasyon katsayısı 0,8 idi.|Der Korrelationskoeffizient betrug 0,8.
+qualitative|niteliksel|qualitativ|They used qualitative research methods.|Niteliksel araştırma yöntemleri kullandılar.|Sie verwendeten qualitative Forschungsmethoden.
+quantitative|niceliksel|quantitativ|Quantitative data came from a survey.|Niceliksel veriler bir anketten geldi.|Quantitative Daten stammten aus einer Umfrage.
+case study|vaka çalışması|Fallstudie|The article is a case study of one school.|Makale tek bir okulun vaka çalışmasıdır.|Der Artikel ist eine Fallstudie über eine Schule.
+longitudinal|boylamsal|Längsschnitt-|A longitudinal study tracks people over time.|Boylamsal çalışma insanları zaman içinde izler.|Eine Längsschnittstudie verfolgt Menschen über die Zeit.
+cross-sectional|kesitsel|Querschnitts-|It was a cross-sectional survey.|Kesitsel bir anketti.|Es war eine Querschnittsumfrage.
+give rise to|yol açmak|hervorrufen|Poverty can give rise to crime.|Yoksulluk suça yol açabilir.|Armut kann Kriminalität hervorrufen.
+on the grounds that|... gerekçesiyle|mit der Begründung, dass|He refused on the grounds that it was unsafe.|Güvenli olmadığı gerekçesiyle reddetti.|Er lehnte mit der Begründung ab, es sei unsicher.
+in accordance with|-e uygun olarak|in Übereinstimmung mit|Act in accordance with the rules.|Kurallara uygun hareket et.|Handle in Übereinstimmung mit den Regeln.
+by virtue of|sayesinde, gereği|aufgrund|She won by virtue of experience.|Deneyimi sayesinde kazandı.|Sie gewann aufgrund ihrer Erfahrung.
+in the light of|ışığında|angesichts|In the light of new evidence, the case was reopened.|Yeni kanıtlar ışığında dava yeniden açıldı.|Angesichts neuer Beweise wurde der Fall wieder aufgerollt.
+to some degree|bir dereceye kadar|bis zu einem gewissen Grad|To some degree, the theory is correct.|Bir dereceye kadar kuram doğru.|Bis zu einem gewissen Grad ist die Theorie richtig.
+in the long term|uzun vadede|langfristig|The policy will pay off in the long term.|Politika uzun vadede karşılığını verecek.|Die Politik wird sich langfristig auszahlen.
+in the absence of|yokluğunda|in Ermangelung|In the absence of proof, he was freed.|Kanıt yokluğunda serbest bırakıldı.|In Ermangelung von Beweisen wurde er freigelassen.
+at the expense of|pahasına|auf Kosten von|Growth came at the expense of nature.|Büyüme doğanın pahasına geldi.|Das Wachstum ging auf Kosten der Natur.
+in favor of|lehine|zugunsten von|Most voted in favor of the plan.|Çoğu plan lehine oy kullandı.|Die meisten stimmten für den Plan.
+in contrast to|-in aksine|im Gegensatz zu|In contrast to his brother, he is shy.|Kardeşinin aksine o utangaç.|Im Gegensatz zu seinem Bruder ist er schüchtern.
+in conjunction with|ile birlikte|in Verbindung mit|Use this drug in conjunction with exercise.|Bu ilacı egzersizle birlikte kullanın.|Verwenden Sie dieses Medikament in Verbindung mit Bewegung.
+in response to|karşılık olarak|als Reaktion auf|The law came in response to public anger.|Yasa halkın öfkesine karşılık olarak geldi.|Das Gesetz kam als Reaktion auf die Wut der Öffentlichkeit.
+thanks to|sayesinde|dank|Thanks to the vaccine, cases fell.|Aşı sayesinde vakalar düştü.|Dank des Impfstoffs sanken die Fälle.
+therefore|bu nedenle|deshalb|The data is limited; therefore, caution is needed.|Veri sınırlı; bu nedenle dikkatli olmak gerek.|Die Daten sind begrenzt; deshalb ist Vorsicht geboten.
+insofar as|ölçüde|insofern als|The plan works insofar as it saves money.|Plan para tasarruf ettiği ölçüde işe yarıyor.|Der Plan funktioniert insofern, als er Geld spart.
+inasmuch as|-diği ölçüde|insofern als (da)|It is useful inasmuch as it is cheap.|Ucuz olduğu ölçüde işe yarar.|Es ist nützlich, da es billig ist.
+whether|... olup olmadığı|ob|They doubted whether it would work.|İşe yarayıp yaramayacağından şüphe ettiler.|Sie zweifelten, ob es funktionieren würde.
+rather than|-den ziyade|anstatt|He chose science rather than law.|Hukuk yerine bilimi seçti.|Er wählte Wissenschaft statt Jura.
+so as to|... amacıyla|um zu|Speak slowly so as to be understood.|Anlaşılmak için yavaş konuş.|Sprich langsam, um verstanden zu werden.
+in order to|... için, ... amacıyla|um zu|He studied hard in order to pass.|Geçmek için çok çalıştı.|Er lernte fleißig, um zu bestehen.
+lead to|-e yol açmak|führen zu|Stress can lead to illness.|Stres hastalığa yol açabilir.|Stress kann zu Krankheit führen.
+result in|sonuçlanmak|zur Folge haben|The error resulted in a delay.|Hata gecikmeyle sonuçlandı.|Der Fehler hatte eine Verzögerung zur Folge.
+result from|-den kaynaklanmak|sich ergeben aus|The injury resulted from a fall.|Yaralanma bir düşmeden kaynaklandı.|Die Verletzung ergab sich aus einem Sturz.
+stem from|-den kaynaklanmak|herrühren von|His fear stems from childhood.|Korkusu çocukluğundan kaynaklanıyor.|Seine Angst rührt aus der Kindheit her.
+arise from|-den doğmak|entstehen aus|Problems arise from poor planning.|Sorunlar kötü planlamadan doğar.|Probleme entstehen aus schlechter Planung.
+derive from|-den türemek|abstammen von|Many English words derive from Latin.|Birçok İngilizce kelime Latince'den türer.|Viele englische Wörter stammen aus dem Lateinischen.
+originate from|-den kaynaklanmak|stammen aus|The custom originates from Asia.|Gelenek Asya'dan gelir.|Der Brauch stammt aus Asien.
+contribute to|katkıda bulunmak|beitragen zu|Diet contributes to health.|Beslenme sağlığa katkıda bulunur.|Ernährung trägt zur Gesundheit bei.
+attribute to|-e atfetmek|zuschreiben|He attributes his success to hard work.|Başarısını çok çalışmaya bağlıyor.|Er schreibt seinen Erfolg harter Arbeit zu.
+refer to|değinmek, başvurmak|sich beziehen auf|The report refers to earlier studies.|Rapor önceki çalışmalara değiniyor.|Der Bericht bezieht sich auf frühere Studien.
+relate to|ilgili olmak|sich beziehen auf (zusammenhängen)|The question relates to ethics.|Soru etikle ilgili.|Die Frage hängt mit Ethik zusammen.
+apply to|uygulanmak, başvurmak|gelten für|The rule applies to everyone.|Kural herkes için geçerli.|Die Regel gilt für alle.
+adhere to|uymak, bağlı kalmak|sich halten an|All staff must adhere to the policy.|Tüm çalışanlar politikaya uymalı.|Alle Mitarbeiter müssen sich an die Richtlinie halten.
+conform to|uymak|entsprechen|The product conforms to safety standards.|Ürün güvenlik standartlarına uyar.|Das Produkt entspricht den Sicherheitsstandards.
+correspond to|karşılık gelmek|entsprechen (zuordnen)|Each number corresponds to a letter.|Her sayı bir harfe karşılık gelir.|Jede Zahl entspricht einem Buchstaben.
+amount to|toplamak, varmak|sich belaufen auf|The costs amount to ten thousand euros.|Maliyetler on bin euroyu buluyor.|Die Kosten belaufen sich auf zehntausend Euro.
+boil down to|özetle ... olmak|hinauslaufen auf|It all boils down to money.|Hepsi paraya çıkıyor.|Es läuft alles auf Geld hinaus.
+come down to|... meselesi olmak|ankommen auf|It comes down to a simple choice.|Mesele basit bir seçime geliyor.|Es kommt auf eine einfache Wahl an.
+take into account|hesaba katmak|berücksichtigen|Take the risks into account.|Riskleri hesaba kat.|Berücksichtige die Risiken.
+play a role in|rol oynamak|eine Rolle spielen bei|Genes play a role in height.|Genler boyda rol oynar.|Gene spielen bei der Körpergröße eine Rolle.
+shed light on|aydınlatmak|Licht auf etwas werfen|The study sheds light on the cause.|Çalışma nedeni aydınlatıyor.|Die Studie wirft Licht auf die Ursache.
+draw attention to|dikkat çekmek|aufmerksam machen auf|The article draws attention to the problem.|Makale soruna dikkat çekiyor.|Der Artikel macht auf das Problem aufmerksam.
+draw a conclusion|sonuç çıkarmak|einen Schluss ziehen|It is too early to draw a conclusion.|Sonuç çıkarmak için çok erken.|Es ist zu früh, einen Schluss zu ziehen.
+lay emphasis on|vurgu yapmak|Wert legen auf|The school lays emphasis on languages.|Okul dillere vurgu yapar.|Die Schule legt Wert auf Sprachen.
+call into question|sorgulamak|infrage stellen|The results call the theory into question.|Sonuçlar kuramı sorguluyor.|Die Ergebnisse stellen die Theorie infrage.
+come to terms with|kabullenmek|sich abfinden mit|She came to terms with her loss.|Kaybını kabullendi.|Sie fand sich mit ihrem Verlust ab.
+make sense of|anlam vermek|etwas verstehen|It is hard to make sense of the data.|Verilere anlam vermek zor.|Es ist schwer, die Daten zu verstehen.
+keep pace with|ayak uydurmak|Schritt halten mit|Wages must keep pace with prices.|Maaşlar fiyatlara ayak uydurmalı.|Die Löhne müssen mit den Preisen Schritt halten.
+fall short of|yetersiz kalmak|nicht erreichen|The result fell short of expectations.|Sonuç beklentilerin altında kaldı.|Das Ergebnis blieb hinter den Erwartungen zurück.
+cope with|başa çıkmak|zurechtkommen mit|Patients must cope with pain.|Hastalar ağrıyla başa çıkmak zorunda.|Patienten müssen mit Schmerzen zurechtkommen.
+comply with|uymak|einhalten|Companies must comply with the law.|Şirketler yasaya uymak zorunda.|Unternehmen müssen das Gesetz einhalten.
+interfere with|karışmak, engel olmak|stören|Noise interferes with sleep.|Gürültü uykuya engel olur.|Lärm stört den Schlaf.
+coincide with|çakışmak|zusammenfallen mit|The festival coincides with the harvest.|Festival hasatla çakışıyor.|Das Fest fällt mit der Ernte zusammen.
+collaborate with|işbirliği yapmak|zusammenarbeiten mit|The university collaborates with industry.|Üniversite sanayiyle işbirliği yapıyor.|Die Universität arbeitet mit der Industrie zusammen.
+compete with|rekabet etmek|konkurrieren mit|Small shops cannot compete with giants.|Küçük dükkanlar devlerle rekabet edemez.|Kleine Läden können nicht mit Riesen konkurrieren.
+associate with|ilişkilendirmek|in Verbindung bringen mit|We associate red with danger.|Kırmızıyı tehlikeyle ilişkilendiririz.|Wir verbinden Rot mit Gefahr.
+biochemistry|biyokimya|Biochemie|She studies biochemistry.|Biyokimya okuyor.|Sie studiert Biochemie.
+cartography|haritacılık|Kartografie|Cartography is the art of making maps.|Haritacılık harita yapma sanatıdır.|Kartografie ist die Kunst, Karten zu erstellen.
+criminology|kriminoloji|Kriminologie|Criminology studies the causes of crime.|Kriminoloji suçun nedenlerini inceler.|Die Kriminologie erforscht die Ursachen von Kriminalität.
+econometrics|ekonometri|Ökonometrie|Econometrics uses statistics in economics.|Ekonometri ekonomide istatistik kullanır.|Die Ökonometrie nutzt Statistik in der Wirtschaft.
+geology|jeoloji|Geologie|Geology explains how mountains form.|Jeoloji dağların nasıl oluştuğunu açıklar.|Die Geologie erklärt, wie Berge entstehen.
+ophthalmology|göz hastalıkları|Augenheilkunde|He works in ophthalmology.|Göz hastalıkları alanında çalışıyor.|Er arbeitet in der Augenheilkunde.
+orthopedics|ortopedi|Orthopädie|Orthopedics deals with bones and joints.|Ortopedi kemik ve eklemlerle ilgilenir.|Die Orthopädie befasst sich mit Knochen und Gelenken.
+pharmacology|farmakoloji|Pharmakologie|Pharmacology studies how drugs act.|Farmakoloji ilaçların nasıl etki ettiğini inceler.|Die Pharmakologie erforscht die Wirkung von Medikamenten.
+radiology|radyoloji|Radiologie|The radiology department is on the second floor.|Radyoloji bölümü ikinci katta.|Die Radiologie liegt im zweiten Stock.
+thermodynamics|termodinamik|Thermodynamik|The laws of thermodynamics describe energy.|Termodinamik yasaları enerjiyi tanımlar.|Die Gesetze der Thermodynamik beschreiben Energie.
+encryption|şifreleme|Verschlüsselung|Encryption protects your data.|Şifreleme verilerinizi korur.|Verschlüsselung schützt Ihre Daten.
+bandwidth|bant genişliği|Bandbreite|The network has limited bandwidth.|Ağın bant genişliği sınırlı.|Das Netzwerk hat eine begrenzte Bandbreite.
+superconductor|süper iletken|Supraleiter|A superconductor has no electrical resistance.|Süper iletkenin elektrik direnci yoktur.|Ein Supraleiter hat keinen elektrischen Widerstand.
+nuclear fission|nükleer fisyon|Kernspaltung|Nuclear fission releases energy.|Nükleer fisyon enerji açığa çıkarır.|Kernspaltung setzt Energie frei.
+nuclear fusion|nükleer füzyon|Kernfusion|The sun is powered by nuclear fusion.|Güneş nükleer füzyonla çalışır.|Die Sonne wird durch Kernfusion angetrieben.
+radioactive|radyoaktif|radioaktiv|Radioactive waste is dangerous.|Radyoaktif atık tehlikelidir.|Radioaktiver Abfall ist gefährlich.
+half-life|yarılanma ömrü|Halbwertszeit|The half-life of this element is long.|Bu elementin yarılanma ömrü uzun.|Die Halbwertszeit dieses Elements ist lang.
+quantum|kuantum|Quanten-|Quantum physics is hard to imagine.|Kuantum fiziğini hayal etmek zor.|Die Quantenphysik ist schwer vorstellbar.
+relativity|görelilik|Relativität|Einstein developed the theory of relativity.|Einstein görelilik kuramını geliştirdi.|Einstein entwickelte die Relativitätstheorie.
+wavelength|dalga boyu|Wellenlänge|Red light has a long wavelength.|Kırmızı ışığın dalga boyu uzundur.|Rotes Licht hat eine lange Wellenlänge.
+amplitude|genlik|Amplitude|The amplitude of the wave increased.|Dalganın genliği arttı.|Die Amplitude der Welle nahm zu.
+polymer|polimer|Polymer|Plastic is a type of polymer.|Plastik bir polimer türüdür.|Kunststoff ist eine Art Polymer.
+corrosion|korozyon|Korrosion|Corrosion damaged the pipes.|Korozyon boruları bozdu.|Korrosion beschädigte die Rohre.
+fermentation|fermantasyon|Gärung|Fermentation turns sugar into alcohol.|Fermantasyon şekeri alkole çevirir.|Die Gärung wandelt Zucker in Alkohol um.
+metabolism|metabolizma|Stoffwechsel|Exercise boosts your metabolism.|Egzersiz metabolizmanı hızlandırır.|Sport kurbelt den Stoffwechsel an.
+enzyme|enzim|Enzym|Enzymes speed up chemical reactions.|Enzimler kimyasal tepkimeleri hızlandırır.|Enzyme beschleunigen chemische Reaktionen.
+nutrient|besin öğesi|Nährstoff|Plants absorb nutrients from the soil.|Bitkiler besin öğelerini topraktan alır.|Pflanzen nehmen Nährstoffe aus dem Boden auf.
+vitamin deficiency|vitamin eksikliği|Vitaminmangel|Vitamin deficiency can cause fatigue.|Vitamin eksikliği yorgunluğa yol açabilir.|Vitaminmangel kann Müdigkeit verursachen.
+antibiotic resistance|antibiyotik direnci|Antibiotikaresistenz|Antibiotic resistance threatens public health.|Antibiyotik direnci halk sağlığını tehdit ediyor.|Antibiotikaresistenz bedroht die öffentliche Gesundheit.
+anesthetic|anestezik|Betäubungsmittel|The dentist gave a local anesthetic.|Dişçi lokal anestezik yaptı.|Der Zahnarzt gab eine lokale Betäubung.
+placebo effect|plasebo etkisi|Placeboeffekt|The placebo effect is well known.|Plasebo etkisi iyi bilinir.|Der Placeboeffekt ist bekannt.
+double-blind|çift kör|doppelblind|It was a double-blind trial.|Çift kör bir deneydi.|Es war eine Doppelblindstudie.
+remission|remisyon|Remission|The cancer is in remission.|Kanser remisyonda.|Der Krebs ist in Remission.
+relapse|nüks|Rückfall|He suffered a relapse after treatment.|Tedaviden sonra nüks yaşadı.|Er erlitt nach der Behandlung einen Rückfall.
+palliative care|palyatif bakım|Palliativpflege|Palliative care eases pain.|Palyatif bakım ağrıyı hafifletir.|Palliativpflege lindert Schmerzen.
+life-threatening|hayati tehlike taşıyan|lebensbedrohlich|It was a life-threatening injury.|Hayati tehlike taşıyan bir yaralanmaydı.|Es war eine lebensbedrohliche Verletzung.
+terminal illness|ölümcül hastalık|unheilbare Krankheit|He lives with a terminal illness.|Ölümcül bir hastalıkla yaşıyor.|Er lebt mit einer unheilbaren Krankheit.
+hereditary|kalıtsal|erblich|The disease is hereditary.|Hastalık kalıtsaldır.|Die Krankheit ist erblich.
+congenital|doğuştan|angeboren|He has a congenital heart defect.|Doğuştan kalp kusuru var.|Er hat einen angeborenen Herzfehler.
+malignant|kötü huylu|bösartig|The tumor was malignant.|Tümör kötü huyluydu.|Der Tumor war bösartig.
+infectious|bulaşıcı|ansteckend|It is a highly infectious disease.|Çok bulaşıcı bir hastalık.|Es ist eine hochansteckende Krankheit.
+lethal|öldürücü|tödlich|A lethal dose of the drug was found.|İlacın öldürücü dozu bulundu.|Es wurde eine tödliche Dosis des Medikaments gefunden.
+resistant|dirençli|resistent|The bacteria are resistant to antibiotics.|Bakteriler antibiyotiklere dirençli.|Die Bakterien sind resistent gegen Antibiotika.
+tolerant|hoşgörülü, toleranslı|tolerant|A tolerant society accepts differences.|Hoşgörülü toplum farklılıkları kabul eder.|Eine tolerante Gesellschaft akzeptiert Unterschiede.

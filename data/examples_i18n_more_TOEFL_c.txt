@@ -1,0 +1,62 @@
+lecture note-taking|Gutes Mitschreiben hilft beim Lernen.||
+academic integrity|Akademische Integrität wird ernst genommen.||
+peer tutoring|Peer-Tutoring hilft schwächeren Studenten.||
+study abroad|Sie plant, nächstes Jahr im Ausland zu studieren.||
+exchange program|Er nahm an einem Austauschprogramm in Spanien teil.||
+honor roll|Sie steht auf der Bestenliste.||
+thesis defense|Seine Verteidigung der Abschlussarbeit ist am Montag.||
+doctoral candidate|Die Doktorandin stellte ihre Ergebnisse vor.||
+postdoctoral|Sie hat eine Postdoc-Stelle.||
+tenure|Der Professor erhielt eine feste Anstellung.||
+sabbatical|Er hat dieses Jahr ein Forschungssemester.||
+grant proposal|Der Förderantrag wurde genehmigt.||
+funding body|Die Förderinstitution kürzte das Budget.||
+research ethics|Forschungsethik schützt die Teilnehmer.||
+informed consent|Die Teilnehmer gaben ihre informierte Einwilligung.||
+control experiment|Ein Kontrollversuch bestätigte das Ergebnis.||
+pilot study|Zuerst gab es eine Pilotstudie.||
+data collection|Die Datenerhebung dauerte sechs Monate.||
+data analysis|Die Datenanalyse zeigte ein Muster.||
+outlier|Entferne den Ausreißer aus den Daten.||
+confidence interval|Das Konfidenzintervall beträgt fünfundneunzig Prozent.||
+random sample|Sie zogen eine Zufallsstichprobe von 500 Personen.||
+sampling bias|Stichprobenverzerrung verfälschte die Ergebnisse.||
+correlation versus causation|Verwechsle nicht Korrelation und Kausalität.||
+causal relationship|Es besteht ein Kausalzusammenhang zwischen beiden.||
+independent variable|Die Zeit ist die unabhängige Variable.||
+dependent variable|Die Testpunktzahl ist die abhängige Variable.||
+null hypothesis|Wir verwarfen die Nullhypothese.||
+p-value|Der p-Wert lag unter 0,05.||
+regression analysis|Die Regressionsanalyse sagt Trends voraus.||
+per capita|Das Pro-Kopf-Einkommen hat sich verdoppelt.||
+percentage point|Die Arbeitslosigkeit sank um zwei Prozentpunkte.||
+median|Das Medianalter beträgt fünfunddreißig.||
+odds|Die Gewinnchancen sind gering.||
+approximation|Pi ist hier eine Näherung.||
+rounding|Rundungsfehler können sich summieren.||
+trigonometry|Die Trigonometrie nutzt Sinus und Kosinus.||
+exponent|Zwei zum Quadrat hat den Exponenten zwei.||
+square root|Die Quadratwurzel von neun ist drei.||
+graph theory|Die Graphentheorie hilft beim Entwerfen von Netzwerken.||
+prime number|Sieben ist eine Primzahl.||
+geometry theorem|Er bewies einen geometrischen Satz.||
+parallel lines|Parallele Linien schneiden sich nie.||
+perpendicular|Die Wand steht senkrecht zum Boden.||
+surface area|Berechne die Oberfläche des Würfels.||
+kinetic energy|Ein fahrendes Auto hat kinetische Energie.||
+potential energy|Ein angehobenes Gewicht hat potenzielle Energie.||
+thermal energy|Wärmeenergie fließt von warm nach kalt.||
+heat transfer|Wärmeübertragung geschieht auf drei Arten.||
+conduction|Metall verteilt Wärme durch Leitung.||
+convection|Konvektion bewegt warme Luft nach oben.||
+electromagnetic wave|Licht ist eine elektromagnetische Welle.||
+visible light|Sichtbares Licht hat viele Farben.||
+ultraviolet|Ultraviolette Strahlen können die Haut verbrennen.||
+infrared|Fernbedienungen nutzen Infrarot.||
+sound wave|Eine Schallwelle braucht Luft, um sich auszubreiten.||
+pitch|Die Tonhöhe ihrer Stimme ist hoch.||
+decibel|Lärm über achtzig Dezibel ist schädlich.||
+reflection|Die Spiegelung im See war perfekt.||
+refraction|Die Brechung lenkt Licht im Wasser ab.||
+prism|Ein Prisma zerlegt Licht in Farben.||
+magnification|Das Mikroskop hat eine starke Vergrößerung.||

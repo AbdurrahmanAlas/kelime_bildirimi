@@ -1,0 +1,65 @@
+conditioning|Die klassische Konditionierung wurde an Hunden gezeigt.||
+reinforcement|Positive Verstärkung fördert gutes Verhalten.||
+reflex|Der Arzt testete seinen Kniereflex.||
+short-term memory|Das Kurzzeitgedächtnis hält nur wenige Dinge.||
+long-term memory|Wiederholung bringt Fakten ins Langzeitgedächtnis.||
+cognitive development|Spielen fördert die kognitive Entwicklung.||
+self-esteem|Lob stärkt das Selbstwertgefühl von Kindern.||
+personality trait|Ehrlichkeit ist ein wertvolles Persönlichkeitsmerkmal.||
+introvert|Ein Introvertierter bevorzugt ruhige Orte.||
+extrovert|Ein Extrovertierter mag große Partys.||
+subconscious|Träume kommen aus dem Unterbewusstsein.||
+hallucination|Das Fieber verursachte Halluzinationen.||
+phobia|Sie hat eine Spinnenphobie.||
+counseling|Studenten können kostenlose Beratung bekommen.||
+conformity|Gruppendruck erhöht die Konformität.||
+obedience|Das Experiment testete den Gehorsam gegenüber Autorität.||
+intrinsic motivation|Neugier treibt die intrinsische Motivation an.||
+extrinsic motivation|Geld ist eine Form extrinsischer Motivation.||
+learning style|Jeder hat einen anderen Lernstil.||
+critical thinking|Schulen sollten kritisches Denken lehren.||
+problem solving|Problemlösung ist eine Schlüsselkompetenz.||
+brainstorming|Wir nutzten Brainstorming, um Ideen zu finden.||
+poetry|Sie schreibt in ihrer Freizeit Gedichte.||
+tone|Der Ton des Briefes war förmlich.||
+foreshadowing|Vorausdeutung erzeugt Spannung in der Geschichte.||
+concerto|Er spielte ein Klavierkonzert.||
+tempo|Das Tempo des Liedes ist schnell.||
+chord|Er lernte drei Gitarrenakkorde.||
+improvisation|Jazz beruht auf Improvisation.||
+folk music|Volksmusik erzählt die Geschichten eines Volkes.||
+language acquisition|Der Spracherwerb von Kindern verläuft schnell.||
+vocabulary building|Lesen hilft beim Wortschatzaufbau.||
+grammar rule|Jede Grammatikregel hat Ausnahmen.||
+accent|Er spricht Englisch mit türkischem Akzent.||
+sign language|Sie unterrichtet Gebärdensprache.||
+braille|Die Brailleschrift hilft blinden Menschen beim Lesen.||
+writing system|Chinesisch verwendet ein anderes Schriftsystem.||
+printing press|Die Druckerpresse verbreitete Ideen schnell.||
+topsoil|Erosion trägt den Mutterboden ab.||
+erosion control|Bäume helfen beim Erosionsschutz.||
+aquifer|Die Stadt bezieht Wasser aus einem Grundwasserleiter.||
+watershed|Das Einzugsgebiet versorgt die ganze Region.||
+groundwater|Das Grundwasser wird verschmutzt.||
+sediment|Der Fluss trägt Sediment ins Meer.||
+tectonic plates|Tektonische Platten bewegen sich langsam.||
+seismic wave|Eine Erdbebenwelle lief durch das Gestein.||
+magnitude scale|Die Magnitudenskala misst Erdbeben.||
+ash cloud|Eine Aschewolke legte die Flughäfen lahm.||
+tsunami warning|Eine Tsunamiwarnung wurde ausgegeben.||
+hurricane season|Die Hurrikansaison beginnt im Juni.||
+heat wave|Die Hitzewelle dauerte zwei Wochen.||
+cold front|Eine Kaltfront bringt Schnee.||
+atmospheric pressure|Der Luftdruck fällt vor einem Sturm.||
+particulate|Feinstaubbelastung schadet der Lunge.||
+wind farm|Ein neuer Windpark wurde vor der Küste eröffnet.||
+nuclear plant|Das Kernkraftwerk erzeugt Strom.||
+power grid|Der Sturm beschädigte das Stromnetz.||
+energy efficiency|Energieeffizienz spart Geld.||
+national park|Wir zelteten in einem Nationalpark.||
+aquaculture|Die Aquakultur liefert die Hälfte unseres Fischs.||
+crop rotation|Die Fruchtfolge hält den Boden gesund.||
+harvest yield|Die Dürre verringerte den Ernteertrag.||
+genetically modified|Gentechnisch veränderte Pflanzen sind umstritten.||
+food security|Ernährungssicherheit ist ein globales Anliegen.||
+malnutrition rate|Die Mangelernährungsrate sank.||

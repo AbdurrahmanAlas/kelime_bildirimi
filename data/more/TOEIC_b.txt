@@ -1,0 +1,73 @@
+shortlist|ön eleme listesi|engere Auswahl|She made the shortlist for the job.|İş için ön eleme listesine girdi.|Sie kam in die engere Auswahl für die Stelle.
+headhunter|yetenek avcısı|Headhunter|A headhunter called me about a position.|Bir yetenek avcısı bir pozisyon için aradı.|Ein Headhunter rief mich wegen einer Stelle an.
+layoff|işten çıkarma|Entlassung|The company announced layoffs.|Şirket işten çıkarmaları duyurdu.|Die Firma kündigte Entlassungen an.
+severance|kıdem tazminatı|Abfindung|He received a severance package.|Kıdem tazminatı aldı.|Er erhielt eine Abfindung.
+overtime pay|fazla mesai ücreti|Überstundenvergütung|Overtime pay is time and a half.|Fazla mesai ücreti bir buçuk katı.|Die Überstundenvergütung beträgt das Eineinhalbfache.
+night shift|gece vardiyası|Nachtschicht|She works the night shift.|Gece vardiyasında çalışıyor.|Sie arbeitet in der Nachtschicht.
+part-time|yarı zamanlı|Teilzeit|He has a part-time job.|Yarı zamanlı bir işi var.|Er hat einen Teilzeitjob.
+full-time|tam zamanlı|Vollzeit|She is looking for full-time work.|Tam zamanlı iş arıyor.|Sie sucht eine Vollzeitstelle.
+contractor|müteahhit, yüklenici|Auftragnehmer|The contractor finished the work on time.|Yüklenici işi zamanında bitirdi.|Der Auftragnehmer beendete die Arbeit pünktlich.
+temp agency|geçici istihdam bürosu|Zeitarbeitsfirma|A temp agency found him the job.|Geçici istihdam bürosu ona işi buldu.|Eine Zeitarbeitsfirma fand ihm die Stelle.
+trainee|stajyer, eğitim gören|Auszubildender|The trainee shadows the senior engineer.|Stajyer kıdemli mühendisi gölgeler.|Der Auszubildende begleitet den leitenden Ingenieur.
+intern|stajyer|Praktikant|The intern made the coffee.|Stajyer kahveyi yaptı.|Der Praktikant machte den Kaffee.
+CEO|genel müdür|Geschäftsführer|The CEO spoke at the meeting.|Genel müdür toplantıda konuştu.|Der Geschäftsführer sprach bei der Sitzung.
+board of directors|yönetim kurulu|Vorstand|The board of directors approved the budget.|Yönetim kurulu bütçeyi onayladı.|Der Vorstand genehmigte das Budget.
+shareholder meeting|hissedarlar toplantısı|Aktionärsversammlung|The shareholder meeting is in April.|Hissedarlar toplantısı nisanda.|Die Aktionärsversammlung ist im April.
+annual general meeting|genel kurul toplantısı|Jahreshauptversammlung|The annual general meeting elects the board.|Genel kurul toplantısı yönetim kurulunu seçer.|Die Jahreshauptversammlung wählt den Vorstand.
+agenda item|gündem maddesi|Tagesordnungspunkt|The next agenda item is the budget.|Sıradaki gündem maddesi bütçe.|Der nächste Tagesordnungspunkt ist das Budget.
+quorum|toplantı yeter sayısı|Beschlussfähigkeit|We do not have a quorum yet.|Henüz toplantı yeter sayımız yok.|Wir sind noch nicht beschlussfähig.
+chairperson|başkan|Vorsitzender|The chairperson opened the meeting.|Başkan toplantıyı açtı.|Der Vorsitzende eröffnete die Sitzung.
+treasurer|saymanı|Schatzmeister|The treasurer reported the accounts.|Sayman hesapları sundu.|Der Schatzmeister berichtete über die Konten.
+auditor|denetçi|Prüfer|The auditor found a mistake.|Denetçi bir hata buldu.|Der Prüfer fand einen Fehler.
+analyst|analist|Analyst|A market analyst predicts growth.|Bir piyasa analisti büyüme öngörüyor.|Ein Marktanalyst sagt Wachstum voraus.
+administrator|yönetici, idareci|Verwalter|The administrator manages the system.|Yönetici sistemi yönetir.|Der Administrator verwaltet das System.
+coordinator|koordinatör|Koordinator|The event coordinator arranged everything.|Etkinlik koordinatörü her şeyi ayarladı.|Der Veranstaltungskoordinator organisierte alles.
+assistant manager|müdür yardımcısı|stellvertretender Leiter|The assistant manager handles complaints.|Müdür yardımcısı şikayetlerle ilgilenir.|Der stellvertretende Leiter bearbeitet Beschwerden.
+sales representative|satış temsilcisi|Handelsvertreter|A sales representative visited our office.|Bir satış temsilcisi ofisimizi ziyaret etti.|Ein Handelsvertreter besuchte unser Büro.
+account manager|müşteri yöneticisi|Kundenbetreuer|Your account manager will call you.|Müşteri yöneticiniz sizi arayacak.|Ihr Kundenbetreuer ruft Sie an.
+customer representative|müşteri temsilcisi|Kundenberater|Speak to a customer representative.|Bir müşteri temsilcisiyle konuşun.|Sprechen Sie mit einem Kundenberater.
+technician|teknisyen|Techniker|The technician fixed the machine.|Teknisyen makineyi tamir etti.|Der Techniker reparierte die Maschine.
+developer|geliştirici|Entwickler|The developer fixed the bug.|Geliştirici hatayı düzeltti.|Der Entwickler behob den Fehler.
+bookkeeper|defter tutan|Buchhalter (Buchführung)|The bookkeeper records all payments.|Defter tutan tüm ödemeleri kaydeder.|Der Buchhalter erfasst alle Zahlungen.
+payroll clerk|bordro memuru|Lohnbuchhalter|The payroll clerk prints the pay slips.|Bordro memuru maaş pusulalarını basar.|Der Lohnbuchhalter druckt die Gehaltsabrechnungen.
+store clerk|mağaza görevlisi|Verkäufer (Laden)|The store clerk helped me find a shirt.|Mağaza görevlisi gömlek bulmama yardım etti.|Der Verkäufer half mir, ein Hemd zu finden.
+shop assistant|tezgahtar|Verkaufshilfe|The shop assistant was very friendly.|Tezgahtar çok güler yüzlüydü.|Die Verkaufshilfe war sehr freundlich.
+warehouse worker|depo çalışanı|Lagerarbeiter|The warehouse worker loaded the boxes.|Depo çalışanı kutuları yükledi.|Der Lagerarbeiter lud die Kisten ein.
+loading dock|yükleme rampası|Laderampe|The truck is at the loading dock.|Kamyon yükleme rampasında.|Der Lastwagen steht an der Laderampe.
+delivery truck|teslimat kamyonu|Lieferwagen|The delivery truck arrives at noon.|Teslimat kamyonu öğlen gelir.|Der Lieferwagen kommt mittags an.
+courier service|kurye hizmeti|Kurierdienst|Use a courier service for urgent parcels.|Acil paketler için kurye hizmeti kullan.|Nutze einen Kurierdienst für dringende Pakete.
+express delivery|hızlı teslimat|Expresslieferung|Express delivery costs extra.|Hızlı teslimat ek ücretlidir.|Die Expresslieferung kostet extra.
+overnight shipping|ertesi gün gönderim|Übernachtversand|Choose overnight shipping for tomorrow.|Yarın için ertesi gün gönderimi seç.|Wähle Übernachtversand für morgen.
+freight|yük taşımacılığı|Fracht|The freight arrives by train.|Yük trenle gelir.|Die Fracht kommt mit dem Zug an.
+customs clearance|gümrük işlemi|Zollabfertigung|Customs clearance took two days.|Gümrük işlemi iki gün sürdü.|Die Zollabfertigung dauerte zwei Tage.
+import duty|ithalat vergisi|Einfuhrzoll|Import duty applies to this product.|Bu ürüne ithalat vergisi uygulanır.|Auf dieses Produkt wird Einfuhrzoll erhoben.
+export license|ihracat lisansı|Exportlizenz|We need an export license.|İhracat lisansına ihtiyacımız var.|Wir brauchen eine Exportlizenz.
+trade agreement|ticaret anlaşması|Handelsabkommen|The trade agreement lowers tariffs.|Ticaret anlaşması tarifeleri düşürür.|Das Handelsabkommen senkt die Zölle.
+tariff barrier|gümrük engeli|Zollschranke|Tariff barriers hurt small exporters.|Gümrük engelleri küçük ihracatçılara zarar verir.|Zollschranken schaden kleinen Exporteuren.
+relocation|taşınma, yer değiştirme|Umzug (Versetzung)|The company offered relocation support.|Şirket taşınma desteği sundu.|Die Firma bot Umzugsunterstützung an.
+moving company|nakliye şirketi|Umzugsfirma|A moving company carried our furniture.|Bir nakliye şirketi mobilyalarımızı taşıdı.|Eine Umzugsfirma trug unsere Möbel.
+lease agreement|kira sözleşmesi|Mietvertrag|Sign the lease agreement today.|Kira sözleşmesini bugün imzala.|Unterschreibe den Mietvertrag heute.
+rent increase|kira artışı|Mieterhöhung|The landlord announced a rent increase.|Ev sahibi kira artışı duyurdu.|Der Vermieter kündigte eine Mieterhöhung an.
+security deposit|güvence bedeli|Kaution (Miete)|The security deposit is one month's rent.|Güvence bedeli bir aylık kira.|Die Kaution beträgt eine Monatsmiete.
+utility bill|fatura (elektrik, su)|Nebenkostenabrechnung|The utility bill arrived today.|Fatura bugün geldi.|Die Nebenkostenabrechnung kam heute an.
+maintenance request|bakım talebi|Wartungsanfrage|Submit a maintenance request online.|Bakım talebini çevrimiçi gönder.|Reiche die Wartungsanfrage online ein.
+repair service|tamir hizmeti|Reparaturdienst|Call the repair service for the dishwasher.|Bulaşık makinesi için tamir hizmetini ara.|Ruf den Reparaturdienst für den Geschirrspüler an.
+plumbing|tesisat|Sanitärinstallation|The plumbing needs repair.|Tesisatın onarıma ihtiyacı var.|Die Sanitärinstallation muss repariert werden.
+electrician service|elektrikçi hizmeti|Elektrikerdienst|We booked an electrician service.|Elektrikçi hizmeti ayarladık.|Wir haben einen Elektrikerdienst gebucht.
+construction site|inşaat alanı|Baustelle|Wear a helmet on the construction site.|İnşaat alanında kask tak.|Trage auf der Baustelle einen Helm.
+building permit|yapı ruhsatı|Baugenehmigung|They applied for a building permit.|Yapı ruhsatı için başvurdular.|Sie beantragten eine Baugenehmigung.
+floor plan|kat planı|Grundriss|The floor plan shows four rooms.|Kat planı dört oda gösteriyor.|Der Grundriss zeigt vier Zimmer.
+architect firm|mimarlık ofisi|Architekturbüro|An architect firm designed the museum.|Bir mimarlık ofisi müzeyi tasarladı.|Ein Architekturbüro entwarf das Museum.
+property tax|emlak vergisi|Grundsteuer|Property tax is due in July.|Emlak vergisi temmuzda ödenir.|Die Grundsteuer ist im Juli fällig.
+mortgage payment|konut kredisi taksiti|Hypothekenzahlung|The monthly mortgage payment is high.|Aylık konut kredisi taksiti yüksek.|Die monatliche Hypothekenzahlung ist hoch.
+appraisal value|ekspertiz değeri|Schätzwert|The appraisal value is higher than the price.|Ekspertiz değeri fiyattan yüksek.|Der Schätzwert liegt über dem Preis.
+listing|ilan|Inserat|The listing includes photos.|İlan fotoğrafları içeriyor.|Das Inserat enthält Fotos.
+open house|açık ev günü|Tag der offenen Tür (Immobilie)|There is an open house on Sunday.|Pazar günü açık ev günü var.|Am Sonntag gibt es eine Hausbesichtigung.
+vacancy rate|boşluk oranı|Leerstandsquote|The vacancy rate fell in the city.|Şehirde boşluk oranı düştü.|Die Leerstandsquote in der Stadt sank.
+parking permit|park izni|Parkausweis|You need a parking permit here.|Burada park izni gerekiyor.|Sie brauchen hier einen Parkausweis.
+public notice|resmi duyuru|öffentliche Bekanntmachung|A public notice was posted on the door.|Kapıya resmi bir duyuru asıldı.|Eine öffentliche Bekanntmachung hing an der Tür.
+city council|belediye meclisi|Stadtrat|The city council voted on the plan.|Belediye meclisi plan için oy kullandı.|Der Stadtrat stimmte über den Plan ab.
+environmental impact|çevresel etki|Umweltauswirkung|Assess the environmental impact first.|Önce çevresel etkiyi değerlendir.|Bewerte zuerst die Umweltauswirkung.
+recycling program|geri dönüşüm programı|Recyclingprogramm|The city started a recycling program.|Şehir bir geri dönüşüm programı başlattı.|Die Stadt startete ein Recyclingprogramm.
+energy saving|enerji tasarrufu|Energiesparen|Energy saving lowers the bills.|Enerji tasarrufu faturaları düşürür.|Energiesparen senkt die Rechnungen.
+waste disposal|atık bertarafı|Abfallentsorgung|Waste disposal is organized weekly.|Atık bertarafı haftalık düzenlenir.|Die Abfallentsorgung ist wöchentlich organisiert.

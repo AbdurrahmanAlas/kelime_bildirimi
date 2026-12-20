@@ -1,0 +1,110 @@
+conference call|Wir haben um zehn eine Telefonkonferenz.||
+minutes of the meeting|Bitte schick mir das Sitzungsprotokoll.||
+quarterly report|Der Quartalsbericht zeigt Wachstum.||
+annual report|Der Jahresbericht erscheint im März.||
+profit and loss|Prüfe die Gewinn- und Verlustrechnung.||
+budget forecast|Die Budgetprognose ist optimistisch.||
+expense report|Reiche deine Spesenabrechnung bis Freitag ein.||
+reimbursement|Du bekommst eine Kostenerstattung für das Taxi.||
+delivery date|Wie lautet der Liefertermin?||
+shipping address|Gib deine Lieferadresse ein.||
+tracking number|Ich schicke dir die Sendungsnummer.||
+inventory|Wir machen jeden Monat Inventur.||
+stock level|Prüfe den Lagerbestand vor der Bestellung.||
+out of stock|Dieser Artikel ist nicht vorrätig.||
+back order|Der Artikel ist nachbestellt.||
+supplier|Unser Lieferant hat die Preise erhöht.||
+vendor|Wir haben unseren Softwareanbieter gewechselt.||
+contract renewal|Die Vertragsverlängerung steht im Juni an.||
+terms and conditions|Lies zuerst die Geschäftsbedingungen.||
+warranty period|Die Garantiezeit beträgt zwei Jahre.||
+return policy|Wie ist Ihr Rückgaberecht?||
+help desk|Rufen Sie den Helpdesk an.||
+complaint handling|Das Beschwerdemanagement muss schnell sein.||
+service charge|Eine Servicegebühr wird zur Rechnung addiert.||
+discount code|Gib den Rabattcode an der Kasse ein.||
+bulk order|Bei Großbestellungen erhalten wir Rabatt.||
+wholesale|Sie kaufen zu Großhandelspreisen.||
+retail price|Der Verkaufspreis beträgt dreißig Euro.||
+price list|Schick mir deine aktuelle Preisliste.||
+quotation|Wir brauchen einen Kostenvoranschlag für die Reparaturen.||
+deliverable|Das erste Arbeitsergebnis ist im Mai fällig.||
+stakeholder|Alle Stakeholder nahmen an der Sitzung teil.||
+department head|Der Abteilungsleiter genehmigte den Plan.||
+job vacancy|Es gibt eine offene Stelle im Vertrieb.||
+résumé|Füge deinen Lebenslauf der E-Mail bei.||
+reference check|Sie führten eine Referenzprüfung durch.||
+probation period|Die Probezeit beträgt drei Monate.||
+salary negotiation|Bereite dich auf die Gehaltsverhandlung vor.||
+pay raise|Sie bat um eine Gehaltserhöhung.||
+benefits package|Die Sozialleistungen umfassen eine Versicherung.||
+paid leave|Mitarbeiter erhalten zwanzig Tage bezahlten Urlaub.||
+parental leave|Er nahm nach der Geburt Elternzeit.||
+business trip|Nächste Woche bin ich auf Geschäftsreise.||
+travel itinerary|Bitte prüfe deinen Reiseplan.||
+connecting flight|Ich habe meinen Anschlussflug verpasst.||
+flight delay|Eine Flugverspätung ruinierte unseren Zeitplan.||
+booking confirmation|Drucke die Buchungsbestätigung aus.||
+car rental|Die Autovermietung ist am Flughafen billiger.||
+hotel reservation|Ich habe eine Hotelreservierung für drei Nächte gemacht.||
+room service|Wir bestellten das Frühstück beim Zimmerservice.||
+conference room|Der Konferenzraum ist bis mittags gebucht.||
+photocopier|Dem Kopierer ist das Papier ausgegangen.||
+stationery|Bestelle mehr Schreibwaren für das Büro.||
+filing cabinet|Die Verträge liegen im Aktenschrank.||
+office supplies|Uns ist das Büromaterial ausgegangen.||
+memo|Sie schickte allen Mitarbeitern eine interne Mitteilung.||
+email attachment|Öffne den E-Mail-Anhang.||
+voicemail|Er hinterließ eine Nachricht auf der Mailbox.||
+extension number|Wie lautet Ihre Durchwahl?||
+switchboard|Die Telefonzentrale verband meinen Anruf.||
+receptionist desk|Melde dich am Empfangstresen an.||
+visitor badge|Trage immer deinen Besucherausweis.||
+security check|Am Eingang gibt es eine Sicherheitskontrolle.||
+dress code|Die Kleiderordnung ist Business Casual.||
+team building|Am Freitag haben wir einen Teambuilding-Tag.||
+training session|Eine Schulung beginnt um zwei.||
+workshop|Sie leitet einen Schreibworkshop.||
+seminar registration|Die Seminaranmeldung endet morgen.||
+trade fair|Wir besuchen die Messe in Berlin.||
+exhibition booth|Unser Messestand ist in der Nähe des Eingangs.||
+press release|Das Unternehmen gab eine Pressemitteilung heraus.||
+social media campaign|Die Social-Media-Kampagne ging viral.||
+customer feedback|Kundenfeedback hilft uns, besser zu werden.||
+satisfaction survey|Bitte füllen Sie die Zufriedenheitsumfrage aus.||
+loyalty program|Nehmen Sie an unserem Treueprogramm teil.||
+free trial|Starte heute deine kostenlose Testphase.||
+subscription|Kündige dein Abonnement jederzeit.||
+renewal notice|Wir schickten einen Verlängerungshinweis per Post.||
+late fee|Nach dem Fälligkeitsdatum fällt eine Mahngebühr an.||
+overdue payment|Bitte begleichen Sie den überfälligen Betrag.||
+payment terms|Die Zahlungsbedingungen betragen dreißig Tage.||
+loan application|Sein Kreditantrag wurde genehmigt.||
+interest payment|Die Zinszahlung ist monatlich fällig.||
+merger and acquisition|Er arbeitet im Bereich Fusionen und Übernahmen.||
+headquarters|Der Hauptsitz der Firma ist in München.||
+branch office|Wir haben eine Zweigstelle in Izmir eröffnet.||
+franchise owner|Der Franchisenehmer schult neue Mitarbeiter.||
+brand loyalty|Qualität schafft Markentreue.||
+consumer behavior|Das Konsumentenverhalten ändert sich mit Trends.||
+advertising campaign|Die Werbekampagne startet im Mai.||
+pricing strategy|Eine kluge Preisstrategie steigert den Umsatz.||
+product launch|Die Produkteinführung ist nächste Woche.||
+competitive advantage|Geschwindigkeit ist unser Wettbewerbsvorteil.||
+supply chain|Die Lieferkette wurde gestört.||
+outsourcing|Outsourcing senkte unsere Kosten.||
+mass production|Die Massenproduktion senkte den Preis.||
+assembly line|Arbeiter stehen am Fließband.||
+labor union|Die Gewerkschaft berief eine Versammlung ein.||
+break-even point|Im Juni erreichen wir die Gewinnschwelle.||
+depreciation|Die Abschreibung mindert den Wert der Ausrüstung.||
+inflation rate|Die Inflationsrate erreichte fünf Prozent.||
+stock market crash|Der Börsencrash schockierte die Anleger.||
+mutual fund|Sie investiert in einen Investmentfonds.||
+tax bracket|Er rutschte in eine höhere Steuerklasse.||
+tax evasion|Steuerhinterziehung ist eine Straftat.||
+firewall|Die Firewall blockierte den Angriff.||
+cybersecurity|Cybersicherheit hat Priorität.||
+data breach|Das Datenleck legte tausende Konten offen.||
+cloud storage|Speichere die Datei im Cloud-Speicher.||
+wireless network|Verbinde dich mit dem WLAN-Netzwerk.||

@@ -67,7 +67,7 @@ export function RewardCard({ pro }: { pro: boolean }) {
       <Text style={{ color: C.muted, fontSize: 13, marginTop: 4 }}>
         {full ? 'En fazla süredesin. Süre azalınca tekrar izleyebilirsin.'
           : left > 0 ? `Bir reklam daha izle, ${REWARD_HOURS} saat daha ekle (en fazla ${MAX_HOURS} saat).`
-          : busy ? 'Reklam yükleniyor...' : 'B1-C2, YDS, IELTS ve günlük konuşma açılır, reklam çıkmaz. Bildirim ve widget da yeni kelimelerle gelir.'}
+          : busy ? 'Reklam yükleniyor...' : 'B1-C2, YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca sınavları ve günlük konuşma açılır, reklam çıkmaz. Bildirim ve widget da yeni kelimelerle gelir.'}
       </Text>
     </Pressable>
   );
