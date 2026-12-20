@@ -24,7 +24,8 @@ import { Library } from './src/screens/Library';
 import { Learn } from './src/screens/Learn';
 import { Journey } from './src/screens/Journey';
 import { Segmented } from './src/ui';
-import { loadProgress } from './src/progress';
+import { getProgress, loadProgress, setProgressListener } from './src/progress';
+import { scheduleStreakReminders } from './src/streak';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
 
@@ -135,7 +136,8 @@ function Main() {
       setSt(v);
       setReady(true);
       readyRef.current = true;
-      loadProgress();
+      loadProgress().then(() => scheduleStreakReminders(stRef.current));
+      setProgressListener(() => { scheduleStreakReminders(stRef.current); });
       await refreshWidgets(v);
       await rescheduleAll(v);
       await refreshStatus();
@@ -146,6 +148,7 @@ function Main() {
       if (a !== 'active') return;
       refreshStatus();
       recheck();
+      if (readyRef.current) scheduleStreakReminders(stRef.current);
       // Uygulama açılınca widget da güncel kelimeyle yenilenir
       if (readyRef.current) { refreshWidgets(stRef.current); applyRemote(); }
     });
@@ -183,6 +186,7 @@ function Main() {
     // Widget hemen güncellenir; yavaş olan bildirim planlaması arkasından, hata verse bile widget etkilenmez.
     await refreshWidgets(next);
     if (needsReschedule(before, next)) await rescheduleAll(next);
+    if (patch.streakReminder !== undefined || patch.reminderHour !== undefined || patch.enabled) await scheduleStreakReminders(next);
     await refreshStatus();
   }, [refreshStatus]);
 

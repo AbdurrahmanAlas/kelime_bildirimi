@@ -7,7 +7,7 @@ import { freeTotal, getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
 import { keepAliveIsOn, keepAliveSet, keepAliveSupported } from '../../modules/keepalive';
 import { openAutoStartSettings, openBatterySaverSettings, openBatterySettings } from '../battery';
-import { Card, ScreenHeader } from '../ui';
+import { Card, ScreenHeader, Stepper } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
 import { AdBanner } from '../ads';
@@ -28,7 +28,7 @@ Kelime Pop, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
 
-export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
+export function More({ st, t, update, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const trialLeft = useTrialLeft();
   const realPro = pro && trialLeft === 0;
   const [showPrivacy, setShowPrivacy] = useState(false);
@@ -72,6 +72,25 @@ export function More({ st, t, pro, granted, count, onTest, prices, onBuyLifetime
             </Pressable>
           </View>
         )}
+      </Card>
+
+      <Card icon="flame" title="Seri hatırlatması" hint="Günlük hedefini yapmadıysan akşam bir bildirim gelir. Hedefi tamamlayınca o günün bildirimi gelmez.">
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <Text style={s.statusText}>{st.streakReminder ? `Açık · her gün ${String(st.reminderHour).padStart(2, '0')}:00` : 'Kapalı'}</Text>
+          <Switch value={st.streakReminder} onValueChange={(streakReminder) => update({ streakReminder })} trackColor={{ true: t.accent }} />
+        </View>
+        {st.streakReminder && (
+          <View style={{ marginTop: 12 }}>
+            <Stepper label="Hatırlatma saati" valueText={`${String(st.reminderHour).padStart(2, '0')}:00`}
+              onMinus={() => update({ reminderHour: Math.max(8, st.reminderHour - 1) })} onPlus={() => update({ reminderHour: Math.min(23, st.reminderHour + 1) })} />
+          </View>
+        )}
+      </Card>
+      <Card icon="volume-high" title="Sesli okuma" hint="Kartlarda ve quizde 🔊 düğmesiyle kelimeyi dinle. Telefonun kendi ses motoru kullanılır, internet gerekmez. Dil paketi yüklü değilse Android ayarlarından 'Metin okuma' bölümünden indirebilirsin.">
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <Text style={s.statusText}>Kartlarda otomatik oku</Text>
+          <Switch value={st.autoSpeak} onValueChange={(autoSpeak) => update({ autoSpeak })} trackColor={{ true: t.accent }} />
+        </View>
       </Card>
 
       {keepAliveSupported && (

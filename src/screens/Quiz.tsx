@@ -4,7 +4,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level, exampleFor, emojiPrefix } from '../words';
 import { isFreeLevel } from '../entitlement';
-import { Card, Chip, Row, ScreenHeader } from '../ui';
+import { Card, Chip, Row, ScreenHeader, SpeakButton } from '../ui';
+import { speak } from '../speech';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
 import { recordQuiz } from '../progress';
@@ -205,6 +206,7 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
         <View style={s.qCard}>
           <Text style={s.qLang}>{flag(q.from)} {langName(q.from)}</Text>
           <Text style={s.qText}>{emojiPrefix(q.word, st.showEmoji)}{q.prompt}</Text>
+          <SpeakButton onPress={() => speak(q.prompt, q.from)} accent={t.accent} size={40} />
           <Text style={s.qHint}>{flag(q.to)} {langName(q.to)} karşılığı hangisi?</Text>
         </View>
         <View style={{ gap: 10 }}>

@@ -14,6 +14,8 @@ import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
 import { levelFor, useProgress } from '../progress';
+import { speakAll } from '../speech';
+import { SpeakButton } from '../ui';
 
 export type Tab = 'home' | 'content' | 'look' | 'words' | 'quiz' | 'learn' | 'journey' | 'more';
 
@@ -78,6 +80,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         {st.langs.slice(1).map((l) => (
           <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
         ))}
+        {w ? <View style={{ marginTop: 12, alignSelf: 'flex-start' }}><SpeakButton size={40} onPress={() => speakAll(st.langs.map((l) => ({ text: tx(w, l), lang: l })))} /></View> : null}
         {st.showExamples && w && exampleFor(w) ? (
           <View style={h.heroExamples}>
             {exampleLangs(st.langs, exampleFor(w)!).map((l) => (

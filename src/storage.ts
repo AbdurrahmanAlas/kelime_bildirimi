@@ -32,6 +32,9 @@ export type Settings = {
   showLines: boolean;     // tablo çizgileri
   showEmoji: boolean;     // kelimenin başında emoji (varsa)
   align: 'left' | 'center';
+  streakReminder: boolean; // günlük hedef/seri hatırlatma bildirimi
+  reminderHour: number;    // hatırlatma saati
+  autoSpeak: boolean;      // kartlarda kelimeyi otomatik oku
   dataVersion?: number;   // veri/ayar geçişleri için
   seed?: number;          // cihaza özel karıştırma tohumu
   onboarded?: boolean;    // ilk açılış sihirbazı tamamlandı mı
@@ -64,6 +67,9 @@ export const DEFAULTS: Settings = {
   showLines: true,
   showEmoji: true,
   align: 'center',
+  streakReminder: true,
+  reminderHour: 20,
+  autoSpeak: false,
   dataVersion: 4,
   onboarded: false,
 };

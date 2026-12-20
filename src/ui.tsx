@@ -142,3 +142,12 @@ export const u = StyleSheet.create({
   swatch: { width: 36, height: 36, borderRadius: 18, borderWidth: 2, borderColor: 'rgba(255,255,255,0.25)' },
   swatchOn: { borderColor: '#fff', transform: [{ scale: 1.12 }] },
 });
+
+/** Küçük "dinle" düğmesi. */
+export function SpeakButton({ onPress, accent, size = 36 }: { onPress: () => void; accent?: string; size?: number }) {
+  return (
+    <Pressable onPress={onPress} hitSlop={10} style={{ width: size, height: size, borderRadius: size / 2, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: accent ?? 'rgba(255,255,255,0.25)' }}>
+      <Ionicons name="volume-high" size={size * 0.55} color="#fff" />
+    </Pressable>
+  );
+}

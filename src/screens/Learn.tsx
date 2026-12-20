@@ -1,10 +1,11 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level, Word, emojiPrefix, exampleFor, exampleLangs, tx } from '../words';
 import { isFreeLevel } from '../entitlement';
-import { Card, Chip, Row, ScreenHeader, Segmented } from '../ui';
+import { Card, Chip, Row, ScreenHeader, Segmented, SpeakButton } from '../ui';
+import { speak } from '../speech';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
 import { Quiz } from './Quiz';
@@ -26,7 +27,7 @@ export function Learn(props: ScreenProps) {
 
 type Phase = 'menu' | 'play' | 'end';
 
-function Cards({ st, t, pro, onBuy }: ScreenProps) {
+function Cards({ st, t, update, pro, onBuy }: ScreenProps) {
   const [phase, setPhase] = useState<Phase>('menu');
   const [lv, setLv] = useState<Level | 'ALL'>('ALL');
   const [deck, setDeck] = useState<Word[]>([]);
@@ -47,6 +48,9 @@ function Cards({ st, t, pro, onBuy }: ScreenProps) {
     setTaste(isTaste); setI(0); setKnown([]); setAgain([]); setFlipped(false); flip.setValue(0); setXp(0);
     setPhase('play');
   };
+  useEffect(() => {
+    if (phase === 'play' && st.autoSpeak && deck[i]) speak(tx(deck[i], a), a);
+  }, [phase, i]);
   const doFlip = () => {
     const to = flipped ? 0 : 1;
     setFlipped(!flipped);
@@ -123,12 +127,13 @@ function Cards({ st, t, pro, onBuy }: ScreenProps) {
       <Pressable onPress={doFlip} style={{ marginTop: 18 }}>
         <Animated.View style={[s.flash, { transform: [{ scale: flip.interpolate({ inputRange: [0, 0.5, 1], outputRange: [1, 0.94, 1] }) }] }]}>
           <Text style={s.fLang}>{LANGS.find((x) => x.code === a)?.flag} {LANGS.find((x) => x.code === a)?.name}</Text>
+          <View style={{ marginTop: 10 }}><SpeakButton onPress={() => speak(tx(w, a), a)} accent={t.accent} size={42} /></View>
           <Text style={[s.fWord, { color: langColor(st, a) }]}>{emojiPrefix(w, st.showEmoji)}{tx(w, a)}</Text>
           {!flipped && <Text style={s.fHint}>Çevirmek için dokun 👆</Text>}
           {flipped && (
             <View style={{ marginTop: 16, alignItems: 'center', gap: 6 }}>
               {others.map((l: Lang) => (
-                <Text key={l} style={[s.fAns, { color: langColor(st, l) }]}>{tx(w, l)}</Text>
+                <Pressable key={l} onPress={() => speak(tx(w, l), l)}><Text style={[s.fAns, { color: langColor(st, l) }]}>{tx(w, l)} 🔊</Text></Pressable>
               ))}
               {ex && st.showExamples ? (
                 <View style={s.fEx}>

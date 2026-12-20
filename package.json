@@ -11,6 +11,7 @@
     "expo-iap": "^6.7.0",
     "expo-linear-gradient": "~58.0.4",
     "expo-notifications": "^58.1.10",
+    "expo-speech": "~58.0.4",
     "expo-status-bar": "~58.0.5",
     "expo-system-ui": "~58.0.7",
     "react": "19.3.0",

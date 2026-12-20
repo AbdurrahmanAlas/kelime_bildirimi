@@ -35,7 +35,10 @@ export async function loadProgress(now = new Date()): Promise<Progress> {
 }
 export const getProgress = () => cur;
 
-async function save() { try { await AsyncStorage.setItem(KEY, JSON.stringify(cur)); } catch {} emit(); }
+let listener: (() => void) | null = null;
+/** İlerleme değişince çağrılır (seri hatırlatmasını yeniden planlamak için). */
+export function setProgressListener(f: (() => void) | null) { listener = f; }
+async function save() { try { await AsyncStorage.setItem(KEY, JSON.stringify(cur)); } catch {} emit(); try { listener?.(); } catch {} }
 
 /** XP verir ve bugünü "etkin gün" yapar (seri artar). */
 export async function addXp(n: number, now = new Date()): Promise<{ levelUp: boolean; goalReached: boolean }> {
@@ -121,4 +124,25 @@ export function useProgress(): Progress {
     return () => { on = false; subs.delete(f); };
   }, []);
   return p;
+}
+
+// ---- Seri hatırlatma planı (saf fonksiyon; bildirimi streak.ts planlar)
+export type Reminder = { date: Date; title: string; body: string };
+export function reminderPlan(now: Date, hour: number, p: Pick<Progress, 'todayXp' | 'goal' | 'streak' | 'lastDay'>, days = 4): Reminder[] {
+  const out: Reminder[] = [];
+  const today = dayKey(now);
+  const doneToday = p.todayXp >= p.goal || p.lastDay === today;
+  for (let k = 0; k < days; k++) {
+    const d = new Date(now); d.setDate(d.getDate() + k); d.setHours(hour, 0, 0, 0);
+    if (d.getTime() <= now.getTime() + 60000) continue;
+    if (k === 0 && doneToday) continue;
+    let title: string, body: string;
+    if (k === 0 && p.streak > 0) { title = `🔥 ${p.streak} günlük serin tehlikede!`; body = 'Bugün sadece 2 dakika ayır, serin bozulmasın.'; }
+    else if (k === 0) { title = '📚 Bugünkü hedefin seni bekliyor'; body = 'Birkaç kart ya da bir quiz yeter. Hadi başla!'; }
+    else if (k === 1 && doneToday && p.streak > 0) { title = `🔥 ${p.streak + 1}. güne hazır mısın?`; body = 'Serini sürdür: bugünün kelimeleri hazır.'; }
+    else if (k === 1) { title = '🌱 Seni özledik'; body = 'Bugün 2 dakikanı ver, yeniden başlayalım.'; }
+    else { title = '👋 Kelimeler seni bekliyor'; body = 'Her gün biraz, büyük fark. Bugün bir tur oyna!'; }
+    out.push({ date: d, title, body });
+  }
+  return out;
 }

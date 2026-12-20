@@ -68,7 +68,10 @@ export function formatWord(w: Word, s: Settings) {
 }
 
 async function doReschedule(s: Settings) {
-  await Notifications.cancelAllScheduledNotificationsAsync();
+  // Seri hatırlatmaları ('streak-' ile başlar) ayrı yönetilir; onlara dokunulmaz
+  for (const n of await Notifications.getAllScheduledNotificationsAsync()) {
+    if (!n.identifier.startsWith('streak-')) await Notifications.cancelScheduledNotificationAsync(n.identifier);
+  }
   if (!s.enabled || s.langs.length < 2) return;
   await ensureChannel();
 
@@ -128,7 +131,7 @@ export function needsReschedule(a: Settings, b: Settings): boolean {
 }
 
 export async function scheduledCount(): Promise<number> {
-  return (await Notifications.getAllScheduledNotificationsAsync()).length;
+  return (await Notifications.getAllScheduledNotificationsAsync()).filter((n) => !n.identifier.startsWith('streak-')).length;
 }
 
 export async function sendTest(s: Settings) {

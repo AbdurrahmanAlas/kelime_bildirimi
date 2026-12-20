@@ -3,7 +3,8 @@ import { StyleSheet, Text, TextInput, View } from 'react-native';
 import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx, emojiPrefix } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
-import { Card, ScreenHeader, Segmented } from '../ui';
+import { Card, ScreenHeader, Segmented, SpeakButton } from '../ui';
+import { speakAll } from '../speech';
 import { Pressable } from 'react-native';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
@@ -63,7 +64,10 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
                 ))}
               </View>
             ) : null}
-            <Text style={s.level}>{LEVEL_SHORT[w.level]}</Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 8 }}>
+              <Text style={[s.level, { marginTop: 0 }]}>{LEVEL_SHORT[w.level]}</Text>
+              <SpeakButton size={32} onPress={() => speakAll(st.langs.map((l) => ({ text: tx(w, l), lang: l })))} />
+            </View>
           </Card>
           {(i + 1) % 25 === 0 && <AdBanner pro={pro} />}
         </React.Fragment>
