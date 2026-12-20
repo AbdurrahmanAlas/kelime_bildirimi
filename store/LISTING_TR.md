@@ -11,7 +11,7 @@ Yabancı dil kelimelerini farkında olmadan öğren. Kelime Pop, seçtiğin sık
 
 ✔ 6 dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Arapça
 ✔ İstediğin dil çiftini seç, ana dili belirle
-✔ 7200'den fazla kelime; her birinin Türkçe, İngilizce ve Almanca örnek cümlesi var (İspanyolca ve Fransızca: 1100'den fazla, Arapça: 600'den fazla kelime)
+✔ 10.800'den fazla kelime ve cümle (A1-C2, YDS, YÖKDİL, TOEFL, TOEIC, IELTS, Almanca sınavları); her birinin Türkçe, İngilizce ve Almanca örnek cümlesi var (İspanyolca ve Fransızca: 1100'den fazla, Arapça: 600'den fazla kelime)
 ✔ Sadece kelime ya da kelime + cümle: sen seç
 ✔ A1'den C2'ye her seviyede 900'den fazla kelime; ayrıca YDS ve IELTS
 ✔ 💬 Günlük konuşma: 500'den fazla hazır cümle (selamlaşma, alışveriş, yol tarifi, restoran, otel, sağlık, telefon) — açınca doğrudan konuşma cümleleri gelir; Türkçe, İngilizce, Almanca, İspanyolca ve Fransızca
