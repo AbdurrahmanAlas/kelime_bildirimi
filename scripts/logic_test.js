@@ -108,6 +108,16 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
   const fp = qz.quizPool({ ...qs0, levels: ['YDS'] }, false, 'en', 'tr');
   ok(fp.length > 0 && fp.every((w) => ent.isFreeWord(w)), 'ücretsizde quiz sadece açık kelimelerden');
   ok(qz.roundsLeft({ today: 5 }, false) === 0 && qz.roundsLeft({ today: 5 }, true) > 0, 'ücretsiz günlük tur sınırı, Pro sınırsız');
+  // seviye seçimi: her seviyede quiz, ücretsizde kilitli seviye tadımlık
+  ent.setProFlag(true);
+  for (const lv of qz.QUIZ_LEVELS) ok(qz.levelPool(lv, true, 'en', 'tr').pool.length >= 12, `Pro: ${lv} seviyesinde quiz havuzu var`);
+  ent.setProFlag(false);
+  const lk = qz.levelPool('YOKDIL', false, 'en', 'tr');
+  ok(lk.taste && lk.pool.length >= 12 && lk.pool.every((w) => w.level === 'YOKDIL'), 'ücretsizde kilitli seviye tadımlık (tüm seviyeden)');
+  const fr = qz.levelPool('A1', false, 'en', 'tr');
+  ok(!fr.taste && fr.pool.every((w) => ent.isFreeWord(w)), 'ücretsizde A1 quizi yalnızca açık kelimelerden');
+  ok(qz.buildRound(lk.pool, new Set(), 'en', 'tr', false, Math.random, qz.TASTE_SIZE).length === 5, 'tadımlık tur 5 soru');
+  ok(qz.tasteUsed({ tastes: {} }, 'TOEFL') === false, 'tadımlık henüz kullanılmadı');
   ent.setProFlag(true);
 }
 

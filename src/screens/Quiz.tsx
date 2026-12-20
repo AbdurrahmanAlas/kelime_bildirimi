@@ -2,11 +2,12 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
-import { LANGS, Lang, exampleFor, tx, emojiPrefix } from '../words';
+import { LANGS, LEVEL_SHORT, Lang, Level, exampleFor, emojiPrefix } from '../words';
+import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
-import { Question, QuizStats, buildRound, endMessage, loadQuiz, quizPool, roundsLeft, saveRound, starsFor, ROUND_SIZE } from '../quiz';
+import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE } from '../quiz';
 
 type Dir = 'ab' | 'ba' | 'mix';
 type Phase = 'menu' | 'play' | 'end';
@@ -18,6 +19,8 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
   const [stats, setStats] = useState<QuizStats | null>(null);
   const [phase, setPhase] = useState<Phase>('menu');
   const [dir, setDir] = useState<Dir>('ab');
+  const [lv, setLv] = useState<Level | 'ALL'>('ALL');
+  const [taste, setTaste] = useState(false);
   const [qs, setQs] = useState<Question[]>([]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -33,29 +36,31 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
   const a = st.langs[0], b = st.langs[1] ?? st.langs[0];
   const pairFrom = dir === 'ba' ? b : a;
   const pairTo = dir === 'ba' ? a : b;
-  const pool = quizPool(st, pro, a, b);
+  const { pool, taste: isTasteLevel } = levelPool(lv, pro, a, b);
 
   useEffect(() => { loadQuiz().then(setStats); return () => { if (timer.current) clearTimeout(timer.current); }; }, []);
 
   const left = stats ? roundsLeft(stats, pro) : 0;
-  const canPlay = pool.length >= 12 && left > 0;
+  const tasteDone = !!stats && isTasteLevel && lv !== 'ALL' && tasteUsed(stats, lv);
+  const canPlay = pool.length >= 12 && (isTasteLevel ? !tasteDone : left > 0);
 
   const start = useCallback((wordsOnly?: Question[]) => {
     if (!stats) return;
     const weak = new Set(stats.weak);
     const round = wordsOnly
       ? wordsOnly.map((q) => ({ ...q, options: q.options.slice() })) // yanlışları tekrar: aynı sorular
-      : buildRound(pool, weak, pairFrom, pairTo, dir === 'mix');
+      : buildRound(pool, weak, pairFrom, pairTo, dir === 'mix', Math.random, isTasteLevel ? TASTE_SIZE : ROUND_SIZE);
+    setTaste(isTasteLevel && !wordsOnly);
     setQs(round); setI(0); setPicked(null); setCorrect(0); setCombo(0); setWrongList([]); rightRef.current = [];
     prog.setValue(0);
     setPhase('play');
-  }, [stats, pool.length, pairFrom, pairTo, dir]);
+  }, [stats, pool.length, pairFrom, pairTo, dir, lv, isTasteLevel]);
 
   const next = (idx: number, nCorrect: number, wl: Question[]) => {
     if (idx + 1 >= qs.length) {
       setPhase('end');
       const wrongWords = wl.map((q) => q.word.en);
-      saveRound(wrongWords, rightRef.current, nCorrect).then(setStats);
+      saveRound(wrongWords, rightRef.current, nCorrect, new Date(), taste && lv !== 'ALL' ? lv : undefined).then(setStats);
       return;
     }
     setPicked(null);
@@ -97,9 +102,17 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
             {stats.weak.length ? `  ·  🌱 ${stats.weak.length} kelime tekrar bekliyor` : ''}
           </Text>
           <Pressable disabled={!canPlay} onPress={() => start()} style={[s.go, !canPlay && { opacity: 0.5 }]}>
-            <Text style={s.goText}>{left > 0 ? 'Başla  ▶' : 'Bugünlük bitti'}</Text>
+            <Text style={s.goText}>{isTasteLevel ? (tasteDone ? 'Tadımlık bugün bitti' : 'Tadımlık dene  ▶') : left > 0 ? 'Başla  ▶' : 'Bugünlük bitti'}</Text>
           </Pressable>
         </LinearGradient>
+        <Card title="Seviye" hint={isTasteLevel ? '🔒 Bu seviyenin tamamı Pro ile açılır. Her gün 5 soruluk ücretsiz tadımlık oynayabilirsin.' : 'Hangi seviyeden soru gelsin?'}>
+          <Row cols={3}>
+            <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
+            {QUIZ_LEVELS.map((x) => (
+              <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />
+            ))}
+          </Row>
+        </Card>
         {!sameLang && (
           <Card title="Soru yönü" hint={`${flag(a)} ${langName(a)}  ⇄  ${flag(b)} ${langName(b)}`}>
             <Row cols={3}>
@@ -110,11 +123,11 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
           </Card>
         )}
         <Card title="Nasıl çalışır?" icon="sparkles">
-          <Text style={s.tip}>• Kelimeler İçerik sekmesinde seçtiğin seviyelerden gelir.</Text>
+          <Text style={s.tip}>• Yukarıdan istediğin seviyeyi seç, hepsinde quiz var.</Text>
           <Text style={s.tip}>• Yanlış bildiklerin 🌱 listeye girer ve sonraki turlarda daha sık karşına çıkar.</Text>
           <Text style={s.tip}>• Doğru bilince listeden çıkar. Yani zamanla sadece zorlandıklarını çalışırsın.</Text>
         </Card>
-        {!pro && (
+        {!pro && !isTasteLevel && (
           <Pressable onPress={left > 0 ? undefined : onBuy} style={s.quota}>
             <Text style={s.quotaText}>
               {left > 0 ? `Bugün ${left} tur hakkın var` : 'Bugünkü ücretsiz turların bitti. Yarın yenilenir.'}
@@ -155,9 +168,13 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
           {wrongList.length > 0 && (
             <Pressable onPress={() => start(wrongList)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>🌱 Yanlışları tekrar çöz</Text></Pressable>
           )}
-          <Pressable disabled={left2 === 0} onPress={() => start()} style={[s.btn, s.btnGhost, left2 === 0 && { opacity: 0.5 }]}>
-            <Text style={s.btnText}>{left2 > 0 ? 'Yeni tur' : 'Bugünlük bitti'}</Text>
-          </Pressable>
+          {taste ? (
+            <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable>
+          ) : (
+            <Pressable disabled={left2 === 0} onPress={() => start()} style={[s.btn, s.btnGhost, left2 === 0 && { opacity: 0.5 }]}>
+              <Text style={s.btnText}>{left2 > 0 ? 'Yeni tur' : 'Bugünlük bitti'}</Text>
+            </Pressable>
+          )}
           <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
           {!pro && left2 === 0 && <Pressable onPress={onBuy} style={s.link}><Text style={[s.linkText, { color: '#fff' }]}>💎 Pro ile sınırsız oyna</Text></Pressable>}
         </View>
