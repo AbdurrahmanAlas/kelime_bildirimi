@@ -9,18 +9,19 @@ import { speak } from '../speech';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
 import { Quiz } from './Quiz';
+import { PuzzleGame } from './Puzzle';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 
 /** "Öğren" sekmesi: Kartlar (çevir ve tekrar et) ve Quiz (sınav). */
 export function Learn(props: ScreenProps) {
-  const [mode, setMode] = useState<'cards' | 'quiz'>('cards');
+  const [mode, setMode] = useState<'cards' | 'quiz' | 'puzzle'>('cards');
   return (
     <>
       <View style={{ marginBottom: 14 }}>
-        <Segmented accent={props.t.accent} value={mode} onChange={setMode} options={[{ id: 'cards', label: '🃏 Kartlar' }, { id: 'quiz', label: '🎯 Quiz' }]} />
+        <Segmented accent={props.t.accent} value={mode} onChange={setMode} options={[{ id: 'cards', label: '🃏 Kartlar' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
       </View>
-      {mode === 'cards' ? <Cards {...props} /> : <Quiz {...props} />}
+      {mode === 'cards' ? <Cards {...props} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
     </>
   );
 }

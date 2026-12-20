@@ -284,6 +284,37 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ent.getFree('A1') === 150 && ent.getFree('A2') === 100, 'hiç ayar yoksa varsayılan A1 150, A2 100');
   }
 
+  // ---- kelime bulmaca
+  {
+    const pz = load(ROOT + '/src/puzzle.ts');
+    const rnd = pz.seeded(42);
+    const pool = WORDS.filter((w) => w.level === 'B1' && w.en && w.tr);
+    for (const d of pz.DIFFS) {
+      const p = pz.generate(pool, 'en', 'tr', d.id, 'B1', pz.seeded(7));
+      ok(p && p.words.length >= Math.max(4, d.words - 2), `bulmaca ${d.id}: yeterli kelime yerleşti`);
+      if (!p) continue;
+      ok(p.grid.length === d.size && p.grid.every((r) => r.length === d.size && r.every((c) => c)), `bulmaca ${d.id}: ızgara tam dolu`);
+      ok(p.words.every((w) => w.cells.map(([r, c]) => p.grid[r][c]).join('') === w.text), `bulmaca ${d.id}: kelimeler ızgarada yazıldığı gibi duruyor`);
+      const found = new Set();
+      ok(p.words.every((w, i) => pz.matchPath(p, w.cells, found) === i), `bulmaca ${d.id}: yol eşleşmesi kelimeyi buluyor`);
+      ok(pz.matchPath(p, [...p.words[0].cells].reverse(), found) === 0, `bulmaca ${d.id}: tersten seçim de geçerli`);
+    }
+    const a = pz.generate(pool, 'en', 'tr', 'mid', 'B1', pz.seeded(pz.seedOf('2026-1-1')));
+    const b = pz.generate(pool, 'en', 'tr', 'mid', 'B1', pz.seeded(pz.seedOf('2026-1-1')));
+    ok(JSON.stringify(a.grid) === JSON.stringify(b.grid), 'günün bulmacası aynı tohumla aynı');
+    ok(pz.norm('çiçek ışık', 'tr') === 'ÇİÇEK IŞIK' && pz.norm('Café', 'fr') === 'CAFE' && pz.norm('Straße', 'de') === 'STRASSE', 'harf normalleştirme');
+    const sp = pz.snapPath(8, [2, 2], [2, 6]);
+    ok(sp.length === 5 && sp[4][1] === 6, 'snapPath yatay');
+    ok(pz.snapPath(8, [2, 2], [5, 5]).length === 4, 'snapPath çapraz');
+    ok(pz.starsForPuzzle(0) === 3 && pz.starsForPuzzle(2) === 2 && pz.starsForPuzzle(5) === 1, 'bulmaca yıldızları');
+    const pr2 = load(ROOT + '/src/progress.ts');
+    const xb = pr2.getProgress().xp;
+    await pr2.recordPuzzle(['apple'], 40);
+    ok(pr2.getProgress().xp === xb + 40 && pr2.getProgress().puzzles >= 1, 'bulmaca XP ve sayaç');
+    const ss = await pz.savePuzzle({ stars: 3, daily: false, diff: 'easy' });
+    ok(ss.today === 1 && pz.puzzlesLeft(ss, false) === 2 && pz.puzzlesLeft(ss, true) === 99, 'günlük bulmaca hakkı');
+  }
+
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);
 })();
