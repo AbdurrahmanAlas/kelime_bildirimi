@@ -87,6 +87,30 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
   ok(!lc.levelsPatch(['A1'], ['en', 'es']).droppedLangs, 'seviye seçimi dilleri bozmaz');
 }
 
+// ---- quiz
+{
+  const qz = load(ROOT + '/src/quiz.ts');
+  ent.setProFlag(true);
+  const qs0 = { ...DEFAULTS, levels: ['A1', 'B1'], langs: ['en', 'tr'] };
+  const pool = qz.quizPool(qs0, true, 'en', 'tr');
+  ok(pool.length > 500 && pool.every((w) => (w.level === 'A1' || w.level === 'B1') && w.en && w.tr), `quiz havuzu seçili seviyelerden (${pool.length})`);
+  const round = qz.buildRound(pool, new Set(), 'en', 'tr', true);
+  ok(round.length === 10, 'tur 10 soru');
+  ok(round.every((q) => q.options.length === 4 && new Set(q.options.map((o) => o.toLowerCase())).size === 4), 'her soruda 4 farklı şık');
+  ok(round.every((q) => q.answer >= 0 && q.options[q.answer] === shortGloss(q.word[q.to], 32)), 'doğru şık işaretli');
+  ok(round.some((q) => q.from === 'tr') && round.some((q) => q.from === 'en'), 'karışık modda iki yön de var');
+  ok(new Set(round.map((q) => q.word)).size === 10, 'turda aynı kelime tekrarlanmaz');
+  const weak = new Set(pool.slice(0, 40).map((w) => w.en));
+  const r2 = qz.pickRound(pool, weak);
+  ok(r2.filter((w) => weak.has(w.en)).length >= 3, 'zayıf kelimeler turda daha sık çıkar');
+  ok(qz.starsFor(10, 10) === 3 && qz.starsFor(7, 10) === 2 && qz.starsFor(5, 10) === 1 && qz.starsFor(2, 10) === 0, 'yıldız hesabı');
+  ent.setProFlag(false);
+  const fp = qz.quizPool({ ...qs0, levels: ['YDS'] }, false, 'en', 'tr');
+  ok(fp.length > 0 && fp.every((w) => ent.isFreeWord(w)), 'ücretsizde quiz sadece açık kelimelerden');
+  ok(qz.roundsLeft({ today: 5 }, false) === 0 && qz.roundsLeft({ today: 5 }, true) > 0, 'ücretsiz günlük tur sınırı, Pro sınırsız');
+  ent.setProFlag(true);
+}
+
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
 ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');

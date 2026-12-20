@@ -14,7 +14,7 @@ import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
 
-export type Tab = 'home' | 'content' | 'look' | 'words' | 'more';
+export type Tab = 'home' | 'content' | 'look' | 'words' | 'quiz' | 'more';
 
 /** "Bugün" ekranı: şu anki kelime + bildirim/widget anahtarları. Ayarlar İçerik ve Görünüm sekmelerinde. */
 export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: ScreenProps & { count: number; goTo: (tab: Tab) => void; lowPower: boolean }) {
@@ -153,6 +153,15 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </View>
       )}
 
+      <Pressable onPress={() => goTo('quiz')} style={h.quizCard}>
+        <Text style={h.quizEmoji}>🎯</Text>
+        <View style={{ flex: 1 }}>
+          <Text style={h.quizTitle}>Kendini dene</Text>
+          <Text style={h.quizText}>10 soruluk kısa quiz. 2 dakika sürer.</Text>
+        </View>
+        <Text style={h.quizGo}>▶</Text>
+      </Pressable>
+
       {!realPro && (
         <Pressable onPress={onBuy}>
           <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.proCard}>
@@ -173,6 +182,11 @@ const h = StyleSheet.create({
   warn: { backgroundColor: 'rgba(255,170,0,0.16)', borderWidth: 1, borderColor: 'rgba(255,190,60,0.5)', borderRadius: 20, padding: 14, marginBottom: 14 },
   warnTitle: { color: '#fff', fontSize: 15, fontWeight: '800' },
   warnText: { color: 'rgba(255,255,255,0.88)', fontSize: 13, marginTop: 4, lineHeight: 19 },
+  quizCard: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: 'rgba(255,255,255,0.1)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.22)', borderRadius: 22, padding: 16, marginBottom: 14 },
+  quizEmoji: { fontSize: 30 },
+  quizTitle: { color: '#fff', fontSize: 16, fontWeight: '800' },
+  quizText: { color: 'rgba(255,255,255,0.7)', fontSize: 13, marginTop: 2 },
+  quizGo: { color: '#fff', fontSize: 18 },
   proCard: { borderRadius: 22, padding: 18, marginBottom: 14 },
   proTitle: { color: '#fff', fontSize: 17, fontWeight: '800' },
   proText: { color: 'rgba(255,255,255,0.92)', fontSize: 13, marginTop: 4, lineHeight: 19 },

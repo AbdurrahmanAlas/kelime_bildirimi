@@ -21,6 +21,7 @@ import { Home, Tab } from './src/screens/Home';
 import { Content } from './src/screens/Content';
 import { Look } from './src/screens/Look';
 import { Library } from './src/screens/Library';
+import { Quiz } from './src/screens/Quiz';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
 
@@ -29,6 +30,7 @@ const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] =
   { id: 'content', label: 'İçerik', icon: 'options' },
   { id: 'look', label: 'Görünüm', icon: 'color-palette' },
   { id: 'words', label: 'Kelimeler', icon: 'library' },
+  { id: 'quiz', label: 'Quiz', icon: 'game-controller' },
   { id: 'more', label: 'Ayarlar', icon: 'settings' },
 ];
 
@@ -221,6 +223,7 @@ function Main() {
         {tab === 'content' && <Content {...props} />}
         {tab === 'look' && <Look {...props} />}
         {tab === 'words' && <Library {...props} />}
+        {tab === 'quiz' && <Quiz {...props} />}
         {tab === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
         </Animated.View>
       </ScrollView>
@@ -258,6 +261,6 @@ const s = StyleSheet.create({
     shadowOffset: { width: 0, height: 8 },
   },
   tab: { flex: 1, alignItems: 'center', gap: 2 },
-  tabPill: { width: 48, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
+  tabPill: { width: 44, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
   tabText: { color: 'rgba(255,255,255,0.55)', fontSize: 10.5, fontWeight: '700' },
 });
