@@ -5,9 +5,9 @@ import { useEffect, useState } from 'react';
 const KEY = 'progress.v1';
 export type Progress = {
   xp: number; streak: number; bestStreak: number; lastDay: string; day: string; todayXp: number;
-  goal: number; days: string[]; known: string[]; perfect: number; cards: number; quizzes: number; correct: number; puzzles: number;
+  goal: number; days: string[]; known: string[]; perfect: number; cards: number; quizzes: number; correct: number; puzzles: number; wheels: number;
 };
-const EMPTY: Progress = { xp: 0, streak: 0, bestStreak: 0, lastDay: '', day: '', todayXp: 0, goal: 30, days: [], known: [], perfect: 0, cards: 0, quizzes: 0, correct: 0, puzzles: 0 };
+const EMPTY: Progress = { xp: 0, streak: 0, bestStreak: 0, lastDay: '', day: '', todayXp: 0, goal: 30, days: [], known: [], perfect: 0, cards: 0, quizzes: 0, correct: 0, puzzles: 0, wheels: 0 };
 
 export const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const addDays = (d: Date, n: number) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
@@ -88,6 +88,13 @@ export async function recordPuzzle(foundWords: string[], xp: number) {
   await markKnown(foundWords);
   return addXp(xp);
 }
+/** Harf çarkı bitince. */
+export async function recordWheel(rightWords: string[], xp: number) {
+  await loadProgress();
+  cur = { ...cur, wheels: (cur.wheels ?? 0) + 1 };
+  await markKnown(rightWords);
+  return addXp(xp);
+}
 /** Kart oturumu bitince. */
 export async function recordCards(knownWords: string[], total: number) {
   await loadProgress();
@@ -117,6 +124,7 @@ export function badgesFor(p: Progress): Badge[] {
     { id: 'k250', emoji: '📘', title: '250 kelime', text: '250 kelimeyi öğren', ok: p.known.length >= 250 },
     { id: 'k1000', emoji: '📕', title: '1000 kelime', text: '1000 kelimeyi öğren', ok: p.known.length >= 1000 },
     { id: 'cards', emoji: '🃏', title: 'Kart ustası', text: '100 kart çalış', ok: p.cards >= 100 },
+    { id: 'wheel1', emoji: '🎡', title: 'Çark dönüyor', text: 'İlk harf çarkını bitir', ok: (p.wheels ?? 0) >= 1 },
     { id: 'puz1', emoji: '🧩', title: 'Bulmaca avcısı', text: 'İlk kelime bulmacayı çöz', ok: (p.puzzles ?? 0) >= 1 },
     { id: 'puz10', emoji: '🔎', title: 'Bulmaca ustası', text: '10 bulmaca çöz', ok: (p.puzzles ?? 0) >= 10 },
     { id: 'xp1000', emoji: '💎', title: '1000 XP', text: '1000 XP topla', ok: p.xp >= 1000 },

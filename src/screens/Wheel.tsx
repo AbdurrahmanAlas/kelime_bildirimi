@@ -1,0 +1,246 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { Pressable, StyleSheet, Text, Vibration, View, useWindowDimensions } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { C } from '../theme';
+import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
+import { isFreeLevel } from '../entitlement';
+import { Card, Chip, Row, ScreenHeader } from '../ui';
+import { speak } from '../speech';
+import { ScreenProps } from './types';
+import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
+import { dayKey, recordWheel } from '../progress';
+import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
+import {
+  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
+} from '../wheel';
+
+type Phase = 'menu' | 'play' | 'end';
+type Res = 'ok' | 'bad' | null;
+const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
+const OK = '#34d399', BAD = '#f87171', ORANGE = '#fb923c';
+
+export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
+  const { width } = useWindowDimensions();
+  const [phase, setPhase] = useState<Phase>('menu');
+  const [stats, setStats] = useState<WheelStats | null>(null);
+  const [lv, setLv] = useState<Level | 'ALL'>('ALL');
+  const [secIdx, setSecIdx] = useState(1);
+  const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
+  const clueLang: Lang = st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const [qs, setQs] = useState<WQ[]>([]);
+  const [idx, setIdx] = useState(0);
+  const [res, setRes] = useState<Res[]>([]);
+  const [picked, setPicked] = useState<number | null>(null);
+  const [remain, setRemain] = useState(1);
+  const [daily, setDaily] = useState(false);
+  const [taste, setTaste] = useState<Level | undefined>();
+  const [msg, setMsg] = useState('');
+  const [out, setOut] = useState<{ stars: number; xp: number } | null>(null);
+  const deadline = useRef(0);
+  const sec = WHEEL_TIMES[secIdx].sec;
+
+  useEffect(() => { loadWheel().then(setStats); }, [phase]);
+
+  const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv);
+  const left = stats ? wheelLeft(stats, pro) : WHEEL_LEVELS_FREE_PER_DAY;
+  const blocked = locked ? (stats && wheelTasteUsed(stats, lv as Level) ? 'taste' : '') : !pro && left <= 0 ? 'limit' : '';
+
+  const begin = (isDaily: boolean) => {
+    const level: Level | 'ALL' = isDaily ? 'ALL' : lv;
+    const { pool, taste: isTaste } = levelPool(level, pro, find, clueLang);
+    const rnd = isDaily ? seeded(seedOf('wheel' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
+    const q = buildWheel(pool, find, clueLang, rnd);
+    if (q.length < 8) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
+    setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
+    setDaily(isDaily); setTaste(!isDaily && isTaste && level !== 'ALL' ? level : undefined);
+    deadline.current = Date.now() + sec * 1000; setRemain(1); setPhase('play');
+  };
+
+  const finish = async (r: Res[]) => {
+    const correct = r.filter((x) => x === 'ok').length;
+    const xp = wheelXp(correct, qs.length, daily);
+    await saveWheel({ correct, daily, taste });
+    await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
+    await updateWeak(qs.filter((_, i) => r[i] !== 'ok').map((q) => q.word.en), qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en));
+    setOut({ stars: wheelStars(correct, qs.length), xp });
+    setPhase('end');
+  };
+
+  const answer = (i: number) => {
+    if (picked !== null || phase !== 'play') return;
+    const q = qs[idx];
+    const ok = i === q.answer;
+    if (!ok) Vibration.vibrate(60);
+    if (st.autoSpeak) speak(q.options[q.answer], find);
+    setPicked(i);
+    const r = res.slice(); r[idx] = ok ? 'ok' : 'bad'; setRes(r);
+    setTimeout(() => {
+      if (idx + 1 >= qs.length) { void finish(r); return; }
+      setIdx(idx + 1); setPicked(null); setRemain(1);
+      deadline.current = Date.now() + sec * 1000;
+    }, ok ? 650 : 1300);
+  };
+
+  useEffect(() => {
+    if (phase !== 'play' || picked !== null) return;
+    const h = setInterval(() => {
+      const r = (deadline.current - Date.now()) / (sec * 1000);
+      if (r <= 0) { clearInterval(h); setRemain(0); answer(-1); } else setRemain(r);
+    }, 100);
+    return () => clearInterval(h);
+  }, [phase, idx, picked]);
+
+  if (phase === 'menu') {
+    const dailyOk = stats ? !wheelDailyDone(stats) : true;
+    return (
+      <>
+        <ScreenHeader emoji="🎡" title="Harf Çarkı" subtitle="Her harf için bir kelime. 3 şık, kısa süre. Hızlı ol!" />
+        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
+          <Text style={s.heroBig}>☀️ Günün çarkı</Text>
+          <Text style={s.heroSub}>{dailyOk ? 'Herkese aynı çark · +20 XP bonus' : 'Bugünkünü oynadın 🎉 Yarın yenisi gelir'}</Text>
+          <Pressable disabled={!dailyOk} onPress={() => begin(true)} style={[s.go, !dailyOk && { opacity: 0.5 }]}><Text style={s.goText}>{dailyOk ? 'Başla  ▶' : '✓ Tamam'}</Text></Pressable>
+        </LinearGradient>
+        {msg ? <Text style={s.warn}>{msg}</Text> : null}
+        <Card title="Hız" hint="Her soru için süre">
+          <Row cols={3}>
+            {WHEEL_TIMES.map((x, i) => <Chip key={x.sec} accent={t.accent} on={secIdx === i} onPress={() => setSecIdx(i)} label={`${x.emoji} ${x.label} · ${x.sec}sn`} />)}
+          </Row>
+        </Card>
+        <Card title="Hangi dilde?" hint={`Sorular ${flag(clueLang)} ${LANGS.find((x) => x.code === clueLang)?.name} gelir, şıklar seçtiğin dilde`}>
+          <Row cols={3}>
+            {PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />)}
+          </Row>
+        </Card>
+        <Card title="Seviye" hint="Kelimeler hangi seviyeden gelsin?">
+          <Row cols={3}>
+            <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
+            {QUIZ_LEVELS.map((x) => <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />)}
+          </Row>
+        </Card>
+        {blocked ? (
+          <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}>
+            <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${WHEEL_LEVELS_FREE_PER_DAY} çark bitti · Sınırsız için Pro`}</Text>
+          </Pressable>
+        ) : (
+          <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}>
+            <Text style={s.btnText}>🎡 Çarkı çevir{locked ? ' (ücretsiz tadımlık)' : !pro ? ` · bugün ${left} hak kaldı` : ''}</Text>
+          </Pressable>
+        )}
+      </>
+    );
+  }
+
+  if (phase === 'end' && out) {
+    const correct = res.filter((x) => x === 'ok').length;
+    const missed = qs.filter((_, i) => res[i] !== 'ok');
+    return (
+      <>
+        <ScreenHeader emoji="🏁" title="Çark bitti!" />
+        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
+          <Text style={s.stars}>{'⭐'.repeat(out.stars)}{'☆'.repeat(3 - out.stars)}</Text>
+          <Text style={s.heroBig}>{correct} / {qs.length} doğru</Text>
+          <Text style={s.heroSub}>{correct === qs.length ? 'Kusursuz çark! 👑' : missed.length ? `${missed.length} kelime tekrar listene eklendi 🌱` : ''}</Text>
+          <Text style={s.xpPill}>+{out.xp} XP</Text>
+        </LinearGradient>
+        {missed.length ? (
+          <Card title="Kaçırdıkların" hint="Dokun, sesli dinle">
+            {missed.map((q, i) => (
+              <Pressable key={i} onPress={() => speak(q.options[q.answer], find)} style={s.learnRow}>
+                <Text style={[s.learnWord, { color: ORANGE }]}>{q.letter} · {q.options[q.answer]}</Text>
+                <Text style={s.learnClue}>{q.prompt}  🔊</Text>
+              </Pressable>
+            ))}
+          </Card>
+        ) : null}
+        <View style={{ gap: 10 }}>
+          {!daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
+          {taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
+          <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
+        </View>
+      </>
+    );
+  }
+
+  const q = qs[idx];
+  if (!q) return null;
+  const S = Math.min(width - 32, 380);
+  const n = qs.length;
+  const d = Math.min(34, Math.floor(S * 0.092));
+  const R = S / 2 - d / 2 - 2;
+  const inner = S * 0.64;
+  const barColor = remain > 0.5 ? OK : remain > 0.25 ? '#fbbf24' : BAD;
+  const score = res.filter((x) => x === 'ok').length;
+  return (
+    <>
+      <View style={s.top}>
+        <Pressable onPress={() => setPhase('menu')} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
+        <Text style={s.modeLine}>{daily ? '☀️ Günün çarkı' : '🎡 Harf çarkı'}</Text>
+        <Text style={s.score}>✓ {score}</Text>
+      </View>
+      <View style={{ width: S, height: S, alignSelf: 'center', marginTop: 8 }}>
+        {qs.map((x, i) => {
+          const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+          const cx = S / 2 + R * Math.cos(a) - d / 2, cy = S / 2 + R * Math.sin(a) - d / 2;
+          const r = res[i];
+          const cur = i === idx;
+          return (
+            <View key={i} style={[s.dot, { width: d, height: d, borderRadius: d / 2, left: cx, top: cy }, r === 'ok' && { backgroundColor: OK, borderColor: OK }, r === 'bad' && { backgroundColor: BAD, borderColor: BAD }, cur && !r && { backgroundColor: ORANGE, borderColor: '#fed7aa', transform: [{ scale: 1.25 }] }]}>
+              <Text style={[s.dotText, { fontSize: d * 0.45 }, (r || cur) && { color: '#0b1020' }]}>{x.letter}</Text>
+            </View>
+          );
+        })}
+        <View style={[s.center, { width: inner, height: inner, borderRadius: inner / 2, left: (S - inner) / 2, top: (S - inner) / 2 }]}>
+          <Text style={s.pill}>{q.letter} HARFİ · {idx + 1}/{n}</Text>
+          <Text style={s.prompt} adjustsFontSizeToFit numberOfLines={3}>{q.prompt}</Text>
+          <Text style={s.sub}>{flag(find)} {LANGS.find((x) => x.code === find)?.name} olarak?</Text>
+          <View style={s.barBg}><View style={[s.barFill, { width: `${remain * 100}%`, backgroundColor: barColor }]} /></View>
+          <Text style={[s.secs, { color: barColor }]}>{Math.max(0, Math.ceil(remain * sec))}</Text>
+        </View>
+      </View>
+      <View style={{ gap: 10, marginTop: 14 }}>
+        {q.options.map((o, i) => {
+          const showRight = picked !== null && i === q.answer;
+          const showWrong = picked === i && i !== q.answer;
+          return (
+            <Pressable key={i} onPress={() => answer(i)} style={[s.opt, showRight && { backgroundColor: 'rgba(52,211,153,0.35)', borderColor: OK }, showWrong && { backgroundColor: 'rgba(248,113,113,0.35)', borderColor: BAD }]}>
+              <Text style={s.optText}>{o}{showRight ? '  ✓' : showWrong ? '  ✕' : ''}</Text>
+            </Pressable>
+          );
+        })}
+      </View>
+    </>
+  );
+}
+
+const s = StyleSheet.create({
+  hero: { borderRadius: 26, padding: 22, marginBottom: 14, alignItems: 'center' },
+  heroBig: { color: '#fff', fontSize: 24, fontWeight: '800', textAlign: 'center' },
+  heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, marginTop: 6, textAlign: 'center' },
+  stars: { fontSize: 38, marginBottom: 6 },
+  go: { backgroundColor: 'rgba(0,0,0,0.28)', borderRadius: 18, paddingHorizontal: 34, paddingVertical: 14, marginTop: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
+  goText: { color: '#fff', fontSize: 18, fontWeight: '800' },
+  xpPill: { color: '#fff', fontWeight: '800', marginTop: 12, backgroundColor: 'rgba(0,0,0,0.28)', paddingHorizontal: 14, paddingVertical: 6, borderRadius: 14, overflow: 'hidden' },
+  warn: { color: C.danger, textAlign: 'center', marginBottom: 10, fontWeight: '700' },
+  top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 8 },
+  close: { color: C.muted, fontSize: 22, fontWeight: '700' },
+  modeLine: { color: C.muted, fontSize: 13, fontWeight: '700' },
+  score: { color: OK, fontSize: 16, fontWeight: '800' },
+  dot: { position: 'absolute', alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.35)', backgroundColor: 'rgba(255,255,255,0.06)' },
+  dotText: { color: '#fff', fontWeight: '800' },
+  center: { position: 'absolute', backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, alignItems: 'center', justifyContent: 'center', padding: 14 },
+  pill: { color: '#fed7aa', fontSize: 12, fontWeight: '800', backgroundColor: 'rgba(0,0,0,0.3)', paddingHorizontal: 12, paddingVertical: 5, borderRadius: 12, overflow: 'hidden' },
+  prompt: { color: '#fff', fontSize: 24, fontWeight: '800', textAlign: 'center', marginTop: 10 },
+  sub: { color: C.muted, fontSize: 12, marginTop: 4 },
+  barBg: { width: '70%', height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden', marginTop: 12 },
+  barFill: { height: 8, borderRadius: 4 },
+  secs: { fontSize: 22, fontWeight: '900', marginTop: 4 },
+  opt: { borderRadius: 18, paddingVertical: 16, alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.22)' },
+  optText: { color: '#fff', fontSize: 19, fontWeight: '800' },
+  learnRow: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.08)' },
+  learnWord: { fontSize: 16, fontWeight: '800' },
+  learnClue: { color: C.muted, fontSize: 14 },
+  btn: { borderRadius: 18, paddingVertical: 15, alignItems: 'center', paddingHorizontal: 12 },
+  btnText: { color: '#fff', fontSize: 16, fontWeight: '800', textAlign: 'center' },
+  link: { alignItems: 'center', paddingVertical: 8 },
+  linkText: { color: C.muted, fontSize: 14, fontWeight: '700' },
+});

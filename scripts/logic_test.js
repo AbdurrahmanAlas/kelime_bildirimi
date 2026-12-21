@@ -315,6 +315,21 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ss.today === 1 && pz.puzzlesLeft(ss, false) === 2 && pz.puzzlesLeft(ss, true) === 99, 'günlük bulmaca hakkı');
   }
 
+  // ---- harf çarkı
+  {
+    const wh = load(ROOT + '/src/wheel.ts');
+    for (const [lang, clue] of [['en', 'tr'], ['de', 'tr'], ['tr', 'en']]) {
+      const q = wh.buildWheel(WORDS.filter((w) => w.level !== 'DAILY'), lang, clue, require('./_loader').mem ? Math.random : Math.random);
+      ok(q.length >= 15, `çark ${lang}: yeterli harf (${q.length})`);
+      ok(q.every((x) => x.options.length === 3 && new Set(x.options).size === 3 && x.answer >= 0 && x.answer < 3), `çark ${lang}: 3 farklı şık, doğru indeks`);
+      ok(q.every((x) => x.options.every((o) => o.length && o.toUpperCase().length)), `çark ${lang}: şıklar dolu`);
+    }
+    ok(wh.wheelStars(26, 26) === 3 && wh.wheelStars(10, 26) === 1 && wh.wheelStars(2, 26) === 0, 'çark yıldızları');
+    ok(wh.wheelXp(26, 26, false) === 26 * 3 + 35 && wh.wheelXp(5, 26, true) === 15 + 15 + 20, 'çark XP');
+    const ws = await wh.saveWheel({ correct: 20, daily: false });
+    ok(ws.today === 1 && wh.wheelLeft(ws, false) === 1 && wh.wheelLeft(ws, true) === 99, 'çark günlük hak');
+  }
+
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);
 })();
