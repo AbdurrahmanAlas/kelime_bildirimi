@@ -1,5 +1,5 @@
 import React from 'react';
-import { FlexWidget, TextWidget } from 'react-native-android-widget';
+import { FlexWidget, OverlapWidget, TextWidget } from 'react-native-android-widget';
 import { Settings } from '../storage';
 import { Example, Word, emojiPrefix, exampleLangs, tx, txs } from '../words';
 import { ROW_MIN_FIT, ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
@@ -162,35 +162,40 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
     : [];
   const children = phrase ? phraseChildren : items.flatMap((it, i) => [renderWord(it.word, i), it.example ? renderExample(it.example, i) : null]);
 
+  // Dokunma bölgeleri: sol üçte bir = önceki kelime, orta ve sağ = sonraki kelime.
   return (
-    <FlexWidget
-      style={{
-        height: 'match_parent',
-        width: 'match_parent',
-        padding: 10,
-        flexDirection: 'row',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        ...bgStyle,
-      }}
-    >
-      {settings.showArrows && <Arrow label="‹" action="PREV" />}
+    <OverlapWidget style={{ height: 'match_parent', width: 'match_parent', ...bgStyle }}>
       <FlexWidget
-        clickAction="OPEN_APP"
         style={{
-          flex: 1,
           height: 'match_parent',
-          paddingHorizontal: 6,
-          flexDirection: 'column',
-          justifyContent: 'center',
-          alignItems: align === 'center' ? 'center' : 'flex-start',
+          width: 'match_parent',
+          padding: 10,
+          flexDirection: 'row',
+          alignItems: 'center',
+          justifyContent: 'space-between',
         }}
       >
-        {(phrase || items.length > 0) ? children : (
-          <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
-        )}
+        {settings.showArrows && <Arrow label="‹" action="PREV" />}
+        <FlexWidget
+          style={{
+            flex: 1,
+            height: 'match_parent',
+            paddingHorizontal: 6,
+            flexDirection: 'column',
+            justifyContent: 'center',
+            alignItems: align === 'center' ? 'center' : 'flex-start',
+          }}
+        >
+          {(phrase || items.length > 0) ? children : (
+            <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
+          )}
+        </FlexWidget>
+        {settings.showArrows && <Arrow label="›" action="NEXT" />}
       </FlexWidget>
-      {settings.showArrows && <Arrow label="›" action="NEXT" />}
-    </FlexWidget>
+      <FlexWidget style={{ height: 'match_parent', width: 'match_parent', flexDirection: 'row' }}>
+        <FlexWidget clickAction="PREV" style={{ flex: 1, height: 'match_parent' }} />
+        <FlexWidget clickAction="NEXT" style={{ flex: 2, height: 'match_parent' }} />
+      </FlexWidget>
+    </OverlapWidget>
   );
 }
