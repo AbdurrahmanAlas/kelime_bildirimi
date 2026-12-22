@@ -5,7 +5,8 @@ import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
-import { speak } from '../speech';
+import { speak, stopSpeaking } from '../speech';
+import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
@@ -19,7 +20,7 @@ type Res = 'ok' | 'bad' | null;
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const OK = '#34d399', BAD = '#f87171', ORANGE = '#fb923c';
 
-export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
+export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
   const { width } = useWindowDimensions();
   const [phase, setPhase] = useState<Phase>('menu');
   const [stats, setStats] = useState<WheelStats | null>(null);
@@ -37,6 +38,7 @@ export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
   const [msg, setMsg] = useState('');
   const [out, setOut] = useState<{ stars: number; xp: number } | null>(null);
   const deadline = useRef(0);
+  const lastSec = useRef(99);
   const sec = WHEEL_TIMES[secIdx].sec;
 
   useEffect(() => { loadWheel().then(setStats); }, [phase]);
@@ -63,6 +65,7 @@ export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
     await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
     await updateWeak(qs.filter((_, i) => r[i] !== 'ok').map((q) => q.word.en), qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en));
     setOut({ stars: wheelStars(correct, qs.length), xp });
+    if (correct > 0) void playSfx('win', st.sfx);
     setPhase('end');
   };
 
@@ -71,7 +74,8 @@ export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
     const q = qs[idx];
     const ok = i === q.answer;
     if (!ok) Vibration.vibrate(60);
-    if (st.autoSpeak) speak(q.options[q.answer], find);
+    void playSfx(ok ? 'ding' : 'buzz', st.sfx);
+    if (st.wheelVoice) setTimeout(() => speak(q.options[q.answer], find), ok ? 250 : 400);
     setPicked(i);
     const r = res.slice(); r[idx] = ok ? 'ok' : 'bad'; setRes(r);
     setTimeout(() => {
@@ -85,10 +89,27 @@ export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
     if (phase !== 'play' || picked !== null) return;
     const h = setInterval(() => {
       const r = (deadline.current - Date.now()) / (sec * 1000);
-      if (r <= 0) { clearInterval(h); setRemain(0); answer(-1); } else setRemain(r);
+      if (r <= 0) { clearInterval(h); setRemain(0); answer(-1); } else {
+        setRemain(r);
+        const left = Math.ceil(r * sec);
+        if (left !== lastSec.current) { lastSec.current = left; if (left <= 2) void playSfx('tick', st.sfx, 0.5); }
+      }
     }, 100);
     return () => clearInterval(h);
   }, [phase, idx, picked]);
+
+  useEffect(() => {
+    if (phase === 'play' && picked === null && st.wheelVoice && qs[idx]) {
+      const tm = setTimeout(() => speak(qs[idx].prompt, clueLang), 250);
+      return () => clearTimeout(tm);
+    }
+  }, [phase, idx]);
+  useEffect(() => {
+    if (phase === 'play' && st.music) void startMusic(); else stopMusic();
+    return () => { stopMusic(); };
+  }, [phase, st.music]);
+  useEffect(() => { lastSec.current = 99; }, [idx]);
+  useEffect(() => { if (phase !== 'play') stopSpeaking(); }, [phase]);
 
   if (phase === 'menu') {
     const dailyOk = stats ? !wheelDailyDone(stats) : true;
@@ -174,7 +195,11 @@ export function WheelGame({ st, t, pro, onBuy }: ScreenProps) {
     <>
       <View style={s.top}>
         <Pressable onPress={() => setPhase('menu')} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
-        <Text style={s.modeLine}>{daily ? '☀️ Günün çarkı' : '🎡 Harf çarkı'}</Text>
+        <View style={s.toggles}>
+          <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8} style={[s.tg, st.sfx && s.tgOn]}><Text style={s.tgText}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
+          <Pressable onPress={() => update({ music: !st.music })} hitSlop={8} style={[s.tg, st.music && s.tgOn]}><Text style={s.tgText}>🎵</Text></Pressable>
+          <Pressable onPress={() => update({ wheelVoice: !st.wheelVoice })} hitSlop={8} style={[s.tg, st.wheelVoice && s.tgOn]}><Text style={s.tgText}>🗣</Text></Pressable>
+        </View>
         <Text style={s.score}>✓ {score}</Text>
       </View>
       <View style={{ width: S, height: S, alignSelf: 'center', marginTop: 8 }}>
@@ -224,6 +249,10 @@ const s = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 8 },
   close: { color: C.muted, fontSize: 22, fontWeight: '700' },
   modeLine: { color: C.muted, fontSize: 13, fontWeight: '700' },
+  toggles: { flexDirection: 'row', gap: 8 },
+  tg: { width: 38, height: 34, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.18)', opacity: 0.6 },
+  tgOn: { opacity: 1, backgroundColor: 'rgba(255,255,255,0.18)' },
+  tgText: { fontSize: 17 },
   score: { color: OK, fontSize: 16, fontWeight: '800' },
   dot: { position: 'absolute', alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.35)', backgroundColor: 'rgba(255,255,255,0.06)' },
   dotText: { color: '#fff', fontWeight: '800' },

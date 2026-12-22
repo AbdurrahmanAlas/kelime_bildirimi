@@ -6,6 +6,7 @@ import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { speak } from '../speech';
+import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
 import { QUIZ_LEVELS } from '../quiz';
 import { recordPuzzle, dayKey } from '../progress';
@@ -18,7 +19,7 @@ const FOUND = ['#34d399', '#60a5fa', '#f472b6', '#fbbf24', '#a78bfa', '#fb923c',
 type Phase = 'menu' | 'play' | 'end';
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 
-export function PuzzleGame({ st, t, pro, onBuy }: ScreenProps) {
+export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
   const { width } = useWindowDimensions();
   const [phase, setPhase] = useState<Phase>('menu');
   const [stats, setStats] = useState<PuzzleStats | null>(null);
@@ -38,6 +39,10 @@ export function PuzzleGame({ st, t, pro, onBuy }: ScreenProps) {
   const [res, setRes] = useState<{ stars: number; xp: number } | null>(null);
 
   useEffect(() => { loadPuzzle().then(setStats); }, [phase]);
+  useEffect(() => {
+    if (phase === 'play' && st.music) void startMusic(); else stopMusic();
+    return () => { stopMusic(); };
+  }, [phase, st.music]);
 
   const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv as Level);
   const left = stats ? puzzlesLeft(stats, pro) : FREE_PUZZLES_PER_DAY;
@@ -73,6 +78,7 @@ export function PuzzleGame({ st, t, pro, onBuy }: ScreenProps) {
     if (i < 0) return;
     const nf = new Set(found); nf.add(i);
     setFound(nf);
+    void playSfx(nf.size === pz.words.length ? 'win' : 'ding', st.sfx);
     if (hintCell && pz.words[i].cells.some(([r, c]) => r === hintCell[0] && c === hintCell[1])) setHintCell(null);
     if (st.autoSpeak) speak(pz.words[i].word[pz.find] ?? '', pz.find);
     if (nf.size === pz.words.length) void finish(nf, pz);
@@ -172,14 +178,14 @@ export function PuzzleGame({ st, t, pro, onBuy }: ScreenProps) {
   const size = Math.min(width - 40, 400);
   return (
     <Play
-      pz={pz} size={size} found={found} sel={sel} setSel={setSel} onRelease={onRelease} hintCell={hintCell} t={t}
+      st={st} update={update} pz={pz} size={size} found={found} sel={sel} setSel={setSel} onRelease={onRelease} hintCell={hintCell} t={t}
       hints={hints} onHint={useHint} onClose={() => setPhase('menu')} daily={daily} done={!!res} speakWord={(w) => speak(w.word[pz.find] ?? '', pz.find)}
     />
   );
 }
 
-function Play({ pz, size, found, sel, setSel, onRelease, hintCell, t, hints, onHint, onClose, daily, done, speakWord }: {
-  pz: PuzzleT; size: number; found: Set<number>; sel: [number, number][]; setSel: (p: [number, number][]) => void; onRelease: (p: [number, number][]) => void;
+function Play({ st, update, pz, size, found, sel, setSel, onRelease, hintCell, t, hints, onHint, onClose, daily, done, speakWord }: {
+  st: ScreenProps['st']; update: ScreenProps['update']; pz: PuzzleT; size: number; found: Set<number>; sel: [number, number][]; setSel: (p: [number, number][]) => void; onRelease: (p: [number, number][]) => void;
   hintCell: [number, number] | null; t: ScreenProps['t']; hints: number; onHint: () => void; onClose: () => void; daily: boolean; done: boolean;
   speakWord: (w: PuzzleT['words'][number]) => void;
 }) {
@@ -228,6 +234,8 @@ function Play({ pz, size, found, sel, setSel, onRelease, hintCell, t, hints, onH
         <Pressable onPress={onClose} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
         <View style={s.barBg}><View style={[s.barFill, { backgroundColor: t.accent, width: `${(found.size / pz.words.length) * 100}%` }]} /></View>
         <Text style={s.count}>{found.size}/{pz.words.length}</Text>
+        <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8}><Text style={{ fontSize: 18 }}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
+        <Pressable onPress={() => update({ music: !st.music })} hitSlop={8}><Text style={{ fontSize: 18, opacity: st.music ? 1 : 0.4 }}>🎵</Text></Pressable>
       </View>
       <Text style={s.modeLine}>{daily ? '☀️ Günün bulmacası · ' : ''}{flag(pz.find)} kelimeleri bul · ipuçları {flag(pz.clueLang)}</Text>
       <View style={[s.gridWrap, { width: gridPx + 16 }]}>

@@ -34,7 +34,10 @@ export type Settings = {
   align: 'left' | 'center';
   streakReminder: boolean; // günlük hedef/seri hatırlatma bildirimi
   reminderHour: number;    // hatırlatma saati
-  autoSpeak: boolean;      // kartlarda kelimeyi otomatik oku
+  autoSpeak: boolean;
+  sfx: boolean;           // oyun ses efektleri
+  music: boolean;         // oyun arka plan müziği
+  wheelVoice: boolean;    // çarkta sorular ve cevaplar sesli okunsun      // kartlarda kelimeyi otomatik oku
   dataVersion?: number;   // veri/ayar geçişleri için
   seed?: number;          // cihaza özel karıştırma tohumu
   onboarded?: boolean;    // ilk açılış sihirbazı tamamlandı mı
@@ -70,6 +73,9 @@ export const DEFAULTS: Settings = {
   streakReminder: true,
   reminderHour: 20,
   autoSpeak: false,
+  sfx: true,
+  music: false,
+  wheelVoice: true,
   dataVersion: 4,
   onboarded: false,
 };

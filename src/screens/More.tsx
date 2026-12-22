@@ -92,6 +92,14 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
           <Switch value={st.autoSpeak} onValueChange={(autoSpeak) => update({ autoSpeak })} trackColor={{ true: t.accent }} />
         </View>
       </Card>
+      <Card icon="musical-notes" title="Oyun sesleri" hint="Çark ve bulmacada doğru-yanlış sesleri, arka plan müziği ve çarkta soruları sesli okuma.">
+        {([['sfx', 'Ses efektleri (ding, bzzt, tik-tak)'], ['music', 'Arka plan müziği'], ['wheelVoice', 'Çarkta soruyu ve cevabı sesli oku']] as const).map(([k, label]) => (
+          <View key={k} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
+            <Text style={[s.statusText, { flex: 1 }]}>{label}</Text>
+            <Switch value={st[k]} onValueChange={(v) => update({ [k]: v })} trackColor={{ true: t.accent }} />
+          </View>
+        ))}
+      </Card>
 
       {keepAliveSupported && (
         <Card icon="shield-checkmark" title="Kesintisiz mod"
