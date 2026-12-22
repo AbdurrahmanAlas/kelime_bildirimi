@@ -184,11 +184,11 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
 
   const q = qs[idx];
   if (!q) return null;
-  const S = Math.min(width - 32, 380);
+  const S = Math.min(width - 20, 410);
   const n = qs.length;
-  const d = Math.min(34, Math.floor(S * 0.092));
-  const R = S / 2 - d / 2 - 2;
-  const inner = S * 0.64;
+  const d = Math.max(28, Math.min(44, Math.floor(((2 * Math.PI * (S / 2 - 24)) / n) * 0.9)));
+  const R = S / 2 - d / 2 - 3;
+  const inner = S * 0.66;
   const barColor = remain > 0.5 ? OK : remain > 0.25 ? '#fbbf24' : BAD;
   const score = res.filter((x) => x === 'ok').length;
   return (
@@ -203,24 +203,25 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
         <Text style={s.score}>✓ {score}</Text>
       </View>
       <View style={{ width: S, height: S, alignSelf: 'center', marginTop: 8 }}>
+        <View style={[s.orbit, { width: R * 2, height: R * 2, borderRadius: R, left: S / 2 - R, top: S / 2 - R }]} />
         {qs.map((x, i) => {
           const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
           const cx = S / 2 + R * Math.cos(a) - d / 2, cy = S / 2 + R * Math.sin(a) - d / 2;
           const r = res[i];
           const cur = i === idx;
           return (
-            <View key={i} style={[s.dot, { width: d, height: d, borderRadius: d / 2, left: cx, top: cy }, r === 'ok' && { backgroundColor: OK, borderColor: OK }, r === 'bad' && { backgroundColor: BAD, borderColor: BAD }, cur && !r && { backgroundColor: ORANGE, borderColor: '#fed7aa', transform: [{ scale: 1.25 }] }]}>
-              <Text style={[s.dotText, { fontSize: d * 0.45 }, (r || cur) && { color: '#0b1020' }]}>{x.letter}</Text>
+            <View key={i} style={[s.dot, { width: d, height: d, borderRadius: d / 2, left: cx, top: cy }, r === 'ok' && { backgroundColor: OK, borderColor: OK }, r === 'bad' && { backgroundColor: BAD, borderColor: BAD }, cur && !r && { backgroundColor: ORANGE, borderColor: '#fed7aa', borderWidth: 2.5, transform: [{ scale: 1.22 }], elevation: 8, shadowColor: ORANGE, shadowOpacity: 0.9, shadowRadius: 10 }]}>
+              <Text style={[s.dotText, { fontSize: d * 0.54 }, (r || cur) && { color: '#0b1020' }]}>{x.letter}</Text>
             </View>
           );
         })}
-        <View style={[s.center, { width: inner, height: inner, borderRadius: inner / 2, left: (S - inner) / 2, top: (S - inner) / 2 }]}>
+        <LinearGradient colors={['#23234d', '#10102a']} start={{ x: 0.2, y: 0 }} end={{ x: 0.8, y: 1 }} style={[s.center, { width: inner, height: inner, borderRadius: inner / 2, left: (S - inner) / 2, top: (S - inner) / 2, borderColor: barColor, shadowColor: barColor }]}>
           <Text style={s.pill}>{q.letter} HARFİ · {idx + 1}/{n}</Text>
           <Text style={s.prompt} adjustsFontSizeToFit numberOfLines={3}>{q.prompt}</Text>
           <Text style={s.sub}>{flag(find)} {LANGS.find((x) => x.code === find)?.name} olarak?</Text>
           <View style={s.barBg}><View style={[s.barFill, { width: `${remain * 100}%`, backgroundColor: barColor }]} /></View>
           <Text style={[s.secs, { color: barColor }]}>{Math.max(0, Math.ceil(remain * sec))}</Text>
-        </View>
+        </LinearGradient>
       </View>
       <View style={{ gap: 10, marginTop: 14 }}>
         {q.options.map((o, i) => {
@@ -256,15 +257,16 @@ const s = StyleSheet.create({
   score: { color: OK, fontSize: 16, fontWeight: '800' },
   dot: { position: 'absolute', alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.35)', backgroundColor: 'rgba(255,255,255,0.06)' },
   dotText: { color: '#fff', fontWeight: '800' },
-  center: { position: 'absolute', backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, alignItems: 'center', justifyContent: 'center', padding: 14 },
-  pill: { color: '#fed7aa', fontSize: 12, fontWeight: '800', backgroundColor: 'rgba(0,0,0,0.3)', paddingHorizontal: 12, paddingVertical: 5, borderRadius: 12, overflow: 'hidden' },
-  prompt: { color: '#fff', fontSize: 24, fontWeight: '800', textAlign: 'center', marginTop: 10 },
-  sub: { color: C.muted, fontSize: 12, marginTop: 4 },
-  barBg: { width: '70%', height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden', marginTop: 12 },
-  barFill: { height: 8, borderRadius: 4 },
-  secs: { fontSize: 22, fontWeight: '900', marginTop: 4 },
-  opt: { borderRadius: 18, paddingVertical: 16, alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.22)' },
-  optText: { color: '#fff', fontSize: 19, fontWeight: '800' },
+  orbit: { position: 'absolute', borderWidth: 1, borderStyle: 'dashed', borderColor: 'rgba(255,255,255,0.14)' },
+  center: { position: 'absolute', borderWidth: 4, alignItems: 'center', justifyContent: 'center', padding: 16, elevation: 10, shadowOpacity: 0.55, shadowRadius: 16, shadowOffset: { width: 0, height: 0 } },
+  pill: { color: '#fed7aa', fontSize: 13, fontWeight: '800', backgroundColor: 'rgba(0,0,0,0.3)', paddingHorizontal: 12, paddingVertical: 5, borderRadius: 12, overflow: 'hidden' },
+  prompt: { color: '#fff', fontSize: 34, fontWeight: '900', textAlign: 'center', marginTop: 12, letterSpacing: 0.3 },
+  sub: { color: '#b9bddb', fontSize: 14, marginTop: 6, fontWeight: '600' },
+  barBg: { width: '72%', height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden', marginTop: 12 },
+  barFill: { height: 10, borderRadius: 5 },
+  secs: { fontSize: 26, fontWeight: '900', marginTop: 4 },
+  opt: { borderRadius: 20, paddingVertical: 18, alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.22)' },
+  optText: { color: '#fff', fontSize: 21, fontWeight: '800' },
   learnRow: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.08)' },
   learnWord: { fontSize: 16, fontWeight: '800' },
   learnClue: { color: C.muted, fontSize: 14 },

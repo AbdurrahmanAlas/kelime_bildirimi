@@ -25,6 +25,7 @@ import { Learn } from './src/screens/Learn';
 import { Journey } from './src/screens/Journey';
 import { Segmented } from './src/ui';
 import { getProgress, loadProgress, setProgressListener } from './src/progress';
+import { warmUpSpeech } from './src/speech';
 import { scheduleStreakReminders } from './src/streak';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
@@ -136,6 +137,7 @@ function Main() {
       setSt(v);
       setReady(true);
       readyRef.current = true;
+      void warmUpSpeech();
       loadProgress().then(() => scheduleStreakReminders(stRef.current));
       setProgressListener(() => { scheduleStreakReminders(stRef.current); });
       await refreshWidgets(v);
