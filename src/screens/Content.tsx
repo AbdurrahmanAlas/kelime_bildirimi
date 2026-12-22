@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Alert, Switch, Text, View } from 'react-native';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
@@ -22,6 +22,7 @@ const COUNTS = [
 
 /** "İçerik" ekranı: hangi diller, hangi seviye, ne gösterilsin, kaç tane, ne sıklıkla. */
 export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: ScreenProps) {
+  const [part, setPart] = useState<'general' | 'notif' | 'widget'>('general');
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
 
   const toggleLang = (code: Lang) => {
@@ -40,8 +41,13 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
 
   return (
     <>
-      <ScreenHeader emoji="🎯" title="İçerik" subtitle="Hangi kelimeler, ne kadar ve ne zaman gelsin?" />
+      <ScreenHeader emoji="🎯" title="İçerik" subtitle="Önce genel ayarlar, sonra bildirim ve widget'a özel olanlar." />
 
+      <View style={{ marginBottom: 14 }}>
+        <Segmented accent={t.accent} value={part} onChange={setPart} options={[{ id: 'general', label: '📚 Genel' }, { id: 'notif', label: '🔔 Bildirim' }, { id: 'widget', label: '🧩 Widget' }]} />
+      </View>
+      {part === 'general' && (
+        <>
       <Card icon="language" title="Diller" hint="2 ile 5 dil seç">
         <Row cols={2}>
           {LANGS.map((l) => (
@@ -56,7 +62,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         </Row>
       </Card>
 
-      <Card icon="stats-chart" title={st.widgetSeparate && pro ? 'Bildirim seviyesi' : 'Seviye'}
+      <Card icon="stats-chart" title={st.widgetSeparate && pro ? 'Seviye (bildirim)' : 'Seviye'}
         hint={st.levels.includes('DAILY') && pro ? 'Günlük konuşma açık: yalnızca kullanışlı konuşma cümleleri gelir. Bir seviyeye dokununca kelimelere dönersin.' : st.langs.some((l) => l === 'es' || l === 'fr' || l === 'ar')
           ? 'İspanyolca, Fransızca ve Arapça seçiliyken yalnızca çevirisi hazır olanlar gelir. Arapça şimdilik A1-B1 seviyelerinin yaygın kelimelerinde var; diğerleri zamanla eklenir.'
           : pro ? 'Bir ya da birkaç seviye seç. YDS, YÖKDİL, TOEFL, TOEIC, IELTS ve Almanca sınavları için.' : `Ücretsiz pakette A1'den ${getFree('A1')}, A2'den ${getFree('A2')} kelime açık. 🔒 ve kısmen kilitli seviyeler Pro ile tamamen açılır.`}>
@@ -73,6 +79,78 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         </Row>
       </Card>
 
+      <Card icon="albums" title="Ne gösterilsin?">
+        <Segmented
+          accent={t.accent}
+          value={st.showExamples ? 'both' : 'word'}
+          onChange={(v) => update({ showExamples: v === 'both' })}
+          options={[{ id: 'word', label: 'Sadece kelime' }, { id: 'both', label: 'Kelime + cümle' }]}
+        />
+        <Text style={s.hint}>
+          {st.showExamples
+            ? 'Kelimenin altında, seçtiğin her dilde bir örnek cümle görünür.'
+            : 'Yalnızca kelimeler ve karşılıkları görünür.'}
+        </Text>
+
+        {st.showExamples && (
+          <View style={s.block}>
+            <Text style={s.label}>Kaç kelimenin altında cümle olsun?</Text>
+            <Stepper
+              valueText={String(exCount)}
+              onMinus={() => update({ exampleCount: Math.max(1, exCount - 1) })}
+              onPlus={() => update({ exampleCount: Math.min(maxEx, exCount + 1) })}
+            />
+            <Text style={s.hint}>
+              {`Örnek: ${Math.max(count, exCount)} kelime görünür, ilk ${exCount} tanesinin altında cümlesi olur. Widget yeterince yüksek değilse sığmayanlar gizlenir.`}
+            </Text>
+          </View>
+        )}
+      </Card>
+
+        </>
+      )}
+      {part === 'notif' && (
+        <>
+      <Card icon="notifications" title="Bildirimde kaç kelime?">
+        <View>
+          <Text style={s.label}>Bildirimde aynı anda kaç kelime kalsın?</Text>
+          <Row cols={4}>
+            {COUNTS.map((c) => (
+              <Chip key={c.n} accent={t.accent} label={c.label} on={count === c.n} onPress={() => update({ visibleCount: c.n })} />
+            ))}
+          </Row>
+          <Text style={s.hint}>
+            {count > 0
+              ? `Bildirim panelinde en yeni ${count} kelime kalır. Yenisi gelince en eskisi silinir.`
+              : 'Sınırsız: bildirimler sen silene kadar birikir.'}
+          </Text>
+        </View>
+
+      </Card>
+
+      <Card icon="timer" title="Bildirim zamanlaması">
+        <Text style={s.label}>Bildirim: ne sıklıkla yeni kelime gelsin?</Text>
+        <Row cols={3}>
+          {INTERVALS.map((i) => (
+            <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
+          ))}
+        </Row>
+        <View style={s.block}>
+          <Text style={s.label}>Bildirim hangi saatler arasında gelsin?</Text>
+          <View style={{ flexDirection: 'row', gap: 12 }}>
+            <Stepper label="Başlangıç" valueText={`${String(st.startHour).padStart(2, '0')}:00`}
+              onMinus={() => update({ startHour: Math.max(0, st.startHour - 1) })}
+              onPlus={() => update({ startHour: Math.min(st.endHour - 1, st.startHour + 1) })} />
+            <Stepper label="Bitiş" valueText={`${String(st.endHour).padStart(2, '0')}:00`}
+              onMinus={() => update({ endHour: Math.max(st.startHour + 1, st.endHour - 1) })}
+              onPlus={() => update({ endHour: Math.min(24, st.endHour + 1) })} />
+          </View>
+        </View>
+      </Card>
+        </>
+      )}
+      {part === 'widget' && (
+        <>
       <Card icon="apps" title="Widget için ayrı seviye"
         hint={pro ? 'Bildirimde bir seviye, widget\'ta başka bir seviye gelsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.' : 'Pro ile bildirim ve widget için ayrı seviye seçebilirsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.'}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -98,34 +176,8 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         )}
       </Card>
 
-      <Card icon="albums" title="Ne gösterilsin?">
-        <Segmented
-          accent={t.accent}
-          value={st.showExamples ? 'both' : 'word'}
-          onChange={(v) => update({ showExamples: v === 'both' })}
-          options={[{ id: 'word', label: 'Sadece kelime' }, { id: 'both', label: 'Kelime + cümle' }]}
-        />
-        <Text style={s.hint}>
-          {st.showExamples
-            ? 'Kelimenin altında, seçtiğin her dilde bir örnek cümle görünür.'
-            : 'Yalnızca kelimeler ve karşılıkları görünür.'}
-        </Text>
-
-        <View style={s.block}>
-          <Text style={s.label}>Bildirimde aynı anda kaç kelime kalsın?</Text>
-          <Row cols={4}>
-            {COUNTS.map((c) => (
-              <Chip key={c.n} accent={t.accent} label={c.label} on={count === c.n} onPress={() => update({ visibleCount: c.n })} />
-            ))}
-          </Row>
-          <Text style={s.hint}>
-            {count > 0
-              ? `Bildirim panelinde en yeni ${count} kelime kalır. Yenisi gelince en eskisi silinir.`
-              : 'Sınırsız: bildirimler sen silene kadar birikir.'}
-          </Text>
-        </View>
-
-        <View style={s.block}>
+      <Card icon="apps" title="Widget'ta kaç kelime?">
+        <View>
           <Text style={s.label}>Widget'ta aynı anda kaç kelime görünsün?</Text>
           <Row cols={4}>
             {COUNTS.filter((c) => c.n > 0 && c.n <= 5).map((c) => (
@@ -135,29 +187,10 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
           <Text style={s.hint}>Widget küçükse 1 kelime en rahat okunur.</Text>
         </View>
 
-        {st.showExamples && (
-          <View style={s.block}>
-            <Text style={s.label}>Kaç kelimenin altında cümle olsun?</Text>
-            <Stepper
-              valueText={String(exCount)}
-              onMinus={() => update({ exampleCount: Math.max(1, exCount - 1) })}
-              onPlus={() => update({ exampleCount: Math.min(maxEx, exCount + 1) })}
-            />
-            <Text style={s.hint}>
-              {`Örnek: ${Math.max(count, exCount)} kelime görünür, ilk ${exCount} tanesinin altında cümlesi olur. Widget yeterince yüksek değilse sığmayanlar gizlenir.`}
-            </Text>
-          </View>
-        )}
       </Card>
 
-      <Card icon="timer" title="Zamanlama">
-        <Text style={s.label}>Bildirim: ne sıklıkla yeni kelime gelsin?</Text>
-        <Row cols={3}>
-          {INTERVALS.map((i) => (
-            <Chip key={i.min} accent={t.accent} label={i.label} on={st.intervalMin === i.min} onPress={() => update({ intervalMin: i.min })} />
-          ))}
-        </Row>
-        <View style={s.block}>
+      <Card icon="timer" title="Widget zamanlaması">
+        <View>
           <Text style={s.label}>Widget: kelime ne sıklıkla değişsin?</Text>
           <Row cols={3}>
             {INTERVALS.map((i) => (
@@ -166,18 +199,9 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
           </Row>
           <Text style={s.hint}>Widget en sık 5 dakikada bir yenilenir. Telefonun pil ayarları gecikmeye neden olabilir.</Text>
         </View>
-        <View style={s.block}>
-          <Text style={s.label}>Bildirim hangi saatler arasında gelsin?</Text>
-          <View style={{ flexDirection: 'row', gap: 12 }}>
-            <Stepper label="Başlangıç" valueText={`${String(st.startHour).padStart(2, '0')}:00`}
-              onMinus={() => update({ startHour: Math.max(0, st.startHour - 1) })}
-              onPlus={() => update({ startHour: Math.min(st.endHour - 1, st.startHour + 1) })} />
-            <Stepper label="Bitiş" valueText={`${String(st.endHour).padStart(2, '0')}:00`}
-              onMinus={() => update({ endHour: Math.max(st.startHour + 1, st.endHour - 1) })}
-              onPlus={() => update({ endHour: Math.min(24, st.endHour + 1) })} />
-          </View>
-        </View>
       </Card>
+        </>
+      )}
     </>
   );
 }
