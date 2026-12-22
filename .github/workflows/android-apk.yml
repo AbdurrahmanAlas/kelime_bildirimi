@@ -9,6 +9,10 @@ on:
         description: 'Arkadaşlar için (yönetici modu kapalı + test reklamı)'
         type: boolean
         default: false
+      separate:
+        description: 'Ayrı paket adı (mağazadan inen Kelime Pop ile yan yana kurulur)'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -29,6 +33,13 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+
+      - name: Ayrı paket adı (mağaza sürümüyle çakışmasın)
+        if: ${{ inputs.separate }}
+        run: |
+          sed -i 's/"package": "com.kelimecumlepopdilogren.app"/"package": "com.kelimecumlepopdilogren.app.test"/; s/"name": "Kelime Pop"/"name": "Kelime Pop (test)"/' app.json
+          sed -i "s/com.kelimecumlepopdilogren.app'/com.kelimecumlepopdilogren.app.test'/" src/battery.ts
+          grep -n '"package"\|"name"' app.json | head -3; grep -n "PKG =" src/battery.ts
 
       - name: Bağımlılıkları kur
         run: npm ci
