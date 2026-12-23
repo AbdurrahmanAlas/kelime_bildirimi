@@ -16,8 +16,8 @@ export const DIFFS: Diff[] = [
 ];
 export const diffOf = (id: Diff['id']) => DIFFS.find((d) => d.id === id)!;
 
-/** Aranabilecek diller (Arapça ızgarada okunaksız olur). */
-export const PUZZLE_LANGS: Lang[] = ['en', 'de', 'tr', 'es', 'fr'];
+/** Aranabilecek diller. Arapça: harfler tek tek, kelimeler sağdan sola aranır; hareke ve elif türleri sadeleştirilir. */
+export const PUZZLE_LANGS: Lang[] = ['en', 'de', 'tr', 'es', 'fr', 'ar'];
 
 // ---- tohumlu rastgele (günün bulmacası herkeste aynı)
 export function seeded(seed: number): () => number {
@@ -38,10 +38,11 @@ export function norm(text: string, lang: Lang): string {
   let s = text.trim();
   if (lang === 'tr') s = s.replace(/i/g, 'İ').replace(/ı/g, 'I');
   else if (lang === 'de') s = s.replace(/ß/g, 'ss');
+  else if (lang === 'ar') s = s.replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا');
   else s = s.split('').map((ch) => MAP[ch] ?? ch).join('');
   return s.toUpperCase();
 }
-const cleanable = (t: string) => /^[A-Za-zÀ-ÿĞğİıŞşÇçÖöÜü]+$/.test(t.trim());
+const cleanable = (t: string) => /^[A-Za-zÀ-ÿĞğİıŞşÇçÖöÜü\u0621-\u064A\u064B-\u0652]+$/.test(t.trim());
 
 export type Placed = { word: Word; text: string; clue: string; cells: [number, number][] };
 export type Puzzle = { size: number; grid: string[][]; words: Placed[]; find: Lang; clueLang: Lang; diff: Diff['id']; level: Level | 'ALL' };
@@ -52,7 +53,7 @@ export function chooseWords(pool: Word[], find: Lang, clueLang: Lang, d: Diff, r
     const a = tx(w, find);
     if (!a || !cleanable(a)) return false;
     const n = norm(a, find).length;
-    return n >= d.minLen && n <= Math.min(d.maxLen, d.size) && !!tx(w, clueLang);
+    return n >= (find === 'ar' ? Math.max(3, d.minLen - 1) : d.minLen) && n <= Math.min(d.maxLen, d.size) && !!tx(w, clueLang);
   });
   const arr = cand.slice();
   for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }

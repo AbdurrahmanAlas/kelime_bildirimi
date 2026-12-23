@@ -324,6 +324,14 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
       ok(q.every((x) => x.options.length === 3 && new Set(x.options).size === 3 && x.answer >= 0 && x.answer < 3), `çark ${lang}: 3 farklı şık, doğru indeks`);
       ok(q.every((x) => x.options.every((o) => o.length && o.toUpperCase().length)), `çark ${lang}: şıklar dolu`);
     }
+    {
+      const q = wh.buildWheel(WORDS.filter((w) => w.level !== 'DAILY' && w.ar), 'ar', 'tr');
+      ok(q.length >= 15 && q.every((x) => x.options.length === 3 && new Set(x.options).size === 3), `çark ar: harf ve şıklar tamam (${q.length})`);
+      const pz = load(ROOT + '/src/puzzle.ts');
+      ok(pz.norm('أَهْلاً', 'ar') === 'اهلا', 'arapça normalleştirme');
+      const p = pz.generate(WORDS.filter((w) => w.ar && w.tr), 'ar', 'tr', 'mid', 'ALL', pz.seeded(3));
+      ok(p && p.words.length >= 6 && p.words.every((w) => w.cells.map(([r, c]) => p.grid[r][c]).join('') === w.text), 'arapça bulmaca üretiliyor');
+    }
     ok(wh.wheelStars(26, 26) === 3 && wh.wheelStars(10, 26) === 1 && wh.wheelStars(2, 26) === 0, 'çark yıldızları');
     ok(wh.wheelXp(26, 26, false) === 26 * 3 + 35 && wh.wheelXp(5, 26, true) === 15 + 15 + 20, 'çark XP');
     const ws = await wh.saveWheel({ correct: 20, daily: false });

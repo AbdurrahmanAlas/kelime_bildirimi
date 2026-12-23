@@ -8,7 +8,8 @@ export const WHEEL_TIMES = [{ sec: 6, label: 'Rahat', emoji: '🐢' }, { sec: 4,
 export const WHEEL_LEVELS_FREE_PER_DAY = 2;
 const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const TR = 'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ';
-export const alphabetFor = (l: Lang) => (l === 'tr' ? TR : AZ);
+const AR = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
+export const alphabetFor = (l: Lang) => (l === 'tr' ? TR : l === 'ar' ? AR : AZ);
 
 export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => number = Math.random): WQ[] {
   const by = new Map<string, Word[]>();
