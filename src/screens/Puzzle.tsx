@@ -11,6 +11,7 @@ import { ScreenProps } from './types';
 import { QUIZ_LEVELS } from '../quiz';
 import { recordPuzzle, dayKey } from '../progress';
 import { puzzleScore } from '../challenge';
+import { Collapsible, DailyRow, GAME_COLORS, GameHero } from '../gameUi';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import {
   DIFFS, Diff, FREE_PUZZLES_PER_DAY, grantPuzzleExtra, PUZZLE_LANGS, Puzzle as PuzzleT, PuzzleStats, dailyDone, diffOf, generate, loadPuzzle, matchPath,
@@ -108,55 +109,46 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
 
   if (phase === 'menu') {
     const dailyOk = stats ? !dailyDone(stats) : true;
+    const lvName = lv === 'ALL' ? 'Hepsi' : LEVEL_SHORT[lv];
+    const dd = diffOf(diff);
     return (
       <>
-        <ScreenHeader emoji="🧩" title="Kelime Bulmaca" subtitle="Harflerin arasına saklanmış kelimeleri bul. Parmağını sürükle." />
-        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
-          <Text style={s.heroBig}>☀️ Günün bulmacası</Text>
-          <Text style={s.heroSub}>{dailyOk ? 'Herkese aynı bulmaca · +25 XP bonus' : 'Bugünkünü çözdün 🎉 Yarın yenisi gelir'}</Text>
-          <Pressable disabled={!dailyOk} onPress={() => begin(true)} style={[s.go, !dailyOk && { opacity: 0.5 }]}><Text style={s.goText}>{dailyOk ? 'Başla  ▶' : '✓ Tamam'}</Text></Pressable>
-        </LinearGradient>
+        <GameHero
+          colors={GAME_COLORS.puzzle} emoji="🧩" title="Kelime Bulmaca" subtitle="Harflerin arasına saklanmış kelimeleri bul. Parmağını sürükle."
+          cta={blocked === 'diff' ? '🔒 Pro gerekli' : blocked ? 'Bugünlük bitti' : locked ? 'Tadımlık başla  ▶' : 'Bulmaca başlat  ▶'} ctaDisabled={!!blocked} onCta={() => begin(false)}
+          note={!pro && !locked && blocked !== 'diff' ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
+        />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        <Card title="Zorluk" hint="Zor ve Usta: Pro">
-          <View style={{ gap: 8 }}>
-            {DIFFS.map((d) => (
-              <Pressable key={d.id} onPress={() => setDiff(d.id)} style={[s.diff, diff === d.id && { borderColor: t.accent, backgroundColor: 'rgba(255,255,255,0.10)' }]}>
-                <Text style={s.diffEmoji}>{d.emoji}</Text>
-                <View style={{ flex: 1 }}>
-                  <Text style={s.diffTitle}>{!pro && d.pro ? '🔒 ' : ''}{d.label} · {d.size}×{d.size} · {d.words} kelime</Text>
-                  <Text style={s.diffSub}>{d.text}</Text>
-                </View>
-              </Pressable>
-            ))}
-          </View>
-        </Card>
-        <Card title="Hangi dilde aranacak?" hint={`İpuçları ${flag(clueLang)} ${LANGS.find((x) => x.code === clueLang)?.name} olarak gelir`}>
-          <Row cols={3}>
-            {PUZZLE_LANGS.map((l) => (
-              <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />
-            ))}
-          </Row>
-        </Card>
-        <Card title="Seviye" hint="Kelimeler hangi seviyeden gelsin?">
-          <Row cols={3}>
-            <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
-            {QUIZ_LEVELS.map((x) => (
-              <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />
-            ))}
-          </Row>
-        </Card>
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantPuzzleExtra(); setStats(await loadPuzzle()); }} /></View>}
         {blocked ? (
-          <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}>
+          <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
             <Text style={s.btnText}>
               {blocked === 'diff' ? '💎 Zor ve Usta için Pro\'yu aç' : blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${FREE_PUZZLES_PER_DAY} bulmaca bitti · Sınırsız için Pro`}
             </Text>
           </Pressable>
-        ) : (
-          <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}>
-            <Text style={s.btnText}>🧩 Bulmaca başlat{locked ? ' (ücretsiz tadımlık)' : !pro ? ` · bugün ${left} hak kaldı` : ''}</Text>
-          </Pressable>
-        )}
+        ) : null}
+        <DailyRow title="Günün bulmacası" sub="Herkese aynı bulmaca · +25 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
+        <Text style={s.sectionLabel}>Zorluk</Text>
+        <View style={s.tiles}>
+          {DIFFS.map((d) => (
+            <Pressable key={d.id} onPress={() => setDiff(d.id)} style={[s.dTile, diff === d.id && { borderColor: '#fff', backgroundColor: 'rgba(255,255,255,0.16)' }]}>
+              <Text style={s.dEmoji}>{d.emoji}</Text>
+              <Text style={s.dLabel}>{!pro && d.pro ? '🔒 ' : ''}{d.label}</Text>
+              <Text style={s.dSub}>{d.size}×{d.size}</Text>
+            </Pressable>
+          ))}
+        </View>
+        <Text style={s.dHint}>{dd.words} kelime · {dd.text}</Text>
+        <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((x) => x.code === find)?.name}`}>
+          <Text style={s.cHint}>İpuçları {flag(clueLang)} {LANGS.find((x) => x.code === clueLang)?.name} olarak gelir.</Text>
+          <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />)}</Row>
+        </Collapsible>
+        <Collapsible title="📚 Seviye" value={lvName}>
+          <Row cols={3}>
+            <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
+            {QUIZ_LEVELS.map((x) => <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />)}
+          </Row>
+        </Collapsible>
         <AdBanner pro={pro} />
       </>
     );
@@ -302,6 +294,14 @@ const s = StyleSheet.create({
   go: { backgroundColor: 'rgba(0,0,0,0.28)', borderRadius: 18, paddingHorizontal: 34, paddingVertical: 14, marginTop: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
   goText: { color: '#fff', fontSize: 18, fontWeight: '800' },
   xpPill: { color: '#fff', fontWeight: '800', marginTop: 12, backgroundColor: 'rgba(0,0,0,0.28)', paddingHorizontal: 14, paddingVertical: 6, borderRadius: 14, overflow: 'hidden' },
+  cHint: { color: C.muted, fontSize: 12, marginBottom: 10 },
+  sectionLabel: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 1, marginBottom: 8, marginLeft: 4 },
+  tiles: { flexDirection: 'row', gap: 8 },
+  dTile: { flex: 1, alignItems: 'center', paddingVertical: 12, borderRadius: 18, borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.16)', backgroundColor: 'rgba(255,255,255,0.06)' },
+  dEmoji: { fontSize: 26 },
+  dLabel: { color: '#fff', fontSize: 13, fontWeight: '800', marginTop: 4 },
+  dSub: { color: C.muted, fontSize: 11, marginTop: 2 },
+  dHint: { color: C.muted, fontSize: 12, textAlign: 'center', marginTop: 8, marginBottom: 14 },
   warn: { color: C.danger, textAlign: 'center', marginBottom: 10, fontWeight: '700' },
   diff: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderRadius: 16, borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.14)' },
   diffEmoji: { fontSize: 26 },

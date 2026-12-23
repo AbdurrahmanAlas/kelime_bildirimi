@@ -3,7 +3,8 @@ import { Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-nativ
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
-import { Card, Chip, Pulse, Row, ScreenHeader } from '../ui';
+import { Card, Chip, Pulse, Row } from '../ui';
+import { Collapsible, GAME_COLORS, GameTile } from '../gameUi';
 import { ScreenProps } from './types';
 import { WheelGame } from './Wheel';
 import { PuzzleGame } from './Puzzle';
@@ -105,49 +106,65 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
 
   const list = Object.entries(store.items).sort((a, b) => b[1].at - a[1].at);
 
+  const colors = game === 'wheel' ? GAME_COLORS.wheel : game === 'puzzle' ? GAME_COLORS.puzzle : GAME_COLORS.quiz;
+  const lvName = lv === 'ALL' ? 'Hepsi' : LEVEL_SHORT[lv];
+  const extra = game === 'wheel' ? `${WHEEL_TIMES[Number(x.wheel)]?.emoji ?? ''} ${WHEEL_TIMES[Number(x.wheel)]?.sec ?? 4}sn` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
+
   return (
     <>
-      <Pressable onPress={onBack} style={{ marginBottom: 6 }}><Text style={s.back}>‹ Öğren</Text></Pressable>
-      <ScreenHeader emoji="⚔️" title="Meydan oku" subtitle="Arkadaşlarınla aynı soruları çöz, skorları karşılaştır. İnternet ya da hesap gerekmez." />
+      <Pressable onPress={onBack} style={{ marginBottom: 8 }}><Text style={s.back}>‹ Öğren</Text></Pressable>
+      <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
+        <Text style={s.bgSword}>⚔️</Text>
+        <Text style={s.heroTitle}>Meydan oku</Text>
+        <Text style={s.heroSub}>Arkadaşlarınla aynı soruları çöz, kim kazanıyor gör.{'\n'}İnternet ya da hesap gerekmez.</Text>
+      </LinearGradient>
 
-      <Card title="Takma adın" hint="Skor tablosunda bu görünür">
-        <TextInput value={store.name} onChangeText={(name) => persist({ ...store, name: name.slice(0, 14) })} placeholder="Örn. Ali" placeholderTextColor={C.muted} style={s.input} maxLength={14} />
-      </Card>
+      <View style={s.nameRow}>
+        <Text style={s.nameLabel}>Takma adın</Text>
+        <TextInput value={store.name} onChangeText={(name) => persist({ ...store, name: name.slice(0, 14) })} placeholder="Örn. Ali" placeholderTextColor={C.muted} style={s.nameInput} maxLength={14} />
+      </View>
 
-      <Card title="Yeni meydan okuma" hint="Oluştur, ilk sen oyna, sonra arkadaşlarına gönder">
-        <Row cols={3}>
-          {(['wheel', 'puzzle', 'quiz'] as Game[]).map((g) => <Chip key={g} accent={t.accent} on={game === g} onPress={() => setGame(g)} label={GAME_LABEL[g].replace('Kelime ', '')} />)}
-        </Row>
-        <Text style={s.label}>Aranacak dil (soru {flag(clue)} gelir)</Text>
-        <Row cols={3}>
-          {PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((y) => y.code === l)?.name}`} />)}
-        </Row>
-        <Text style={s.label}>Seviye</Text>
+      <Text style={s.step}>1 · Oyunu seç</Text>
+      <View style={{ flexDirection: 'row', gap: 10, marginBottom: 16 }}>
+        <GameTile emoji="🎡" label="Harf çarkı" colors={GAME_COLORS.wheel} on={game === 'wheel'} onPress={() => setGame('wheel')} />
+        <GameTile emoji="🧩" label="Bulmaca" colors={GAME_COLORS.puzzle} on={game === 'puzzle'} onPress={() => setGame('puzzle')} />
+        <GameTile emoji="🎯" label="Quiz" colors={GAME_COLORS.quiz} on={game === 'quiz'} onPress={() => setGame('quiz')} />
+      </View>
+
+      <Text style={s.step}>2 · Ayarla (istersen)</Text>
+      <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((y) => y.code === find)?.name}`}>
+        <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((y) => y.code === l)?.name}`} />)}</Row>
+      </Collapsible>
+      <Collapsible title="📚 Seviye" value={lvName}>
         <Row cols={3}>
           <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
           {QUIZ_LEVELS.map((l) => <Chip key={l} accent={t.accent} on={lv === l} onPress={() => setLv(l)} label={LEVEL_SHORT[l]} />)}
         </Row>
-        {game === 'wheel' && (
-          <>
-            <Text style={s.label}>Süre</Text>
-            <Row cols={3}>{WHEEL_TIMES.map((w, i) => <Chip key={w.sec} accent={t.accent} on={x.wheel === String(i)} onPress={() => setX({ ...x, wheel: String(i) })} label={`${w.emoji} ${w.sec}sn`} />)}</Row>
-          </>
-        )}
-        {game === 'puzzle' && (
-          <>
-            <Text style={s.label}>Zorluk</Text>
-            <Row cols={4}>{DIFFS.map((d) => <Chip key={d.id} accent={t.accent} on={x.puzzle === d.id} onPress={() => setX({ ...x, puzzle: d.id })} label={`${d.emoji} ${d.label}`} />)}</Row>
-          </>
-        )}
-        <Pressable onPress={create} style={[s.btn, { backgroundColor: t.accent, marginTop: 16 }]}><Text style={s.btnText}>⚔️ Oluştur ve oyna</Text></Pressable>
-        <Text style={s.hint}>Davet gelen kişiler Pro olmasa bile bu seviyeyi oynayabilir.</Text>
-      </Card>
+      </Collapsible>
+      {game !== 'quiz' && (
+        <Collapsible title={game === 'wheel' ? '⏱ Süre' : '🎚 Zorluk'} value={extra}>
+          {game === 'wheel'
+            ? <Row cols={3}>{WHEEL_TIMES.map((w, i) => <Chip key={w.sec} accent={t.accent} on={x.wheel === String(i)} onPress={() => setX({ ...x, wheel: String(i) })} label={`${w.emoji} ${w.sec}sn`} />)}</Row>
+            : <Row cols={4}>{DIFFS.map((d) => <Chip key={d.id} accent={t.accent} on={x.puzzle === d.id} onPress={() => setX({ ...x, puzzle: d.id })} label={`${d.emoji} ${d.label}`} />)}</Row>}
+        </Collapsible>
+      )}
 
-      <Card title="Mesajı yapıştır" hint="Arkadaşından gelen davet ya da skor mesajının tamamını buraya yapıştır">
+      <Text style={s.step}>3 · Başla ve gönder</Text>
+      <Pulse amount={0.03}>
+        <Pressable onPress={create}>
+          <LinearGradient colors={colors} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.create}>
+            <Text style={s.createText}>⚔️ Oluştur ve oyna</Text>
+          </LinearGradient>
+        </Pressable>
+      </Pulse>
+      <Text style={s.hint}>Önce sen oyna, sonra sonucunu arkadaşlarına gönder. Davet alan Pro olmasa da oynayabilir.</Text>
+
+      <View style={{ height: 14 }} />
+      <Collapsible title="📥 Arkadaşımdan mesaj aldım" value={paste.trim() ? 'Hazır' : 'Yapıştır'}>
         <TextInput value={paste} onChangeText={setPaste} placeholder="Mesajı buraya yapıştır…" placeholderTextColor={C.muted} multiline style={[s.input, { minHeight: 80, textAlignVertical: 'top' }]} />
         <Pressable disabled={!paste.trim()} onPress={submit} style={[s.btn, { backgroundColor: t.accent, marginTop: 10 }, !paste.trim() && { opacity: 0.5 }]}><Text style={s.btnText}>Katıl / Skoru ekle</Text></Pressable>
-        {note ? <Text style={s.note}>{note}</Text> : null}
-      </Card>
+      </Collapsible>
+      {note ? <Text style={s.note}>{note}</Text> : null}
 
       {list.length > 0 && <Text style={s.section}>Meydanlarım</Text>}
       {list.map(([id, it]) => <Board key={id} it={it} id={id} t={t} onPlay={() => { setMine(null); setActive(id); }} />)}
@@ -181,6 +198,16 @@ function Board({ it, id, t, onPlay }: { it: Item; id: string; t: ScreenProps['t'
 }
 
 const s = StyleSheet.create({
+  hero: { borderRadius: 30, paddingVertical: 24, paddingHorizontal: 20, alignItems: 'center', overflow: 'hidden', marginBottom: 14 },
+  bgSword: { position: 'absolute', right: -10, top: -18, fontSize: 130, opacity: 0.16 },
+  heroTitle: { color: '#fff', fontSize: 30, fontWeight: '900', letterSpacing: -0.3 },
+  heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, marginTop: 6, textAlign: 'center', lineHeight: 20 },
+  nameRow: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.card, borderRadius: 20, borderWidth: 1, borderColor: C.cardBorder, paddingLeft: 16, paddingRight: 8, paddingVertical: 6, marginBottom: 18 },
+  nameLabel: { color: C.muted, fontSize: 13, fontWeight: '700' },
+  nameInput: { flex: 1, color: '#fff', fontSize: 17, fontWeight: '800', paddingVertical: 8, textAlign: 'right', paddingRight: 8 },
+  step: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 1, marginBottom: 10, marginLeft: 4 },
+  create: { borderRadius: 24, paddingVertical: 18, alignItems: 'center', elevation: 6 },
+  createText: { color: '#fff', fontSize: 19, fontWeight: '900' },
   back: { color: C.muted, fontSize: 15, fontWeight: '700' },
   input: { color: '#fff', fontSize: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)', borderRadius: 14, paddingHorizontal: 14, paddingVertical: 12, backgroundColor: 'rgba(255,255,255,0.06)' },
   label: { color: C.text, fontSize: 14, fontWeight: '700', marginTop: 16, marginBottom: 10 },
