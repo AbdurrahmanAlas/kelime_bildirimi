@@ -3,7 +3,7 @@ import { Lang, Level, WORDS } from './words';
 
 // Meydan okuma: sunucusuz yarışma. Davet kodu oyunun tohumunu ve ayarlarını taşır; aynı kodu açan herkes AYNI soruları görür.
 // Sonuç, mesajın içindeki imzalı bir kodla geri gelir; meydan okuyan mesajı yapıştırınca skor tablosuna eklenir.
-export type Game = 'wheel' | 'puzzle' | 'quiz';
+export type Game = 'wheel' | 'puzzle' | 'quiz' | 'match';
 export type Challenge = { g: Game; s: number; l: Level | 'ALL'; f: Lang; c: Lang; x: string; n: string; v: number };
 export type Res = { n: string; s: number; t: number; r: number; o: number };
 export type ChallengeRun = {
@@ -13,7 +13,7 @@ export type ChallengeRun = {
   onExit: () => void;
 };
 
-export const GAME_LABEL: Record<Game, string> = { wheel: '🎡 Harf çarkı', puzzle: '🧩 Kelime bulmaca', quiz: '🎯 Quiz' };
+export const GAME_LABEL: Record<Game, string> = { wheel: '🎡 Harf çarkı', puzzle: '🧩 Kelime bulmaca', quiz: '🎯 Quiz', match: '🔗 Eşleştir' };
 
 // ---- puanlama (üç oyunda da: yüksek puan kazanır; eşitlikte kısa süre)
 export const wheelScore = (correct: number, bonus: number) => correct * 100 + bonus;
@@ -43,7 +43,7 @@ export const challengeId = (code: string) => hash(code).slice(0, 8);
 export function decodeChallenge(code: string): Challenge | null {
   try {
     const o = unb64(code.replace(/^KP1\./, ''));
-    if (!['wheel', 'puzzle', 'quiz'].includes(o.g) || typeof o.s !== 'number' || !o.f || !o.c || typeof o.x !== 'string') return null;
+    if (!['wheel', 'puzzle', 'quiz', 'match'].includes(o.g) || typeof o.s !== 'number' || !o.f || !o.c || typeof o.x !== 'string') return null;
     return { g: o.g, s: o.s, l: o.l, f: o.f, c: o.c, x: o.x, n: String(o.n ?? ''), v: Number(o.v) || 0 };
   } catch { return null; }
 }

@@ -315,6 +315,22 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ss.today === 1 && pz.puzzlesLeft(ss, false) === 2 && pz.puzzlesLeft(ss, true) === 99, 'günlük bulmaca hakkı');
   }
 
+  // ---- eşleştir
+  {
+    const mt = load(ROOT + '/src/match.ts'), pz = load(ROOT + '/src/puzzle.ts'), cg = load(ROOT + '/src/challenge.ts');
+    for (const [lang, clue] of [['en', 'tr'], ['de', 'tr'], ['tr', 'en'], ['ar', 'tr']]) {
+      const rs = mt.buildMatch(WORDS.filter((w) => w.level !== 'DAILY'), lang, clue, pz.seeded(5));
+      ok(rs.length === 3 && rs.every((r) => r.pairs.length === 6 && [...r.left].sort().join() === '0,1,2,3,4,5' && [...r.right].sort().join() === '0,1,2,3,4,5'), `eşleştir ${lang}: 3 tur x 6 çift`);
+      const all = rs.flatMap((r) => r.pairs.map((p) => p.a.toLowerCase()));
+      ok(new Set(all).size === all.length, `eşleştir ${lang}: tekrar eden kelime yok`);
+    }
+    const a = JSON.stringify(mt.buildMatch(WORDS, 'en', 'tr', pz.seeded(9))), b = JSON.stringify(mt.buildMatch(WORDS, 'en', 'tr', pz.seeded(9)));
+    ok(a === b, 'eşleştir: aynı tohum aynı turlar');
+    ok(mt.matchScore(18, 60, 2) === 1810 && mt.matchStars(0, 18, 18) === 3 && mt.matchStars(5, 18, 18) === 2 && mt.matchStars(0, 4, 18) === 0, 'eşleştir puan/yıldız');
+    const ch = cg.newChallenge('match', 'ALL', 'en', 'tr', '0', 'Ali');
+    ok(cg.decodeChallenge(cg.encodeChallenge(ch)).g === 'match', 'eşleştir meydan kodu');
+  }
+
   // ---- harf çarkı
   {
     const wh = load(ROOT + '/src/wheel.ts');

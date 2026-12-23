@@ -7,6 +7,7 @@ import { Card, Chip, Pulse, Row } from '../ui';
 import { Collapsible, GAME_COLORS, GameTile } from '../gameUi';
 import { ScreenProps } from './types';
 import { WheelGame } from './Wheel';
+import { MatchGame } from './Match';
 import { PuzzleGame } from './Puzzle';
 import { Quiz } from './Quiz';
 import { QUIZ_LEVELS } from '../quiz';
@@ -29,7 +30,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const [game, setGame] = useState<Game>('wheel');
   const [lv, setLv] = useState<Level | 'ALL'>('ALL');
   const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
-  const [x, setX] = useState<Record<Game, string>>({ wheel: '1', puzzle: 'mid', quiz: '0' });
+  const [x, setX] = useState<Record<Game, string>>({ wheel: '1', puzzle: 'mid', quiz: '0', match: '0' });
   const [paste, setPaste] = useState('');
   const [note, setNote] = useState('');
   const clue: Lang = st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
@@ -54,7 +55,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
       },
       onExit: () => { setActive(null); setMine(null); },
     };
-    const Game_ = it.ch.g === 'wheel' ? WheelGame : it.ch.g === 'puzzle' ? PuzzleGame : Quiz;
+    const Game_ = it.ch.g === 'wheel' ? WheelGame : it.ch.g === 'puzzle' ? PuzzleGame : it.ch.g === 'match' ? MatchGame : Quiz;
     return (
       <>
         {mine && mine.id === active && (
@@ -106,7 +107,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
 
   const list = Object.entries(store.items).sort((a, b) => b[1].at - a[1].at);
 
-  const colors = game === 'wheel' ? GAME_COLORS.wheel : game === 'puzzle' ? GAME_COLORS.puzzle : GAME_COLORS.quiz;
+  const colors = GAME_COLORS[game];
   const lvName = lv === 'ALL' ? 'Hepsi' : LEVEL_SHORT[lv];
   const extra = game === 'wheel' ? `${WHEEL_TIMES[Number(x.wheel)]?.emoji ?? ''} ${WHEEL_TIMES[Number(x.wheel)]?.sec ?? 4}sn` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
 
@@ -128,6 +129,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
       <View style={{ flexDirection: 'row', gap: 10, marginBottom: 16 }}>
         <GameTile emoji="🎡" label="Harf çarkı" colors={GAME_COLORS.wheel} on={game === 'wheel'} onPress={() => setGame('wheel')} />
         <GameTile emoji="🧩" label="Bulmaca" colors={GAME_COLORS.puzzle} on={game === 'puzzle'} onPress={() => setGame('puzzle')} />
+        <GameTile emoji="🔗" label="Eşleştir" colors={GAME_COLORS.match} on={game === 'match'} onPress={() => setGame('match')} />
         <GameTile emoji="🎯" label="Quiz" colors={GAME_COLORS.quiz} on={game === 'quiz'} onPress={() => setGame('quiz')} />
       </View>
 
@@ -141,7 +143,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
           {QUIZ_LEVELS.map((l) => <Chip key={l} accent={t.accent} on={lv === l} onPress={() => setLv(l)} label={LEVEL_SHORT[l]} />)}
         </Row>
       </Collapsible>
-      {game !== 'quiz' && (
+      {(game === 'wheel' || game === 'puzzle') && (
         <Collapsible title={game === 'wheel' ? '⏱ Süre' : '🎚 Zorluk'} value={extra}>
           {game === 'wheel'
             ? <Row cols={3}>{WHEEL_TIMES.map((w, i) => <Chip key={w.sec} accent={t.accent} on={x.wheel === String(i)} onPress={() => setX({ ...x, wheel: String(i) })} label={`${w.emoji} ${w.sec}sn`} />)}</Row>

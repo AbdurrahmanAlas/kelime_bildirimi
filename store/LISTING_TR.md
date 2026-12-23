@@ -7,7 +7,7 @@ Kelime Pop: Dil Öğren
 Çark, bulmaca ve quiz ile dil öğren. 11.000+ kelime, 6 dil, günlük seri.
 
 **Tam açıklama:**
-Dil öğrenmeyi oyuna çeviren uygulama! Kelime Pop; harf çarkı, kelime bulmaca, quiz ve kartlarla İngilizce ve Almanca kelimeleri eğlenerek öğretir. Üstüne ana ekran widget'ı ve bildirimlerle her gün farkında olmadan yeni kelime gelir.
+Dil öğrenmeyi oyuna çeviren uygulama! Kelime Pop; harf çarkı, kelime bulmaca, eşleştirme ve quizle İngilizce ve Almanca kelimeleri eğlenerek öğretir. Üstüne ana ekran widget'ı ve bildirimlerle her gün farkında olmadan yeni kelime gelir.
 
 🎡 HARF ÇARKI
 A'dan Z'ye her harf için bir kelime sorusu: 3 şık, kısa süre. Doğru yeşil, yanlış kırmızı. Her gün yeni "Günün çarkı".
@@ -15,14 +15,14 @@ A'dan Z'ye her harf için bir kelime sorusu: 3 şık, kısa süre. Doğru yeşil
 🧩 KELİME BULMACA
 Harflerin arasına saklanmış kelimeleri parmağınla bul. 4 zorluk: Kolay'dan 12×12'lik Usta'ya. Günün bulmacası ve ipucu var.
 
-🎯 QUIZ VE 🃏 KARTLAR
-Her seviyede quiz, çevir-ve-tekrar-et kartları. Zorlandığın kelimeler daha sık gelir.
+🎯 QUIZ VE 🔗 EŞLEŞTİR
+Her seviyede quiz ve hızlı eşleştirme oyunu. Zorlandığın kelimeler daha sık gelir.
 
 🔥 YOLCULUK
 XP, seviye, seri, günlük hedef ve rozetler. Seri bozulmasın diye akşam hatırlatma bildirimi.
 
 🔊 SESLİ OKUMA
-Her kelimeyi dinle, telaffuzunu öğren. İstersen kartlarda otomatik okusun.
+Her kelimeyi dinle, telaffuzunu öğren. İstersen oyunlarda otomatik okusun.
 
 📚 İÇERİK
 ✔ 11.000'den fazla kelime ve cümle: A1-C2, YDS, YÖKDİL/ÜDS, IELTS, TOEFL, TOEIC ve Almanca sınavları (Goethe)

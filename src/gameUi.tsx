@@ -9,6 +9,7 @@ export const GAME_COLORS = {
   wheel: ['#f97316', '#ec4899'] as [string, string],
   puzzle: ['#10b981', '#3b82f6'] as [string, string],
   quiz: ['#8b5cf6', '#ec4899'] as [string, string],
+  match: ['#06b6d4', '#6366f1'] as [string, string],
   daily: ['#f59e0b', '#ef4444'] as [string, string],
 };
 
