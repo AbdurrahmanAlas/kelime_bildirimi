@@ -37,6 +37,7 @@ export type Settings = {
   autoSpeak: boolean;
   sfx: boolean;           // oyun ses efektleri
   music: boolean;         // oyun arka plan müziği
+  wheelAuto: boolean;     // çarkta cevaptan sonra kendiliğinden sonraki soruya geç
   wheelVoice: boolean;    // çarkta sorular ve cevaplar sesli okunsun
   voices?: Partial<Record<Lang, string>>; // dil başına seçilen okuma sesi      // kartlarda kelimeyi otomatik oku
   dataVersion?: number;   // veri/ayar geçişleri için
@@ -77,6 +78,7 @@ export const DEFAULTS: Settings = {
   sfx: true,
   music: false,
   wheelVoice: true,
+  wheelAuto: true,
   dataVersion: 4,
   onboarded: false,
 };

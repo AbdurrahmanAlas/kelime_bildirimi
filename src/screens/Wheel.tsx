@@ -45,6 +45,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
   const lastSec = useRef(99);
   const bonus = useRef(0);
   const alive = useRef(true);
+  const nextRef = useRef<null | (() => void)>(null);
   useEffect(() => () => { alive.current = false; stopSpeaking(); }, []);
   const t0 = useRef(0);
   const sec = WHEEL_TIMES[secIdx].sec;
@@ -95,15 +96,18 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
     void playSfx(ok ? 'ding' : 'buzz', st.sfx);
     setPicked(i);
     const r = res.slice(); r[idx] = ok ? 'ok' : 'bad'; setRes(r);
-    // Doğru cevap okunması BİTMEDEN sonraki soruya geçilmez (yarıda kesilmesin)
-    const minWait = new Promise<void>((res2) => setTimeout(res2, ok ? 650 : 1300));
-    const talk = st.wheelVoice ? new Promise<void>((res2) => setTimeout(() => { speakAsync(q.options[q.answer], find).then(res2); }, ok ? 200 : 350)) : Promise.resolve();
-    void Promise.all([minWait, talk]).then(() => {
-      if (!alive.current) return;
+    // Hızlı akış: kısa bekle, cevap okunmasını en fazla ~2 sn bekle, sonra geç. Ayrıca "Sonraki" düğmesiyle elle geçilebilir.
+    let fired = false;
+    const go = () => {
+      if (fired || !alive.current) return;
+      fired = true; nextRef.current = null;
       if (idx + 1 >= qs.length) { void finish(r); return; }
       setIdx(idx + 1); setPicked(null); setRemain(1);
       deadline.current = Date.now() + sec * 1000;
-    });
+    };
+    nextRef.current = go;
+    const talk = st.wheelVoice ? new Promise<void>((res2) => setTimeout(() => { void Promise.race([speakAsync(q.options[q.answer], find), new Promise<void>((r3) => setTimeout(r3, 2000))]).then(res2); }, 150)) : Promise.resolve();
+    if (st.wheelAuto) void Promise.all([new Promise<void>((res2) => setTimeout(res2, ok ? 500 : 1000)), talk]).then(go);
   };
 
   useEffect(() => {
@@ -219,6 +223,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
           <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8} style={[s.tg, st.sfx && s.tgOn]}><Text style={s.tgText}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
           <Pressable onPress={() => update({ music: !st.music })} hitSlop={8} style={[s.tg, st.music && s.tgOn]}><Text style={s.tgText}>🎵</Text></Pressable>
           <Pressable onPress={() => update({ wheelVoice: !st.wheelVoice })} hitSlop={8} style={[s.tg, st.wheelVoice && s.tgOn]}><Text style={s.tgText}>🗣</Text></Pressable>
+          <Pressable onPress={() => update({ wheelAuto: !st.wheelAuto })} hitSlop={8} style={[s.tg, st.wheelAuto && s.tgOn]}><Text style={s.tgText}>⏭</Text></Pressable>
         </View>
         <Text style={s.score}>✓ {score}</Text>
       </View>
@@ -253,6 +258,13 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
             </Pressable>
           );
         })}
+        <View style={{ height: 54 }}>
+          {picked !== null && (
+            <Pressable onPress={() => nextRef.current?.()} style={[s.nextBtn, { borderColor: t.accent }]}>
+              <Text style={s.nextText}>Sonraki soru  ▶</Text>
+            </Pressable>
+          )}
+        </View>
       </View>
     </>
   );
@@ -271,6 +283,8 @@ const s = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 8 },
   close: { color: C.muted, fontSize: 22, fontWeight: '700' },
   modeLine: { color: C.muted, fontSize: 13, fontWeight: '700' },
+  nextBtn: { borderRadius: 18, paddingVertical: 14, alignItems: 'center', borderWidth: 2, backgroundColor: 'rgba(255,255,255,0.10)' },
+  nextText: { color: '#fff', fontSize: 17, fontWeight: '800' },
   toggles: { flexDirection: 'row', gap: 8 },
   tg: { width: 38, height: 34, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.18)', opacity: 0.6 },
   tgOn: { opacity: 1, backgroundColor: 'rgba(255,255,255,0.18)' },
