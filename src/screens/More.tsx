@@ -121,7 +121,7 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
         <Text style={{ color: C.muted, fontSize: 12, marginTop: 12, lineHeight: 17 }}>Daha profesyonel sesler için: Telefon ayarları → Metin okuma → Google Konuşma Servisi → Ses verisini yükle, ilgili dilin yüksek kaliteli sesini indir. Sonra burada listede görünür.</Text>
       </Card>
       <Card icon="musical-notes" title="Oyun sesleri" hint="Çark ve bulmacada doğru-yanlış sesleri, arka plan müziği ve çarkta soruları sesli okuma.">
-        {([['sfx', 'Ses efektleri (ding, bzzt, tik-tak)'], ['music', 'Arka plan müziği'], ['wheelVoice', 'Çarkta soruyu ve cevabı sesli oku'], ['wheelAuto', 'Çarkta cevaptan sonra kendiliğinden geç']] as const).map(([k, label]) => (
+        {([['sfx', 'Ses efektleri (ding, bzzt, tik-tak)'], ['music', 'Arka plan müziği'], ['wheelVoice', 'Çarkta soruyu ve cevabı sesli oku'], ['wheelManual', 'Çarkta soruları elle geç (otomatik geçişi kapat)']] as const).map(([k, label]) => (
           <View key={k} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
             <Text style={[s.statusText, { flex: 1 }]}>{label}</Text>
             <Switch value={st[k]} onValueChange={(v) => update({ [k]: v })} trackColor={{ true: t.accent }} />

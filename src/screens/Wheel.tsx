@@ -108,7 +108,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     };
     nextRef.current = go;
     const talk = st.wheelVoice ? new Promise<void>((res2) => setTimeout(() => { void Promise.race([speakAsync(q.options[q.answer], find), new Promise<void>((r3) => setTimeout(r3, 2000))]).then(res2); }, 150)) : Promise.resolve();
-    if (st.wheelAuto) void Promise.all([new Promise<void>((res2) => setTimeout(res2, ok ? 500 : 1000)), talk]).then(go);
+    if (!st.wheelManual) void Promise.all([new Promise<void>((res2) => setTimeout(res2, ok ? 500 : 1000)), talk]).then(go);
   };
 
   useEffect(() => {
@@ -224,7 +224,6 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8} style={[s.tg, st.sfx && s.tgOn]}><Text style={s.tgText}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
           <Pressable onPress={() => update({ music: !st.music })} hitSlop={8} style={[s.tg, st.music && s.tgOn]}><Text style={s.tgText}>🎵</Text></Pressable>
           <Pressable onPress={() => update({ wheelVoice: !st.wheelVoice })} hitSlop={8} style={[s.tg, st.wheelVoice && s.tgOn]}><Text style={s.tgText}>🗣</Text></Pressable>
-          <Pressable onPress={() => update({ wheelAuto: !st.wheelAuto })} hitSlop={8} style={[s.tg, st.wheelAuto && s.tgOn]}><Text style={s.tgText}>⏭</Text></Pressable>
         </View>
         <Text style={s.score}>✓ {score}</Text>
       </View>
