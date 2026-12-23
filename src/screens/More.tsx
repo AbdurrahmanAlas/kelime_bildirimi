@@ -1,13 +1,14 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Alert, Linking, Platform, Pressable, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
 import { ADMIN_ENABLED, checkAdminCode } from '../admin';
 import { C } from '../theme';
-import { WORDS } from '../words';
+import { LANGS, Lang, WORDS } from '../words';
+import { listVoices, speak } from '../speech';
 import { freeTotal, getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
 import { keepAliveIsOn, keepAliveSet, keepAliveSupported } from '../../modules/keepalive';
 import { openAutoStartSettings, openBatterySaverSettings, openBatterySettings } from '../battery';
-import { Card, ScreenHeader, Stepper } from '../ui';
+import { Card, Chip, Row, ScreenHeader, Stepper } from '../ui';
 import { ScreenProps } from './types';
 import { clearShown } from '../scheduler';
 import { AdBanner } from '../ads';
@@ -27,6 +28,29 @@ Kelime Pop, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 • Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
 
 Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.`;
+
+const SAMPLE: Record<Lang, string> = { tr: 'Merhaba, nasılsın? Bugün yeni kelimeler öğrenelim.', en: 'Hello, how are you? Let us learn new words today.', de: 'Hallo, wie geht es dir? Heute lernen wir neue Wörter.', es: 'Hola, ¿cómo estás? Hoy aprendemos palabras nuevas.', fr: 'Bonjour, comment ça va ? Aujourd\'hui, on apprend de nouveaux mots.', ar: 'مرحبا، كيف حالك؟' };
+
+/** Bir dil için cihazdaki okuma seslerini listeler; dokununca örnek cümleyi okur ve seçer. */
+function VoicePicker({ lang, st, update, accent }: { lang: Lang; st: ScreenProps['st']; update: ScreenProps['update']; accent: string }) {
+  const [list, setList] = useState<{ id: string; name: string; hq: boolean; female: boolean }[]>([]);
+  useEffect(() => { listVoices(lang).then((l) => setList(l.slice(0, 8))); }, [lang]);
+  const cur = st.voices?.[lang];
+  const name = LANGS.find((l) => l.code === lang);
+  return (
+    <View style={{ marginTop: 12 }}>
+      <Text style={[s.statusText, { marginBottom: 8 }]}>{name?.flag} {name?.name}</Text>
+      {list.length === 0 ? <Text style={{ color: C.muted, fontSize: 13 }}>Bu dil için telefonda ses bulunamadı. Android ayarları → Metin okuma bölümünden ses verisi indir.</Text> : (
+        <Row cols={4}>
+          <Chip accent={accent} on={!cur} onPress={() => { const v = { ...(st.voices ?? {}) }; delete v[lang]; void update({ voices: v }); setTimeout(() => speak(SAMPLE[lang], lang), 300); }} label="Otomatik" />
+          {list.map((v, i) => (
+            <Chip key={v.id} accent={accent} on={cur === v.id} onPress={() => { void update({ voices: { ...(st.voices ?? {}), [lang]: v.id } }); setTimeout(() => speak(SAMPLE[lang], lang), 300); }} label={`${i + 1}${v.female ? ' ♀' : ''}${v.hq ? ' ⭐' : ''}`} />
+          ))}
+        </Row>
+      )}
+    </View>
+  );
+}
 
 export function More({ st, t, update, pro, granted, count, onTest, prices, onBuyLifetime, onBuySub, onRestore, widgetStamp, onRefreshWidget, admin, onAdmin, onAdminChange }: ScreenProps & { onAdmin: (on: boolean) => void; granted: boolean | null; count: number; onTest: () => void; prices: { lifetime: string | null; yearly: string | null }; onBuyLifetime: () => void; onBuySub: () => void; onRestore: () => void; widgetStamp: number; onRefreshWidget: () => void }) {
   const trialLeft = useTrialLeft();
@@ -91,6 +115,10 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
           <Text style={s.statusText}>Kartlarda otomatik oku</Text>
           <Switch value={st.autoSpeak} onValueChange={(autoSpeak) => update({ autoSpeak })} trackColor={{ true: t.accent }} />
         </View>
+      </Card>
+      <Card icon="mic" title="Ses seçimi" hint="Her dil için bir ses seç, dokununca örnek cümleyi dinlersin. ♀ kadın sesi, ⭐ yüksek kalite. Ses telefonun kendi ses motorundan gelir.">
+        {Array.from(new Set<Lang>(['tr', ...st.langs])).map((l) => <VoicePicker key={l} lang={l} st={st} update={update} accent={t.accent} />)}
+        <Text style={{ color: C.muted, fontSize: 12, marginTop: 12, lineHeight: 17 }}>Daha profesyonel sesler için: Telefon ayarları → Metin okuma → Google Konuşma Servisi → Ses verisini yükle, ilgili dilin yüksek kaliteli sesini indir. Sonra burada listede görünür.</Text>
       </Card>
       <Card icon="musical-notes" title="Oyun sesleri" hint="Çark ve bulmacada doğru-yanlış sesleri, arka plan müziği ve çarkta soruları sesli okuma.">
         {([['sfx', 'Ses efektleri (ding, bzzt, tik-tak)'], ['music', 'Arka plan müziği'], ['wheelVoice', 'Çarkta soruyu ve cevabı sesli oku']] as const).map(([k, label]) => (

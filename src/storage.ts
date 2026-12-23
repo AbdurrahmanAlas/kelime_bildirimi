@@ -37,7 +37,8 @@ export type Settings = {
   autoSpeak: boolean;
   sfx: boolean;           // oyun ses efektleri
   music: boolean;         // oyun arka plan müziği
-  wheelVoice: boolean;    // çarkta sorular ve cevaplar sesli okunsun      // kartlarda kelimeyi otomatik oku
+  wheelVoice: boolean;    // çarkta sorular ve cevaplar sesli okunsun
+  voices?: Partial<Record<Lang, string>>; // dil başına seçilen okuma sesi      // kartlarda kelimeyi otomatik oku
   dataVersion?: number;   // veri/ayar geçişleri için
   seed?: number;          // cihaza özel karıştırma tohumu
   onboarded?: boolean;    // ilk açılış sihirbazı tamamlandı mı

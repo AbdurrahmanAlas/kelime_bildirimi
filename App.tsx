@@ -25,7 +25,7 @@ import { Learn } from './src/screens/Learn';
 import { Journey } from './src/screens/Journey';
 import { Segmented } from './src/ui';
 import { getProgress, loadProgress, setProgressListener } from './src/progress';
-import { warmUpSpeech } from './src/speech';
+import { setVoiceOverrides, warmUpSpeech } from './src/speech';
 import { scheduleStreakReminders } from './src/streak';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
@@ -65,6 +65,7 @@ export default function App() {
 function Main() {
   const insets = useSafeAreaInsets();
   const [st, setSt] = useState<Settings>(DEFAULTS);
+  useEffect(() => { setVoiceOverrides(st.voices); }, [st.voices]);
   const [ready, setReady] = useState(false);
   const [tab, setTabRaw] = useState<Tab>('home');
   const [sub, setSub] = useState<'content' | 'look' | 'more'>('content');

@@ -5,7 +5,7 @@ import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
-import { speak, stopSpeaking } from '../speech';
+import { speak, speakAsync, stopSpeaking } from '../speech';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
@@ -43,6 +43,8 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
   const deadline = useRef(0);
   const lastSec = useRef(99);
   const bonus = useRef(0);
+  const alive = useRef(true);
+  useEffect(() => () => { alive.current = false; stopSpeaking(); }, []);
   const t0 = useRef(0);
   const sec = WHEEL_TIMES[secIdx].sec;
 
@@ -90,14 +92,17 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
     if (ok) bonus.current += Math.round(Math.max(0, remain) * 20);
     if (!ok) Vibration.vibrate(60);
     void playSfx(ok ? 'ding' : 'buzz', st.sfx);
-    if (st.wheelVoice) setTimeout(() => speak(q.options[q.answer], find), ok ? 250 : 400);
     setPicked(i);
     const r = res.slice(); r[idx] = ok ? 'ok' : 'bad'; setRes(r);
-    setTimeout(() => {
+    // Doğru cevap okunması BİTMEDEN sonraki soruya geçilmez (yarıda kesilmesin)
+    const minWait = new Promise<void>((res2) => setTimeout(res2, ok ? 650 : 1300));
+    const talk = st.wheelVoice ? new Promise<void>((res2) => setTimeout(() => { speakAsync(q.options[q.answer], find).then(res2); }, ok ? 200 : 350)) : Promise.resolve();
+    void Promise.all([minWait, talk]).then(() => {
+      if (!alive.current) return;
       if (idx + 1 >= qs.length) { void finish(r); return; }
       setIdx(idx + 1); setPicked(null); setRemain(1);
       deadline.current = Date.now() + sec * 1000;
-    }, ok ? 650 : 1300);
+    });
   };
 
   useEffect(() => {
