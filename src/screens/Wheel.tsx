@@ -11,9 +11,10 @@ import { ScreenProps } from './types';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
 import { wheelScore } from '../challenge';
+import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import {
-  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
+  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
 
 type Phase = 'menu' | 'play' | 'end';
@@ -64,7 +65,9 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
     deadline.current = Date.now() + sec * 1000; setRemain(1); setPhase('play');
   };
 
+  const gated = (fn: () => void) => () => { void afterGame(pro).then(fn); };
   const finish = async (r: Res[]) => {
+    void noteGameDone(pro);
     const correct = r.filter((x) => x === 'ok').length;
     const xp = wheelXp(correct, qs.length, daily);
     if (ch && challenge) {
@@ -150,6 +153,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
             {QUIZ_LEVELS.map((x) => <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />)}
           </Row>
         </Card>
+        {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}>
             <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${WHEEL_LEVELS_FREE_PER_DAY} çark bitti · Sınırsız için Pro`}</Text>
@@ -159,6 +163,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
             <Text style={s.btnText}>🎡 Çarkı çevir{locked ? ' (ücretsiz tadımlık)' : !pro ? ` · bugün ${left} hak kaldı` : ''}</Text>
           </Pressable>
         )}
+        <AdBanner pro={pro} />
       </>
     );
   }
@@ -187,10 +192,12 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
         ) : null}
         <View style={{ gap: 10 }}>
           {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {!ch && !daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
+          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
           {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          {!ch && <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          <ProNudge pro={pro} onBuy={onBuy} />
         </View>
+        <AdBanner pro={pro} />
       </>
     );
   }

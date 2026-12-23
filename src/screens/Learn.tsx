@@ -14,6 +14,7 @@ import { WheelGame } from './Wheel';
 import { ChallengeScreen } from './Challenge';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
+import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
 
 /** "Öğren" sekmesi: Kartlar (çevir ve tekrar et) ve Quiz (sınav). */
 export function Learn(props: ScreenProps) {
@@ -116,6 +117,7 @@ function Cards({ st, t, update, pro, onBuy }: ScreenProps) {
       const r = await recordCards(k, deck.length);
       setXp(k.length * 3 + (deck.length - k.length) + 10);
       void r;
+      void noteGameDone(pro);
       setPhase('end');
       return;
     }
@@ -156,10 +158,12 @@ function Cards({ st, t, update, pro, onBuy }: ScreenProps) {
           {taste ? (
             <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable>
           ) : (
-            <Pressable onPress={start} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni tur</Text></Pressable>
+            <Pressable onPress={() => { void afterGame(pro).then(start); }} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni tur</Text></Pressable>
           )}
-          <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
+          <Pressable onPress={() => { void afterGame(pro).then(() => setPhase('menu')); }} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
+          <ProNudge pro={pro} onBuy={onBuy} />
         </View>
+        <AdBanner pro={pro} />
       </>
     );
   }

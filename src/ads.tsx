@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { Alert, Pressable, Text, View } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ADMIN_ENABLED } from './admin';
-import mobileAds, { AdEventType, AdsConsent, BannerAd, BannerAdSize, RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
-import { ADMOB_BANNER_ID, ADMOB_REWARDED_ID, USE_TEST_ADS } from './config';
+import mobileAds, { AdEventType, AdsConsent, BannerAd, BannerAdSize, InterstitialAd, RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
+import { ADMOB_BANNER_ID, ADMOB_INTERSTITIAL_ID, ADMOB_REWARDED_ID, USE_TEST_ADS } from './config';
 import { C } from './theme';
 import { HOUR, MAX_HOURS, REWARD_HOURS, grantTrial, useTrialLeft } from './trial';
 
@@ -25,7 +26,7 @@ export function initAds(): Promise<boolean> {
 }
 
 /** Ödüllü reklamı yükler ve gösterir. İzleme tamamlanırsa true döner. */
-function showRewarded(): Promise<boolean> {
+export function showRewarded(): Promise<boolean> {
   return new Promise((resolve) => {
     initAds().then((ok) => {
       if (!ok) return resolve(false);
@@ -96,5 +97,89 @@ export function AdBanner({ pro }: { pro: boolean }) {
         onAdFailedToLoad={(e: any) => { setErr(String(e?.code ?? '') + ' ' + String(e?.message ?? '')); setFailed(true); }}
       />
     </View>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------
+// Geçiş (interstitial) reklamı: yalnızca oyun BİTTİKTEN sonra, "yeni oyun / menü" düğmesine basılınca.
+// Kullanıcıyı sıkmamak için sıkı sınırlar: ilk 24 saat yok, en az 3 oyunda bir, en az 4 dakika arayla.
+// Reklam önceden yüklenir; hazır değilse hiç beklenmez (kullanıcı gecikme görmez). Pro/deneme kullanıcısında yok.
+const FIRST_KEY = 'ads.first.v1';
+const GRACE_MS = 24 * 3600 * 1000, MIN_GAP_MS = 4 * 60 * 1000, EVERY_N_GAMES = 3;
+let firstSeen = 0, gamesSince = 0, lastShown = 0, inter: InterstitialAd | null = null, interReady = false;
+
+async function loadFirstSeen() {
+  if (firstSeen) return;
+  try {
+    const v = await AsyncStorage.getItem(FIRST_KEY);
+    firstSeen = v ? Number(v) : Date.now();
+    if (!v) await AsyncStorage.setItem(FIRST_KEY, String(firstSeen));
+  } catch { firstSeen = Date.now(); }
+}
+export const interstitialEligible = (pro: boolean, now = Date.now()) =>
+  !pro && firstSeen > 0 && now - firstSeen >= GRACE_MS && gamesSince >= EVERY_N_GAMES && now - lastShown >= MIN_GAP_MS;
+
+function preloadInterstitial() {
+  if (inter || interReady) return;
+  initAds().then((ok) => {
+    if (!ok) return;
+    const unit = USE_TEST_ADS || !ADMOB_INTERSTITIAL_ID ? TestIds.INTERSTITIAL : ADMOB_INTERSTITIAL_ID;
+    const ad = InterstitialAd.createForAdRequest(unit);
+    inter = ad;
+    ad.addAdEventListener(AdEventType.LOADED, () => { interReady = true; });
+    ad.addAdEventListener(AdEventType.ERROR, () => { inter = null; interReady = false; });
+    ad.load();
+  });
+}
+
+/** Bir oyun/tur bitince çağır: sayacı artırır ve uygunsa sonraki reklamı arka planda yükler. */
+export async function noteGameDone(pro: boolean) {
+  if (pro) return;
+  await loadFirstSeen();
+  gamesSince++;
+  if (interstitialEligible(false)) preloadInterstitial();
+}
+
+/** "Yeni oyun / menüye dön" düğmelerinde çağır. Reklam gösterilirse kapanınca, gösterilmezse hemen döner. */
+export function afterGame(pro: boolean): Promise<void> {
+  return new Promise((resolve) => {
+    if (!interstitialEligible(pro) || !inter || !interReady) return resolve();
+    const ad = inter;
+    inter = null; interReady = false; gamesSince = 0; lastShown = Date.now();
+    let done = false;
+    const fin = () => { if (done) return; done = true; resolve(); setTimeout(preloadInterstitialLater, 60000); };
+    ad.addAdEventListener(AdEventType.CLOSED, fin);
+    ad.addAdEventListener(AdEventType.ERROR, fin);
+    ad.show().catch(fin);
+    setTimeout(fin, 60000);
+  });
+}
+const preloadInterstitialLater = () => { if (gamesSince >= EVERY_N_GAMES - 1) preloadInterstitial(); };
+
+/** Günlük hak bitince: "Reklam izle, +1 hak". Kullanıcı isteyerek izler, zorlanmaz. */
+export function ExtraPlayButton({ onGrant, accent }: { onGrant: () => void | Promise<void>; accent: string }) {
+  const [busy, setBusy] = useState(false);
+  const go = async () => {
+    if (busy) return;
+    setBusy(true);
+    const ok = await showRewarded();
+    setBusy(false);
+    if (ok) await onGrant();
+    else Alert.alert('Reklam hazır değil', 'Şu an gösterilecek reklam bulunamadı. Biraz sonra tekrar dene.');
+  };
+  return (
+    <Pressable onPress={go} disabled={busy} style={{ borderRadius: 18, paddingVertical: 15, alignItems: 'center', borderWidth: 2, borderColor: accent, backgroundColor: 'rgba(255,255,255,0.06)', opacity: busy ? 0.6 : 1 }}>
+      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? 'Reklam yükleniyor…' : '▶️ Kısa reklam izle, +1 hak kazan'}</Text>
+    </Pressable>
+  );
+}
+
+/** Oyun sonu ekranında, ücretsiz kullanıcıya küçük ve nazik Pro hatırlatması. */
+export function ProNudge({ pro, onBuy }: { pro: boolean; onBuy: () => void }) {
+  if (pro) return null;
+  return (
+    <Pressable onPress={onBuy} style={{ alignItems: 'center', paddingVertical: 8 }}>
+      <Text style={{ color: C.muted, fontSize: 13, fontWeight: '700' }}>💎 Reklamsız ve sınırsız oyna · <Text style={{ color: '#fed7aa' }}>Pro'yu gör</Text></Text>
+    </Pressable>
   );
 }

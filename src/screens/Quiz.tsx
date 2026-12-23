@@ -7,11 +7,11 @@ import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader, SpeakButton } from '../ui';
 import { speak } from '../speech';
 import { ScreenProps } from './types';
-import { AdBanner } from '../ads';
+import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { recordQuiz } from '../progress';
 import { quizScore } from '../challenge';
 import { seeded } from '../puzzle';
-import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE } from '../quiz';
+import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE, grantQuizExtra } from '../quiz';
 
 type Dir = 'ab' | 'ba' | 'mix';
 type Phase = 'menu' | 'play' | 'end';
@@ -68,6 +68,7 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
 
   const next = (idx: number, nCorrect: number, wl: Question[]) => {
     if (idx + 1 >= qs.length) {
+      void noteGameDone(pro);
       setPhase('end');
       const wrongWords = wl.map((q) => q.word.en);
       if (ch && challenge) {
@@ -105,6 +106,7 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
   };
 
   if (!stats) return null;
+  const gated = (fn: () => void) => () => { void afterGame(pro).then(fn); };
 
   // ---------- Menü
   if (phase === 'menu') {
@@ -145,12 +147,15 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
           <Text style={s.tip}>• Doğru bilince listeden çıkar. Yani zamanla sadece zorlandıklarını çalışırsın.</Text>
         </Card>
         {!pro && !isTasteLevel && (
+          <>
+          {left === 0 && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => setStats(await (async () => { await grantQuizExtra(); return loadQuiz(); })())} /></View>}
           <Pressable onPress={left > 0 ? undefined : onBuy} style={s.quota}>
             <Text style={s.quotaText}>
               {left > 0 ? `Bugün ${left} tur hakkın var` : 'Bugünkü ücretsiz turların bitti. Yarın yenilenir.'}
             </Text>
             {left === 0 && <Text style={s.quotaPro}>💎 Pro ile sınırsız oyna →</Text>}
           </Pressable>
+          </>
         )}
         {pool.length < 12 && <Text style={s.warn}>Bu dil çifti için yeterli kelime yok. İçerik sekmesinden başka seviye ya da dil seç.</Text>}
         <AdBanner pro={pro} />
@@ -190,11 +195,12 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
           {ch ? null : taste ? (
             <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable>
           ) : (
-            <Pressable disabled={left2 === 0} onPress={() => start()} style={[s.btn, s.btnGhost, left2 === 0 && { opacity: 0.5 }]}>
+            <Pressable disabled={left2 === 0} onPress={gated(() => start())} style={[s.btn, s.btnGhost, left2 === 0 && { opacity: 0.5 }]}>
               <Text style={s.btnText}>{left2 > 0 ? 'Yeni tur' : 'Bugünlük bitti'}</Text>
             </Pressable>
           )}
-          {!ch && <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          <ProNudge pro={pro} onBuy={onBuy} />
           {!ch && !pro && left2 === 0 && <Pressable onPress={onBuy} style={s.link}><Text style={[s.linkText, { color: '#fff' }]}>💎 Pro ile sınırsız oyna</Text></Pressable>}
         </View>
       </>

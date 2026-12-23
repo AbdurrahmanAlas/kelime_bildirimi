@@ -13,6 +13,9 @@ export const ADMOB_BANNER_ID = 'ca-app-pub-1392122152642745/7892040563';
 /** AdMob'daki ödüllü reklam birimi kimliği (reklam izle, 1 saat reklamsız). */
 export const ADMOB_REWARDED_ID = 'ca-app-pub-1392122152642745/1093061440';
 
+/** AdMob'daki "Geçiş (Interstitial)" reklam birimi kimliği. Boşsa test reklamı kullanılır (gelir olmaz). */
+export const ADMOB_INTERSTITIAL_ID = '';
+
 /** Play Console'da oluşturacağın tek seferlik ürünün kimliği ("Kelime Pro": tüm seviyeler + reklamsız). */
 export const PRO_SKU = 'kelime_pro';
 

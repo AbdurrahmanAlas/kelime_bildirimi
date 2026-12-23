@@ -11,8 +11,9 @@ import { ScreenProps } from './types';
 import { QUIZ_LEVELS } from '../quiz';
 import { recordPuzzle, dayKey } from '../progress';
 import { puzzleScore } from '../challenge';
+import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import {
-  DIFFS, Diff, FREE_PUZZLES_PER_DAY, PUZZLE_LANGS, Puzzle as PuzzleT, PuzzleStats, dailyDone, diffOf, generate, loadPuzzle, matchPath,
+  DIFFS, Diff, FREE_PUZZLES_PER_DAY, grantPuzzleExtra, PUZZLE_LANGS, Puzzle as PuzzleT, PuzzleStats, dailyDone, diffOf, generate, loadPuzzle, matchPath,
   puzzlePool, puzzleTasteUsed, puzzlesLeft, savePuzzle, seedOf, seeded, snapPath, starsForPuzzle, xpForPuzzle,
 } from '../puzzle';
 
@@ -65,7 +66,9 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
     setFound(new Set()); setSel([]); setHints(0); setHintCell(null); setRes(null); setPhase('play');
   };
 
+  const gated = (fn: () => void) => () => { void afterGame(pro).then(fn); };
   const finish = async (f: Set<number>, p: PuzzleT) => {
+    void noteGameDone(pro);
     const d = diffOf(p.diff);
     const stars = starsForPuzzle(hints);
     const xp = xpForPuzzle(d, f.size, hints, daily);
@@ -142,6 +145,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
             ))}
           </Row>
         </Card>
+        {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantPuzzleExtra(); setStats(await loadPuzzle()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}>
             <Text style={s.btnText}>
@@ -153,6 +157,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
             <Text style={s.btnText}>🧩 Bulmaca başlat{locked ? ' (ücretsiz tadımlık)' : !pro ? ` · bugün ${left} hak kaldı` : ''}</Text>
           </Pressable>
         )}
+        <AdBanner pro={pro} />
       </>
     );
   }
@@ -177,10 +182,12 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
         </Card>
         <View style={{ gap: 10 }}>
           {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {!ch && !daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni bulmaca</Text></Pressable> : null}
+          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni bulmaca</Text></Pressable> : null}
           {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          {!ch && <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          <ProNudge pro={pro} onBuy={onBuy} />
         </View>
+        <AdBanner pro={pro} />
       </>
     );
   }

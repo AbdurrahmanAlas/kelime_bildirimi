@@ -24,3 +24,15 @@ Kod hazır. Şu an Google'ın TEST kimlikleri kullanılıyor. Gerçek gelir içi
 - Satın alma testi için uygulama Play Console'daki bir test kanalından kurulmalı; APK'yı doğrudan kurarsan satın alma düğmesi "kullanılamıyor" der.
 - AdMob ödemesi 100$ birikince yapılır; adres PIN doğrulaması ve vergi bilgisi gerekir.
 - Gelir tahmini garanti değildir; Türkiye'de reklam geliri düşüktür. Kullanıcı sayısı asıl belirleyicidir.
+
+
+## Reklam yerleşimi (kullanıcıyı sıkmayan düzen)
+- **Banner:** Menü ve sonuç ekranlarında (Bugün, Kelimeler, Quiz/Çark/Bulmaca menüleri ve oyun sonu). **Oyun sırasında hiç reklam yok.**
+- **Geçiş reklamı (interstitial):** Yalnızca oyun bittikten sonra, "Yeni oyun / Menüye dön" düğmesine basılınca. İlk 24 saat yok, en az 3 oyunda bir, en az 4 dakika arayla. Reklam önceden yüklenir, hazır değilse beklenmez. Pro ve deneme kullanıcısında yok.
+- **Ödüllü reklam (isteğe bağlı):** (1) Günlük hak bitince "Kısa reklam izle, +1 hak"; (2) Bugün ekranında "Reklam izle, 8 saat tüm seviyeler + reklamsız". Kullanıcı kendi isteğiyle izler, bu yüzden en az rahatsız eden ve en çok kazandıran türdür.
+- **Pro hatırlatması:** Oyun sonunda küçük, nazik bir "Reklamsız ve sınırsız oyna" satırı + hak bitince Pro düğmesi.
+
+### AdMob'da yapılacak (geçiş reklamı için)
+1. AdMob → Uygulamalar → Kelime Pop → **Reklam birimleri** → **Reklam birimi ekle** → **Geçiş (Interstitial)**.
+2. Oluşan kimliği (`ca-app-pub-1392122152642745/XXXXXXXXXX`) `src/config.ts` içindeki `ADMOB_INTERSTITIAL_ID` alanına yaz (ya da bana ilet).
+3. Kimlik boşken uygulama Google'ın test reklamını gösterir (gelir olmaz ama zarar da vermez).
