@@ -10,5 +10,6 @@ export type ScreenProps = {
   onBuy: () => void;
   admin: boolean;
   onAdminChange: () => void;
+  onPlay?: (playing: boolean) => void; // oyun başlayınca üst başlık/sekmeler gizlenir (tam ekran oyun)
   challenge?: ChallengeRun; // meydan okuma modunda oyunlar menüsüz, hazır sorularla açılır
 };

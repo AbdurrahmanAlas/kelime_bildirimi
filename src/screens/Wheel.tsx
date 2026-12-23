@@ -23,9 +23,9 @@ type Res = 'ok' | 'bad' | null;
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const OK = '#34d399', BAD = '#f87171', ORANGE = '#fb923c';
 
-export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps) {
+export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: ScreenProps) {
   const ch = challenge?.ch;
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   const [phase, setPhase] = useState<Phase>(ch ? 'play' : 'menu');
   const [stats, setStats] = useState<WheelStats | null>(null);
   const [lv, setLv] = useState<Level | 'ALL'>('ALL');
@@ -51,6 +51,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
   const sec = WHEEL_TIMES[secIdx].sec;
 
   useEffect(() => { loadWheel().then(setStats); }, [phase]);
+  useEffect(() => { onPlay?.(phase === 'play'); return () => onPlay?.(false); }, [phase]);
   useEffect(() => { if (ch) begin(false); }, []);
 
   const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv);
@@ -208,7 +209,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
 
   const q = qs[idx];
   if (!q) return null;
-  const S = Math.min(width - 20, 410);
+  const S = Math.max(250, Math.min(width - 20, 410, height * 0.44));
   const n = qs.length;
   const d = Math.max(28, Math.min(44, Math.floor(((2 * Math.PI * (S / 2 - 24)) / n) * 0.9)));
   const R = S / 2 - d / 2 - 3;
@@ -248,17 +249,19 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
           <Text style={[s.secs, { color: barColor }]}>{Math.max(0, Math.ceil(remain * sec))}</Text>
         </LinearGradient>
       </View>
-      <View style={{ gap: 10, marginTop: 14 }}>
+      <View style={{ gap: 9, marginTop: 10 }}>
         {q.options.map((o, i) => {
           const showRight = picked !== null && i === q.answer;
           const showWrong = picked === i && i !== q.answer;
           return (
             <Pressable key={i} onPress={() => answer(i)} style={[s.opt, showRight && { backgroundColor: 'rgba(52,211,153,0.35)', borderColor: OK }, showWrong && { backgroundColor: 'rgba(248,113,113,0.35)', borderColor: BAD }]}>
-              <Text style={s.optText}>{o}{showRight ? '  ✓' : showWrong ? '  ✕' : ''}</Text>
+              <View style={[s.badge, showRight && { backgroundColor: OK }, showWrong && { backgroundColor: BAD }]}><Text style={s.badgeText}>{showRight ? '✓' : showWrong ? '✕' : i + 1}</Text></View>
+              <Text style={s.optText} numberOfLines={1} adjustsFontSizeToFit>{o}</Text>
+              <View style={{ width: 34 }} />
             </Pressable>
           );
         })}
-        <View style={{ height: 54 }}>
+        <View style={{ height: 50 }}>
           {picked !== null && (
             <Pressable onPress={() => nextRef.current?.()} style={[s.nextBtn, { borderColor: t.accent }]}>
               <Text style={s.nextText}>Sonraki soru  ▶</Text>
@@ -300,8 +303,10 @@ const s = StyleSheet.create({
   barBg: { width: '72%', height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden', marginTop: 12 },
   barFill: { height: 10, borderRadius: 5 },
   secs: { fontSize: 26, fontWeight: '900', marginTop: 4 },
-  opt: { borderRadius: 20, paddingVertical: 18, alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.22)' },
-  optText: { color: '#fff', fontSize: 21, fontWeight: '800' },
+  badge: { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.18)' },
+  badgeText: { color: '#fff', fontSize: 16, fontWeight: '900' },
+  opt: { borderRadius: 20, paddingVertical: 11, paddingHorizontal: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.22)' },
+  optText: { flex: 1, color: '#fff', fontSize: 21, fontWeight: '800', textAlign: 'center' },
   learnRow: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.08)' },
   learnWord: { fontSize: 16, fontWeight: '800' },
   learnClue: { color: C.muted, fontSize: 14 },

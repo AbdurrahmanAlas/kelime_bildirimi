@@ -21,14 +21,15 @@ import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
 export function Learn(props: ScreenProps) {
   const [mode, setMode] = useState<'wheel' | 'match' | 'quiz' | 'puzzle'>('wheel');
   const [duel, setDuel] = useState(false);
+  const [playing, setPlaying] = useState(false);
   if (duel) return <ChallengeScreen {...props} onBack={() => setDuel(false)} />;
   return (
     <>
-      <DuelBanner t={props.t} onPress={() => setDuel(true)} />
-      <View style={{ marginBottom: 14 }}>
-        <Segmented accent={props.t.accent} value={mode} onChange={setMode} options={[{ id: 'wheel', label: '🎡 Çark' }, { id: 'match', label: '🔗 Eşleştir' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
-      </View>
-      {mode === 'wheel' ? <WheelGame {...props} /> : mode === 'match' ? <MatchGame {...props} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
+      {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
+      {!playing && <View style={{ marginBottom: 14 }}>
+        <Segmented accent={props.t.accent} value={mode} onChange={(m) => { setPlaying(false); setMode(m); }} options={[{ id: 'wheel', label: '🎡 Çark' }, { id: 'match', label: '🔗 Eşleştir' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
+      </View>}
+      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
     </>
   );
 }

@@ -21,7 +21,7 @@ type Phase = 'menu' | 'play' | 'end';
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const OK = '#34d399', BAD = '#f87171';
 
-export function MatchGame({ st, t, update, pro, onBuy, challenge }: ScreenProps) {
+export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: ScreenProps) {
   const ch = challenge?.ch;
   const [phase, setPhase] = useState<Phase>(ch ? 'play' : 'menu');
   const [stats, setStats] = useState<MatchStats | null>(null);
@@ -50,6 +50,7 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge }: ScreenProps)
   const doneRef = useRef<boolean[]>([]);
   useEffect(() => () => { alive.current = false; stopSpeaking(); }, []);
   useEffect(() => { loadMatch().then(setStats); }, [phase]);
+  useEffect(() => { onPlay?.(phase === 'play'); return () => onPlay?.(false); }, [phase]);
   useEffect(() => { if (ch) begin(false); }, []);
 
   const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv);
