@@ -22,12 +22,7 @@ export function Learn(props: ScreenProps) {
   if (duel) return <ChallengeScreen {...props} onBack={() => setDuel(false)} />;
   return (
     <>
-      <Pressable onPress={() => setDuel(true)} style={{ marginBottom: 12 }}>
-        <LinearGradient colors={[props.t.g1, props.t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: 18, paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-          <Text style={{ color: '#fff', fontSize: 15, fontWeight: '800' }}>⚔️ Arkadaşlarınla yarış</Text>
-          <Text style={{ color: '#fff', fontSize: 14, fontWeight: '700' }}>Meydan oku ›</Text>
-        </LinearGradient>
-      </Pressable>
+      <DuelBanner t={props.t} onPress={() => setDuel(true)} />
       <View style={{ marginBottom: 14 }}>
         <Segmented accent={props.t.accent} value={mode} onChange={setMode} options={[{ id: 'wheel', label: '🎡 Çark' }, { id: 'cards', label: '🃏 Kartlar' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
       </View>
@@ -35,6 +30,50 @@ export function Learn(props: ScreenProps) {
     </>
   );
 }
+
+/** Dikkat çeken "Arkadaşlarınla yarış" bandı: yavaşça nabız gibi atar, parlar ve "YENİ" rozeti yanıp söner. */
+function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }) {
+  const pulse = useRef(new Animated.Value(0)).current;
+  const blink = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    const a = Animated.loop(Animated.sequence([
+      Animated.timing(pulse, { toValue: 1, duration: 900, easing: Easing.inOut(Easing.quad), useNativeDriver: true }),
+      Animated.timing(pulse, { toValue: 0, duration: 900, easing: Easing.inOut(Easing.quad), useNativeDriver: true }),
+    ]));
+    const b = Animated.loop(Animated.sequence([
+      Animated.timing(blink, { toValue: 1, duration: 500, useNativeDriver: true }),
+      Animated.timing(blink, { toValue: 0.25, duration: 500, useNativeDriver: true }),
+    ]));
+    a.start(); b.start();
+    return () => { a.stop(); b.stop(); };
+  }, []);
+  return (
+    <Pressable onPress={onPress} style={{ marginBottom: 14 }}>
+      <Animated.View style={{ transform: [{ scale: pulse.interpolate({ inputRange: [0, 1], outputRange: [1, 1.025] }) }] }}>
+        <Animated.View pointerEvents="none" style={[ds.glow, { backgroundColor: t.g1, opacity: pulse.interpolate({ inputRange: [0, 1], outputRange: [0.15, 0.5] }) }]} />
+        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={ds.band}>
+          <Text style={ds.sword}>⚔️</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={ds.title}>Arkadaşlarınla yarış</Text>
+            <Text style={ds.sub}>Aynı soruları çöz, skoru karşılaştır</Text>
+          </View>
+          <Animated.View style={[ds.badge, { opacity: blink }]}><Text style={ds.badgeText}>YENİ</Text></Animated.View>
+          <Text style={ds.arrow}>›</Text>
+        </LinearGradient>
+      </Animated.View>
+    </Pressable>
+  );
+}
+const ds = StyleSheet.create({
+  glow: { position: 'absolute', left: -4, right: -4, top: -4, bottom: -4, borderRadius: 26 },
+  band: { borderRadius: 22, paddingVertical: 14, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 12 },
+  sword: { fontSize: 28 },
+  title: { color: '#fff', fontSize: 16, fontWeight: '900' },
+  sub: { color: 'rgba(255,255,255,0.9)', fontSize: 12, marginTop: 2 },
+  badge: { backgroundColor: '#ef4444', borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 },
+  badgeText: { color: '#fff', fontSize: 11, fontWeight: '900', letterSpacing: 0.5 },
+  arrow: { color: '#fff', fontSize: 28, fontWeight: '700', marginTop: -2 },
+});
 
 type Phase = 'menu' | 'play' | 'end';
 

@@ -3,7 +3,7 @@ import { Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-nativ
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
-import { Card, Chip, Row, ScreenHeader } from '../ui';
+import { Card, Chip, Pulse, Row, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { WheelGame } from './Wheel';
 import { PuzzleGame } from './Puzzle';
@@ -60,7 +60,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
           <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.shareCard}>
             <Text style={s.shareTitle}>⚔️ {mine.res.s} puan</Text>
             <Text style={s.shareSub}>{mine.res.r}/{mine.res.o} · {fmtTime(mine.res.t)}</Text>
-            <Pressable onPress={() => Share.share({ message: shareText(it.code, it.ch, mine.res) })} style={s.shareBtn}><Text style={s.shareBtnText}>📤 Sonucumu paylaş</Text></Pressable>
+            <Pulse><Pressable onPress={() => Share.share({ message: shareText(it.code, it.ch, mine.res) })} style={s.shareBtn}><Text style={s.shareBtnText}>📤 Sonucumu paylaş ve arkadaşlarına meydan oku</Text></Pressable></Pulse>
           </LinearGradient>
         )}
         <Game_ {...props} challenge={run} key={active} />

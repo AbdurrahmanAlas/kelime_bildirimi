@@ -151,3 +151,17 @@ export function SpeakButton({ onPress, accent, size = 36 }: { onPress: () => voi
     </Pressable>
   );
 }
+
+/** Çocuğunu yavaşça büyütüp küçülterek dikkat çeker. */
+export function Pulse({ children, amount = 0.05 }: { children: React.ReactNode; amount?: number }) {
+  const v = React.useRef(new Animated.Value(0)).current;
+  React.useEffect(() => {
+    const a = Animated.loop(Animated.sequence([
+      Animated.timing(v, { toValue: 1, duration: 800, easing: Easing.inOut(Easing.quad), useNativeDriver: true }),
+      Animated.timing(v, { toValue: 0, duration: 800, easing: Easing.inOut(Easing.quad), useNativeDriver: true }),
+    ]));
+    a.start();
+    return () => a.stop();
+  }, []);
+  return <Animated.View style={{ transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [1, 1 + amount] }) }] }}>{children}</Animated.View>;
+}
