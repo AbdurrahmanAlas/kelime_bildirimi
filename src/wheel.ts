@@ -30,7 +30,14 @@ export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => 
     const s = shuf(ws);
     const w = s[0];
     const wa = tx(w, find).toLowerCase(), wc = txs(w, clueLang, 30).toLowerCase();
-    const d = s.slice(1).filter((x) => tx(x, find).toLowerCase() !== wa && txs(x, clueLang, 30).toLowerCase() !== wc).slice(0, 2);
+    const seen = new Set([wa]);
+    const d: Word[] = [];
+    for (const x of s.slice(1)) {
+      const xa = tx(x, find).toLowerCase();
+      if (seen.has(xa) || txs(x, clueLang, 30).toLowerCase() === wc) continue;
+      seen.add(xa); d.push(x);
+      if (d.length === 2) break;
+    }
     if (d.length < 2) continue;
     const opts = shuf([w, ...d]);
     out.push({ letter: L, word: w, prompt: txs(w, clueLang, 30), options: opts.map((x) => tx(x, find)), answer: opts.indexOf(w) });

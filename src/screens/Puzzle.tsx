@@ -10,6 +10,7 @@ import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
 import { QUIZ_LEVELS } from '../quiz';
 import { recordPuzzle, dayKey } from '../progress';
+import { puzzleScore } from '../challenge';
 import {
   DIFFS, Diff, FREE_PUZZLES_PER_DAY, PUZZLE_LANGS, Puzzle as PuzzleT, PuzzleStats, dailyDone, diffOf, generate, loadPuzzle, matchPath,
   puzzlePool, puzzleTasteUsed, puzzlesLeft, savePuzzle, seedOf, seeded, snapPath, starsForPuzzle, xpForPuzzle,
@@ -19,15 +20,17 @@ const FOUND = ['#34d399', '#60a5fa', '#f472b6', '#fbbf24', '#a78bfa', '#fb923c',
 type Phase = 'menu' | 'play' | 'end';
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 
-export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
+export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps) {
+  const ch = challenge?.ch;
   const { width } = useWindowDimensions();
-  const [phase, setPhase] = useState<Phase>('menu');
+  const [phase, setPhase] = useState<Phase>(ch ? 'play' : 'menu');
   const [stats, setStats] = useState<PuzzleStats | null>(null);
   const [diff, setDiff] = useState<Diff['id']>('easy');
   const [lv, setLv] = useState<Level | 'ALL'>('ALL');
   const initFind: Lang = PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en';
-  const [find, setFind] = useState<Lang>(initFind);
-  const clueLang: Lang = st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const [find, setFind] = useState<Lang>(ch ? ch.f : initFind);
+  const clueLang: Lang = ch ? ch.c : st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const t0 = useRef(0);
   const [pz, setPz] = useState<PuzzleT | null>(null);
   const [daily, setDaily] = useState(false);
   const [taste, setTaste] = useState<Level | undefined>();
@@ -39,6 +42,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
   const [res, setRes] = useState<{ stars: number; xp: number } | null>(null);
 
   useEffect(() => { loadPuzzle().then(setStats); }, [phase]);
+  useEffect(() => { if (ch) begin(false); }, []);
   useEffect(() => {
     if (phase === 'play' && st.music) void startMusic(); else stopMusic();
     return () => { stopMusic(); };
@@ -51,13 +55,13 @@ export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
   const blocked = diffLocked ? 'diff' : locked ? (tasteBlocked ? 'taste' : '') : (!pro && left <= 0 ? 'limit' : '');
 
   const begin = (isDaily: boolean) => {
-    const d = isDaily ? 'mid' : diff;
-    const level: Level | 'ALL' = isDaily ? 'ALL' : lv;
-    const { pool, taste: isTaste } = puzzlePool(level, pro, find, clueLang);
-    const rnd = isDaily ? seeded(seedOf(dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
+    const d = (ch ? ch.x : isDaily ? 'mid' : diff) as Diff['id'];
+    const level: Level | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
+    const { pool, taste: isTaste } = puzzlePool(level, ch ? true : pro, find, clueLang);
+    const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf(dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const p = generate(pool, find, clueLang, d, level, rnd);
     if (!p) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
-    setMsg(''); setPz(p); setDaily(isDaily); setTaste(!isDaily && isTaste && level !== 'ALL' ? level : undefined);
+    setMsg(''); setPz(p); setDaily(!ch && isDaily); setTaste(!ch && !isDaily && isTaste && level !== 'ALL' ? level : undefined); t0.current = Date.now();
     setFound(new Set()); setSel([]); setHints(0); setHintCell(null); setRes(null); setPhase('play');
   };
 
@@ -65,8 +69,14 @@ export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
     const d = diffOf(p.diff);
     const stars = starsForPuzzle(hints);
     const xp = xpForPuzzle(d, f.size, hints, daily);
-    await savePuzzle({ stars, daily, taste, diff: p.diff });
-    await recordPuzzle(p.words.map((w) => w.word.en), xp);
+    if (ch && challenge) {
+      if (challenge.firstPlay) await recordPuzzle(p.words.map((w) => w.word.en), xp);
+      const ms = Date.now() - t0.current;
+      challenge.onDone({ score: puzzleScore(f.size, hints, ms), right: f.size, total: p.words.length, ms });
+    } else {
+      await savePuzzle({ stars, daily, taste, diff: p.diff });
+      await recordPuzzle(p.words.map((w) => w.word.en), xp);
+    }
     setRes({ stars, xp });
     setTimeout(() => setPhase('end'), 900);
   };
@@ -166,9 +176,10 @@ export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
           ))}
         </Card>
         <View style={{ gap: 10 }}>
-          {!daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni bulmaca</Text></Pressable> : null}
-          {taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
+          {!ch && !daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni bulmaca</Text></Pressable> : null}
+          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
+          {!ch && <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
         </View>
       </>
     );
@@ -179,7 +190,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy }: ScreenProps) {
   return (
     <Play
       st={st} update={update} pz={pz} size={size} found={found} sel={sel} setSel={setSel} onRelease={onRelease} hintCell={hintCell} t={t}
-      hints={hints} onHint={useHint} onClose={() => setPhase('menu')} daily={daily} done={!!res} speakWord={(w) => speak(w.word[pz.find] ?? '', pz.find)}
+      hints={hints} onHint={useHint} onClose={() => (ch ? challenge!.onExit() : setPhase('menu'))} daily={daily} done={!!res} speakWord={(w) => speak(w.word[pz.find] ?? '', pz.find)}
     />
   );
 }

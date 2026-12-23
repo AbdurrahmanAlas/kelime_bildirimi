@@ -338,6 +338,39 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ws.today === 1 && wh.wheelLeft(ws, false) === 1 && wh.wheelLeft(ws, true) === 99, 'çark günlük hak');
   }
 
+  // ---- meydan okuma
+  {
+    const cg = load(ROOT + '/src/challenge.ts');
+    global.btoa = global.btoa || ((x) => Buffer.from(x, 'binary').toString('base64'));
+    global.atob = global.atob || ((x) => Buffer.from(x, 'base64').toString('binary'));
+    const ch = cg.newChallenge('wheel', 'B1', 'en', 'tr', '1', 'Ayşe');
+    const code = cg.encodeChallenge(ch);
+    const back = cg.decodeChallenge(code);
+    ok(back && back.s === ch.s && back.g === 'wheel' && back.l === 'B1' && back.n === 'Ayşe', 'davet kodu gidiş-dönüş');
+    ok(cg.decodeChallenge('KP1.bozuk') === null, 'bozuk davet reddedilir');
+    const id = cg.challengeId(code);
+    const tok = cg.encodeResult(id, { n: 'Ömer', s: 1234, t: 56000, r: 12, o: 20 });
+    const rr = cg.decodeResult(tok);
+    ok(rr && rr.id === id && rr.res.s === 1234 && rr.res.n === 'Ömer', 'skor kodu gidiş-dönüş');
+    const forged = cg.encodeResult(id, { n: 'Ömer', s: 1234, t: 56000, r: 12, o: 20 }).replace(/.$/, (c) => (c === 'A' ? 'B' : 'A'));
+    ok(cg.decodeResult(forged) === null, 'bozulmuş skor kodu reddedilir');
+    const msg = cg.shareText(code, ch, { n: 'Ayşe', s: 900, t: 30000, r: 8, o: 10 });
+    const ps = cg.parseText(msg);
+    ok(ps.invite === code && ps.results.length === 1 && cg.decodeResult(ps.results[0]).res.s === 900, 'mesajdan kodlar ayıklanır');
+    ok(cg.puzzleScore(8, 1, 90000) === 670 && cg.quizScore(8, 20000) === 880 && cg.wheelScore(10, 35) === 1035, 'meydan puanları');
+    const it = { code, ch, results: [], played: false, at: 1 };
+    const r1 = cg.addResult(it, { n: 'A', s: 500, t: 9, r: 5, o: 10 });
+    const r2 = cg.addResult(r1, { n: 'B', s: 700, t: 9, r: 7, o: 10 });
+    ok(cg.addResult(r2, { n: 'B', s: 700, t: 9, r: 7, o: 10 }).results.length === 2 && r2.results[0].n === 'B', 'skor tablosu sıralı, tekrar eklenmez');
+    // aynı tohum = aynı sorular
+    const wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts'), qz = load(ROOT + '/src/quiz.ts');
+    const pool = qz.levelPool('B1', true, 'en', 'tr').pool;
+    const w1 = wh.buildWheel(pool, 'en', 'tr', pz.seeded(ch.s)), w2 = wh.buildWheel(pool, 'en', 'tr', pz.seeded(ch.s));
+    ok(JSON.stringify(w1) === JSON.stringify(w2) && w1.length > 10, 'çark: aynı tohum aynı sorular');
+    const q1 = qz.buildRound(pool, new Set(), 'tr', 'en', false, pz.seeded(ch.s), 10), q2 = qz.buildRound(pool, new Set(), 'tr', 'en', false, pz.seeded(ch.s), 10);
+    ok(JSON.stringify(q1) === JSON.stringify(q2), 'quiz: aynı tohum aynı sorular');
+  }
+
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);
 })();

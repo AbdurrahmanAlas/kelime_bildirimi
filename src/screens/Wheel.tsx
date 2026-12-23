@@ -10,6 +10,7 @@ import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
+import { wheelScore } from '../challenge';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import {
   WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
@@ -20,14 +21,15 @@ type Res = 'ok' | 'bad' | null;
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const OK = '#34d399', BAD = '#f87171', ORANGE = '#fb923c';
 
-export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
+export function WheelGame({ st, t, update, pro, onBuy, challenge }: ScreenProps) {
+  const ch = challenge?.ch;
   const { width } = useWindowDimensions();
-  const [phase, setPhase] = useState<Phase>('menu');
+  const [phase, setPhase] = useState<Phase>(ch ? 'play' : 'menu');
   const [stats, setStats] = useState<WheelStats | null>(null);
   const [lv, setLv] = useState<Level | 'ALL'>('ALL');
-  const [secIdx, setSecIdx] = useState(1);
-  const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
-  const clueLang: Lang = st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const [secIdx, setSecIdx] = useState(ch ? Math.max(0, Math.min(2, Number(ch.x) || 1)) : 1);
+  const [find, setFind] = useState<Lang>(ch ? ch.f : PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
+  const clueLang: Lang = ch ? ch.c : st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
   const [qs, setQs] = useState<WQ[]>([]);
   const [idx, setIdx] = useState(0);
   const [res, setRes] = useState<Res[]>([]);
@@ -39,30 +41,39 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
   const [out, setOut] = useState<{ stars: number; xp: number } | null>(null);
   const deadline = useRef(0);
   const lastSec = useRef(99);
+  const bonus = useRef(0);
+  const t0 = useRef(0);
   const sec = WHEEL_TIMES[secIdx].sec;
 
   useEffect(() => { loadWheel().then(setStats); }, [phase]);
+  useEffect(() => { if (ch) begin(false); }, []);
 
   const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv);
   const left = stats ? wheelLeft(stats, pro) : WHEEL_LEVELS_FREE_PER_DAY;
   const blocked = locked ? (stats && wheelTasteUsed(stats, lv as Level) ? 'taste' : '') : !pro && left <= 0 ? 'limit' : '';
 
   const begin = (isDaily: boolean) => {
-    const level: Level | 'ALL' = isDaily ? 'ALL' : lv;
-    const { pool, taste: isTaste } = levelPool(level, pro, find, clueLang);
-    const rnd = isDaily ? seeded(seedOf('wheel' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
+    const level: Level | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
+    const { pool, taste: isTaste } = levelPool(level, ch ? true : pro, find, clueLang);
+    const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf('wheel' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const q = buildWheel(pool, find, clueLang, rnd);
     if (q.length < 8) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
     setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
-    setDaily(isDaily); setTaste(!isDaily && isTaste && level !== 'ALL' ? level : undefined);
+    setDaily(!ch && isDaily); setTaste(!ch && !isDaily && isTaste && level !== 'ALL' ? level : undefined);
+    bonus.current = 0; t0.current = Date.now();
     deadline.current = Date.now() + sec * 1000; setRemain(1); setPhase('play');
   };
 
   const finish = async (r: Res[]) => {
     const correct = r.filter((x) => x === 'ok').length;
     const xp = wheelXp(correct, qs.length, daily);
-    await saveWheel({ correct, daily, taste });
-    await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
+    if (ch && challenge) {
+      if (challenge.firstPlay) await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
+      challenge.onDone({ score: wheelScore(correct, bonus.current), right: correct, total: qs.length, ms: Date.now() - t0.current });
+    } else {
+      await saveWheel({ correct, daily, taste });
+      await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
+    }
     await updateWeak(qs.filter((_, i) => r[i] !== 'ok').map((q) => q.word.en), qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en));
     setOut({ stars: wheelStars(correct, qs.length), xp });
     if (correct > 0) void playSfx('win', st.sfx);
@@ -73,6 +84,7 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
     if (picked !== null || phase !== 'play') return;
     const q = qs[idx];
     const ok = i === q.answer;
+    if (ok) bonus.current += Math.round(Math.max(0, remain) * 20);
     if (!ok) Vibration.vibrate(60);
     void playSfx(ok ? 'ding' : 'buzz', st.sfx);
     if (st.wheelVoice) setTimeout(() => speak(q.options[q.answer], find), ok ? 250 : 400);
@@ -161,7 +173,7 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
           <Text style={s.stars}>{'⭐'.repeat(out.stars)}{'☆'.repeat(3 - out.stars)}</Text>
           <Text style={s.heroBig}>{correct} / {qs.length} doğru</Text>
           <Text style={s.heroSub}>{correct === qs.length ? 'Kusursuz çark! 👑' : missed.length ? `${missed.length} kelime tekrar listene eklendi 🌱` : ''}</Text>
-          <Text style={s.xpPill}>+{out.xp} XP</Text>
+          <Text style={s.xpPill}>{ch && !challenge!.firstPlay ? 'Tekrar oynadın · XP yok' : `+${out.xp} XP`}</Text>
         </LinearGradient>
         {missed.length ? (
           <Card title="Kaçırdıkların" hint="Dokun, sesli dinle">
@@ -174,9 +186,10 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
           </Card>
         ) : null}
         <View style={{ gap: 10 }}>
-          {!daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
-          {taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
+          {!ch && !daily && !taste ? <Pressable onPress={() => begin(false)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
+          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
+          {!ch && <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
         </View>
       </>
     );
@@ -194,7 +207,7 @@ export function WheelGame({ st, t, update, pro, onBuy }: ScreenProps) {
   return (
     <>
       <View style={s.top}>
-        <Pressable onPress={() => setPhase('menu')} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
+        <Pressable onPress={() => (ch ? challenge!.onExit() : setPhase('menu'))} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
         <View style={s.toggles}>
           <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8} style={[s.tg, st.sfx && s.tgOn]}><Text style={s.tgText}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
           <Pressable onPress={() => update({ music: !st.music })} hitSlop={8} style={[s.tg, st.music && s.tgOn]}><Text style={s.tgText}>🎵</Text></Pressable>

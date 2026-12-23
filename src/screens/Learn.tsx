@@ -11,14 +11,23 @@ import { ScreenProps } from './types';
 import { Quiz } from './Quiz';
 import { PuzzleGame } from './Puzzle';
 import { WheelGame } from './Wheel';
+import { ChallengeScreen } from './Challenge';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 
 /** "Öğren" sekmesi: Kartlar (çevir ve tekrar et) ve Quiz (sınav). */
 export function Learn(props: ScreenProps) {
   const [mode, setMode] = useState<'wheel' | 'cards' | 'quiz' | 'puzzle'>('wheel');
+  const [duel, setDuel] = useState(false);
+  if (duel) return <ChallengeScreen {...props} onBack={() => setDuel(false)} />;
   return (
     <>
+      <Pressable onPress={() => setDuel(true)} style={{ marginBottom: 12 }}>
+        <LinearGradient colors={[props.t.g1, props.t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: 18, paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <Text style={{ color: '#fff', fontSize: 15, fontWeight: '800' }}>⚔️ Arkadaşlarınla yarış</Text>
+          <Text style={{ color: '#fff', fontSize: 14, fontWeight: '700' }}>Meydan oku ›</Text>
+        </LinearGradient>
+      </Pressable>
       <View style={{ marginBottom: 14 }}>
         <Segmented accent={props.t.accent} value={mode} onChange={setMode} options={[{ id: 'wheel', label: '🎡 Çark' }, { id: 'cards', label: '🃏 Kartlar' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
       </View>

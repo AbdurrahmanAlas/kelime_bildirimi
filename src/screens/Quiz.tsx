@@ -9,6 +9,8 @@ import { speak } from '../speech';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
 import { recordQuiz } from '../progress';
+import { quizScore } from '../challenge';
+import { seeded } from '../puzzle';
 import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE } from '../quiz';
 
 type Dir = 'ab' | 'ba' | 'mix';
@@ -17,7 +19,9 @@ const langName = (l: Lang) => LANGS.find((x) => x.code === l)?.name ?? l;
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 
 /** Quiz: 10 soruluk kısa turlar. Doğruysa hemen geçer, yanlışsa doğru cevabı gösterir. Süre baskısı yok. */
-export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
+export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
+  const ch = challenge?.ch;
+  const t0 = useRef(0);
   const [stats, setStats] = useState<QuizStats | null>(null);
   const [phase, setPhase] = useState<Phase>('menu');
   const [dir, setDir] = useState<Dir>('ab');
@@ -37,10 +41,11 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
   const prog = useRef(new Animated.Value(0)).current;
 
   const a = st.langs[0], b = st.langs[1] ?? st.langs[0];
-  const pairFrom = dir === 'ba' ? b : a;
-  const pairTo = dir === 'ba' ? a : b;
-  const { pool, taste: isTasteLevel } = levelPool(lv, pro, a, b);
+  const pairFrom = ch ? ch.c : dir === 'ba' ? b : a;
+  const pairTo = ch ? ch.f : dir === 'ba' ? a : b;
+  const { pool, taste: isTasteLevel } = levelPool(ch ? ch.l : lv, ch ? true : pro, pairFrom === pairTo ? a : pairFrom, pairFrom === pairTo ? b : pairTo);
 
+  useEffect(() => { if (ch && stats && phase === 'menu' && qs.length === 0) start(); }, [stats]);
   useEffect(() => { loadQuiz().then(setStats); return () => { if (timer.current) clearTimeout(timer.current); }; }, []);
 
   const left = stats ? roundsLeft(stats, pro) : 0;
@@ -50,10 +55,11 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
   const start = useCallback((wordsOnly?: Question[]) => {
     if (!stats) return;
     const weak = new Set(stats.weak);
-    const round = wordsOnly
+    t0.current = Date.now();
+    const round = ch ? buildRound(pool, new Set(), pairFrom, pairTo, false, seeded(ch.s), ROUND_SIZE) : wordsOnly
       ? wordsOnly.map((q) => ({ ...q, options: q.options.slice() })) // yanlışları tekrar: aynı sorular
       : buildRound(pool, weak, pairFrom, pairTo, dir === 'mix', Math.random, isTasteLevel ? TASTE_SIZE : ROUND_SIZE);
-    setTaste(isTasteLevel && !wordsOnly);
+    setTaste(!ch && isTasteLevel && !wordsOnly);
     setQs(round); setI(0); setPicked(null); setCorrect(0); setCombo(0); setWrongList([]); rightRef.current = [];
     prog.setValue(0);
     setReward(null);
@@ -64,6 +70,12 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
     if (idx + 1 >= qs.length) {
       setPhase('end');
       const wrongWords = wl.map((q) => q.word.en);
+      if (ch && challenge) {
+        const ms = Date.now() - t0.current;
+        challenge.onDone({ score: quizScore(nCorrect, ms), right: nCorrect, total: qs.length, ms });
+        if (challenge.firstPlay) void recordQuiz(nCorrect, qs.length, rightRef.current);
+        return;
+      }
       saveRound(wrongWords, rightRef.current, nCorrect, new Date(), taste && lv !== 'ALL' ? lv : undefined).then(setStats);
       recordQuiz(nCorrect, qs.length, rightRef.current).then((r) => setReward({ xp: nCorrect * 5 + 15 + (nCorrect === qs.length ? 15 : 0), levelUp: r.levelUp, goal: r.goalReached }));
       return;
@@ -171,18 +183,19 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
         )}
         {wrongList.length === 0 && <Text style={s.perfect}>Hepsini bildin! 🎉</Text>}
         <View style={{ gap: 10, marginTop: 4 }}>
-          {wrongList.length > 0 && (
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
+          {!ch && wrongList.length > 0 && (
             <Pressable onPress={() => start(wrongList)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>🌱 Yanlışları tekrar çöz</Text></Pressable>
           )}
-          {taste ? (
+          {ch ? null : taste ? (
             <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable>
           ) : (
             <Pressable disabled={left2 === 0} onPress={() => start()} style={[s.btn, s.btnGhost, left2 === 0 && { opacity: 0.5 }]}>
               <Text style={s.btnText}>{left2 > 0 ? 'Yeni tur' : 'Bugünlük bitti'}</Text>
             </Pressable>
           )}
-          <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
-          {!pro && left2 === 0 && <Pressable onPress={onBuy} style={s.link}><Text style={[s.linkText, { color: '#fff' }]}>💎 Pro ile sınırsız oyna</Text></Pressable>}
+          {!ch && <Pressable onPress={() => setPhase('menu')} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {!ch && !pro && left2 === 0 && <Pressable onPress={onBuy} style={s.link}><Text style={[s.linkText, { color: '#fff' }]}>💎 Pro ile sınırsız oyna</Text></Pressable>}
         </View>
       </>
     );
@@ -195,7 +208,7 @@ export function Quiz({ st, t, pro, onBuy }: ScreenProps) {
   return (
     <>
       <View style={s.top}>
-        <Pressable onPress={() => { if (timer.current) clearTimeout(timer.current); setPhase('menu'); }} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
+        <Pressable onPress={() => { if (timer.current) clearTimeout(timer.current); if (ch) challenge!.onExit(); else setPhase('menu'); }} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
         <View style={s.barBg}>
           <Animated.View style={[s.barFill, { backgroundColor: t.accent, width: prog.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }]} />
         </View>
