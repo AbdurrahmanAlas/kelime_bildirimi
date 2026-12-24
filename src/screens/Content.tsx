@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Alert, Switch, Text, View } from 'react-native';
+import { Alert, Platform, Pressable, Switch, Text, View } from 'react-native';
+import { addWidgetToHome } from '../widget/pin';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { levelsPatch } from '../levelChange';
@@ -151,6 +152,13 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
       )}
       {part === 'widget' && (
         <>
+      {Platform.OS === 'android' && (
+        <Card icon="game-controller" title="Mini çark widget'ı" hint="Ana ekranda bir kelime ve 3 şık. Dokun, doğru mu yanlış mı gör, Sonraki ile devam et. Uygulamayı açmadan oyna.">
+          <Pressable onPress={() => addWidgetToHome('WheelWidget')} style={{ backgroundColor: t.accent, borderRadius: 16, paddingVertical: 14, alignItems: 'center' }}>
+            <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>🎡 Mini çarkı ana ekrana ekle</Text>
+          </Pressable>
+        </Card>
+      )}
       <Card icon="apps" title="Widget için ayrı seviye"
         hint={pro ? 'Bildirimde bir seviye, widget\'ta başka bir seviye gelsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.' : 'Pro ile bildirim ve widget için ayrı seviye seçebilirsin. Örnek: bildirimde A1-A2, widget\'ta YDS-IELTS.'}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>

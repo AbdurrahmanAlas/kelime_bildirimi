@@ -127,7 +127,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
                   <Text style={s.featureTitle}>Widget</Text>
                   <Text style={s.featureText}>Ana ekranda büyük kelime kartı, ok tuşlarıyla.</Text>
                 </View>
-                <Pressable style={[s.smallBtn, { backgroundColor: t.accent }]} onPress={addWidgetToHome}>
+                <Pressable style={[s.smallBtn, { backgroundColor: t.accent }]} onPress={() => addWidgetToHome()}>
                   <Text style={s.smallBtnText}>Ekle</Text>
                 </Pressable>
               </View>

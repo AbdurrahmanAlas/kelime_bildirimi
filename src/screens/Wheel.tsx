@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, Vibration, View, useWindowDimensions } from 'react-native';
+import { Platform, Pressable, StyleSheet, Text, Vibration, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
@@ -16,6 +16,7 @@ import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
+import { addWidgetToHome } from '../widget/pin';
 import {
   WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
@@ -157,6 +158,9 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
             <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${WHEEL_LEVELS_FREE_PER_DAY} çark bitti · Sınırsız için Pro`}</Text>
           </Pressable>
         ) : null}
+        {Platform.OS === 'android' && !ch && (
+          <Pressable onPress={() => addWidgetToHome('WheelWidget')} style={s.link}><Text style={s.linkText}>🧩 Mini çarkı ana ekrana ekle (widget)</Text></Pressable>
+        )}
         <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
         <Collapsible title="⏱ Hız" value={`${WHEEL_TIMES[secIdx].label} · ${WHEEL_TIMES[secIdx].sec}sn`}>
           <Row cols={3}>{WHEEL_TIMES.map((x, i) => <Chip key={x.sec} accent={t.accent} on={secIdx === i} onPress={() => setSecIdx(i)} label={`${x.emoji} ${x.sec}sn`} />)}</Row>
