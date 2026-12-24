@@ -8,5 +8,7 @@ import android.content.Intent
 class KeepAliveBootReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent?) {
     KeepAliveService.startIfEnabled(context)
+    WidgetAlarm.rescheduleFromPrefs(context)
+    KeepAliveService.refreshWidgets(context)
   }
 }

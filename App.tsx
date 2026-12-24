@@ -24,6 +24,7 @@ import { Library } from './src/screens/Library';
 import { Learn } from './src/screens/Learn';
 import { Journey } from './src/screens/Journey';
 import { SubTabs } from './src/ui';
+import { widgetAlarmSet } from './modules/keepalive';
 import { getProgress, loadProgress, setProgressListener } from './src/progress';
 import { setVoiceOverrides, warmUpSpeech } from './src/speech';
 import { scheduleStreakReminders } from './src/streak';
@@ -67,6 +68,7 @@ function Main() {
   const insets = useSafeAreaInsets();
   const [st, setSt] = useState<Settings>(DEFAULTS);
   useEffect(() => { setVoiceOverrides(st.voices); }, [st.voices]);
+  useEffect(() => { widgetAlarmSet(st.widgetIntervalMin ?? st.intervalMin); }, [st.widgetIntervalMin, st.intervalMin]);
   const [ready, setReady] = useState(false);
   const [tab, setTabRaw] = useState<Tab>('home');
   const [sub, setSub] = useState<'content' | 'look' | 'more'>('content');
