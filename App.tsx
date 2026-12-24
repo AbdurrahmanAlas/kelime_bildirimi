@@ -23,33 +23,34 @@ import { Look } from './src/screens/Look';
 import { Library } from './src/screens/Library';
 import { Learn } from './src/screens/Learn';
 import { Journey } from './src/screens/Journey';
-import { Segmented } from './src/ui';
+import { SubTabs } from './src/ui';
 import { getProgress, loadProgress, setProgressListener } from './src/progress';
 import { setVoiceOverrides, warmUpSpeech } from './src/speech';
 import { scheduleStreakReminders } from './src/streak';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
 
-const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [
-  { id: 'home', label: 'Bugün', icon: 'sunny' },
-  { id: 'learn', label: 'Öğren', icon: 'game-controller' },
-  { id: 'words', label: 'Kelimeler', icon: 'library' },
-  { id: 'journey', label: 'Yolculuk', icon: 'rocket' },
-  { id: 'more', label: 'Ayarlar', icon: 'settings' },
+const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap; color: string }[] = [
+  { id: 'home', label: 'Bugün', icon: 'sunny', color: '#fbbf24' },
+  { id: 'learn', label: 'Öğren', icon: 'game-controller', color: '#34d399' },
+  { id: 'words', label: 'Kelimeler', icon: 'library', color: '#60a5fa' },
+  { id: 'journey', label: 'Yolculuk', icon: 'rocket', color: '#c084fc' },
+  { id: 'more', label: 'Ayarlar', icon: 'settings', color: '#fb923c' },
 ];
 
 /** Alt sekme düğmesi: seçilince simge yaylanarak büyür ve renklenir. */
 function TabButton({ icon, label, on, accent, onPress }: { icon: keyof typeof Ionicons.glyphMap; label: string; on: boolean; accent: string; onPress: () => void }) {
+  // accent: bu sekmenin kendi rengi
   const sc = useRef(new Animated.Value(on ? 1 : 0)).current;
   useEffect(() => {
     Animated.spring(sc, { toValue: on ? 1 : 0, friction: 5, tension: 180, useNativeDriver: true }).start();
   }, [on, sc]);
   return (
     <Pressable style={s.tab} onPress={onPress}>
-      <Animated.View style={[s.tabPill, on && { backgroundColor: `${accent}33` }, { transform: [{ scale: sc.interpolate({ inputRange: [0, 1], outputRange: [1, 1.18] }) }, { translateY: sc.interpolate({ inputRange: [0, 1], outputRange: [0, -3] }) }] }]}>
-        <Ionicons name={on ? icon : (`${icon}-outline` as any)} size={22} color={on ? accent : 'rgba(255,255,255,0.6)'} />
+      <Animated.View style={[s.tabPill, on && { backgroundColor: `${accent}40`, borderWidth: 1, borderColor: `${accent}88` }, { transform: [{ scale: sc.interpolate({ inputRange: [0, 1], outputRange: [1, 1.18] }) }, { translateY: sc.interpolate({ inputRange: [0, 1], outputRange: [0, -3] }) }] }]}>
+        <Ionicons name={on ? icon : (`${icon}-outline` as any)} size={22} color={on ? accent : `${accent}cc`} />
       </Animated.View>
-      <Text style={[s.tabText, on && { color: accent }]}>{label}</Text>
+      <Text style={[s.tabText, on && { color: accent, fontWeight: '900' }]}>{label}</Text>
     </Pressable>
   );
 }
@@ -234,6 +235,11 @@ function Main() {
     <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
       <StatusBar style="light" />
       <Backdrop t={t} />
+      {tab === 'more' && (
+        <View style={s.subBar}>
+          <SubTabs value={sub} onChange={setSub} options={[{ id: 'content', label: 'İçerik', icon: 'albums', color: '#38bdf8' }, { id: 'look', label: 'Görünüm', icon: 'color-palette', color: '#f472b6' }, { id: 'more', label: 'Ayarlar', icon: 'settings', color: '#fb923c' }]} />
+        </View>
+      )}
       <ScrollView ref={scrollRef} contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
         <Animated.View style={{ opacity: pageAnim, transform: [{ translateX: pageAnim.interpolate({ inputRange: [0, 1], outputRange: [28, 0] }) }] }}>
         {tab === 'home' && <Home {...props} count={count} goTo={setTab} lowPower={lowPower} />}
@@ -242,9 +248,6 @@ function Main() {
         {tab === 'journey' && <Journey {...props} />}
         {tab === 'more' && (
           <>
-            <View style={{ marginBottom: 14 }}>
-              <Segmented accent={t.accent} value={sub} onChange={setSub} options={[{ id: 'content', label: 'İçerik' }, { id: 'look', label: 'Görünüm' }, { id: 'more', label: 'Ayarlar' }]} />
-            </View>
             {sub === 'content' && <Content {...props} />}
             {sub === 'look' && <Look {...props} />}
             {sub === 'more' && <More {...props} granted={granted} count={count} onTest={onTest} onAdmin={onAdmin} prices={prices} onBuyLifetime={onBuyLifetime} onBuySub={onBuySub} onRestore={onRestore} widgetStamp={widgetStamp} onRefreshWidget={async () => { await refreshWidgets(stRef.current); await refreshStatus(); }} />}
@@ -258,7 +261,7 @@ function Main() {
           {TABS.map((x) => {
             const on = tab === x.id;
             return (
-              <TabButton key={x.id} icon={x.icon} label={x.label} on={on} accent={t.accent} onPress={() => setTab(x.id)} />
+              <TabButton key={x.id} icon={x.icon} label={x.label} on={on} accent={x.color} onPress={() => setTab(x.id)} />
             );
           })}
         </View>
@@ -270,6 +273,7 @@ function Main() {
 const s = StyleSheet.create({
   root: { flex: 1 },
   content: { padding: 20 },
+  subBar: { paddingHorizontal: 20, paddingTop: 10, paddingBottom: 6 },
   tabWrap: { position: 'absolute', left: 14, right: 14 },
   tabBar: {
     flexDirection: 'row',

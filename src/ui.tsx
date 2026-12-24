@@ -103,6 +103,25 @@ export function Segmented<T extends string>({ options, value, onChange, accent }
   );
 }
 
+/** Renkli, simgeli üst sekmeler (seçili olan kendi renginde dolgulu). */
+export function SubTabs<T extends string>({ options, value, onChange }: {
+  options: { id: T; label: string; icon: keyof typeof Ionicons.glyphMap; color: string }[]; value: T; onChange: (v: T) => void;
+}) {
+  return (
+    <View style={u.seg}>
+      {options.map((o) => {
+        const on = o.id === value;
+        return (
+          <Pressable key={o.id} onPress={() => onChange(o.id)} style={[u.segItem, { flexDirection: 'row', justifyContent: 'center', gap: 6 }, on && { backgroundColor: o.color }]}>
+            <Ionicons name={o.icon} size={17} color={on ? '#0b1020' : o.color} />
+            <Text style={[u.segText, { color: on ? '#0b1020' : 'rgba(255,255,255,0.85)', fontWeight: on ? '900' : '700' }]}>{o.label}</Text>
+          </Pressable>
+        );
+      })}
+    </View>
+  );
+}
+
 /** Düğme satırı. cols verilirse düğmeler eşit genişlikte, düzgün bir ızgara olur (2, 3 ya da 4 sütun). */
 export function Row({ children, cols }: { children: React.ReactNode; cols?: number }) {
   if (!cols) return <View style={u.chips}>{children}</View>;
