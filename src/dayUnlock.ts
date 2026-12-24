@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Level } from './words';
+import { PLevel as Level } from './grades';
 
 // Ödüllü reklam karşılığı "bu seviyeyi bugünlük aç". Gece yarısı sıfırlanır.
 const KEY = 'dayUnlock.v1';

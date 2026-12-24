@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { PLevel } from './grades';
 import { Lang, Level, Word, tx, txs } from './words';
 import { levelPool } from './quiz';
 
@@ -45,7 +46,7 @@ export function norm(text: string, lang: Lang): string {
 const cleanable = (t: string) => /^[A-Za-zÀ-ÿĞğİıŞşÇçÖöÜü\u0621-\u064A\u064B-\u0652]+$/.test(t.trim());
 
 export type Placed = { word: Word; text: string; clue: string; cells: [number, number][] };
-export type Puzzle = { size: number; grid: string[][]; words: Placed[]; find: Lang; clueLang: Lang; diff: Diff['id']; level: Level | 'ALL' };
+export type Puzzle = { size: number; grid: string[][]; words: Placed[]; find: Lang; clueLang: Lang; diff: Diff['id']; level: PLevel | 'ALL' };
 
 /** Havuzdan uygun kelimeleri seçer: tek kelime, harf sayısı aralığında, birbirinin içinde geçmeyen. */
 export function chooseWords(pool: Word[], find: Lang, clueLang: Lang, d: Diff, rnd: () => number): Word[] {
@@ -70,7 +71,7 @@ export function chooseWords(pool: Word[], find: Lang, clueLang: Lang, d: Diff, r
 }
 
 /** Izgarayı kurar. Kelimeler uzundan kısaya yerleşir; çakışmada harf uyuşmalı. */
-export function generate(pool: Word[], find: Lang, clueLang: Lang, diff: Diff['id'], level: Level | 'ALL', rnd: () => number = Math.random): Puzzle | null {
+export function generate(pool: Word[], find: Lang, clueLang: Lang, diff: Diff['id'], level: PLevel | 'ALL', rnd: () => number = Math.random): Puzzle | null {
   const d = diffOf(diff);
   for (let attempt = 0; attempt < 6; attempt++) {
     const chosen = chooseWords(pool, find, clueLang, d, rnd).map((w) => ({ w, t: norm(tx(w, find), find) })).sort((a, b) => b.t.length - a.t.length);
@@ -152,7 +153,7 @@ export async function loadPuzzle(now = new Date()): Promise<PuzzleStats> {
   if (s.day !== dk(now)) { s.day = dk(now); s.today = 0; }
   return s;
 }
-export async function savePuzzle(o: { stars: number; daily: boolean; taste?: Level; diff: Diff['id'] }, now = new Date()): Promise<PuzzleStats> {
+export async function savePuzzle(o: { stars: number; daily: boolean; taste?: PLevel; diff: Diff['id'] }, now = new Date()): Promise<PuzzleStats> {
   const s = await loadPuzzle(now);
   const best = { ...s.best, [o.diff]: Math.max(s.best[o.diff] ?? 0, o.stars) };
   let n: PuzzleStats = { ...s, solved: s.solved + 1, stars: s.stars + o.stars, best };
@@ -168,10 +169,10 @@ export async function grantPuzzleExtra() {
   try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 1) })); } catch {}
 }
 export const puzzlesLeft = (s: PuzzleStats, pro: boolean) => (pro ? 99 : Math.max(0, FREE_PUZZLES_PER_DAY - s.today));
-export const puzzleTasteUsed = (s: PuzzleStats, lv: Level, now = new Date()) => s.tastes?.[lv] === dk(now);
+export const puzzleTasteUsed = (s: PuzzleStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);
 export const dailyDone = (s: PuzzleStats, now = new Date()) => s.dailyDay === dk(now);
 
 /** Seviye + ana dil bilgisiyle havuz. */
-export function puzzlePool(lv: Level | 'ALL', pro: boolean, find: Lang, clueLang: Lang) {
+export function puzzlePool(lv: PLevel | 'ALL', pro: boolean, find: Lang, clueLang: Lang) {
   return levelPool(lv, pro, find, clueLang);
 }

@@ -4,7 +4,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { Card, Chip, Pulse, Row } from '../ui';
-import { Collapsible, GAME_COLORS, GameTile } from '../gameUi';
+import { Collapsible, GAME_COLORS, GameTile, LevelPicker, levelLabel } from '../gameUi';
+import { PLevel } from '../grades';
 import { ScreenProps } from './types';
 import { WheelGame } from './Wheel';
 import { MatchGame } from './Match';
@@ -28,7 +29,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const [active, setActive] = useState<string | null>(null);
   const [mine, setMine] = useState<{ id: string; res: Res } | null>(null);
   const [game, setGame] = useState<Game>('wheel');
-  const [lv, setLv] = useState<Level | 'ALL'>('ALL');
+  const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
   const [x, setX] = useState<Record<Game, string>>({ wheel: '1', puzzle: 'mid', quiz: '0', match: '0' });
   const [paste, setPaste] = useState('');
@@ -108,7 +109,6 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const list = Object.entries(store.items).sort((a, b) => b[1].at - a[1].at);
 
   const colors = GAME_COLORS[game];
-  const lvName = lv === 'ALL' ? 'Hepsi' : LEVEL_SHORT[lv];
   const extra = game === 'wheel' ? `${WHEEL_TIMES[Number(x.wheel)]?.emoji ?? ''} ${WHEEL_TIMES[Number(x.wheel)]?.sec ?? 4}sn` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
 
   return (
@@ -137,11 +137,8 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
       <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((y) => y.code === find)?.name}`}>
         <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((y) => y.code === l)?.name}`} />)}</Row>
       </Collapsible>
-      <Collapsible title="📚 Seviye" value={lvName}>
-        <Row cols={3}>
-          <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
-          {QUIZ_LEVELS.map((l) => <Chip key={l} accent={t.accent} on={lv === l} onPress={() => setLv(l)} label={LEVEL_SHORT[l]} />)}
-        </Row>
+      <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+        <LevelPicker value={lv} onChange={setLv} pro={true} accent={t.accent} showLocks={false} />
       </Collapsible>
       {(game === 'wheel' || game === 'puzzle') && (
         <Collapsible title={game === 'wheel' ? '⏱ Süre' : '🎚 Zorluk'} value={extra}>
@@ -179,7 +176,7 @@ function Board({ it, id, t, onPlay }: { it: Item; id: string; t: ScreenProps['t'
   const rs = rank(it.results);
   const best = rs.find((r) => it.played);
   return (
-    <Card title={GAME_LABEL[ch.g]} hint={`${flag(ch.f)} ${ch.l === 'ALL' ? 'Hepsi' : LEVEL_SHORT[ch.l]}${ch.n ? ` · ${ch.n}` : ''}`}>
+    <Card title={GAME_LABEL[ch.g]} hint={`${flag(ch.f)} ${ch.l === 'ALL' ? 'Hepsi' : levelLabel(ch.l)}${ch.n ? ` · ${ch.n}` : ''}`}>
       {rs.length === 0 && <Text style={s.hint}>Henüz skor yok. Oynayıp arkadaşlarına gönder.</Text>}
       {rs.map((r, i) => (
         <View key={i} style={s.row}>

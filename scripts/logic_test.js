@@ -315,6 +315,24 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ss.today === 1 && pz.puzzlesLeft(ss, false) === 2 && pz.puzzlesLeft(ss, true) === 99, 'günlük bulmaca hakkı');
   }
 
+  // ---- sınıf seviyeleri
+  {
+    const gr = load(ROOT + '/src/grades.ts'), qz = load(ROOT + '/src/quiz.ts'), en = load(ROOT + '/src/entitlement.ts'), wh = load(ROOT + '/src/wheel.ts');
+    const sizes = gr.GRADES.map((g) => gr.gradeWords(g.id).size);
+    ok(sizes.every((n) => n > 400), `sınıflar dolu (${sizes.join(',')})`);
+    const all = new Set(); let dup = 0;
+    for (const g of gr.GRADES) for (const w of gr.gradeWords(g.id)) { if (all.has(w)) dup++; all.add(w); }
+    ok(dup === 0, 'sınıflar birbirini kesmez');
+    ok(en.isFreeLevel('G2') === true && en.isFreeLevel('G11') === false, 'ücretsiz sınıf: ilkokul açık, lise 2 kilitli');
+    for (const g of gr.GRADES) {
+      const pro = qz.levelPool(g.id, true, 'en', 'tr');
+      const free = qz.levelPool(g.id, false, 'en', 'tr');
+      ok(pro.pool.length > 300 && !pro.taste, `${g.id}: pro havuz (${pro.pool.length})`);
+      ok(free.taste === !en.isFreeLevel(g.id) && free.pool.length > 0, `${g.id}: ücretsiz havuz/tadımlık`);
+      ok(wh.buildWheel(pro.pool, 'en', 'tr').length >= 15, `${g.id}: çark kurulabiliyor`);
+    }
+  }
+
   // ---- eşleştir
   {
     const mt = load(ROOT + '/src/match.ts'), pz = load(ROOT + '/src/puzzle.ts'), cg = load(ROOT + '/src/challenge.ts');

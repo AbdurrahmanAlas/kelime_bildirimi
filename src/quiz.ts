@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Lang, Level, LEVELS, Word, WORDS, hasAll, tx, txs } from './words';
+import { PLevel, gradeWords, isGrade } from './grades';
 import { Settings } from './storage';
 import { allowedLevels, isFreeLevel, isFreeWord } from './entitlement';
 
@@ -12,13 +13,19 @@ export const QUIZ_LEVELS: Level[] = LEVELS.filter((l) => l !== 'DAILY');
 export type Question = { word: Word; from: Lang; to: Lang; prompt: string; options: string[]; answer: number };
 
 /** Seçilen seviye ('ALL' = hepsi) için havuz. Ücretsizde kilitli seviye 'tadımlık' olarak tüm kelimelerinden gelir. */
-export function levelPool(lv: Level | 'ALL', pro: boolean, from: Lang, to: Lang): { pool: Word[]; taste: boolean } {
+export function levelPool(lv: PLevel | 'ALL', pro: boolean, from: Lang, to: Lang): { pool: Word[]; taste: boolean } {
   const okLang = (w: Word) => hasAll(w, [from, to]) && tx(w, from).length <= 40 && tx(w, to).length <= 60;
+  if (lv !== 'ALL' && isGrade(lv)) {
+    // Sınıf: ücretsiz kullanıcıda ücretsiz kelimeleri içeren sınıflar açık, diğerleri tadımlık (tamamı Pro)
+    const gs = gradeWords(lv);
+    const locked = !pro && !isFreeLevel(lv);
+    return { pool: WORDS.filter((w) => gs.has(w) && (pro || locked || isFreeWord(w)) && okLang(w)), taste: locked };
+  }
   if (lv === 'ALL') {
     return { pool: WORDS.filter((w) => w.level !== 'DAILY' && (pro || isFreeWord(w)) && okLang(w)), taste: false };
   }
-  const locked = !pro && !isFreeLevel(lv);
-  return { pool: WORDS.filter((w) => w.level === lv && (pro || locked || isFreeWord(w)) && okLang(w)), taste: locked };
+  const locked = !pro && !isFreeLevel(lv as Level);
+  return { pool: WORDS.filter((w) => w.level === (lv as Level) && (pro || locked || isFreeWord(w)) && okLang(w)), taste: locked };
 }
 
 /** Quiz kelime havuzu: kullanıcının seçili ve erişebildiği seviyeler (günlük konuşma cümleleri hariç), iki dilde de çevirisi olanlar. */
@@ -93,7 +100,7 @@ export async function loadQuiz(now = new Date()): Promise<QuizStats> {
 }
 
 /** Turu bitirir: bugünkü tur sayısını artırır, yanlışları zayıf listesine ekler, doğruları listeden çıkarır. */
-export async function saveRound(wrongWords: string[], rightWords: string[], correct: number, now = new Date(), tasteLevel?: Level): Promise<QuizStats> {
+export async function saveRound(wrongWords: string[], rightWords: string[], correct: number, now = new Date(), tasteLevel?: PLevel): Promise<QuizStats> {
   const s = await loadQuiz(now);
   if (tasteLevel) {
     // Tadımlık tur: günlük tur hakkından düşmez, ama seviye başına günde 1 kez
@@ -118,7 +125,7 @@ export async function grantQuizExtra() {
 export const roundsLeft = (s: QuizStats, pro: boolean): number => (pro ? 99 : Math.max(0, FREE_ROUNDS_PER_DAY - s.today));
 
 /** Bu seviyenin tadımlığı bugün kullanıldı mı? */
-export const tasteUsed = (s: QuizStats, lv: Level, now = new Date()): boolean => s.tastes?.[lv] === dayKey(now);
+export const tasteUsed = (s: QuizStats, lv: PLevel, now = new Date()): boolean => s.tastes?.[lv] === dayKey(now);
 
 /** Zayıf listesine ekle / çıkar (kart çalışması da kullanır). */
 export async function updateWeak(add: string[], remove: string[]): Promise<void> {

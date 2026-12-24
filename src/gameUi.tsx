@@ -2,7 +2,11 @@ import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from './theme';
-import { Pulse } from './ui';
+import { Chip, Pulse, Row } from './ui';
+import { GRADES, PLevel, levelLabel } from './grades';
+import { isFreeLevel } from './entitlement';
+import { QUIZ_LEVELS } from './quiz';
+import { LEVEL_SHORT } from './words';
 
 // Oyun menüleri için ortak, sade ve canlı bileşenler.
 export const GAME_COLORS = {
@@ -79,6 +83,7 @@ export function GameTile({ emoji, label, colors, on, onPress }: { emoji: string;
 }
 
 const g = StyleSheet.create({
+  pickLabel: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 0.5, marginTop: 14, marginBottom: 8 },
   hero: { borderRadius: 30, paddingVertical: 26, paddingHorizontal: 20, alignItems: 'center', overflow: 'hidden', marginBottom: 14 },
   bgEmoji: { position: 'absolute', right: -18, top: -14, fontSize: 130, opacity: 0.14 },
   heroEmoji: { fontSize: 52 },
@@ -103,3 +108,22 @@ const g = StyleSheet.create({
   tileEmoji: { fontSize: 30 },
   tileLabel: { color: '#fff', fontSize: 13, fontWeight: '800', marginTop: 6 },
 });
+
+/** Seviye seçici: önce sınıflar (okul), altında CEFR ve sınav seviyeleri. */
+export function LevelPicker({ value, onChange, pro, accent, showLocks = true }: { value: PLevel | 'ALL'; onChange: (v: PLevel | 'ALL') => void; pro: boolean; accent: string; showLocks?: boolean }) {
+  const lock = (x: PLevel) => (showLocks && !pro && !isFreeLevel(x) ? '🔒 ' : '');
+  return (
+    <View>
+      <Chip accent={accent} on={value === 'ALL'} onPress={() => onChange('ALL')} label="Hepsi" />
+      <Text style={g.pickLabel}>🏫 Sınıf</Text>
+      <Row cols={2}>
+        {GRADES.map((x) => <Chip key={x.id} accent={accent} on={value === x.id} onPress={() => onChange(x.id)} label={`${lock(x.id)}${x.emoji} ${x.label}\n${x.sub}`} />)}
+      </Row>
+      <Text style={g.pickLabel}>📚 Seviye ve sınav</Text>
+      <Row cols={3}>
+        {QUIZ_LEVELS.map((x) => <Chip key={x} accent={accent} on={value === x} onPress={() => onChange(x)} label={`${lock(x)}${LEVEL_SHORT[x]}`} />)}
+      </Row>
+    </View>
+  );
+}
+export { levelLabel };

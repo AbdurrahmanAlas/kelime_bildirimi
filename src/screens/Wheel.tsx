@@ -11,7 +11,8 @@ import { ScreenProps } from './types';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
 import { wheelScore } from '../challenge';
-import { Collapsible, DailyRow, GAME_COLORS, GameHero } from '../gameUi';
+import { Collapsible, DailyRow, GAME_COLORS, GameHero, LevelPicker, levelLabel } from '../gameUi';
+import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
@@ -29,7 +30,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const { width, height } = useWindowDimensions();
   const [phase, setPhase] = useState<Phase>(ch ? 'play' : 'menu');
   const [stats, setStats] = useState<WheelStats | null>(null);
-  const [lv, setLv] = useState<Level | 'ALL'>('ALL');
+  const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [secIdx, setSecIdx] = useState(ch ? Math.max(0, Math.min(2, Number(ch.x) || 1)) : 1);
   const [find, setFind] = useState<Lang>(ch ? ch.f : PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
   const clueLang: Lang = ch ? ch.c : st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
@@ -39,7 +40,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const [picked, setPicked] = useState<number | null>(null);
   const [remain, setRemain] = useState(1);
   const [daily, setDaily] = useState(false);
-  const [taste, setTaste] = useState<Level | undefined>();
+  const [taste, setTaste] = useState<PLevel | undefined>();
   const [msg, setMsg] = useState('');
   const [out, setOut] = useState<{ stars: number; xp: number } | null>(null);
   const deadline = useRef(0);
@@ -61,7 +62,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const blocked = locked ? (stats && wheelTasteUsed(stats, lv as Level) ? 'taste' : '') : !pro && left <= 0 ? 'limit' : '';
 
   const begin = (isDaily: boolean) => {
-    const level: Level | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
+    const level: PLevel | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
     const { pool, taste: isTaste } = levelPool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf('wheel' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const q = buildWheel(pool, find, clueLang, rnd);
@@ -141,7 +142,6 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
 
   if (phase === 'menu') {
     const dailyOk = stats ? !wheelDailyDone(stats) : true;
-    const lvName = lv === 'ALL' ? 'Hepsi' : LEVEL_SHORT[lv];
     return (
       <>
         <GameHero
@@ -150,7 +150,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           note={!pro && !locked ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
         />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${LEVEL_SHORT[lv as Level]} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
@@ -165,11 +165,8 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           <Text style={s.cHint}>Sorular {flag(clueLang)} {LANGS.find((x) => x.code === clueLang)?.name} gelir, şıklar seçtiğin dilde.</Text>
           <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />)}</Row>
         </Collapsible>
-        <Collapsible title="📚 Seviye" value={lvName}>
-          <Row cols={3}>
-            <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
-            {QUIZ_LEVELS.map((x) => <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />)}
-          </Row>
+        <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+          <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Collapsible>
         <AdBanner pro={pro} />
       </>

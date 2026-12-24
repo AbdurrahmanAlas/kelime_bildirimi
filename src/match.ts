@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { PLevel } from './grades';
 import { Lang, Level, Word, tx, txs } from './words';
 
 // Eşleştir: her turda 6 kelime ve 6 anlam karışık dizilir, çiftleri bul. 3 tur.
@@ -51,7 +52,7 @@ export async function loadMatch(now = new Date()): Promise<MatchStats> {
   if (s.day !== dk(now)) { s.day = dk(now); s.today = 0; }
   return s;
 }
-export async function saveMatch(o: { score: number; daily: boolean; taste?: Level }, now = new Date()): Promise<MatchStats> {
+export async function saveMatch(o: { score: number; daily: boolean; taste?: PLevel }, now = new Date()): Promise<MatchStats> {
   const s = await loadMatch(now);
   let n: MatchStats = { ...s, plays: s.plays + 1, best: Math.max(s.best, o.score) };
   if (o.daily) n = { ...n, dailyDay: dk(now) };
@@ -65,5 +66,5 @@ export async function grantMatchExtra() {
   try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 1) })); } catch {}
 }
 export const matchLeft = (s: MatchStats, pro: boolean) => (pro ? 99 : Math.max(0, MATCH_FREE_PER_DAY - s.today));
-export const matchTasteUsed = (s: MatchStats, lv: Level, now = new Date()) => s.tastes?.[lv] === dk(now);
+export const matchTasteUsed = (s: MatchStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);
 export const matchDailyDone = (s: MatchStats, now = new Date()) => s.dailyDay === dk(now);

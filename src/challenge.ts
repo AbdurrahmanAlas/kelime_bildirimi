@@ -1,10 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Lang, Level, WORDS } from './words';
+import { Lang, WORDS } from './words';
+import { PLevel } from './grades';
 
 // Meydan okuma: sunucusuz yarışma. Davet kodu oyunun tohumunu ve ayarlarını taşır; aynı kodu açan herkes AYNI soruları görür.
 // Sonuç, mesajın içindeki imzalı bir kodla geri gelir; meydan okuyan mesajı yapıştırınca skor tablosuna eklenir.
 export type Game = 'wheel' | 'puzzle' | 'quiz' | 'match';
-export type Challenge = { g: Game; s: number; l: Level | 'ALL'; f: Lang; c: Lang; x: string; n: string; v: number };
+export type Challenge = { g: Game; s: number; l: PLevel | 'ALL'; f: Lang; c: Lang; x: string; n: string; v: number };
 export type Res = { n: string; s: number; t: number; r: number; o: number };
 export type ChallengeRun = {
   ch: Challenge;
@@ -35,7 +36,7 @@ const unb64 = (s: string) => {
   return JSON.parse(decodeURIComponent(atob(p + '='.repeat((4 - (p.length % 4)) % 4))));
 };
 
-export const newChallenge = (g: Game, l: Level | 'ALL', f: Lang, c: Lang, x: string, name: string): Challenge =>
+export const newChallenge = (g: Game, l: PLevel | 'ALL', f: Lang, c: Lang, x: string, name: string): Challenge =>
   ({ g, s: Math.floor(Math.random() * 2147483647), l, f, c, x, n: name.slice(0, 14), v: WORDS.length });
 export const encodeChallenge = (ch: Challenge) => 'KP1.' + b64(ch);
 export const challengeId = (code: string) => hash(code).slice(0, 8);

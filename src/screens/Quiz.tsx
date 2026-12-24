@@ -8,6 +8,8 @@ import { Card, Chip, Row, ScreenHeader, SpeakButton } from '../ui';
 import { speak } from '../speech';
 import { ScreenProps } from './types';
 import { useDayUnlock } from '../dayUnlock';
+import { LevelPicker } from '../gameUi';
+import { PLevel } from '../grades';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { recordQuiz } from '../progress';
 import { quizScore } from '../challenge';
@@ -26,7 +28,7 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
   const [stats, setStats] = useState<QuizStats | null>(null);
   const [phase, setPhase] = useState<Phase>('menu');
   const [dir, setDir] = useState<Dir>('ab');
-  const [lv, setLv] = useState<Level | 'ALL'>('ALL');
+  const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [taste, setTaste] = useState(false);
   const [reward, setReward] = useState<{ xp: number; levelUp: boolean; goal: boolean } | null>(null);
   const [qs, setQs] = useState<Question[]>([]);
@@ -127,12 +129,7 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
           </Pressable>
         </LinearGradient>
         <Card title="Seviye" hint={isTasteLevel ? '🔒 Bu seviyenin tamamı Pro ile açılır. Her gün 5 soruluk ücretsiz tadımlık oynayabilirsin.' : 'Hangi seviyeden soru gelsin?'}>
-          <Row cols={3}>
-            <Chip accent={t.accent} on={lv === 'ALL'} onPress={() => setLv('ALL')} label="Hepsi" />
-            {QUIZ_LEVELS.map((x) => (
-              <Chip key={x} accent={t.accent} on={lv === x} onPress={() => setLv(x)} label={`${!pro && !isFreeLevel(x) ? '🔒 ' : ''}${LEVEL_SHORT[x]}`} />
-            ))}
-          </Row>
+          <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Card>
         {!sameLang && (
           <Card title="Soru yönü" hint={`${flag(a)} ${langName(a)}  ⇄  ${flag(b)} ${langName(b)}`}>

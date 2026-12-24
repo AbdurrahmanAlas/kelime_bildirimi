@@ -1,4 +1,5 @@
 import { Level, WORDS, Word } from './words';
+import { PLevel, gradeWords, isGrade } from './grades';
 
 /**
  * Ücretsiz paket (reklamlı): A1'den ilk N1 ve A2'den ilk N2 kelime. Varsayılan A1 = 150, A2 = 100.
@@ -21,7 +22,7 @@ let pro = false;
 export function setProFlag(v: boolean) { pro = v; }
 export function isPro() { return pro; }
 
-export const isFreeLevel = (lv: Level) => FREE_LEVELS.includes(lv);
+export const isFreeLevel = (lv: PLevel): boolean => (isGrade(lv) ? [...gradeWords(lv)].some((w) => isFreeWord(w)) : FREE_LEVELS.includes(lv));
 
 // Ücretsiz kelimeler: A1'den ilk N1, A2'den ilk N2 kelime (words.json sırasıyla)
 let freeSet: Set<Word> | null = null;

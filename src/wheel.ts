@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { PLevel } from './grades';
 import { Lang, Level, Word, tx, txs } from './words';
 import { norm } from './puzzle';
 
@@ -61,7 +62,7 @@ export async function loadWheel(now = new Date()): Promise<WheelStats> {
   if (s.day !== dk(now)) { s.day = dk(now); s.today = 0; }
   return s;
 }
-export async function saveWheel(o: { correct: number; daily: boolean; taste?: Level }, now = new Date()): Promise<WheelStats> {
+export async function saveWheel(o: { correct: number; daily: boolean; taste?: PLevel }, now = new Date()): Promise<WheelStats> {
   const s = await loadWheel(now);
   let n: WheelStats = { ...s, plays: s.plays + 1, best: Math.max(s.best, o.correct) };
   if (o.daily) n = { ...n, dailyDay: dk(now) };
@@ -76,5 +77,5 @@ export async function grantWheelExtra() {
   try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 1) })); } catch {}
 }
 export const wheelLeft = (s: WheelStats, pro: boolean) => (pro ? 99 : Math.max(0, WHEEL_LEVELS_FREE_PER_DAY - s.today));
-export const wheelTasteUsed = (s: WheelStats, lv: Level, now = new Date()) => s.tastes?.[lv] === dk(now);
+export const wheelTasteUsed = (s: WheelStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);
 export const wheelDailyDone = (s: WheelStats, now = new Date()) => s.dailyDay === dk(now);
