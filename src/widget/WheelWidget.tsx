@@ -5,13 +5,14 @@ import { MiniState } from './miniWheel';
 
 type Hex = `#${string}`;
 const OK = '#34D399' as Hex, BAD = '#F87171' as Hex;
+const DARK = '#14142E' as Hex; // soru ve şık zemini: her arka planda okunur
 
 /** Harf çemberi (SVG): cevaplanan harfler yeşil/kırmızı, sıradaki turuncu; ortada harf ve seri. */
 export function wheelSvg(state: MiniState): string {
   const q = state.q;
   const letters = Array.from(alphabetFor(q?.find ?? 'en'));
   const n = letters.length;
-  const R = 86;
+  const R = 83;
   const r = Math.min(11.5, (Math.PI * R) / n - 0.5);
   const dots = letters.map((L, i) => {
     const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
@@ -34,8 +35,7 @@ export function wheelSvg(state: MiniState): string {
 export function WheelWidget({ state, widthDp = 320, heightDp = 150 }: { state: MiniState; widthDp?: number; heightDp?: number }) {
   const q = state.q;
   const size = Math.floor(Math.max(90, Math.min(heightDp - 16, widthDp * 0.46)));
-  const optH = Math.floor(Math.max(24, Math.min(40, (heightDp - 16 - 34 - 3 * 4) / 3)));
-  const promptSize = !q ? 14 : q.prompt.length > 20 ? 13 : q.prompt.length > 12 ? 15 : 18;
+  const promptSize = !q ? 15 : q.prompt.length > 20 ? 14 : q.prompt.length > 12 ? 17 : 20;
   return (
     <FlexWidget
       style={{ width: 'match_parent', height: 'match_parent', borderRadius: 24, padding: 8, flexDirection: 'row', alignItems: 'center', backgroundGradient: { from: '#F97316' as Hex, to: '#EC4899' as Hex, orientation: 'TL_BR' } }}
@@ -43,7 +43,7 @@ export function WheelWidget({ state, widthDp = 320, heightDp = 150 }: { state: M
       <SvgWidget svg={wheelSvg(state)} style={{ width: size, height: size }} />
       {q ? (
         <FlexWidget style={{ flex: 1, height: 'match_parent', marginLeft: 8, flexDirection: 'column', justifyContent: 'center' }}>
-          <FlexWidget style={{ width: 'match_parent', height: 34, flexDirection: 'row', alignItems: 'center' }}>
+          <FlexWidget style={{ width: 'match_parent', height: 34, flexDirection: 'row', alignItems: 'center', backgroundColor: DARK, borderRadius: 12, paddingHorizontal: 6 }}>
             <FlexWidget style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
               <TextWidget text={q.prompt} maxLines={2} style={{ fontSize: promptSize, fontWeight: 'bold', color: '#FFFFFF', textAlign: 'center' }} />
             </FlexWidget>
@@ -61,9 +61,9 @@ export function WheelWidget({ state, widthDp = 320, heightDp = 150 }: { state: M
               <FlexWidget
                 key={i}
                 clickAction={picked === null ? `OPT${i}` : 'NEXT'}
-                style={{ width: 'match_parent', height: optH, marginTop: 4, borderRadius: 12, paddingHorizontal: 6, alignItems: 'center', justifyContent: 'center', backgroundColor: (right ? OK : wrong ? BAD : '#FFFFFF33') as Hex }}
+                style={{ width: 'match_parent', flex: 1, marginTop: 4, borderRadius: 12, paddingHorizontal: 6, alignItems: 'center', justifyContent: 'center', backgroundColor: right ? OK : wrong ? BAD : DARK }}
               >
-                <TextWidget text={`${right ? '✓ ' : wrong ? '✕ ' : ''}${o}`} maxLines={1} truncate="END" style={{ fontSize: 14, fontWeight: 'bold', color: right || wrong ? '#0B1020' : '#FFFFFF' }} />
+                <TextWidget text={`${right ? '✓ ' : wrong ? '✕ ' : ''}${o}`} maxLines={1} truncate="END" style={{ fontSize: 16, fontWeight: 'bold', color: right || wrong ? '#0B1020' : '#FFFFFF' }} />
               </FlexWidget>
             );
           })}
