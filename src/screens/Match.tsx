@@ -11,6 +11,7 @@ import { ScreenProps } from './types';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordMatch } from '../progress';
 import { Collapsible, DailyRow, GAME_COLORS, GameHero } from '../gameUi';
+import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import {
@@ -53,13 +54,14 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   useEffect(() => { onPlay?.(phase === 'play'); return () => onPlay?.(false); }, [phase]);
   useEffect(() => { if (ch) begin(false); }, []);
 
-  const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv);
+  const un = useDayUnlock();
+  const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv) && !un.has(lv);
   const left = stats ? matchLeft(stats, pro) : MATCH_FREE_PER_DAY;
   const blocked = locked ? (stats && matchTasteUsed(stats, lv as Level) ? 'taste' : '') : !pro && left <= 0 ? 'limit' : '';
 
   const begin = (isDaily: boolean) => {
     const level: Level | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
-    const { pool, taste: isTaste } = levelPool(level, ch ? true : pro, find, clueLang);
+    const { pool, taste: isTaste } = levelPool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf('match' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const rs = buildMatch(pool, find, clueLang, rnd);
     if (rs.length < MATCH_ROUNDS) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
@@ -169,6 +171,7 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           note={!pro && !locked ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
         />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
+        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${LEVEL_SHORT[lv as Level]} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantMatchExtra(); setStats(await loadMatch()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>

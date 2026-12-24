@@ -29,7 +29,7 @@ Kod hazır. Şu an Google'ın TEST kimlikleri kullanılıyor. Gerçek gelir içi
 ## Reklam yerleşimi (kullanıcıyı sıkmayan düzen)
 - **Banner:** Menü ve sonuç ekranlarında (Bugün, Kelimeler, Quiz/Çark/Bulmaca menüleri ve oyun sonu). **Oyun sırasında hiç reklam yok.**
 - **Geçiş reklamı (interstitial):** Yalnızca oyun bittikten sonra, "Yeni oyun / Menüye dön" düğmesine basılınca. İlk 24 saat yok, en az 3 oyunda bir, en az 4 dakika arayla. Reklam önceden yüklenir, hazır değilse beklenmez. Pro ve deneme kullanıcısında yok.
-- **Ödüllü reklam (isteğe bağlı):** (1) Günlük hak bitince "Kısa reklam izle, +1 hak"; (2) Bugün ekranında "Reklam izle, 8 saat tüm seviyeler + reklamsız". Kullanıcı kendi isteğiyle izler, bu yüzden en az rahatsız eden ve en çok kazandıran türdür.
+- **Ödüllü reklam (isteğe bağlı):** (1) Günlük hak bitince "Kısa reklam izle, +1 hak"; (2) Bugün ekranında "Reklam izle, 1 saat tüm seviyeler + reklamsız" (üst üste en fazla 3 saat); (3) Kilitli seviyede "Reklam izle, bu seviyeyi bugünlük aç". Kullanıcı kendi isteğiyle izler, bu yüzden en az rahatsız eden ve en çok kazandıran türdür.
 - **Pro hatırlatması:** Oyun sonunda küçük, nazik bir "Reklamsız ve sınırsız oyna" satırı + hak bitince Pro düğmesi.
 
 ### AdMob'da yapılacak (geçiş reklamı için)

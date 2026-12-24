@@ -174,8 +174,8 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
       </Pressable>
       <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
         <Pressable onPress={() => goTo('learn')} style={[h.quizCard, { flex: 1, marginBottom: 0 }]}>
-          <Text style={h.quizEmoji}>🃏</Text>
-          <View style={{ flex: 1 }}><Text style={h.quizTitle}>Kartlar</Text><Text style={h.quizText}>Çevir, öğren</Text></View>
+          <Text style={h.quizEmoji}>🔗</Text>
+          <View style={{ flex: 1 }}><Text style={h.quizTitle}>Eşleştir</Text><Text style={h.quizText}>Hızlı oyun</Text></View>
         </Pressable>
         <Pressable onPress={() => goTo('quiz')} style={[h.quizCard, { flex: 1, marginBottom: 0 }]}>
           <Text style={h.quizEmoji}>🎯</Text>

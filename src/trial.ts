@@ -3,11 +3,11 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { loadPro } from './proStore';
 
 // Ödüllü reklam: izleyen kullanıcıya süreli "Pro" (tüm seviyeler + reklamsız).
-// Her reklam +8 saat, üst üste en fazla 24 saat. Gerçek satın almadan ayrı tutulur, süre dolunca kendiliğinden biter.
+// Her reklam +1 saat, üst üste en fazla 3 saat. Gerçek satın almadan ayrı tutulur, süre dolunca kendiliğinden biter.
 const KEY = 'trialUntil.v1';
 export const HOUR = 3600000;
-export const REWARD_HOURS = 8;
-export const MAX_HOURS = 24;
+export const REWARD_HOURS = 1;
+export const MAX_HOURS = 3;
 
 let until = 0;
 let loaded = false;

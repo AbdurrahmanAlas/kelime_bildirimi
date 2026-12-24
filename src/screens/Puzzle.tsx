@@ -12,6 +12,7 @@ import { QUIZ_LEVELS } from '../quiz';
 import { recordPuzzle, dayKey } from '../progress';
 import { puzzleScore } from '../challenge';
 import { Collapsible, DailyRow, GAME_COLORS, GameHero } from '../gameUi';
+import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import {
   DIFFS, Diff, FREE_PUZZLES_PER_DAY, grantPuzzleExtra, PUZZLE_LANGS, Puzzle as PuzzleT, PuzzleStats, dailyDone, diffOf, generate, loadPuzzle, matchPath,
@@ -50,7 +51,8 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
     return () => { stopMusic(); };
   }, [phase, st.music]);
 
-  const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv as Level);
+  const un = useDayUnlock();
+  const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv);
   const left = stats ? puzzlesLeft(stats, pro) : FREE_PUZZLES_PER_DAY;
   const tasteBlocked = !!(stats && locked && puzzleTasteUsed(stats, lv as Level));
   const diffLocked = !pro && diffOf(diff).pro;
@@ -59,7 +61,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
   const begin = (isDaily: boolean) => {
     const d = (ch ? ch.x : isDaily ? 'mid' : diff) as Diff['id'];
     const level: Level | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
-    const { pool, taste: isTaste } = puzzlePool(level, ch ? true : pro, find, clueLang);
+    const { pool, taste: isTaste } = puzzlePool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf(dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const p = generate(pool, find, clueLang, d, level, rnd);
     if (!p) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
@@ -119,6 +121,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
           note={!pro && !locked && blocked !== 'diff' ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
         />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
+        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${LEVEL_SHORT[lv as Level]} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantPuzzleExtra(); setStats(await loadPuzzle()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>

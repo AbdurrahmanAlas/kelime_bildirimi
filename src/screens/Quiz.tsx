@@ -7,6 +7,7 @@ import { isFreeLevel } from '../entitlement';
 import { Card, Chip, Row, ScreenHeader, SpeakButton } from '../ui';
 import { speak } from '../speech';
 import { ScreenProps } from './types';
+import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { recordQuiz } from '../progress';
 import { quizScore } from '../challenge';
@@ -43,7 +44,8 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
   const a = st.langs[0], b = st.langs[1] ?? st.langs[0];
   const pairFrom = ch ? ch.c : dir === 'ba' ? b : a;
   const pairTo = ch ? ch.f : dir === 'ba' ? a : b;
-  const { pool, taste: isTasteLevel } = levelPool(ch ? ch.l : lv, ch ? true : pro, pairFrom === pairTo ? a : pairFrom, pairFrom === pairTo ? b : pairTo);
+  const un = useDayUnlock();
+  const { pool, taste: isTasteLevel } = levelPool(ch ? ch.l : lv, ch ? true : pro || un.has(lv), pairFrom === pairTo ? a : pairFrom, pairFrom === pairTo ? b : pairTo);
 
   useEffect(() => { if (ch && stats && phase === 'menu' && qs.length === 0) start(); }, [stats]);
   useEffect(() => { loadQuiz().then(setStats); return () => { if (timer.current) clearTimeout(timer.current); }; }, []);
