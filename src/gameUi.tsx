@@ -44,9 +44,9 @@ export function DailyRow({ title, sub, done, onPress }: { title: string; sub: st
       <LinearGradient colors={GAME_COLORS.daily} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={g.dailyIcon}><Text style={{ fontSize: 22 }}>☀️</Text></LinearGradient>
       <View style={{ flex: 1 }}>
         <Text style={g.dailyTitle}>{title}</Text>
-        <Text style={g.dailySub}>{done ? 'Bugünkünü bitirdin 🎉 Yarın yenisi gelir' : sub}</Text>
+        {!done && <Text style={g.dailySub}>{sub}</Text>}
       </View>
-      <Text style={[g.dailyGo, { color: done ? C.muted : '#fed7aa' }]}>{done ? '✓' : 'Başla ›'}</Text>
+      <Text style={[g.dailyGo, { color: done ? C.muted : '#fed7aa' }]}>{done ? 'Tamam ✓' : 'Başla ›'}</Text>
     </Pressable>
   );
 }
