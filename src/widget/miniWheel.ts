@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Settings } from '../storage';
+import { Settings, clueFor } from '../storage';
 import { Lang } from '../words';
 import { alphabetFor, buildWheel } from '../wheel';
 import { levelPool, updateWeak } from '../quiz';
@@ -19,7 +19,7 @@ async function save(s: MiniState) { try { await AsyncStorage.setItem(KEY, JSON.s
 
 function langsFor(st: Settings): { find: Lang; clue: Lang } {
   const find: Lang = PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en';
-  const clue: Lang = st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const clue = clueFor(st, find);
   return { find, clue };
 }
 

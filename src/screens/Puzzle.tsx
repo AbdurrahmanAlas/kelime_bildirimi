@@ -8,10 +8,11 @@ import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { speak } from '../speech';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
+import { clueFor } from '../storage';
 import { QUIZ_LEVELS } from '../quiz';
 import { recordPuzzle, dayKey } from '../progress';
 import { puzzleScore } from '../challenge';
-import { Collapsible, DailyRow, GAME_COLORS, GameHero, LevelPicker, levelLabel } from '../gameUi';
+import { Collapsible, DailyRow, GAME_COLORS, GameHero, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
@@ -33,7 +34,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const initFind: Lang = PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en';
   const [find, setFind] = useState<Lang>(ch ? ch.f : initFind);
-  const clueLang: Lang = ch ? ch.c : st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const clueLang: Lang = ch ? ch.c : clueFor(st, find);
   const t0 = useRef(0);
   const [pz, setPz] = useState<PuzzleT | null>(null);
   const [daily, setDaily] = useState(false);
@@ -142,9 +143,8 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
           ))}
         </View>
         <Text style={s.dHint}>{dd.words} kelime · {dd.text}</Text>
-        <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((x) => x.code === find)?.name}`}>
-          <Text style={s.cHint}>İpuçları {flag(clueLang)} {LANGS.find((x) => x.code === clueLang)?.name} olarak gelir.</Text>
-          <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />)}</Row>
+        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+          <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
         <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />

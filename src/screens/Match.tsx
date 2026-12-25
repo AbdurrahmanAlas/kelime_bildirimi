@@ -8,9 +8,10 @@ import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { speak, stopSpeaking } from '../speech';
 import { playSfx } from '../sfx';
 import { ScreenProps } from './types';
+import { clueFor } from '../storage';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordMatch } from '../progress';
-import { Collapsible, DailyRow, GAME_COLORS, GameHero, LevelPicker, levelLabel } from '../gameUi';
+import { Collapsible, DailyRow, GAME_COLORS, GameHero, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
@@ -29,7 +30,7 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const [stats, setStats] = useState<MatchStats | null>(null);
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [find, setFind] = useState<Lang>(ch ? ch.f : PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
-  const clueLang: Lang = ch ? ch.c : st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const clueLang: Lang = ch ? ch.c : clueFor(st, find);
   const [rounds, setRounds] = useState<MatchRound[]>([]);
   const [r, setR] = useState(0);
   const [done, setDone] = useState<boolean[]>([]);   // bu turda eşleşen çiftler (pairs sırasıyla)
@@ -179,9 +180,8 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           </Pressable>
         ) : null}
         <DailyRow title="Günün eşleştirmesi" sub="Herkese aynı kelimeler · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
-        <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((x) => x.code === find)?.name}`}>
-          <Text style={s.cHint}>Kelimeler {flag(find)} {LANGS.find((x) => x.code === find)?.name}, anlamlar {flag(clueLang)} {LANGS.find((x) => x.code === clueLang)?.name} gelir.</Text>
-          <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />)}</Row>
+        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+          <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
         <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />

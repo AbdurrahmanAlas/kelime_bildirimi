@@ -6,7 +6,8 @@ import { Chip, Pulse, Row } from './ui';
 import { GRADES, PLevel, levelLabel } from './grades';
 import { isFreeLevel } from './entitlement';
 import { QUIZ_LEVELS } from './quiz';
-import { LEVEL_SHORT } from './words';
+import { LANGS, LEVEL_SHORT, Lang } from './words';
+import { PUZZLE_LANGS } from './puzzle';
 
 // Oyun menüleri için ortak, sade ve canlı bileşenler.
 export const GAME_COLORS = {
@@ -127,3 +128,19 @@ export function LevelPicker({ value, onChange, pro, accent, showLocks = true }: 
   );
 }
 export { levelLabel };
+
+const langInfo = (l: Lang) => LANGS.find((x) => x.code === l);
+/** Kapalı satırda görünen yön: 🇹🇷 → 🇩🇪 Deutsch */
+export const pairLabel = (clue: Lang, find: Lang) => `${langInfo(clue)?.flag} → ${langInfo(find)?.flag} ${langInfo(find)?.name}`;
+
+/** Öğrenilen dil + soru dili seçimi. */
+export function LangPair({ find, clue, onFind, onClue, accent }: { find: Lang; clue: Lang; onFind: (l: Lang) => void; onClue: (l: Lang) => void; accent: string }) {
+  return (
+    <View>
+      <Text style={[g.pickLabel, { marginTop: 0 }]}>🎯 Öğrenmek istediğin dil (şıklar)</Text>
+      <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={accent} on={find === l} onPress={() => onFind(l)} label={`${langInfo(l)?.flag} ${langInfo(l)?.name}`} />)}</Row>
+      <Text style={g.pickLabel}>❓ Soru dili</Text>
+      <Row cols={3}>{PUZZLE_LANGS.filter((l) => l !== find).map((l) => <Chip key={l} accent={accent} on={clue === l} onPress={() => onClue(l)} label={`${langInfo(l)?.flag} ${langInfo(l)?.name}`} />)}</Row>
+    </View>
+  );
+}

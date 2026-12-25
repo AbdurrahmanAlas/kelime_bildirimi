@@ -8,10 +8,11 @@ import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { speak, speakAsync, stopSpeaking } from '../speech';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
+import { clueFor } from '../storage';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
 import { wheelScore } from '../challenge';
-import { Collapsible, DailyRow, GAME_COLORS, GameHero, LevelPicker, levelLabel } from '../gameUi';
+import { Collapsible, DailyRow, GAME_COLORS, GameHero, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
@@ -34,7 +35,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [secIdx, setSecIdx] = useState(ch ? Math.max(0, Math.min(2, Number(ch.x) || 1)) : 1);
   const [find, setFind] = useState<Lang>(ch ? ch.f : PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
-  const clueLang: Lang = ch ? ch.c : st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const clueLang: Lang = ch ? ch.c : clueFor(st, find);
   const [qs, setQs] = useState<WQ[]>([]);
   const [idx, setIdx] = useState(0);
   const [res, setRes] = useState<Res[]>([]);
@@ -165,9 +166,8 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         <Collapsible title="⏱ Hız" value={`${WHEEL_TIMES[secIdx].label} · ${WHEEL_TIMES[secIdx].sec}sn`}>
           <Row cols={3}>{WHEEL_TIMES.map((x, i) => <Chip key={x.sec} accent={t.accent} on={secIdx === i} onPress={() => setSecIdx(i)} label={`${x.emoji} ${x.sec}sn`} />)}</Row>
         </Collapsible>
-        <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((x) => x.code === find)?.name}`}>
-          <Text style={s.cHint}>Sorular {flag(clueLang)} {LANGS.find((x) => x.code === clueLang)?.name} gelir, şıklar seçtiğin dilde.</Text>
-          <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((x) => x.code === l)?.name}`} />)}</Row>
+        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+          <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
         <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />

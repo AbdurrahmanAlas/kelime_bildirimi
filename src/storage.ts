@@ -37,6 +37,7 @@ export type Settings = {
   autoSpeak: boolean;
   sfx: boolean;           // oyun ses efektleri
   music: boolean;         // oyun arka plan müziği
+  clueLang?: Lang;        // oyunlarda soru dili (seçilmezse Türkçe)
   wheelManual: boolean;   // çarkta elle geç (otomatik geçişi kapat); varsayılan kapalı = otomatik geçer
   wheelVoice: boolean;    // çarkta sorular ve cevaplar sesli okunsun
   voices?: Partial<Record<Lang, string>>; // dil başına seçilen okuma sesi      // kartlarda kelimeyi otomatik oku
@@ -144,3 +145,7 @@ export async function loadSettings(): Promise<Settings> {
 export async function saveSettings(s: Settings) {
   await AsyncStorage.setItem(KEY, JSON.stringify(s));
 }
+
+/** Oyunlarda soru dili: kullanıcının seçtiği; yoksa Türkçe (Türkçe öğreniliyorsa İngilizce). */
+export const clueFor = (st: Pick<Settings, 'clueLang'>, find: Lang): Lang =>
+  st.clueLang && st.clueLang !== find ? st.clueLang : find === 'tr' ? 'en' : 'tr';

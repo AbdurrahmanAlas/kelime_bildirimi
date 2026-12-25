@@ -4,9 +4,10 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { Card, Chip, Pulse, Row } from '../ui';
-import { Collapsible, GAME_COLORS, GameTile, LevelPicker, levelLabel } from '../gameUi';
+import { Collapsible, GAME_COLORS, GameTile, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { ScreenProps } from './types';
+import { clueFor } from '../storage';
 import { WheelGame } from './Wheel';
 import { MatchGame } from './Match';
 import { PuzzleGame } from './Puzzle';
@@ -34,7 +35,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const [x, setX] = useState<Record<Game, string>>({ wheel: '1', puzzle: 'mid', quiz: '0', match: '0' });
   const [paste, setPaste] = useState('');
   const [note, setNote] = useState('');
-  const clue: Lang = st.langs.find((l) => l !== find) ?? (find === 'tr' ? 'en' : 'tr');
+  const clue: Lang = clueFor(st, find);
 
   useEffect(() => { loadChallenges().then(setStore); }, []);
   if (!store) return null;
@@ -134,8 +135,8 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
       </View>
 
       <Text style={s.step}>2 · Ayarla (istersen)</Text>
-      <Collapsible title="🌍 Dil" value={`${flag(find)} ${LANGS.find((y) => y.code === find)?.name}`}>
-        <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={t.accent} on={find === l} onPress={() => setFind(l)} label={`${flag(l)} ${LANGS.find((y) => y.code === l)?.name}`} />)}</Row>
+      <Collapsible title="🌍 Dil" value={pairLabel(clue, find)}>
+        <LangPair find={find} clue={clue} onFind={setFind} onClue={(l) => props.update({ clueLang: l })} accent={t.accent} />
       </Collapsible>
       <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
         <LevelPicker value={lv} onChange={setLv} pro={true} accent={t.accent} showLocks={false} />
