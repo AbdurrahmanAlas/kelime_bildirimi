@@ -19,7 +19,7 @@ import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '..
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import { AddWheelButton } from '../widget/AddWheelButton';
 import {
-  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, picturePool, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
+  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_SECS, WHEEL_SEC_DEFAULT, wheelSecOf, WQ, WheelStats, buildWheel, picturePool, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
 
 type Phase = 'menu' | 'play' | 'end';
@@ -33,7 +33,6 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const [phase, setPhase] = useState<Phase>(ch ? 'play' : 'menu');
   const [stats, setStats] = useState<WheelStats | null>(null);
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
-  const [secIdx, setSecIdx] = useState(ch ? Math.max(0, Math.min(2, Number(ch.x) || 1)) : 1);
   const [find, setFind] = useState<Lang>(ch ? ch.f : PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
   const clueLang: Lang = ch ? ch.c : clueFor(st, find);
   const [qs, setQs] = useState<WQ[]>([]);
@@ -53,7 +52,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const nextRef = useRef<null | (() => void)>(null);
   useEffect(() => () => { alive.current = false; stopSpeaking(); }, []);
   const t0 = useRef(0);
-  const sec = WHEEL_TIMES[secIdx].sec;
+  const sec = ch ? wheelSecOf(ch.x) : st.wheelSec ?? WHEEL_SEC_DEFAULT;
 
   useEffect(() => { loadWheel().then(setStats); }, [phase]);
   useEffect(() => { onPlay?.(phase === 'play'); return () => onPlay?.(false); }, [phase]);
@@ -171,8 +170,8 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           <AddWheelButton />
         )}
         <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
-        <Collapsible title="⏱ Hız" value={`${WHEEL_TIMES[secIdx].label} · ${WHEEL_TIMES[secIdx].sec}sn`}>
-          <Row cols={3}>{WHEEL_TIMES.map((x, i) => <Chip key={x.sec} accent={t.accent} on={secIdx === i} onPress={() => setSecIdx(i)} label={`${x.emoji} ${x.sec}sn`} />)}</Row>
+        <Collapsible title="⏱ Süre" value={`${sec} saniye`}>
+          <Row cols={4}>{WHEEL_SECS.map((x) => <Chip key={x} accent={t.accent} on={sec === x} onPress={() => update({ wheelSec: x })} label={`${x} sn`} />)}</Row>
         </Collapsible>
         <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
           <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />

@@ -39,6 +39,7 @@ export type Settings = {
   music: boolean;         // oyun arka plan müziği
   clueLang?: Lang;        // oyunlarda soru dili (seçilmezse Türkçe)
   wheelPictures?: boolean; // resimli çark: ortada emoji (uygulama ve mini widget)
+  wheelSec?: number;      // çarkta soru başına saniye (varsayılan 5)
   wheelManual: boolean;   // çarkta elle geç (otomatik geçişi kapat); varsayılan kapalı = otomatik geçer
   wheelVoice: boolean;    // çarkta sorular ve cevaplar sesli okunsun
   voices?: Partial<Record<Lang, string>>; // dil başına seçilen okuma sesi      // kartlarda kelimeyi otomatik oku

@@ -14,7 +14,7 @@ import { PuzzleGame } from './Puzzle';
 import { Quiz } from './Quiz';
 import { QUIZ_LEVELS } from '../quiz';
 import { PUZZLE_LANGS, DIFFS } from '../puzzle';
-import { WHEEL_TIMES } from '../wheel';
+import { WHEEL_SECS } from '../wheel';
 import {
   Challenge, ChallengeRun, GAME_LABEL, Game, Item, Res, Store, addResult, challengeId, decodeChallenge, decodeResult, encodeChallenge, fmtTime,
   loadChallenges, newChallenge, parseText, rank, saveChallenges, shareText,
@@ -32,7 +32,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const [game, setGame] = useState<Game>('wheel');
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
-  const [x, setX] = useState<Record<Game, string>>({ wheel: '1', puzzle: 'mid', quiz: '0', match: '0' });
+  const [x, setX] = useState<Record<Game, string>>({ wheel: '5', puzzle: 'mid', quiz: '0', match: '0' });
   const [paste, setPaste] = useState('');
   const [note, setNote] = useState('');
   const clue: Lang = clueFor(st, find);
@@ -110,7 +110,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const list = Object.entries(store.items).sort((a, b) => b[1].at - a[1].at);
 
   const colors = GAME_COLORS[game];
-  const extra = game === 'wheel' ? `${WHEEL_TIMES[Number(x.wheel)]?.emoji ?? ''} ${WHEEL_TIMES[Number(x.wheel)]?.sec ?? 4}sn` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
+  const extra = game === 'wheel' ? `${x.wheel} saniye` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
 
   return (
     <>
@@ -144,7 +144,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
       {(game === 'wheel' || game === 'puzzle') && (
         <Collapsible title={game === 'wheel' ? '⏱ Süre' : '🎚 Zorluk'} value={extra}>
           {game === 'wheel'
-            ? <Row cols={3}>{WHEEL_TIMES.map((w, i) => <Chip key={w.sec} accent={t.accent} on={x.wheel === String(i)} onPress={() => setX({ ...x, wheel: String(i) })} label={`${w.emoji} ${w.sec}sn`} />)}</Row>
+            ? <Row cols={4}>{WHEEL_SECS.map((w) => <Chip key={w} accent={t.accent} on={x.wheel === String(w)} onPress={() => setX({ ...x, wheel: String(w) })} label={`${w} sn`} />)}</Row>
             : <Row cols={4}>{DIFFS.map((d) => <Chip key={d.id} accent={t.accent} on={x.puzzle === d.id} onPress={() => setX({ ...x, puzzle: d.id })} label={`${d.emoji} ${d.label}`} />)}</Row>}
         </Collapsible>
       )}

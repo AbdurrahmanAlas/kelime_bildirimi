@@ -333,6 +333,12 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     }
   }
 
+  // ---- çark süresi
+  {
+    const wh = load(ROOT + '/src/wheel.ts');
+    ok(wh.wheelSecOf('8') === 8 && wh.wheelSecOf('15') === 15 && wh.wheelSecOf('0') === 6 && wh.wheelSecOf('1') === 4 && wh.wheelSecOf('2') === 3 && wh.wheelSecOf('x') === 5, 'çark süresi (eski kodlar dahil)');
+  }
+
   // ---- resimli çark
   {
     const wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts');

@@ -5,7 +5,14 @@ import { norm } from './puzzle';
 
 // Harf çarkı (Passaparola): her harf için bir soru, 3 şık, kısa süre. Şıkların hepsi o harfle başlar.
 export type WQ = { letter: string; word: Word; prompt: string; options: string[]; answer: number };
-export const WHEEL_TIMES = [{ sec: 6, label: 'Rahat', emoji: '🐢' }, { sec: 4, label: 'Normal', emoji: '⚡' }, { sec: 3, label: 'Hızlı', emoji: '🚀' }];
+export const WHEEL_SECS = [3, 4, 5, 6, 8, 10, 12, 15]; // soru başına saniye seçenekleri
+export const WHEEL_SEC_DEFAULT = 5;
+/** Meydan kodundaki süre: yeni kodlar saniye taşır; eski kodlardaki 0/1/2 = 6/4/3 sn. */
+export const wheelSecOf = (x: string | number): number => {
+  const n = Number(x);
+  if (n >= 3 && n <= 15) return n;
+  return [6, 4, 3][n] ?? WHEEL_SEC_DEFAULT;
+};
 export const WHEEL_LEVELS_FREE_PER_DAY = 2;
 const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const TR = 'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ';
