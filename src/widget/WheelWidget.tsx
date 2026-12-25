@@ -26,7 +26,9 @@ export function wheelSvg(state: MiniState): string {
       + `<text x="${x}" y="${(y + rr * 0.45).toFixed(1)}" font-size="${(rr * 1.3).toFixed(1)}" font-weight="bold" text-anchor="middle" fill="${ink}">${L}</text>`;
   }).join('');
   const center = `<circle cx="100" cy="100" r="66" fill="#1C1C40" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3"/>`
-    + `<text x="100" y="112" font-size="58" font-weight="bold" text-anchor="middle" fill="#FFFFFF">${q?.letter ?? '?'}</text>`
+    + (q?.emoji
+      ? `<text x="100" y="118" font-size="64" text-anchor="middle">${q.emoji}</text>`
+      : `<text x="100" y="112" font-size="58" font-weight="bold" text-anchor="middle" fill="#FFFFFF">${q?.letter ?? '?'}</text>`)
     + `<text x="100" y="146" font-size="20" font-weight="bold" text-anchor="middle" fill="#FDBA74">seri ${state.streak}</text>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 208 208">${center}${dots}</svg>`;
 }

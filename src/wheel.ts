@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PLevel } from './grades';
-import { Lang, Level, Word, tx, txs } from './words';
+import { Lang, Level, WORDS, Word, tx, txs } from './words';
 import { norm } from './puzzle';
 
 // Harf çarkı (Passaparola): her harf için bir soru, 3 şık, kısa süre. Şıkların hepsi o harfle başlar.
@@ -11,6 +11,9 @@ const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const TR = 'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ';
 const AR = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
 export const alphabetFor = (l: Lang) => (l === 'tr' ? TR : l === 'ar' ? AR : AZ);
+
+/** Resimli çark havuzu: emojisi olan temel kelimeler (herkese açık, seviye seçiminden bağımsız). */
+export const picturePool = (): Word[] => WORDS.filter((w) => !!w.emoji && w.level !== 'DAILY');
 
 export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => number = Math.random): WQ[] {
   const by = new Map<string, Word[]>();
@@ -32,11 +35,12 @@ export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => 
     const w = s[0];
     const wa = tx(w, find).toLowerCase(), wc = txs(w, clueLang, 30).toLowerCase();
     const seen = new Set([wa]);
+    const pics = new Set([w.emoji]); // resimli modda iki şık aynı resme uymasın
     const d: Word[] = [];
     for (const x of s.slice(1)) {
       const xa = tx(x, find).toLowerCase();
-      if (seen.has(xa) || txs(x, clueLang, 30).toLowerCase() === wc) continue;
-      seen.add(xa); d.push(x);
+      if (seen.has(xa) || txs(x, clueLang, 30).toLowerCase() === wc || (w.emoji && pics.has(x.emoji))) continue;
+      seen.add(xa); pics.add(x.emoji); d.push(x);
       if (d.length === 2) break;
     }
     if (d.length < 2) continue;

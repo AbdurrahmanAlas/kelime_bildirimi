@@ -333,6 +333,17 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     }
   }
 
+  // ---- resimli çark
+  {
+    const wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts');
+    const byEn = new Map(wh.picturePool().map((w) => [w.en, w]));
+    for (const lang of ['en', 'de', 'es', 'fr', 'ar']) {
+      const q = wh.buildWheel(wh.picturePool(), lang, 'tr', pz.seeded(11));
+      ok(q.length >= 10 && q.every((x) => !!x.word.emoji), `resimli çark ${lang}: ${q.length} harf, hepsinde resim`);
+    }
+    ok(byEn.size > 500, 'resimli kelime havuzu');
+  }
+
   // ---- eşleştir
   {
     const mt = load(ROOT + '/src/match.ts'), pz = load(ROOT + '/src/puzzle.ts'), cg = load(ROOT + '/src/challenge.ts');

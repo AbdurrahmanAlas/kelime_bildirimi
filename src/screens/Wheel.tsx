@@ -12,14 +12,14 @@ import { clueFor } from '../storage';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
 import { wheelScore } from '../challenge';
-import { Collapsible, DailyRow, GAME_COLORS, GameHero, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
+import { Collapsible, DailyRow, GAME_COLORS, GameHero, GameTile, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import { AddWheelButton } from '../widget/AddWheelButton';
 import {
-  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
+  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, picturePool, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
 
 type Phase = 'menu' | 'play' | 'end';
@@ -37,6 +37,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const [find, setFind] = useState<Lang>(ch ? ch.f : PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
   const clueLang: Lang = ch ? ch.c : clueFor(st, find);
   const [qs, setQs] = useState<WQ[]>([]);
+  const [pics, setPics] = useState(false); // bu oyun resimli mi
   const [idx, setIdx] = useState(0);
   const [res, setRes] = useState<Res[]>([]);
   const [picked, setPicked] = useState<number | null>(null);
@@ -61,16 +62,19 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const un = useDayUnlock();
   const locked = !pro && lv !== 'ALL' && !isFreeLevel(lv) && !un.has(lv);
   const left = stats ? wheelLeft(stats, pro) : WHEEL_LEVELS_FREE_PER_DAY;
-  const blocked = locked ? (stats && wheelTasteUsed(stats, lv as Level) ? 'taste' : '') : !pro && left <= 0 ? 'limit' : '';
+  const picOn = !!st.wheelPictures;
+  const blocked = locked && !picOn ? (stats && wheelTasteUsed(stats, lv as Level) ? 'taste' : '') : !pro && left <= 0 ? 'limit' : '';
 
   const begin = (isDaily: boolean) => {
     const level: PLevel | 'ALL' = ch ? ch.l : isDaily ? 'ALL' : lv;
     const { pool, taste: isTaste } = levelPool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf('wheel' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
-    const q = buildWheel(pool, find, clueLang, rnd);
+    const usePics = !ch && !isDaily && !!st.wheelPictures;
+    const q = buildWheel(usePics ? picturePool() : pool, find, clueLang, rnd);
+    setPics(usePics);
     if (q.length < 8) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
     setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
-    setDaily(!ch && isDaily); setTaste(!ch && !isDaily && isTaste && level !== 'ALL' ? level : undefined);
+    setDaily(!ch && isDaily); setTaste(!ch && !isDaily && !usePics && isTaste && level !== 'ALL' ? level : undefined);
     bonus.current = 0; t0.current = Date.now();
     deadline.current = Date.now() + sec * 1000; setRemain(1); setPhase('play');
   };
@@ -148,11 +152,15 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
       <>
         <GameHero
           colors={GAME_COLORS.wheel} emoji="🎡" title="Harf Çarkı" subtitle="A'dan Z'ye her harf için bir kelime. 3 şık, kısa süre. Hızlı ol!"
-          cta={blocked ? 'Bugünlük bitti' : locked ? 'Tadımlık çevir  ▶' : 'Çarkı çevir  ▶'} ctaDisabled={!!blocked} onCta={() => begin(false)}
-          note={!pro && !locked ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
+          cta={blocked ? 'Bugünlük bitti' : locked && !picOn ? 'Tadımlık çevir  ▶' : 'Çarkı çevir  ▶'} ctaDisabled={!!blocked} onCta={() => begin(false)}
+          note={!pro && (!locked || picOn) ? `Bugün ${left} hak kaldı` : locked && !picOn ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
         />
+        <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
+          <GameTile emoji="🔤" label="Kelime çarkı" colors={GAME_COLORS.wheel} on={!picOn} onPress={() => update({ wheelPictures: false })} />
+          <GameTile emoji="🐶" label="Resimli çark" colors={GAME_COLORS.puzzle} on={picOn} onPress={() => update({ wheelPictures: true })} />
+        </View>
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
@@ -169,9 +177,9 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
           <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
-        <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+        {!picOn && <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
-        </Collapsible>
+        </Collapsible>}
         <AdBanner pro={pro} />
       </>
     );
@@ -246,7 +254,14 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         })}
         <LinearGradient colors={['#23234d', '#10102a']} start={{ x: 0.2, y: 0 }} end={{ x: 0.8, y: 1 }} style={[s.center, { width: inner, height: inner, borderRadius: inner / 2, left: (S - inner) / 2, top: (S - inner) / 2, borderColor: barColor, shadowColor: barColor }]}>
           <Text style={s.pill}>{q.letter} HARFİ · {idx + 1}/{n}</Text>
-          <Text style={s.prompt} adjustsFontSizeToFit numberOfLines={3}>{q.prompt}</Text>
+          {pics && q.word.emoji ? (
+            <>
+              <Text style={s.picture}>{q.word.emoji}</Text>
+              <Text style={s.pictureHint} numberOfLines={1} adjustsFontSizeToFit>{q.prompt}</Text>
+            </>
+          ) : (
+            <Text style={s.prompt} adjustsFontSizeToFit numberOfLines={3}>{q.prompt}</Text>
+          )}
           <Text style={s.sub}>{flag(find)} {LANGS.find((x) => x.code === find)?.name} olarak?</Text>
           <View style={s.barBg}><View style={[s.barFill, { width: `${remain * 100}%`, backgroundColor: barColor }]} /></View>
           <Text style={[s.secs, { color: barColor }]}>{Math.max(0, Math.ceil(remain * sec))}</Text>
@@ -301,6 +316,8 @@ const s = StyleSheet.create({
   orbit: { position: 'absolute', borderWidth: 1, borderStyle: 'dashed', borderColor: 'rgba(255,255,255,0.14)' },
   center: { position: 'absolute', borderWidth: 4, alignItems: 'center', justifyContent: 'center', padding: 16, elevation: 10, shadowOpacity: 0.55, shadowRadius: 16, shadowOffset: { width: 0, height: 0 } },
   pill: { color: '#fed7aa', fontSize: 13, fontWeight: '800', backgroundColor: 'rgba(0,0,0,0.3)', paddingHorizontal: 12, paddingVertical: 5, borderRadius: 12, overflow: 'hidden' },
+  picture: { fontSize: 70, marginTop: 4 },
+  pictureHint: { color: '#fff', fontSize: 18, fontWeight: '800', textAlign: 'center' },
   prompt: { color: '#fff', fontSize: 34, fontWeight: '900', textAlign: 'center', marginTop: 12, letterSpacing: 0.3 },
   sub: { color: '#b9bddb', fontSize: 14, marginTop: 6, fontWeight: '600' },
   barBg: { width: '72%', height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden', marginTop: 12 },

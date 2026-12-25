@@ -1,13 +1,13 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Settings, clueFor } from '../storage';
 import { Lang } from '../words';
-import { alphabetFor, buildWheel } from '../wheel';
+import { alphabetFor, buildWheel, picturePool } from '../wheel';
 import { levelPool, updateWeak } from '../quiz';
 import { PUZZLE_LANGS } from '../puzzle';
 
 // Mini çark widget'ı: ana ekranda tek soru, 3 şık. Durum AsyncStorage'da tutulur (widget arka planda çalışır).
 const KEY = 'miniwheel.v1';
-export type MiniQ = { letter: string; prompt: string; options: string[]; answer: number; en: string; find: Lang; clue: Lang };
+export type MiniQ = { letter: string; prompt: string; options: string[]; answer: number; en: string; emoji?: string; find: Lang; clue: Lang };
 // marks: bu turda cevaplanan harfler (çarkta yeşil/kırmızı boyanır)
 export type MiniState = { q: MiniQ | null; picked: number | null; streak: number; best: number; marks: Record<string, 'ok' | 'bad'> };
 const EMPTY: MiniState = { q: null, picked: null, streak: 0, best: 0, marks: {} };
@@ -28,7 +28,7 @@ export async function nextQuestion(st: Settings, pro: boolean): Promise<MiniStat
   const prev = await loadMini();
   const { find, clue } = langsFor(st);
   const { pool } = levelPool('ALL', pro, find, clue);
-  const qs = buildWheel(pool, find, clue);
+  const qs = buildWheel(st.wheelPictures ? picturePool() : pool, find, clue);
   if (!qs.length) return prev;
   const alpha = alphabetFor(find);
   // Dil değiştiyse ya da son harf geçildiyse tur baştan başlar
@@ -36,7 +36,7 @@ export async function nextQuestion(st: Settings, pro: boolean): Promise<MiniStat
   const after = qs.find((x) => alpha.indexOf(x.letter) > last);
   const q = after ?? qs[0];
   const marks = last < 0 || !after ? {} : prev.marks;
-  const s: MiniState = { ...prev, marks, picked: null, q: { letter: q.letter, prompt: q.prompt, options: q.options, answer: q.answer, en: q.word.en, find, clue } };
+  const s: MiniState = { ...prev, marks, picked: null, q: { letter: q.letter, prompt: q.prompt, options: q.options, answer: q.answer, en: q.word.en, emoji: st.wheelPictures ? q.word.emoji : undefined, find, clue } };
   await save(s);
   return s;
 }
