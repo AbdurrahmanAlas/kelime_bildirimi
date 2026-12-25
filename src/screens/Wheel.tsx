@@ -156,7 +156,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         />
         <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
           <GameTile emoji="🔤" label="Kelime çarkı" colors={GAME_COLORS.wheel} on={!picOn} onPress={() => update({ wheelPictures: false })} />
-          <GameTile emoji="🐶" label="Resimli çark" colors={GAME_COLORS.puzzle} on={picOn} onPress={() => update({ wheelPictures: true })} />
+          <GameTile emoji="🐧😊" label="Resimli çark" colors={GAME_COLORS.puzzle} on={picOn} onPress={() => update({ wheelPictures: true })} />
         </View>
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
         {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
