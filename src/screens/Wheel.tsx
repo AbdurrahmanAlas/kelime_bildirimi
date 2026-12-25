@@ -16,7 +16,7 @@ import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
-import { addWidgetToHome } from '../widget/pin';
+import { AddWheelButton } from '../widget/AddWheelButton';
 import {
   WHEEL_LEVELS_FREE_PER_DAY, WHEEL_TIMES, WQ, WheelStats, buildWheel, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
@@ -159,7 +159,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           </Pressable>
         ) : null}
         {Platform.OS === 'android' && !ch && (
-          <Pressable onPress={() => addWidgetToHome('WheelWidget')} style={s.link}><Text style={s.linkText}>🧩 Mini çarkı ana ekrana ekle (widget)</Text></Pressable>
+          <AddWheelButton />
         )}
         <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
         <Collapsible title="⏱ Hız" value={`${WHEEL_TIMES[secIdx].label} · ${WHEEL_TIMES[secIdx].sec}sn`}>

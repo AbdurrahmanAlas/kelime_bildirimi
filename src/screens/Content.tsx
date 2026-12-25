@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Alert, Platform, Pressable, Switch, Text, View } from 'react-native';
-import { addWidgetToHome } from '../widget/pin';
+import { Alert, Platform, Switch, Text, View } from 'react-native';
+import { AddWheelButton } from '../widget/AddWheelButton';
 import { LANGS, Lang } from '../words';
 import { LevelPicker } from '../LevelPicker';
 import { levelsPatch } from '../levelChange';
@@ -154,9 +154,7 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
         <>
       {Platform.OS === 'android' && (
         <Card icon="game-controller" title="Mini çark widget'ı" hint="Ana ekranda bir kelime ve 3 şık. Dokun, doğru mu yanlış mı gör, Sonraki ile devam et. Uygulamayı açmadan oyna.">
-          <Pressable onPress={() => addWidgetToHome('WheelWidget')} style={{ backgroundColor: t.accent, borderRadius: 16, paddingVertical: 14, alignItems: 'center' }}>
-            <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>🎡 Mini çarkı ana ekrana ekle</Text>
-          </Pressable>
+          <AddWheelButton />
         </Card>
       )}
       <Card icon="apps" title="Widget için ayrı seviye"
