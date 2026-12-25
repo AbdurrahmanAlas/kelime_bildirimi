@@ -6,7 +6,6 @@ import { Lang } from './words';
 const CODES: Record<Lang, string> = { tr: 'tr-TR', en: 'en-US', de: 'de-DE', es: 'es-ES', fr: 'fr-FR', ar: 'ar-SA' };
 
 let voicesP: Promise<Speech.Voice[]> | null = null;
-const chosen: Partial<Record<Lang, string | undefined>> = {};
 
 const loadVoices = () => (voicesP ??= Speech.getAvailableVoicesAsync().catch(() => [] as Speech.Voice[]));
 
@@ -29,18 +28,15 @@ function score(v: Speech.Voice, code: string): number {
   return s;
 }
 
-/** Uygulama açılırken çağır: sesleri önceden seçer, ilk okuma gecikmez. */
-export async function warmUpSpeech() {
-  const voices = await loadVoices();
-  (Object.keys(CODES) as Lang[]).forEach((l) => {
-    const best = voices.map((v) => ({ v, s: score(v, CODES[l]) })).filter((x) => x.s >= 0).sort((a, b) => b.s - a.s || a.v.name.localeCompare(b.v.name))[0];
-    chosen[l] = best?.v.identifier;
-  });
-}
+/** Uygulama açılırken çağır: ses motorunu önceden hazırlar, ilk okuma gecikmez. */
+export async function warmUpSpeech() { await loadVoices(); }
 
+// ÖNEMLİ:
+// - language'e yalnızca iki harfli kod ver ('tr', 'en'). Android tarafı 'en-US' gibi değeri tanımayıp telefon diline düşüyor.
+// - voice yalnızca kullanıcı Ayarlar'dan seçtiyse verilir; kendiliğinden seçilen ses telefonda indirilmemişse hiç ses çıkmıyor.
 const opts = (lang: Lang, rate: number): Speech.SpeechOptions => {
-  const voice = overrides[lang] ?? chosen[lang];
-  return { language: CODES[lang], rate, pitch: 1.0, ...(voice ? { voice } : {}) };
+  const voice = overrides[lang];
+  return { language: lang, rate, pitch: 1.0, ...(voice ? { voice } : {}) };
 };
 
 /** Cihazdaki o dile ait sesler, en iyiden başlayarak (Ayarlar'daki ses seçimi için). */
@@ -56,7 +52,9 @@ let seq = 0;
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
 async function quiet() {
-  try { if (await Speech.isSpeakingAsync()) { await Speech.stop(); await sleep(120); } } catch {}
+  // Her zaman durdur: sırada takılı kalan (hiç başlamayan) bir okuma yenisini de engeller
+  try { await Speech.stop(); } catch {}
+  await sleep(60);
 }
 
 function say(text: string, lang: Lang, rate: number, fin: () => void = () => {}) {
@@ -83,7 +81,7 @@ function say(text: string, lang: Lang, rate: number, fin: () => void = () => {})
       try { await Speech.stop(); } catch {}
       await sleep(120);
       if (my === seq) go(false); else fin();
-    }, 1200);
+    }, 2500);
   })();
 }
 
