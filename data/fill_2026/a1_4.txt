@@ -1,0 +1,21 @@
+1615|pollo|poulet|دجاج
+1616|ensalada|salade|سلطة
+1617|zumo|jus|عصير
+1618|plátano|banane|موز
+1619|naranja|orange|برتقالة
+1620|baño|salle de bains|حمام
+1621|abuela|grand-mère|جدة
+1622|vecino|voisin|جار
+1623|gustar|aimer|يعجبه
+1624|sentarse|s'asseoir|يجلس
+1625|estar de pie|être debout|يقف
+1626|alto|grand|طويل القامة
+1627|limpio|propre|نظيف
+1628|sucio|sale|متسخ
+1629|vacío|vide|فارغ
+1888|tío|oncle|عم أو خال
+1889|tía|tante|عمة أو خالة
+1890|mesa del desayuno|table du petit-déjeuner|مائدة الفطور
+1891|paraguas|parapluie|مظلة
+1892|reloj de pared|horloge|ساعة حائط
+1893|domingo|dimanche|الأحد

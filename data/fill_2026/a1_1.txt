@@ -1,0 +1,322 @@
+508|tipo|type|رجل
+514|zona|zone|منطقة
+515|conseguir|obtenir|يحصل على
+517|principal|principal|رئيسي
+521|trato|accord|اتفاق
+522|llamar|appeler|يتصل
+525|terreno|terrain|أرض
+530|colgar|accrocher|يعلق
+531|fuego|feu|نار
+534|también|aussi|أيضا
+536|pocos|peu de|قليل من
+537|menos|moins|أقل
+538|pierna|jambe|ساق
+539|cuidado|soin|رعاية
+540|mirar|regarder|ينظر
+541|banco|banque|مصرف
+542|bar|bar|حانة
+543|fracasar|échouer|يفشل
+544|si no, otro|autrement|غير ذلك
+553|saber|savoir|يعرف
+559|encontrar|trouver|يجد
+561|crecer|grandir|يكبر
+562|en vivo|en direct|مباشر
+564|golpear|frapper|يضرب
+567|línea|ligne|خط
+568|dibujar|dessiner|يرسم
+569|niño, crío|gosse|ولد صغير
+571|mucho|beaucoup|الكثير
+572|muchos|beaucoup de|كثير من
+577|caso|affaire|قضية
+584|profundo|profond|عميق
+591|nacido|né|مولود
+592|este|est|شرق
+593|llenar|remplir|يملأ
+594|vencer, golpear|battre|يهزم
+596|oír|entendre|يسمع
+597|caer|tomber|يسقط
+598|bajo|bas|منخفض
+599|dejar caer|laisser tomber|يسقط شيئا
+601|si|si|إذا
+602|añadir|ajouter|يضيف
+605|el mejor|le meilleur|الأفضل
+614|hogar|foyer|منزل
+616|actuar|agir|يتصرف
+620|pero|mais|لكن
+626|empresa|entreprise|شركة
+628|formulario|formulaire|استمارة
+629|gas|gaz|غاز
+630|tarde|tard|متأخر
+633|venir|venir|يأتي
+636|hecho|fait|حقيقة
+637|atrás|en arrière|إلى الخلف
+639|como|comme|مثل
+641|ir|aller|يذهب
+650|aire|air|هواء
+654|cada uno|chacun|كل واحد
+656|ambos|les deux|كلاهما
+658|todo|tout|كل
+660|cualquier|n'importe quel|أي
+664|alguna vez|jamais|من قبل
+665|sentir|sentir|يشعر
+666|célula|cellule|خلية
+668|dentro de|dans|إلى داخل
+671|dejar|laisser|يدع
+674|para|pour|لأجل
+675|en|dans|في
+694|oscuro|sombre|مظلم
+700|tarjeta|carte|بطاقة
+701|unirse|rejoindre|ينضم
+704|perder|perdre|يخسر
+705|pérdida|perte|خسارة
+706|borde|bord|حافة
+712|cortar|couper|يقطع
+721|enorme|énorme|ضخم
+723|brazo|bras|ذراع
+737|lista|liste|قائمة
+741|coste|coût|تكلفة
+743|mayo|mai|مايو
+754|cómo|comment|كيف
+757|ello|cela|هو (لغير العاقل)
+758|él|il|هو
+763|ser, estar|être|يكون
+765|a ella|lui (à elle)|لها
+767|lo, a él|le, lui|إياه
+768|su (de ello)|son (chose)|خاصته
+769|su (de él)|son (à lui)|خاصته (هو)
+773|matar|tuer|يقتل
+774|morir|mourir|يموت
+775|muerto|mort|ميت
+778|hace|il y a|منذ
+780|liderar|mener|يقود
+792|pelo|cheveux|شعر
+793|solo, justo|juste|فقط
+794|tener|avoir|يملك
+797|comprar|acheter|يشتري
+804|gustar|aimer bien|يعجبه
+806|calor|chaleur|حرارة
+809|pistola|pistolet|مسدس
+811|fin|fin|نهاية
+812|último|dernier|أخير
+814|preguntar|demander|يسأل
+829|por|par|بواسطة
+842|sostener|tenir|يمسك
+843|guardar|garder|يحتفظ
+845|volar|voler|يطير
+850|droga|drogue|مخدر
+851|lejos|au loin|بعيدا
+853|largo|long|طويل
+854|gratis|gratuit|مجاني
+855|base|base|قاعدة
+859|y|et|و
+861|dar|donner|يعطي
+862|cuerpo|corps|جسم
+867|mentira|mensonge|كذبة
+869|poder|pouvoir|يستطيع
+870|capaz|capable|قادر
+871|hacer|faire|يفعل
+872|hacer, fabricar|fabriquer|يصنع
+875|mitad|moitié|نصف
+878|poner|poser|يضع
+881|comer|manger|يأكل
+894|alto|haut|مرتفع
+895|cara|visage|وجه
+901|duro|dur|صعب
+903|deber|devoir|يجب
+910|propio|propre|خاص
+916|por qué|pourquoi|لماذا
+925|por|par|لكل
+930|vale|d'accord|حسنا
+934|nuestro|notre|خاصتنا
+937|apagado|éteint|مطفأ
+955|así que|donc|لذلك
+956|no|ne pas|ليس
+963|echar de menos|manquer|يشتاق
+970|decir|dire|يقول
+979|mucho|beaucoup|كثير
+996|quedar con|rencontrer|يقابل
+1001|significar|signifier|يعني
+1006|ni|ni|ولا
+1019|ella|elle|هي
+1020|meter|mettre|يضع
+1025|ninguno|aucun|لا أحد
+1028|solo|seulement|فقط
+1029|fuera|dehors|خارج
+1040|mente|esprit|عقل
+1042|ajustar|régler|يضبط
+1044|mi|mon|خاصتي
+1050|todavía|encore|بعد
+1052|seis|six|ستة
+1056|más|plus|أكثر
+1064|la mayoría|la plupart|معظم
+1068|demasiado|trop|أكثر من اللازم
+1072|abierto|ouvert|مفتوح
+1084|nota|note|ملاحظة
+1104|sentarse|s'asseoir|يجلس
+1105|siguiente|suivant|التالي
+1113|moverse|bouger|يتحرك
+1119|quién|qui|من
+1126|usar|utiliser|يستخدم
+1130|necesitar|avoir besoin|يحتاج
+1135|sobre|sur|على
+1142|camino, manera|chemin, façon|طريق
+1145|cima|sommet|قمة
+1152|ver|voir|يرى
+1165|ganar|gagner|يفوز
+1178|o|ou|أو
+1181|encima de|sur|على ظهر
+1196|pagar|payer|يدفع
+1214|zoo|zoo|حديقة الحيوان
+1229|agradable|sympa|لطيف
+1237|a|à|إلى
+1241|nos|nous|لنا
+1248|señora|madame|سيدة
+1251|correr|courir|يجري
+1252|nosotros|nous|نحن
+1253|señor|monsieur|سيد
+1255|intentar|essayer|يحاول
+1259|una vez|une fois|مرة
+1266|tú|tu|أنت
+1276|me|me, moi|لي
+2883|vaca|vache|بقرة
+2884|oveja|mouton|خروف
+2885|cabra|chèvre|ماعز
+2886|pato|canard|بطة
+2887|conejo|lapin|أرنب
+2888|ratón|souris|فأر
+2889|cerdo|cochon|خنزير
+2890|león|lion|أسد
+2891|tigre|tigre|نمر
+2892|oso|ours|دب
+2893|elefante|éléphant|فيل
+2894|mono|singe|قرد
+2895|serpiente|serpent|ثعبان
+2896|rana|grenouille|ضفدع
+2897|mariposa|papillon|فراشة
+2898|abeja|abeille|نحلة
+2899|hormiga|fourmi|نملة
+2900|araña|araignée|عنكبوت
+2901|lobo|loup|ذئب
+2902|zorro|renard|ثعلب
+2903|ciervo|cerf|غزال
+2904|tortuga|tortue|سلحفاة
+2905|delfín|dauphin|دلفين
+2906|ballena|baleine|حوت
+2907|tiburón|requin|قرش
+2908|loro|perroquet|ببغاء
+2909|águila|aigle|نسر
+2910|búho|hibou|بومة
+2911|cuello|cou|رقبة
+2912|estómago|estomac|معدة
+2913|rodilla|genou|ركبة
+2914|abrigo|manteau|معطف
+2915|vestido|robe|فستان
+2916|falda|jupe|تنورة
+2917|calcetines|chaussettes|جوارب
+2918|bufanda|écharpe|وشاح
+2919|guantes|gants|قفازات
+2920|botas|bottes|حذاء طويل
+2921|cinturón|ceinture|حزام
+2922|bolsillo|poche|جيب
+2923|botón|bouton|زر
+2924|sofá|canapé|أريكة
+2925|alfombra|tapis|سجادة
+2926|cortina|rideau|ستارة
+2927|espejo|miroir|مرآة
+2928|lámpara|lampe|مصباح
+2929|estantería|étagère|رف كتب
+2930|armario ropero|armoire|خزانة ملابس
+2931|nevera|frigo|ثلاجة
+2932|horno|four|فرن
+2933|cocina (fogón)|cuisinière|موقد
+2934|plato|plat|طبق
+2935|cuenco|bol|وعاء
+2936|cesta|panier|سلة
+2937|cubo|seau|دلو
+2938|cepillo|brosse|فرشاة
+2939|jabón|savon|صابون
+2940|toalla|serviette|منشفة
+2941|cepillo de dientes|brosse à dents|فرشاة أسنان
+2942|almohada|oreiller|وسادة
+2943|manta|couverture|بطانية
+2944|tejado|toit|سقف
+2945|escaleras|escalier|درج
+2946|balcón|balcon|شرفة
+2947|dormitorio|chambre à coucher|غرفة نوم
+2948|salón|salon|غرفة المعيشة
+2949|garaje|garage|مرآب
+2950|valla|clôture|سياج
+2951|granja|ferme|مزرعة
+2952|esquina|coin|زاوية
+2953|plaza|place|ساحة
+2954|parque|parc|حديقة عامة
+2955|isla|île|جزيرة
+2956|colina|colline|تلة
+2957|cielo|ciel|سماء
+2958|niebla|brouillard|ضباب
+2959|hielo|glace|جليد
+2960|tierra|terre|أرض
+2961|piedra|pierre|حجر
+2962|arena|sable|رمل
+2963|hierba|herbe|عشب
+2964|hoja|feuille|ورقة شجر
+2965|zanahoria|carotte|جزر
+2966|cebolla|oignon|بصل
+2967|ajo|ail|ثوم
+2968|limón|citron|ليمون
+2969|uva|raisin|عنب
+2970|fresa|fraise|فراولة
+2971|cereza|cerise|كرز
+2972|melocotón|pêche|خوخ
+2973|pera|poire|إجاص
+2974|melón|melon|شمام
+2975|pepino|concombre|خيار
+2976|pimiento|poivron|فلفل
+2977|champiñón|champignon|فطر
+2978|fruto seco|noix|مكسرات
+2979|miel|miel|عسل
+2980|mantequilla|beurre|زبدة
+2981|mermelada|confiture|مربى
+2982|pastel|gâteau|كعكة
+2983|galleta|biscuit|بسكويت
+2984|chocolate|chocolat|شوكولاتة
+2985|helado|crème glacée|مثلجات
+2986|pizza|pizza|بيتزا
+2987|sándwich|sandwich|شطيرة
+2988|hamburguesa|hamburger|همبرغر
+2989|fideos|nouilles|نودلز
+2990|pasta|pâtes|معكرونة
+2991|harina|farine|طحين
+2992|carne de vaca|bœuf|لحم بقري
+2993|cordero|agneau|لحم ضأن
+2994|salchicha|saucisse|نقانق
+2995|gamba|crevette|جمبري
+2996|tentempié|en-cas|وجبة خفيفة
+2997|menú|menu|قائمة الطعام
+2998|camarero|serveur|نادل
+2999|cafetería|café|مقهى
+3000|panadería|boulangerie|مخبز
+3001|correos|poste|مكتب البريد
+3002|cine|cinéma|سينما
+3003|teatro|théâtre|مسرح
+3004|estadio|stade|ملعب
+3005|mezquita|mosquée|مسجد
+3006|fábrica|usine|مصنع
+3007|bombero|pompier|رجل إطفاء
+3008|enfermera|infirmière|ممرضة
+3009|agricultor|agriculteur|مزارع
+3010|conductor|conducteur|سائق
+3011|cocinero|cuisinier|طباخ
+3012|cantante|chanteur|مغني
+3013|actor|acteur|ممثل
+3014|pintor|peintre|رسام
+3015|ingeniero|ingénieur|مهندس
+3016|piloto|pilote|طيار
+3017|jefe|patron|مدير
+3018|desconocido|inconnu|غريب
+3019|rey|roi|ملك
+3020|reina|reine|ملكة
+3021|príncipe|prince|أمير
+3022|vacaciones|vacances|عطلة
+3023|pasaporte|passeport|جواز سفر
+3024|equipaje|bagages|أمتعة

@@ -1,0 +1,128 @@
+5158|aula|salle de classe|قاعة الدرس
+5159|mochila escolar|cartable|حقيبة مدرسية
+5160|pizarra|tableau noir|سبورة
+5161|tiza|craie|طباشير
+5162|rotulador|feutre|قلم تخطيط
+5163|sacapuntas|taille-crayon|مبراة
+5164|calculadora|calculatrice|آلة حاسبة
+5165|diccionario|dictionnaire|قاموس
+5166|cuaderno de ejercicios|cahier d'exercices|دفتر التمارين
+5167|campana|cloche|جرس
+5168|mates|maths|رياضيات
+5169|alfabeto|alphabet|أبجدية
+5170|ortografía|orthographe|إملاء
+5171|pronunciación|prononciation|نطق
+5172|gramática|grammaire|قواعد
+5173|cuento|conte|حكاية
+5174|cómic|bande dessinée|قصة مصورة
+5175|dibujos animados|dessin animé|رسوم متحركة
+5176|título|titre|عنوان
+5177|cartel|affiche|ملصق
+5178|logotipo|logo|شعار
+5179|carpeta|dossier|مجلد
+5180|impresora|imprimante|طابعة
+5181|altavoz|haut-parleur|مكبر صوت
+5182|auriculares|casque audio|سماعات
+5183|micrófono|microphone|ميكروفون
+5184|cargador|chargeur|شاحن
+5185|cable|câble|سلك
+5186|enchufe (clavija)|fiche|قابس
+5187|toma de corriente|prise|مقبس
+5188|interruptor|interrupteur|مفتاح كهرباء
+5189|mando a distancia|télécommande|جهاز التحكم
+5190|aplicación|application|تطبيق
+5191|vídeo|vidéo|فيديو
+5192|selfi|selfie|صورة ذاتية
+5193|mensaje de texto|SMS|رسالة نصية
+5194|señal|signal|إشارة
+5195|wifi|wifi|واي فاي
+5196|en línea|en ligne|متصل بالإنترنت
+5197|hacer clic|cliquer|ينقر
+5198|imprimir|imprimer|يطبع
+5199|borrar|supprimer|يحذف
+5200|buscar|chercher|يبحث
+5201|amanecer|lever du soleil|شروق الشمس
+5202|atardecer|coucher du soleil|غروب الشمس
+5203|arcoíris|arc-en-ciel|قوس قزح
+5204|trueno|tonnerre|رعد
+5205|relámpago|éclair|برق
+5206|escarcha|gel|صقيع
+5207|brisa|brise|نسيم
+5208|lluvioso|pluvieux|ماطر
+5209|ventoso|venteux|عاصف
+5210|nevado|neigeux|مثلج
+5211|brumoso|brumeux|ضبابي
+5212|cohete|fusée|صاروخ
+5213|continente|continent|قارة
+5214|costa|côte|ساحل
+5215|acantilado|falaise|جرف
+5216|valle|vallée|وادي
+5217|selva|jungle|أدغال
+5218|estanque|étang|بركة
+5219|arroyo|ruisseau|جدول
+5220|sendero|sentier|ممشى
+5221|prado|prairie|مرج
+5222|huerto|verger|بستان
+5223|tractor|tracteur|جرار
+5224|semilla|graine|بذرة
+5225|raíz|racine|جذر
+5226|rama|branche|غصن
+5227|arbusto|buisson|شجيرة
+5228|cactus|cactus|صبار
+5229|rosa|rose|وردة
+5230|tulipán|tulipe|توليب
+5231|margarita|pâquerette|أقحوان
+5232|girasol|tournesol|دوار الشمس
+5233|palmera|palmier|نخلة
+5234|pino|pin|صنوبر
+5235|roble|chêne|بلوط
+5236|barro|boue|طين
+5237|polvo|poussière|غبار
+5238|guijarro|galet|حصاة
+5239|concha|coquillage|صدفة
+5240|aleta|nageoire|زعنفة
+5241|cola|queue|ذيل
+5242|ala|aile|جناح
+5243|garra|griffe|مخلب
+5244|pata|patte|قدم الحيوان
+5245|pico|bec|منقار
+5246|nido|nid|عش
+5247|jaula|cage|قفص
+5248|mascota|animal de compagnie|حيوان أليف
+5249|cachorro|chiot|جرو
+5250|gatito|chaton|قطيطة
+5251|ternero|veau|عجل
+5252|pollito|poussin|كتكوت
+5253|burro|âne|حمار
+5254|camello|chameau|جمل
+5255|jirafa|girafe|زرافة
+5256|hipopótamo|hippopotame|فرس النهر
+5257|rinoceronte|rhinocéros|وحيد القرن
+5258|canguro|kangourou|كنغر
+5259|panda|panda|باندا
+5260|pingüino|manchot|بطريق
+5261|foca|phoque|فقمة
+5262|pulpo|pieuvre|أخطبوط
+5263|cangrejo|crabe|سرطان البحر
+5264|medusa|méduse|قنديل البحر
+5265|langosta|homard|كركند
+5266|calamar|calmar|حبار
+5267|salmón|saumon|سلمون
+5268|atún|thon|تونة
+5269|cisne|cygne|بجعة
+5270|paloma|pigeon|حمامة
+5271|cuervo|corbeau|غراب
+5272|gorrión|moineau|عصفور
+5273|gaviota|mouette|نورس
+5274|pavo real|paon|طاووس
+5275|pavo|dinde|ديك رومي
+5276|ganso|oie|إوزة
+5277|murciélago|chauve-souris|خفاش
+5278|ardilla|écureuil|سنجاب
+5279|erizo|hérisson|قنفذ
+5280|mariquita|coccinelle|دعسوقة
+5281|mosquito|moustique|بعوضة
+5282|gusano|ver de terre|دودة
+5283|caracol|escargot|حلزون
+5284|avispa|guêpe|دبور
+5285|dinosaurio|dinosaure|ديناصور

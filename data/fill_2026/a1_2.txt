@@ -1,0 +1,345 @@
+3025|taxi|taxi|سيارة أجرة
+3026|motocicleta|moto|دراجة نارية
+3027|camión|camion|شاحنة
+3028|barco|navire|سفينة
+3029|bote|bateau|قارب
+3030|helicóptero|hélicoptère|مروحية
+3031|metro|métro|قطار الأنفاق
+3032|excursión|visite|جولة
+3033|teclado|clavier|لوحة المفاتيح
+3034|pantalla|écran|شاشة
+3035|pila|pile|بطارية
+3036|correo electrónico|e-mail|بريد إلكتروني
+3037|sitio web|site web|موقع إلكتروني
+3038|cuaderno|cahier|دفتر
+3039|lápiz|crayon|قلم رصاص
+3040|goma de borrar|gomme|ممحاة
+3041|regla|règle|مسطرة
+3042|tijeras|ciseaux|مقص
+3043|pegamento|colle|غراء
+3044|mochila|sac à dos|حقيبة ظهر
+3045|cartera|portefeuille|محفظة
+3046|gafas|lunettes|نظارة
+3047|anillo|bague|خاتم
+3048|collar|collier|قلادة
+3049|once|onze|أحد عشر
+3050|doce|douze|اثنا عشر
+3051|veinte|vingt|عشرون
+3052|treinta|trente|ثلاثون
+3053|cincuenta|cinquante|خمسون
+3054|cero|zéro|صفر
+3055|enero|janvier|يناير
+3056|febrero|février|فبراير
+3057|marzo|mars|مارس
+3058|junio|juin|يونيو
+3059|julio|juillet|يوليو
+3060|agosto|août|أغسطس
+3061|septiembre|septembre|سبتمبر
+3062|octubre|octobre|أكتوبر
+3063|noviembre|novembre|نوفمبر
+3064|diciembre|décembre|ديسمبر
+3065|martes|mardi|الثلاثاء
+3066|miércoles|mercredi|الأربعاء
+3067|jueves|jeudi|الخميس
+3068|sábado|samedi|السبت
+3069|mediodía|midi|الظهر
+3070|medianoche|minuit|منتصف الليل
+4859|codo|coude|مرفق
+4860|pulgar|pouce|إبهام
+4861|lengua|langue|لسان
+4862|cerebro|cerveau|دماغ
+4863|hueso|os|عظم
+4864|camiseta|tee-shirt|قميص قطني
+4865|vaqueros|jean|بنطال جينز
+4866|jersey|pull|كنزة
+4867|bota|botte|جزمة
+4868|gorra|casquette|قبعة
+4869|guante|gant|قفاز
+4870|goma|gomme à effacer|ممحاة
+4871|color|couleur|لون
+4872|gris|gris|رمادي
+4873|rosa|rose|وردي
+4874|morado|violet|بنفسجي
+4875|marrón|marron|بني
+4876|sandía|pastèque|بطيخ
+4877|sartén|poêle|مقلاة
+4878|olla|marmite|قدر
+4879|sillón|fauteuil|كرسي بذراعين
+4880|alacena|placard|خزانة
+4881|inodoro|toilettes|مرحاض
+4882|ducha|douche|دش
+4883|avión|avion|طائرة
+4884|moto|mobylette|موتوسيكل
+4885|policía|policier|شرطي
+4886|panadero|boulanger|خباز
+4887|abuelo|grand-père|جد
+4888|primo|cousin|ابن العم
+4889|gallina|poule|دجاجة
+4890|insecto|insecte|حشرة
+4891|trece|treize|ثلاثة عشر
+4892|catorce|quatorze|أربعة عشر
+4893|quince|quinze|خمسة عشر
+4894|dieciséis|seize|ستة عشر
+4895|diecisiete|dix-sept|سبعة عشر
+4896|dieciocho|dix-huit|ثمانية عشر
+4897|diecinueve|dix-neuf|تسعة عشر
+4898|cuarenta|quarante|أربعون
+4899|sesenta|soixante|ستون
+4900|setenta|soixante-dix|سبعون
+4901|ochenta|quatre-vingts|ثمانون
+4902|noventa|quatre-vingt-dix|تسعون
+4903|cerrado|fermé|مغلق
+4904|sediento|assoiffé|عطشان
+4905|despertarse|se réveiller|يستيقظ
+4906|dormir|dormir|ينام
+4907|lavar|laver|يغسل
+4908|beber|boire|يشرب
+4909|abrir|ouvrir|يفتح
+4910|parar|s'arrêter|يتوقف
+4911|contestar|répondre|يجيب
+4912|mirar|regarder|يشاهد
+4913|amar|aimer|يحب
+4914|odiar|détester|يكره
+4915|saltar|sauter|يقفز
+4916|nadar|nager|يسبح
+4917|montar|monter (à cheval, à vélo)|يركب
+4918|bailar|danser|يرقص
+4919|pintar|peindre|يطلي
+4920|llorar|pleurer|يبكي
+4921|limpiar|nettoyer|ينظف
+4922|levantarse|se lever|ينهض
+4923|invitar|inviter|يدعو
+4924|contar|compter|يعد
+4925|darse prisa|se dépêcher|يسرع
+4926|gracias|merci|شكرا
+4927|bienvenido|bienvenue|أهلا وسهلا
+4928|recto|tout droit|على طول
+4929|albaricoque|abricot|مشمش
+4930|ciruela|prune|برقوق
+4931|piña|ananas|أناناس
+4932|coco|noix de coco|جوز الهند
+4933|granada|grenade|رمان
+4934|higo|figue|تين
+4935|kiwi|kiwi|كيوي
+4936|mango|mangue|مانجو
+4937|guisante|petit pois|بازلاء
+4938|judía|haricot|فاصوليا
+4939|maíz|maïs|ذرة
+4940|espinacas|épinards|سبانخ
+4941|lechuga|laitue|خس
+4942|col|chou|ملفوف
+4943|calabaza|citrouille|يقطين
+4944|berenjena|aubergine|باذنجان
+4945|jengibre|gingembre|زنجبيل
+4946|aceituna|olive|زيتونة
+4947|cacahuete|cacahuète|فول سوداني
+4948|nuez|noix|جوز
+4949|almendra|amande|لوز
+4950|yogur|yaourt|زبادي
+4951|nata|crème|قشدة
+4952|batido|milk-shake|مخفوق الحليب
+4953|limonada|limonade|عصير الليمون
+4954|refresco|soda|مشروب غازي
+4955|cerveza|bière|بيرة
+4956|vino|vin|نبيذ
+4957|tortita|crêpe|فطيرة محلاة
+4958|tostada|pain grillé|خبز محمص
+4959|cereales|céréales|حبوب الإفطار
+4960|tarta|tourte|فطيرة
+4961|galleta dulce|cookie|كعك صغير
+4962|caramelo|bonbon|حلوى
+4963|salsa|sauce|صلصة
+4964|vinagre|vinaigre|خل
+4965|especia|épice|توابل
+4966|hervidor|bouilloire|غلاية
+4967|tetera|théière|إبريق شاي
+4968|tostadora|grille-pain|محمصة خبز
+4969|batidora|mixeur|خلاط
+4970|microondas|micro-ondes|ميكروويف
+4971|lavavajillas|lave-vaisselle|غسالة صحون
+4972|lavadora|machine à laver|غسالة ملابس
+4973|aspiradora|aspirateur|مكنسة كهربائية
+4974|plancha|fer à repasser|مكواة
+4975|escoba|balai|مكنسة
+4976|fregona|serpillière|ممسحة
+4977|cubo de basura|poubelle|سلة المهملات
+4978|fregadero|évier|حوض
+4979|grifo|robinet|صنبور
+4980|bañera|baignoire|حوض الاستحمام
+4981|papel higiénico|papier toilette|ورق المرحاض
+4982|pasta de dientes|dentifrice|معجون أسنان
+4983|champú|shampooing|شامبو
+4984|peine|peigne|مشط
+4985|maquinilla de afeitar|rasoir|شفرة حلاقة
+4986|perfume|parfum|عطر
+4987|felpudo|paillasson|ممسحة أرجل
+4988|alfombrilla|carpette|سجادة صغيرة
+4989|percha|cintre|علاقة ملابس
+4990|sofá|canapé|كنبة
+4991|taburete|tabouret|مقعد بلا ظهر
+4992|banco|banc|مقعد طويل
+4993|manija|poignée de porte|مقبض الباب
+4994|timbre|sonnette|جرس الباب
+4995|desván|grenier|علية
+4996|sótano|sous-sol|قبو
+4997|apartamento|appartement|شقة
+4998|palacio|palais|قصر
+4999|templo|temple|معبد
+5000|cabaña|cabane|كوخ
+5001|casa de campo|maison de ferme|بيت المزرعة
+5002|granero|grange|حظيرة
+5003|parque infantil|aire de jeux|ملعب أطفال
+5004|piscina|piscine|مسبح
+5005|pelota de playa|ballon de plage|كرة الشاطئ
+5006|cometa|cerf-volant|طائرة ورقية
+5007|muñeca|poupée|دمية
+5008|juguete|jouet|لعبة
+5009|rompecabezas|puzzle|أحجية تركيب
+5010|juego de mesa|jeu de société|لعبة طاولة
+5011|cartas|cartes à jouer|ورق اللعب
+5012|ajedrez|échecs|شطرنج
+5013|tambor|tambour|طبلة
+5014|guitarra|guitare|غيتار
+5015|piano|piano|بيانو
+5016|violín|violon|كمان
+5017|flauta|flûte|ناي
+5018|trompeta|trompette|بوق
+5019|grupo musical|groupe de musique|فرقة موسيقية
+5020|concierto|concert|حفلة موسيقية
+5021|teatro|théâtre|مسرح
+5022|recepción|réception|الاستقبال
+5023|bañador|maillot de bain|لباس سباحة
+5024|gafas de sol|lunettes de soleil|نظارة شمسية
+5025|sandalias|sandales|صندل
+5026|zapatillas de casa|pantoufles|خف
+5027|pijama|pyjama|بيجامة
+5028|ropa interior|sous-vêtements|ملابس داخلية
+5029|corbata|cravate|ربطة عنق
+5030|zapatillas deportivas|baskets|حذاء رياضي
+5031|tacones|talons hauts|كعب عال
+5032|pendiente|boucle d'oreille|قرط
+5033|pulsera|bracelet|سوار
+5034|bolso|sac à main|حقيبة يد
+5035|bolso grande|grand sac à main|حقيبة يد كبيرة
+5036|seda|soie|حرير
+5037|algodón|coton|قطن
+5038|cuero|cuir|جلد
+5039|cremallera|fermeture éclair|سحاب
+5040|hilo|fil|خيط
+5041|aguja|aiguille|إبرة
+5042|alfiler|épingle|دبوس
+5043|calcetín|chaussette|جورب
+5044|venda|bandage|ضمادة
+5045|pastilla|comprimé|قرص دواء
+5046|termómetro|thermomètre|ميزان حرارة
+5047|inyección|piqûre|حقنة
+5048|ambulancia|ambulance|سيارة إسعاف
+5049|tos|toux|سعال
+5050|dolor de cabeza|mal de tête|صداع
+5051|dolor de muelas|mal de dents|ألم الأسنان
+5052|dolor de estómago|mal au ventre|ألم البطن
+5053|gripe|grippe|إنفلونزا
+5054|herida|blessure|جرح
+5055|farmacéutico|pharmacien|صيدلي
+5056|electricista|électricien|كهربائي
+5057|fontanero|plombier|سباك
+5058|carpintero|menuisier|نجار
+5059|carnicero|boucher|جزار
+5060|pescador|pêcheur|صياد سمك
+5061|marinero|marin|بحار
+5062|juez|juge|قاض
+5063|periodista|journaliste|صحفي
+5064|fotógrafo|photographe|مصور
+5065|bailarín|danseur|راقص
+5066|músico|musicien|موسيقي
+5067|secretario|secrétaire|سكرتير
+5068|limpiador|agent d'entretien|عامل نظافة
+5069|tendero|commerçant|صاحب دكان
+5070|cajero|caissier|أمين الصندوق
+5071|vendedor|vendeur|بائع
+5072|peluquero|coiffeur|مصفف شعر
+5073|sastre|tailleur|خياط
+5074|albañil|ouvrier du bâtiment|عامل بناء
+5075|programador|programmeur|مبرمج
+5076|diseñador|designer|مصمم
+5077|chef|chef cuisinier|رئيس الطهاة
+5078|jardinero|jardinier|بستاني
+5079|cartero|facteur|ساعي البريد
+5080|astronauta|astronaute|رائد فضاء
+5081|princesa|princesse|أميرة
+5082|fantasma|fantôme|شبح
+5083|monstruo|monstre|وحش
+5084|dragón|dragon|تنين
+5085|hada|fée|جنية
+5086|ladrón|voleur|لص
+5087|agente de policía|agent de police|ضابط شرطة
+5088|prisión|prison|سجن
+5089|espada|épée|سيف
+5090|billete|billet de banque|ورقة نقدية
+5091|tarjeta de crédito|carte de crédit|بطاقة ائتمان
+5092|bolsa de la compra|sac à provisions|كيس التسوق
+5093|carrito|chariot|عربة التسوق
+5094|pasillo|allée|ممر
+5095|cola|file d'attente|طابور
+5096|frutero|marchand de légumes|بائع الخضار
+5097|quiosco|kiosque|كشك
+5098|centro comercial|centre commercial|مركز تجاري
+5099|barbero|barbier|حلاق
+5100|gasolinera|station-service|محطة وقود
+5101|aparcamiento|parking|موقف سيارات
+5102|semáforo|feu de circulation|إشارة المرور
+5103|paso de peatones|passage piéton|ممر المشاة
+5104|acera|trottoir|رصيف
+5105|fuente|fontaine|نافورة
+5106|estatua|statue|تمثال
+5107|puerto|havre|مرسى
+5108|puerto|port|ميناء
+5109|faro|phare|منارة
+5110|túnel|tunnel|نفق
+5111|autopista|autoroute|طريق سريع
+5112|rotonda|rond-point|دوار
+5113|tranvía|tramway|ترام
+5114|metro|métro|مترو
+5115|furgoneta|camionnette|شاحنة صغيرة
+5116|camión de bomberos|camion de pompiers|سيارة الإطفاء
+5117|cinturón de seguridad|ceinture de sécurité|حزام الأمان
+5118|casco|casque|خوذة
+5119|pedal|pédale|دواسة
+5120|neumático|pneu|إطار
+5121|gasolina|essence|بنزين
+5122|brújula|boussole|بوصلة
+5123|picnic|pique-nique|نزهة
+5124|acampada|camping|تخييم
+5125|esquí|ski|تزلج على الثلج
+5126|patinaje|patinage|تزلج
+5127|surf|surf|ركوب الأمواج
+5128|buceo|plongée|غوص
+5129|vela|voile|إبحار
+5130|ciclismo|cyclisme|ركوب الدراجات
+5131|footing|jogging|هرولة
+5132|yoga|yoga|يوغا
+5133|baloncesto|basket-ball|كرة السلة
+5134|tenis|tennis|تنس
+5135|voleibol|volley-ball|كرة الطائرة
+5136|béisbol|base-ball|بيسبول
+5137|golf|golf|غولف
+5138|boxeo|boxe|ملاكمة
+5139|lucha libre|lutte|مصارعة
+5140|natación|natation|سباحة
+5141|partido|match|مباراة
+5142|ganador|gagnant|فائز
+5143|perdedor|perdant|خاسر
+5144|árbitro|arbitre|حكم
+5145|medalla|médaille|ميدالية
+5146|nieto|petit-fils|حفيد
+5147|nieta|petite-fille|حفيدة
+5148|sobrino|neveu|ابن الأخ
+5149|sobrina|nièce|ابنة الأخ
+5150|padres|parents|الوالدان
+5151|pariente|parent proche|قريب
+5152|gemelo|jumeau|توأم
+5153|compañero de clase|camarade de classe|زميل الصف
+5154|novio|petit ami|الحبيب
+5155|novia|petite amie|الحبيبة
+5156|dama|dame|سيدة
+5157|caballero|gentleman|رجل نبيل
