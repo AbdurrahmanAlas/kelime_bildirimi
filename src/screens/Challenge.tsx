@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
-import { Card, Chip, Pulse, Row } from '../ui';
+import { Chip, Pulse, Row } from '../ui';
 import { Collapsible, GAME_COLORS, GameTile, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { ScreenProps } from './types';
@@ -22,6 +22,7 @@ import {
 
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const MEDAL = ['🥇', '🥈', '🥉'];
+const SHOWN = 3; // listede başta görünen meydan sayısı
 
 /** Meydan okuma: arkadaşlarınla aynı soruları, farklı zamanlarda çöz; skorları karşılaştır. Sunucu gerekmez. */
 export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
@@ -35,6 +36,8 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const [x, setX] = useState<Record<Game, string>>({ wheel: '5', puzzle: 'mid', quiz: '0', match: '0' });
   const [paste, setPaste] = useState('');
   const [note, setNote] = useState('');
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [all, setAll] = useState(false);
   const clue: Lang = clueFor(st, find);
 
   useEffect(() => { loadChallenges().then(setStore); }, []);
@@ -107,6 +110,11 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
     if (joined) { setNote(''); if (!items[joined].played) setActive(joined); else setNote('Bu meydan okumayı zaten oynadın.'); }
   };
 
+  const remove = (id: string) => Alert.alert('Silinsin mi?', 'Bu meydan okuma ve skorları silinecek.', [
+    { text: 'Vazgeç', style: 'cancel' },
+    { text: 'Sil', style: 'destructive', onPress: () => { const items = { ...store.items }; delete items[id]; persist({ ...store, items }); } },
+  ]);
+
   const list = Object.entries(store.items).sort((a, b) => b[1].at - a[1].at);
 
   const colors = GAME_COLORS[game];
@@ -166,34 +174,64 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
       </Collapsible>
       {note ? <Text style={s.note}>{note}</Text> : null}
 
-      {list.length > 0 && <Text style={s.section}>Meydanlarım</Text>}
-      {list.map(([id, it]) => <Board key={id} it={it} id={id} t={t} onPlay={() => { setMine(null); setActive(id); }} />)}
+      {list.length > 0 && (
+        <View style={s.listCard}>
+          <Text style={s.listTitle}>Meydanlarım · {list.length}</Text>
+          {(all ? list : list.slice(0, SHOWN)).map(([id, it]) => (
+            <Board key={id} it={it} t={t} open={openId === id} onToggle={() => setOpenId(openId === id ? null : id)}
+              onPlay={() => { setMine(null); setActive(id); }} onDelete={() => remove(id)} />
+          ))}
+          {list.length > SHOWN && (
+            <Pressable onPress={() => setAll(!all)} style={s.more}>
+              <Text style={s.moreText}>{all ? 'Daha az göster ▴' : `Tümünü göster (${list.length}) ▾`}</Text>
+            </Pressable>
+          )}
+        </View>
+      )}
     </>
   );
 }
 
-function Board({ it, id, t, onPlay }: { it: Item; id: string; t: ScreenProps['t']; onPlay: () => void }) {
+/** Tek satırlık kayıt; dokununca skor tablosu ve düğmeler açılır. */
+function Board({ it, t, open, onToggle, onPlay, onDelete }: { it: Item; t: ScreenProps['t']; open: boolean; onToggle: () => void; onPlay: () => void; onDelete: () => void }) {
   const ch: Challenge = it.ch;
   const rs = rank(it.results);
-  const best = rs.find((r) => it.played);
+  const best = it.played ? rs[0] : undefined;
+  const [icon, ...name] = GAME_LABEL[ch.g].split(' ');
+  const send = () => Share.share({ message: shareText(it.code, ch, best) });
+  const when = new Date(it.at);
   return (
-    <Card title={GAME_LABEL[ch.g]} hint={`${flag(ch.f)} ${ch.l === 'ALL' ? 'Hepsi' : levelLabel(ch.l)}${ch.n ? ` · ${ch.n}` : ''}`}>
-      {rs.length === 0 && <Text style={s.hint}>Henüz skor yok. Oynayıp arkadaşlarına gönder.</Text>}
-      {rs.map((r, i) => (
-        <View key={i} style={s.row}>
-          <Text style={s.rank}>{MEDAL[i] ?? `${i + 1}.`}</Text>
-          <Text style={s.name} numberOfLines={1}>{r.n}</Text>
-          <Text style={s.score}>{r.s}</Text>
-          <Text style={s.time}>{r.r}/{r.o} · {fmtTime(r.t)}</Text>
+    <View style={s.item}>
+      <Pressable onPress={onToggle} style={s.itemHead}>
+        <Text style={s.itemIcon}>{icon}</Text>
+        <View style={{ flex: 1 }}>
+          <Text style={s.itemName} numberOfLines={1}>{name.join(' ')}</Text>
+          <Text style={s.itemSub} numberOfLines={1}>
+            {flag(ch.f)} {when.getDate()}.{when.getMonth() + 1} · {rs.length ? `🥇 ${rs[0].n} ${rs[0].s}` : 'skor yok'}
+          </Text>
         </View>
-      ))}
-      <View style={{ flexDirection: 'row', gap: 10, marginTop: 12 }}>
-        {!it.played && <Pressable onPress={onPlay} style={[s.small, { backgroundColor: t.accent, flex: 1 }]}><Text style={s.btnText}>▶ Oyna</Text></Pressable>}
-        <Pressable onPress={() => Share.share({ message: shareText(it.code, ch, it.played ? it.results.find((r) => r.s === best?.s) : undefined) })} style={[s.small, { flex: 1, backgroundColor: 'rgba(255,255,255,0.14)' }]}>
-          <Text style={s.btnText}>📤 Gönder</Text>
-        </Pressable>
-      </View>
-    </Card>
+        {!it.played
+          ? <Pressable onPress={onPlay} hitSlop={6} style={[s.act, { backgroundColor: t.accent }]}><Text style={s.actText}>▶</Text></Pressable>
+          : <Pressable onPress={send} hitSlop={6} style={s.act}><Text style={s.actText}>📤</Text></Pressable>}
+        <Text style={s.chev}>{open ? '▴' : '▾'}</Text>
+      </Pressable>
+      {open && (
+        <View style={{ paddingBottom: 12 }}>
+          {rs.map((r, i) => (
+            <View key={i} style={s.row}>
+              <Text style={s.rank}>{MEDAL[i] ?? `${i + 1}.`}</Text>
+              <Text style={s.name} numberOfLines={1}>{r.n}</Text>
+              <Text style={s.score}>{r.s}</Text>
+              <Text style={s.time}>{r.r}/{r.o} · {fmtTime(r.t)}</Text>
+            </View>
+          ))}
+          <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
+            <Pressable onPress={send} style={[s.small, { flex: 2, backgroundColor: 'rgba(255,255,255,0.14)' }]}><Text style={s.btnText}>📤 Gönder</Text></Pressable>
+            <Pressable onPress={onDelete} style={[s.small, { flex: 1, backgroundColor: 'rgba(248,113,113,0.25)' }]}><Text style={s.btnText}>🗑 Sil</Text></Pressable>
+          </View>
+        </View>
+      )}
+    </View>
   );
 }
 
@@ -222,6 +260,18 @@ const s = StyleSheet.create({
   name: { flex: 1, color: '#fff', fontSize: 15, fontWeight: '700' },
   score: { color: '#fed7aa', fontSize: 17, fontWeight: '900', width: 56, textAlign: 'right' },
   time: { color: C.muted, fontSize: 12, width: 86, textAlign: 'right' },
+  listCard: { backgroundColor: C.card, borderRadius: 24, borderWidth: 1, borderColor: C.cardBorder, paddingHorizontal: 14, paddingTop: 14, marginTop: 8, marginBottom: 14 },
+  listTitle: { color: '#fff', fontSize: 17, fontWeight: '900', marginBottom: 4 },
+  item: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)' },
+  itemHead: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 11 },
+  itemIcon: { fontSize: 24 },
+  itemName: { color: '#fff', fontSize: 15, fontWeight: '800' },
+  itemSub: { color: C.muted, fontSize: 12, marginTop: 2 },
+  act: { width: 40, height: 40, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.14)' },
+  actText: { color: '#fff', fontSize: 16, fontWeight: '900' },
+  chev: { color: C.muted, fontSize: 13, width: 14, textAlign: 'center' },
+  more: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)', paddingVertical: 14, alignItems: 'center' },
+  moreText: { color: '#fed7aa', fontWeight: '800', fontSize: 14 },
   shareCard: { borderRadius: 22, padding: 16, marginBottom: 12, alignItems: 'center' },
   shareTitle: { color: '#fff', fontSize: 24, fontWeight: '900' },
   shareSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, marginTop: 4 },
