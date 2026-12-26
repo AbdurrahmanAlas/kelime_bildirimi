@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { isFreeLevel } from '../entitlement';
-import { Card, Chip, Row, ScreenHeader } from '../ui';
+import { Card, Chip, Row } from '../ui';
 import { speak, speakAsync, stopSpeaking } from '../speech';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
@@ -23,6 +23,7 @@ import {
 } from '../wheel';
 import { CHAPTERS, MapState, chapterLevel, chapterSec, chapterStars, currentChapter, chaptersLeft, loadMap, pickChapter, saveChapter, totalStars } from '../wheelMap';
 import { WheelMapView } from './WheelMapView';
+import { WheelResult } from './WheelResult';
 
 type Phase = 'menu' | 'map' | 'play' | 'end';
 type Res = 'ok' | 'bad' | null;
@@ -236,15 +237,26 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   if (phase === 'end' && out) {
     const correct = res.filter((x) => x === 'ok').length;
     const missed = qs.filter((_, i) => res[i] !== 'ok');
+    const again = gated(() => {
+      if (!chap) return begin(false);
+      const n = out.stars ? Math.min(CHAPTERS, chap + 1) : chap;
+      if (map && chaptersLeft(map, pro) > 0) beginChapter(n); else setPhase('map');
+    });
+    // Üstteki ana düğme: yeni tur. Hak bittiyse bölümde haritaya, serbest oyunda menüye götürür.
+    const primary = ch || daily || taste ? null : {
+      label: chap ? (out.stars ? 'Sonraki  ▶' : 'Tekrar  ↻') : 'Yeni çark  ▶',
+      onPress: !chap && blocked ? gated(() => setPhase('menu')) : again,
+    };
     return (
       <>
-        <ScreenHeader emoji="🏁" title={chap ? (out.stars ? `Bölüm ${chap} geçildi!` : `Bölüm ${chap} olmadı`) : 'Çark bitti!'} />
-        <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
-          <Text style={s.stars}>{'⭐'.repeat(out.stars)}{'☆'.repeat(3 - out.stars)}</Text>
-          <Text style={s.heroBig}>{correct} / {qs.length} doğru</Text>
-          <Text style={s.heroSub}>{correct === qs.length ? 'Kusursuz çark! 👑' : missed.length ? `${missed.length} kelime tekrar listene eklendi 🌱` : ''}</Text>
-          <Text style={s.xpPill}>{ch && !challenge!.firstPlay ? 'Tekrar oynadın · XP yok' : `+${out.xp} XP`}</Text>
-        </LinearGradient>
+        <WheelResult
+          key={`${t0.current}`}
+          title={chap ? (out.stars ? `Bölüm ${chap} geçildi!` : `Bölüm ${chap} olmadı`) : 'Çark bitti!'}
+          stars={out.stars} correct={correct} total={qs.length}
+          xp={ch && !challenge!.firstPlay ? null : out.xp}
+          note={chap && !out.stars ? 'Geçmek için 10 soruda 6 doğru lazım' : missed.length ? `${missed.length} kelime tekrar listene eklendi 🌱` : ''}
+          primary={primary}
+        />
         {missed.length ? (
           <Card title="Kaçırdıkların" hint="Dokun, sesli dinle">
             {missed.map((q, i) => (
@@ -257,13 +269,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         ) : null}
         <View style={{ gap: 10 }}>
           {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {chap > 0 && (
-            <Pressable onPress={gated(() => { const n = out.stars ? Math.min(CHAPTERS, chap + 1) : chap; if (map && chaptersLeft(map, pro) > 0) beginChapter(n); else setPhase('map'); })} style={[s.btn, { backgroundColor: t.accent }]}>
-              <Text style={s.btnText}>{out.stars ? 'Sonraki bölüm  ▶' : 'Tekrar dene (6 doğru lazım)'}</Text>
-            </Pressable>
-          )}
           {chap > 0 && <Pressable onPress={gated(() => setPhase('map'))} style={s.link}><Text style={s.linkText}>Haritaya dön</Text></Pressable>}
-          {!ch && !chap && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
           {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
           {!ch && !chap && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
           <ProNudge pro={pro} onBuy={onBuy} />
