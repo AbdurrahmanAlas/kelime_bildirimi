@@ -380,7 +380,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(a === b, 'eşleştir: aynı tohum aynı turlar');
     ok(mt.matchScore(18, 60, 2) === 1810 && mt.matchStars(0, 18, 18) === 3 && mt.matchStars(5, 18, 18) === 2 && mt.matchStars(0, 4, 18) === 0, 'eşleştir puan/yıldız');
     const ch = cg.newChallenge('match', 'ALL', 'en', 'tr', '0', 'Ali');
-    ok(cg.decodeChallenge(cg.encodeChallenge(ch)).g === 'match', 'eşleştir meydan kodu');
+    ok(ch.g === 'match' && ch.v > 0, 'eşleştir meydanı');
   }
 
   // ---- harf çarkı
@@ -409,27 +409,37 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
   // ---- meydan okuma
   {
     const cg = load(ROOT + '/src/challenge.ts');
-    global.btoa = global.btoa || ((x) => Buffer.from(x, 'binary').toString('base64'));
-    global.atob = global.atob || ((x) => Buffer.from(x, 'base64').toString('binary'));
     const ch = cg.newChallenge('wheel', 'B1', 'en', 'tr', '1', 'Ayşe');
-    const code = cg.encodeChallenge(ch);
-    const back = cg.decodeChallenge(code);
-    ok(back && back.s === ch.s && back.g === 'wheel' && back.l === 'B1' && back.n === 'Ayşe', 'davet kodu gidiş-dönüş');
-    ok(cg.decodeChallenge('KP1.bozuk') === null, 'bozuk davet reddedilir');
-    const id = cg.challengeId(code);
-    const tok = cg.encodeResult(id, { n: 'Ömer', s: 1234, t: 56000, r: 12, o: 20 });
-    const rr = cg.decodeResult(tok);
-    ok(rr && rr.id === id && rr.res.s === 1234 && rr.res.n === 'Ömer', 'skor kodu gidiş-dönüş');
-    const forged = cg.encodeResult(id, { n: 'Ömer', s: 1234, t: 56000, r: 12, o: 20 }).replace(/.$/, (c) => (c === 'A' ? 'B' : 'A'));
-    ok(cg.decodeResult(forged) === null, 'bozulmuş skor kodu reddedilir');
-    const msg = cg.shareText(code, ch, { n: 'Ayşe', s: 900, t: 30000, r: 8, o: 10 });
-    const ps = cg.parseText(msg);
-    ok(ps.invite === code && ps.results.length === 1 && cg.decodeResult(ps.results[0]).res.s === 900, 'mesajdan kodlar ayıklanır');
     ok(cg.puzzleScore(8, 1, 90000) === 670 && cg.quizScore(8, 20000) === 880 && cg.wheelScore(10, 35) === 1035, 'meydan puanları');
-    const it = { code, ch, results: [], played: false, at: 1 };
-    const r1 = cg.addResult(it, { n: 'A', s: 500, t: 9, r: 5, o: 10 });
-    const r2 = cg.addResult(r1, { n: 'B', s: 700, t: 9, r: 7, o: 10 });
-    ok(cg.addResult(r2, { n: 'B', s: 700, t: 9, r: 7, o: 10 }).results.length === 2 && r2.results[0].n === 'B', 'skor tablosu sıralı, tekrar eklenmez');
+    // oda (sahte sunucu)
+    const rm = load(ROOT + '/src/room.ts');
+    const db = {};
+    const realFetch = global.fetch;
+    global.fetch = async (url, { method, body }) => {
+      const path = url.split('.app/')[1].replace('.json', '').split('/');
+      let v = body === undefined ? undefined : JSON.parse(body, (k, x) => (x && x['.sv'] ? Date.now() + 5000 : x));
+      let node = db;
+      for (const k of path.slice(0, -1)) node = node[k] ||= {};
+      const last = path[path.length - 1];
+      if (method === 'PUT') node[last] = v;
+      if (method === 'PATCH') { Object.assign((node[last] ||= {}), v); }
+      return { ok: true, json: async () => JSON.parse(JSON.stringify((method === 'PATCH' ? v : node[last]) ?? null)) };
+    };
+    const kod = await rm.createRoom(ch, 'a1', 'Ayşe');
+    ok(/^[0-9]{4}$/.test(kod) && db.rooms[kod].s === ch.s && db.rooms[kod].n === undefined, 'oda kurulur, 4 haneli kod');
+    const rj = await rm.joinRoom(kod, 'b2', 'Ömer', ch.v);
+    ok(rj.p.b2.k === 1 && Math.abs(rm.serverNow() - Date.now() - 5000) < 1000, 'odaya katılınır, renk ayrı, saat eşitlenir');
+    await rm.joinRoom(kod, 'b2', 'Ömer', ch.v);
+    ok(Object.keys(db.rooms[kod].p).length === 2, 'tekrar giriş yeni oyuncu eklemez');
+    ok(await rm.joinRoom(kod, 'c3', 'X', ch.v + 1).then(() => false, (e) => /sürüm/.test(e.message)), 'farklı sürüm giremez');
+    ok(await rm.joinRoom(kod === '1111' ? '2222' : '1111', 'c3', 'X', ch.v).then(() => false, (e) => /yok/.test(e.message)), 'olmayan oda');
+    await rm.startRoom(kod);
+    await rm.updatePlayer(kod, 'a1', { m: 'oox', d: 1, s: 200, ms: 9000 });
+    await rm.updatePlayer(kod, 'b2', { m: 'ooo', d: 1, s: 300, ms: 9000 });
+    ok(rm.standings(await rm.getRoom(kod))[0][0] === 'b2' && db.rooms[kod].start > 0, 'oda sıralaması');
+    global.fetch = async () => { throw new Error('ağ yok'); };
+    ok(await rm.getRoom(kod).then(() => false, (e) => /Bağlantı/.test(e.message)), 'bağlantı hatası anlaşılır');
+    global.fetch = realFetch;
     // aynı tohum = aynı sorular
     const wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts'), qz = load(ROOT + '/src/quiz.ts');
     const pool = qz.levelPool('B1', true, 'en', 'tr').pool;

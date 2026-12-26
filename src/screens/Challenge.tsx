@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from 'react';
-import { Alert, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import { Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
-import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
+import { Lang, WORDS } from '../words';
 import { Chip, Pulse, Row } from '../ui';
 import { Collapsible, GAME_COLORS, GameTile, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
@@ -12,137 +12,196 @@ import { WheelGame } from './Wheel';
 import { MatchGame } from './Match';
 import { PuzzleGame } from './Puzzle';
 import { Quiz } from './Quiz';
-import { QUIZ_LEVELS } from '../quiz';
 import { PUZZLE_LANGS, DIFFS } from '../puzzle';
 import { WHEEL_SECS } from '../wheel';
-import {
-  Challenge, ChallengeRun, GAME_LABEL, Game, Item, Res, Store, addResult, challengeId, decodeChallenge, decodeResult, encodeChallenge, fmtTime,
-  loadChallenges, newChallenge, parseText, rank, saveChallenges, shareText,
-} from '../challenge';
+import { Challenge, ChallengeRun, GAME_LABEL, Game, fmtTime, newChallenge } from '../challenge';
+import { COLORS, COUNTDOWN, Me, Player, Room, createRoom, getRoom, joinRoom, loadMe, saveMe, serverNow, standings, startRoom, updatePlayer } from '../room';
 
-const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const MEDAL = ['🥇', '🥈', '🥉'];
-const SHOWN = 3; // listede başta görünen meydan sayısı
+const msgOf = (e: unknown) => (e instanceof Error ? e.message : 'Bir sorun oldu.');
 
-/** Meydan okuma: arkadaşlarınla aynı soruları, farklı zamanlarda çöz; skorları karşılaştır. Sunucu gerekmez. */
+/** Meydan okuma: oda kur, 4 haneli kodu söyle, aynı soruları aynı anda (ya da sonradan) çöz. */
 export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const { st, t, onBack } = props;
-  const [store, setStore] = useState<Store | null>(null);
-  const [active, setActive] = useState<string | null>(null);
-  const [mine, setMine] = useState<{ id: string; res: Res } | null>(null);
+  const [me, setMe] = useState<Me | null>(null);
+  const [code, setCode] = useState<string | null>(null);
+  const [room, setRoom] = useState<Room | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const [entry, setEntry] = useState('');
+  const [note, setNote] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [now, setNow] = useState(Date.now());
+  const waiting = useRef(false); // lobide bekliyordum → başlayınca oyun kendiliğinden açılsın
   const [game, setGame] = useState<Game>('wheel');
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
   const [x, setX] = useState<Record<Game, string>>({ wheel: '5', puzzle: 'mid', quiz: '0', match: '0' });
-  const [paste, setPaste] = useState('');
-  const [note, setNote] = useState('');
-  const [openId, setOpenId] = useState<string | null>(null);
-  const [all, setAll] = useState(false);
   const clue: Lang = clueFor(st, find);
 
-  useEffect(() => { loadChallenges().then(setStore); }, []);
-  if (!store) return null;
-  const persist = (s: Store) => { setStore(s); void saveChallenges(s); };
-  const myName = store.name.trim() || 'Oyuncu';
+  useEffect(() => { loadMe().then(setMe); }, []);
+
+  // Oda açıkken sunucudan tazele.
+  useEffect(() => {
+    if (!code) return;
+    let alive = true;
+    const pull = () => getRoom(code).then((r) => { if (alive && r) { setRoom(r); setNote(''); } }).catch((e) => { if (alive) setNote(msgOf(e)); });
+    const h = setInterval(pull, playing ? 2500 : 1500);
+    void pull();
+    return () => { alive = false; clearInterval(h); };
+  }, [code, playing]);
+
+  const mine: Player | undefined = me ? room?.p?.[me.pid] : undefined;
+  const startsIn = room?.start ? room.start + COUNTDOWN - serverNow() : null;
+  const counting = startsIn !== null && startsIn > 0;
+
+  useEffect(() => {
+    if (!counting) return;
+    const h = setInterval(() => setNow(Date.now()), 200);
+    return () => clearInterval(h);
+  }, [counting]);
+
+  const begin = () => {
+    if (!me || !code) return;
+    waiting.current = false;
+    setPlaying(true);
+    void updatePlayer(code, me.pid, { b: 1 }).catch(() => {});
+  };
+  useEffect(() => {
+    if (!room || !mine || playing) return;
+    if (!room.start || counting) waiting.current = true;
+    else if (waiting.current && !mine.b) begin();
+  }, [room, now]);
+
+  if (!me) return null;
+  const persist = (m: Me) => { setMe(m); void saveMe(m); };
+  const myName = me.name.trim() || 'Oyuncu';
+
+  const open = async (fn: () => Promise<string>) => {
+    if (busy) return;
+    setBusy(true); setNote('');
+    try {
+      const c = await fn();
+      setRoom(null); setPlaying(false); waiting.current = false; setEntry('');
+      setCode(c); persist({ ...me, code: c });
+    } catch (e) { setNote(msgOf(e)); }
+    setBusy(false);
+  };
+  const create = () => open(() => createRoom(newChallenge(game, lv, find, clue, x[game], myName), me.pid, myName));
+  const join = (c: string) => open(async () => { await joinRoom(c, me.pid, myName, WORDS.length); return c; });
+  const leave = () => { setCode(null); setRoom(null); setPlaying(false); setNote(''); persist({ ...me, code: undefined }); };
 
   // ---------- Oyun
-  if (active && store.items[active]) {
-    const it = store.items[active];
+  if (playing && room && code) {
+    const ch: Challenge = { g: room.g, s: room.s, l: room.l, f: room.f, c: room.c, x: room.x, v: room.v, n: '' };
+    const others = Object.entries(room.p ?? {}).filter(([id]) => id !== me.pid);
     const run: ChallengeRun = {
-      ch: it.ch,
-      firstPlay: true, // oyun yalnızca henüz oynanmamış meydanlarda açılır
+      ch,
+      firstPlay: true,
+      others: others.map(([, p]) => ({ color: COLORS[p.k] ?? '#fff', marks: p.m ?? '' })),
+      onMarks: (m) => { void updatePlayer(code, me.pid, { m }).catch(() => {}); },
       onDone: ({ score, right, total, ms }) => {
-        const res: Res = { n: myName, s: score, t: ms, r: right, o: total };
-        const cur = store.items[active];
-        const next: Store = { ...store, items: { ...store.items, [active]: addResult({ ...cur, played: true }, res) } };
-        persist(next);
-        setMine({ id: active, res });
+        void updatePlayer(code, me.pid, { d: 1, s: score, r: right, o: total, ms }).catch((e) => setNote(msgOf(e)));
       },
-      onExit: () => { setActive(null); setMine(null); },
+      onExit: () => setPlaying(false),
     };
-    const Game_ = it.ch.g === 'wheel' ? WheelGame : it.ch.g === 'puzzle' ? PuzzleGame : it.ch.g === 'match' ? MatchGame : Quiz;
+    const Game_ = ch.g === 'wheel' ? WheelGame : ch.g === 'puzzle' ? PuzzleGame : ch.g === 'match' ? MatchGame : Quiz;
     return (
       <>
-        {mine && mine.id === active && (
-          <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.shareCard}>
-            <Text style={s.shareTitle}>⚔️ {mine.res.s} puan</Text>
-            <Text style={s.shareSub}>{mine.res.r}/{mine.res.o} · {fmtTime(mine.res.t)}</Text>
-            <Pulse><Pressable onPress={() => Share.share({ message: shareText(it.code, it.ch, mine.res) })} style={s.shareBtn}><Text style={s.shareBtnText}>📤 Sonucumu paylaş ve arkadaşlarına meydan oku</Text></Pressable></Pulse>
-          </LinearGradient>
-        )}
-        <Game_ {...props} challenge={run} key={active} />
+        <View style={s.strip}>
+          {standings(room).map(([id, p]) => (
+            <View key={id} style={[s.tag, { borderColor: COLORS[p.k] }]}>
+              <View style={[s.tagDot, { backgroundColor: COLORS[p.k] }]} />
+              <Text style={s.tagText} numberOfLines={1}>{id === me.pid ? 'Sen' : p.n}</Text>
+              <Text style={[s.tagText, { color: COLORS[p.k] }]}>{p.d ? `🏁 ${p.s}` : room.g === 'wheel' ? `✓${(p.m ?? '').split('o').length - 1}` : p.b ? '…' : '⏳'}</Text>
+            </View>
+          ))}
+        </View>
+        <Game_ {...props} challenge={run} key={`${code}-${room.s}`} />
       </>
     );
   }
 
-  const create = () => {
-    const ch = newChallenge(game, lv, find, clue, x[game], myName);
-    const code = encodeChallenge(ch);
-    const id = challengeId(code);
-    persist({ ...store, items: { ...store.items, [id]: { code, ch, results: [], played: false, at: Date.now() } } });
-    setNote('');
-    setActive(id);
-  };
+  // ---------- Oda
+  if (code) {
+    const list = room ? standings(room) : [];
+    const host = room?.host === me.pid;
+    const invite = () => Share.share({ message: `⚔️ Kelime Pop'ta odama gel!\n${room ? GAME_LABEL[room.g] : ''}\n\n🔑 Oda kodu: ${code}\n\nUygulamada: Öğren → Meydan oku → kodu yaz.` });
+    return (
+      <>
+        <Pressable onPress={leave} style={{ marginBottom: 8 }}><Text style={s.back}>‹ Odadan çık</Text></Pressable>
+        <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
+          <Text style={s.heroSub}>ODA KODU</Text>
+          <View style={s.digits}>
+            {code.split('').map((d, i) => <View key={i} style={s.digit}><Text style={s.digitText}>{d}</Text></View>)}
+          </View>
+          {room && <Text style={s.heroSub}>{GAME_LABEL[room.g]} · {pairLabel(room.c, room.f)}{room.g === 'wheel' ? ` · ${room.x} sn` : ''}</Text>}
+          <Pressable onPress={invite} style={s.invite}><Text style={s.btnText}>📤 Kodu arkadaşlarına gönder</Text></Pressable>
+        </LinearGradient>
 
-  const submit = () => {
-    const { invite, results } = parseText(paste);
-    if (!invite && !results.length) { setNote('Kod bulunamadı. Arkadaşından gelen mesajın tamamını yapıştır.'); return; }
-    let items = { ...store.items };
-    let added = 0, joined: string | null = null;
-    if (invite) {
-      const ch = decodeChallenge(invite);
-      if (!ch) { setNote('Bu davet kodu bozuk görünüyor.'); return; }
-      const id = challengeId(invite);
-      if (!items[id]) items[id] = { code: invite, ch, results: [], played: false, at: Date.now() };
-      joined = id;
-    }
-    for (const tok of results) {
-      const r = decodeResult(tok);
-      if (!r) { setNote('Skor kodunun imzası tutmuyor, eklenmedi.'); continue; }
-      const it = items[r.id];
-      if (!it) { setNote('Bu skorun meydan okuması sende yok. Önce davet kodunu da yapıştır.'); continue; }
-      const nx = addResult(it, r.res);
-      if (nx !== it) { items[r.id] = nx; added++; }
-    }
-    persist({ ...store, items });
-    setPaste('');
-    if (added) { setNote(`✅ ${added} skor tabloya eklendi.`); return; }
-    if (joined) { setNote(''); if (!items[joined].played) setActive(joined); else setNote('Bu meydan okumayı zaten oynadın.'); }
-  };
+        {!room || !mine ? <Text style={s.hint}>Bağlanıyor…</Text> : (
+          <>
+            {counting ? (
+              <Text style={s.count}>{Math.min(3, Math.max(1, Math.ceil(startsIn! / 1000)))}</Text>
+            ) : mine.d ? null : mine.b ? (
+              <Text style={s.hint}>Oyunu yarıda bıraktın. Yeni yarış için yeni oda kur.</Text>
+            ) : room.start ? (
+              <Pulse><Pressable onPress={begin} style={[s.big, { backgroundColor: t.accent }]}><Text style={s.bigText}>▶ Oyna</Text></Pressable></Pulse>
+            ) : host ? (
+              <Pulse><Pressable onPress={() => { waiting.current = true; void startRoom(code).catch((e) => setNote(msgOf(e))); }} style={[s.big, { backgroundColor: '#22c55e' }]}>
+                <Text style={s.bigText}>🚀 Herkes geldi, başlat</Text>
+              </Pressable></Pulse>
+            ) : (
+              <Text style={s.wait}>⏳ Odayı kuran başlatınca oyun kendiliğinden açılacak</Text>
+            )}
 
-  const remove = (id: string) => Alert.alert('Silinsin mi?', 'Bu meydan okuma ve skorları silinecek.', [
-    { text: 'Vazgeç', style: 'cancel' },
-    { text: 'Sil', style: 'destructive', onPress: () => { const items = { ...store.items }; delete items[id]; persist({ ...store, items }); } },
-  ]);
+            <Text style={s.step}>{mine.d ? '🏆 SIRALAMA' : `OYUNCULAR · ${list.length}`}</Text>
+            {list.map(([id, p], i) => (
+              <View key={id} style={[s.player, { borderColor: COLORS[p.k] }]}>
+                <View style={[s.avatar, { backgroundColor: COLORS[p.k] }]}><Text style={s.avatarText}>{p.d ? MEDAL[i] ?? i + 1 : p.n.slice(0, 1).toUpperCase()}</Text></View>
+                <View style={{ flex: 1 }}>
+                  <Text style={s.name} numberOfLines={1}>{p.n}{id === me.pid ? ' (sen)' : ''}{id === room.host ? ' 👑' : ''}</Text>
+                  <Text style={s.sub}>{p.d ? `${p.r}/${p.o} · ${fmtTime(p.ms ?? 0)}` : p.b ? 'oynuyor…' : 'hazır'}</Text>
+                </View>
+                {p.d ? <Text style={[s.score, { color: COLORS[p.k] }]}>{p.s}</Text> : null}
+              </View>
+            ))}
+          </>
+        )}
+        {note ? <Text style={s.note}>{note}</Text> : null}
+      </>
+    );
+  }
 
-  const list = Object.entries(store.items).sort((a, b) => b[1].at - a[1].at);
-
-  const colors = GAME_COLORS[game];
+  // ---------- Giriş
   const extra = game === 'wheel' ? `${x.wheel} saniye` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
-
   return (
     <>
       <Pressable onPress={onBack} style={{ marginBottom: 8 }}><Text style={s.back}>‹ Öğren</Text></Pressable>
       <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
-        <Text style={s.bgSword}>⚔️</Text>
-        <Text style={s.heroTitle}>Meydan oku</Text>
-        <Text style={s.heroSub}>Arkadaşlarınla aynı soruları çöz, kim kazanıyor gör.{'\n'}İnternet ya da hesap gerekmez.</Text>
+        <Text style={s.heroTitle}>⚔️ Meydan oku</Text>
+        <Text style={s.heroSub}>Oda kur, 4 haneli kodu söyle, yarış!{'\n'}İnternet gerekir, hesap gerekmez.</Text>
       </LinearGradient>
 
       <View style={s.nameRow}>
         <Text style={s.nameLabel}>Takma adın</Text>
-        <TextInput value={store.name} onChangeText={(name) => persist({ ...store, name: name.slice(0, 14) })} placeholder="Örn. Ali" placeholderTextColor={C.muted} style={s.nameInput} maxLength={14} />
+        <TextInput value={me.name} onChangeText={(name) => persist({ ...me, name: name.slice(0, 14) })} placeholder="Örn. Ali" placeholderTextColor={C.muted} style={s.nameInput} maxLength={14} />
       </View>
 
-      <Text style={s.step}>1 · Oyunu seç</Text>
-      <View style={{ flexDirection: 'row', gap: 10, marginBottom: 16 }}>
+      <Text style={s.step}>ODAYA KATIL</Text>
+      <View style={s.joinRow}>
+        <TextInput value={entry} onChangeText={(v) => setEntry(v.replace(/\D/g, '').slice(0, 4))} keyboardType="number-pad" placeholder="0000" placeholderTextColor="rgba(255,255,255,0.25)" style={s.codeInput} maxLength={4} />
+        <Pressable disabled={entry.length !== 4 || busy} onPress={() => join(entry)} style={[s.joinBtn, { backgroundColor: t.accent }, (entry.length !== 4 || busy) && { opacity: 0.5 }]}><Text style={s.bigText}>Gir</Text></Pressable>
+      </View>
+      {me.code ? <Pressable onPress={() => join(me.code!)} style={s.last}><Text style={s.lastText}>↩ Son odama dön ({me.code})</Text></Pressable> : null}
+      {note ? <Text style={s.note}>{note}</Text> : null}
+
+      <Text style={[s.step, { marginTop: 18 }]}>YA DA YENİ ODA KUR</Text>
+      <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
         <GameTile emoji="🎡" label="Harf çarkı" colors={GAME_COLORS.wheel} on={game === 'wheel'} onPress={() => setGame('wheel')} />
         <GameTile emoji="🧩" label="Bulmaca" colors={GAME_COLORS.puzzle} on={game === 'puzzle'} onPress={() => setGame('puzzle')} />
         <GameTile emoji="🔗" label="Eşleştir" colors={GAME_COLORS.match} on={game === 'match'} onPress={() => setGame('match')} />
         <GameTile emoji="🎯" label="Quiz" colors={GAME_COLORS.quiz} on={game === 'quiz'} onPress={() => setGame('quiz')} />
       </View>
-
-      <Text style={s.step}>2 · Ayarla (istersen)</Text>
       <Collapsible title="🌍 Dil" value={pairLabel(clue, find)}>
         <LangPair find={find} clue={clue} onFind={setFind} onClue={(l) => props.update({ clueLang: l })} accent={t.accent} />
       </Collapsible>
@@ -156,125 +215,50 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
             : <Row cols={4}>{DIFFS.map((d) => <Chip key={d.id} accent={t.accent} on={x.puzzle === d.id} onPress={() => setX({ ...x, puzzle: d.id })} label={`${d.emoji} ${d.label}`} />)}</Row>}
         </Collapsible>
       )}
-
-      <Text style={s.step}>3 · Başla ve gönder</Text>
       <Pulse amount={0.03}>
-        <Pressable onPress={create}>
-          <LinearGradient colors={colors} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.create}>
-            <Text style={s.createText}>⚔️ Oluştur ve oyna</Text>
+        <Pressable disabled={busy} onPress={create}>
+          <LinearGradient colors={GAME_COLORS[game]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.big}>
+            <Text style={s.bigText}>{busy ? 'Bekle…' : '🏠 Oda kur'}</Text>
           </LinearGradient>
         </Pressable>
       </Pulse>
-      <Text style={s.hint}>Önce sen oyna, sonra sonucunu arkadaşlarına gönder. Davet alan Pro olmasa da oynayabilir.</Text>
-
-      <View style={{ height: 14 }} />
-      <Collapsible title="📥 Arkadaşımdan mesaj aldım" value={paste.trim() ? 'Hazır' : 'Yapıştır'}>
-        <TextInput value={paste} onChangeText={setPaste} placeholder="Mesajı buraya yapıştır…" placeholderTextColor={C.muted} multiline style={[s.input, { minHeight: 80, textAlignVertical: 'top' }]} />
-        <Pressable disabled={!paste.trim()} onPress={submit} style={[s.btn, { backgroundColor: t.accent, marginTop: 10 }, !paste.trim() && { opacity: 0.5 }]}><Text style={s.btnText}>Katıl / Skoru ekle</Text></Pressable>
-      </Collapsible>
-      {note ? <Text style={s.note}>{note}</Text> : null}
-
-      {list.length > 0 && (
-        <View style={s.listCard}>
-          <Text style={s.listTitle}>Meydanlarım · {list.length}</Text>
-          {(all ? list : list.slice(0, SHOWN)).map(([id, it]) => (
-            <Board key={id} it={it} t={t} open={openId === id} onToggle={() => setOpenId(openId === id ? null : id)}
-              onPlay={() => { setMine(null); setActive(id); }} onDelete={() => remove(id)} />
-          ))}
-          {list.length > SHOWN && (
-            <Pressable onPress={() => setAll(!all)} style={s.more}>
-              <Text style={s.moreText}>{all ? 'Daha az göster ▴' : `Tümünü göster (${list.length}) ▾`}</Text>
-            </Pressable>
-          )}
-        </View>
-      )}
     </>
   );
 }
 
-/** Tek satırlık kayıt; dokununca skor tablosu ve düğmeler açılır. */
-function Board({ it, t, open, onToggle, onPlay, onDelete }: { it: Item; t: ScreenProps['t']; open: boolean; onToggle: () => void; onPlay: () => void; onDelete: () => void }) {
-  const ch: Challenge = it.ch;
-  const rs = rank(it.results);
-  const best = it.played ? rs[0] : undefined;
-  const [icon, ...name] = GAME_LABEL[ch.g].split(' ');
-  const send = () => Share.share({ message: shareText(it.code, ch, best) });
-  const when = new Date(it.at);
-  return (
-    <View style={s.item}>
-      <Pressable onPress={onToggle} style={s.itemHead}>
-        <Text style={s.itemIcon}>{icon}</Text>
-        <View style={{ flex: 1 }}>
-          <Text style={s.itemName} numberOfLines={1}>{name.join(' ')}</Text>
-          <Text style={s.itemSub} numberOfLines={1}>
-            {flag(ch.f)} {when.getDate()}.{when.getMonth() + 1} · {rs.length ? `🥇 ${rs[0].n} ${rs[0].s}` : 'skor yok'}
-          </Text>
-        </View>
-        {!it.played
-          ? <Pressable onPress={onPlay} hitSlop={6} style={[s.act, { backgroundColor: t.accent }]}><Text style={s.actText}>▶</Text></Pressable>
-          : <Pressable onPress={send} hitSlop={6} style={s.act}><Text style={s.actText}>📤</Text></Pressable>}
-        <Text style={s.chev}>{open ? '▴' : '▾'}</Text>
-      </Pressable>
-      {open && (
-        <View style={{ paddingBottom: 12 }}>
-          {rs.map((r, i) => (
-            <View key={i} style={s.row}>
-              <Text style={s.rank}>{MEDAL[i] ?? `${i + 1}.`}</Text>
-              <Text style={s.name} numberOfLines={1}>{r.n}</Text>
-              <Text style={s.score}>{r.s}</Text>
-              <Text style={s.time}>{r.r}/{r.o} · {fmtTime(r.t)}</Text>
-            </View>
-          ))}
-          <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
-            <Pressable onPress={send} style={[s.small, { flex: 2, backgroundColor: 'rgba(255,255,255,0.14)' }]}><Text style={s.btnText}>📤 Gönder</Text></Pressable>
-            <Pressable onPress={onDelete} style={[s.small, { flex: 1, backgroundColor: 'rgba(248,113,113,0.25)' }]}><Text style={s.btnText}>🗑 Sil</Text></Pressable>
-          </View>
-        </View>
-      )}
-    </View>
-  );
-}
-
 const s = StyleSheet.create({
-  hero: { borderRadius: 30, paddingVertical: 24, paddingHorizontal: 20, alignItems: 'center', overflow: 'hidden', marginBottom: 14 },
-  bgSword: { position: 'absolute', right: -10, top: -18, fontSize: 130, opacity: 0.16 },
-  heroTitle: { color: '#fff', fontSize: 30, fontWeight: '900', letterSpacing: -0.3 },
-  heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, marginTop: 6, textAlign: 'center', lineHeight: 20 },
+  back: { color: C.muted, fontSize: 15, fontWeight: '700' },
+  hero: { borderRadius: 30, paddingVertical: 20, paddingHorizontal: 18, alignItems: 'center', marginBottom: 14 },
+  heroTitle: { color: '#fff', fontSize: 30, fontWeight: '900' },
+  heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, fontWeight: '700', marginTop: 6, textAlign: 'center', lineHeight: 20 },
+  digits: { flexDirection: 'row', gap: 10, marginTop: 10, marginBottom: 6 },
+  digit: { width: 58, height: 72, borderRadius: 18, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 6 },
+  digitText: { color: '#3b1d80', fontSize: 40, fontWeight: '900' },
+  invite: { backgroundColor: 'rgba(0,0,0,0.3)', borderRadius: 16, paddingHorizontal: 20, paddingVertical: 11, marginTop: 14, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
+  btnText: { color: '#fff', fontSize: 15, fontWeight: '800', textAlign: 'center' },
   nameRow: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.card, borderRadius: 20, borderWidth: 1, borderColor: C.cardBorder, paddingLeft: 16, paddingRight: 8, paddingVertical: 6, marginBottom: 18 },
   nameLabel: { color: C.muted, fontSize: 13, fontWeight: '700' },
   nameInput: { flex: 1, color: '#fff', fontSize: 17, fontWeight: '800', paddingVertical: 8, textAlign: 'right', paddingRight: 8 },
-  step: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 1, marginBottom: 10, marginLeft: 4 },
-  create: { borderRadius: 24, paddingVertical: 18, alignItems: 'center', elevation: 6 },
-  createText: { color: '#fff', fontSize: 19, fontWeight: '900' },
-  back: { color: C.muted, fontSize: 15, fontWeight: '700' },
-  input: { color: '#fff', fontSize: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)', borderRadius: 14, paddingHorizontal: 14, paddingVertical: 12, backgroundColor: 'rgba(255,255,255,0.06)' },
-  label: { color: C.text, fontSize: 14, fontWeight: '700', marginTop: 16, marginBottom: 10 },
-  hint: { color: C.muted, fontSize: 13, lineHeight: 18, marginTop: 10 },
-  note: { color: '#fed7aa', fontSize: 13, marginTop: 10, fontWeight: '700' },
-  section: { color: C.muted, fontSize: 13, fontWeight: '800', letterSpacing: 1, marginTop: 8, marginBottom: 8, marginLeft: 6 },
-  btn: { borderRadius: 18, paddingVertical: 15, alignItems: 'center', paddingHorizontal: 12 },
-  small: { borderRadius: 14, paddingVertical: 12, alignItems: 'center' },
-  btnText: { color: '#fff', fontSize: 15, fontWeight: '800', textAlign: 'center' },
-  row: { flexDirection: 'row', alignItems: 'center', paddingVertical: 7, borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.08)' },
-  rank: { width: 34, fontSize: 18 },
-  name: { flex: 1, color: '#fff', fontSize: 15, fontWeight: '700' },
-  score: { color: '#fed7aa', fontSize: 17, fontWeight: '900', width: 56, textAlign: 'right' },
-  time: { color: C.muted, fontSize: 12, width: 86, textAlign: 'right' },
-  listCard: { backgroundColor: C.card, borderRadius: 24, borderWidth: 1, borderColor: C.cardBorder, paddingHorizontal: 14, paddingTop: 14, marginTop: 8, marginBottom: 14 },
-  listTitle: { color: '#fff', fontSize: 17, fontWeight: '900', marginBottom: 4 },
-  item: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)' },
-  itemHead: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 11 },
-  itemIcon: { fontSize: 24 },
-  itemName: { color: '#fff', fontSize: 15, fontWeight: '800' },
-  itemSub: { color: C.muted, fontSize: 12, marginTop: 2 },
-  act: { width: 40, height: 40, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.14)' },
-  actText: { color: '#fff', fontSize: 16, fontWeight: '900' },
-  chev: { color: C.muted, fontSize: 13, width: 14, textAlign: 'center' },
-  more: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)', paddingVertical: 14, alignItems: 'center' },
-  moreText: { color: '#fed7aa', fontWeight: '800', fontSize: 14 },
-  shareCard: { borderRadius: 22, padding: 16, marginBottom: 12, alignItems: 'center' },
-  shareTitle: { color: '#fff', fontSize: 24, fontWeight: '900' },
-  shareSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, marginTop: 4 },
-  shareBtn: { backgroundColor: 'rgba(0,0,0,0.3)', borderRadius: 16, paddingHorizontal: 22, paddingVertical: 11, marginTop: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
-  shareBtnText: { color: '#fff', fontSize: 15, fontWeight: '800' },
+  step: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 1, marginBottom: 10, marginLeft: 4, marginTop: 6 },
+  joinRow: { flexDirection: 'row', gap: 10 },
+  codeInput: { flex: 1, color: '#fff', fontSize: 30, fontWeight: '900', letterSpacing: 10, textAlign: 'center', backgroundColor: C.card, borderRadius: 20, borderWidth: 2, borderColor: C.cardBorder, paddingVertical: 8 },
+  joinBtn: { borderRadius: 20, paddingHorizontal: 30, alignItems: 'center', justifyContent: 'center' },
+  last: { paddingVertical: 10, alignItems: 'center' },
+  lastText: { color: '#fed7aa', fontWeight: '800', fontSize: 14 },
+  big: { borderRadius: 24, paddingVertical: 18, alignItems: 'center', elevation: 6, marginBottom: 14 },
+  bigText: { color: '#fff', fontSize: 19, fontWeight: '900' },
+  count: { color: '#fff', fontSize: 96, fontWeight: '900', textAlign: 'center' },
+  wait: { color: '#fed7aa', fontSize: 15, fontWeight: '800', textAlign: 'center', marginBottom: 14, lineHeight: 22 },
+  hint: { color: C.muted, fontSize: 14, textAlign: 'center', marginVertical: 12 },
+  note: { color: '#fed7aa', fontSize: 13, marginTop: 10, fontWeight: '700', textAlign: 'center' },
+  player: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.card, borderRadius: 20, borderWidth: 2, padding: 12, marginBottom: 10 },
+  avatar: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
+  avatarText: { color: '#0b1020', fontSize: 20, fontWeight: '900' },
+  name: { color: '#fff', fontSize: 17, fontWeight: '800' },
+  sub: { color: C.muted, fontSize: 12, marginTop: 2 },
+  score: { fontSize: 24, fontWeight: '900' },
+  strip: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, justifyContent: 'center', marginBottom: 6 },
+  tag: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1.5, borderRadius: 14, paddingHorizontal: 9, paddingVertical: 4 },
+  tagDot: { width: 10, height: 10, borderRadius: 5 },
+  tagText: { color: '#fff', fontSize: 13, fontWeight: '800', maxWidth: 90 },
 });

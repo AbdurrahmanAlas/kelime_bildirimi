@@ -128,6 +128,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     void playSfx(ok ? 'ding' : 'buzz', st.sfx);
     setPicked(i);
     const r = res.slice(); r[idx] = ok ? 'ok' : 'bad'; setRes(r);
+    challenge?.onMarks?.(r.map((v) => (v === 'ok' ? 'o' : v === 'bad' ? 'x' : '')).join(''));
     // Hızlı akış: kısa bekle, cevap okunmasını en fazla ~2 sn bekle, sonra geç. Ayrıca "Sonraki" düğmesiyle elle geçilebilir.
     let fired = false;
     const go = () => {
@@ -309,6 +310,11 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           return (
             <View key={i} style={[s.dot, { width: d, height: d, borderRadius: d / 2, left: cx, top: cy }, r === 'ok' && { backgroundColor: OK, borderColor: OK }, r === 'bad' && { backgroundColor: BAD, borderColor: BAD }, cur && !r && { backgroundColor: ORANGE, borderColor: '#fed7aa', borderWidth: 2.5, transform: [{ scale: 1.22 }], elevation: 8, shadowColor: ORANGE, shadowOpacity: 0.9, shadowRadius: 10 }]}>
               <Text style={[s.dotText, { fontSize: d * 0.54 }, (r || cur) && { color: '#0b1020' }]}>{x.letter}</Text>
+              {challenge?.others?.length ? (
+                <View style={s.pips}>
+                  {challenge.others.map((p, j) => (p.marks[i] === 'o' ? <View key={j} style={[s.pip, { backgroundColor: p.color }]} /> : null))}
+                </View>
+              ) : null}
             </View>
           );
         })}
@@ -377,6 +383,8 @@ const s = StyleSheet.create({
   score: { color: OK, fontSize: 16, fontWeight: '800' },
   dot: { position: 'absolute', alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.35)', backgroundColor: 'rgba(255,255,255,0.06)' },
   dotText: { color: '#fff', fontWeight: '800' },
+  pips: { position: 'absolute', bottom: -5, flexDirection: 'row', gap: 1 },
+  pip: { width: 8, height: 8, borderRadius: 4, borderWidth: 1, borderColor: '#0b1020' },
   orbit: { position: 'absolute', borderWidth: 1, borderStyle: 'dashed', borderColor: 'rgba(255,255,255,0.14)' },
   center: { position: 'absolute', borderWidth: 4, alignItems: 'center', justifyContent: 'center', padding: 16, elevation: 10, shadowOpacity: 0.55, shadowRadius: 16, shadowOffset: { width: 0, height: 0 } },
   pill: { color: '#fed7aa', fontSize: 13, fontWeight: '800', backgroundColor: 'rgba(0,0,0,0.3)', paddingHorizontal: 12, paddingVertical: 5, borderRadius: 12, overflow: 'hidden' },

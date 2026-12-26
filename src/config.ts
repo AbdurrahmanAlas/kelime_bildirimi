@@ -28,3 +28,6 @@ export const PRO_SKU = 'kelime_pro';
  * "Ömür boyu" seçeneği görünür. Fiyatlar (örn. 39 / 49 / 59 ₺) Play Console'da belirlenir, uygulamada sabit değildir.
  */
 export const SUB_SKU = 'kelime_pro_yearly';
+
+/** "Oda kur" yarışmasının sunucusu (Firebase Realtime Database adresi; gizli değildir, erişimi database.rules.json sınırlar). */
+export const ROOM_DB = 'https://kelimepop-default-rtdb.europe-west1.firebasedatabase.app';
