@@ -23,3 +23,11 @@
 5103|de|Übergang|Zebrastreifen
 5112|tr|ada kavşak|döner kavşak
 5160|de|Tafel (schwarz)|Tafel
+703|tr|kavga|kavga etmek
+885|de|Erwachsene|Erwachsener
+902|tr|ünite|birim
+1091|tr|almak|seçmek
+1144|de|ausruhen|Erholung
+1149|de|aufgehen|steigen
+1195|de|Strom|Macht
+1269|tr|daha iyi|iyi (bir şekilde)

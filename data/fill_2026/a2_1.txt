@@ -1,0 +1,175 @@
+511|pesado|lourd|ثقيل
+512|agente|agent|وكيل
+524|entre|parmi|بين
+535|irse, dejar|quitter|يغادر
+546|empezar|commencer|يبدأ
+558|a lo largo de|le long de|على طول
+604|lo menos|le moins|الأقل
+610|temprano|tôt|مبكرا
+624|final|finale|النهائي
+635|grande|large|واسع
+638|traer|apporter|يجلب
+640|entrar|entrer|يدخل
+645|grupo|groupe|مجموعة
+646|reír|rire|يضحك
+647|sobre|à propos de|حول
+648|genial|génial|رائع
+653|cada|chaque|كل
+670|luz|lumière|ضوء
+678|primero|premier|الأول
+680|ser humano|être humain|إنسان
+681|construir|construire|يبني
+685|permitir|permettre|يسمح
+688|admitir|admettre|يعترف
+690|sangre|sang|دم
+692|cerrar|fermer|يغلق
+702|estar de acuerdo|être d'accord|يوافق
+703|pelear|se battre|يتشاجر
+714|disfrutar|profiter de|يستمتع
+715|romper|casser|يكسر
+722|entrenador|entraîneur|مدرب
+728|comprobar|vérifier|يتحقق
+733|fuerza|force|قوة
+756|abril|avril|أبريل
+772|aprender|apprendre|يتعلم
+776|muerte|mort|موت
+777|delante|devant|أمام
+781|por delante|en avant|إلى الأمام
+782|evitar|éviter|يتجنب
+783|cubrir|couvrir|يغطي
+790|color|couleur|لون
+799|causar|causer|يسبب
+802|ocho|huit|ثمانية
+803|nivel|niveau|مستوى
+807|clase|classe|صف
+810|civil|civil|مدني
+813|después de|après|بعد
+816|delito|crime|جريمة
+818|conducir|conduire|يقود
+824|adivinar|deviner|يخمن
+830|campo|champ|حقل
+832|discutir|se disputer|يتجادل
+835|llevar|porter|يحمل
+836|otra vez|encore|مرة أخرى
+837|claro|clair|واضح
+856|existir|exister|يوجد
+865|atrapar|attraper|يمسك
+868|solo|seul|وحيد
+880|pizarra|tableau|سبورة
+882|local|local|محلي
+885|adulto|adulte|بالغ
+893|arriba|au-dessus|فوق
+899|suelo|sol|أرضية
+902|unidad|unité|وحدة
+905|disparo|tir|طلقة
+907|cantar|chanter|يغني
+909|hilo de tejer|fil à tricoter|غزل
+912|puntuación|score|نتيجة
+915|terreno|site|موقع
+924|disparar|tirer|يسدد
+927|escena|scène|مشهد
+936|seguro|sûr|آمن
+942|seguro|certain|متأكد
+946|ofrecer|offrir|يعرض
+951|ellos|ils|هم
+953|demostrar|prouver|يثبت
+957|planta|plante|نبات
+958|aprobar, pasar|réussir, passer|ينجح
+959|fiesta|fête|حفلة
+960|clase, tipo|sorte|نوع
+971|buscar|chercher|يسعى
+973|tarea|tâche|مهمة
+982|deseo|souhait|أمنية
+983|llevar puesto|porter|يرتدي
+985|pronto|bientôt|قريبا
+986|paso|pas|خطوة
+987|pared|mur|جدار
+988|roca|rocher|صخرة
+990|verdadero|vrai|صحيح
+992|tal|tel|مثل هذا
+1005|hablar|parler|يتحدث
+1008|podría|pourrait|قد
+1009|los, a ellos|les|إياهم
+1010|hacer zoom|zoomer|يكبر الصورة
+1012|lado|côté|جانب
+1016|vender|vendre|يبيع
+1017|sacudir|secouer|يهز
+1018|compartir|partager|يشارك
+1031|otro|autre|آخر
+1038|entonces|alors|ثم
+1046|a quién|à qui|لمن
+1059|ese, eso|cela|ذلك
+1060|tamaño|taille|حجم
+1061|algo de|quelque|بعض
+1063|sonido|son|صوت
+1065|siete|sept|سبعة
+1069|parte|partie|جزء
+1070|tirar|tirer|يسحب
+1071|bastante|assez|تماما
+1073|rico|riche|غني
+1074|radio|radio|راديو
+1076|tipo|type|طراز
+1086|piel|peau|بشرة
+1087|sentido|sens|حاسة
+1091|elegir|choisir|يختار
+1094|contar|raconter|يخبر
+1103|listo|prêt|جاهز
+1106|mismo|même|نفس
+1107|guardar|enregistrer|يحفظ
+1109|jugar|jouer|يلعب
+1111|alcanzar|atteindre|يصل
+1112|pueblo|ville|بلدة
+1118|dueño|propriétaire|مالك
+1122|prueba|test|اختبار
+1127|esperar|attendre|ينتظر
+1128|caminar|marcher|يمشي
+1131|tu|ton|خاصتك
+1133|empujar|pousser|يدفع
+1136|papel|rôle|دور
+1137|qué|quoi|ماذا
+1140|carretera|route|طريق
+1141|norte|nord|شمال
+1143|enviar|envoyer|يرسل
+1144|descanso|repos|راحة
+1147|leer|lire|يقرأ
+1149|subir|monter|يرتفع
+1155|esposa|épouse|زوجة
+1157|terminado|fini|انتهى
+1159|gama|gamme|نطاق
+1166|plan|plan|خطة
+1168|punto|point|نقطة
+1172|tasa|taux|معدل
+1177|ancho|large|عريض
+1188|modelo|modèle|نموذج
+1190|parecer|sembler|يبدو
+1195|energía|puissance|طاقة
+1197|real|réel|حقيقي
+1200|quedarse|rester|يبقى
+1205|con|avec|مع
+1216|sobre|sur|على
+1220|señal|panneau|علامة
+1222|levantar|lever|يرفع
+1223|oeste|ouest|غرب
+1227|voto|vote|تصويت
+1228|girar|tourner|ينعطف
+1231|cuándo|quand|متى
+1232|a menudo|souvent|غالبا
+1233|pedir|commander|يطلب
+1235|este, esto|ceci|هذا
+1243|pobre|pauvre|فقير
+1245|querer|vouloir|يريد
+1257|página|page|صفحة
+1258|término|terme|مصطلح
+1263|sonrisa|sourire|ابتسامة
+1267|asiento|siège|مقعد
+1268|tomar|prendre|يأخذ
+1269|bien|bien|جيدا
+1271|desde|depuis|منذ
+1272|carrera|course|سباق
+1274|parar|arrêter|يوقف
+1275|tender a|avoir tendance|يميل
+1277|regla|règle|قاعدة
+1280|mostrar|montrer|يعرض
+1282|película|film|فيلم
+1287|servir|servir|يقدم
+1295|patio|cour|فناء

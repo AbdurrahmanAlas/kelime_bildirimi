@@ -1,0 +1,215 @@
+5286|ejército|armée|جيش
+5287|arrestar|arrêter|يعتقل
+5288|asistir|assister à|يحضر
+5289|hornear|cuire au four|يخبز
+5290|ladrar|aboyer|ينبح
+5291|batalla|bataille|معركة
+5292|hora de dormir|heure du coucher|وقت النوم
+5293|pertenecer|appartenir|ينتمي
+5294|por debajo de|au-dessous de|أدنى من
+5295|al lado de|à côté de|بجانب
+5296|además|en outre|علاوة على ذلك
+5297|papelera|poubelle|صندوق القمامة
+5298|morder|mordre|يعض
+5299|culpar|blâmer|يلوم
+5300|soplar|souffler|ينفخ
+5301|hervir|bouillir|يغلي
+5302|pedir prestado|emprunter|يستعير
+5303|molestar|déranger|يزعج
+5304|freno|frein|فرامل
+5305|burbuja|bulle|فقاعة
+5306|quemar|brûler|يحترق
+5307|enterrar|enterrer|يدفن
+5308|calendario|calendrier|تقويم
+5309|canal|canal|قناة
+5310|cancelar|annuler|يلغي
+5311|capitán|capitaine|قبطان
+5312|celebrar|célébrer|يحتفل
+5313|cadena|chaîne|سلسلة
+5314|charlar|bavarder|يدردش
+5315|vitorear|acclamer|يهتف
+5316|pecho|poitrine|صدر
+5317|masticar|mâcher|يمضغ
+5318|barbilla|menton|ذقن
+5319|patata frita|chips|رقائق البطاطس
+5320|coro|chorale|جوقة
+5321|picar|hacher|يقطع قطعا
+5322|cigarrillo|cigarette|سيجارة
+5323|aplaudir|applaudir|يصفق
+5324|arcilla|argile|طين
+5325|escalar|escalader|يصعد
+5326|tela|tissu|قماش
+5327|carbón|charbon|فحم
+5328|quejarse|se plaindre|يشتكي
+5329|completar|compléter|يكمل
+5330|conectar|relier|يربط
+5331|cordón|cordon|حبل سميك
+5332|disfraz|déguisement|زي تنكري
+5333|grieta|fissure|شق
+5334|artesanía|artisanat|حرفة يدوية
+5335|choque|collision|تصادم
+5336|gatear|ramper|يزحف
+5337|loco|fou|مجنون
+5338|cruzar|traverser|يعبر
+5339|aplastar|écraser|يسحق
+5340|cura|remède|علاج
+5341|rizado|bouclé|مجعد
+5342|cojín|coussin|مسند
+5343|atreverse|oser|يجرؤ
+5344|sordo|sourd|أصم
+5345|querido|cher|عزيز
+5346|decorar|décorer|يزين
+5347|entregar|livrer|يسلم
+5348|merecer|mériter|يستحق
+5349|destruir|détruire|يدمر
+5350|marcar|composer (un numéro)|يطلب رقما
+5351|cavar|creuser|يحفر
+5352|mugre|saleté|قذارة
+5353|desaparecer|disparaître|يختفي
+5354|zambullirse|plonger|يغوص
+5355|mareado|étourdi|دائخ
+5356|donar|faire un don|يتبرع
+5357|duda|doute|شك
+5358|docena|douzaine|دزينة
+5359|arrastrar|traîner|يسحب على الأرض
+5360|escurrir|égoutter|يصفي
+5361|aliño|vinaigrette|تتبيلة السلطة
+5362|gotear|goutter|يقطر
+5363|ahogarse|se noyer|يغرق
+5364|borracho|ivre|سكران
+5365|romo, apagado|terne|باهت
+5366|vertedero|décharge|مكب النفايات
+5367|ganar dinero|gagner de l'argent|يكسب
+5368|entretener|divertir|يسلي
+5369|escapar|s'échapper|يهرب
+5370|explorar|explorer|يستكشف
+5371|expresar|exprimer|يعبر
+5372|extra|supplémentaire|إضافي
+5373|tejido|étoffe|نسيج
+5374|falso|faux, contrefait|مزيف
+5375|falso, incorrecto|faux|خاطئ
+5376|banquete|festin|وليمة
+5377|femenino, hembra|féminin|أنثى
+5378|ir a buscar|aller chercher|يحضر الشيء
+5379|arreglar|arranger|يصلح
+5380|llama|flamme|لهب
+5381|flash|flash|وميض الكاميرا
+5382|sabor|saveur|نكهة
+5383|flotar|flotter|يطفو
+5384|doblar|plier|يطوي
+5385|tonto|idiot|أحمق
+5386|prohibir|interdire|يحرم
+5387|para siempre|pour toujours|إلى الأبد
+5388|perdonar|pardonner|يسامح
+5389|marco|cadre|إطار
+5390|congelarse|geler|يتجمد
+5391|asustar|effrayer|يخيف
+5392|congelado|gelé|مجمد
+5393|diversión|amusement|مرح
+5394|funeral|funérailles|جنازة
+5395|desperdicios|déchets|نفايات
+5396|reunir|rassembler|يجمع شيئا
+5397|marcha, engranaje|vitesse (mécanique)|ترس
+5398|agarrar|saisir|يختطف
+5399|abuelita|mamie|تيتا
+5400|saludar|saluer|يحيي
+5401|comestibles|produits d'épicerie|بقالة
+5402|martillo|marteau|مطرقة
+5403|sanar|guérir|يشفى
+5404|montón|tas|كومة
+5405|talón|talon|كعب
+5406|esconderse|se cacher|يختبئ
+5407|caminata|randonnée|نزهة في الطبيعة
+5408|alquilar|louer|يستأجر
+5409|gancho|crochet|خطاف
+5410|abrazar|serrer dans ses bras|يعانق
+5411|cazar|chasser|يصطاد
+5412|hacer daño|faire mal|يؤلم
+5413|enfermo|malade|مريض
+5414|pulgada|pouce (mesure)|بوصة
+5415|insulto|insulte|إهانة
+5416|inventar|inventer|يخترع
+5417|cárcel|geôle|حبس
+5418|tarro|bocal|برطمان
+5419|mandíbula|mâchoire|فك
+5420|gelatina|gelée|هلام
+5421|riñón|rein|كلية
+5422|nudo|nœud|عقدة
+5423|carril|voie|حارة الطريق
+5424|regazo|genoux (giron)|حجر
+5425|césped|pelouse|مرجة
+5426|fuga|fuite|تسرب
+5427|apoyarse|s'appuyer|يتكئ
+5428|prestar|prêter|يعير
+5429|lente|lentille|عدسة
+5430|mentiroso|menteur|كذاب
+5431|tapa|couvercle|غطاء
+5432|alzar|hisser|يرفع ثقلا
+5433|líquido|liquide|سائل
+5434|basura en la calle|détritus|مهملات
+5435|carga|charge|حمولة
+5436|hogaza|miche|رغيف
+5437|flojo|lâche|رخو
+5438|camión|camion|لوري
+5439|leal|loyal|وفي
+5440|correo|courrier|بريد
+5441|masculino, macho|masculin|ذكر
+5442|modales|manière|سلوك
+5443|casarse|se marier|يتزوج
+5444|máscara|masque|قناع
+5445|maestro|maître|معلم حرفة
+5446|derretirse|fondre|يذوب
+5447|remendar|raccommoder|يرقع
+5448|desorden|désordre|فوضى
+5449|ministro|ministre|وزير
+5450|menos|moins|ناقص
+5451|mezcla|mélange|خليط
+5452|húmedo|humide|رطب
+5453|motor|moteur|محرك
+5454|taza grande|grande tasse|كوب كبير
+5455|asesinato|meurtre|جريمة قتل
+5456|músculo|muscle|عضلة
+5457|misterio|mystère|لغز
+5458|clavo, uña|clou, ongle|مسمار
+5459|servilleta|serviette de table|منديل المائدة
+5460|marina de guerra|marine|البحرية
+5461|nervio|nerf|عصب
+5462|red|filet|شبكة
+5463|apodo|surnom|لقب
+5464|en ninguna parte|nulle part|لا مكان
+5465|obedecer|obéir|يطيع
+5466|ofender|offenser|يسيء
+5467|operar, manejar|faire fonctionner|يشغل
+5468|enfrente|en face|مقابل
+5469|órgano|organe|عضو
+5470|organizar|organiser|ينظم
+5471|conjunto de ropa|tenue|هندام
+5472|ovalado|ovale|بيضاوي
+5473|deber (dinero)|devoir (de l'argent)|يدين
+5474|ritmo, paso|allure|وتيرة
+5475|remo|pagaie|مجداف
+5476|pánico|panique|ذعر
+5477|pantalones|pantalon|سروال
+5478|paquete|paquet|رزمة
+5479|perdón|pardon|عفوا
+5480|pasaje|passage|معبر
+5481|pasión|passion|شغف
+5482|dar palmaditas|tapoter|يربت
+5483|parche|pièce (rustine)|رقعة
+5484|hacer una pausa|faire une pause|استراحة مؤقتة
+5485|perla|perle|لؤلؤة
+5486|pelar|éplucher|يقشر
+5487|pila, montón|pile|ركام
+5488|pilar|pilier|عمود
+5489|tubería|tuyau|ماسورة
+5490|lástima|pitié|شفقة
+5491|poste|poteau|قائم
+5492|pulir|polir|يلمع
+5493|poni|poney|مهر قزم
+5494|estallar|éclater|يفرقع
+5495|porche|porche|سقيفة المدخل
+5496|servir (líquido)|verser|يسكب
+5497|polvo|poudre|مسحوق
+5498|elogiar|louer (complimenter)|يمدح
+5499|rezar|prier|يصلي
+5500|oración|prière|دعاء

@@ -1,0 +1,211 @@
+7486|violonchelo|violoncelle|تشيلو
+7487|clarinete|clarinette|كلارينيت
+7488|saxofón|saxophone|ساكسفون
+7489|arpa|harpe|قيثارة
+7490|acordeón|accordéon|أكورديون
+7491|banyo (instrumento)|banjo|بانجو
+7492|ukelele|ukulélé|يوكوليلي
+7493|trombón|trombone|ترومبون
+7494|oboe|hautbois|أوبوا
+7495|armónica|harmonica|هارمونيكا
+7496|director de orquesta|chef d'orchestre|قائد الأوركسترا
+7497|solista|soliste|عازف منفرد
+7498|letra de canción|paroles|كلمات الأغنية
+7499|melodía|mélodie|لحن عذب
+7500|ritmo|rythme|إيقاع
+7501|estribillo|refrain|لازمة الأغنية
+7502|balada|ballade|قصيدة غنائية
+7503|ópera|opéra|أوبرا
+7504|sinfonía|symphonie|سيمفونية
+7505|sonata|sonate|سوناتا
+7506|jazz|jazz|موسيقى الجاز
+7507|rap|rap|موسيقى الراب
+7508|nana|berceuse|تهويدة
+7509|banda sonora|bande originale|موسيقى تصويرية
+7510|amplificador|amplificateur|مضخم الصوت
+7511|disco de vinilo|disque vinyle|أسطوانة
+7512|lista de reproducción|liste de lecture|قائمة التشغيل
+7513|bis|rappel|إعادة العزف
+7514|aplauso|applaudissements|تصفيق
+7515|ensayo|répétition|تمرين مسرحي
+7516|entre bastidores|les coulisses|خلف الكواليس
+7517|foco|projecteur|ضوء مسرحي
+7518|batidor de varillas|fouet de cuisine|خفاقة
+7519|cucharón|louche|مغرفة الحساء
+7520|colador|passoire|مصفاة
+7521|rallador|râpe|مبشرة
+7522|pelador|éplucheur|مقشرة
+7523|rodillo de cocina|rouleau à pâtisserie|نشابة العجين
+7524|tabla de cortar|planche à découper|لوح التقطيع
+7525|taza medidora|verre doseur|كوب القياس
+7526|bandeja de horno|plaque de cuisson|صينية الفرن
+7527|cazuela|cocotte|طاجن
+7528|cazo|casserole|قدر صغير
+7529|sartén para freír|poêle à frire|مقلاة القلي
+7530|olla a presión|autocuiseur|قدر الضغط
+7531|cocer a fuego lento|mijoter|يطهو على نار هادئة
+7532|saltear|faire sauter|يشوح
+7533|marinar|mariner|ينقع بالتتبيلة
+7534|freír|frire|يقلي
+7535|escalfar|pocher|يسلق البيض
+7536|amasar|pétrir|يعجن
+7537|cortar en dados|couper en dés|يقطع مكعبات
+7538|picar fino|émincer|يفرم
+7539|rallar|râper|يبشر
+7540|glasear|glacer|يلمع بالسكر
+7541|adornar un plato|garnir|يزين الطبق
+7542|condimento|assaisonnement|مزيج البهارات
+7543|caldo|bouillon|مرق
+7544|salsa de carne|jus de viande|مرقة اللحم
+7545|bollería|viennoiserie|معجنات
+7546|tartaleta|tartelette|تارت
+7547|natillas|crème anglaise|مهلبية
+7548|caramelo líquido|caramel|كراميل
+7549|merengue|meringue|مرنغ
+7550|sorbete|sorbet|سوربيه
+7551|trufa|truffe|كمأة
+7552|brownie|brownie|براوني
+7553|magdalena decorada|cupcake|كب كيك
+7554|rosquilla|beignet|دونات
+7555|baguette|baguette|خبز باغيت
+7556|bagel|bagel|خبز البيغل
+7557|tortilla de maíz|tortilla|تورتيلا
+7558|pan de pita|pain pita|خبز الشامي
+7559|pan plano|pain plat|خبز رقيق
+7560|cuscús|couscous|كسكس
+7561|risotto|risotto|ريزوتو
+7562|sushi|sushi|سوشي
+7563|kebab|kebab|كباب
+7564|falafel|falafel|فلافل
+7565|hummus|houmous|حمص بالطحينة
+7566|curry|curry|كاري
+7567|tofu|tofu|توفو
+7568|quinoa|quinoa|كينوا
+7569|lenteja|lentille|عدس
+7570|garbanzo|pois chiche|حمص حب
+7571|gachas de avena|porridge|عصيدة الشوفان
+7572|granola|granola|غرانولا
+7959|Afganistán|Afghanistan|أفغانستان
+7960|Albania|Albanie|ألبانيا
+7961|Argelia|Algérie|الجزائر
+7962|Argentina|Argentine|الأرجنتين
+7963|Armenia|Arménie|أرمينيا
+7964|Australia|Australie|أستراليا
+7965|Austria|Autriche|النمسا
+7966|Azerbaiyán|Azerbaïdjan|أذربيجان
+7967|Bangladés|Bangladesh|بنغلاديش
+7968|Bielorrusia|Biélorussie|بيلاروسيا
+7969|Bélgica|Belgique|بلجيكا
+7970|Bolivia|Bolivie|بوليفيا
+7971|Bosnia|Bosnie|البوسنة
+7972|Brasil|Brésil|البرازيل
+7973|Bulgaria|Bulgarie|بلغاريا
+7974|Camboya|Cambodge|كمبوديا
+7975|Camerún|Cameroun|الكاميرون
+7976|Canadá|Canada|كندا
+7977|Chile|Chili|تشيلي
+7978|China|Chine|الصين
+7979|Colombia|Colombie|كولومبيا
+7980|Croacia|Croatie|كرواتيا
+7981|Cuba|Cuba|كوبا
+7982|Chipre|Chypre|قبرص
+7983|Chequia|Tchéquie|التشيك
+7984|Dinamarca|Danemark|الدنمارك
+7985|Ecuador|Équateur|الإكوادور
+7986|Egipto|Égypte|مصر
+7987|Estonia|Estonie|إستونيا
+7988|Etiopía|Éthiopie|إثيوبيا
+7989|Finlandia|Finlande|فنلندا
+7990|Francia|France|فرنسا
+7991|Georgia|Géorgie|جورجيا
+7992|Alemania|Allemagne|ألمانيا
+7993|Ghana|Ghana|غانا
+7994|Grecia|Grèce|اليونان
+7995|Hungría|Hongrie|المجر
+7996|Islandia|Islande|أيسلندا
+7997|India|Inde|الهند
+7998|Indonesia|Indonésie|إندونيسيا
+7999|Irán|Iran|إيران
+8000|Irak|Irak|العراق
+8001|Irlanda|Irlande|أيرلندا
+8002|Israel|Israël|إسرائيل
+8003|Italia|Italie|إيطاليا
+8004|Japón|Japon|اليابان
+8005|Jordania|Jordanie|الأردن
+8006|Kazajistán|Kazakhstan|كازاخستان
+8007|Kenia|Kenya|كينيا
+8008|Corea|Corée|كوريا
+8009|Kuwait|Koweït|الكويت
+8010|Letonia|Lettonie|لاتفيا
+8011|Líbano|Liban|لبنان
+8012|Libia|Libye|ليبيا
+8013|Lituania|Lituanie|ليتوانيا
+8014|Luxemburgo|Luxembourg|لوكسمبورغ
+8015|Malasia|Malaisie|ماليزيا
+8016|México|Mexique|المكسيك
+8017|Moldavia|Moldavie|مولدوفا
+8018|Mongolia|Mongolie|منغوليا
+8019|Marruecos|Maroc|المغرب
+8020|Nepal|Népal|نيبال
+8021|Países Bajos|Pays-Bas|هولندا
+8022|Nueva Zelanda|Nouvelle-Zélande|نيوزيلندا
+8023|Nigeria|Nigeria|نيجيريا
+8024|Noruega|Norvège|النرويج
+8025|Pakistán|Pakistan|باكستان
+8026|Palestina|Palestine|فلسطين
+8027|Perú|Pérou|بيرو
+8028|Filipinas|Philippines|الفلبين
+8029|Polonia|Pologne|بولندا
+8030|Portugal|Portugal|البرتغال
+8031|Catar|Qatar|قطر
+8032|Rumanía|Roumanie|رومانيا
+8033|Rusia|Russie|روسيا
+8034|Arabia Saudí|Arabie saoudite|المملكة العربية السعودية
+8035|Serbia|Serbie|صربيا
+8036|Singapur|Singapour|سنغافورة
+8037|Eslovaquia|Slovaquie|سلوفاكيا
+8038|Eslovenia|Slovénie|سلوفينيا
+8039|Somalia|Somalie|الصومال
+8040|Sudáfrica|Afrique du Sud|جنوب أفريقيا
+8041|España|Espagne|إسبانيا
+8042|Suecia|Suède|السويد
+8043|Suiza|Suisse|سويسرا
+8044|Siria|Syrie|سوريا
+8045|Tailandia|Thaïlande|تايلاند
+8046|Túnez|Tunisie|تونس
+8047|Ucrania|Ukraine|أوكرانيا
+8048|Reino Unido|Royaume-Uni|المملكة المتحدة
+8049|Estados Unidos|États-Unis|الولايات المتحدة
+8050|Uruguay|Uruguay|أوروغواي
+8051|Uzbekistán|Ouzbékistan|أوزبكستان
+8052|Venezuela|Venezuela|فنزويلا
+8053|Vietnam|Viêt Nam|فيتنام
+8054|Yemen|Yémen|اليمن
+8055|turco|turc|التركية
+8056|inglés|anglais|الإنجليزية
+8057|alemán|allemand|الألمانية
+8058|francés|français|الفرنسية
+8059|español|espagnol|الإسبانية
+8060|italiano|italien|الإيطالية
+8061|ruso|russe|الروسية
+8062|chino|chinois|الصينية
+8063|japonés|japonais|اليابانية
+8064|coreano|coréen|الكورية
+8065|árabe|arabe|العربية
+8066|griego|grec|اليونانية
+8067|neerlandés|néerlandais|الهولندية
+8068|sueco|suédois|السويدية
+8069|portugués|portugais|البرتغالية
+8070|persa|persan|الفارسية
+8071|hindi|hindi|الهندية
+8072|hebreo|hébreu|العبرية
+8073|noruego|norvégien|النرويجية
+8074|danés|danois|الدنماركية
+8075|finés|finnois|الفنلندية
+8076|húngaro|hongrois|المجرية
+8077|checo|tchèque|التشيكية
+8078|rumano|roumain|الرومانية
+8079|búlgaro|bulgare|البلغارية
+8080|ucraniano|ukrainien|الأوكرانية
+8081|albanés|albanais|الألبانية
+8082|kurdo|kurde|الكردية

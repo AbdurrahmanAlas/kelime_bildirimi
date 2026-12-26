@@ -1,0 +1,195 @@
+5501|apretar|presser|يكبس
+5502|fingir|faire semblant|يتظاهر
+5503|pronunciar|prononcer|ينطق
+5504|prueba|preuve|برهان
+5505|taberna|pub|حانة شعبية
+5506|pudin|pudding|بودينغ
+5507|charco|flaque|بركة ماء
+5508|bomba|pompe|مضخة
+5509|dar un puñetazo|donner un coup de poing|يلكم
+5510|castigar|punir|يعاقب
+5511|pupila|pupille|بؤبؤ العين
+5512|marioneta|marionnette|دمية متحركة
+5513|riña|querelle|شجار
+5514|cuarto|quart|ربع
+5515|rápido|rapide|سريع الإنجاز
+5516|cita textual|citation|اقتباس
+5517|trapo|chiffon|خرقة
+5518|barandilla|garde-corps|درابزين
+5519|rampa|rampe|منحدر صعود
+5520|sarpullido|éruption cutanée|طفح جلدي
+5521|trasero|arrière|خلفي
+5522|reciclar|recycler|يعيد التدوير
+5523|rehusar|refuser|يرفض
+5524|recordar a alguien|rappeler|يذكر
+5525|reparar|réparer|يرمم
+5526|repetir|répéter|يكرر
+5527|rescatar|secourir|ينقذ
+5528|recompensa|récompense|مكافأة
+5529|rima|rime|قافية
+5530|costilla|côte (os)|ضلع
+5531|cinta, lazo|ruban|شريطة
+5532|adivinanza|devinette|أحجية
+5533|disturbio|émeute|شغب
+5534|asar|rôtir|يشوي في الفرن
+5535|robar|cambrioler, voler|يسرق
+5536|rodar|rouler|يتدحرج
+5537|pudrirse|pourrir|يتعفن
+5538|fila|rangée|صف مقاعد
+5539|real (de la realeza)|royal|ملكي
+5540|frotar|frotter|يفرك
+5541|ruina|ruine|خرابة
+5542|prisa|hâte|عجلة وتسرع
+5543|óxido|rouille|صدأ
+5544|saco|sac (grand)|كيس كبير
+5545|sagrado|sacré|مقدس
+5546|silla de montar|selle|سرج
+5547|vela (de barco)|voile|شراع
+5548|muestra|échantillon|عينة
+5549|sandalia|sandale|نعل
+5550|platillo|soucoupe|صحن الفنجان
+5551|sierra|scie|منشار
+5552|balanza|balance|ميزان
+5553|cicatriz|cicatrice|ندبة
+5554|espantar|faire peur|يرعب
+5555|aroma|parfum, senteur|شذا
+5556|regañar|gronder|يوبخ
+5557|cucharón, pala|pelle doseuse|مغرفة
+5558|rascar|gratter|يخدش
+5559|chillar|hurler|يصيح
+5560|tornillo|vis|برغي
+5561|apoderarse|s'emparer|يقبض على
+5562|sirviente|serviteur|خادم
+5563|establecerse|s'installer|يستقر
+5564|coser|coudre|يخيط
+5565|sombra|ombre (abri du soleil)|فيء
+5566|vergüenza|honte|خزي
+5567|afeitarse|se raser|يحلق ذقنه
+5568|cobertizo|remise|سقيفة الحديقة
+5569|sábana|drap|ملاءة
+5570|refugio|abri|مأوى
+5571|tiritar|grelotter|يرتجف
+5572|vocear|crier fort|ينادي بصوت عال
+5573|pala|pelle|مجرفة
+5574|encoger|rétrécir|ينكمش
+5575|suspirar|soupirer|يتنهد
+5576|sorbo|gorgée|رشفة
+5577|señor (tratamiento)|monsieur|يا سيدي
+5578|patinar|patiner|يتزلج على الزلاجات
+5579|esquiar|skier|يمارس التزلج
+5580|saltarse|sauter (omettre)|يتخطى
+5581|bofetada|gifle|صفعة
+5582|manga|manche|كم
+5583|rebanada|tranche|شريحة
+5584|deslizarse|glisser|ينزلق
+5585|resbalar|déraper|يزل
+5586|ladera|pente|سفح
+5587|destrozar|fracasser|يحطم
+5588|percibir el olor|flairer|يستنشق
+5589|estornudar|éternuer|يعطس
+5590|roncar|ronfler|يشخر
+5591|sollozar|sangloter|ينتحب
+5592|tierra, suelo|sol (terre)|تربة
+5593|resolver|résoudre|يحل
+5594|dolorido|endolori|ملتهب ومؤلم
+5595|pena|chagrin|أسى
+5596|alma|âme|روح
+5597|de repuesto|de rechange|احتياطي
+5598|chispa|étincelle|شرارة
+5599|deletrear|épeler|يتهجى
+5600|derramar|renverser|يريق
+5601|hacer girar|faire tourner|يدير
+5602|escupir|cracher|يبصق
+5603|salpicar|éclabousser|يرش بقوة
+5604|partir, dividir|fendre, diviser|يشق
+5605|estropear|gâcher|يفسد
+5606|esponja|éponge|إسفنجة
+5607|rociar|vaporiser|يبخ
+5608|untar|étaler|يدهن الخبز
+5609|exprimir|presser fort|يعصر
+5610|mancha|tache (salissure)|لطخة
+5611|sello|timbre|طابع بريد
+5612|mirar fijamente|fixer du regard|يحدق
+5613|vapor|vapeur|بخار
+5614|empinado|raide|شديد الانحدار
+5615|tallo|tige|ساق النبات
+5616|estofado|ragoût|يخنة
+5617|picar (insecto)|piquer|يلسع
+5618|remover|remuer|يقلب
+5619|correa|sangle|سير
+5620|pajita|paille|قشة الشرب
+5621|estirarse|s'étirer|يتمدد
+5622|huelga|grève|إضراب
+5623|cordel|ficelle|خيط متين
+5624|raya|rayure|خط مخطط
+5625|luz del sol|lumière du soleil|أشعة الشمس
+5626|cena ligera|souper|عشاء خفيف
+5627|rodear|entourer|يحيط
+5628|tragar|avaler|يبلع
+5629|pantano|marécage|مستنقع
+5630|jurar|jurer|يقسم
+5631|sudor|sueur|عرق
+5632|barrer|balayer|يكنس
+5633|hincharse|gonfler|يتورم
+5634|columpio|balançoire|أرجوحة
+5635|tableta|tablette|جهاز لوحي
+5636|alquitrán|goudron|قطران
+5637|gusto|goût|مذاق
+5638|lágrima|larme|دمعة
+5639|burlarse|taquiner|يمازح
+5640|sed|soif|عطش
+5641|espina|épine|شوكة
+5642|garganta|gorge|حلق
+5643|hacer cosquillas|chatouiller|يدغدغ
+5644|marea|marée|المد والجزر
+5645|apretado|serré|محكم
+5646|azulejo|carreau|بلاطة
+5647|lata|boîte en fer|علبة معدنية
+5648|cansar|fatiguer|يتعب
+5649|dedo del pie|orteil|إصبع القدم
+5650|tumba|tombeau|ضريح
+5651|linterna|lampe torche|كشاف يدوي
+5652|rastro, pista|trace|أثر
+5653|trampa|piège|فخ
+5654|bandeja|plateau (de service)|صينية
+5655|tesoro|trésor|كنز
+5656|temblar|trembler|يرتعش
+5657|truco|tour, astuce|خدعة
+5658|tina|bac, cuve|طست
+5659|melodía|air (musique)|لحن
+5660|retorcer|tordre|يلوي
+5661|juez de silla|arbitre de tennis|حكم التنس
+5662|injusto|injuste|غير عادل
+5663|infeliz|malheureux|تعيس
+5664|disgustado|contrarié|منزعج
+5665|jarrón|vase|مزهرية
+5666|velo|voile (tissu)|حجاب
+5667|vena|veine|وريد
+5668|verso|vers|بيت شعر
+5669|chaleco|gilet|صدرية
+5670|chalé|villa|فيلا
+5671|vocal|voyelle|حرف علة
+5672|cintura|taille|خصر
+5673|despertar a alguien|réveiller|يوقظ
+5674|vagar|errer|يتجول
+5675|advertir|avertir|يحذر
+5676|cera|cire|شمع
+5677|tejer|tisser|ينسج
+5678|mala hierba|mauvaise herbe|عشب ضار
+5679|llorar a lágrima viva|sangloter fort|يجهش بالبكاء
+5680|pesar|peser|يزن
+5681|trigo|blé|قمح
+5682|látigo|fouet|سوط
+5683|susurrar|chuchoter|يهمس
+5684|silbato|sifflet|صفارة
+5685|viuda|veuve|أرملة
+5686|anchura|largeur|عرض
+5687|guiñar|faire un clin d'œil|يغمز
+5688|limpiar con un trapo|essuyer|يمسح
+5689|sabiduría|sagesse|حكمة
+5690|bruja|sorcière|ساحرة
+5691|envolver un regalo|envelopper|يلف
+5692|restos del naufragio|épave|حطام
+5693|muñeca (mano)|poignet|معصم
+5694|bostezar|bâiller|يتثاءب
+5695|gritar con rabia|vociférer|يزعق

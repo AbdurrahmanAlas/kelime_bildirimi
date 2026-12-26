@@ -1,0 +1,203 @@
+3071|llevar|porter|يحمل
+3072|atrapar|attraper|يلتقط
+3073|trepar|grimper|يتسلق
+3074|coleccionar|collectionner|يجمع
+3075|contar|compter|يحصي
+3076|cortar|couper|يقطع
+3077|decidir|décider|يقرر
+3078|dibujar|dessiner|يرسم
+3079|soñar|rêver|يحلم
+3080|conducir|conduire|يقود السيارة
+3081|sentir|ressentir|يشعر
+3082|llenar|remplir|يملأ
+3083|volar|voler|يطير
+3084|esconder|cacher|يخفي
+3085|esperar, tener esperanza|espérer|يأمل
+3086|brincar|bondir|يقفز
+3087|patear|donner un coup de pied|يركل
+3088|besar|embrasser|يقبل
+3089|llamar a la puerta|frapper à la porte|يطرق
+3090|levantar|soulever|يرفع
+3091|cuidar|s'occuper de|يعتني
+3092|mezclar|mélanger|يخلط
+3093|mudarse, moverse|déménager, bouger|ينتقل
+3094|necesitar|avoir besoin de|يحتاج
+3095|pedir|commander|يطلب
+3096|hacer la maleta|faire sa valise|يحزم
+3097|pintar|peindre|يدهن
+3098|pasar|passer|يمرر
+3099|recoger|aller chercher|يلتقط
+3100|verter|verser|يصب
+3101|presionar|appuyer|يضغط
+3102|jalar|tirer|يجر
+3103|empujar|pousser|يدفع
+3104|poner|mettre|يضع
+3105|alcanzar|atteindre|يبلغ
+3106|descansar|se reposer|يستريح
+3107|montar|monter|يمتطي
+3108|sonar|sonner|يرن
+3109|elevarse|se lever|يشرق
+3110|ahorrar|économiser|يدخر
+3111|gritar|crier|يصرخ
+3112|enseñar, mostrar|montrer|يري
+3113|cerrar|fermer|يقفل
+3114|firmar|signer|يوقع
+3115|oler|sentir une odeur|يشم
+3116|sonreír|sourire|يبتسم
+3117|estornudar|éternuer|يعطس
+3118|gastar|dépenser|ينفق
+3119|detenerse|s'arrêter|يتوقف
+3120|probar|goûter|يتذوق
+3121|tocar|toucher|يلمس
+3122|viajar|voyager|يسافر
+3123|dar la vuelta|tourner|يدور
+3124|despertar|se réveiller|يصحو
+3125|vestir|porter|يلبس
+3126|preocuparse|s'inquiéter|يقلق
+3127|envolver|emballer|يغلف
+3128|enfadado|en colère|غاضب
+3129|asustado|effrayé|خائف
+3130|despierto|éveillé|مستيقظ
+3131|brillante|lumineux|ساطع
+3132|roto|cassé|مكسور
+3133|cuidadoso|prudent|حذر
+3134|listo, inteligente|malin|ذكي
+3135|nublado|nuageux|غائم
+3136|fresco|frais|منعش
+3137|abarrotado|bondé|مزدحم
+3138|seco|sec|جاف
+3139|emocionado|excité|متحمس
+3140|famoso|célèbre|مشهور
+3141|gordo|gros|سمين
+3142|fresco|frais|طازج
+3143|amistoso|amical|ودود
+3144|ruidoso (alto)|fort|عالي الصوت
+3145|afortunado|chanceux|محظوظ
+3146|estrecho|étroit|ضيق
+3147|nervioso|nerveux|متوتر
+3148|ruidoso|bruyant|صاخب
+3149|tranquilo|calme|هادئ
+3150|maduro|mûr|ناضج
+3151|áspero|rugueux|خشن
+3152|redondo|rond|دائري
+3153|afilado|tranchant|حاد
+3154|silencioso|silencieux|صامت
+3155|delgado|mince|رشيق
+3156|liso|lisse|أملس
+3157|blando|doux, mou|ناعم
+3158|agrio|aigre|حامض
+3159|dulce|sucré|حلو
+3160|ordenado|bien rangé|مرتب
+3161|diminuto|minuscule|متناهي الصغر
+3162|feo|laid|قبيح
+3163|tibio, cálido|chaud, tiède|دافئ
+3164|débil|faible|ضعيف
+3165|mojado|mouillé|مبلل
+3166|salvaje|sauvage|بري
+3167|accidente|accident|حادث
+3168|alarma|alarme|إنذار
+3169|aniversario|anniversaire|ذكرى سنوية
+3170|cita|rendez-vous|موعد
+3171|llegada|arrivée|وصول
+3172|nacimiento|naissance|ولادة
+3173|fondo|fond|قاع
+3174|respiración|souffle|نفس
+3175|campamento|camp|مخيم
+3176|vela|bougie|شمعة
+3177|dinero en efectivo|espèces|نقد
+3178|castillo|château|قلعة
+3179|cueva|grotte|كهف
+3180|círculo|cercle|دائرة
+3181|moneda|pièce de monnaie|قطعة نقدية
+3182|concurso|concours|مسابقة
+3183|copia|copie|نسخة
+3184|casita de campo|chaumière|بيت ريفي
+3185|multitud|foule|حشد
+3186|costumbre|coutume|عادة
+3187|peligro|danger|خطر
+3188|fecha|date|تاريخ
+3189|dentista|dentiste|طبيب أسنان
+3190|escritorio|bureau|مكتب
+3191|diario|journal intime|مذكرات
+3192|cajón|tiroir|درج
+3193|ascensor|ascenseur|مصعد
+3194|entrada|entrée|مدخل
+3195|sobre|enveloppe|ظرف
+3196|ejercicio|exercice|تمرين
+3197|salida|sortie|مخرج
+3198|aficionado|fan|معجب
+3199|moda|mode|موضة
+3200|pluma|plume|ريشة
+3201|fiebre|fièvre|حمى
+3202|bandera|drapeau|علم
+3203|vuelo|vol|رحلة جوية
+3204|portón|portail|بوابة
+3205|oro|or|ذهب
+3206|guía|guide|مرشد
+3207|gimnasio|salle de sport|صالة رياضية
+3208|salón|salle|قاعة
+3209|altura|hauteur|ارتفاع
+3210|pasatiempo|loisir|هواية
+3211|agujero|trou|ثقب
+3212|bocina|klaxon|بوق السيارة
+3213|hambre|faim|جوع
+3214|joyas|bijoux|مجوهرات
+3215|chiste|blague|نكتة
+3216|kilómetro|kilomètre|كيلومتر
+3217|escalera de mano|échelle|سلم
+3218|colada|lessive|غسيل
+3219|labio|lèvre|شفة
+3220|cerradura|serrure|قفل
+3221|suerte|chance|حظ
+3222|marca, nota|note|علامة
+3223|comida|repas|وجبة
+3224|metal|métal|معدن
+3225|error|erreur|خطأ
+3226|ruido|bruit|ضجيج
+3227|objeto|objet|شيء
+3228|océano|océan|محيط
+3229|oxígeno|oxygène|أكسجين
+3230|paquete|colis|طرد
+3231|par|paire|زوج
+3232|desfile|défilé|موكب
+3233|planeta|planète|كوكب
+3234|plástico|plastique|بلاستيك
+3235|placer|plaisir|متعة
+3236|de sobra|en abondance|وفرة
+3237|veneno|poison|سم
+3238|alberca|piscine|حوض سباحة
+3239|correo|courrier|بريد
+3240|premio|prix|جائزة
+3241|promesa|promesse|وعد
+3242|recibo|reçu|إيصال
+3243|respuesta|réponse|رد
+3244|cuerda|corde|حبل
+3245|ruta|itinéraire|مسار
+3246|rebajas|soldes|تخفيضات
+3247|sombra|ombre|ظل
+3248|forma|forme|شكل
+3249|estante|étagère|رف
+3250|turno|poste (équipe)|وردية
+3251|conmoción|choc|صدمة
+3252|plata|argent (métal)|فضة
+3253|humo|fumée|دخان
+3254|velocidad|vitesse|سرعة
+3255|mancha|tache|بقعة
+3256|acero|acier|فولاذ
+3257|palo|bâton|عصا
+3258|traje|costume|بدلة
+3259|cinta adhesiva|ruban adhésif|شريط لاصق
+3260|tienda de campaña|tente|خيمة
+3261|propina|pourboire|إكرامية
+3262|herramienta|outil|أداة
+3263|torre|tour|برج
+3264|basura|ordures|قمامة
+3265|tubo|tube|أنبوب
+3266|uniforme|uniforme|زي موحد
+3267|unión, sindicato|syndicat|اتحاد
+3268|ola|vague|موجة
+3269|rueda|roue|عجلة
+3270|alambre|fil métallique|سلك معدني
+3271|madera|bois|خشب
+3272|lana|laine|صوف
+3273|zona|zone|منطقة

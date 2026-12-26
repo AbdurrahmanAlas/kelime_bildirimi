@@ -1,0 +1,59 @@
+9211|aperitivo|entrée (plat)|مقبلات
+9212|plato principal|plat principal|الطبق الرئيسي
+9213|guarnición|accompagnement|طبق جانبي
+9214|brunch|brunch|فطور متأخر
+9215|comida para llevar|plat à emporter|طعام جاهز للأخذ
+9216|sobras|restes|بقايا الطعام
+9217|libro de recetas|livre de recettes|كتاب الطبخ
+9218|tiempo de cocción|temps de cuisson|مدة الطهي
+9219|precalentar|préchauffer|يسخن مسبقا
+9220|pizca de sal|pincée de sel|رشة ملح
+9221|cucharadita|cuillère à café|ملعقة صغيرة
+9222|cucharada|cuillère à soupe|ملعقة كبيرة
+9223|tamaño de la ración|taille de la portion|حجم الحصة
+9224|caloría|calorie|سعرة حرارية
+9225|carbohidrato|glucide|كربوهيدرات
+9226|colesterol|cholestérol|كوليسترول
+9227|contenido de grasa|teneur en graisse|نسبة الدهون
+9228|sin azúcar|sans sucre|خال من السكر
+9229|sin gluten|sans gluten|خال من الغلوتين
+9230|vegano|végétalien|نباتي صرف
+9231|alimentos ecológicos|aliments biologiques|طعام عضوي
+9232|alimentos procesados|aliments transformés|أطعمة مصنعة
+9233|comida basura|malbouffe|طعام غير صحي
+9234|comida reconfortante|plat réconfortant|طعام يبعث الراحة
+9235|comida callejera|cuisine de rue|طعام الشارع
+9236|casero|fait maison|منزلي الصنع
+9237|recién horneado|fraîchement cuit|مخبوز طازج
+9238|frito en abundante aceite|frit|مقلي بالزيت الغزير
+9239|salteado al wok|sauté au wok|طبق مشوح
+9240|a la parrilla|grillé au barbecue|مشوي على الفحم
+9241|ahumado|fumé|مدخن
+9242|en escabeche|mariné au vinaigre|مخلل بالملح
+9243|enlatado|en conserve|معلب
+9244|alimentos congelados|produits surgelés|أطعمة مجمدة
+9245|fruta seca|fruits secs|فواكه مجففة
+9246|fermentado|fermenté|مخمر
+9247|salsa picante|sauce piquante|صلصة حارة
+9248|sabor amargo|goût amer|طعم مر
+9249|sabor agrio|goût acide|طعم حامض
+9250|aperitivo salado|en-cas salé|وجبة مالحة
+9251|sabroso|savoureux|لذيذ
+9252|soso|fade|عديم الطعم
+9253|salado|salé|مملح
+9938|librería|librairie|مكتبة لبيع الكتب
+9939|puesto de mercado|étal de marché|بسطة السوق
+9940|fonda|petit restaurant|مطعم شعبي
+9941|camión de comida|camion-restaurant|عربة طعام
+9942|heladería|glacier|محل المثلجات
+9943|máquina expendedora|distributeur automatique|آلة البيع
+9944|cajero automático|distributeur de billets|صراف آلي
+9945|orfanato|orphelinat|دار الأيتام
+9946|teatro de ópera|maison d'opéra|دار الأوبرا
+9947|sala de conciertos|salle de concert|قاعة الحفلات
+9948|parque de atracciones|parc d'attractions|مدينة الملاهي
+9949|recinto ferial|champ de foire|أرض المعارض
+9950|cohetes pirotécnicos|pétards et fusées|مفرقعات
+9951|dimisión|démission|استقالة
+9952|expediente académico|relevé de notes|بيان الدرجات
+9953|tienda de flores|boutique de fleurs|محل بيع الزهور

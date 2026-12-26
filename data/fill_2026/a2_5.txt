@@ -1,0 +1,169 @@
+7202|tiro con arco|tir à l'arc|الرماية بالقوس
+7203|barbacoa|barbecue|حفلة شواء
+7204|valla publicitaria|panneau publicitaire|لوحة إعلانات
+7205|ventisca|blizzard|عاصفة ثلجية
+7206|hoguera|feu de joie|نار المخيم
+7207|ramo|bouquet|باقة
+7208|cafetería|cafétéria|كافتيريا
+7209|canoa|canoë|زورق
+7210|casino|casino|كازينو
+7211|chimenea|cheminée (toit)|مدخنة
+7212|canela|cannelle|قرفة
+7213|circo|cirque|سيرك
+7214|cóctel|cocktail|كوكتيل
+7215|confeti|confettis|قصاصات الزينة
+7216|cráter|cratère|فوهة
+7217|cruasán|croissant|كرواسون
+7218|diente de león|pissenlit|هندباء
+7219|salpicadero|tableau de bord|لوحة القيادة
+7220|umbral|pas de la porte|عتبة الباب
+7221|llovizna|bruine|رذاذ
+7222|entrada de coches|allée de garage|مدخل السيارة
+7223|albóndiga de masa|boulette de pâte|زلابية محشوة
+7224|café expreso|expresso|إسبريسو
+7225|chimenea|cheminée (foyer)|مدفأة
+7226|fuegos artificiales (cohete)|feu d'artifice (fusée)|ألعاب نارية
+7227|linterna eléctrica|lampe de poche|مصباح يدوي
+7228|pulga|puce|برغوث
+7229|peca|tache de rousseur|نمش
+7230|congelador|congélateur|مجمد التبريد
+7231|gacela|gazelle|ظبي
+7232|pan de jengibre|pain d'épices|خبز الزنجبيل
+7233|gorila|gorille|غوريلا
+7234|grava|gravier|حصى
+7235|parrilla|gril|شواية
+7236|canalón|gouttière|مزراب
+7237|granizo|grêlon|حبة برد
+7238|hamaca|hamac|أرجوحة شبكية
+7239|pajar|meule de foin|كومة قش
+7240|faro delantero|phare avant|مصباح أمامي
+7241|subrayador|surligneur|قلم تظليل
+7242|hipo|hoquet|فواق
+7243|huracán|ouragan|إعصار
+7244|iglú|igloo|كوخ ثلجي
+7245|iceberg|iceberg|جبل جليدي
+7246|puzle|puzzle en bois|لعبة تركيب الصور
+7247|jinete|jockey|فارس سباق
+7248|kayak|kayak|قارب كاياك
+7249|koala|koala|كوالا
+7250|laguna|lagon|هور
+7251|desprendimiento de tierra|glissement de terrain|انهيار أرضي
+7252|farol|lanterne|فانوس
+7253|lasaña|lasagnes|لازانيا
+7254|lavanda|lavande|خزامى
+7255|leopardo|léopard|نمر مرقط
+7256|lagarto|lézard|سحلية
+7257|vestíbulo|hall d'entrée|ردهة
+7258|taquilla|casier|خزانة شخصية
+7259|piruleta|sucette|مصاصة
+7260|macarrones|macaronis|مكرونة قصيرة
+7261|imán|aimant|مغناطيس
+7262|mansión|manoir|قصر صغير
+7263|mármol|marbre|رخام
+7264|malvavisco|guimauve|مارشميلو
+7265|colchón|matelas|مرتبة
+7266|meteoro|météore|شهاب
+7267|bigote|moustache|شارب
+7268|magdalena|muffin|مافن
+7269|mostaza|moutarde|خردل
+7270|nuez moscada|noix de muscade|جوزة الطيب
+7271|nutria|loutre|ثعلب الماء
+7272|parapente|parapente|الطيران الشراعي
+7273|paracaídas|parachute|مظلة هبوط
+7274|perejil|persil|بقدونس
+7275|pepinillo|cornichon|مخلل
+7276|peregrino|pèlerin|حاج
+7277|pistacho|pistache|فستق
+7278|meseta|plateau (relief)|هضبة
+7279|puercoespín|porc-épic|نيص
+7280|postal|carte postale|بطاقة بريدية
+7281|bretzel|bretzel|بريتزل
+7282|arenas movedizas|sables mouvants|رمال متحركة
+7283|mapache|raton laveur|راكون
+7284|rábano|radis|فجل
+7285|balsa|radeau|طوف
+7286|impermeable|imperméable|معطف المطر
+7287|frambuesa|framboise|توت العليق
+7288|serpiente de cascabel|serpent à sonnette|أفعى الجرس
+7289|barranco|ravin|وهد
+7290|reno|renne|رنة
+7291|gallo|coq|ديك
+7292|velero|voilier|قارب شراعي
+7293|castillo de arena|château de sable|قلعة رملية
+7294|tormenta de arena|tempête de sable|عاصفة رملية
+7295|espantapájaros|épouvantail|فزاعة
+7296|patinete|trottinette|سكوتر
+7297|marcador|tableau d'affichage|لوحة النتائج
+7298|caballito de mar|hippocampe|حصان البحر
+7299|alga marina|algue|أعشاب البحر
+7300|monopatín|planche à roulettes|لوح التزلج
+7301|trineo|luge|مزلجة
+7302|muñeco de nieve|bonhomme de neige|رجل الثلج
+7303|snowboard|snowboard|لوح التزلج على الثلج
+7304|bengala|cierge magique|شمعة شرارية
+7305|espátula|spatule|ملوق
+7306|telaraña|toile d'araignée|شبكة العنكبوت
+7307|estalactita|stalactite|هوابط
+7308|estrella de mar|étoile de mer|نجم البحر
+7309|estetoscopio|stéthoscope|سماعة الطبيب
+7310|raya (pez)|raie|سمكة الراي
+7311|cronómetro|chronomètre|ساعة توقيت
+7312|submarino|sous-marin|غواصة
+7313|reloj de sol|cadran solaire|مزولة
+7314|renacuajo|têtard|فرخ الضفدع
+7315|pandereta|tambourin|دف
+7316|termo|thermos|ترمس
+7317|tormenta eléctrica|orage|عاصفة رعدية
+7318|tornado|tornade|زوبعة
+7319|cama elástica|trampoline|منصة القفز
+7320|jersey de cuello alto|col roulé|كنزة برقبة عالية
+7321|máquina de escribir|machine à écrire|آلة كاتبة
+7322|gofre|gaufre|وافل
+7323|morsa|morse (animal)|فظ البحر
+7324|almacén|entrepôt|مستودع
+7325|comadreja|belette|ابن عرس
+7326|traje de neopreno|combinaison de plongée|بدلة الغوص
+7327|molino de viento|moulin à vent|طاحونة هوائية
+7328|parabrisas|pare-brise|الزجاج الأمامي
+7329|mago|magicien|ساحر
+7330|pájaro carpintero|pic (oiseau)|نقار الخشب
+7331|xilófono|xylophone|إكسيليفون
+7332|yate|yacht|يخت
+7333|tirolina|tyrolienne|خط الانزلاق
+7449|bádminton|badminton|الريشة الطائرة
+7450|bolos|bowling|بولينغ
+7451|esgrima|escrime|المبارزة
+7452|balonmano|handball|كرة اليد
+7453|hockey|hockey|هوكي
+7454|lanzamiento de jabalina|lancer du javelot|رمي الرمح
+7455|kárate|karaté|كاراتيه
+7456|remo|aviron|التجديف
+7457|rugby|rugby|رغبي
+7458|esprint|sprint|عدو سريع
+7459|triatlón|triathlon|الترياتلون
+7460|halterofilia|haltérophilie|رفع الأثقال
+7461|portero|gardien de but|حارس المرمى
+7462|delantero|attaquant|مهاجم
+7463|defensa|défenseur|مدافع
+7464|centrocampista|milieu de terrain|لاعب الوسط
+7465|fuera de juego|hors-jeu|تسلل
+7466|torneo|tournoi|بطولة
+7467|trofeo|trophée|كأس البطولة
+7468|carrera de relevos|course de relais|سباق التتابع
+7469|salto con pértiga|saut à la perche|القفز بالزانة
+7470|lanzamiento de disco|lancer du disque|رمي القرص
+7471|salto de altura|saut en hauteur|الوثب العالي
+7472|salto de longitud|saut en longueur|الوثب الطويل
+7473|lanzamiento de peso|lancer du poids|دفع الجلة
+7474|calentamiento|échauffement|الإحماء
+7475|estiramiento|étirement|تمارين الإطالة
+7476|flexión|pompe (exercice)|تمرين الضغط
+7477|abdominal|abdominaux (redressement)|تمرين البطن
+7478|cinta de correr|tapis de course|جهاز المشي
+7479|mancuerna|haltère|دمبل
+7480|barra de pesas|barre à disques|قضيب الأثقال
+7481|proteína|protéine|بروتين
+7482|cardio|cardio|تمارين القلب
+7483|resistencia física|vigueur|قدرة على التحمل
+7484|aguante|endurance|جلد
+7485|flexibilidad|souplesse|مرونة

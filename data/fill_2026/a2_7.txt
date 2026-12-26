@@ -1,0 +1,298 @@
+8404|petirrojo|rouge-gorge|أبو الحناء
+8405|cigüeña|cigogne|لقلق
+8406|pelícano|pélican|بجع
+8407|flamenco|flamant rose|نحام
+8408|avestruz|autruche|نعامة
+8409|buitre|vautour|نسر آكل الجيف
+8410|halcón|faucon|صقر
+8411|gavilán|épervier|باشق
+8412|cuervo grande|grand corbeau|غراب أسحم
+8413|cuco|coucou|وقواق
+8414|ruiseñor|rossignol|بلبل
+8415|canario|canari|كناري
+8416|urraca|pie (oiseau)|عقعق
+8417|colibrí|colibri|طائر الطنان
+8418|albatros|albatros|قطرس
+8419|martín pescador|martin-pêcheur|صياد السمك الملون
+8420|garza|héron|مالك الحزين
+8421|trucha|truite|تروتة
+8422|carpa|carpe|شبوط
+8423|anguila|anguille|ثعبان البحر
+8424|arenque|hareng|رنجة
+8425|sardina|sardine|سردين
+8426|anchoa|anchois|أنشوجة
+8427|bacalao|morue|قد
+8428|caballa|maquereau|إسقمري
+8429|bagre|poisson-chat|سمك السلور
+8430|pez dorado|poisson rouge|السمكة الذهبية
+8431|piraña|piranha|بيرانا
+8432|pez espada|espadon|أبو سيف
+8433|almeja|palourde|محار ملزمي
+8434|ostra|huître|محارة
+8435|mejillón|moule|بلح البحر
+8436|vieira|coquille Saint-Jacques|اسكالوب
+8437|langostino|grosse crevette|روبيان كبير
+8438|escarabajo|scarabée|خنفساء
+8439|cucaracha|cafard|صرصور
+8440|grillo|grillon|صرار الليل
+8441|saltamontes|sauterelle|جندب
+8442|libélula|libellule|يعسوب
+8443|luciérnaga|luciole|حباحب
+8444|polilla|papillon de nuit|عثة
+8445|oruga|chenille|يرقة الفراشة
+8446|ciempiés|mille-pattes|أم أربع وأربعين
+8447|escorpión|scorpion|عقرب
+8448|termita|termite|نمل أبيض
+8449|langosta migratoria|criquet|جراد
+8450|abejorro|bourdon|نحلة طنانة
+8451|avispón|frelon|زنبور
+8452|caniche|caniche|كلب البودل
+8453|bulldog|bouledogue|بولدوغ
+8454|terrier|terrier|كلب التيرير
+8455|perro cobrador|retriever|كلب الاسترجاع
+8456|husky|husky|هاسكي
+8457|chihuahua|chihuahua|تشيواوا
+8458|galgo|lévrier|سلوقي
+8459|semental|étalon|فحل
+8460|yegua|jument|فرس أنثى
+8461|potro|poulain|مهر
+8462|carnero|bélier|كبش
+8463|oveja hembra|brebis|نعجة
+8464|toro|taureau|ثور
+8465|buey|bœuf (animal)|ثور مخصي
+8466|búfalo|buffle|جاموس
+8467|lechón|porcelet|خنوص
+8468|jabalí|sanglier|خنزير بري
+8469|mula|mulet|بغل
+8470|llama|lama|لاما
+8471|alpaca|alpaga|ألباكا
+8472|yak|yack|ياك
+8473|bisonte|bison|بيسون
+8474|alce|élan|أيل أمريكي
+8475|lince|lynx|وشق
+8476|jaguar|jaguar|يغور
+8477|guepardo|guépard|فهد صياد
+8478|hiena|hyène|ضبع
+8479|babuino|babouin|رباح
+8480|chimpancé|chimpanzé|شمبانزي
+8481|orangután|orang-outan|إنسان الغاب
+8482|lémur|lémurien|ليمور
+8483|perezoso|paresseux|كسلان
+8484|armadillo|tatou|مدرع
+8485|oso hormiguero|fourmilier|آكل النمل
+8486|ornitorrinco|ornithorynque|منقار البط
+8487|wombat|wombat|ومبت
+8488|topo|taupe|خلد
+8489|tejón|blaireau|غرير
+8490|castor|castor|قندس
+8491|mofeta|mouffette|ظربان
+8492|hurón|furet|ابن مقرض
+8493|hámster|hamster|هامستر
+8494|cobaya|cochon d'Inde|خنزير غينيا
+8495|jerbo|gerbille|جربوع
+8496|clase de historia|cours d'histoire|حصة التاريخ
+8497|examen de geografía|contrôle de géographie|امتحان الجغرافيا
+8498|laboratorio de física|laboratoire de physique|مختبر الفيزياء
+8499|experimento de química|expérience de chimie|تجربة كيمياء
+8500|clase de arte|cours d'arts plastiques|حصة الرسم
+8501|clase de música|cours de musique|حصة الموسيقى
+8502|clase de educación física|cours de sport|حصة الرياضة
+8503|club de teatro|club de théâtre|نادي المسرح
+8504|club de ajedrez|club d'échecs|نادي الشطرنج
+8505|excursión escolar|sortie scolaire|رحلة مدرسية
+8506|autobús escolar|bus scolaire|حافلة المدرسة
+8507|uniforme escolar|uniforme scolaire|زي مدرسي
+8508|recreo|récréation|فسحة
+8509|director de escuela|directeur d'école|مدير المدرسة
+8510|profesor suplente|professeur remplaçant|معلم بديل
+8511|boletín de notas|bulletin scolaire|كشف الدرجات
+8512|ausente|absent|غائب
+8513|estuche|trousse|مقلمة
+8514|transportador de ángulos|rapporteur|منقلة
+8515|pegamento en barra|bâton de colle|إصبع الصمغ
+8516|grapadora|agrafeuse|دباسة
+8517|clip|trombone (attache)|مشبك ورق
+8518|archivador|classeur|ملف
+8519|nota adhesiva|note autocollante|ورقة ملاحظات لاصقة
+8520|sacapuntas de lápiz|taille-crayon électrique|براية الأقلام
+8521|fiambrera|boîte à déjeuner|علبة الغداء
+8522|botella de agua|bouteille d'eau|قارورة ماء
+8523|librería (mueble)|bibliothèque (meuble)|خزانة الكتب
+8524|mesa de centro|table basse|طاولة القهوة
+8525|mesa auxiliar|table d'appoint|طاولة جانبية
+8526|mesa de comedor|table à manger|طاولة الطعام
+8527|mesita de noche|table de chevet|كومودينو
+8528|cómoda|commode|خزانة بأدراج
+8529|ropero|penderie|دولاب الملابس
+8530|recogedor|pelle à poussière|مجرود الغبار
+8531|cesto de la ropa|panier à linge|سلة الغسيل
+8532|tabla de planchar|planche à repasser|طاولة الكي
+8533|cuerda de tender|corde à linge|حبل الغسيل
+8534|pinza de la ropa|pince à linge|ملقط الغسيل
+8535|alfombrilla de entrada|tapis d'entrée|دواسة الباب
+8536|bombilla|ampoule|مصباح إنارة
+8537|regleta|multiprise|مشترك كهربائي
+8538|alargador|rallonge|وصلة كهربائية
+8539|fusible|fusible|فيوز
+8540|termostato|thermostat|منظم الحرارة
+8541|radiador|radiateur|مشعاع التدفئة
+8542|calefactor|chauffage d'appoint|سخان
+8543|aire acondicionado|climatiseur|مكيف الهواء
+8544|detector de humo|détecteur de fumée|كاشف الدخان
+8545|extintor|extincteur|مطفأة الحريق
+8546|botiquín|trousse de premiers secours|صندوق الإسعافات الأولية
+8547|portavelas|bougeoir|شمعدان
+8548|marco de fotos|cadre photo|إطار الصور
+8549|reloj de pared grande|pendule|ساعة الحائط
+8550|despertador|réveil|منبه
+8551|litera|lit superposé|سرير بطابقين
+8552|cuna de bebé|lit de bébé|سرير الرضيع
+8553|cuna mecedora|berceau|مهد
+8554|trona|chaise haute|كرسي الطفل المرتفع
+8555|cochecito de bebé|poussette|عربة الأطفال
+8556|pañal|couche|حفاض
+8557|chupete|tétine|لهاية
+8558|biberón|biberon|رضاعة
+8559|sonajero|hochet|خشخيشة
+8560|osito de peluche|ours en peluche|دبدوب
+8561|carnicería|boucherie|ملحمة
+8562|floristería|fleuriste|محل الزهور
+8563|ferretería|quincaillerie|متجر الأدوات
+8564|lavandería|laverie|مغسلة ذاتية
+8565|tintorería|pressing|محل التنظيف الجاف
+8566|peluquería de caballeros|salon de barbier|صالون حلاقة
+8567|salón de belleza|salon de beauté|صالون التجميل
+8568|librería pequeña|petite librairie|دكان الكتب
+8569|tienda de mascotas|animalerie|متجر الحيوانات الأليفة
+8570|juguetería|magasin de jouets|متجر الألعاب
+8571|zapatería|magasin de chaussures|متجر الأحذية
+8572|joyería|bijouterie|محل المجوهرات
+8573|óptico|opticien|أخصائي النظارات
+8574|tienda de comestibles|épicerie|محل البقالة
+8575|tienda de conveniencia|supérette|متجر صغير
+8576|mercado de pescado|marché aux poissons|سوق السمك
+8577|mercadillo|marché aux puces|سوق البضائع المستعملة
+8578|lavadero de coches|station de lavage|مغسلة سيارات
+8579|estación de servicio|pompe à essence|محطة البنزين
+8580|taller de reparación|atelier de réparation|ورشة تصليح
+8581|agencia de viajes|agence de voyages|وكالة سفر
+8582|agente inmobiliario|agent immobilier|وسيط عقاري
+8583|ayuntamiento|mairie|مبنى البلدية
+8584|palacio de justicia|tribunal|قصر العدل
+8585|parque de bomberos|caserne de pompiers|مركز الإطفاء
+8586|buzón|boîte aux lettres|صندوق البريد
+8587|parada de autobús|arrêt de bus|موقف الحافلة
+8588|parada de taxis|station de taxis|موقف سيارات الأجرة
+8589|estacionamiento|parc de stationnement|ساحة وقوف السيارات
+8590|paso subterráneo|passage souterrain|نفق سفلي
+8591|paso elevado|passerelle|جسر علوي
+8592|cruce|carrefour|تقاطع
+8593|callejón sin salida|impasse|طريق مسدود
+8594|centro de la ciudad|centre-ville|وسط المدينة
+8595|centro urbano|cœur de ville|مركز المدينة
+8596|campo (zona rural)|campagne|الريف
+8597|plaza del pueblo|place du village|ساحة القرية
+8598|plaza del mercado|place du marché|ساحة السوق
+8599|acera|trottoir|رصيف المشاة
+8600|poste de farola|lampadaire|عمود الإنارة
+8601|señal de calle|panneau de rue|لافتة الشارع
+8602|alcantarilla|plaque d'égout|غطاء البالوعة
+8603|bache|nid-de-poule|حفرة في الطريق
+8604|Pascua|Pâques|عيد الفصح
+8605|Nochebuena|réveillon de Noël|ليلة عيد الميلاد
+8606|Ramadán|ramadan|رمضان
+8607|fiesta del Eid|fête de l'Aïd|عيد الفطر
+8608|Halloween|Halloween|الهالوين
+8609|Día de Acción de Gracias|Thanksgiving|عيد الشكر
+8610|San Valentín|Saint-Valentin|عيد الحب
+8611|Nochevieja|Saint-Sylvestre|ليلة رأس السنة
+8612|Día de la Madre|fête des Mères|عيد الأم
+8613|Día del Padre|fête des Pères|عيد الأب
+8614|día festivo|jour férié|عطلة رسمية
+8615|alianza|alliance|خاتم الزواج
+8616|novia (boda)|mariée|عروس
+8617|novio (boda)|marié|عريس
+8618|padrino de boda|témoin du marié|إشبين العريس
+8619|dama de honor|demoiselle d'honneur|إشبينة العروس
+8620|luna de miel|lune de miel|شهر العسل
+8621|compromiso|fiançailles|خطوبة
+8622|sepultura|tombe|قبر
+8623|cementerio|cimetière|مقبرة
+8624|ataúd|cercueil|تابوت
+8625|luto|deuil|حداد
+8626|bautizo|baptême|معمودية
+8627|partida de nacimiento|acte de naissance|شهادة الميلاد
+8628|carné de identidad|carte d'identité|بطاقة الهوية
+8629|foto de pasaporte|photo d'identité|صورة جواز السفر
+8630|permiso de conducir|permis de conduire|رخصة القيادة
+8631|certificado de matrimonio|acte de mariage|عقد الزواج
+8774|rombo|losange|معين
+8775|media luna|croissant de lune|هلال
+8776|espiral|spirale|حلزوني
+8777|cono|cône|مخروط
+8778|pirámide|pyramide|هرم
+8779|puntito|petit point|نقطة صغيرة
+8780|zigzag|zigzag|متعرج
+8781|escarlata|écarlate|قرمزي فاقع
+8782|carmesí|cramoisi|قرمزي
+8783|granate|bordeaux|عنابي
+8784|turquesa|turquoise|فيروزي
+8785|verde azulado|bleu sarcelle|أزرق مخضر
+8786|beis|beige|بيج
+8787|marfil|ivoire|عاجي
+8788|caqui|kaki|كاكي
+8789|añil|indigo|نيلي
+8790|magenta|magenta|أرجواني
+8791|dorado|doré|ذهبي
+8792|bronce|bronze|برونز
+8793|brillante, reluciente|brillant|لامع
+8794|satinado|glacé|مصقول
+8795|mate|mat|مطفي
+8796|cortacésped|tondeuse à gazon|جزازة العشب
+8797|regadera|arrosoir|مرشة الماء
+8798|manguera de jardín|tuyau d'arrosage|خرطوم الحديقة
+8799|rastrillo|râteau|مشط الحديقة
+8800|pala de jardín|bêche|رفش
+8801|carretilla|brouette|عربة يدوية
+8802|seto|haie|سياج نباتي
+8803|montón de compost|tas de compost|كومة السماد
+8804|plántula|jeune plant|شتلة
+8805|bulbo|bulbe|بصلة الزهرة
+8806|pétalo|pétale|بتلة
+8807|brote|bourgeon|برعم
+8808|flor de árbol|floraison|زهر الشجر
+8809|viñedo|vignoble|كرم العنب
+8810|olivar|oliveraie|بستان الزيتون
+8811|trigal|champ de blé|حقل قمح
+8812|maizal|champ de maïs|حقل ذرة
+8813|arrozal|rizière|حقل أرز
+8814|corral|cour de ferme|ساحة المزرعة
+8815|arado|charrue|محراث
+8816|hoz|faucille|منجل
+8817|horca|fourche|مذراة
+8818|tarta de cumpleaños|gâteau d'anniversaire|كعكة عيد الميلاد
+8819|gorro de fiesta|chapeau de fête|قبعة الحفلة
+8820|globo|ballon de baudruche|بالون
+8821|envoltorio de regalo|emballage cadeau|تغليف الهدايا
+8822|tarjeta de felicitación|carte de vœux|بطاقة تهنئة
+8823|invitación|carton d'invitation|بطاقة دعوة
+8824|lista de invitados|liste des invités|قائمة المدعوين
+8825|pista de baile|piste de danse|حلبة الرقص
+8826|DJ|DJ|منسق الأغاني
+8827|bufé|buffet|بوفيه
+8828|champán|champagne|شمبانيا
+8829|reencuentro|retrouvailles|لم الشمل
+8830|fiesta de despedida|fête d'adieu|حفلة وداع
+8831|fiesta de inauguración|pendaison de crémaillère|حفلة المنزل الجديد
+8832|fiesta del bebé|fête prénatale|حفلة استقبال المولود
+8833|fiesta de disfraces|soirée costumée|حفلة تنكرية
+8834|desfile de carnaval|défilé de carnaval|موكب الكرنفال
+8835|espectáculo de fuegos artificiales|spectacle pyrotechnique|عرض الألعاب النارية
+8836|cesta de picnic|panier de pique-nique|سلة النزهة
+8837|poste de la tienda|mât de tente|عمود الخيمة
+8838|saco de dormir|sac de couchage|كيس النوم
+8839|botas de senderismo|chaussures de randonnée|أحذية المشي الجبلي
+8840|mapa de senderos|carte des sentiers|خريطة المسارات
+8841|prismáticos|jumelles|منظار
+8842|bastón de senderismo|bâton de marche|عصا المشي
+8843|cantimplora|gourde|قربة ماء
