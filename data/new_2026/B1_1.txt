@@ -1,0 +1,192 @@
+achievement unlocked|başarım açıldı|Erfolg freigeschaltet|logro desbloqueado|succès débloqué|تم فتح الإنجاز
+air traffic|hava trafiği|Luftverkehr|tráfico aéreo|trafic aérien|حركة الطيران
+allergic reaction|alerjik reaksiyon|allergische Reaktion|reacción alérgica|réaction allergique|رد فعل تحسسي
+answering machine|telesekreter|Anrufbeantworter|contestador automático|répondeur|جهاز الرد الآلي
+application form|başvuru formu|Bewerbungsformular|formulario de solicitud|formulaire de candidature|استمارة الطلب
+arrival time|varış saati|Ankunftszeit|hora de llegada|heure d'arrivée|وقت الوصول
+baggage claim|bagaj teslim yeri|Gepäckausgabe|recogida de equipajes|retrait des bagages|استلام الأمتعة
+bank account|banka hesabı|Bankkonto|cuenta bancaria|compte bancaire|حساب مصرفي
+bank transfer|havale|Überweisung|transferencia bancaria|virement bancaire|حوالة مصرفية
+battery charger|pil şarj cihazı|Batterieladegerät|cargador de pilas|chargeur de piles|شاحن البطاريات
+birth rate|doğum oranı|Geburtenrate|tasa de natalidad|taux de natalité|معدل المواليد
+blood pressure|tansiyon|Blutdruck|presión arterial|tension artérielle|ضغط الدم
+blood test|kan tahlili|Bluttest|análisis de sangre|prise de sang|فحص الدم
+boarding pass|biniş kartı|Bordkarte|tarjeta de embarque|carte d'embarquement|بطاقة الصعود
+body language|beden dili|Körpersprache|lenguaje corporal|langage corporel|لغة الجسد
+bus pass|otobüs kartı|Busausweis|abono de autobús|carte de bus|بطاقة الحافلة
+business card|kartvizit|Visitenkarte|tarjeta de visita|carte de visite|بطاقة العمل
+business trip|iş seyahati|Geschäftsreise|viaje de negocios|voyage d'affaires|رحلة عمل
+call center|çağrı merkezi|Callcenter|centro de llamadas|centre d'appels|مركز الاتصال
+car insurance|araç sigortası|Autoversicherung|seguro de coche|assurance auto|تأمين السيارة
+car park ticket|otopark fişi|Parkschein|tique de aparcamiento|ticket de parking|تذكرة الموقف
+cash machine|para çekme makinesi|Bankautomat|cajero|billetterie automatique|ماكينة السحب النقدي
+central heating|merkezi ısıtma|Zentralheizung|calefacción central|chauffage central|تدفئة مركزية
+charity event|hayır etkinliği|Wohltätigkeitsveranstaltung|evento benéfico|événement caritatif|فعالية خيرية
+check-in desk|check-in masası|Check-in-Schalter|mostrador de facturación|comptoir d'enregistrement|مكتب تسجيل الوصول
+climate change|iklim değişikliği|Klimawandel|cambio climático|changement climatique|تغير المناخ
+coffee break|kahve molası|Kaffeepause|pausa para el café|pause café|استراحة القهوة
+common sense|sağduyu|gesunder Menschenverstand|sentido común|bon sens|الفطرة السليمة
+computer virus|bilgisayar virüsü|Computervirus|virus informático|virus informatique|فيروس حاسوبي
+contact lens|kontakt lens|Kontaktlinse|lentilla|lentille de contact|عدسة لاصقة
+cough syrup|öksürük şurubu|Hustensaft|jarabe para la tos|sirop contre la toux|شراب السعال
+customer service|müşteri hizmetleri|Kundendienst|atención al cliente|service client|خدمة العملاء
+daily routine|günlük rutin|Tagesablauf|rutina diaria|routine quotidienne|الروتين اليومي
+debit card|banka kartı|EC-Karte|tarjeta de débito|carte de débit|بطاقة خصم
+delivery fee|teslimat ücreti|Liefergebühr|gastos de envío|frais de livraison|رسوم التوصيل
+department store|büyük mağaza|Kaufhaus|grandes almacenes|grand magasin|متجر متعدد الأقسام
+departure gate|uçuş kapısı|Abfluggate|puerta de embarque|porte d'embarquement|بوابة المغادرة
+digital camera|dijital kamera|Digitalkamera|cámara digital|appareil photo numérique|كاميرا رقمية
+discount code|indirim kodu|Rabattcode|código de descuento|code de réduction|رمز الخصم
+driving lesson|direksiyon dersi|Fahrstunde|clase de conducir|leçon de conduite|درس قيادة
+driving test|ehliyet sınavı|Fahrprüfung|examen de conducir|examen du permis|امتحان القيادة
+dry skin|kuru cilt|trockene Haut|piel seca|peau sèche|بشرة جافة
+ear infection|kulak iltihabı|Ohrenentzündung|infección de oído|otite|التهاب الأذن
+electric bill|elektrik faturası|Stromrechnung|factura de la luz|facture d'électricité|فاتورة الكهرباء
+emergency exit|acil çıkış|Notausgang|salida de emergencia|sortie de secours|مخرج الطوارئ
+emergency room|acil servis|Notaufnahme|sala de urgencias|service des urgences|قسم الطوارئ
+english course|İngilizce kursu|Englischkurs|curso de inglés|cours d'anglais|دورة إنجليزية
+entrance exam|giriş sınavı|Aufnahmeprüfung|examen de ingreso|examen d'entrée|امتحان القبول
+entry fee|giriş ücreti|Eintrittsgeld|precio de entrada|droit d'entrée|رسم الدخول
+exchange rate|döviz kuru|Wechselkurs|tipo de cambio|taux de change|سعر الصرف
+eye drops|göz damlası|Augentropfen|gotas para los ojos|collyre|قطرة العين
+family doctor|aile hekimi|Hausarzt|médico de familia|médecin de famille|طبيب الأسرة
+family name|soyadı|Familienname|apellido|nom de famille|اسم العائلة
+fast food|hazır yemek|Schnellgericht|comida rápida|restauration rapide|وجبات سريعة
+fire alarm|yangın alarmı|Feueralarm|alarma de incendios|alarme incendie|إنذار الحريق
+fire drill|yangın tatbikatı|Feuerübung|simulacro de incendio|exercice d'évacuation|تدريب الإخلاء
+first name|ön ad|Vorname|nombre de pila|prénom|الاسم الأول
+flash drive|flash bellek|USB-Stick|memoria USB|clé USB|ذاكرة فلاش
+flight attendant|kabin görevlisi|Flugbegleiter|auxiliar de vuelo|agent de bord|مضيف الطيران
+food poisoning|gıda zehirlenmesi|Lebensmittelvergiftung|intoxicación alimentaria|intoxication alimentaire|تسمم غذائي
+foreign language|yabancı dil|Fremdsprache|idioma extranjero|langue étrangère|لغة أجنبية
+free time|boş zaman|Freizeit|tiempo libre|temps libre|وقت الفراغ
+full name|ad soyad|vollständiger Name|nombre completo|nom complet|الاسم الكامل
+full-time job|tam zamanlı iş|Vollzeitstelle|trabajo a tiempo completo|emploi à temps plein|وظيفة بدوام كامل
+gas station attendant|pompacı|Tankwart|empleado de gasolinera|pompiste|عامل محطة الوقود
+general knowledge|genel kültür|Allgemeinwissen|cultura general|culture générale|المعلومات العامة
+gift card|hediye kartı|Geschenkkarte|tarjeta regalo|carte cadeau|بطاقة هدايا
+global warming|küresel ısınma|Erderwärmung|calentamiento global|réchauffement climatique|الاحتباس الحراري
+good manners|görgü|gute Manieren|buenos modales|bonnes manières|حسن الأخلاق
+greenhouse effect|sera etkisi|Treibhauseffekt|efecto invernadero|effet de serre|تأثير الدفيئة
+hair dryer|saç kurutma makinesi|Haartrockner|secador de pelo|sèche-cheveux|مجفف الشعر
+hand luggage|el bagajı|Handgepäck|equipaje de mano|bagage à main|أمتعة يدوية
+health insurance|sağlık sigortası|Krankenversicherung|seguro médico|assurance maladie|تأمين صحي
+heart attack|kalp krizi|Herzinfarkt|ataque al corazón|crise cardiaque|نوبة قلبية
+high school|lise|Gymnasium|instituto|lycée|مدرسة ثانوية
+home address|ev adresi|Wohnanschrift|domicilio|adresse personnelle|عنوان المنزل
+housing estate|toplu konut|Wohnsiedlung|urbanización|lotissement|مجمع سكني
+human rights|insan hakları|Menschenrechte|derechos humanos|droits de l'homme|حقوق الإنسان
+identity theft|kimlik hırsızlığı|Identitätsdiebstahl|suplantación de identidad|usurpation d'identité|سرقة الهوية
+ink cartridge|mürekkep kartuşu|Tintenpatrone|cartucho de tinta|cartouche d'encre|خرطوشة حبر
+internet connection|internet bağlantısı|Internetverbindung|conexión a internet|connexion internet|اتصال الإنترنت
+job interview|iş görüşmesi|Vorstellungsgespräch|entrevista de trabajo|entretien d'embauche|مقابلة عمل
+job offer|iş teklifi|Stellenangebot|oferta de empleo|offre d'emploi|عرض عمل
+junk mail|reklam postası|Werbepost|correo basura|courrier publicitaire|بريد دعائي
+kind regards|saygılarımla|mit freundlichen Grüßen|un cordial saludo|bien cordialement|مع أطيب التحيات
+language barrier|dil engeli|Sprachbarriere|barrera idiomática|barrière de la langue|حاجز اللغة
+letter box|mektup kutusu|Briefschlitz|buzón de puerta|fente à lettres|فتحة الرسائل
+life expectancy|yaşam süresi beklentisi|Lebenserwartung|esperanza de vida|espérance de vie|متوسط العمر المتوقع
+life jacket|can yeleği|Schwimmweste|chaleco salvavidas|gilet de sauvetage|سترة النجاة
+light year|ışık yılı|Lichtjahr|año luz|année-lumière|سنة ضوئية
+living conditions|yaşam koşulları|Lebensbedingungen|condiciones de vida|conditions de vie|ظروف المعيشة
+loudspeaker announcement|anons|Durchsage|anuncio por megafonía|annonce au haut-parleur|إعلان بمكبر الصوت
+lost property|kayıp eşya|Fundsachen|objetos perdidos|objets trouvés|المفقودات
+love letter|aşk mektubu|Liebesbrief|carta de amor|lettre d'amour|رسالة حب
+main road|ana yol|Hauptstraße|carretera principal|route principale|الطريق الرئيسي
+maiden name|kızlık soyadı|Mädchenname|apellido de soltera|nom de jeune fille|اسم العائلة قبل الزواج
+market research|pazar araştırması|Marktforschung|estudio de mercado|étude de marché|دراسة السوق
+mass media|kitle iletişim araçları|Massenmedien|medios de comunicación|médias de masse|وسائل الإعلام
+means of transport|ulaşım aracı|Verkehrsmittel|medio de transporte|moyen de transport|وسيلة نقل
+medical examination|muayene|ärztliche Untersuchung|reconocimiento médico|examen médical|فحص طبي
+membership card|üyelik kartı|Mitgliedsausweis|carné de socio|carte de membre|بطاقة العضوية
+meeting room|toplantı odası|Besprechungsraum|sala de reuniones|salle de réunion|قاعة الاجتماعات
+message board|duyuru panosu|Schwarzes Brett|tablón de anuncios|panneau d'affichage|لوحة الرسائل
+middle age|orta yaş|mittleres Alter|mediana edad|âge mûr|منتصف العمر
+minimum wage|asgari ücret|Mindestlohn|salario mínimo|salaire minimum|الحد الأدنى للأجور
+mobile network|mobil şebeke|Mobilfunknetz|red móvil|réseau mobile|شبكة المحمول
+mother tongue|ana dil|Muttersprache|lengua materna|langue maternelle|اللغة الأم
+mouse pad|fare altlığı|Mauspad|alfombrilla del ratón|tapis de souris|لوحة الفأرة
+movie theater ticket|sinema bileti|Kinokarte|entrada de cine|place de cinéma|تذكرة السينما
+natural disaster|doğal afet|Naturkatastrophe|desastre natural|catastrophe naturelle|كارثة طبيعية
+natural resources|doğal kaynaklar|Bodenschätze|recursos naturales|ressources naturelles|موارد طبيعية
+news report|haber bülteni|Nachrichtenbericht|reportaje informativo|reportage|تقرير إخباري
+next of kin|en yakın akraba|nächste Angehörige|pariente más cercano|proche parent|أقرب الأقارب
+office hours|mesai saatleri|Bürozeiten|horario de oficina|heures de bureau|ساعات الدوام
+old age|yaşlılık|hohes Alter|vejez|vieillesse|الشيخوخة
+online banking|internet bankacılığı|Onlinebanking|banca en línea|banque en ligne|الخدمات المصرفية الإلكترونية
+online shopping|internet alışverişi|Onlineshopping|compras por internet|achats en ligne|التسوق الإلكتروني
+opening hours|açılış saatleri|Öffnungszeiten|horario de apertura|heures d'ouverture|ساعات العمل
+package holiday|paket tur|Pauschalreise|viaje organizado|voyage organisé|رحلة سياحية شاملة
+painkiller|ağrı kesici|Schmerzmittel|analgésico|antidouleur|مسكن ألم
+part-time job|yarı zamanlı iş|Teilzeitstelle|trabajo a tiempo parcial|emploi à temps partiel|وظيفة بدوام جزئي
+pedestrian zone|yaya bölgesi|Fußgängerzone|zona peatonal|zone piétonne|منطقة المشاة
+peer pressure|akran baskısı|Gruppenzwang|presión de grupo|pression sociale|ضغط الأقران
+phone bill|telefon faturası|Telefonrechnung|factura del teléfono|facture de téléphone|فاتورة الهاتف
+police station|karakol|Polizeiwache|comisaría|commissariat|مركز الشرطة
+postal code|posta kodu|Postleitzahl|código postal|code postal|الرمز البريدي
+power cut|elektrik kesintisi|Stromausfall|apagón|coupure de courant|انقطاع الكهرباء
+price list|fiyat listesi|Preisliste|lista de precios|liste des prix|قائمة الأسعار
+price tag|fiyat etiketi|Preisschild|etiqueta del precio|étiquette de prix|بطاقة السعر
+prime minister|başbakan|Premierminister|primer ministro|Premier ministre|رئيس الوزراء
+private school|özel okul|Privatschule|colegio privado|école privée|مدرسة خاصة
+public holiday|bayram tatili|Feiertag|fiesta nacional|jour chômé|يوم عطلة عامة
+public opinion|kamuoyu|öffentliche Meinung|opinión pública|opinion publique|الرأي العام
+public school|devlet okulu|staatliche Schule|colegio público|école publique|مدرسة حكومية
+public transport|toplu taşıma|öffentlicher Nahverkehr|transporte público|transports en commun|المواصلات العامة
+rain forest|yağmur ormanı|Regenwald|selva tropical|forêt tropicale|غابة مطيرة
+reading glasses|okuma gözlüğü|Lesebrille|gafas de lectura|lunettes de lecture|نظارة القراءة
+reception desk|danışma masası|Empfangstheke|mostrador de recepción|bureau d'accueil|مكتب الاستقبال
+remote area|ücra bölge|abgelegene Gegend|zona remota|région isolée|منطقة نائية
+return ticket|gidiş dönüş bileti|Rückfahrkarte|billete de ida y vuelta|billet aller-retour|تذكرة ذهاب وعودة
+road accident|trafik kazası|Verkehrsunfall|accidente de tráfico|accident de la route|حادث مروري
+road sign|trafik levhası|Verkehrsschild|señal de tráfico|panneau routier|لافتة طريق
+rush hour|yoğun saat|Stoßzeit|hora punta|heure de pointe|ساعة الذروة
+safety belt|güvenlik kemeri|Anschnallgurt|cinturón de sujeción|ceinture de retenue|حزام السلامة
+savings account|tasarruf hesabı|Sparkonto|cuenta de ahorros|compte d'épargne|حساب توفير
+search engine|arama motoru|Suchmaschine|buscador|moteur de recherche|محرك بحث
+second-hand|ikinci el|gebraucht|de segunda mano|d'occasion|مستعمل
+security guard|güvenlik görevlisi|Wachmann|guardia de seguridad|agent de sécurité|حارس أمن
+service charge|servis ücreti|Bedienungsgeld|cargo por servicio|frais de service|رسوم الخدمة
+shoe size|ayakkabı numarası|Schuhgröße|número de calzado|pointure|مقاس الحذاء
+shopping centre|çarşı merkezi|Einkaufsgalerie|galería comercial|galerie marchande|مجمع تسوق
+shopping list|alışveriş listesi|Einkaufsliste|lista de la compra|liste de courses|قائمة المشتريات
+side effect|yan etki|Nebenwirkung|efecto secundario|effet secondaire|أثر جانبي
+single room|tek kişilik oda|Einzelzimmer|habitación individual|chambre simple|غرفة مفردة
+double room|çift kişilik oda|Doppelzimmer|habitación doble|chambre double|غرفة مزدوجة
+skin care|cilt bakımı|Hautpflege|cuidado de la piel|soin de la peau|العناية بالبشرة
+sleeping pill|uyku hapı|Schlaftablette|somnífero|somnifère|حبة منومة
+social media|sosyal medya|soziale Medien|redes sociales|réseaux sociaux|وسائل التواصل الاجتماعي
+social worker|sosyal hizmet uzmanı|Sozialarbeiter|trabajador social|assistant social|أخصائي اجتماعي
+solar energy|güneş enerjisi|Solarenergie|energía solar|énergie solaire|الطاقة الشمسية
+sore throat|boğaz ağrısı|Halsschmerzen|dolor de garganta|mal de gorge|التهاب الحلق
+spare time|boş vakit|freie Zeit|ratos libres|loisirs|أوقات الفراغ
+speed limit|hız sınırı|Tempolimit|límite de velocidad|limitation de vitesse|حد السرعة
+sports equipment|spor malzemesi|Sportausrüstung|material deportivo|équipement sportif|معدات رياضية
+state of mind|ruh hali|Gemütsverfassung|estado de ánimo|état d'esprit|الحالة الذهنية
+step by step|adım adım|Schritt für Schritt|paso a paso|pas à pas|خطوة بخطوة
+student loan|öğrenim kredisi|Studienkredit|préstamo estudiantil|prêt étudiant|قرض طلابي
+sun cream|güneş kremi|Sonnencreme|crema solar|crème solaire|واقي الشمس
+swimming lesson|yüzme dersi|Schwimmunterricht|clase de natación|cours de natation|درس سباحة
+table manners|sofra adabı|Tischmanieren|modales en la mesa|manières de table|آداب المائدة
+tax return|vergi beyannamesi|Steuererklärung|declaración de la renta|déclaration d'impôts|الإقرار الضريبي
+teaching staff|öğretim kadrosu|Lehrkörper|profesorado|corps enseignant|هيئة التدريس
+text book|ders kitabı|Lehrbuch|libro de texto|manuel scolaire|كتاب مدرسي
+time zone|saat dilimi|Zeitzone|huso horario|fuseau horaire|منطقة زمنية
+timetable change|sefer saati değişikliği|Fahrplanänderung|cambio de horario|changement d'horaire|تغيير المواعيد
+toll road|ücretli yol|Mautstraße|carretera de peaje|route à péage|طريق برسوم
+tooth decay|diş çürüğü|Karies|caries|carie dentaire|تسوس الأسنان
+tourist attraction|turistik yer|Sehenswürdigkeit|atracción turística|attraction touristique|معلم سياحي
+trade union|işçi sendikası|Gewerkschaft|sindicato obrero|syndicat ouvrier|نقابة عمالية
+traffic jam|trafik sıkışıklığı|Stau|atasco|embouteillage|ازدحام مروري
+travel insurance|seyahat sigortası|Reiseversicherung|seguro de viaje|assurance voyage|تأمين السفر
+vacuum flask|ısı yalıtımlı şişe|Isolierflasche|botella térmica|bouteille isotherme|قارورة حافظة للحرارة
+washing powder|çamaşır deterjanı|Waschpulver|detergente en polvo|lessive en poudre|مسحوق الغسيل
+washing-up liquid|bulaşık deterjanı|Spülmittel|lavavajillas líquido|liquide vaisselle|سائل غسل الأطباق
+waste paper|atık kağıt|Altpapier|papel usado|vieux papiers|ورق مهمل
+water supply|su temini|Wasserversorgung|suministro de agua|approvisionnement en eau|إمدادات المياه
+weather forecast|hava durumu tahmini|Wettervorhersage|pronóstico del tiempo|prévisions météo|النشرة الجوية
+web browser|internet tarayıcısı|Webbrowser|navegador web|navigateur web|متصفح الويب
+word processor|kelime işlemci|Textverarbeitungsprogramm|procesador de textos|traitement de texte|معالج النصوص
+work experience|iş deneyimi|Berufserfahrung|experiencia laboral|expérience professionnelle|خبرة عملية
+working hours|çalışma saatleri|Arbeitszeit|jornada laboral|temps de travail|ساعات العمل الرسمية
+youth hostel|gençlik yurdu|Jugendherberge|albergue juvenil|auberge de jeunesse|بيت الشباب

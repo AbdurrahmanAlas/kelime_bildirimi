@@ -79013,5 +79013,1103 @@
   "en": "clinical guideline",
   "de": "klinische Leitlinie",
   "level": "YOKDIL"
+ },
+ {
+  "tr": "başarım açıldı",
+  "en": "achievement unlocked",
+  "de": "Erfolg freigeschaltet",
+  "es": "logro desbloqueado",
+  "fr": "succès débloqué",
+  "level": "B1",
+  "ar": "تم فتح الإنجاز"
+ },
+ {
+  "tr": "hava trafiği",
+  "en": "air traffic",
+  "de": "Luftverkehr",
+  "es": "tráfico aéreo",
+  "fr": "trafic aérien",
+  "level": "B1",
+  "ar": "حركة الطيران"
+ },
+ {
+  "tr": "alerjik reaksiyon",
+  "en": "allergic reaction",
+  "de": "allergische Reaktion",
+  "es": "reacción alérgica",
+  "fr": "réaction allergique",
+  "level": "B1",
+  "ar": "رد فعل تحسسي"
+ },
+ {
+  "tr": "telesekreter",
+  "en": "answering machine",
+  "de": "Anrufbeantworter",
+  "es": "contestador automático",
+  "fr": "répondeur",
+  "level": "B1",
+  "ar": "جهاز الرد الآلي"
+ },
+ {
+  "tr": "varış saati",
+  "en": "arrival time",
+  "de": "Ankunftszeit",
+  "es": "hora de llegada",
+  "fr": "heure d'arrivée",
+  "level": "B1",
+  "ar": "وقت الوصول"
+ },
+ {
+  "tr": "pil şarj cihazı",
+  "en": "battery charger",
+  "de": "Batterieladegerät",
+  "es": "cargador de pilas",
+  "fr": "chargeur de piles",
+  "level": "B1",
+  "ar": "شاحن البطاريات"
+ },
+ {
+  "tr": "kan tahlili",
+  "en": "blood test",
+  "de": "Bluttest",
+  "es": "análisis de sangre",
+  "fr": "prise de sang",
+  "level": "B1",
+  "ar": "فحص الدم"
+ },
+ {
+  "tr": "beden dili",
+  "en": "body language",
+  "de": "Körpersprache",
+  "es": "lenguaje corporal",
+  "fr": "langage corporel",
+  "level": "B1",
+  "ar": "لغة الجسد"
+ },
+ {
+  "tr": "otobüs kartı",
+  "en": "bus pass",
+  "de": "Busausweis",
+  "es": "abono de autobús",
+  "fr": "carte de bus",
+  "level": "B1",
+  "ar": "بطاقة الحافلة"
+ },
+ {
+  "tr": "kartvizit",
+  "en": "business card",
+  "de": "Visitenkarte",
+  "es": "tarjeta de visita",
+  "fr": "carte de visite",
+  "level": "B1",
+  "ar": "بطاقة العمل"
+ },
+ {
+  "tr": "çağrı merkezi",
+  "en": "call center",
+  "de": "Callcenter",
+  "es": "centro de llamadas",
+  "fr": "centre d'appels",
+  "level": "B1",
+  "ar": "مركز الاتصال"
+ },
+ {
+  "tr": "otopark fişi",
+  "en": "car park ticket",
+  "de": "Parkschein",
+  "es": "tique de aparcamiento",
+  "fr": "ticket de parking",
+  "level": "B1",
+  "ar": "تذكرة الموقف"
+ },
+ {
+  "tr": "merkezi ısıtma",
+  "en": "central heating",
+  "de": "Zentralheizung",
+  "es": "calefacción central",
+  "fr": "chauffage central",
+  "level": "B1",
+  "ar": "تدفئة مركزية"
+ },
+ {
+  "tr": "hayır etkinliği",
+  "en": "charity event",
+  "de": "Wohltätigkeitsveranstaltung",
+  "es": "evento benéfico",
+  "fr": "événement caritatif",
+  "level": "B1",
+  "ar": "فعالية خيرية"
+ },
+ {
+  "tr": "kahve molası",
+  "en": "coffee break",
+  "de": "Kaffeepause",
+  "es": "pausa para el café",
+  "fr": "pause café",
+  "level": "B1",
+  "ar": "استراحة القهوة"
+ },
+ {
+  "tr": "sağduyu",
+  "en": "common sense",
+  "de": "gesunder Menschenverstand",
+  "es": "sentido común",
+  "fr": "bon sens",
+  "level": "B1",
+  "ar": "الفطرة السليمة"
+ },
+ {
+  "tr": "bilgisayar virüsü",
+  "en": "computer virus",
+  "de": "Computervirus",
+  "es": "virus informático",
+  "fr": "virus informatique",
+  "level": "B1",
+  "ar": "فيروس حاسوبي"
+ },
+ {
+  "tr": "kontakt lens",
+  "en": "contact lens",
+  "de": "Kontaktlinse",
+  "es": "lentilla",
+  "fr": "lentille de contact",
+  "level": "B1",
+  "ar": "عدسة لاصقة"
+ },
+ {
+  "tr": "öksürük şurubu",
+  "en": "cough syrup",
+  "de": "Hustensaft",
+  "es": "jarabe para la tos",
+  "fr": "sirop contre la toux",
+  "level": "B1",
+  "ar": "شراب السعال"
+ },
+ {
+  "tr": "teslimat ücreti",
+  "en": "delivery fee",
+  "de": "Liefergebühr",
+  "es": "gastos de envío",
+  "fr": "frais de livraison",
+  "level": "B1",
+  "ar": "رسوم التوصيل"
+ },
+ {
+  "tr": "uçuş kapısı",
+  "en": "departure gate",
+  "de": "Abfluggate",
+  "es": "puerta de embarque",
+  "fr": "porte d'embarquement",
+  "level": "B1",
+  "ar": "بوابة المغادرة"
+ },
+ {
+  "tr": "dijital kamera",
+  "en": "digital camera",
+  "de": "Digitalkamera",
+  "es": "cámara digital",
+  "fr": "appareil photo numérique",
+  "level": "B1",
+  "ar": "كاميرا رقمية"
+ },
+ {
+  "tr": "direksiyon dersi",
+  "en": "driving lesson",
+  "de": "Fahrstunde",
+  "es": "clase de conducir",
+  "fr": "leçon de conduite",
+  "level": "B1",
+  "ar": "درس قيادة"
+ },
+ {
+  "tr": "ehliyet sınavı",
+  "en": "driving test",
+  "de": "Fahrprüfung",
+  "es": "examen de conducir",
+  "fr": "examen du permis",
+  "level": "B1",
+  "ar": "امتحان القيادة"
+ },
+ {
+  "tr": "kuru cilt",
+  "en": "dry skin",
+  "de": "trockene Haut",
+  "es": "piel seca",
+  "fr": "peau sèche",
+  "level": "B1",
+  "ar": "بشرة جافة"
+ },
+ {
+  "tr": "kulak iltihabı",
+  "en": "ear infection",
+  "de": "Ohrenentzündung",
+  "es": "infección de oído",
+  "fr": "otite",
+  "level": "B1",
+  "ar": "التهاب الأذن"
+ },
+ {
+  "tr": "elektrik faturası",
+  "en": "electric bill",
+  "de": "Stromrechnung",
+  "es": "factura de la luz",
+  "fr": "facture d'électricité",
+  "level": "B1",
+  "ar": "فاتورة الكهرباء"
+ },
+ {
+  "tr": "acil çıkış",
+  "en": "emergency exit",
+  "de": "Notausgang",
+  "es": "salida de emergencia",
+  "fr": "sortie de secours",
+  "level": "B1",
+  "ar": "مخرج الطوارئ"
+ },
+ {
+  "tr": "İngilizce kursu",
+  "en": "english course",
+  "de": "Englischkurs",
+  "es": "curso de inglés",
+  "fr": "cours d'anglais",
+  "level": "B1",
+  "ar": "دورة إنجليزية"
+ },
+ {
+  "tr": "giriş ücreti",
+  "en": "entry fee",
+  "de": "Eintrittsgeld",
+  "es": "precio de entrada",
+  "fr": "droit d'entrée",
+  "level": "B1",
+  "ar": "رسم الدخول"
+ },
+ {
+  "tr": "aile hekimi",
+  "en": "family doctor",
+  "de": "Hausarzt",
+  "es": "médico de familia",
+  "fr": "médecin de famille",
+  "level": "B1",
+  "ar": "طبيب الأسرة"
+ },
+ {
+  "tr": "soyadı",
+  "en": "family name",
+  "de": "Familienname",
+  "es": "apellido",
+  "fr": "nom de famille",
+  "level": "B1",
+  "ar": "اسم العائلة"
+ },
+ {
+  "tr": "yangın alarmı",
+  "en": "fire alarm",
+  "de": "Feueralarm",
+  "es": "alarma de incendios",
+  "fr": "alarme incendie",
+  "level": "B1",
+  "ar": "إنذار الحريق"
+ },
+ {
+  "tr": "yangın tatbikatı",
+  "en": "fire drill",
+  "de": "Feuerübung",
+  "es": "simulacro de incendio",
+  "fr": "exercice d'évacuation",
+  "level": "B1",
+  "ar": "تدريب الإخلاء"
+ },
+ {
+  "tr": "ön ad",
+  "en": "first name",
+  "de": "Vorname",
+  "es": "nombre de pila",
+  "fr": "prénom",
+  "level": "B1",
+  "ar": "الاسم الأول"
+ },
+ {
+  "tr": "flash bellek",
+  "en": "flash drive",
+  "de": "USB-Stick",
+  "es": "memoria USB",
+  "fr": "clé USB",
+  "level": "B1",
+  "ar": "ذاكرة فلاش"
+ },
+ {
+  "tr": "gıda zehirlenmesi",
+  "en": "food poisoning",
+  "de": "Lebensmittelvergiftung",
+  "es": "intoxicación alimentaria",
+  "fr": "intoxication alimentaire",
+  "level": "B1",
+  "ar": "تسمم غذائي"
+ },
+ {
+  "tr": "yabancı dil",
+  "en": "foreign language",
+  "de": "Fremdsprache",
+  "es": "idioma extranjero",
+  "fr": "langue étrangère",
+  "level": "B1",
+  "ar": "لغة أجنبية"
+ },
+ {
+  "tr": "boş zaman",
+  "en": "free time",
+  "de": "Freizeit",
+  "es": "tiempo libre",
+  "fr": "temps libre",
+  "level": "B1",
+  "ar": "وقت الفراغ"
+ },
+ {
+  "tr": "ad soyad",
+  "en": "full name",
+  "de": "vollständiger Name",
+  "es": "nombre completo",
+  "fr": "nom complet",
+  "level": "B1",
+  "ar": "الاسم الكامل"
+ },
+ {
+  "tr": "tam zamanlı iş",
+  "en": "full-time job",
+  "de": "Vollzeitstelle",
+  "es": "trabajo a tiempo completo",
+  "fr": "emploi à temps plein",
+  "level": "B1",
+  "ar": "وظيفة بدوام كامل"
+ },
+ {
+  "tr": "pompacı",
+  "en": "gas station attendant",
+  "de": "Tankwart",
+  "es": "empleado de gasolinera",
+  "fr": "pompiste",
+  "level": "B1",
+  "ar": "عامل محطة الوقود"
+ },
+ {
+  "tr": "genel kültür",
+  "en": "general knowledge",
+  "de": "Allgemeinwissen",
+  "es": "cultura general",
+  "fr": "culture générale",
+  "level": "B1",
+  "ar": "المعلومات العامة"
+ },
+ {
+  "tr": "hediye kartı",
+  "en": "gift card",
+  "de": "Geschenkkarte",
+  "es": "tarjeta regalo",
+  "fr": "carte cadeau",
+  "level": "B1",
+  "ar": "بطاقة هدايا"
+ },
+ {
+  "tr": "görgü",
+  "en": "good manners",
+  "de": "gute Manieren",
+  "es": "buenos modales",
+  "fr": "bonnes manières",
+  "level": "B1",
+  "ar": "حسن الأخلاق"
+ },
+ {
+  "tr": "sera etkisi",
+  "en": "greenhouse effect",
+  "de": "Treibhauseffekt",
+  "es": "efecto invernadero",
+  "fr": "effet de serre",
+  "level": "B1",
+  "ar": "تأثير الدفيئة"
+ },
+ {
+  "tr": "saç kurutma makinesi",
+  "en": "hair dryer",
+  "de": "Haartrockner",
+  "es": "secador de pelo",
+  "fr": "sèche-cheveux",
+  "level": "B1",
+  "ar": "مجفف الشعر"
+ },
+ {
+  "tr": "el bagajı",
+  "en": "hand luggage",
+  "de": "Handgepäck",
+  "es": "equipaje de mano",
+  "fr": "bagage à main",
+  "level": "B1",
+  "ar": "أمتعة يدوية"
+ },
+ {
+  "tr": "kalp krizi",
+  "en": "heart attack",
+  "de": "Herzinfarkt",
+  "es": "ataque al corazón",
+  "fr": "crise cardiaque",
+  "level": "B1",
+  "ar": "نوبة قلبية"
+ },
+ {
+  "tr": "lise",
+  "en": "high school",
+  "de": "Gymnasium",
+  "es": "instituto",
+  "fr": "lycée",
+  "level": "B1",
+  "ar": "مدرسة ثانوية"
+ },
+ {
+  "tr": "ev adresi",
+  "en": "home address",
+  "de": "Wohnanschrift",
+  "es": "domicilio",
+  "fr": "adresse personnelle",
+  "level": "B1",
+  "ar": "عنوان المنزل"
+ },
+ {
+  "tr": "toplu konut",
+  "en": "housing estate",
+  "de": "Wohnsiedlung",
+  "es": "urbanización",
+  "fr": "lotissement",
+  "level": "B1",
+  "ar": "مجمع سكني"
+ },
+ {
+  "tr": "mürekkep kartuşu",
+  "en": "ink cartridge",
+  "de": "Tintenpatrone",
+  "es": "cartucho de tinta",
+  "fr": "cartouche d'encre",
+  "level": "B1",
+  "ar": "خرطوشة حبر"
+ },
+ {
+  "tr": "internet bağlantısı",
+  "en": "internet connection",
+  "de": "Internetverbindung",
+  "es": "conexión a internet",
+  "fr": "connexion internet",
+  "level": "B1",
+  "ar": "اتصال الإنترنت"
+ },
+ {
+  "tr": "reklam postası",
+  "en": "junk mail",
+  "de": "Werbepost",
+  "es": "correo basura",
+  "fr": "courrier publicitaire",
+  "level": "B1",
+  "ar": "بريد دعائي"
+ },
+ {
+  "tr": "dil engeli",
+  "en": "language barrier",
+  "de": "Sprachbarriere",
+  "es": "barrera idiomática",
+  "fr": "barrière de la langue",
+  "level": "B1",
+  "ar": "حاجز اللغة"
+ },
+ {
+  "tr": "mektup kutusu",
+  "en": "letter box",
+  "de": "Briefschlitz",
+  "es": "buzón de puerta",
+  "fr": "fente à lettres",
+  "level": "B1",
+  "ar": "فتحة الرسائل"
+ },
+ {
+  "tr": "can yeleği",
+  "en": "life jacket",
+  "de": "Schwimmweste",
+  "es": "chaleco salvavidas",
+  "fr": "gilet de sauvetage",
+  "level": "B1",
+  "ar": "سترة النجاة"
+ },
+ {
+  "tr": "ışık yılı",
+  "en": "light year",
+  "de": "Lichtjahr",
+  "es": "año luz",
+  "fr": "année-lumière",
+  "level": "B1",
+  "ar": "سنة ضوئية"
+ },
+ {
+  "tr": "yaşam koşulları",
+  "en": "living conditions",
+  "de": "Lebensbedingungen",
+  "es": "condiciones de vida",
+  "fr": "conditions de vie",
+  "level": "B1",
+  "ar": "ظروف المعيشة"
+ },
+ {
+  "tr": "anons",
+  "en": "loudspeaker announcement",
+  "de": "Durchsage",
+  "es": "anuncio por megafonía",
+  "fr": "annonce au haut-parleur",
+  "level": "B1",
+  "ar": "إعلان بمكبر الصوت"
+ },
+ {
+  "tr": "kayıp eşya",
+  "en": "lost property",
+  "de": "Fundsachen",
+  "es": "objetos perdidos",
+  "fr": "objets trouvés",
+  "level": "B1",
+  "ar": "المفقودات"
+ },
+ {
+  "tr": "aşk mektubu",
+  "en": "love letter",
+  "de": "Liebesbrief",
+  "es": "carta de amor",
+  "fr": "lettre d'amour",
+  "level": "B1",
+  "ar": "رسالة حب"
+ },
+ {
+  "tr": "ana yol",
+  "en": "main road",
+  "de": "Hauptstraße",
+  "es": "carretera principal",
+  "fr": "route principale",
+  "level": "B1",
+  "ar": "الطريق الرئيسي"
+ },
+ {
+  "tr": "kızlık soyadı",
+  "en": "maiden name",
+  "de": "Mädchenname",
+  "es": "apellido de soltera",
+  "fr": "nom de jeune fille",
+  "level": "B1",
+  "ar": "اسم العائلة قبل الزواج"
+ },
+ {
+  "tr": "muayene",
+  "en": "medical examination",
+  "de": "ärztliche Untersuchung",
+  "es": "reconocimiento médico",
+  "fr": "examen médical",
+  "level": "B1",
+  "ar": "فحص طبي"
+ },
+ {
+  "tr": "üyelik kartı",
+  "en": "membership card",
+  "de": "Mitgliedsausweis",
+  "es": "carné de socio",
+  "fr": "carte de membre",
+  "level": "B1",
+  "ar": "بطاقة العضوية"
+ },
+ {
+  "tr": "toplantı odası",
+  "en": "meeting room",
+  "de": "Besprechungsraum",
+  "es": "sala de reuniones",
+  "fr": "salle de réunion",
+  "level": "B1",
+  "ar": "قاعة الاجتماعات"
+ },
+ {
+  "tr": "duyuru panosu",
+  "en": "message board",
+  "de": "Schwarzes Brett",
+  "es": "tablón de anuncios",
+  "fr": "panneau d'affichage",
+  "level": "B1",
+  "ar": "لوحة الرسائل"
+ },
+ {
+  "tr": "orta yaş",
+  "en": "middle age",
+  "de": "mittleres Alter",
+  "es": "mediana edad",
+  "fr": "âge mûr",
+  "level": "B1",
+  "ar": "منتصف العمر"
+ },
+ {
+  "tr": "mobil şebeke",
+  "en": "mobile network",
+  "de": "Mobilfunknetz",
+  "es": "red móvil",
+  "fr": "réseau mobile",
+  "level": "B1",
+  "ar": "شبكة المحمول"
+ },
+ {
+  "tr": "ana dil",
+  "en": "mother tongue",
+  "de": "Muttersprache",
+  "es": "lengua materna",
+  "fr": "langue maternelle",
+  "level": "B1",
+  "ar": "اللغة الأم"
+ },
+ {
+  "tr": "sinema bileti",
+  "en": "movie theater ticket",
+  "de": "Kinokarte",
+  "es": "entrada de cine",
+  "fr": "place de cinéma",
+  "level": "B1",
+  "ar": "تذكرة السينما"
+ },
+ {
+  "tr": "haber bülteni",
+  "en": "news report",
+  "de": "Nachrichtenbericht",
+  "es": "reportaje informativo",
+  "fr": "reportage",
+  "level": "B1",
+  "ar": "تقرير إخباري"
+ },
+ {
+  "tr": "en yakın akraba",
+  "en": "next of kin",
+  "de": "nächste Angehörige",
+  "es": "pariente más cercano",
+  "fr": "proche parent",
+  "level": "B1",
+  "ar": "أقرب الأقارب"
+ },
+ {
+  "tr": "yaşlılık",
+  "en": "old age",
+  "de": "hohes Alter",
+  "es": "vejez",
+  "fr": "vieillesse",
+  "level": "B1",
+  "ar": "الشيخوخة"
+ },
+ {
+  "tr": "paket tur",
+  "en": "package holiday",
+  "de": "Pauschalreise",
+  "es": "viaje organizado",
+  "fr": "voyage organisé",
+  "level": "B1",
+  "ar": "رحلة سياحية شاملة"
+ },
+ {
+  "tr": "yarı zamanlı iş",
+  "en": "part-time job",
+  "de": "Teilzeitstelle",
+  "es": "trabajo a tiempo parcial",
+  "fr": "emploi à temps partiel",
+  "level": "B1",
+  "ar": "وظيفة بدوام جزئي"
+ },
+ {
+  "tr": "telefon faturası",
+  "en": "phone bill",
+  "de": "Telefonrechnung",
+  "es": "factura del teléfono",
+  "fr": "facture de téléphone",
+  "level": "B1",
+  "ar": "فاتورة الهاتف"
+ },
+ {
+  "tr": "posta kodu",
+  "en": "postal code",
+  "de": "Postleitzahl",
+  "es": "código postal",
+  "fr": "code postal",
+  "level": "B1",
+  "ar": "الرمز البريدي"
+ },
+ {
+  "tr": "elektrik kesintisi",
+  "en": "power cut",
+  "de": "Stromausfall",
+  "es": "apagón",
+  "fr": "coupure de courant",
+  "level": "B1",
+  "ar": "انقطاع الكهرباء"
+ },
+ {
+  "tr": "fiyat etiketi",
+  "en": "price tag",
+  "de": "Preisschild",
+  "es": "etiqueta del precio",
+  "fr": "étiquette de prix",
+  "level": "B1",
+  "ar": "بطاقة السعر"
+ },
+ {
+  "tr": "özel okul",
+  "en": "private school",
+  "de": "Privatschule",
+  "es": "colegio privado",
+  "fr": "école privée",
+  "level": "B1",
+  "ar": "مدرسة خاصة"
+ },
+ {
+  "tr": "kamuoyu",
+  "en": "public opinion",
+  "de": "öffentliche Meinung",
+  "es": "opinión pública",
+  "fr": "opinion publique",
+  "level": "B1",
+  "ar": "الرأي العام"
+ },
+ {
+  "tr": "devlet okulu",
+  "en": "public school",
+  "de": "staatliche Schule",
+  "es": "colegio público",
+  "fr": "école publique",
+  "level": "B1",
+  "ar": "مدرسة حكومية"
+ },
+ {
+  "tr": "yağmur ormanı",
+  "en": "rain forest",
+  "de": "Regenwald",
+  "es": "selva tropical",
+  "fr": "forêt tropicale",
+  "level": "B1",
+  "ar": "غابة مطيرة"
+ },
+ {
+  "tr": "okuma gözlüğü",
+  "en": "reading glasses",
+  "de": "Lesebrille",
+  "es": "gafas de lectura",
+  "fr": "lunettes de lecture",
+  "level": "B1",
+  "ar": "نظارة القراءة"
+ },
+ {
+  "tr": "danışma masası",
+  "en": "reception desk",
+  "de": "Empfangstheke",
+  "es": "mostrador de recepción",
+  "fr": "bureau d'accueil",
+  "level": "B1",
+  "ar": "مكتب الاستقبال"
+ },
+ {
+  "tr": "ücra bölge",
+  "en": "remote area",
+  "de": "abgelegene Gegend",
+  "es": "zona remota",
+  "fr": "région isolée",
+  "level": "B1",
+  "ar": "منطقة نائية"
+ },
+ {
+  "tr": "gidiş dönüş bileti",
+  "en": "return ticket",
+  "de": "Rückfahrkarte",
+  "es": "billete de ida y vuelta",
+  "fr": "billet aller-retour",
+  "level": "B1",
+  "ar": "تذكرة ذهاب وعودة"
+ },
+ {
+  "tr": "trafik kazası",
+  "en": "road accident",
+  "de": "Verkehrsunfall",
+  "es": "accidente de tráfico",
+  "fr": "accident de la route",
+  "level": "B1",
+  "ar": "حادث مروري"
+ },
+ {
+  "tr": "trafik levhası",
+  "en": "road sign",
+  "de": "Verkehrsschild",
+  "es": "señal de tráfico",
+  "fr": "panneau routier",
+  "level": "B1",
+  "ar": "لافتة طريق"
+ },
+ {
+  "tr": "güvenlik kemeri",
+  "en": "safety belt",
+  "de": "Anschnallgurt",
+  "es": "cinturón de sujeción",
+  "fr": "ceinture de retenue",
+  "level": "B1",
+  "ar": "حزام السلامة"
+ },
+ {
+  "tr": "ikinci el",
+  "en": "second-hand",
+  "de": "gebraucht",
+  "es": "de segunda mano",
+  "fr": "d'occasion",
+  "level": "B1",
+  "ar": "مستعمل"
+ },
+ {
+  "tr": "ayakkabı numarası",
+  "en": "shoe size",
+  "de": "Schuhgröße",
+  "es": "número de calzado",
+  "fr": "pointure",
+  "level": "B1",
+  "ar": "مقاس الحذاء"
+ },
+ {
+  "tr": "çarşı merkezi",
+  "en": "shopping centre",
+  "de": "Einkaufsgalerie",
+  "es": "galería comercial",
+  "fr": "galerie marchande",
+  "level": "B1",
+  "ar": "مجمع تسوق"
+ },
+ {
+  "tr": "alışveriş listesi",
+  "en": "shopping list",
+  "de": "Einkaufsliste",
+  "es": "lista de la compra",
+  "fr": "liste de courses",
+  "level": "B1",
+  "ar": "قائمة المشتريات"
+ },
+ {
+  "tr": "tek kişilik oda",
+  "en": "single room",
+  "de": "Einzelzimmer",
+  "es": "habitación individual",
+  "fr": "chambre simple",
+  "level": "B1",
+  "ar": "غرفة مفردة"
+ },
+ {
+  "tr": "çift kişilik oda",
+  "en": "double room",
+  "de": "Doppelzimmer",
+  "es": "habitación doble",
+  "fr": "chambre double",
+  "level": "B1",
+  "ar": "غرفة مزدوجة"
+ },
+ {
+  "tr": "cilt bakımı",
+  "en": "skin care",
+  "de": "Hautpflege",
+  "es": "cuidado de la piel",
+  "fr": "soin de la peau",
+  "level": "B1",
+  "ar": "العناية بالبشرة"
+ },
+ {
+  "tr": "uyku hapı",
+  "en": "sleeping pill",
+  "de": "Schlaftablette",
+  "es": "somnífero",
+  "fr": "somnifère",
+  "level": "B1",
+  "ar": "حبة منومة"
+ },
+ {
+  "tr": "sosyal hizmet uzmanı",
+  "en": "social worker",
+  "de": "Sozialarbeiter",
+  "es": "trabajador social",
+  "fr": "assistant social",
+  "level": "B1",
+  "ar": "أخصائي اجتماعي"
+ },
+ {
+  "tr": "güneş enerjisi",
+  "en": "solar energy",
+  "de": "Solarenergie",
+  "es": "energía solar",
+  "fr": "énergie solaire",
+  "level": "B1",
+  "ar": "الطاقة الشمسية"
+ },
+ {
+  "tr": "boş vakit",
+  "en": "spare time",
+  "de": "freie Zeit",
+  "es": "ratos libres",
+  "fr": "loisirs",
+  "level": "B1",
+  "ar": "أوقات الفراغ"
+ },
+ {
+  "tr": "spor malzemesi",
+  "en": "sports equipment",
+  "de": "Sportausrüstung",
+  "es": "material deportivo",
+  "fr": "équipement sportif",
+  "level": "B1",
+  "ar": "معدات رياضية"
+ },
+ {
+  "tr": "ruh hali",
+  "en": "state of mind",
+  "de": "Gemütsverfassung",
+  "es": "estado de ánimo",
+  "fr": "état d'esprit",
+  "level": "B1",
+  "ar": "الحالة الذهنية"
+ },
+ {
+  "tr": "adım adım",
+  "en": "step by step",
+  "de": "Schritt für Schritt",
+  "es": "paso a paso",
+  "fr": "pas à pas",
+  "level": "B1",
+  "ar": "خطوة بخطوة"
+ },
+ {
+  "tr": "güneş kremi",
+  "en": "sun cream",
+  "de": "Sonnencreme",
+  "es": "crema solar",
+  "fr": "crème solaire",
+  "level": "B1",
+  "ar": "واقي الشمس"
+ },
+ {
+  "tr": "yüzme dersi",
+  "en": "swimming lesson",
+  "de": "Schwimmunterricht",
+  "es": "clase de natación",
+  "fr": "cours de natation",
+  "level": "B1",
+  "ar": "درس سباحة"
+ },
+ {
+  "tr": "sofra adabı",
+  "en": "table manners",
+  "de": "Tischmanieren",
+  "es": "modales en la mesa",
+  "fr": "manières de table",
+  "level": "B1",
+  "ar": "آداب المائدة"
+ },
+ {
+  "tr": "öğretim kadrosu",
+  "en": "teaching staff",
+  "de": "Lehrkörper",
+  "es": "profesorado",
+  "fr": "corps enseignant",
+  "level": "B1",
+  "ar": "هيئة التدريس"
+ },
+ {
+  "tr": "ders kitabı",
+  "en": "text book",
+  "de": "Lehrbuch",
+  "es": "libro de texto",
+  "fr": "manuel scolaire",
+  "level": "B1",
+  "ar": "كتاب مدرسي"
+ },
+ {
+  "tr": "saat dilimi",
+  "en": "time zone",
+  "de": "Zeitzone",
+  "es": "huso horario",
+  "fr": "fuseau horaire",
+  "level": "B1",
+  "ar": "منطقة زمنية"
+ },
+ {
+  "tr": "sefer saati değişikliği",
+  "en": "timetable change",
+  "de": "Fahrplanänderung",
+  "es": "cambio de horario",
+  "fr": "changement d'horaire",
+  "level": "B1",
+  "ar": "تغيير المواعيد"
+ },
+ {
+  "tr": "diş çürüğü",
+  "en": "tooth decay",
+  "de": "Karies",
+  "es": "caries",
+  "fr": "carie dentaire",
+  "level": "B1",
+  "ar": "تسوس الأسنان"
+ },
+ {
+  "tr": "ısı yalıtımlı şişe",
+  "en": "vacuum flask",
+  "de": "Isolierflasche",
+  "es": "botella térmica",
+  "fr": "bouteille isotherme",
+  "level": "B1",
+  "ar": "قارورة حافظة للحرارة"
+ },
+ {
+  "tr": "çamaşır deterjanı",
+  "en": "washing powder",
+  "de": "Waschpulver",
+  "es": "detergente en polvo",
+  "fr": "lessive en poudre",
+  "level": "B1",
+  "ar": "مسحوق الغسيل"
+ },
+ {
+  "tr": "bulaşık deterjanı",
+  "en": "washing-up liquid",
+  "de": "Spülmittel",
+  "es": "lavavajillas líquido",
+  "fr": "liquide vaisselle",
+  "level": "B1",
+  "ar": "سائل غسل الأطباق"
+ },
+ {
+  "tr": "atık kağıt",
+  "en": "waste paper",
+  "de": "Altpapier",
+  "es": "papel usado",
+  "fr": "vieux papiers",
+  "level": "B1",
+  "ar": "ورق مهمل"
+ },
+ {
+  "tr": "su temini",
+  "en": "water supply",
+  "de": "Wasserversorgung",
+  "es": "suministro de agua",
+  "fr": "approvisionnement en eau",
+  "level": "B1",
+  "ar": "إمدادات المياه"
+ },
+ {
+  "tr": "internet tarayıcısı",
+  "en": "web browser",
+  "de": "Webbrowser",
+  "es": "navegador web",
+  "fr": "navigateur web",
+  "level": "B1",
+  "ar": "متصفح الويب"
+ },
+ {
+  "tr": "kelime işlemci",
+  "en": "word processor",
+  "de": "Textverarbeitungsprogramm",
+  "es": "procesador de textos",
+  "fr": "traitement de texte",
+  "level": "B1",
+  "ar": "معالج النصوص"
  }
 ]
