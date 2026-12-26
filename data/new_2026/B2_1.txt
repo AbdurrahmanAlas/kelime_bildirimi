@@ -1,0 +1,112 @@
+access point|erişim noktası|Zugangspunkt|punto de acceso|point d'accès|نقطة وصول
+algorithm|algoritma|Algorithmus|algoritmo|algorithme|خوارزمية
+antivirus software|virüs koruma yazılımı|Antivirenprogramm|programa antivirus|logiciel antivirus|برنامج مكافحة الفيروسات
+artificial intelligence|yapay zeka|künstliche Intelligenz|inteligencia artificial|intelligence artificielle|الذكاء الاصطناعي
+attachment|ek dosya|Dateianhang|archivo adjunto|pièce jointe|مرفق
+backup copy|yedek kopya|Sicherungskopie|copia de seguridad|copie de sauvegarde|نسخة احتياطية
+bandwidth|bant genişliği|Bandbreite|ancho de banda|bande passante|عرض النطاق
+bookmark|yer imi|Lesezeichen|marcador de página|signet|علامة مرجعية
+broadband|geniş bant|Breitband|banda ancha|haut débit|النطاق العريض
+circuit board|devre kartı|Platine|placa de circuito|carte de circuit imprimé|لوحة الدوائر
+cloud storage|bulut depolama|Cloudspeicher|almacenamiento en la nube|stockage en ligne|التخزين السحابي
+computer program|bilgisayar programı|Computerprogramm|programa informático|programme informatique|برنامج حاسوبي
+cursor|imleç|Cursor|cursor|curseur|مؤشر الكتابة
+cyber attack|siber saldırı|Cyberangriff|ciberataque|cyberattaque|هجوم إلكتروني
+database|veri tabanı|Datenbank|base de datos|base de données|قاعدة بيانات
+data protection|veri koruma|Datenschutz|protección de datos|protection des données|حماية البيانات
+desktop computer|masaüstü bilgisayar|Desktop-Computer|ordenador de sobremesa|ordinateur de bureau|حاسوب مكتبي
+digital signature|elektronik imza|digitale Signatur|firma digital|signature numérique|التوقيع الرقمي
+download speed|indirme hızı|Downloadgeschwindigkeit|velocidad de descarga|débit descendant|سرعة التنزيل
+drone|insansız hava aracı|Drohne|dron|drone|طائرة مسيرة
+encryption|şifreleme|Verschlüsselung|cifrado|chiffrement|تشفير
+external hard drive|harici disk|externe Festplatte|disco duro externo|disque dur externe|قرص صلب خارجي
+firewall|güvenlik duvarı|Brandmauer|cortafuegos|pare-feu|جدار الحماية
+folder|klasör|Ordner|carpeta|dossier|مجلد
+graphics card|ekran kartı|Grafikkarte|tarjeta gráfica|carte graphique|بطاقة الرسوميات
+hacker|bilgisayar korsanı|Hacker|pirata informático|pirate informatique|مخترق
+hard disk|sabit disk|Festplatte|disco duro|disque dur|قرص صلب
+headset|kulaklıklı mikrofon|Kopfhörer mit Mikrofon|auriculares con micrófono|micro-casque|سماعة رأس بميكروفون
+home page|ana sayfa|Startseite|página de inicio|page d'accueil|الصفحة الرئيسية
+inbox|gelen kutusu|Posteingang|bandeja de entrada|boîte de réception|صندوق الوارد
+login details|giriş bilgileri|Anmeldedaten|datos de acceso|identifiants|بيانات الدخول
+memory card|hafıza kartı|Speicherkarte|tarjeta de memoria|carte mémoire|بطاقة ذاكرة
+microchip|mikroçip|Mikrochip|microchip|puce électronique|رقاقة دقيقة
+motherboard|anakart|Hauptplatine|placa base|carte mère|اللوحة الأم
+network cable|ağ kablosu|Netzwerkkabel|cable de red|câble réseau|كابل الشبكة
+operating system|işletim sistemi|Betriebssystem|sistema operativo|système d'exploitation|نظام التشغيل
+power bank|taşınabilir şarj cihazı|Powerbank|batería externa|batterie externe|بطارية متنقلة
+processor|işlemci|Prozessor|procesador|processeur|معالج
+QR code|kare kod|QR-Code|código QR|code QR|رمز الاستجابة السريعة
+screensaver|ekran koruyucu|Bildschirmschoner|salvapantallas|économiseur d'écran|شاشة التوقف
+screenshot|ekran görüntüsü|Bildschirmfoto|captura de pantalla|capture d'écran|لقطة شاشة
+server room|sunucu odası|Serverraum|sala de servidores|salle des serveurs|غرفة الخوادم
+smartwatch|akıllı saat|Smartwatch|reloj inteligente|montre connectée|ساعة ذكية
+software update|yazılım güncellemesi|Softwareaktualisierung|actualización de software|mise à jour logicielle|تحديث البرنامج
+spam folder|gereksiz posta klasörü|Spamordner|carpeta de correo no deseado|dossier des indésirables|مجلد البريد المزعج
+spreadsheet|hesap tablosu|Tabellenkalkulation|hoja de cálculo|feuille de calcul|جدول بيانات
+streaming service|yayın akışı hizmeti|Streamingdienst|servicio de transmisión|service de diffusion en continu|خدمة البث
+touch screen|dokunmatik ekran|Berührungsbildschirm|pantalla táctil|écran tactile|شاشة لمس
+two-factor authentication|iki adımlı doğrulama|Zwei-Faktor-Authentifizierung|verificación en dos pasos|double authentification|التحقق بخطوتين
+upload|yüklemek (internete)|hochladen|subir archivos|téléverser|يرفع ملفا
+username|kullanıcı adı|Benutzername|nombre de usuario|nom d'utilisateur|اسم المستخدم
+video call|görüntülü arama|Videoanruf|videollamada|appel vidéo|مكالمة فيديو
+virtual reality|sanal gerçeklik|virtuelle Realität|realidad virtual|réalité virtuelle|الواقع الافتراضي
+webcam|internet kamerası|Webcam|cámara web|webcaméra|كاميرا الويب
+wireless router|kablosuz modem|WLAN-Router|rúter inalámbrico|routeur sans fil|موجه لاسلكي
+asteroid|asteroit|Asteroid|asteroide|astéroïde|كويكب
+astronomer|gök bilimci|Astronom|astrónomo|astronome|عالم فلك
+black hole|kara delik|Schwarzes Loch|agujero negro|trou noir|ثقب أسود
+comet|kuyruklu yıldız|Komet|cometa celeste|comète|مذنب
+constellation|takımyıldız|Sternbild|constelación|constellation|كوكبة نجوم
+galaxy|galaksi|Galaxie|galaxia|galaxie|مجرة
+gravity|yer çekimi|Schwerkraft|gravedad|gravité|الجاذبية
+lunar eclipse|ay tutulması|Mondfinsternis|eclipse lunar|éclipse lunaire|خسوف القمر
+solar eclipse|güneş tutulması|Sonnenfinsternis|eclipse solar|éclipse solaire|كسوف الشمس
+milky way|samanyolu|Milchstraße|Vía Láctea|Voie lactée|درب التبانة
+observatory|gözlemevi|Sternwarte|observatorio|observatoire|مرصد
+orbit|yörünge|Umlaufbahn|órbita|orbite|مدار
+rocket launch|roket fırlatma|Raketenstart|lanzamiento de cohete|lancement de fusée|إطلاق الصاروخ
+satellite|uydu|Satellit|satélite|satellite|قمر صناعي
+solar system|güneş sistemi|Sonnensystem|sistema solar|système solaire|المجموعة الشمسية
+space station|uzay istasyonu|Raumstation|estación espacial|station spatiale|محطة فضائية
+spacecraft|uzay aracı|Raumfahrzeug|nave espacial|vaisseau spatial|مركبة فضائية
+telescope|teleskop|Teleskop|telescopio|télescope|تلسكوب
+atom|atom|Atom|átomo|atome|ذرة
+molecule|molekül|Molekül|molécula|molécule|جزيء
+electron|elektron|Elektron|electrón|électron|إلكترون
+proton|proton|Proton|protón|proton|بروتون
+neutron|nötron|Neutron|neutrón|neutron|نيوترون
+nucleus|çekirdek (atom)|Atomkern|núcleo|noyau|نواة
+chemical reaction|kimyasal tepkime|chemische Reaktion|reacción química|réaction chimique|تفاعل كيميائي
+compound|bileşik|chemische Verbindung|compuesto químico|composé chimique|مركب كيميائي
+alloy|alaşım|Legierung|aleación|alliage|سبيكة
+catalyst|katalizör|Katalysator|catalizador|catalyseur|عامل حفاز
+boiling point|kaynama noktası|Siedepunkt|punto de ebullición|point d'ébullition|درجة الغليان
+freezing point|donma noktası|Gefrierpunkt|punto de congelación|point de congélation|درجة التجمد
+melting point|erime noktası|Schmelzpunkt|punto de fusión|point de fusion|درجة الانصهار
+density|yoğunluk|Dichte|densidad|densité|كثافة
+friction|sürtünme|Reibung|fricción|frottement|احتكاك
+magnetic field|manyetik alan|Magnetfeld|campo magnético|champ magnétique|مجال مغناطيسي
+electric current|elektrik akımı|elektrischer Strom|corriente eléctrica|courant électrique|تيار كهربائي
+voltage|gerilim|elektrische Spannung|voltaje|tension électrique|الجهد الكهربائي
+wavelength|dalga boyu|Wellenlänge|longitud de onda|longueur d'onde|طول موجي
+frequency|frekans|Frequenz|frecuencia|fréquence|تردد
+velocity|hız (vektörel)|Geschwindigkeitsvektor|velocidad vectorial|vitesse vectorielle|السرعة المتجهة
+acceleration|ivme|Beschleunigung|aceleración|accélération|تسارع
+test tube|deney tüpü|Reagenzglas|tubo de ensayo|éprouvette|أنبوب اختبار
+microscope|mikroskop|Mikroskop|microscopio|microscope|مجهر
+laboratory technician|laboratuvar teknisyeni|Laborant|técnico de laboratorio|technicien de laboratoire|فني مختبر
+cell division|hücre bölünmesi|Zellteilung|división celular|division cellulaire|انقسام الخلية
+genome|genom|Genom|genoma|génome|جينوم
+chromosome|kromozom|Chromosom|cromosoma|chromosome|كروموسوم
+enzyme|enzim|Enzym|enzima|enzyme|إنزيم
+protein synthesis|protein sentezi|Proteinsynthese|síntesis de proteínas|synthèse des protéines|تصنيع البروتين
+mammal|memeli|Säugetier|mamífero|mammifère|ثدييات
+reptile|sürüngen|Reptil|reptil|reptile|زاحف
+amphibian|iki yaşamlı|Amphibie|anfibio|amphibien|برمائي
+invertebrate|omurgasız|wirbelloses Tier|invertebrado|invertébré|لافقاري
+vertebrate|omurgalı|Wirbeltier|vertebrado|vertébré|فقاري
+predator|yırtıcı|Raubtier|depredador|prédateur|حيوان مفترس
+prey|av|Beutetier|presa de caza|proie|فريسة
+hibernation|kış uykusu|Winterschlaf|hibernación|hibernation|البيات الشتوي
+migration route|göç yolu|Zugroute|ruta migratoria|route migratoire|مسار الهجرة

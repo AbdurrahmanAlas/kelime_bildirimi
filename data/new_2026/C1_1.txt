@@ -1,0 +1,117 @@
+anaesthetic|anestezi ilacı|Betäubungsmittel|anestésico|anesthésique|مخدر طبي
+antibody|antikor|Antikörper|anticuerpo|anticorps|جسم مضاد
+antiseptic|antiseptik|Desinfektionsmittel|antiséptico|antiseptique|مطهر
+appendicitis|apandisit|Blinddarmentzündung|apendicitis|appendicite|التهاب الزائدة
+arthritis|eklem iltihabı|Arthritis|artritis|arthrite|التهاب المفاصل
+asthma|astım|Asthma|asma|asthme|الربو
+autopsy|otopsi|Obduktion|autopsia|autopsie|تشريح الجثة
+bacterium|bakteri|Bakterie|bacteria|bactérie|بكتيريا
+biopsy|biyopsi|Biopsie|biopsia|biopsie|خزعة
+blood donor|kan bağışçısı|Blutspender|donante de sangre|donneur de sang|متبرع بالدم
+bone marrow|kemik iliği|Knochenmark|médula ósea|moelle osseuse|نخاع العظم
+bronchitis|bronşit|Bronchitis|bronquitis|bronchite|التهاب الشعب الهوائية
+cardiac arrest|kalp durması|Herzstillstand|paro cardíaco|arrêt cardiaque|توقف القلب
+cartilage|kıkırdak|Knorpel|cartílago|cartilage|غضروف
+cataract|katarakt|grauer Star|catarata del ojo|cataracte|إعتام عدسة العين
+chemotherapy|kemoterapi|Chemotherapie|quimioterapia|chimiothérapie|العلاج الكيميائي
+chickenpox|su çiçeği|Windpocken|varicela|varicelle|جدري الماء
+cholera|kolera|Cholera|cólera|choléra|الكوليرا
+chronic illness|kronik hastalık|chronische Krankheit|enfermedad crónica|maladie chronique|مرض مزمن
+clinical trial|klinik deney|klinische Studie|ensayo clínico|essai clinique|تجربة سريرية
+concussion|beyin sarsıntısı|Gehirnerschütterung|conmoción cerebral|commotion cérébrale|ارتجاج المخ
+contagious disease|bulaşıcı hastalık|ansteckende Krankheit|enfermedad contagiosa|maladie contagieuse|مرض معد
+convalescence|nekahet|Genesungszeit|convalecencia|convalescence|فترة النقاهة
+dehydration|susuz kalma|Austrocknung|deshidratación|déshydratation|جفاف الجسم
+dementia|bunama|Demenz|demencia|démence|الخرف
+diabetes|şeker hastalığı|Zuckerkrankheit|diabetes|diabète|مرض السكري
+diagnosis|tanı|Diagnose|diagnóstico|diagnostic|تشخيص
+diarrhoea|ishal|Durchfall|diarrea|diarrhée|إسهال
+dislocation|çıkık|Verrenkung|luxación|luxation|خلع المفصل
+dosage|doz ayarı|Dosierung|dosificación|posologie|الجرعة
+epidemic|salgın|Epidemie|epidemia|épidémie|وباء
+pandemic|küresel salgın|Pandemie|pandemia|pandémie|جائحة
+epilepsy|sara hastalığı|Epilepsie|epilepsia|épilepsie|الصرع
+fracture|kırık (kemik)|Knochenbruch|fractura|fracture|كسر العظم
+gallbladder|safra kesesi|Gallenblase|vesícula biliar|vésicule biliaire|المرارة
+general anaesthesia|genel anestezi|Vollnarkose|anestesia general|anesthésie générale|التخدير العام
+haemorrhage|iç kanama|Blutung|hemorragia|hémorragie|نزيف
+hepatitis|hepatit|Hepatitis|hepatitis|hépatite|التهاب الكبد
+hereditary|kalıtsal|erblich|hereditario|héréditaire|وراثي
+hormone|hormon|Hormon|hormona|hormone|هرمون
+hypertension|yüksek tansiyon|Bluthochdruck|hipertensión|hypertension|ارتفاع ضغط الدم
+immune system|bağışıklık sistemi|Immunsystem|sistema inmunitario|système immunitaire|الجهاز المناعي
+immunisation|bağışıklama|Immunisierung|inmunización|immunisation|التحصين
+incision|kesi|Einschnitt|incisión|incision|شق جراحي
+incubation period|kuluçka süresi|Inkubationszeit|periodo de incubación|période d'incubation|فترة الحضانة
+insomnia|uykusuzluk|Schlaflosigkeit|insomnio|insomnie|الأرق
+intensive care|yoğun bakım|Intensivstation|cuidados intensivos|soins intensifs|العناية المركزة
+jaundice|sarılık|Gelbsucht|ictericia|jaunisse|اليرقان
+larynx|gırtlak|Kehlkopf|laringe|larynx|الحنجرة
+leukaemia|lösemi|Leukämie|leucemia|leucémie|سرطان الدم
+ligament|bağ doku (eklem)|Bänder|ligamento|ligament|رباط المفصل
+lymph node|lenf bezi|Lymphknoten|ganglio linfático|ganglion lymphatique|عقدة لمفاوية
+malaria|sıtma|Malaria|paludismo|paludisme|الملاريا
+measles|kızamık|Masern|sarampión|rougeole|الحصبة
+meningitis|menenjit|Hirnhautentzündung|meningitis|méningite|التهاب السحايا
+metabolism|metabolizma|Stoffwechsel|metabolismo|métabolisme|الأيض
+midwife|ebe|Hebamme|comadrona|sage-femme|قابلة
+miscarriage|düşük (gebelik)|Fehlgeburt|aborto espontáneo|fausse couche|إجهاض تلقائي
+mumps|kabakulak|Mumps|paperas|oreillons|النكاف
+nausea|mide bulantısı|Übelkeit|náuseas|nausée|غثيان
+obesity|obezite|Fettleibigkeit|obesidad|obésité|السمنة
+obstetrician|doğum uzmanı|Geburtshelfer|obstetra|obstétricien|طبيب توليد
+oncologist|kanser uzmanı|Onkologe|oncólogo|oncologue|طبيب أورام
+orthopaedist|ortopedist|Orthopäde|ortopedista|orthopédiste|طبيب عظام
+outpatient|ayakta tedavi hastası|ambulanter Patient|paciente ambulatorio|patient externe|مريض خارجي
+inpatient|yatan hasta|stationärer Patient|paciente ingresado|patient hospitalisé|مريض منوم
+pacemaker|kalp pili|Herzschrittmacher|marcapasos|stimulateur cardiaque|منظم ضربات القلب
+paediatrician|çocuk doktoru|Kinderarzt|pediatra|pédiatre|طبيب أطفال
+palliative care|palyatif bakım|Palliativpflege|cuidados paliativos|soins palliatifs|الرعاية التلطيفية
+pancreas|pankreas|Bauchspeicheldrüse|páncreas|pancréas|البنكرياس
+paralysis|felç|Lähmung|parálisis|paralysie|شلل
+pathogen|hastalık etkeni|Krankheitserreger|patógeno|agent pathogène|مسبب المرض
+physiotherapy|fizik tedavi|Krankengymnastik|fisioterapia|kinésithérapie|العلاج الطبيعي
+placebo|plasebo|Scheinmedikament|placebo|placebo|دواء وهمي
+pneumonia|zatürre|Lungenentzündung|neumonía|pneumonie|ذات الرئة
+prognosis|hastalığın seyri tahmini|Prognose|pronóstico clínico|pronostic|توقع سير المرض
+prosthesis|protez|Prothese|prótesis|prothèse|طرف صناعي
+quarantine|karantina|Quarantäne|cuarentena|quarantaine|الحجر الصحي
+rabies|kuduz|Tollwut|rabia canina|rage (maladie)|داء الكلب
+rash|döküntü|Hautausschlag|erupción|éruption|طفح
+relapse|nüks|Rückfall|recaída|rechute|انتكاسة
+remission|hastalığın gerilemesi|Remission|remisión|rémission|هدأة المرض
+respiratory system|solunum sistemi|Atmungssystem|aparato respiratorio|appareil respiratoire|الجهاز التنفسي
+digestive system|sindirim sistemi|Verdauungssystem|aparato digestivo|appareil digestif|الجهاز الهضمي
+nervous system|sinir sistemi|Nervensystem|sistema nervioso|système nerveux|الجهاز العصبي
+rubella|kızamıkçık|Röteln|rubéola|rubéole|الحصبة الألمانية
+saliva|tükürük|Speichel|saliva|salive|لعاب
+scalpel|neşter|Skalpell|bisturí|scalpel|مشرط
+sedative|sakinleştirici|Beruhigungsmittel|sedante|sédatif|مهدئ
+skeleton|iskelet|Skelett|esqueleto|squelette|هيكل عظمي
+skull|kafatası|Schädel|cráneo|crâne|جمجمة
+spinal cord|omurilik|Rückenmark|médula espinal|moelle épinière|الحبل الشوكي
+spine|omurga|Wirbelsäule|columna vertebral|colonne vertébrale|العمود الفقري
+spleen|dalak|Milz|bazo|rate|الطحال
+sprain|burkulma|Verstauchung|esguince|entorse|التواء المفصل
+stroke|inme|Schlaganfall|derrame cerebral|attaque cérébrale|سكتة دماغية
+suture|cerrahi dikiş|Naht|sutura|suture|خياطة جراحية
+symptom|belirti|Symptom|síntoma|symptôme|عرض مرضي
+syringe|şırınga|Spritze|jeringa|seringue|محقنة
+tendon|kiriş (tendon)|Sehne|tendón|tendon|وتر العضلة
+tetanus|tetanos|Wundstarrkrampf|tétanos|tétanos|الكزاز
+thyroid|tiroit|Schilddrüse|tiroides|thyroïde|الغدة الدرقية
+tonsil|bademcik|Mandel (Rachen)|amígdala|amygdale|لوزة الحلق
+transfusion|kan nakli|Bluttransfusion|transfusión|transfusion|نقل الدم
+transplant|organ nakli|Transplantation|trasplante|greffe|زراعة الأعضاء
+tuberculosis|verem|Tuberkulose|tuberculosis|tuberculose|السل
+tumour|tümör|Geschwulst|tumor|tumeur|ورم
+ulcer|ülser|Geschwür|úlcera|ulcère|قرحة
+ultrasound|ultrason|Ultraschall|ecografía|échographie|الموجات فوق الصوتية
+vaccine|aşı|Impfstoff|vacuna|vaccin|لقاح
+ventilator|solunum cihazı|Beatmungsgerät|respirador|respirateur|جهاز التنفس الصناعي
+waiting list|bekleme listesi|Warteliste|lista de espera|liste d'attente|قائمة الانتظار
+whooping cough|boğmaca|Keuchhusten|tos ferina|coqueluche|السعال الديكي
+windpipe|soluk borusu|Luftröhre|tráquea|trachée|القصبة الهوائية
+oesophagus|yemek borusu|Speiseröhre|esófago|œsophage|المريء
+artery|atardamar|Schlagader|arteria|artère|شريان
+capillary|kılcal damar|Kapillare|capilar|capillaire|شعيرة دموية

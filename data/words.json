@@ -80111,5 +80111,3155 @@
   "fr": "traitement de texte",
   "level": "B1",
   "ar": "معالج النصوص"
+ },
+ {
+  "tr": "borç hesapları",
+  "en": "accounts payable",
+  "de": "Kreditorenbuchhaltung",
+  "es": "cuentas por pagar",
+  "fr": "comptes fournisseurs",
+  "level": "TOEIC",
+  "ar": "الحسابات الدائنة"
+ },
+ {
+  "tr": "alacak hesapları",
+  "en": "accounts receivable",
+  "de": "Debitorenbuchhaltung",
+  "es": "cuentas por cobrar",
+  "fr": "comptes clients",
+  "level": "TOEIC",
+  "ar": "الحسابات المدينة"
+ },
+ {
+  "tr": "yıllık izin",
+  "en": "annual leave",
+  "de": "Jahresurlaub",
+  "es": "vacaciones anuales",
+  "fr": "congés annuels",
+  "level": "TOEIC",
+  "ar": "إجازة سنوية"
+ },
+ {
+  "tr": "yönetim kurulu toplantısı",
+  "en": "board meeting",
+  "de": "Vorstandssitzung",
+  "es": "junta directiva",
+  "fr": "réunion du conseil",
+  "level": "TOEIC",
+  "ar": "اجتماع مجلس الإدارة"
+ },
+ {
+  "tr": "muhasebe kaydı",
+  "en": "bookkeeping",
+  "de": "Buchführung",
+  "es": "teneduría de libros",
+  "fr": "tenue des comptes",
+  "level": "TOEIC",
+  "ar": "مسك الدفاتر"
+ },
+ {
+  "tr": "bütçe kesintisi",
+  "en": "budget cut",
+  "de": "Budgetkürzung",
+  "es": "recorte presupuestario",
+  "fr": "coupe budgétaire",
+  "level": "TOEIC",
+  "ar": "خفض الميزانية"
+ },
+ {
+  "tr": "sermaye yatırımı",
+  "en": "capital investment",
+  "de": "Kapitalanlage",
+  "es": "inversión de capital",
+  "fr": "investissement en capital",
+  "level": "TOEIC",
+  "ar": "استثمار رأسمالي"
+ },
+ {
+  "tr": "genel müdür",
+  "en": "chief executive",
+  "de": "Geschäftsführer",
+  "es": "director ejecutivo",
+  "fr": "directeur général",
+  "level": "TOEIC",
+  "ar": "الرئيس التنفيذي"
+ },
+ {
+  "tr": "tasfiye satışı",
+  "en": "clearance sale",
+  "de": "Räumungsverkauf",
+  "es": "liquidación",
+  "fr": "liquidation des stocks",
+  "level": "TOEIC",
+  "ar": "تصفية البضائع"
+ },
+ {
+  "tr": "müşteri portföyü",
+  "en": "client base",
+  "de": "Kundenstamm",
+  "es": "cartera de clientes",
+  "fr": "clientèle",
+  "level": "TOEIC",
+  "ar": "قاعدة العملاء"
+ },
+ {
+  "tr": "ticari mülk",
+  "en": "commercial property",
+  "de": "Gewerbeimmobilie",
+  "es": "local comercial",
+  "fr": "immobilier commercial",
+  "level": "TOEIC",
+  "ar": "عقار تجاري"
+ },
+ {
+  "tr": "komisyon oranı",
+  "en": "commission rate",
+  "de": "Provisionssatz",
+  "es": "tasa de comisión",
+  "fr": "taux de commission",
+  "level": "TOEIC",
+  "ar": "نسبة العمولة"
+ },
+ {
+  "tr": "tüketim malları",
+  "en": "consumer goods",
+  "de": "Konsumgüter",
+  "es": "bienes de consumo",
+  "fr": "biens de consommation",
+  "level": "TOEIC",
+  "ar": "سلع استهلاكية"
+ },
+ {
+  "tr": "maliyet tahmini",
+  "en": "cost estimate",
+  "de": "Kostenvoranschlag",
+  "es": "presupuesto estimado",
+  "fr": "devis",
+  "level": "TOEIC",
+  "ar": "تقدير التكلفة"
+ },
+ {
+  "tr": "alacak dekontu",
+  "en": "credit note",
+  "de": "Gutschrift",
+  "es": "nota de abono",
+  "fr": "avoir",
+  "level": "TOEIC",
+  "ar": "إشعار دائن"
+ },
+ {
+  "tr": "veri girişi",
+  "en": "data entry",
+  "de": "Datenerfassung",
+  "es": "introducción de datos",
+  "fr": "saisie de données",
+  "level": "TOEIC",
+  "ar": "إدخال البيانات"
+ },
+ {
+  "tr": "satılmayan stok",
+  "en": "dead stock",
+  "de": "Ladenhüter",
+  "es": "existencias muertas",
+  "fr": "stock invendu",
+  "level": "TOEIC",
+  "ar": "مخزون راكد"
+ },
+ {
+  "tr": "teslimat programı",
+  "en": "delivery schedule",
+  "de": "Lieferplan",
+  "es": "calendario de entregas",
+  "fr": "calendrier de livraison",
+  "level": "TOEIC",
+  "ar": "جدول التسليم"
+ },
+ {
+  "tr": "dağıtım kanalı",
+  "en": "distribution channel",
+  "de": "Vertriebsweg",
+  "es": "canal de distribución",
+  "fr": "canal de distribution",
+  "level": "TOEIC",
+  "ar": "قناة التوزيع"
+ },
+ {
+  "tr": "vade tarihi",
+  "en": "due date",
+  "de": "Fälligkeitstermin",
+  "es": "fecha de vencimiento",
+  "fr": "date d'échéance",
+  "level": "TOEIC",
+  "ar": "تاريخ الاستحقاق"
+ },
+ {
+  "tr": "ölçek ekonomisi",
+  "en": "economies of scale",
+  "de": "Größenvorteile",
+  "es": "economías de escala",
+  "fr": "économies d'échelle",
+  "level": "TOEIC",
+  "ar": "وفورات الحجم"
+ },
+ {
+  "tr": "çalışan yan hakları",
+  "en": "employee benefits",
+  "de": "Sozialleistungen",
+  "es": "prestaciones laborales",
+  "fr": "avantages sociaux",
+  "level": "TOEIC",
+  "ar": "مزايا الموظفين"
+ },
+ {
+  "tr": "son kullanıcı",
+  "en": "end user",
+  "de": "Endverbraucher",
+  "es": "usuario final",
+  "fr": "utilisateur final",
+  "level": "TOEIC",
+  "ar": "المستخدم النهائي"
+ },
+ {
+  "tr": "mali yıl",
+  "en": "fiscal year",
+  "de": "Geschäftsjahr",
+  "es": "ejercicio fiscal",
+  "fr": "exercice financier",
+  "level": "TOEIC",
+  "ar": "السنة المالية"
+ },
+ {
+  "tr": "sabit giderler",
+  "en": "fixed costs",
+  "de": "Fixkosten",
+  "es": "costes fijos",
+  "fr": "coûts fixes",
+  "level": "TOEIC",
+  "ar": "التكاليف الثابتة"
+ },
+ {
+  "tr": "kullanım alanı",
+  "en": "floor space",
+  "de": "Nutzfläche",
+  "es": "superficie útil",
+  "fr": "surface au sol",
+  "level": "TOEIC",
+  "ar": "المساحة المتاحة"
+ },
+ {
+  "tr": "nakliye komisyoncusu",
+  "en": "freight forwarder",
+  "de": "Spediteur",
+  "es": "transitario",
+  "fr": "transitaire",
+  "level": "TOEIC",
+  "ar": "وكيل الشحن"
+ },
+ {
+  "tr": "ek ödemeler",
+  "en": "fringe benefits",
+  "de": "Zusatzleistungen",
+  "es": "beneficios adicionales",
+  "fr": "avantages en nature",
+  "level": "TOEIC",
+  "ar": "مزايا إضافية"
+ },
+ {
+  "tr": "brüt gelir",
+  "en": "gross income",
+  "de": "Bruttoeinkommen",
+  "es": "ingresos brutos",
+  "fr": "revenu brut",
+  "level": "TOEIC",
+  "ar": "الدخل الإجمالي"
+ },
+ {
+  "tr": "genel merkez",
+  "en": "head office",
+  "de": "Hauptsitz",
+  "es": "sede central",
+  "fr": "siège social",
+  "level": "TOEIC",
+  "ar": "المقر الرئيسي"
+ },
+ {
+  "tr": "sanayi sitesi",
+  "en": "industrial estate",
+  "de": "Gewerbegebiet",
+  "es": "polígono industrial",
+  "fr": "zone industrielle",
+  "level": "TOEIC",
+  "ar": "منطقة صناعية"
+ },
+ {
+  "tr": "stok kontrolü",
+  "en": "inventory control",
+  "de": "Bestandskontrolle",
+  "es": "control de inventario",
+  "fr": "gestion des stocks",
+  "level": "TOEIC",
+  "ar": "مراقبة المخزون"
+ },
+ {
+  "tr": "ana konuşmacı",
+  "en": "keynote speaker",
+  "de": "Hauptredner",
+  "es": "orador principal",
+  "fr": "conférencier principal",
+  "level": "TOEIC",
+  "ar": "المتحدث الرئيسي"
+ },
+ {
+  "tr": "iş gücü",
+  "en": "labour force",
+  "de": "Arbeitskräfte",
+  "es": "mano de obra",
+  "fr": "main-d'œuvre",
+  "level": "TOEIC",
+  "ar": "القوى العاملة"
+ },
+ {
+  "tr": "ücretsiz izin",
+  "en": "leave of absence",
+  "de": "Beurlaubung",
+  "es": "excedencia",
+  "fr": "congé sans solde",
+  "level": "TOEIC",
+  "ar": "إجازة بدون راتب"
+ },
+ {
+  "tr": "niyet mektubu",
+  "en": "letter of intent",
+  "de": "Absichtserklärung",
+  "es": "carta de intenciones",
+  "fr": "lettre d'intention",
+  "level": "TOEIC",
+  "ar": "خطاب النوايا"
+ },
+ {
+  "tr": "bölüm amiri",
+  "en": "line manager",
+  "de": "Vorgesetzter",
+  "es": "jefe directo",
+  "fr": "supérieur hiérarchique",
+  "level": "TOEIC",
+  "ar": "المدير المباشر"
+ },
+ {
+  "tr": "zararına satılan ürün",
+  "en": "loss leader",
+  "de": "Lockvogelangebot",
+  "es": "producto gancho",
+  "fr": "produit d'appel",
+  "level": "TOEIC",
+  "ar": "سلعة ترويجية بخسارة"
+ },
+ {
+  "tr": "posta listesi",
+  "en": "mailing list",
+  "de": "Verteilerliste",
+  "es": "lista de correo",
+  "fr": "liste de diffusion",
+  "level": "TOEIC",
+  "ar": "قائمة بريدية"
+ },
+ {
+  "tr": "bakım ücreti",
+  "en": "maintenance fee",
+  "de": "Wartungsgebühr",
+  "es": "cuota de mantenimiento",
+  "fr": "frais d'entretien",
+  "level": "TOEIC",
+  "ar": "رسوم الصيانة"
+ },
+ {
+  "tr": "misyon bildirisi",
+  "en": "mission statement",
+  "de": "Leitbild",
+  "es": "declaración de principios",
+  "fr": "énoncé de mission",
+  "level": "TOEIC",
+  "ar": "بيان الرسالة"
+ },
+ {
+  "tr": "posta havalesi",
+  "en": "money order",
+  "de": "Zahlungsanweisung",
+  "es": "giro postal",
+  "fr": "mandat postal",
+  "level": "TOEIC",
+  "ar": "حوالة بريدية"
+ },
+ {
+  "tr": "net kâr",
+  "en": "net profit",
+  "de": "Reingewinn",
+  "es": "beneficio neto",
+  "fr": "bénéfice net",
+  "level": "TOEIC",
+  "ar": "صافي الربح"
+ },
+ {
+  "tr": "açık pozisyon",
+  "en": "open position",
+  "de": "offene Stelle",
+  "es": "puesto vacante",
+  "fr": "poste à pourvoir",
+  "level": "TOEIC",
+  "ar": "وظيفة شاغرة"
+ },
+ {
+  "tr": "işletme giderleri",
+  "en": "operating costs",
+  "de": "Betriebskosten",
+  "es": "costes de explotación",
+  "fr": "frais d'exploitation",
+  "level": "TOEIC",
+  "ar": "تكاليف التشغيل"
+ },
+ {
+  "tr": "ödenmemiş fatura",
+  "en": "outstanding invoice",
+  "de": "offene Rechnung",
+  "es": "factura pendiente",
+  "fr": "facture impayée",
+  "level": "TOEIC",
+  "ar": "فاتورة غير مسددة"
+ },
+ {
+  "tr": "genel giderler",
+  "en": "overhead costs",
+  "de": "Gemeinkosten",
+  "es": "gastos generales",
+  "fr": "frais généraux",
+  "level": "TOEIC",
+  "ar": "النفقات العامة"
+ },
+ {
+  "tr": "ana şirket",
+  "en": "parent company",
+  "de": "Muttergesellschaft",
+  "es": "empresa matriz",
+  "fr": "société mère",
+  "level": "TOEIC",
+  "ar": "الشركة الأم"
+ },
+ {
+  "tr": "babalık izni",
+  "en": "paternity leave",
+  "de": "Vaterschaftsurlaub",
+  "es": "baja por paternidad",
+  "fr": "congé de paternité",
+  "level": "TOEIC",
+  "ar": "إجازة الأبوة"
+ },
+ {
+  "tr": "emeklilik planı",
+  "en": "pension plan",
+  "de": "Rentenplan",
+  "es": "plan de pensiones",
+  "fr": "régime de retraite",
+  "level": "TOEIC",
+  "ar": "خطة التقاعد"
+ },
+ {
+  "tr": "küçük kasa",
+  "en": "petty cash",
+  "de": "Portokasse",
+  "es": "caja chica",
+  "fr": "petite caisse",
+  "level": "TOEIC",
+  "ar": "صندوق المصروفات النثرية"
+ },
+ {
+  "tr": "satış noktası",
+  "en": "point of sale",
+  "de": "Verkaufsstelle",
+  "es": "punto de venta",
+  "fr": "point de vente",
+  "level": "TOEIC",
+  "ar": "نقطة البيع"
+ },
+ {
+  "tr": "fiyat aralığı",
+  "en": "price range",
+  "de": "Preisspanne",
+  "es": "gama de precios",
+  "fr": "fourchette de prix",
+  "level": "TOEIC",
+  "ar": "نطاق الأسعار"
+ },
+ {
+  "tr": "fiyat savaşı",
+  "en": "price war",
+  "de": "Preiskampf",
+  "es": "guerra de precios",
+  "fr": "guerre des prix",
+  "level": "TOEIC",
+  "ar": "حرب الأسعار"
+ },
+ {
+  "tr": "özel sektör",
+  "en": "private sector",
+  "de": "Privatwirtschaft",
+  "es": "sector privado",
+  "fr": "secteur privé",
+  "level": "TOEIC",
+  "ar": "القطاع الخاص"
+ },
+ {
+  "tr": "ürün yelpazesi",
+  "en": "product line",
+  "de": "Produktpalette",
+  "es": "línea de productos",
+  "fr": "gamme de produits",
+  "level": "TOEIC",
+  "ar": "خط المنتجات"
+ },
+ {
+  "tr": "halkla ilişkiler",
+  "en": "public relations",
+  "de": "Öffentlichkeitsarbeit",
+  "es": "relaciones públicas",
+  "fr": "relations publiques",
+  "level": "TOEIC",
+  "ar": "العلاقات العامة"
+ },
+ {
+  "tr": "kamu sektörü",
+  "en": "public sector",
+  "de": "öffentlicher Dienst",
+  "es": "sector público",
+  "fr": "secteur public",
+  "level": "TOEIC",
+  "ar": "القطاع العام"
+ },
+ {
+  "tr": "gayrimenkul",
+  "en": "real estate",
+  "de": "Immobilien",
+  "es": "bienes raíces",
+  "fr": "biens immobiliers",
+  "level": "TOEIC",
+  "ar": "العقارات"
+ },
+ {
+  "tr": "taahhütlü posta",
+  "en": "registered mail",
+  "de": "Einschreiben",
+  "es": "correo certificado",
+  "fr": "courrier recommandé",
+  "level": "TOEIC",
+  "ar": "بريد مسجل"
+ },
+ {
+  "tr": "gelir kaynağı",
+  "en": "revenue stream",
+  "de": "Einnahmequelle",
+  "es": "fuente de ingresos",
+  "fr": "source de revenus",
+  "level": "TOEIC",
+  "ar": "مصدر الإيرادات"
+ },
+ {
+  "tr": "satış rakamları",
+  "en": "sales figures",
+  "de": "Verkaufszahlen",
+  "es": "cifras de ventas",
+  "fr": "chiffres de vente",
+  "level": "TOEIC",
+  "ar": "أرقام المبيعات"
+ },
+ {
+  "tr": "satış tahmini",
+  "en": "sales forecast",
+  "de": "Absatzprognose",
+  "es": "previsión de ventas",
+  "fr": "prévision des ventes",
+  "level": "TOEIC",
+  "ar": "توقعات المبيعات"
+ },
+ {
+  "tr": "kargo ücreti",
+  "en": "shipping cost",
+  "de": "Versandkosten",
+  "es": "gastos de transporte",
+  "fr": "frais de port",
+  "level": "TOEIC",
+  "ar": "تكلفة الشحن"
+ },
+ {
+  "tr": "üretim sahası",
+  "en": "shop floor",
+  "de": "Werkhalle",
+  "es": "planta de producción",
+  "fr": "atelier de production",
+  "level": "TOEIC",
+  "ar": "أرضية الإنتاج"
+ },
+ {
+  "tr": "ince yazılar",
+  "en": "small print",
+  "de": "Kleingedrucktes",
+  "es": "letra pequeña",
+  "fr": "petits caractères",
+  "level": "TOEIC",
+  "ar": "الشروط المكتوبة بخط صغير"
+ },
+ {
+  "tr": "hissedarlar toplantısı",
+  "en": "stockholder meeting",
+  "de": "Hauptversammlung",
+  "es": "junta de accionistas",
+  "fr": "assemblée des actionnaires",
+  "level": "TOEIC",
+  "ar": "اجتماع المساهمين"
+ },
+ {
+  "tr": "vergi indirimi",
+  "en": "tax deduction",
+  "de": "Steuerabzug",
+  "es": "deducción fiscal",
+  "fr": "déduction fiscale",
+  "level": "TOEIC",
+  "ar": "خصم ضريبي"
+ },
+ {
+  "tr": "puantaj çizelgesi",
+  "en": "time sheet",
+  "de": "Stundenzettel",
+  "es": "hoja de horas",
+  "fr": "feuille de temps",
+  "level": "TOEIC",
+  "ar": "سجل ساعات العمل"
+ },
+ {
+  "tr": "tescilli marka",
+  "en": "trade mark",
+  "de": "Warenzeichen",
+  "es": "marca registrada",
+  "fr": "marque déposée",
+  "level": "TOEIC",
+  "ar": "علامة مسجلة"
+ },
+ {
+  "tr": "yol harcırahı",
+  "en": "travel allowance",
+  "de": "Reisekostenzuschuss",
+  "es": "dietas de viaje",
+  "fr": "indemnité de déplacement",
+  "level": "TOEIC",
+  "ar": "بدل السفر"
+ },
+ {
+  "tr": "birim fiyat",
+  "en": "unit price",
+  "de": "Stückpreis",
+  "es": "precio unitario",
+  "fr": "prix unitaire",
+  "level": "TOEIC",
+  "ar": "سعر الوحدة"
+ },
+ {
+  "tr": "katma değer vergisi",
+  "en": "value added tax",
+  "de": "Mehrwertsteuer",
+  "es": "impuesto sobre el valor añadido",
+  "fr": "taxe sur la valeur ajoutée",
+  "level": "TOEIC",
+  "ar": "ضريبة القيمة المضافة"
+ },
+ {
+  "tr": "değişken giderler",
+  "en": "variable costs",
+  "de": "variable Kosten",
+  "es": "costes variables",
+  "fr": "coûts variables",
+  "level": "TOEIC",
+  "ar": "التكاليف المتغيرة"
+ },
+ {
+  "tr": "depo sorumlusu",
+  "en": "warehouse manager",
+  "de": "Lagerleiter",
+  "es": "jefe de almacén",
+  "fr": "responsable d'entrepôt",
+  "level": "TOEIC",
+  "ar": "مدير المستودع"
+ },
+ {
+  "tr": "garanti belgesi",
+  "en": "warranty card",
+  "de": "Garantieschein",
+  "es": "certificado de garantía",
+  "fr": "bon de garantie",
+  "level": "TOEIC",
+  "ar": "بطاقة الضمان"
+ },
+ {
+  "tr": "toptan fiyatı",
+  "en": "wholesale price",
+  "de": "Großhandelspreis",
+  "es": "precio al por mayor",
+  "fr": "prix de gros",
+  "level": "TOEIC",
+  "ar": "سعر الجملة"
+ },
+ {
+  "tr": "iş güvenliği",
+  "en": "workplace safety",
+  "de": "Arbeitsschutz",
+  "es": "seguridad laboral",
+  "fr": "sécurité au travail",
+  "level": "TOEIC",
+  "ar": "السلامة المهنية"
+ },
+ {
+  "tr": "kültürleşme",
+  "en": "acculturation",
+  "de": "Akkulturation",
+  "es": "aculturación",
+  "fr": "acculturation",
+  "level": "YDS",
+  "ar": "التثاقف"
+ },
+ {
+  "tr": "refah, bolluk",
+  "en": "affluence",
+  "de": "Wohlstand",
+  "es": "opulencia",
+  "fr": "opulence",
+  "level": "YDS",
+  "ar": "رخاء"
+ },
+ {
+  "tr": "yabancılaşma",
+  "en": "alienation",
+  "de": "Entfremdung",
+  "es": "alienación",
+  "fr": "aliénation",
+  "level": "YDS",
+  "ar": "اغتراب"
+ },
+ {
+  "tr": "ikirciklilik",
+  "en": "ambivalence",
+  "de": "Ambivalenz",
+  "es": "ambivalencia",
+  "fr": "ambivalence",
+  "level": "YDS",
+  "ar": "تناقض وجداني"
+ },
+ {
+  "tr": "düşmanca karşıtlık",
+  "en": "antagonism",
+  "de": "Antagonismus",
+  "es": "antagonismo",
+  "fr": "antagonisme",
+  "level": "YDS",
+  "ar": "عداء"
+ },
+ {
+  "tr": "insan merkezcilik",
+  "en": "anthropocentrism",
+  "de": "Anthropozentrismus",
+  "es": "antropocentrismo",
+  "fr": "anthropocentrisme",
+  "level": "YDS",
+  "ar": "مركزية الإنسان"
+ },
+ {
+  "tr": "tahkim",
+  "en": "arbitration",
+  "de": "Schlichtung",
+  "es": "arbitraje",
+  "fr": "arbitrage",
+  "level": "YDS",
+  "ar": "تحكيم"
+ },
+ {
+  "tr": "aristokrasi",
+  "en": "aristocracy",
+  "de": "Adelsherrschaft",
+  "es": "aristocracia",
+  "fr": "aristocratie",
+  "level": "YDS",
+  "ar": "أرستقراطية"
+ },
+ {
+  "tr": "kemer sıkma",
+  "en": "austerity",
+  "de": "Sparpolitik",
+  "es": "austeridad",
+  "fr": "austérité",
+  "level": "YDS",
+  "ar": "تقشف"
+ },
+ {
+  "tr": "otoriterlik",
+  "en": "authoritarianism",
+  "de": "Autoritarismus",
+  "es": "autoritarismo",
+  "fr": "autoritarisme",
+  "level": "YDS",
+  "ar": "استبدادية"
+ },
+ {
+  "tr": "saldırganlık",
+  "en": "belligerence",
+  "de": "Kampfeslust",
+  "es": "beligerancia",
+  "fr": "belligérance",
+  "level": "YDS",
+  "ar": "نزعة عدوانية"
+ },
+ {
+  "tr": "iyilikseverlik",
+  "en": "benevolence",
+  "de": "Wohlwollen",
+  "es": "benevolencia",
+  "fr": "bienveillance",
+  "level": "YDS",
+  "ar": "إحسان"
+ },
+ {
+  "tr": "bağnazlık",
+  "en": "bigotry",
+  "de": "Engstirnigkeit",
+  "es": "intolerancia",
+  "fr": "sectarisme",
+  "level": "YDS",
+  "ar": "تعصب أعمى"
+ },
+ {
+  "tr": "bürokrat",
+  "en": "bureaucrat",
+  "de": "Bürokrat",
+  "es": "burócrata",
+  "fr": "bureaucrate",
+  "level": "YDS",
+  "ar": "بيروقراطي"
+ },
+ {
+  "tr": "merkezileştirme",
+  "en": "centralization",
+  "de": "Zentralisierung",
+  "es": "centralización",
+  "fr": "centralisation",
+  "level": "YDS",
+  "ar": "مركزة"
+ },
+ {
+  "tr": "şovenizm",
+  "en": "chauvinism",
+  "de": "Chauvinismus",
+  "es": "chovinismo",
+  "fr": "chauvinisme",
+  "level": "YDS",
+  "ar": "شوفينية"
+ },
+ {
+  "tr": "zorlama",
+  "en": "coercion",
+  "de": "Nötigung",
+  "es": "coacción",
+  "fr": "coercition",
+  "level": "YDS",
+  "ar": "إكراه"
+ },
+ {
+  "tr": "gizli anlaşma",
+  "en": "collusion",
+  "de": "geheime Absprache",
+  "es": "colusión",
+  "fr": "collusion",
+  "level": "YDS",
+  "ar": "تواطؤ"
+ },
+ {
+  "tr": "metalaştırma",
+  "en": "commodification",
+  "de": "Kommerzialisierung",
+  "es": "mercantilización",
+  "fr": "marchandisation",
+  "level": "YDS",
+  "ar": "تسليع"
+ },
+ {
+  "tr": "vicdanlı titizlik",
+  "en": "conscientiousness",
+  "de": "Gewissenhaftigkeit",
+  "es": "meticulosidad",
+  "fr": "conscience professionnelle",
+  "level": "YDS",
+  "ar": "إخلاص في العمل"
+ },
+ {
+  "tr": "seçim bölgesi",
+  "en": "constituency",
+  "de": "Wahlkreis",
+  "es": "distrito electoral",
+  "fr": "circonscription",
+  "level": "YDS",
+  "ar": "دائرة انتخابية"
+ },
+ {
+  "tr": "çekişme, iddia",
+  "en": "contention",
+  "de": "Streitpunkt",
+  "es": "contienda",
+  "fr": "différend",
+  "level": "YDS",
+  "ar": "خلاف"
+ },
+ {
+  "tr": "beklenmedik durum",
+  "en": "contingency",
+  "de": "Eventualität",
+  "es": "contingencia",
+  "fr": "éventualité",
+  "level": "YDS",
+  "ar": "حالة طارئة"
+ },
+ {
+  "tr": "yakınsama",
+  "en": "convergence",
+  "de": "Konvergenz",
+  "es": "convergencia",
+  "fr": "convergence",
+  "level": "YDS",
+  "ar": "تقارب"
+ },
+ {
+  "tr": "doruk noktası",
+  "en": "culmination",
+  "de": "Höhepunkt",
+  "es": "culminación",
+  "fr": "apogée",
+  "level": "YDS",
+  "ar": "ذروة"
+ },
+ {
+  "tr": "sinizm",
+  "en": "cynicism",
+  "de": "Zynismus",
+  "es": "cinismo",
+  "fr": "cynisme",
+  "level": "YDS",
+  "ar": "سخرية متشائمة"
+ },
+ {
+  "tr": "aldatma",
+  "en": "deception",
+  "de": "Täuschung",
+  "es": "engaño",
+  "fr": "tromperie",
+  "level": "YDS",
+  "ar": "خداع"
+ },
+ {
+  "tr": "etraflıca düşünme",
+  "en": "deliberation",
+  "de": "Beratung",
+  "es": "deliberación",
+  "fr": "délibération",
+  "level": "YDS",
+  "ar": "تداول"
+ },
+ {
+  "tr": "nüfus bilimi",
+  "en": "demography",
+  "de": "Demografie",
+  "es": "demografía",
+  "fr": "démographie",
+  "level": "YDS",
+  "ar": "علم السكان"
+ },
+ {
+  "tr": "yoksunluk",
+  "en": "deprivation",
+  "de": "Entbehrung",
+  "es": "privación",
+  "fr": "privation",
+  "level": "YDS",
+  "ar": "حرمان"
+ },
+ {
+  "tr": "görev ihmali",
+  "en": "dereliction",
+  "de": "Pflichtvergessenheit",
+  "es": "negligencia",
+  "fr": "manquement",
+  "level": "YDS",
+  "ar": "تقصير"
+ },
+ {
+  "tr": "despotluk",
+  "en": "despotism",
+  "de": "Despotismus",
+  "es": "despotismo",
+  "fr": "despotisme",
+  "level": "YDS",
+  "ar": "طغيان"
+ },
+ {
+  "tr": "caydırıcı unsur",
+  "en": "deterrent",
+  "de": "Abschreckungsmittel",
+  "es": "elemento disuasorio",
+  "fr": "moyen de dissuasion",
+  "level": "YDS",
+  "ar": "رادع"
+ },
+ {
+  "tr": "çekingenlik",
+  "en": "diffidence",
+  "de": "Zaghaftigkeit",
+  "es": "timidez",
+  "fr": "manque d'assurance",
+  "level": "YDS",
+  "ar": "خجل وتردد"
+ },
+ {
+  "tr": "gayret, özen",
+  "en": "diligence",
+  "de": "Fleiß",
+  "es": "diligencia",
+  "fr": "diligence",
+  "level": "YDS",
+  "ar": "اجتهاد"
+ },
+ {
+  "tr": "sezgi, ayırt etme",
+  "en": "discernment",
+  "de": "Urteilsvermögen",
+  "es": "discernimiento",
+  "fr": "discernement",
+  "level": "YDS",
+  "ar": "فطنة"
+ },
+ {
+  "tr": "hayal kırıklığı (yanılgıdan kurtulma)",
+  "en": "disillusionment",
+  "de": "Ernüchterung",
+  "es": "desencanto",
+  "fr": "désillusion",
+  "level": "YDS",
+  "ar": "زوال الوهم"
+ },
+ {
+  "tr": "ıraksama",
+  "en": "divergence",
+  "de": "Auseinanderentwicklung",
+  "es": "desviación",
+  "fr": "écartement",
+  "level": "YDS",
+  "ar": "تشعب"
+ },
+ {
+  "tr": "eşitlikçilik",
+  "en": "egalitarianism",
+  "de": "Egalitarismus",
+  "es": "igualitarismo",
+  "fr": "égalitarisme",
+  "level": "YDS",
+  "ar": "مساواتية"
+ },
+ {
+  "tr": "özgürleşme",
+  "en": "emancipation",
+  "de": "Emanzipation",
+  "es": "emancipación",
+  "fr": "émancipation",
+  "level": "YDS",
+  "ar": "تحرر"
+ },
+ {
+  "tr": "tecavüz, taşma",
+  "en": "encroachment",
+  "de": "Übergriff",
+  "es": "intromisión",
+  "fr": "empiètement",
+  "level": "YDS",
+  "ar": "تعد على"
+ },
+ {
+  "tr": "hak sahipliği",
+  "en": "entitlement",
+  "de": "Anspruch",
+  "es": "derecho adquirido",
+  "fr": "droit acquis",
+  "level": "YDS",
+  "ar": "استحقاق"
+ },
+ {
+  "tr": "kökünü kazıma",
+  "en": "eradication",
+  "de": "Ausrottung",
+  "es": "erradicación",
+  "fr": "éradication",
+  "level": "YDS",
+  "ar": "استئصال"
+ },
+ {
+  "tr": "derin bilgi",
+  "en": "erudition",
+  "de": "Gelehrsamkeit",
+  "es": "erudición",
+  "fr": "érudition",
+  "level": "YDS",
+  "ar": "غزارة العلم"
+ },
+ {
+  "tr": "soğuma, uzaklaşma",
+  "en": "estrangement",
+  "de": "Entzweiung",
+  "es": "distanciamiento",
+  "fr": "éloignement",
+  "level": "YDS",
+  "ar": "جفاء"
+ },
+ {
+  "tr": "etnik köken",
+  "en": "ethnicity",
+  "de": "Volkszugehörigkeit",
+  "es": "etnia",
+  "fr": "ethnicité",
+  "level": "YDS",
+  "ar": "العرقية"
+ },
+ {
+  "tr": "kötüleştirme",
+  "en": "exacerbation",
+  "de": "Verschlimmerung",
+  "es": "agravamiento",
+  "fr": "aggravation",
+  "level": "YDS",
+  "ar": "تفاقم"
+ },
+ {
+  "tr": "çıkara uygunluk",
+  "en": "expediency",
+  "de": "Zweckmäßigkeit",
+  "es": "conveniencia",
+  "fr": "opportunisme",
+  "level": "YDS",
+  "ar": "الملاءمة النفعية"
+ },
+ {
+  "tr": "sömürü",
+  "en": "exploitation",
+  "de": "Ausbeutung",
+  "es": "explotación",
+  "fr": "exploitation",
+  "level": "YDS",
+  "ar": "استغلال"
+ },
+ {
+  "tr": "aşırılık",
+  "en": "extremism",
+  "de": "Extremismus",
+  "es": "extremismo",
+  "fr": "extrémisme",
+  "level": "YDS",
+  "ar": "تطرف"
+ },
+ {
+  "tr": "uydurma",
+  "en": "fabrication",
+  "de": "Erfindung",
+  "es": "invención",
+  "fr": "fabrication de toutes pièces",
+  "level": "YDS",
+  "ar": "اختلاق"
+ },
+ {
+  "tr": "yobazlık",
+  "en": "fanaticism",
+  "de": "Fanatismus",
+  "es": "fanatismo",
+  "fr": "fanatisme",
+  "level": "YDS",
+  "ar": "تشدد"
+ },
+ {
+  "tr": "kadercilik",
+  "en": "fatalism",
+  "de": "Fatalismus",
+  "es": "fatalismo",
+  "fr": "fatalisme",
+  "level": "YDS",
+  "ar": "قدرية"
+ },
+ {
+  "tr": "parçalanma",
+  "en": "fragmentation",
+  "de": "Zersplitterung",
+  "es": "fragmentación",
+  "fr": "fragmentation",
+  "level": "YDS",
+  "ar": "تشرذم"
+ },
+ {
+  "tr": "tutumluluk",
+  "en": "frugality",
+  "de": "Genügsamkeit",
+  "es": "frugalidad",
+  "fr": "frugalité",
+  "level": "YDS",
+  "ar": "اقتصاد في النفقة"
+ },
+ {
+  "tr": "boşunalık",
+  "en": "futility",
+  "de": "Sinnlosigkeit",
+  "es": "futilidad",
+  "fr": "futilité",
+  "level": "YDS",
+  "ar": "عبثية"
+ },
+ {
+  "tr": "saflık, kolay kanma",
+  "en": "gullibility",
+  "de": "Leichtgläubigkeit",
+  "es": "credulidad",
+  "fr": "crédulité",
+  "level": "YDS",
+  "ar": "سذاجة"
+ },
+ {
+  "tr": "türdeş olmama",
+  "en": "heterogeneity",
+  "de": "Heterogenität",
+  "es": "heterogeneidad",
+  "fr": "hétérogénéité",
+  "level": "YDS",
+  "ar": "عدم التجانس"
+ },
+ {
+  "tr": "türdeşlik",
+  "en": "homogeneity",
+  "de": "Homogenität",
+  "es": "homogeneidad",
+  "fr": "homogénéité",
+  "level": "YDS",
+  "ar": "تجانس"
+ },
+ {
+  "tr": "tarafsızlık",
+  "en": "impartiality",
+  "de": "Unparteilichkeit",
+  "es": "imparcialidad",
+  "fr": "impartialité",
+  "level": "YDS",
+  "ar": "حياد"
+ },
+ {
+  "tr": "mâni",
+  "en": "impediment",
+  "de": "Hindernis für den Fortschritt",
+  "es": "impedimento",
+  "fr": "empêchement",
+  "level": "YDS",
+  "ar": "عائق"
+ },
+ {
+  "tr": "cezasızlık",
+  "en": "impunity",
+  "de": "Straflosigkeit",
+  "es": "impunidad",
+  "fr": "impunité",
+  "level": "YDS",
+  "ar": "إفلات من العقاب"
+ },
+ {
+  "tr": "dikkatsizlik, kasıtsızlık",
+  "en": "inadvertence",
+  "de": "Unachtsamkeit",
+  "es": "inadvertencia",
+  "fr": "inadvertance",
+  "level": "YDS",
+  "ar": "سهو"
+ },
+ {
+  "tr": "başlangıç, kuruluş",
+  "en": "inception",
+  "de": "Anbeginn",
+  "es": "comienzo",
+  "fr": "genèse",
+  "level": "YDS",
+  "ar": "بداية التأسيس"
+ },
+ {
+  "tr": "görevdeki kişi",
+  "en": "incumbent",
+  "de": "Amtsinhaber",
+  "es": "titular del cargo",
+  "fr": "titulaire en poste",
+  "level": "YDS",
+  "ar": "شاغل المنصب"
+ },
+ {
+  "tr": "kayıtsızlık",
+  "en": "indifference",
+  "de": "Gleichgültigkeit",
+  "es": "indiferencia",
+  "fr": "indifférence",
+  "level": "YDS",
+  "ar": "لامبالاة"
+ },
+ {
+  "tr": "yoksulluk",
+  "en": "indigence",
+  "de": "Bedürftigkeit",
+  "es": "indigencia",
+  "fr": "indigence",
+  "level": "YDS",
+  "ar": "عوز"
+ },
+ {
+  "tr": "teşvik unsuru",
+  "en": "inducement",
+  "de": "Anreiz zum Handeln",
+  "es": "aliciente",
+  "fr": "incitation",
+  "level": "YDS",
+  "ar": "حافز مغر"
+ },
+ {
+  "tr": "adaletsizlik",
+  "en": "inequity",
+  "de": "Ungerechtigkeit",
+  "es": "inequidad",
+  "fr": "iniquité",
+  "level": "YDS",
+  "ar": "جور"
+ },
+ {
+  "tr": "atalet",
+  "en": "inertia",
+  "de": "Trägheit",
+  "es": "inercia",
+  "fr": "inertie",
+  "level": "YDS",
+  "ar": "قصور ذاتي"
+ },
+ {
+  "tr": "çıkarım",
+  "en": "inference",
+  "de": "Schlussfolgerung",
+  "es": "inferencia",
+  "fr": "inférence",
+  "level": "YDS",
+  "ar": "استنتاج"
+ },
+ {
+  "tr": "yaratıcı zekâ",
+  "en": "ingenuity",
+  "de": "Einfallsreichtum",
+  "es": "ingenio",
+  "fr": "ingéniosité",
+  "level": "YDS",
+  "ar": "براعة"
+ },
+ {
+  "tr": "nankörlük",
+  "en": "ingratitude",
+  "de": "Undankbarkeit",
+  "es": "ingratitud",
+  "fr": "ingratitude",
+  "level": "YDS",
+  "ar": "جحود"
+ },
+ {
+  "tr": "iflas, ödeme güçlüğü",
+  "en": "insolvency",
+  "de": "Zahlungsunfähigkeit",
+  "es": "insolvencia",
+  "fr": "insolvabilité",
+  "level": "YDS",
+  "ar": "إعسار"
+ },
+ {
+  "tr": "kışkırtma",
+  "en": "instigation",
+  "de": "Anstiftung",
+  "es": "instigación",
+  "fr": "instigation",
+  "level": "YDS",
+  "ar": "تحريض"
+ },
+ {
+  "tr": "ayaklanma hareketi",
+  "en": "insurgency",
+  "de": "Aufstand",
+  "es": "insurgencia",
+  "fr": "insurrection",
+  "level": "YDS",
+  "ar": "تمرد مسلح"
+ },
+ {
+  "tr": "uzlaşmazlık",
+  "en": "intransigence",
+  "de": "Unnachgiebigkeit",
+  "es": "intransigencia",
+  "fr": "intransigeance",
+  "level": "YDS",
+  "ar": "تعنت"
+ },
+ {
+  "tr": "karmaşık ayrıntı",
+  "en": "intricacy",
+  "de": "Feinheit",
+  "es": "complejidad",
+  "fr": "complexité",
+  "level": "YDS",
+  "ar": "تعقيد دقيق"
+ },
+ {
+  "tr": "yargı yetkisi",
+  "en": "jurisdiction",
+  "de": "Gerichtsbarkeit",
+  "es": "jurisdicción",
+  "fr": "juridiction",
+  "level": "YDS",
+  "ar": "اختصاص قضائي"
+ },
+ {
+  "tr": "yan yana koyma",
+  "en": "juxtaposition",
+  "de": "Gegenüberstellung",
+  "es": "yuxtaposición",
+  "fr": "juxtaposition",
+  "level": "YDS",
+  "ar": "تجاور"
+ },
+ {
+  "tr": "ağıt, yakınma",
+  "en": "lamentation",
+  "de": "Wehklage",
+  "es": "lamento",
+  "fr": "lamentation",
+  "level": "YDS",
+  "ar": "نحيب"
+ },
+ {
+  "tr": "cömert bağış",
+  "en": "largesse",
+  "de": "Freigebigkeit",
+  "es": "esplendidez",
+  "fr": "largesse",
+  "level": "YDS",
+  "ar": "سخاء"
+ },
+ {
+  "tr": "meşruiyet",
+  "en": "legitimacy",
+  "de": "Legitimität",
+  "es": "legitimidad",
+  "fr": "légitimité",
+  "level": "YDS",
+  "ar": "شرعية"
+ },
+ {
+  "tr": "hoşgörü (cezada)",
+  "en": "leniency",
+  "de": "Milde",
+  "es": "lenidad",
+  "fr": "clémence",
+  "level": "YDS",
+  "ar": "لين في العقاب"
+ },
+ {
+  "tr": "geçim kaynağı",
+  "en": "livelihood",
+  "de": "Lebensunterhalt",
+  "es": "sustento",
+  "fr": "moyens de subsistance",
+  "level": "YDS",
+  "ar": "مصدر رزق"
+ },
+ {
+  "tr": "uzun ömür",
+  "en": "longevity",
+  "de": "Langlebigkeit",
+  "es": "longevidad",
+  "fr": "longévité",
+  "level": "YDS",
+  "ar": "طول العمر"
+ },
+ {
+  "tr": "büyük gönüllülük",
+  "en": "magnanimity",
+  "de": "Großmut",
+  "es": "magnanimidad",
+  "fr": "magnanimité",
+  "level": "YDS",
+  "ar": "شهامة"
+ },
+ {
+  "tr": "kötü niyetlilik",
+  "en": "malevolence",
+  "de": "Böswilligkeit",
+  "es": "malevolencia",
+  "fr": "malveillance",
+  "level": "YDS",
+  "ar": "حقد"
+ },
+ {
+  "tr": "dışavurum",
+  "en": "manifestation",
+  "de": "Erscheinungsform",
+  "es": "manifestación",
+  "fr": "manifestation",
+  "level": "YDS",
+  "ar": "تجل"
+ },
+ {
+  "tr": "ötekileştirme",
+  "en": "marginalization",
+  "de": "Ausgrenzung",
+  "es": "marginación",
+  "fr": "marginalisation",
+  "level": "YDS",
+  "ar": "تهميش"
+ },
+ {
+  "tr": "maddecilik",
+  "en": "materialism",
+  "de": "Materialismus",
+  "es": "materialismo",
+  "fr": "matérialisme",
+  "level": "YDS",
+  "ar": "مادية"
+ },
+ {
+  "tr": "arabuluculuk",
+  "en": "mediation",
+  "de": "Vermittlung",
+  "es": "mediación",
+  "fr": "médiation",
+  "level": "YDS",
+  "ar": "وساطة"
+ },
+ {
+  "tr": "vasatlık",
+  "en": "mediocrity",
+  "de": "Mittelmäßigkeit",
+  "es": "mediocridad",
+  "fr": "médiocrité",
+  "level": "YDS",
+  "ar": "رداءة"
+ },
+ {
+  "tr": "liyakat sistemi",
+  "en": "meritocracy",
+  "de": "Leistungsgesellschaft",
+  "es": "meritocracia",
+  "fr": "méritocratie",
+  "level": "YDS",
+  "ar": "حكم الكفاءات"
+ },
+ {
+  "tr": "başkalaşım",
+  "en": "metamorphosis",
+  "de": "Verwandlung",
+  "es": "metamorfosis",
+  "fr": "métamorphose",
+  "level": "YDS",
+  "ar": "تحول جذري"
+ },
+ {
+  "tr": "titizlik",
+  "en": "meticulousness",
+  "de": "Sorgfalt",
+  "es": "meticulosidad extrema",
+  "fr": "minutie",
+  "level": "YDS",
+  "ar": "دقة متناهية"
+ },
+ {
+  "tr": "terimler dizgesi",
+  "en": "nomenclature",
+  "de": "Nomenklatur",
+  "es": "nomenclatura",
+  "fr": "nomenclature",
+  "level": "YDS",
+  "ar": "تسمية اصطلاحية"
+ },
+ {
+  "tr": "umursamaz rahatlık",
+  "en": "nonchalance",
+  "de": "Lässigkeit",
+  "es": "despreocupación",
+  "fr": "nonchalance",
+  "level": "YDS",
+  "ar": "فتور اكتراث"
+ },
+ {
+  "tr": "kötü şöhret",
+  "en": "notoriety",
+  "de": "traurige Berühmtheit",
+  "es": "mala fama",
+  "fr": "notoriété scandaleuse",
+  "level": "YDS",
+  "ar": "سمعة سيئة"
+ },
+ {
+  "tr": "bulanıklaştırma",
+  "en": "obfuscation",
+  "de": "Verschleierung",
+  "es": "ofuscación",
+  "fr": "obscurcissement",
+  "level": "YDS",
+  "ar": "تعمية"
+ },
+ {
+  "tr": "modası geçme",
+  "en": "obsolescence",
+  "de": "Veralten",
+  "es": "obsolescencia",
+  "fr": "obsolescence",
+  "level": "YDS",
+  "ar": "تقادم"
+ },
+ {
+  "tr": "inatçılık",
+  "en": "obstinacy",
+  "de": "Halsstarrigkeit",
+  "es": "obstinación",
+  "fr": "obstination",
+  "level": "YDS",
+  "ar": "عناد"
+ },
+ {
+  "tr": "oligarşi",
+  "en": "oligarchy",
+  "de": "Oligarchie",
+  "es": "oligarquía",
+  "fr": "oligarchie",
+  "level": "YDS",
+  "ar": "حكم القلة"
+ },
+ {
+  "tr": "atlama, ihmal edilen şey",
+  "en": "omission",
+  "de": "Auslassung",
+  "es": "omisión",
+  "fr": "omission",
+  "level": "YDS",
+  "ar": "إغفال"
+ },
+ {
+  "tr": "şiddetli saldırı",
+  "en": "onslaught",
+  "de": "Ansturm",
+  "es": "embestida",
+  "fr": "assaut",
+  "level": "YDS",
+  "ar": "هجوم كاسح"
+ },
+ {
+  "tr": "ihtişam",
+  "en": "opulence",
+  "de": "Üppigkeit",
+  "es": "suntuosidad",
+  "fr": "faste",
+  "level": "YDS",
+  "ar": "ترف"
+ },
+ {
+  "tr": "dışlanma",
+  "en": "ostracism",
+  "de": "Ächtung",
+  "es": "ostracismo",
+  "fr": "ostracisme",
+  "level": "YDS",
+  "ar": "نبذ اجتماعي"
+ },
+ {
+  "tr": "taraf tutma",
+  "en": "partiality",
+  "de": "Parteilichkeit",
+  "es": "parcialidad",
+  "fr": "partialité",
+  "level": "YDS",
+  "ar": "تحيز"
+ },
+ {
+  "tr": "azim",
+  "en": "perseverance",
+  "de": "Ausdauer im Handeln",
+  "es": "perseverancia",
+  "fr": "persévérance",
+  "level": "YDS",
+  "ar": "مثابرة"
+ },
+ {
+  "tr": "akla yatkınlık",
+  "en": "plausibility",
+  "de": "Plausibilität",
+  "es": "verosimilitud",
+  "fr": "plausibilité",
+  "level": "YDS",
+  "ar": "معقولية"
+ },
+ {
+  "tr": "kutuplaşma",
+  "en": "polarization",
+  "de": "Polarisierung",
+  "es": "polarización",
+  "fr": "polarisation",
+  "level": "YDS",
+  "ar": "استقطاب"
+ },
+ {
+  "tr": "yatkınlık",
+  "en": "predisposition",
+  "de": "Veranlagung",
+  "es": "predisposición",
+  "fr": "prédisposition",
+  "level": "YDS",
+  "ar": "استعداد فطري"
+ },
+ {
+  "tr": "ayrıcalıklı yetki",
+  "en": "prerogative",
+  "de": "Vorrecht",
+  "es": "prerrogativa",
+  "fr": "prérogative",
+  "level": "YDS",
+  "ar": "امتياز خاص"
+ },
+ {
+  "tr": "bahane",
+  "en": "pretext",
+  "de": "Vorwand",
+  "es": "pretexto",
+  "fr": "prétexte",
+  "level": "YDS",
+  "ar": "ذريعة"
+ },
+ {
+  "tr": "hızla çoğalma",
+  "en": "proliferation",
+  "de": "starke Vermehrung",
+  "es": "proliferación",
+  "fr": "prolifération",
+  "level": "YDS",
+  "ar": "تكاثر سريع"
+ },
+ {
+  "tr": "savunucu",
+  "en": "proponent",
+  "de": "Befürworter",
+  "es": "defensor",
+  "fr": "partisan",
+  "level": "YDS",
+  "ar": "مناصر"
+ },
+ {
+  "tr": "kovuşturma",
+  "en": "prosecution",
+  "de": "Strafverfolgung",
+  "es": "procesamiento",
+  "fr": "poursuites judiciaires",
+  "level": "YDS",
+  "ar": "ملاحقة قضائية"
+ },
+ {
+  "tr": "basiret",
+  "en": "prudence",
+  "de": "Umsicht",
+  "es": "prudencia",
+  "fr": "prudence",
+  "level": "YDS",
+  "ar": "تعقل"
+ },
+ {
+  "tr": "dolaylı sonuç",
+  "en": "ramification",
+  "de": "Auswirkung",
+  "es": "ramificación",
+  "fr": "ramification",
+  "level": "YDS",
+  "ar": "تبعات"
+ },
+ {
+  "tr": "yakınlaşma",
+  "en": "rapprochement",
+  "de": "Annäherung",
+  "es": "acercamiento",
+  "fr": "rapprochement",
+  "level": "YDS",
+  "ar": "تقارب سياسي"
+ },
+ {
+  "tr": "karşılıklılık",
+  "en": "reciprocity",
+  "de": "Gegenseitigkeit",
+  "es": "reciprocidad",
+  "fr": "réciprocité",
+  "level": "YDS",
+  "ar": "معاملة بالمثل"
+ },
+ {
+  "tr": "karşılıklı suçlama",
+  "en": "recrimination",
+  "de": "Gegenbeschuldigung",
+  "es": "recriminación",
+  "fr": "récrimination",
+  "level": "YDS",
+  "ar": "تبادل الاتهامات"
+ },
+ {
+  "tr": "ücret, karşılık",
+  "en": "remuneration",
+  "de": "Vergütung",
+  "es": "remuneración",
+  "fr": "rémunération",
+  "level": "YDS",
+  "ar": "أجر ومكافأة"
+ },
+ {
+  "tr": "baskı",
+  "en": "repression",
+  "de": "Unterdrückung",
+  "es": "represión",
+  "fr": "répression",
+  "level": "YDS",
+  "ar": "قمع"
+ },
+ {
+  "tr": "içerleme",
+  "en": "resentment",
+  "de": "Groll",
+  "es": "resentimiento",
+  "fr": "ressentiment",
+  "level": "YDS",
+  "ar": "ضغينة"
+ },
+ {
+  "tr": "iade, tazmin",
+  "en": "restitution",
+  "de": "Rückerstattung",
+  "es": "restitución",
+  "fr": "restitution",
+  "level": "YDS",
+  "ar": "رد الحقوق"
+ },
+ {
+  "tr": "ağzı sıkılık",
+  "en": "reticence",
+  "de": "Zurückhaltung",
+  "es": "reticencia",
+  "fr": "réticence",
+  "level": "YDS",
+  "ar": "تحفظ"
+ },
+ {
+  "tr": "misilleme, ceza",
+  "en": "retribution",
+  "de": "Vergeltung",
+  "es": "retribución",
+  "fr": "châtiment",
+  "level": "YDS",
+  "ar": "قصاص"
+ },
+ {
+  "tr": "kıt bulunma",
+  "en": "scarcity",
+  "de": "Mangelware",
+  "es": "carestía",
+  "fr": "rareté",
+  "level": "YDS",
+  "ar": "شح"
+ },
+ {
+  "tr": "ayrılma (devletten)",
+  "en": "secession",
+  "de": "Abspaltung",
+  "es": "secesión",
+  "fr": "sécession",
+  "level": "YDS",
+  "ar": "انفصال"
+ },
+ {
+  "tr": "ayrımcılık (ayrı tutma)",
+  "en": "segregation",
+  "de": "Rassentrennung",
+  "es": "segregación",
+  "fr": "ségrégation",
+  "level": "YDS",
+  "ar": "فصل عنصري"
+ },
+ {
+  "tr": "kölelik, kulluk",
+  "en": "servitude",
+  "de": "Knechtschaft",
+  "es": "servidumbre",
+  "fr": "servitude",
+  "level": "YDS",
+  "ar": "عبودية"
+ },
+ {
+  "tr": "dayanışma",
+  "en": "solidarity",
+  "de": "Solidarität",
+  "es": "solidaridad",
+  "fr": "solidarité",
+  "level": "YDS",
+  "ar": "تضامن"
+ },
+ {
+  "tr": "spekülasyon",
+  "en": "speculation",
+  "de": "Spekulation",
+  "es": "especulación",
+  "fr": "spéculation",
+  "level": "YDS",
+  "ar": "مضاربة"
+ },
+ {
+  "tr": "durağanlık",
+  "en": "stagnation",
+  "de": "Stagnation",
+  "es": "estancamiento",
+  "fr": "stagnation",
+  "level": "YDS",
+  "ar": "جمود"
+ },
+ {
+  "tr": "katılık, sıkılık",
+  "en": "stringency",
+  "de": "Strenge",
+  "es": "rigor",
+  "fr": "rigueur",
+  "level": "YDS",
+  "ar": "صرامة"
+ },
+ {
+  "tr": "boyunduruk altına alma",
+  "en": "subjugation",
+  "de": "Unterwerfung",
+  "es": "subyugación",
+  "fr": "asservissement",
+  "level": "YDS",
+  "ar": "إخضاع"
+ },
+ {
+  "tr": "kıt kanaat geçim",
+  "en": "subsistence",
+  "de": "Existenzminimum",
+  "es": "subsistencia",
+  "fr": "subsistance",
+  "level": "YDS",
+  "ar": "كفاف"
+ },
+ {
+  "tr": "yıkıcılık",
+  "en": "subversion",
+  "de": "Untergrabung",
+  "es": "subversión",
+  "fr": "subversion",
+  "level": "YDS",
+  "ar": "تقويض"
+ },
+ {
+  "tr": "oy hakkı",
+  "en": "suffrage",
+  "de": "Wahlrecht",
+  "es": "sufragio",
+  "fr": "suffrage",
+  "level": "YDS",
+  "ar": "حق الاقتراع"
+ },
+ {
+  "tr": "duyarlılık, yatkınlık",
+  "en": "susceptibility",
+  "de": "Anfälligkeit",
+  "es": "susceptibilidad",
+  "fr": "vulnérabilité",
+  "level": "YDS",
+  "ar": "قابلية التأثر"
+ },
+ {
+  "tr": "dalkavukluk",
+  "en": "sycophancy",
+  "de": "Speichelleckerei",
+  "es": "adulación servil",
+  "fr": "flagornerie",
+  "level": "YDS",
+  "ar": "تملق"
+ },
+ {
+  "tr": "sebat",
+  "en": "tenacity",
+  "de": "Beharrlichkeit",
+  "es": "tenacidad",
+  "fr": "ténacité",
+  "level": "YDS",
+  "ar": "إصرار"
+ },
+ {
+  "tr": "tasarrufçuluk",
+  "en": "thrift",
+  "de": "Sparsamkeit",
+  "es": "ahorro",
+  "fr": "économie domestique",
+  "level": "YDS",
+  "ar": "ادخار"
+ },
+ {
+  "tr": "totaliterlik",
+  "en": "totalitarianism",
+  "de": "Totalitarismus",
+  "es": "totalitarismo",
+  "fr": "totalitarisme",
+  "level": "YDS",
+  "ar": "شمولية"
+ },
+ {
+  "tr": "ihlal, aşma",
+  "en": "transgression",
+  "de": "Übertretung",
+  "es": "transgresión",
+  "fr": "transgression",
+  "level": "YDS",
+  "ar": "تجاوز"
+ },
+ {
+  "tr": "geçicilik",
+  "en": "transience",
+  "de": "Vergänglichkeit",
+  "es": "fugacidad",
+  "fr": "caractère éphémère",
+  "level": "YDS",
+  "ar": "زوالية"
+ },
+ {
+  "tr": "her yerde bulunma",
+  "en": "ubiquity",
+  "de": "Allgegenwart",
+  "es": "ubicuidad",
+  "fr": "omniprésence",
+  "level": "YDS",
+  "ar": "الانتشار في كل مكان"
+ },
+ {
+  "tr": "gasp (yetki)",
+  "en": "usurpation",
+  "de": "Usurpation",
+  "es": "usurpación",
+  "fr": "usurpation",
+  "level": "YDS",
+  "ar": "اغتصاب السلطة"
+ },
+ {
+  "tr": "serserilik",
+  "en": "vagrancy",
+  "de": "Landstreicherei",
+  "es": "vagancia",
+  "fr": "vagabondage",
+  "level": "YDS",
+  "ar": "تشرد"
+ },
+ {
+  "tr": "rüşvete yatkınlık",
+  "en": "venality",
+  "de": "Käuflichkeit",
+  "es": "venalidad",
+  "fr": "vénalité",
+  "level": "YDS",
+  "ar": "قابلية الارتشاء"
+ },
+ {
+  "tr": "doğruluk (söz)",
+  "en": "veracity",
+  "de": "Wahrhaftigkeit",
+  "es": "veracidad",
+  "fr": "véracité",
+  "level": "YDS",
+  "ar": "صدق"
+ },
+ {
+  "tr": "iniş çıkış",
+  "en": "vicissitude",
+  "de": "Wechselfall",
+  "es": "vicisitud",
+  "fr": "vicissitude",
+  "level": "YDS",
+  "ar": "تقلبات الدهر"
+ },
+ {
+  "tr": "uyanıklık",
+  "en": "vigilance",
+  "de": "Wachsamkeit",
+  "es": "vigilancia constante",
+  "fr": "vigilance",
+  "level": "YDS",
+  "ar": "يقظة"
+ },
+ {
+  "tr": "haklı çıkma",
+  "en": "vindication",
+  "de": "Rehabilitierung",
+  "es": "reivindicación",
+  "fr": "réhabilitation",
+  "level": "YDS",
+  "ar": "تبرئة"
+ },
+ {
+  "tr": "öldürücülük",
+  "en": "virulence",
+  "de": "Virulenz",
+  "es": "virulencia",
+  "fr": "virulence",
+  "level": "YDS",
+  "ar": "ضراوة"
+ },
+ {
+  "tr": "oynaklık",
+  "en": "volatility",
+  "de": "Volatilität",
+  "es": "volatilidad",
+  "fr": "volatilité",
+  "level": "YDS",
+  "ar": "تقلب شديد"
+ },
+ {
+  "tr": "oburluk, doymazlık",
+  "en": "voracity",
+  "de": "Gefräßigkeit",
+  "es": "voracidad",
+  "fr": "voracité",
+  "level": "YDS",
+  "ar": "شراهة"
+ },
+ {
+  "tr": "savunmasızlık",
+  "en": "vulnerability",
+  "de": "Verwundbarkeit",
+  "es": "vulnerabilidad",
+  "fr": "fragilité",
+  "level": "YDS",
+  "ar": "هشاشة"
+ },
+ {
+  "tr": "gezme tutkusu",
+  "en": "wanderlust",
+  "de": "Fernweh",
+  "es": "pasión por viajar",
+  "fr": "envie de voyager",
+  "level": "YDS",
+  "ar": "ولع الترحال"
+ },
+ {
+  "tr": "yabancı düşmanlığı",
+  "en": "xenophobia",
+  "de": "Fremdenfeindlichkeit",
+  "es": "xenofobia",
+  "fr": "xénophobie",
+  "level": "YDS",
+  "ar": "كراهية الأجانب"
+ },
+ {
+  "tr": "fanatik taraftar",
+  "en": "zealot",
+  "de": "Eiferer",
+  "es": "fanático",
+  "fr": "zélateur",
+  "level": "YDS",
+  "ar": "متعصب"
+ },
+ {
+  "tr": "erişim noktası",
+  "en": "access point",
+  "de": "Zugangspunkt",
+  "es": "punto de acceso",
+  "fr": "point d'accès",
+  "level": "B2",
+  "ar": "نقطة وصول"
+ },
+ {
+  "tr": "virüs koruma yazılımı",
+  "en": "antivirus software",
+  "de": "Antivirenprogramm",
+  "es": "programa antivirus",
+  "fr": "logiciel antivirus",
+  "level": "B2",
+  "ar": "برنامج مكافحة الفيروسات"
+ },
+ {
+  "tr": "yedek kopya",
+  "en": "backup copy",
+  "de": "Sicherungskopie",
+  "es": "copia de seguridad",
+  "fr": "copie de sauvegarde",
+  "level": "B2",
+  "ar": "نسخة احتياطية"
+ },
+ {
+  "tr": "devre kartı",
+  "en": "circuit board",
+  "de": "Platine",
+  "es": "placa de circuito",
+  "fr": "carte de circuit imprimé",
+  "level": "B2",
+  "ar": "لوحة الدوائر"
+ },
+ {
+  "tr": "bilgisayar programı",
+  "en": "computer program",
+  "de": "Computerprogramm",
+  "es": "programa informático",
+  "fr": "programme informatique",
+  "level": "B2",
+  "ar": "برنامج حاسوبي"
+ },
+ {
+  "tr": "imleç",
+  "en": "cursor",
+  "de": "Cursor",
+  "es": "cursor",
+  "fr": "curseur",
+  "level": "B2",
+  "ar": "مؤشر الكتابة"
+ },
+ {
+  "tr": "siber saldırı",
+  "en": "cyber attack",
+  "de": "Cyberangriff",
+  "es": "ciberataque",
+  "fr": "cyberattaque",
+  "level": "B2",
+  "ar": "هجوم إلكتروني"
+ },
+ {
+  "tr": "masaüstü bilgisayar",
+  "en": "desktop computer",
+  "de": "Desktop-Computer",
+  "es": "ordenador de sobremesa",
+  "fr": "ordinateur de bureau",
+  "level": "B2",
+  "ar": "حاسوب مكتبي"
+ },
+ {
+  "tr": "elektronik imza",
+  "en": "digital signature",
+  "de": "digitale Signatur",
+  "es": "firma digital",
+  "fr": "signature numérique",
+  "level": "B2",
+  "ar": "التوقيع الرقمي"
+ },
+ {
+  "tr": "harici disk",
+  "en": "external hard drive",
+  "de": "externe Festplatte",
+  "es": "disco duro externo",
+  "fr": "disque dur externe",
+  "level": "B2",
+  "ar": "قرص صلب خارجي"
+ },
+ {
+  "tr": "ekran kartı",
+  "en": "graphics card",
+  "de": "Grafikkarte",
+  "es": "tarjeta gráfica",
+  "fr": "carte graphique",
+  "level": "B2",
+  "ar": "بطاقة الرسوميات"
+ },
+ {
+  "tr": "bilgisayar korsanı",
+  "en": "hacker",
+  "de": "Hacker",
+  "es": "pirata informático",
+  "fr": "pirate informatique",
+  "level": "B2",
+  "ar": "مخترق"
+ },
+ {
+  "tr": "sabit disk",
+  "en": "hard disk",
+  "de": "Festplatte",
+  "es": "disco duro",
+  "fr": "disque dur",
+  "level": "B2",
+  "ar": "قرص صلب"
+ },
+ {
+  "tr": "kulaklıklı mikrofon",
+  "en": "headset",
+  "de": "Kopfhörer mit Mikrofon",
+  "es": "auriculares con micrófono",
+  "fr": "micro-casque",
+  "level": "B2",
+  "ar": "سماعة رأس بميكروفون"
+ },
+ {
+  "tr": "ana sayfa",
+  "en": "home page",
+  "de": "Startseite",
+  "es": "página de inicio",
+  "fr": "page d'accueil",
+  "level": "B2",
+  "ar": "الصفحة الرئيسية"
+ },
+ {
+  "tr": "giriş bilgileri",
+  "en": "login details",
+  "de": "Anmeldedaten",
+  "es": "datos de acceso",
+  "fr": "identifiants",
+  "level": "B2",
+  "ar": "بيانات الدخول"
+ },
+ {
+  "tr": "hafıza kartı",
+  "en": "memory card",
+  "de": "Speicherkarte",
+  "es": "tarjeta de memoria",
+  "fr": "carte mémoire",
+  "level": "B2",
+  "ar": "بطاقة ذاكرة"
+ },
+ {
+  "tr": "anakart",
+  "en": "motherboard",
+  "de": "Hauptplatine",
+  "es": "placa base",
+  "fr": "carte mère",
+  "level": "B2",
+  "ar": "اللوحة الأم"
+ },
+ {
+  "tr": "ağ kablosu",
+  "en": "network cable",
+  "de": "Netzwerkkabel",
+  "es": "cable de red",
+  "fr": "câble réseau",
+  "level": "B2",
+  "ar": "كابل الشبكة"
+ },
+ {
+  "tr": "işletim sistemi",
+  "en": "operating system",
+  "de": "Betriebssystem",
+  "es": "sistema operativo",
+  "fr": "système d'exploitation",
+  "level": "B2",
+  "ar": "نظام التشغيل"
+ },
+ {
+  "tr": "işlemci",
+  "en": "processor",
+  "de": "Prozessor",
+  "es": "procesador",
+  "fr": "processeur",
+  "level": "B2",
+  "ar": "معالج"
+ },
+ {
+  "tr": "ekran koruyucu",
+  "en": "screensaver",
+  "de": "Bildschirmschoner",
+  "es": "salvapantallas",
+  "fr": "économiseur d'écran",
+  "level": "B2",
+  "ar": "شاشة التوقف"
+ },
+ {
+  "tr": "ekran görüntüsü",
+  "en": "screenshot",
+  "de": "Bildschirmfoto",
+  "es": "captura de pantalla",
+  "fr": "capture d'écran",
+  "level": "B2",
+  "ar": "لقطة شاشة"
+ },
+ {
+  "tr": "sunucu odası",
+  "en": "server room",
+  "de": "Serverraum",
+  "es": "sala de servidores",
+  "fr": "salle des serveurs",
+  "level": "B2",
+  "ar": "غرفة الخوادم"
+ },
+ {
+  "tr": "gereksiz posta klasörü",
+  "en": "spam folder",
+  "de": "Spamordner",
+  "es": "carpeta de correo no deseado",
+  "fr": "dossier des indésirables",
+  "level": "B2",
+  "ar": "مجلد البريد المزعج"
+ },
+ {
+  "tr": "hesap tablosu",
+  "en": "spreadsheet",
+  "de": "Tabellenkalkulation",
+  "es": "hoja de cálculo",
+  "fr": "feuille de calcul",
+  "level": "B2",
+  "ar": "جدول بيانات"
+ },
+ {
+  "tr": "yayın akışı hizmeti",
+  "en": "streaming service",
+  "de": "Streamingdienst",
+  "es": "servicio de transmisión",
+  "fr": "service de diffusion en continu",
+  "level": "B2",
+  "ar": "خدمة البث"
+ },
+ {
+  "tr": "dokunmatik ekran",
+  "en": "touch screen",
+  "de": "Berührungsbildschirm",
+  "es": "pantalla táctil",
+  "fr": "écran tactile",
+  "level": "B2",
+  "ar": "شاشة لمس"
+ },
+ {
+  "tr": "iki adımlı doğrulama",
+  "en": "two-factor authentication",
+  "de": "Zwei-Faktor-Authentifizierung",
+  "es": "verificación en dos pasos",
+  "fr": "double authentification",
+  "level": "B2",
+  "ar": "التحقق بخطوتين"
+ },
+ {
+  "tr": "kullanıcı adı",
+  "en": "username",
+  "de": "Benutzername",
+  "es": "nombre de usuario",
+  "fr": "nom d'utilisateur",
+  "level": "B2",
+  "ar": "اسم المستخدم"
+ },
+ {
+  "tr": "internet kamerası",
+  "en": "webcam",
+  "de": "Webcam",
+  "es": "cámara web",
+  "fr": "webcaméra",
+  "level": "B2",
+  "ar": "كاميرا الويب"
+ },
+ {
+  "tr": "kablosuz modem",
+  "en": "wireless router",
+  "de": "WLAN-Router",
+  "es": "rúter inalámbrico",
+  "fr": "routeur sans fil",
+  "level": "B2",
+  "ar": "موجه لاسلكي"
+ },
+ {
+  "tr": "gök bilimci",
+  "en": "astronomer",
+  "de": "Astronom",
+  "es": "astrónomo",
+  "fr": "astronome",
+  "level": "B2",
+  "ar": "عالم فلك"
+ },
+ {
+  "tr": "kara delik",
+  "en": "black hole",
+  "de": "Schwarzes Loch",
+  "es": "agujero negro",
+  "fr": "trou noir",
+  "level": "B2",
+  "ar": "ثقب أسود"
+ },
+ {
+  "tr": "ay tutulması",
+  "en": "lunar eclipse",
+  "de": "Mondfinsternis",
+  "es": "eclipse lunar",
+  "fr": "éclipse lunaire",
+  "level": "B2",
+  "ar": "خسوف القمر"
+ },
+ {
+  "tr": "güneş tutulması",
+  "en": "solar eclipse",
+  "de": "Sonnenfinsternis",
+  "es": "eclipse solar",
+  "fr": "éclipse solaire",
+  "level": "B2",
+  "ar": "كسوف الشمس"
+ },
+ {
+  "tr": "samanyolu",
+  "en": "milky way",
+  "de": "Milchstraße",
+  "es": "Vía Láctea",
+  "fr": "Voie lactée",
+  "level": "B2",
+  "ar": "درب التبانة"
+ },
+ {
+  "tr": "gözlemevi",
+  "en": "observatory",
+  "de": "Sternwarte",
+  "es": "observatorio",
+  "fr": "observatoire",
+  "level": "B2",
+  "ar": "مرصد"
+ },
+ {
+  "tr": "roket fırlatma",
+  "en": "rocket launch",
+  "de": "Raketenstart",
+  "es": "lanzamiento de cohete",
+  "fr": "lancement de fusée",
+  "level": "B2",
+  "ar": "إطلاق الصاروخ"
+ },
+ {
+  "tr": "güneş sistemi",
+  "en": "solar system",
+  "de": "Sonnensystem",
+  "es": "sistema solar",
+  "fr": "système solaire",
+  "level": "B2",
+  "ar": "المجموعة الشمسية"
+ },
+ {
+  "tr": "kimyasal tepkime",
+  "en": "chemical reaction",
+  "de": "chemische Reaktion",
+  "es": "reacción química",
+  "fr": "réaction chimique",
+  "level": "B2",
+  "ar": "تفاعل كيميائي"
+ },
+ {
+  "tr": "kaynama noktası",
+  "en": "boiling point",
+  "de": "Siedepunkt",
+  "es": "punto de ebullición",
+  "fr": "point d'ébullition",
+  "level": "B2",
+  "ar": "درجة الغليان"
+ },
+ {
+  "tr": "donma noktası",
+  "en": "freezing point",
+  "de": "Gefrierpunkt",
+  "es": "punto de congelación",
+  "fr": "point de congélation",
+  "level": "B2",
+  "ar": "درجة التجمد"
+ },
+ {
+  "tr": "erime noktası",
+  "en": "melting point",
+  "de": "Schmelzpunkt",
+  "es": "punto de fusión",
+  "fr": "point de fusion",
+  "level": "B2",
+  "ar": "درجة الانصهار"
+ },
+ {
+  "tr": "manyetik alan",
+  "en": "magnetic field",
+  "de": "Magnetfeld",
+  "es": "campo magnético",
+  "fr": "champ magnétique",
+  "level": "B2",
+  "ar": "مجال مغناطيسي"
+ },
+ {
+  "tr": "elektrik akımı",
+  "en": "electric current",
+  "de": "elektrischer Strom",
+  "es": "corriente eléctrica",
+  "fr": "courant électrique",
+  "level": "B2",
+  "ar": "تيار كهربائي"
+ },
+ {
+  "tr": "laboratuvar teknisyeni",
+  "en": "laboratory technician",
+  "de": "Laborant",
+  "es": "técnico de laboratorio",
+  "fr": "technicien de laboratoire",
+  "level": "B2",
+  "ar": "فني مختبر"
+ },
+ {
+  "tr": "hücre bölünmesi",
+  "en": "cell division",
+  "de": "Zellteilung",
+  "es": "división celular",
+  "fr": "division cellulaire",
+  "level": "B2",
+  "ar": "انقسام الخلية"
+ },
+ {
+  "tr": "protein sentezi",
+  "en": "protein synthesis",
+  "de": "Proteinsynthese",
+  "es": "síntesis de proteínas",
+  "fr": "synthèse des protéines",
+  "level": "B2",
+  "ar": "تصنيع البروتين"
+ },
+ {
+  "tr": "göç yolu",
+  "en": "migration route",
+  "de": "Zugroute",
+  "es": "ruta migratoria",
+  "fr": "route migratoire",
+  "level": "B2",
+  "ar": "مسار الهجرة"
+ },
+ {
+  "tr": "anestezi ilacı",
+  "en": "anaesthetic",
+  "de": "Betäubungsmittel",
+  "es": "anestésico",
+  "fr": "anesthésique",
+  "level": "C1",
+  "ar": "مخدر طبي"
+ },
+ {
+  "tr": "apandisit",
+  "en": "appendicitis",
+  "de": "Blinddarmentzündung",
+  "es": "apendicitis",
+  "fr": "appendicite",
+  "level": "C1",
+  "ar": "التهاب الزائدة"
+ },
+ {
+  "tr": "otopsi",
+  "en": "autopsy",
+  "de": "Obduktion",
+  "es": "autopsia",
+  "fr": "autopsie",
+  "level": "C1",
+  "ar": "تشريح الجثة"
+ },
+ {
+  "tr": "bakteri",
+  "en": "bacterium",
+  "de": "Bakterie",
+  "es": "bacteria",
+  "fr": "bactérie",
+  "level": "C1",
+  "ar": "بكتيريا"
+ },
+ {
+  "tr": "kalp durması",
+  "en": "cardiac arrest",
+  "de": "Herzstillstand",
+  "es": "paro cardíaco",
+  "fr": "arrêt cardiaque",
+  "level": "C1",
+  "ar": "توقف القلب"
+ },
+ {
+  "tr": "katarakt",
+  "en": "cataract",
+  "de": "grauer Star",
+  "es": "catarata del ojo",
+  "fr": "cataracte",
+  "level": "C1",
+  "ar": "إعتام عدسة العين"
+ },
+ {
+  "tr": "su çiçeği",
+  "en": "chickenpox",
+  "de": "Windpocken",
+  "es": "varicela",
+  "fr": "varicelle",
+  "level": "C1",
+  "ar": "جدري الماء"
+ },
+ {
+  "tr": "bulaşıcı hastalık",
+  "en": "contagious disease",
+  "de": "ansteckende Krankheit",
+  "es": "enfermedad contagiosa",
+  "fr": "maladie contagieuse",
+  "level": "C1",
+  "ar": "مرض معد"
+ },
+ {
+  "tr": "nekahet",
+  "en": "convalescence",
+  "de": "Genesungszeit",
+  "es": "convalecencia",
+  "fr": "convalescence",
+  "level": "C1",
+  "ar": "فترة النقاهة"
+ },
+ {
+  "tr": "ishal",
+  "en": "diarrhoea",
+  "de": "Durchfall",
+  "es": "diarrea",
+  "fr": "diarrhée",
+  "level": "C1",
+  "ar": "إسهال"
+ },
+ {
+  "tr": "genel anestezi",
+  "en": "general anaesthesia",
+  "de": "Vollnarkose",
+  "es": "anestesia general",
+  "fr": "anesthésie générale",
+  "level": "C1",
+  "ar": "التخدير العام"
+ },
+ {
+  "tr": "iç kanama",
+  "en": "haemorrhage",
+  "de": "Blutung",
+  "es": "hemorragia",
+  "fr": "hémorragie",
+  "level": "C1",
+  "ar": "نزيف"
+ },
+ {
+  "tr": "hepatit",
+  "en": "hepatitis",
+  "de": "Hepatitis",
+  "es": "hepatitis",
+  "fr": "hépatite",
+  "level": "C1",
+  "ar": "التهاب الكبد"
+ },
+ {
+  "tr": "bağışıklama",
+  "en": "immunisation",
+  "de": "Immunisierung",
+  "es": "inmunización",
+  "fr": "immunisation",
+  "level": "C1",
+  "ar": "التحصين"
+ },
+ {
+  "tr": "kesi",
+  "en": "incision",
+  "de": "Einschnitt",
+  "es": "incisión",
+  "fr": "incision",
+  "level": "C1",
+  "ar": "شق جراحي"
+ },
+ {
+  "tr": "gırtlak",
+  "en": "larynx",
+  "de": "Kehlkopf",
+  "es": "laringe",
+  "fr": "larynx",
+  "level": "C1",
+  "ar": "الحنجرة"
+ },
+ {
+  "tr": "lösemi",
+  "en": "leukaemia",
+  "de": "Leukämie",
+  "es": "leucemia",
+  "fr": "leucémie",
+  "level": "C1",
+  "ar": "سرطان الدم"
+ },
+ {
+  "tr": "lenf bezi",
+  "en": "lymph node",
+  "de": "Lymphknoten",
+  "es": "ganglio linfático",
+  "fr": "ganglion lymphatique",
+  "level": "C1",
+  "ar": "عقدة لمفاوية"
+ },
+ {
+  "tr": "menenjit",
+  "en": "meningitis",
+  "de": "Hirnhautentzündung",
+  "es": "meningitis",
+  "fr": "méningite",
+  "level": "C1",
+  "ar": "التهاب السحايا"
+ },
+ {
+  "tr": "ebe",
+  "en": "midwife",
+  "de": "Hebamme",
+  "es": "comadrona",
+  "fr": "sage-femme",
+  "level": "C1",
+  "ar": "قابلة"
+ },
+ {
+  "tr": "düşük (gebelik)",
+  "en": "miscarriage",
+  "de": "Fehlgeburt",
+  "es": "aborto espontáneo",
+  "fr": "fausse couche",
+  "level": "C1",
+  "ar": "إجهاض تلقائي"
+ },
+ {
+  "tr": "doğum uzmanı",
+  "en": "obstetrician",
+  "de": "Geburtshelfer",
+  "es": "obstetra",
+  "fr": "obstétricien",
+  "level": "C1",
+  "ar": "طبيب توليد"
+ },
+ {
+  "tr": "kanser uzmanı",
+  "en": "oncologist",
+  "de": "Onkologe",
+  "es": "oncólogo",
+  "fr": "oncologue",
+  "level": "C1",
+  "ar": "طبيب أورام"
+ },
+ {
+  "tr": "ortopedist",
+  "en": "orthopaedist",
+  "de": "Orthopäde",
+  "es": "ortopedista",
+  "fr": "orthopédiste",
+  "level": "C1",
+  "ar": "طبيب عظام"
+ },
+ {
+  "tr": "çocuk doktoru",
+  "en": "paediatrician",
+  "de": "Kinderarzt",
+  "es": "pediatra",
+  "fr": "pédiatre",
+  "level": "C1",
+  "ar": "طبيب أطفال"
+ },
+ {
+  "tr": "solunum sistemi",
+  "en": "respiratory system",
+  "de": "Atmungssystem",
+  "es": "aparato respiratorio",
+  "fr": "appareil respiratoire",
+  "level": "C1",
+  "ar": "الجهاز التنفسي"
+ },
+ {
+  "tr": "sindirim sistemi",
+  "en": "digestive system",
+  "de": "Verdauungssystem",
+  "es": "aparato digestivo",
+  "fr": "appareil digestif",
+  "level": "C1",
+  "ar": "الجهاز الهضمي"
+ },
+ {
+  "tr": "sinir sistemi",
+  "en": "nervous system",
+  "de": "Nervensystem",
+  "es": "sistema nervioso",
+  "fr": "système nerveux",
+  "level": "C1",
+  "ar": "الجهاز العصبي"
+ },
+ {
+  "tr": "kızamıkçık",
+  "en": "rubella",
+  "de": "Röteln",
+  "es": "rubéola",
+  "fr": "rubéole",
+  "level": "C1",
+  "ar": "الحصبة الألمانية"
+ },
+ {
+  "tr": "iskelet",
+  "en": "skeleton",
+  "de": "Skelett",
+  "es": "esqueleto",
+  "fr": "squelette",
+  "level": "C1",
+  "ar": "هيكل عظمي"
+ },
+ {
+  "tr": "cerrahi dikiş",
+  "en": "suture",
+  "de": "Naht",
+  "es": "sutura",
+  "fr": "suture",
+  "level": "C1",
+  "ar": "خياطة جراحية"
+ },
+ {
+  "tr": "kan nakli",
+  "en": "transfusion",
+  "de": "Bluttransfusion",
+  "es": "transfusión",
+  "fr": "transfusion",
+  "level": "C1",
+  "ar": "نقل الدم"
+ },
+ {
+  "tr": "verem",
+  "en": "tuberculosis",
+  "de": "Tuberkulose",
+  "es": "tuberculosis",
+  "fr": "tuberculose",
+  "level": "C1",
+  "ar": "السل"
+ },
+ {
+  "tr": "tümör",
+  "en": "tumour",
+  "de": "Geschwulst",
+  "es": "tumor",
+  "fr": "tumeur",
+  "level": "C1",
+  "ar": "ورم"
+ },
+ {
+  "tr": "boğmaca",
+  "en": "whooping cough",
+  "de": "Keuchhusten",
+  "es": "tos ferina",
+  "fr": "coqueluche",
+  "level": "C1",
+  "ar": "السعال الديكي"
+ },
+ {
+  "tr": "yemek borusu",
+  "en": "oesophagus",
+  "de": "Speiseröhre",
+  "es": "esófago",
+  "fr": "œsophage",
+  "level": "C1",
+  "ar": "المريء"
+ },
+ {
+  "tr": "su kirliliği",
+  "en": "water pollution",
+  "de": "Wasserverschmutzung",
+  "es": "contaminación del agua",
+  "fr": "pollution de l'eau",
+  "level": "IELTS",
+  "ar": "تلوث المياه"
+ },
+ {
+  "tr": "karbonmonoksit",
+  "en": "carbon monoxide",
+  "de": "Kohlenmonoxid",
+  "es": "monóxido de carbono",
+  "fr": "monoxyde de carbone",
+  "level": "IELTS",
+  "ar": "أول أكسيد الكربون"
+ },
+ {
+  "tr": "hidroelektrik barajı",
+  "en": "hydroelectric dam",
+  "de": "Wasserkraftwerk",
+  "es": "presa hidroeléctrica",
+  "fr": "barrage hydroélectrique",
+  "level": "IELTS",
+  "ar": "سد كهرومائي"
+ },
+ {
+  "tr": "yaşam alanı kaybı",
+  "en": "habitat loss",
+  "de": "Lebensraumverlust",
+  "es": "pérdida de hábitat",
+  "fr": "perte d'habitat",
+  "level": "IELTS",
+  "ar": "فقدان الموطن"
+ },
+ {
+  "tr": "toprak erozyonu",
+  "en": "soil erosion",
+  "de": "Bodenerosion",
+  "es": "erosión del suelo",
+  "fr": "érosion des sols",
+  "level": "IELTS",
+  "ar": "تعرية التربة"
+ },
+ {
+  "tr": "kutup buz örtüsü",
+  "en": "polar ice cap",
+  "de": "Polkappe",
+  "es": "casquete polar",
+  "fr": "calotte polaire",
+  "level": "IELTS",
+  "ar": "الغطاء الجليدي القطبي"
+ },
+ {
+  "tr": "deniz seviyesi",
+  "en": "sea level",
+  "de": "Meeresspiegel",
+  "es": "nivel del mar",
+  "fr": "niveau de la mer",
+  "level": "IELTS",
+  "ar": "مستوى سطح البحر"
+ },
+ {
+  "tr": "nehir kolu",
+  "en": "tributary",
+  "de": "Nebenfluss",
+  "es": "afluente",
+  "fr": "affluent",
+  "level": "IELTS",
+  "ar": "رافد"
+ },
+ {
+  "tr": "gübre",
+  "en": "fertiliser",
+  "de": "Düngemittel",
+  "es": "fertilizante",
+  "fr": "engrais",
+  "level": "IELTS",
+  "ar": "سماد"
+ },
+ {
+  "tr": "dönem ödevleri",
+  "en": "coursework",
+  "de": "Studienleistungen",
+  "es": "trabajos del curso",
+  "fr": "travaux dirigés",
+  "level": "IELTS",
+  "ar": "أعمال الفصل"
+ },
+ {
+  "tr": "ders dışı etkinlik",
+  "en": "extracurricular activity",
+  "de": "außerschulische Aktivität",
+  "es": "actividad extraescolar",
+  "fr": "activité parascolaire",
+  "level": "IELTS",
+  "ar": "نشاط لا صفي"
+ },
+ {
+  "tr": "saha çalışması",
+  "en": "field work",
+  "de": "Feldforschung",
+  "es": "trabajo de campo",
+  "fr": "travail de terrain",
+  "level": "IELTS",
+  "ar": "العمل الميداني"
+ },
+ {
+  "tr": "akış şeması",
+  "en": "flow chart",
+  "de": "Flussdiagramm",
+  "es": "diagrama de flujo",
+  "fr": "organigramme",
+  "level": "IELTS",
+  "ar": "مخطط انسيابي"
+ },
+ {
+  "tr": "yükseliş eğilimi",
+  "en": "upward trend",
+  "de": "Aufwärtstrend",
+  "es": "tendencia al alza",
+  "fr": "tendance à la hausse",
+  "level": "IELTS",
+  "ar": "اتجاه تصاعدي"
+ },
+ {
+  "tr": "düşüş eğilimi",
+  "en": "downward trend",
+  "de": "Abwärtstrend",
+  "es": "tendencia a la baja",
+  "fr": "tendance à la baisse",
+  "level": "IELTS",
+  "ar": "اتجاه تنازلي"
+ },
+ {
+  "tr": "keskin artış",
+  "en": "sharp increase",
+  "de": "starker Anstieg",
+  "es": "fuerte aumento",
+  "fr": "forte augmentation",
+  "level": "IELTS",
+  "ar": "ارتفاع حاد"
+ },
+ {
+  "tr": "kademeli düşüş",
+  "en": "gradual decline",
+  "de": "allmählicher Rückgang",
+  "es": "descenso gradual",
+  "fr": "baisse progressive",
+  "level": "IELTS",
+  "ar": "انخفاض تدريجي"
+ },
+ {
+  "tr": "sabitlenmek",
+  "en": "level off",
+  "de": "sich einpendeln",
+  "es": "estabilizarse",
+  "fr": "se stabiliser",
+  "level": "IELTS",
+  "ar": "يستقر عند مستوى"
+ },
+ {
+  "tr": "sırasıyla",
+  "en": "respectively",
+  "de": "beziehungsweise",
+  "es": "respectivamente",
+  "fr": "respectivement",
+  "level": "IELTS",
+  "ar": "على التوالي"
+ },
+ {
+  "tr": "kamu hizmet tesisleri",
+  "en": "public amenities",
+  "de": "öffentliche Einrichtungen",
+  "es": "servicios públicos",
+  "fr": "équipements collectifs",
+  "level": "IELTS",
+  "ar": "المرافق العامة"
+ },
+ {
+  "tr": "yaşlanan nüfus",
+  "en": "ageing population",
+  "de": "alternde Bevölkerung",
+  "es": "envejecimiento de la población",
+  "fr": "vieillissement de la population",
+  "level": "IELTS",
+  "ar": "شيخوخة السكان"
+ },
+ {
+  "tr": "cinsiyet eşitliği",
+  "en": "gender equality",
+  "de": "Gleichstellung der Geschlechter",
+  "es": "igualdad de género",
+  "fr": "égalité des sexes",
+  "level": "IELTS",
+  "ar": "المساواة بين الجنسين"
+ },
+ {
+  "tr": "ifade özgürlüğü",
+  "en": "freedom of speech",
+  "de": "Meinungsfreiheit",
+  "es": "libertad de expresión",
+  "fr": "liberté d'expression",
+  "level": "IELTS",
+  "ar": "حرية التعبير"
+ },
+ {
+  "tr": "idam cezası",
+  "en": "capital punishment",
+  "de": "Todesstrafe",
+  "es": "pena de muerte",
+  "fr": "peine capitale",
+  "level": "IELTS",
+  "ar": "عقوبة الإعدام"
  }
 ]

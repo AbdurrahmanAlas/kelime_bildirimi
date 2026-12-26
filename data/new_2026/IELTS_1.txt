@@ -1,0 +1,124 @@
+acid rain|asit yağmuru|saurer Regen|lluvia ácida|pluies acides|المطر الحمضي
+air pollution|hava kirliliği|Luftverschmutzung|contaminación del aire|pollution de l'air|تلوث الهواء
+water pollution|su kirliliği|Wasserverschmutzung|contaminación del agua|pollution de l'eau|تلوث المياه
+noise pollution|gürültü kirliliği|Lärmbelästigung|contaminación acústica|nuisances sonores|التلوث الضوضائي
+light pollution|ışık kirliliği|Lichtverschmutzung|contaminación lumínica|pollution lumineuse|التلوث الضوئي
+carbon dioxide|karbondioksit|Kohlendioxid|dióxido de carbono|dioxyde de carbone|ثاني أكسيد الكربون
+carbon monoxide|karbonmonoksit|Kohlenmonoxid|monóxido de carbono|monoxyde de carbone|أول أكسيد الكربون
+carbon footprint|karbon ayak izi|CO2-Fußabdruck|huella de carbono|empreinte carbone|البصمة الكربونية
+fossil fuel|fosil yakıt|fossiler Brennstoff|combustible fósil|combustible fossile|وقود أحفوري
+renewable energy|yenilenebilir enerji|erneuerbare Energie|energía renovable|énergie renouvelable|الطاقة المتجددة
+nuclear power|nükleer enerji|Atomkraft|energía nuclear|énergie nucléaire|الطاقة النووية
+wind farm|rüzgar santrali|Windpark|parque eólico|parc éolien|مزرعة رياح
+solar panel|güneş paneli|Solarmodul|panel solar|panneau solaire|لوح شمسي
+hydroelectric dam|hidroelektrik barajı|Wasserkraftwerk|presa hidroeléctrica|barrage hydroélectrique|سد كهرومائي
+endangered species|nesli tehlikedeki tür|bedrohte Art|especie amenazada|espèce menacée|الأنواع المهددة
+extinction|soyun tükenmesi|Aussterben|extinción|extinction|انقراض
+biodiversity|biyolojik çeşitlilik|Artenvielfalt|biodiversidad|biodiversité|التنوع البيولوجي
+ecosystem|ekosistem|Ökosystem|ecosistema|écosystème|النظام البيئي
+food chain|besin zinciri|Nahrungskette|cadena alimentaria|chaîne alimentaire|السلسلة الغذائية
+habitat loss|yaşam alanı kaybı|Lebensraumverlust|pérdida de hábitat|perte d'habitat|فقدان الموطن
+wildlife reserve|yaban hayatı koruma alanı|Wildreservat|reserva de fauna|réserve naturelle|محمية برية
+conservation|doğayı koruma|Naturschutz|conservación|préservation de la nature|الحفاظ على الطبيعة
+soil erosion|toprak erozyonu|Bodenerosion|erosión del suelo|érosion des sols|تعرية التربة
+desertification|çölleşme|Wüstenbildung|desertificación|désertification|التصحر
+drought|kuraklık|Dürre|sequía|sécheresse|جفاف
+flood|sel|Überschwemmung|inundación|inondation|فيضان
+earthquake|deprem|Erdbeben|terremoto|tremblement de terre|زلزال
+volcanic eruption|yanardağ patlaması|Vulkanausbruch|erupción volcánica|éruption volcanique|ثوران بركاني
+tsunami|tsunami|Flutwelle|maremoto|raz-de-marée|تسونامي
+avalanche|çığ|Lawine|avalancha|avalanche|انهيار جليدي
+wildfire|orman yangını|Waldbrand|incendio forestal|feu de forêt|حريق الغابات
+heatwave|sıcak hava dalgası|Hitzewelle|ola de calor|canicule|موجة حر
+glacier|buzul|Gletscher|glaciar|glacier|نهر جليدي
+polar ice cap|kutup buz örtüsü|Polkappe|casquete polar|calotte polaire|الغطاء الجليدي القطبي
+sea level|deniz seviyesi|Meeresspiegel|nivel del mar|niveau de la mer|مستوى سطح البحر
+coral reef|mercan resifi|Korallenriff|arrecife de coral|récif corallien|شعاب مرجانية
+peninsula|yarımada|Halbinsel|península|péninsule|شبه جزيرة
+archipelago|takımada|Inselgruppe|archipiélago|archipel|أرخبيل
+continent|kıta|Kontinent|continente|continent|قارة
+equator|ekvator|Äquator|ecuador terrestre|équateur|خط الاستواء
+latitude|enlem|Breitengrad|latitud|latitude|خط العرض
+longitude|boylam|Längengrad|longitud|longitude|خط الطول
+hemisphere|yarımküre|Halbkugel|hemisferio|hémisphère|نصف الكرة
+estuary|nehir ağzı|Flussmündung|estuario|estuaire|مصب النهر
+tributary|nehir kolu|Nebenfluss|afluente|affluent|رافد
+watershed|su havzası|Wasserscheide|cuenca hidrográfica|bassin versant|مستجمع المياه
+tundra|tundra|Tundra|tundra|toundra|تندرا
+savanna|savan|Savanne|sabana|savane|سافانا
+steppe|bozkır|Steppe|estepa|steppe|سهوب
+photosynthesis|fotosentez|Photosynthese|fotosíntesis|photosynthèse|البناء الضوئي
+evaporation|buharlaşma|Verdunstung|evaporación|évaporation|تبخر
+condensation|yoğuşma|Kondensation|condensación|condensation|تكاثف
+precipitation|yağış|Niederschlag|precipitación|précipitations|هطول
+humidity|nem oranı|Luftfeuchtigkeit|humedad|humidité|الرطوبة
+atmosphere|atmosfer|Erdatmosphäre|atmósfera|atmosphère|الغلاف الجوي
+ozone layer|ozon tabakası|Ozonschicht|capa de ozono|couche d'ozone|طبقة الأوزون
+emission|salım|Emission|emisión|émission de gaz|انبعاث
+recycling|geri dönüşüm|Wiederverwertung|reciclaje|recyclage|إعادة التدوير
+landfill|çöp depolama alanı|Mülldeponie|relleno sanitario|site d'enfouissement|مكب طمر
+sewage|lağım suyu|Abwasser|aguas residuales|eaux usées|مياه الصرف الصحي
+pesticide|böcek ilacı|Pestizid|plaguicida|pesticide|مبيد حشري
+fertiliser|gübre|Düngemittel|fertilizante|engrais|سماد
+crop rotation|nöbetleşe ekim|Fruchtfolge|rotación de cultivos|rotation des cultures|الدورة الزراعية
+irrigation|sulama|Bewässerung|riego|irrigation|ري
+harvest|hasat|Ernte|cosecha|récolte|حصاد
+livestock|çiftlik hayvanları|Nutzvieh|ganado|bétail|المواشي
+poultry|kümes hayvanları|Geflügel|aves de corral|volaille|الدواجن
+greenhouse|sera|Gewächshaus|invernadero|serre|دفيئة زراعية
+genetically modified|genetiği değiştirilmiş|gentechnisch verändert|transgénico|génétiquement modifié|معدل وراثيا
+overfishing|aşırı avlanma|Überfischung|sobrepesca|surpêche|الصيد الجائر
+poaching|kaçak avcılık|Wilderei|caza furtiva|braconnage|الصيد غير المشروع
+literacy rate|okuryazarlık oranı|Alphabetisierungsrate|tasa de alfabetización|taux d'alphabétisation|معدل محو الأمية
+tuition fee|öğrenim ücreti|Studiengebühr|matrícula universitaria|frais de scolarité|الرسوم الدراسية
+undergraduate|lisans öğrencisi|Bachelorstudent|estudiante de grado|étudiant de licence|طالب جامعي
+postgraduate|yüksek lisans öğrencisi|Aufbaustudent|estudiante de posgrado|étudiant de troisième cycle|طالب دراسات عليا
+dissertation|bitirme tezi|Dissertation|disertación|mémoire de recherche|أطروحة
+coursework|dönem ödevleri|Studienleistungen|trabajos del curso|travaux dirigés|أعمال الفصل
+syllabus|müfredat programı|Lehrplan|plan de estudios|programme du cours|المنهج الدراسي
+lecture hall|amfi|Hörsaal|aula magna|amphithéâtre|مدرج المحاضرات
+seminar room|seminer salonu|Seminarraum|sala de seminarios|salle de séminaire|قاعة الندوات
+academic year|akademik yıl|Studienjahr|año académico|année universitaire|العام الأكاديمي
+distance learning|uzaktan eğitim|Fernstudium|educación a distancia|enseignement à distance|التعليم عن بعد
+vocational training|mesleki eğitim|Berufsausbildung|formación profesional|formation professionnelle|التدريب المهني
+extracurricular activity|ders dışı etkinlik|außerschulische Aktivität|actividad extraescolar|activité parascolaire|نشاط لا صفي
+peer review|hakem değerlendirmesi|Begutachtung durch Fachkollegen|revisión por pares|évaluation par les pairs|مراجعة الأقران
+case study|vaka çalışması|Fallstudie|estudio de caso|étude de cas|دراسة حالة
+field work|saha çalışması|Feldforschung|trabajo de campo|travail de terrain|العمل الميداني
+data analysis|veri analizi|Datenanalyse|análisis de datos|analyse des données|تحليل البيانات
+sample size|örneklem büyüklüğü|Stichprobengröße|tamaño de la muestra|taille de l'échantillon|حجم العينة
+control group|kontrol grubu|Kontrollgruppe|grupo de control|groupe témoin|المجموعة الضابطة
+hypothesis|varsayım (bilimsel)|Hypothese|hipótesis|hypothèse|فرضية
+questionnaire|soru formu|Fragebogen|cuestionario|questionnaire|استبيان
+bar chart|sütun grafiği|Balkendiagramm|gráfico de barras|diagramme à barres|مخطط أعمدة
+pie chart|pasta grafiği|Kreisdiagramm|gráfico circular|diagramme circulaire|مخطط دائري
+line graph|çizgi grafiği|Liniendiagramm|gráfico de líneas|graphique linéaire|رسم بياني خطي
+flow chart|akış şeması|Flussdiagramm|diagrama de flujo|organigramme|مخطط انسيابي
+percentage point|yüzde puanı|Prozentpunkt|punto porcentual|point de pourcentage|نقطة مئوية
+upward trend|yükseliş eğilimi|Aufwärtstrend|tendencia al alza|tendance à la hausse|اتجاه تصاعدي
+downward trend|düşüş eğilimi|Abwärtstrend|tendencia a la baja|tendance à la baisse|اتجاه تنازلي
+sharp increase|keskin artış|starker Anstieg|fuerte aumento|forte augmentation|ارتفاع حاد
+gradual decline|kademeli düşüş|allmählicher Rückgang|descenso gradual|baisse progressive|انخفاض تدريجي
+level off|sabitlenmek|sich einpendeln|estabilizarse|se stabiliser|يستقر عند مستوى
+respectively|sırasıyla|beziehungsweise|respectivamente|respectivement|على التوالي
+approximately|yaklaşık olarak|ungefähr|aproximadamente|approximativement|تقريبا
+nevertheless|yine de|nichtsdestotrotz|no obstante|néanmoins|ومع ذلك
+furthermore|üstelik|darüber hinaus|asimismo|de plus|علاوة على هذا
+whereas|oysa|während hingegen|mientras que|tandis que|في حين أن
+urban sprawl|kentsel yayılma|Zersiedelung|expansión urbana descontrolada|étalement urbain|الزحف العمراني
+public amenities|kamu hizmet tesisleri|öffentliche Einrichtungen|servicios públicos|équipements collectifs|المرافق العامة
+infrastructure|altyapı|Infrastruktur|infraestructura|infrastructure|البنية التحتية
+congestion charge|trafik yoğunluk ücreti|Citymaut|peaje urbano|péage urbain|رسوم الازدحام
+commuter|her gün işe gidip gelen|Pendler|viajero diario|navetteur|المتنقل اليومي للعمل
+suburb|banliyö|Vorort|barrio periférico|banlieue|ضاحية
+slum|gecekondu mahallesi|Elendsviertel|barrio marginal|bidonville|حي فقير
+homelessness|evsizlik|Obdachlosigkeit|falta de vivienda|sans-abrisme|التشرد
+ageing population|yaşlanan nüfus|alternde Bevölkerung|envejecimiento de la población|vieillissement de la population|شيخوخة السكان
+welfare state|sosyal devlet|Sozialstaat|estado del bienestar|État-providence|دولة الرفاه
+standard of living|yaşam standardı|Lebensstandard|nivel de vida|niveau de vie|مستوى المعيشة
+gender equality|cinsiyet eşitliği|Gleichstellung der Geschlechter|igualdad de género|égalité des sexes|المساواة بين الجنسين
+freedom of speech|ifade özgürlüğü|Meinungsfreiheit|libertad de expresión|liberté d'expression|حرية التعبير
+capital punishment|idam cezası|Todesstrafe|pena de muerte|peine capitale|عقوبة الإعدام
+community service|kamu hizmeti cezası|gemeinnützige Arbeit|servicios a la comunidad|travail d'intérêt général|خدمة المجتمع
+juvenile delinquency|çocuk suçluluğu|Jugendkriminalität|delincuencia juvenil|délinquance juvénile|جنوح الأحداث
+crime rate|suç oranı|Kriminalitätsrate|índice de delincuencia|taux de criminalité|معدل الجريمة

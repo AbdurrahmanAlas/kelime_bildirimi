@@ -1,0 +1,160 @@
+accounts payable|borç hesapları|Kreditorenbuchhaltung|cuentas por pagar|comptes fournisseurs|الحسابات الدائنة
+accounts receivable|alacak hesapları|Debitorenbuchhaltung|cuentas por cobrar|comptes clients|الحسابات المدينة
+advertising campaign|reklam kampanyası|Werbekampagne|campaña publicitaria|campagne publicitaire|حملة إعلانية
+annual leave|yıllık izin|Jahresurlaub|vacaciones anuales|congés annuels|إجازة سنوية
+annual report|faaliyet raporu|Geschäftsbericht|informe anual|rapport annuel|التقرير السنوي
+assembly line|montaj hattı|Fließband|cadena de montaje|chaîne de montage|خط التجميع
+auditor|denetçi|Wirtschaftsprüfer|auditor|commissaire aux comptes|مدقق الحسابات
+back order|bekleyen sipariş|Auftragsrückstand|pedido pendiente|commande en attente|طلبية متأخرة
+balance sheet|bilanço|Bilanz|balance general|bilan comptable|الميزانية العمومية
+bank statement|hesap özeti|Kontoauszug|extracto bancario|relevé bancaire|كشف حساب
+board meeting|yönetim kurulu toplantısı|Vorstandssitzung|junta directiva|réunion du conseil|اجتماع مجلس الإدارة
+board of directors|yönetim kurulu|Vorstand|consejo de administración|conseil d'administration|مجلس الإدارة
+bookkeeping|muhasebe kaydı|Buchführung|teneduría de libros|tenue des comptes|مسك الدفاتر
+branch office|şube ofisi|Filiale|sucursal|succursale|مكتب فرعي
+brand awareness|marka bilinirliği|Markenbekanntheit|notoriedad de marca|notoriété de la marque|الوعي بالعلامة التجارية
+break-even point|başa baş noktası|Gewinnschwelle|punto de equilibrio|seuil de rentabilité|نقطة التعادل
+budget cut|bütçe kesintisi|Budgetkürzung|recorte presupuestario|coupe budgétaire|خفض الميزانية
+bulk order|toplu sipariş|Großbestellung|pedido al por mayor|commande en gros|طلبية بالجملة
+business plan|iş planı|Geschäftsplan|plan de negocio|plan d'affaires|خطة العمل
+capital investment|sermaye yatırımı|Kapitalanlage|inversión de capital|investissement en capital|استثمار رأسمالي
+cash flow|nakit akışı|Cashflow|flujo de caja|flux de trésorerie|التدفق النقدي
+chief executive|genel müdür|Geschäftsführer|director ejecutivo|directeur général|الرئيس التنفيذي
+clearance sale|tasfiye satışı|Räumungsverkauf|liquidación|liquidation des stocks|تصفية البضائع
+client base|müşteri portföyü|Kundenstamm|cartera de clientes|clientèle|قاعدة العملاء
+collective agreement|toplu sözleşme|Tarifvertrag|convenio colectivo|convention collective|اتفاقية جماعية
+commercial property|ticari mülk|Gewerbeimmobilie|local comercial|immobilier commercial|عقار تجاري
+commission rate|komisyon oranı|Provisionssatz|tasa de comisión|taux de commission|نسبة العمولة
+competitive advantage|rekabet üstünlüğü|Wettbewerbsvorteil|ventaja competitiva|avantage concurrentiel|ميزة تنافسية
+conference call|telekonferans|Telefonkonferenz|conferencia telefónica|téléconférence|مكالمة جماعية
+consumer goods|tüketim malları|Konsumgüter|bienes de consumo|biens de consommation|سلع استهلاكية
+cost estimate|maliyet tahmini|Kostenvoranschlag|presupuesto estimado|devis|تقدير التكلفة
+cover letter|ön yazı|Anschreiben|carta de presentación|lettre de motivation|خطاب التقديم
+credit limit|kredi limiti|Kreditrahmen|límite de crédito|plafond de crédit|حد الائتمان
+credit note|alacak dekontu|Gutschrift|nota de abono|avoir|إشعار دائن
+curriculum vitae|özgeçmiş|Lebenslauf|currículum|curriculum vitae|السيرة الذاتية
+customs duty|gümrük vergisi|Zollgebühr|arancel aduanero|droits de douane|رسوم جمركية
+customs declaration|gümrük beyannamesi|Zollerklärung|declaración de aduanas|déclaration en douane|التصريح الجمركي
+data entry|veri girişi|Datenerfassung|introducción de datos|saisie de données|إدخال البيانات
+dead stock|satılmayan stok|Ladenhüter|existencias muertas|stock invendu|مخزون راكد
+delivery note|irsaliye|Lieferschein|albarán|bon de livraison|إشعار التسليم
+delivery schedule|teslimat programı|Lieferplan|calendario de entregas|calendrier de livraison|جدول التسليم
+direct debit|otomatik ödeme|Lastschrift|domiciliación|prélèvement automatique|خصم مباشر
+distribution channel|dağıtım kanalı|Vertriebsweg|canal de distribución|canal de distribution|قناة التوزيع
+down payment|peşinat|Anzahlung|pago inicial|acompte|دفعة مقدمة
+due date|vade tarihi|Fälligkeitstermin|fecha de vencimiento|date d'échéance|تاريخ الاستحقاق
+economies of scale|ölçek ekonomisi|Größenvorteile|economías de escala|économies d'échelle|وفورات الحجم
+employee benefits|çalışan yan hakları|Sozialleistungen|prestaciones laborales|avantages sociaux|مزايا الموظفين
+employment contract|iş sözleşmesi|Arbeitsvertrag|contrato de trabajo|contrat de travail|عقد العمل
+end user|son kullanıcı|Endverbraucher|usuario final|utilisateur final|المستخدم النهائي
+exit interview|ayrılış görüşmesi|Abschlussgespräch|entrevista de salida|entretien de départ|مقابلة نهاية الخدمة
+expense report|harcama raporu|Spesenabrechnung|informe de gastos|note de frais|تقرير المصروفات
+fiscal year|mali yıl|Geschäftsjahr|ejercicio fiscal|exercice financier|السنة المالية
+fixed costs|sabit giderler|Fixkosten|costes fijos|coûts fixes|التكاليف الثابتة
+floor space|kullanım alanı|Nutzfläche|superficie útil|surface au sol|المساحة المتاحة
+freight forwarder|nakliye komisyoncusu|Spediteur|transitario|transitaire|وكيل الشحن
+fringe benefits|ek ödemeler|Zusatzleistungen|beneficios adicionales|avantages en nature|مزايا إضافية
+gross income|brüt gelir|Bruttoeinkommen|ingresos brutos|revenu brut|الدخل الإجمالي
+head office|genel merkez|Hauptsitz|sede central|siège social|المقر الرئيسي
+human resources|insan kaynakları|Personalabteilung|recursos humanos|ressources humaines|الموارد البشرية
+income statement|gelir tablosu|Gewinn- und Verlustrechnung|cuenta de resultados|compte de résultat|قائمة الدخل
+industrial estate|sanayi sitesi|Gewerbegebiet|polígono industrial|zone industrielle|منطقة صناعية
+insurance policy|sigorta poliçesi|Versicherungspolice|póliza de seguro|police d'assurance|وثيقة التأمين
+insurance premium|sigorta primi|Versicherungsbeitrag|prima de seguro|prime d'assurance|قسط التأمين
+interest rate|faiz oranı|Zinssatz|tipo de interés|taux d'intérêt|سعر الفائدة
+internship|staj|Praktikum|prácticas|stage|تدريب مهني
+inventory control|stok kontrolü|Bestandskontrolle|control de inventario|gestion des stocks|مراقبة المخزون
+job description|görev tanımı|Stellenbeschreibung|descripción del puesto|fiche de poste|الوصف الوظيفي
+job security|iş güvencesi|Arbeitsplatzsicherheit|estabilidad laboral|sécurité de l'emploi|الأمان الوظيفي
+joint venture|ortak girişim|Gemeinschaftsunternehmen|empresa conjunta|coentreprise|مشروع مشترك
+keynote speaker|ana konuşmacı|Hauptredner|orador principal|conférencier principal|المتحدث الرئيسي
+labour force|iş gücü|Arbeitskräfte|mano de obra|main-d'œuvre|القوى العاملة
+lead time|teslim süresi|Vorlaufzeit|plazo de entrega|délai d'approvisionnement|مهلة التسليم
+leave of absence|ücretsiz izin|Beurlaubung|excedencia|congé sans solde|إجازة بدون راتب
+letter of intent|niyet mektubu|Absichtserklärung|carta de intenciones|lettre d'intention|خطاب النوايا
+line manager|bölüm amiri|Vorgesetzter|jefe directo|supérieur hiérarchique|المدير المباشر
+loan repayment|kredi geri ödemesi|Kredittilgung|amortización del préstamo|remboursement du prêt|سداد القرض
+loss leader|zararına satılan ürün|Lockvogelangebot|producto gancho|produit d'appel|سلعة ترويجية بخسارة
+mailing list|posta listesi|Verteilerliste|lista de correo|liste de diffusion|قائمة بريدية
+maintenance fee|bakım ücreti|Wartungsgebühr|cuota de mantenimiento|frais d'entretien|رسوم الصيانة
+market share|pazar payı|Marktanteil|cuota de mercado|part de marché|الحصة السوقية
+maternity leave|doğum izni|Mutterschaftsurlaub|baja por maternidad|congé de maternité|إجازة الأمومة
+mission statement|misyon bildirisi|Leitbild|declaración de principios|énoncé de mission|بيان الرسالة
+money order|posta havalesi|Zahlungsanweisung|giro postal|mandat postal|حوالة بريدية
+net profit|net kâr|Reingewinn|beneficio neto|bénéfice net|صافي الربح
+night shift|gece vardiyası|Nachtschicht|turno de noche|poste de nuit|وردية ليلية
+notice period|ihbar süresi|Kündigungsfrist|plazo de preaviso|préavis|مهلة الإشعار
+office supplies|ofis malzemeleri|Bürobedarf|material de oficina|fournitures de bureau|لوازم مكتبية
+on-the-job training|iş başında eğitim|Ausbildung am Arbeitsplatz|formación en el puesto|formation sur le tas|تدريب أثناء العمل
+open position|açık pozisyon|offene Stelle|puesto vacante|poste à pourvoir|وظيفة شاغرة
+operating costs|işletme giderleri|Betriebskosten|costes de explotación|frais d'exploitation|تكاليف التشغيل
+outstanding invoice|ödenmemiş fatura|offene Rechnung|factura pendiente|facture impayée|فاتورة غير مسددة
+overdraft|eksi bakiye|Kontoüberziehung|descubierto bancario|découvert bancaire|سحب على المكشوف
+overhead costs|genel giderler|Gemeinkosten|gastos generales|frais généraux|النفقات العامة
+overtime pay|fazla mesai ücreti|Überstundenzuschlag|pago de horas extra|rémunération des heures supplémentaires|أجر العمل الإضافي
+packing list|çeki listesi|Packliste|lista de embalaje|liste de colisage|قائمة التعبئة
+parent company|ana şirket|Muttergesellschaft|empresa matriz|société mère|الشركة الأم
+paternity leave|babalık izni|Vaterschaftsurlaub|baja por paternidad|congé de paternité|إجازة الأبوة
+pay rise|maaş zammı|Gehaltserhöhung|aumento de sueldo|augmentation de salaire|زيادة الراتب
+payroll|bordro|Gehaltsliste|nómina|paie|كشف الرواتب
+pension plan|emeklilik planı|Rentenplan|plan de pensiones|régime de retraite|خطة التقاعد
+performance review|performans değerlendirmesi|Leistungsbeurteilung|evaluación del desempeño|évaluation des performances|تقييم الأداء
+petty cash|küçük kasa|Portokasse|caja chica|petite caisse|صندوق المصروفات النثرية
+point of sale|satış noktası|Verkaufsstelle|punto de venta|point de vente|نقطة البيع
+press release|basın bülteni|Pressemitteilung|comunicado de prensa|communiqué de presse|بيان صحفي
+price range|fiyat aralığı|Preisspanne|gama de precios|fourchette de prix|نطاق الأسعار
+price war|fiyat savaşı|Preiskampf|guerra de precios|guerre des prix|حرب الأسعار
+private sector|özel sektör|Privatwirtschaft|sector privado|secteur privé|القطاع الخاص
+probation period|deneme süresi|Probezeit|periodo de prueba|période d'essai|فترة التجربة
+product launch|ürün lansmanı|Produkteinführung|lanzamiento de producto|lancement de produit|إطلاق المنتج
+product line|ürün yelpazesi|Produktpalette|línea de productos|gamme de produits|خط المنتجات
+profit margin|kâr marjı|Gewinnspanne|margen de beneficio|marge bénéficiaire|هامش الربح
+project manager|proje yöneticisi|Projektleiter|jefe de proyecto|chef de projet|مدير المشروع
+public relations|halkla ilişkiler|Öffentlichkeitsarbeit|relaciones públicas|relations publiques|العلاقات العامة
+public sector|kamu sektörü|öffentlicher Dienst|sector público|secteur public|القطاع العام
+purchase order|satın alma emri|Bestellschein|orden de compra|bon de commande|أمر الشراء
+quality control|kalite kontrol|Qualitätskontrolle|control de calidad|contrôle qualité|مراقبة الجودة
+quarterly report|üç aylık rapor|Quartalsbericht|informe trimestral|rapport trimestriel|التقرير الفصلي
+raw material|ham madde|Rohstoff|materia prima|matière première|مادة خام
+real estate|gayrimenkul|Immobilien|bienes raíces|biens immobiliers|العقارات
+reference letter|referans mektubu|Empfehlungsschreiben|carta de recomendación|lettre de recommandation|خطاب توصية
+registered mail|taahhütlü posta|Einschreiben|correo certificado|courrier recommandé|بريد مسجل
+retail price|perakende fiyatı|Einzelhandelspreis|precio al por menor|prix de détail|سعر التجزئة
+revenue stream|gelir kaynağı|Einnahmequelle|fuente de ingresos|source de revenus|مصدر الإيرادات
+sales figures|satış rakamları|Verkaufszahlen|cifras de ventas|chiffres de vente|أرقام المبيعات
+sales forecast|satış tahmini|Absatzprognose|previsión de ventas|prévision des ventes|توقعات المبيعات
+sales representative|satış temsilcisi|Vertreter|representante de ventas|représentant commercial|مندوب المبيعات
+severance pay|kıdem tazminatı|Abfindung|indemnización por despido|indemnité de licenciement|مكافأة نهاية الخدمة
+shareholder|hissedar|Aktionär|accionista|actionnaire|مساهم
+shipping cost|kargo ücreti|Versandkosten|gastos de transporte|frais de port|تكلفة الشحن
+shop floor|üretim sahası|Werkhalle|planta de producción|atelier de production|أرضية الإنتاج
+sick leave|hastalık izni|Krankenurlaub|baja por enfermedad|congé maladie|إجازة مرضية
+small print|ince yazılar|Kleingedrucktes|letra pequeña|petits caractères|الشروط المكتوبة بخط صغير
+stock exchange|borsa|Börse|bolsa de valores|bourse des valeurs|سوق الأوراق المالية
+stockholder meeting|hissedarlar toplantısı|Hauptversammlung|junta de accionistas|assemblée des actionnaires|اجتماع المساهمين
+subsidiary|bağlı şirket|Tochtergesellschaft|filial|filiale|شركة تابعة
+supply chain|tedarik zinciri|Lieferkette|cadena de suministro|chaîne d'approvisionnement|سلسلة التوريد
+supply and demand|arz ve talep|Angebot und Nachfrage|oferta y demanda|l'offre et la demande|العرض والطلب
+takeover bid|devralma teklifi|Übernahmeangebot|oferta de adquisición|offre publique d'achat|عرض استحواذ
+target audience|hedef kitle|Zielgruppe|público objetivo|public cible|الجمهور المستهدف
+tax deduction|vergi indirimi|Steuerabzug|deducción fiscal|déduction fiscale|خصم ضريبي
+tax evasion|vergi kaçırma|Steuerhinterziehung|evasión fiscal|fraude fiscale|التهرب الضريبي
+team building|ekip kaynaştırma|Teambildung|fomento del trabajo en equipo|cohésion d'équipe|بناء الفريق
+terms and conditions|şartlar ve koşullar|Geschäftsbedingungen|términos y condiciones|conditions générales|الشروط والأحكام
+time sheet|puantaj çizelgesi|Stundenzettel|hoja de horas|feuille de temps|سجل ساعات العمل
+trade fair|ticaret fuarı|Messe|feria comercial|salon professionnel|معرض تجاري
+trade mark|tescilli marka|Warenzeichen|marca registrada|marque déposée|علامة مسجلة
+travel allowance|yol harcırahı|Reisekostenzuschuss|dietas de viaje|indemnité de déplacement|بدل السفر
+turnover rate|personel devir oranı|Fluktuationsrate|tasa de rotación|taux de rotation|معدل دوران الموظفين
+unit price|birim fiyat|Stückpreis|precio unitario|prix unitaire|سعر الوحدة
+vacancy rate|boş kadro oranı|Leerstandsquote|tasa de vacantes|taux de vacance|معدل الشواغر
+value added tax|katma değer vergisi|Mehrwertsteuer|impuesto sobre el valor añadido|taxe sur la valeur ajoutée|ضريبة القيمة المضافة
+variable costs|değişken giderler|variable Kosten|costes variables|coûts variables|التكاليف المتغيرة
+venture capital|risk sermayesi|Risikokapital|capital riesgo|capital-risque|رأس المال المغامر
+warehouse manager|depo sorumlusu|Lagerleiter|jefe de almacén|responsable d'entrepôt|مدير المستودع
+warranty card|garanti belgesi|Garantieschein|certificado de garantía|bon de garantie|بطاقة الضمان
+wholesale price|toptan fiyatı|Großhandelspreis|precio al por mayor|prix de gros|سعر الجملة
+wire transfer|elektronik para transferi|telegrafische Überweisung|transferencia electrónica|transfert électronique|تحويل إلكتروني
+work permit|çalışma izni|Arbeitserlaubnis|permiso de trabajo|permis de travail|تصريح العمل
+workload|iş yükü|Arbeitspensum|carga de trabajo|charge de travail|عبء العمل
+workplace safety|iş güvenliği|Arbeitsschutz|seguridad laboral|sécurité au travail|السلامة المهنية
