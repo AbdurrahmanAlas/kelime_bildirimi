@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Platform, Pressable, StyleSheet, Text, Vibration, View, useWindowDimensions } from 'react-native';
+import { AppState, Platform, Pressable, StyleSheet, Text, Vibration, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
@@ -21,8 +21,10 @@ import { AddWheelButton } from '../widget/AddWheelButton';
 import {
   WHEEL_LEVELS_FREE_PER_DAY, WHEEL_SECS, WHEEL_SEC_DEFAULT, wheelSecOf, WQ, WheelStats, buildWheel, picturePool, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
+import { CHAPTERS, MapState, chapterLevel, chapterSec, chapterStars, currentChapter, chaptersLeft, loadMap, pickChapter, saveChapter, totalStars } from '../wheelMap';
+import { WheelMapView } from './WheelMapView';
 
-type Phase = 'menu' | 'play' | 'end';
+type Phase = 'menu' | 'map' | 'play' | 'end';
 type Res = 'ok' | 'bad' | null;
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
 const OK = '#34d399', BAD = '#f87171', ORANGE = '#fb923c';
@@ -52,9 +54,12 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const nextRef = useRef<null | (() => void)>(null);
   useEffect(() => () => { alive.current = false; stopSpeaking(); }, []);
   const t0 = useRef(0);
-  const sec = ch ? wheelSecOf(ch.x) : st.wheelSec ?? WHEEL_SEC_DEFAULT;
+  const [chap, setChap] = useState(0); // 0 = serbest oyun, >0 = bölüm numarası
+  const [map, setMap] = useState<MapState | null>(null);
+  const [left_, setLeftApp] = useState(false); // bu soruda uygulamadan çıkıldı
+  const sec = ch ? wheelSecOf(ch.x) : chap ? chapterSec(chap) : st.wheelSec ?? WHEEL_SEC_DEFAULT;
 
-  useEffect(() => { loadWheel().then(setStats); }, [phase]);
+  useEffect(() => { loadWheel().then(setStats); loadMap().then(setMap); }, [phase]);
   useEffect(() => { onPlay?.(phase === 'play'); return () => onPlay?.(false); }, [phase]);
   useEffect(() => { if (ch) begin(false); }, []);
 
@@ -72,10 +77,26 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const q = buildWheel(usePics ? picturePool() : pool, find, clueLang, rnd);
     setPics(usePics);
     if (q.length < 8) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
+    setChap(0); setLeftApp(false);
     setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
     setDaily(!ch && isDaily); setTaste(!ch && !isDaily && !usePics && isTaste && level !== 'ALL' ? level : undefined);
     bonus.current = 0; t0.current = Date.now();
     deadline.current = Date.now() + sec * 1000; setRemain(1); setPhase('play');
+  };
+
+  const beginChapter = (n: number) => {
+    const want = chapterLevel(n);
+    const level: PLevel | 'ALL' = pro || isFreeLevel(want) ? want : 'ALL'; // ücretsizde kilitli seviye → ücretsiz kelimeler
+    const build = (l: PLevel | 'ALL') => buildWheel(st.wheelPictures ? picturePool() : levelPool(l, pro, find, clueLang).pool, find, clueLang);
+    let full = build(level);
+    if (full.length < 10) full = build('ALL');
+    if (full.length < 8) { setMsg('Bu dilde yeterli kelime çıkmadı. Başka dil dene.'); return; }
+    const q = pickChapter(full);
+    setPics(!!st.wheelPictures); setChap(n); setLeftApp(false);
+    setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
+    setDaily(false); setTaste(undefined);
+    bonus.current = 0; t0.current = Date.now();
+    deadline.current = Date.now() + chapterSec(n) * 1000; setRemain(1); setPhase('play');
   };
 
   const gated = (fn: () => void) => () => { void afterGame(pro).then(fn); };
@@ -87,11 +108,12 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
       if (challenge.firstPlay) await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
       challenge.onDone({ score: wheelScore(correct, bonus.current), right: correct, total: qs.length, ms: Date.now() - t0.current });
     } else {
-      await saveWheel({ correct, daily, taste });
+      if (chap) setMap(await saveChapter(find, chap, chapterStars(correct, qs.length)));
+      else await saveWheel({ correct, daily, taste });
       await recordWheel(qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en), xp);
     }
     await updateWeak(qs.filter((_, i) => r[i] !== 'ok').map((q) => q.word.en), qs.filter((_, i) => r[i] === 'ok').map((q) => q.word.en));
-    setOut({ stars: wheelStars(correct, qs.length), xp });
+    setOut({ stars: chap ? chapterStars(correct, qs.length) : wheelStars(correct, qs.length), xp });
     if (correct > 0) void playSfx('win', st.sfx);
     setPhase('end');
   };
@@ -111,13 +133,21 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
       if (fired || !alive.current) return;
       fired = true; nextRef.current = null;
       if (idx + 1 >= qs.length) { void finish(r); return; }
-      setIdx(idx + 1); setPicked(null); setRemain(1);
+      setIdx(idx + 1); setPicked(null); setRemain(1); setLeftApp(false);
       deadline.current = Date.now() + sec * 1000;
     };
     nextRef.current = go;
     const talk = st.wheelVoice ? new Promise<void>((res2) => setTimeout(() => { void Promise.race([speakAsync(q.options[q.answer], find), new Promise<void>((r3) => setTimeout(r3, 2000))]).then(res2); }, 150)) : Promise.resolve();
     if (!st.wheelManual) void Promise.all([new Promise<void>((res2) => setTimeout(res2, ok ? 500 : 1000)), talk]).then(go);
   };
+
+  // Kopyaya karşı: cevaplamadan uygulamadan çıkan soruyu kaybeder.
+  const leaveRef = useRef<() => void>(() => {});
+  leaveRef.current = () => { if (phase === 'play' && picked === null) { setLeftApp(true); answer(-1); } };
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (a) => { if (a === 'background') leaveRef.current(); });
+    return () => sub.remove();
+  }, []);
 
   useEffect(() => {
     if (phase !== 'play' || picked !== null) return;
@@ -145,7 +175,14 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   useEffect(() => { lastSec.current = 99; }, [idx]);
   useEffect(() => { if (phase !== 'play') stopSpeaking(); }, [phase]);
 
-  if (phase === 'menu') {
+  if (phase === 'map' && map) {
+    return (
+      <WheelMapView map={map} lang={find} pro={pro} accent={t.accent} msg={msg} onBuy={onBuy}
+        onBack={() => setPhase('menu')} onPlay={beginChapter} onRefresh={() => { void loadMap().then(setMap); }} />
+    );
+  }
+
+  if (phase === 'menu' || phase === 'map') {
     const dailyOk = stats ? !wheelDailyDone(stats) : true;
     return (
       <>
@@ -159,6 +196,18 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           <GameTile emoji="🐧😊" label="Resimli çark" colors={GAME_COLORS.puzzle} on={picOn} onPress={() => update({ wheelPictures: true })} />
         </View>
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
+        {map && (
+          <Pressable onPress={() => { setMsg(''); setPhase('map'); }} style={{ marginBottom: 14 }}>
+            <LinearGradient colors={GAME_COLORS.quiz} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mapCard}>
+              <Text style={{ fontSize: 30 }}>🗺</Text>
+              <View style={{ flex: 1 }}>
+                <Text style={s.mapTitle}>Bölümler · {currentChapter(map, find)}. bölüm</Text>
+                <Text style={s.mapSub}>Geç, yıldız topla, hızlan · ⭐ {totalStars(map, find)}</Text>
+              </View>
+              <Text style={s.mapTitle}>›</Text>
+            </LinearGradient>
+          </Pressable>
+        )}
         {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
         {blocked ? (
@@ -189,7 +238,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const missed = qs.filter((_, i) => res[i] !== 'ok');
     return (
       <>
-        <ScreenHeader emoji="🏁" title="Çark bitti!" />
+        <ScreenHeader emoji="🏁" title={chap ? (out.stars ? `Bölüm ${chap} geçildi!` : `Bölüm ${chap} olmadı`) : 'Çark bitti!'} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.stars}>{'⭐'.repeat(out.stars)}{'☆'.repeat(3 - out.stars)}</Text>
           <Text style={s.heroBig}>{correct} / {qs.length} doğru</Text>
@@ -208,9 +257,15 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         ) : null}
         <View style={{ gap: 10 }}>
           {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
+          {chap > 0 && (
+            <Pressable onPress={gated(() => { const n = out.stars ? Math.min(CHAPTERS, chap + 1) : chap; if (map && chaptersLeft(map, pro) > 0) beginChapter(n); else setPhase('map'); })} style={[s.btn, { backgroundColor: t.accent }]}>
+              <Text style={s.btnText}>{out.stars ? 'Sonraki bölüm  ▶' : 'Tekrar dene (6 doğru lazım)'}</Text>
+            </Pressable>
+          )}
+          {chap > 0 && <Pressable onPress={gated(() => setPhase('map'))} style={s.link}><Text style={s.linkText}>Haritaya dön</Text></Pressable>}
+          {!ch && !chap && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni çark</Text></Pressable> : null}
           {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {!ch && !chap && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
           <ProNudge pro={pro} onBuy={onBuy} />
         </View>
         <AdBanner pro={pro} />
@@ -230,7 +285,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   return (
     <>
       <View style={s.top}>
-        <Pressable onPress={() => (ch ? challenge!.onExit() : setPhase('menu'))} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
+        <Pressable onPress={() => (ch ? challenge!.onExit() : setPhase(chap ? 'map' : 'menu'))} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
         <View style={s.toggles}>
           <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8} style={[s.tg, st.sfx && s.tgOn]}><Text style={s.tgText}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
           <Pressable onPress={() => update({ music: !st.music })} hitSlop={8} style={[s.tg, st.music && s.tgOn]}><Text style={s.tgText}>🎵</Text></Pressable>
@@ -266,6 +321,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           <Text style={[s.secs, { color: barColor }]}>{Math.max(0, Math.ceil(remain * sec))}</Text>
         </LinearGradient>
       </View>
+      {left_ && <Text style={s.warn}>Uygulamadan çıktın, bu soru yanlış sayıldı.</Text>}
       <View style={{ gap: 9, marginTop: 10 }}>
         {q.options.map((o, i) => {
           const showRight = picked !== null && i === q.answer;
@@ -297,6 +353,9 @@ const s = StyleSheet.create({
   stars: { fontSize: 38, marginBottom: 6 },
   go: { backgroundColor: 'rgba(0,0,0,0.28)', borderRadius: 18, paddingHorizontal: 34, paddingVertical: 14, marginTop: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
   goText: { color: '#fff', fontSize: 18, fontWeight: '800' },
+  mapCard: { flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 22, padding: 16 },
+  mapTitle: { color: '#fff', fontSize: 18, fontWeight: '900' },
+  mapSub: { color: 'rgba(255,255,255,0.9)', fontSize: 12, marginTop: 2 },
   xpPill: { color: '#fff', fontWeight: '800', marginTop: 12, backgroundColor: 'rgba(0,0,0,0.28)', paddingHorizontal: 14, paddingVertical: 6, borderRadius: 14, overflow: 'hidden' },
   cHint: { color: C.muted, fontSize: 12, marginBottom: 10 },
   warn: { color: C.danger, textAlign: 'center', marginBottom: 10, fontWeight: '700' },

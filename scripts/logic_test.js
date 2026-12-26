@@ -333,6 +333,23 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     }
   }
 
+  // ---- bölüm haritası
+  {
+    const mp = load(ROOT + '/src/wheelMap.ts'), wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts');
+    ok(mp.chapterSec(1) === 10 && mp.chapterSec(6) === 7 && mp.chapterSec(11) === 5 && mp.chapterSec(21) === 3, 'bölüm süreleri');
+    ok(mp.chapterStars(5, 10) === 0 && mp.chapterStars(6, 10) === 1 && mp.chapterStars(8, 10) === 2 && mp.chapterStars(10, 10) === 3, 'bölüm yıldızları');
+    const full = wh.buildWheel(wh.picturePool(), 'en', 'tr', pz.seeded(3));
+    ok(mp.pickChapter(full, pz.seeded(4)).length === 10, 'bölümde 10 soru');
+    let st = await mp.loadMap();
+    ok(mp.currentChapter(st, 'en') === 1, 'harita 1. bölümden başlar');
+    st = await mp.saveChapter('en', 1, 0);
+    ok(mp.currentChapter(st, 'en') === 1, 'geçemeyince açılmaz');
+    st = await mp.saveChapter('en', 1, 2);
+    st = await mp.saveChapter('en', 1, 1);
+    ok(mp.currentChapter(st, 'en') === 2 && mp.totalStars(st, 'en') === 2 && mp.currentChapter(st, 'de') === 1, 'geçince açılır, en iyi yıldız kalır');
+    ok(mp.chaptersLeft(st, false) === 2, 'günlük bölüm hakkı sayılır');
+  }
+
   // ---- çark süresi
   {
     const wh = load(ROOT + '/src/wheel.ts');
