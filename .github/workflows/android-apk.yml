@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       friends:
-        description: 'Arkadaşlar için (yönetici modu kapalı + test reklamı)'
+        description: 'Arkadaşlar için (yönetici modu kapalı + her şey açık, reklam yok)'
         type: boolean
         default: false
       separate:
@@ -63,6 +63,7 @@ jobs:
           # Yönetici modu yalnızca senin test APK'nda. 'Arkadaşlar için' seçilirse kapalı ve reklamlar test reklamı.
           EXPO_PUBLIC_ADMIN: ${{ inputs.friends && '0' || '1' }}
           EXPO_PUBLIC_TEST_ADS: ${{ inputs.friends && '1' || '0' }}
+          EXPO_PUBLIC_OPEN_ALL: ${{ inputs.friends && '1' || '0' }}
         run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
 
       - name: APK dosyasını bul

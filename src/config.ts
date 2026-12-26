@@ -7,6 +7,9 @@
 // Play (production) derlemesinde false. Arkadaşlara verilen APK'da (GitHub Actions 'friends') true: gerçek reklama tıklama riski yok.
 export const USE_TEST_ADS = process.env.EXPO_PUBLIC_TEST_ADS === '1';
 
+// Kapalı test derlemelerinde true: herkese her şey açık (Pro), limit ve reklam yok. Play yayını (production) derlemesinde false.
+export const OPEN_ALL = process.env.EXPO_PUBLIC_OPEN_ALL === '1';
+
 /** AdMob'daki gerçek banner reklam birimi kimliği (örn. ca-app-pub-XXXX/YYYY). */
 export const ADMOB_BANNER_ID = 'ca-app-pub-1392122152642745/7892040563';
 

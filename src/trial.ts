@@ -1,3 +1,4 @@
+import { OPEN_ALL } from './config';
 import { useEffect, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { loadPro } from './proStore';
@@ -27,7 +28,7 @@ export const trialLeftMs = () => Math.max(0, until - Date.now());
 /** Tam erişim: satın alma / abonelik / yönetici ya da süreli deneme. Widget ve uygulama bunu kullanır. */
 export async function loadAccess(): Promise<boolean> {
   await loadTrial();
-  return (await loadPro()) || trialActive();
+  return OPEN_ALL || (await loadPro()) || trialActive();
 }
 
 export async function grantTrial(hours = REWARD_HOURS) {

@@ -11,6 +11,10 @@
       },
       "autoIncrement": true
     },
+    "closedtest": {
+      "extends": "production",
+      "env": { "EXPO_PUBLIC_OPEN_ALL": "1", "EXPO_PUBLIC_TEST_ADS": "1" }
+    },
     "production": {
       "autoIncrement": true,
       "android": {
