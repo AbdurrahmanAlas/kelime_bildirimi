@@ -43880,7 +43880,8 @@
   "de": "Könntest du das für mich halten?",
   "level": "DAILY",
   "es": "¿Podrías sujetarme esto?",
-  "fr": "Pourrais-tu tenir ça pour moi ?"
+  "fr": "Pourrais-tu tenir ça pour moi ?",
+  "ar": "هل يمكنك أن تمسك هذا لي؟"
  },
  {
   "tr": "Çantama göz kulak olabilir misin?",
@@ -43888,7 +43889,8 @@
   "de": "Kannst du auf meine Tasche aufpassen?",
   "level": "DAILY",
   "es": "¿Puedes vigilar mi bolso?",
-  "fr": "Peux-tu surveiller mon sac ?"
+  "fr": "Peux-tu surveiller mon sac ?",
+  "ar": "هل يمكنك مراقبة حقيبتي؟"
  },
  {
   "tr": "Buraya oturmamın sakıncası var mı?",
@@ -43896,7 +43898,8 @@
   "de": "Stört es dich, wenn ich mich hierher setze?",
   "level": "DAILY",
   "es": "¿Te importa si me siento aquí?",
-  "fr": "Ça te dérange si je m'assois ici ?"
+  "fr": "Ça te dérange si je m'assois ici ?",
+  "ar": "هل تمانع أن أجلس هنا؟"
  },
  {
   "tr": "Pencereyi açmanın sakıncası var mı?",
@@ -43904,7 +43907,8 @@
   "de": "Würde es dir etwas ausmachen, das Fenster zu öffnen?",
   "level": "DAILY",
   "es": "¿Te importaría abrir la ventana?",
-  "fr": "Pourrais-tu ouvrir la fenêtre ?"
+  "fr": "Pourrais-tu ouvrir la fenêtre ?",
+  "ar": "هل تمانع فتح النافذة؟"
  },
  {
   "tr": "Bir şarj aleti ödünç alabilir miyim?",
@@ -43912,7 +43916,8 @@
   "de": "Könnte ich ein Ladegerät ausleihen?",
   "level": "DAILY",
   "es": "¿Podría pedirte prestado un cargador?",
-  "fr": "Pourrais-je emprunter un chargeur ?"
+  "fr": "Pourrais-je emprunter un chargeur ?",
+  "ar": "هل يمكنني استعارة شاحن؟"
  },
  {
   "tr": "Telefonumun şarjı bitti.",
@@ -43920,7 +43925,8 @@
   "de": "Mein Handy hat keinen Akku mehr.",
   "level": "DAILY",
   "es": "Mi móvil se ha quedado sin batería.",
-  "fr": "Mon téléphone n'a plus de batterie."
+  "fr": "Mon téléphone n'a plus de batterie.",
+  "ar": "نفد شحن هاتفي."
  },
  {
   "tr": "İnternet çok yavaş.",
@@ -43928,7 +43934,8 @@
   "de": "Das Internet ist sehr langsam.",
   "level": "DAILY",
   "es": "El internet va muy lento.",
-  "fr": "Internet est très lent."
+  "fr": "Internet est très lent.",
+  "ar": "الإنترنت بطيء جدا."
  },
  {
   "tr": "Dosyayı açamıyorum.",
@@ -43936,7 +43943,8 @@
   "de": "Ich kann die Datei nicht öffnen.",
   "level": "DAILY",
   "es": "No puedo abrir el archivo.",
-  "fr": "Je n'arrive pas à ouvrir le fichier."
+  "fr": "Je n'arrive pas à ouvrir le fichier.",
+  "ar": "لا أستطيع فتح الملف."
  },
  {
   "tr": "E-postayla gönderebilir misin?",
@@ -43944,7 +43952,8 @@
   "de": "Könntest du es per E-Mail schicken?",
   "level": "DAILY",
   "es": "¿Podrías enviarlo por correo?",
-  "fr": "Pourrais-tu l'envoyer par e-mail ?"
+  "fr": "Pourrais-tu l'envoyer par e-mail ?",
+  "ar": "هل يمكنك إرساله بالبريد الإلكتروني؟"
  },
  {
   "tr": "Sana sonra mesaj atarım.",
@@ -43952,7 +43961,8 @@
   "de": "Ich schreibe dir später.",
   "level": "DAILY",
   "es": "Te escribo luego.",
-  "fr": "Je t'écrirai plus tard."
+  "fr": "Je t'écrirai plus tard.",
+  "ar": "سأراسلك لاحقا."
  },
  {
   "tr": "Mesajını almadım.",
@@ -43960,7 +43970,8 @@
   "de": "Ich habe deine Nachricht nicht bekommen.",
   "level": "DAILY",
   "es": "No recibí tu mensaje.",
-  "fr": "Je n'ai pas reçu ton message."
+  "fr": "Je n'ai pas reçu ton message.",
+  "ar": "لم تصلني رسالتك."
  },
  {
   "tr": "Lütfen beni geri ara.",
@@ -43968,7 +43979,8 @@
   "de": "Bitte ruf mich zurück.",
   "level": "DAILY",
   "es": "Llámame de vuelta, por favor.",
-  "fr": "Rappelle-moi, s'il te plaît."
+  "fr": "Rappelle-moi, s'il te plaît.",
+  "ar": "عاود الاتصال بي من فضلك."
  },
  {
   "tr": "Seni iyi duyamıyorum.",
@@ -43976,7 +43988,8 @@
   "de": "Ich kann dich nicht gut hören.",
   "level": "DAILY",
   "es": "No te oigo bien.",
-  "fr": "Je ne t'entends pas bien."
+  "fr": "Je ne t'entends pas bien.",
+  "ar": "لا أسمعك جيدا."
  },
  {
   "tr": "Hatta kalabilir misin?",
@@ -43984,7 +43997,8 @@
   "de": "Kannst du kurz dranbleiben?",
   "level": "DAILY",
   "es": "¿Puedes esperar un momento al teléfono?",
-  "fr": "Peux-tu patienter ?"
+  "fr": "Peux-tu patienter ?",
+  "ar": "هل يمكنك البقاء على الخط؟"
  },
  {
   "tr": "İletişimde kalalım.",
@@ -43992,7 +44006,8 @@
   "de": "Lass uns in Kontakt bleiben.",
   "level": "DAILY",
   "es": "Sigamos en contacto.",
-  "fr": "Restons en contact."
+  "fr": "Restons en contact.",
+  "ar": "لنبق على تواصل دائم."
  },
  {
   "tr": "Beni aramayı unutma.",
@@ -44000,7 +44015,8 @@
   "de": "Vergiss nicht, mich anzurufen.",
   "level": "DAILY",
   "es": "No olvides llamarme.",
-  "fr": "N'oublie pas de m'appeler."
+  "fr": "N'oublie pas de m'appeler.",
+  "ar": "لا تنس أن تتصل بي."
  },
  {
   "tr": "Kapıyı kilitlemeyi unutma.",
@@ -44008,7 +44024,8 @@
   "de": "Denk daran, die Tür abzuschließen.",
   "level": "DAILY",
   "es": "Acuérdate de cerrar la puerta con llave.",
-  "fr": "Pense à fermer la porte à clé."
+  "fr": "Pense à fermer la porte à clé.",
+  "ar": "تذكر أن تقفل الباب."
  },
  {
   "tr": "Işıkları kapattığından emin ol.",
@@ -44016,7 +44033,8 @@
   "de": "Achte darauf, dass du das Licht ausmachst.",
   "level": "DAILY",
   "es": "Asegúrate de apagar las luces.",
-  "fr": "Assure-toi d'éteindre les lumières."
+  "fr": "Assure-toi d'éteindre les lumières.",
+  "ar": "تأكد من إطفاء الأنوار."
  },
  {
   "tr": "Yakında döneceğim.",
@@ -44024,7 +44042,8 @@
   "de": "Ich bin bald zurück.",
   "level": "DAILY",
   "es": "Vuelvo pronto.",
-  "fr": "Je reviens bientôt."
+  "fr": "Je reviens bientôt.",
+  "ar": "سأعود قريبا."
  },
  {
   "tr": "Birazdan görüşürüz.",
@@ -44032,7 +44051,8 @@
   "de": "Bis gleich.",
   "level": "DAILY",
   "es": "Hasta ahora.",
-  "fr": "À tout de suite."
+  "fr": "À tout de suite.",
+  "ar": "أراك بعد قليل."
  },
  {
   "tr": "İyi uçuşlar.",
@@ -44040,7 +44060,8 @@
   "de": "Guten Flug.",
   "level": "DAILY",
   "es": "Que tengas un buen vuelo.",
-  "fr": "Bon vol."
+  "fr": "Bon vol.",
+  "ar": "رحلة طيران موفقة."
  },
  {
   "tr": "Eve hoş geldin!",
@@ -44048,7 +44069,8 @@
   "de": "Willkommen zu Hause!",
   "level": "DAILY",
   "es": "¡Bienvenido a casa!",
-  "fr": "Bienvenue à la maison !"
+  "fr": "Bienvenue à la maison !",
+  "ar": "أهلا بعودتك إلى البيت!"
  },
  {
   "tr": "Yeni işin için tebrikler!",
@@ -44056,7 +44078,8 @@
   "de": "Herzlichen Glückwunsch zum neuen Job!",
   "level": "DAILY",
   "es": "¡Felicidades por tu nuevo trabajo!",
-  "fr": "Félicitations pour ton nouveau travail !"
+  "fr": "Félicitations pour ton nouveau travail !",
+  "ar": "مبروك على عملك الجديد!"
  },
  {
   "tr": "Seninle çok gurur duyuyorum.",
@@ -44064,7 +44087,8 @@
   "de": "Ich bin so stolz auf dich.",
   "level": "DAILY",
   "es": "Estoy muy orgulloso de ti.",
-  "fr": "Je suis si fier de toi."
+  "fr": "Je suis si fier de toi.",
+  "ar": "أنا فخور بك جدا."
  },
  {
   "tr": "Bunu hak ediyorsun.",
@@ -44072,7 +44096,8 @@
   "de": "Du hast es verdient.",
   "level": "DAILY",
   "es": "Te lo mereces.",
-  "fr": "Tu le mérites."
+  "fr": "Tu le mérites.",
+  "ar": "أنت تستحق ذلك."
  },
  {
   "tr": "Neşelen!",
@@ -44080,7 +44105,8 @@
   "de": "Kopf hoch!",
   "level": "DAILY",
   "es": "¡Anímate!",
-  "fr": "Courage !"
+  "fr": "Courage !",
+  "ar": "ابتهج!"
  },
  {
   "tr": "Daha iyi olacak.",
@@ -44088,7 +44114,8 @@
   "de": "Es wird besser werden.",
   "level": "DAILY",
   "es": "Mejorará.",
-  "fr": "Ça ira mieux."
+  "fr": "Ça ira mieux.",
+  "ar": "ستتحسن الأمور."
  },
  {
   "tr": "Senin için buradayım.",
@@ -44096,7 +44123,8 @@
   "de": "Ich bin für dich da.",
   "level": "DAILY",
   "es": "Estoy aquí para ti.",
-  "fr": "Je suis là pour toi."
+  "fr": "Je suis là pour toi.",
+  "ar": "أنا هنا من أجلك."
  },
  {
   "tr": "Pes etme.",
@@ -44104,7 +44132,8 @@
   "de": "Gib nicht auf.",
   "level": "DAILY",
   "es": "No te rindas.",
-  "fr": "N'abandonne pas."
+  "fr": "N'abandonne pas.",
+  "ar": "لا تيأس."
  },
  {
   "tr": "Yapabilirsin.",
@@ -44112,7 +44141,8 @@
   "de": "Du schaffst das.",
   "level": "DAILY",
   "es": "Puedes hacerlo.",
-  "fr": "Tu peux le faire."
+  "fr": "Tu peux le faire.",
+  "ar": "أنت تستطيع فعلها."
  },
  {
   "tr": "Arkadaşın olmaktan gurur duyuyorum.",
@@ -44120,7 +44150,8 @@
   "de": "Ich bin stolz, dein Freund zu sein.",
   "level": "DAILY",
   "es": "Me enorgullece ser tu amigo.",
-  "fr": "Je suis fier d'être ton ami."
+  "fr": "Je suis fier d'être ton ami.",
+  "ar": "أنا فخور بكوني صديقك."
  },
  {
   "tr": "Parka giden yolu tarif eder misiniz?",
@@ -44128,7 +44159,8 @@
   "de": "Könnten Sie mir den Weg zum Park beschreiben?",
   "level": "DAILY",
   "es": "¿Podría indicarme cómo llegar al parque?",
-  "fr": "Pourriez-vous m'indiquer le chemin du parc ?"
+  "fr": "Pourriez-vous m'indiquer le chemin du parc ?",
+  "ar": "هل يمكنك أن تدلني على طريق الحديقة؟"
  },
  {
   "tr": "İstasyon yürüme mesafesinde mi?",
@@ -44136,7 +44168,8 @@
   "de": "Ist der Bahnhof zu Fuß erreichbar?",
   "level": "DAILY",
   "es": "¿Está la estación a una distancia caminable?",
-  "fr": "La gare est-elle à distance de marche ?"
+  "fr": "La gare est-elle à distance de marche ?",
+  "ar": "هل المحطة على مسافة يمكن مشيها؟"
  },
  {
   "tr": "Bir bardak su alabilir miyim lütfen?",
@@ -44144,7 +44177,8 @@
   "de": "Kann ich bitte ein Glas Wasser haben?",
   "level": "DAILY",
   "es": "¿Me trae un vaso de agua, por favor?",
-  "fr": "Puis-je avoir un verre d'eau, s'il vous plaît ?"
+  "fr": "Puis-je avoir un verre d'eau, s'il vous plaît ?",
+  "ar": "هل يمكنني الحصول على كوب ماء من فضلك؟"
  },
  {
   "tr": "Rezervasyonumu iptal etmek istiyorum.",
@@ -44152,7 +44186,8 @@
   "de": "Ich möchte meine Reservierung stornieren.",
   "level": "DAILY",
   "es": "Quisiera cancelar mi reserva.",
-  "fr": "Je voudrais annuler ma réservation."
+  "fr": "Je voudrais annuler ma réservation.",
+  "ar": "أريد إلغاء حجزي."
  },
  {
   "tr": "Gece açık bir eczane var mı?",
@@ -44160,7 +44195,8 @@
   "de": "Gibt es eine Apotheke, die nachts geöffnet hat?",
   "level": "DAILY",
   "es": "¿Hay alguna farmacia abierta por la noche?",
-  "fr": "Y a-t-il une pharmacie ouverte la nuit ?"
+  "fr": "Y a-t-il une pharmacie ouverte la nuit ?",
+  "ar": "هل توجد صيدلية مفتوحة ليلا؟"
  },
  {
   "tr": "İyi bir doktor önerir misiniz?",
@@ -44168,7 +44204,8 @@
   "de": "Könnten Sie einen guten Arzt empfehlen?",
   "level": "DAILY",
   "es": "¿Podría recomendarme un buen médico?",
-  "fr": "Pourriez-vous me recommander un bon médecin ?"
+  "fr": "Pourriez-vous me recommander un bon médecin ?",
+  "ar": "هل يمكنك أن تنصحني بطبيب جيد؟"
  },
  {
   "tr": "Uçuşum iptal edildi.",
@@ -44176,7 +44213,8 @@
   "de": "Mein Flug wurde gestrichen.",
   "level": "DAILY",
   "es": "Han cancelado mi vuelo.",
-  "fr": "Mon vol a été annulé."
+  "fr": "Mon vol a été annulé.",
+  "ar": "ألغيت رحلتي الجوية."
  },
  {
   "tr": "Bagajımı nereden alacağım?",
@@ -44184,7 +44222,8 @@
   "de": "Wo hole ich mein Gepäck ab?",
   "level": "DAILY",
   "es": "¿Dónde recojo mi equipaje?",
-  "fr": "Où puis-je récupérer mes bagages ?"
+  "fr": "Où puis-je récupérer mes bagages ?",
+  "ar": "من أين أستلم أمتعتي؟"
  },
  {
   "tr": "Beyan edecek bir şeyim yok.",
@@ -44192,7 +44231,8 @@
   "de": "Ich habe nichts zu verzollen.",
   "level": "DAILY",
   "es": "No tengo nada que declarar.",
-  "fr": "Je n'ai rien à déclarer."
+  "fr": "Je n'ai rien à déclarer.",
+  "ar": "ليس لدي ما أصرح به."
  },
  {
   "tr": "Ne kadar kalacaksınız?",
@@ -44200,7 +44240,8 @@
   "de": "Wie lange bleiben Sie?",
   "level": "DAILY",
   "es": "¿Cuánto tiempo se queda?",
-  "fr": "Combien de temps restez-vous ?"
+  "fr": "Combien de temps restez-vous ?",
+  "ar": "كم ستمكث؟"
  },
  {
   "tr": "Ziyaretinizin amacı nedir?",
@@ -44208,7 +44249,8 @@
   "de": "Was ist der Zweck Ihres Besuchs?",
   "level": "DAILY",
   "es": "¿Cuál es el motivo de su visita?",
-  "fr": "Quel est le motif de votre visite ?"
+  "fr": "Quel est le motif de votre visite ?",
+  "ar": "ما الغرض من زيارتك؟"
  },
  {
   "tr": "Nereden SIM kart alabilirim?",
@@ -44216,7 +44258,8 @@
   "de": "Wo bekomme ich eine SIM-Karte?",
   "level": "DAILY",
   "es": "¿Dónde puedo conseguir una tarjeta SIM?",
-  "fr": "Où puis-je trouver une carte SIM ?"
+  "fr": "Où puis-je trouver une carte SIM ?",
+  "ar": "من أين أحصل على شريحة هاتف؟"
  },
  {
   "tr": "Musluk suyu içilebilir mi?",
@@ -44224,7 +44267,8 @@
   "de": "Ist das Leitungswasser trinkbar?",
   "level": "DAILY",
   "es": "¿Se puede beber el agua del grifo?",
-  "fr": "L'eau du robinet est-elle potable ?"
+  "fr": "L'eau du robinet est-elle potable ?",
+  "ar": "هل ماء الصنبور صالح للشرب؟"
  },
  {
   "tr": "Burada ne görmemi önerirsiniz?",
@@ -44232,7 +44276,8 @@
   "de": "Was empfehlen Sie hier zu sehen?",
   "level": "DAILY",
   "es": "¿Qué recomienda ver aquí?",
-  "fr": "Que recommandez-vous de voir ici ?"
+  "fr": "Que recommandez-vous de voir ici ?",
+  "ar": "ماذا تنصحني أن أشاهد هنا؟"
  },
  {
   "tr": "Bu akşam için masa ayırtmak istiyorum.",
@@ -44240,7 +44285,8 @@
   "de": "Ich möchte einen Tisch für heute Abend reservieren.",
   "level": "DAILY",
   "es": "Quisiera reservar una mesa para esta noche.",
-  "fr": "Je voudrais réserver une table pour ce soir."
+  "fr": "Je voudrais réserver une table pour ce soir.",
+  "ar": "أريد حجز طاولة لهذه الليلة."
  },
  {
   "tr": "Oda çok sıcak.",
@@ -44248,7 +44294,8 @@
   "de": "Das Zimmer ist zu heiß.",
   "level": "DAILY",
   "es": "La habitación hace demasiado calor.",
-  "fr": "La chambre est trop chaude."
+  "fr": "La chambre est trop chaude.",
+  "ar": "الغرفة حارة جدا."
  },
  {
   "tr": "Fazladan bir battaniye alabilir miyim?",
@@ -44256,7 +44303,8 @@
   "de": "Könnte ich noch eine Decke haben?",
   "level": "DAILY",
   "es": "¿Podría tener una manta más?",
-  "fr": "Pourrais-je avoir une couverture supplémentaire ?"
+  "fr": "Pourrais-je avoir une couverture supplémentaire ?",
+  "ar": "هل يمكنني الحصول على بطانية إضافية؟"
  },
  {
   "tr": "Çamaşırhane hizmeti var mı?",
@@ -44264,7 +44312,8 @@
   "de": "Gibt es einen Wäscheservice?",
   "level": "DAILY",
   "es": "¿Hay servicio de lavandería?",
-  "fr": "Y a-t-il un service de blanchisserie ?"
+  "fr": "Y a-t-il un service de blanchisserie ?",
+  "ar": "هل توجد خدمة غسيل الملابس؟"
  },
  {
   "tr": "Plaja nasıl gidebilirim?",
@@ -44272,7 +44321,8 @@
   "de": "Wie komme ich zum Strand?",
   "level": "DAILY",
   "es": "¿Cómo llego a la playa?",
-  "fr": "Comment aller à la plage ?"
+  "fr": "Comment aller à la plage ?",
+  "ar": "كيف أصل إلى الشاطئ؟"
  },
  {
   "tr": "Siparişimizi şimdi alabilir misiniz?",
@@ -44280,7 +44330,8 @@
   "de": "Könnten Sie jetzt unsere Bestellung aufnehmen?",
   "level": "DAILY",
   "es": "¿Podría tomarnos nota ahora?",
-  "fr": "Pourriez-vous prendre notre commande maintenant ?"
+  "fr": "Pourriez-vous prendre notre commande maintenant ?",
+  "ar": "هل يمكنك أخذ طلبنا الآن؟"
  },
  {
   "tr": "Bu çok lezzetli!",
@@ -44288,7 +44339,8 @@
   "de": "Das ist köstlich!",
   "level": "DAILY",
   "es": "¡Esto está delicioso!",
-  "fr": "C'est délicieux !"
+  "fr": "C'est délicieux !",
+  "ar": "هذا لذيذ للغاية!"
  },
  {
   "tr": "Tarifini alabilir miyim?",
@@ -44296,7 +44348,8 @@
   "de": "Kann ich das Rezept haben?",
   "level": "DAILY",
   "es": "¿Me das la receta?",
-  "fr": "Puis-je avoir la recette ?"
+  "fr": "Puis-je avoir la recette ?",
+  "ar": "هل يمكنني الحصول على الوصفة؟"
  },
  {
   "tr": "Doydum, teşekkür ederim.",
@@ -44304,7 +44357,8 @@
   "de": "Ich bin satt, danke.",
   "level": "DAILY",
   "es": "Estoy lleno, gracias.",
-  "fr": "Je suis rassasié, merci."
+  "fr": "Je suis rassasié, merci.",
+  "ar": "شبعت، شكرا لك."
  },
  {
   "tr": "Bir dahaki sefere görüşürüz.",
@@ -44312,7 +44366,8 @@
   "de": "Bis zum nächsten Mal.",
   "level": "DAILY",
   "es": "Hasta la próxima.",
-  "fr": "À la prochaine."
+  "fr": "À la prochaine.",
+  "ar": "أراك في المرة القادمة."
  },
  {
   "tr": "dirsek",
@@ -71797,589 +71852,883 @@
   "tr": "Bir tane daha alabilir miyim?",
   "en": "Can I get a refill?",
   "de": "Kann ich nachgeschenkt bekommen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me rellena el vaso?",
+  "fr": "Puis-je avoir une autre tournée ?",
+  "ar": "هل يمكنني الحصول على واحد آخر؟"
  },
  {
   "tr": "Orta pişmiş olsun lütfen.",
   "en": "I would like it medium, please.",
   "de": "Ich hätte es gern medium, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La quiero al punto, por favor.",
+  "fr": "À point, s'il vous plaît.",
+  "ar": "أريدها متوسطة النضج من فضلك."
  },
  {
   "tr": "Bu yemekte fındık var mı?",
   "en": "Does this dish contain nuts?",
   "de": "Enthält dieses Gericht Nüsse?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Lleva frutos secos este plato?",
+  "fr": "Ce plat contient-il des noix ?",
+  "ar": "هل يحتوي هذا الطبق على مكسرات؟"
  },
  {
   "tr": "Sadece bakıyoruz, teşekkürler.",
   "en": "We are just looking, thanks.",
   "de": "Wir schauen nur, danke.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Solo estamos mirando, gracias.",
+  "fr": "Nous regardons seulement, merci.",
+  "ar": "نحن نتفرج فقط، شكرا."
  },
  {
   "tr": "Bunun daha büyük bedeni var mı?",
   "en": "Do you have this in a larger size?",
   "de": "Haben Sie das in einer größeren Größe?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tiene esto en una talla más grande?",
+  "fr": "Vous l'avez en plus grand ?",
+  "ar": "هل لديكم مقاس أكبر من هذا؟"
  },
  {
   "tr": "Bunu deneyebilir miyim?",
   "en": "Can I try this on?",
   "de": "Kann ich das anprobieren?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedo probarme esto?",
+  "fr": "Je peux essayer ça ?",
+  "ar": "هل يمكنني قياس هذا؟"
  },
  {
   "tr": "Bana olmadı.",
   "en": "It does not fit me.",
   "de": "Es passt mir nicht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No me vale.",
+  "fr": "Ce n'est pas à ma taille.",
+  "ar": "لم يناسبني."
  },
  {
   "tr": "Bunda indirim var mı?",
   "en": "Is there a discount on this?",
   "de": "Gibt es darauf einen Rabatt?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tiene esto algún descuento?",
+  "fr": "Y a-t-il une remise sur cet article ?",
+  "ar": "هل على هذا خصم؟"
  },
  {
   "tr": "Bunu iade etmek istiyorum.",
   "en": "I would like to return this.",
   "de": "Ich möchte das zurückgeben.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me gustaría devolver esto.",
+  "fr": "J'aimerais rapporter cet article.",
+  "ar": "أود إرجاع هذا المنتج."
  },
  {
   "tr": "Adresime teslimat yapıyor musunuz?",
   "en": "Do you deliver to my address?",
   "de": "Liefern Sie an meine Adresse?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Reparten en mi dirección?",
+  "fr": "Livrez-vous à mon adresse ?",
+  "ar": "هل توصلون إلى عنواني؟"
  },
  {
   "tr": "Yılmaz adına rezervasyonum var.",
   "en": "I have a reservation under Yilmaz.",
   "de": "Ich habe eine Reservierung auf den Namen Yilmaz.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo una reserva a nombre de Yilmaz.",
+  "fr": "J'ai une réservation au nom de Yilmaz.",
+  "ar": "لدي حجز باسم يلماز."
  },
  {
   "tr": "Beni yediye uyandırabilir misiniz?",
   "en": "Could you wake me up at seven?",
   "de": "Könnten Sie mich um sieben wecken?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podrían despertarme a las siete?",
+  "fr": "Pourriez-vous me réveiller à sept heures ?",
+  "ar": "هل يمكنكم إيقاظي الساعة السابعة؟"
  },
  {
   "tr": "Klima çalışmıyor.",
   "en": "The air conditioner is not working.",
   "de": "Die Klimaanlage funktioniert nicht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "El aire acondicionado está estropeado.",
+  "fr": "Le climatiseur est en panne.",
+  "ar": "مكيف الهواء معطل."
  },
  {
   "tr": "İstasyona nasıl giderim?",
   "en": "How do I get to the station?",
   "de": "Wie komme ich zum Bahnhof?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cómo se va a la estación?",
+  "fr": "Comment je fais pour aller à la gare ?",
+  "ar": "كيف أذهب إلى المحطة؟"
  },
  {
   "tr": "Havalimanına hangi otobüs gidiyor?",
   "en": "Which bus goes to the airport?",
   "de": "Welcher Bus fährt zum Flughafen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué autobús va al aeropuerto?",
+  "fr": "Quel bus va à l'aéroport ?",
+  "ar": "أي حافلة تذهب إلى المطار؟"
  },
  {
   "tr": "Bu tren Ankara'da duruyor mu?",
   "en": "Does this train stop at Ankara?",
   "de": "Hält dieser Zug in Ankara?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Para este tren en Ankara?",
+  "fr": "Ce train s'arrête-t-il à Ankara ?",
+  "ar": "هل يتوقف هذا القطار في أنقرة؟"
  },
  {
   "tr": "Sanırım kayboldum.",
   "en": "I think I am lost.",
   "de": "Ich glaube, ich habe mich verlaufen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me parece que estoy perdido.",
+  "fr": "Il me semble que je me suis égaré.",
+  "ar": "يبدو أنني ضعت."
  },
  {
   "tr": "Bana haritada gösterebilir misiniz?",
   "en": "Could you show me on the map?",
   "de": "Könnten Sie es mir auf der Karte zeigen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría indicármelo en el plano?",
+  "fr": "Pourriez-vous me l'indiquer sur le plan ?",
+  "ar": "هل يمكنك أن ترشدني على الخريطة؟"
  },
  {
   "tr": "Bavulum gelmedi.",
   "en": "My luggage did not arrive.",
   "de": "Mein Gepäck ist nicht angekommen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mi equipaje no ha llegado.",
+  "fr": "Mes bagages ne sont pas arrivés.",
+  "ar": "لم تصل أمتعتي."
  },
  {
   "tr": "Müze kaçta kapanıyor?",
   "en": "What time does the museum close?",
   "de": "Wann schließt das Museum?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿A qué hora cierra el museo?",
+  "fr": "À quelle heure ferme le musée ?",
+  "ar": "متى يغلق المتحف؟"
  },
  {
   "tr": "Penisiline alerjim var.",
   "en": "I am allergic to penicillin.",
   "de": "Ich bin allergisch gegen Penicillin.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo alergia a la penicilina.",
+  "fr": "J'ai une allergie à la pénicilline.",
+  "ar": "أنا أتحسس من البنسلين."
  },
  {
   "tr": "Bu belirtiler ne zamandır var?",
   "en": "How long have you had these symptoms?",
   "de": "Seit wann haben Sie diese Symptome?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Desde cuándo tiene estos síntomas?",
+  "fr": "Depuis quand avez-vous ces symptômes ?",
+  "ar": "منذ متى تعاني من هذه الأعراض؟"
  },
  {
   "tr": "Bunu günde iki kez yemeklerden sonra al.",
   "en": "Take this twice a day after meals.",
   "de": "Nimm das zweimal täglich nach den Mahlzeiten.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tómelo dos veces al día después de comer.",
+  "fr": "Prenez ceci deux fois par jour après les repas.",
+  "ar": "تناول هذا مرتين يوميا بعد الأكل."
  },
  {
   "tr": "Daha yavaş konuşabilir misiniz?",
   "en": "Could you speak more slowly?",
   "de": "Könnten Sie langsamer sprechen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría hablar más lento?",
+  "fr": "Pourriez-vous ralentir un peu ?",
+  "ar": "هل يمكنك أن تتكلم بتمهل؟"
  },
  {
   "tr": "Onu anlayamadım.",
   "en": "I did not catch that.",
   "de": "Das habe ich nicht verstanden.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No he pillado eso.",
+  "fr": "Je n'ai pas compris ce passage.",
+  "ar": "لم أفهم ذلك."
  },
  {
   "tr": "Bu kelime ne demek?",
   "en": "What does this word mean?",
   "de": "Was bedeutet dieses Wort?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué quiere decir esta palabra?",
+  "fr": "Que veut dire ce mot ?",
+  "ar": "ما معنى هذه الكلمة؟"
  },
  {
   "tr": "Bunu hecelermisiniz lütfen?",
   "en": "Could you spell that, please?",
   "de": "Könnten Sie das bitte buchstabieren?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría deletrearlo, por favor?",
+  "fr": "Pourriez-vous l'épeler, s'il vous plaît ?",
+  "ar": "هل يمكنك تهجئته من فضلك؟"
  },
  {
   "tr": "Bir saniye bekle.",
   "en": "Hold on a second.",
   "de": "Warte einen Moment.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Espera un segundo.",
+  "fr": "Attends une seconde.",
+  "ar": "انتظر ثانية."
  },
  {
   "tr": "Seni geri arayacağım.",
   "en": "I will call you back.",
   "de": "Ich rufe dich zurück.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Luego te devuelvo la llamada.",
+  "fr": "Je vous rappelle.",
+  "ar": "سأتصل بك لاحقا."
  },
  {
   "tr": "Mesaj bırakabilir miyim?",
   "en": "Can I leave a message?",
   "de": "Kann ich eine Nachricht hinterlassen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedo dejar un recado?",
+  "fr": "Puis-je laisser un message ?",
+  "ar": "هل يمكنني ترك رسالة؟"
  },
  {
   "tr": "Burada Wi-Fi var mı?",
   "en": "Do you have Wi-Fi here?",
   "de": "Gibt es hier WLAN?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Hay wifi aquí?",
+  "fr": "Il y a du Wi-Fi ici ?",
+  "ar": "هل يوجد واي فاي هنا؟"
  },
  {
   "tr": "Bağlantı çok yavaş.",
   "en": "The connection is very slow.",
   "de": "Die Verbindung ist sehr langsam.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La conexión va muy lenta.",
+  "fr": "La connexion est très lente.",
+  "ar": "الاتصال بطيء جدا."
  },
  {
   "tr": "Şifremi unuttum.",
   "en": "I forgot my password.",
   "de": "Ich habe mein Passwort vergessen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He olvidado mi contraseña.",
+  "fr": "J'ai oublié mon mot de passe.",
+  "ar": "نسيت كلمة المرور."
  },
  {
   "tr": "Girişte buluşalım.",
   "en": "Let's meet at the entrance.",
   "de": "Treffen wir uns am Eingang.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Nos vemos en la entrada.",
+  "fr": "Retrouvons-nous à l'entrée.",
+  "ar": "لنلتق عند المدخل."
  },
  {
   "tr": "Bu hafta sonu boş musun?",
   "en": "Are you free this weekend?",
   "de": "Hast du dieses Wochenende Zeit?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Estás libre este fin de semana?",
+  "fr": "Tu es libre ce week-end ?",
+  "ar": "هل أنت متفرغ نهاية هذا الأسبوع؟"
  },
  {
   "tr": "Biraz geç kalıyorum.",
   "en": "I am running a bit late.",
   "de": "Ich komme etwas zu spät.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Voy un poco tarde.",
+  "fr": "Je suis un peu en retard.",
+  "ar": "سأتأخر قليلا."
  },
  {
   "tr": "Seni beklettiğim için özür dilerim.",
   "en": "Sorry to keep you waiting.",
   "de": "Entschuldigung, dass ich dich warten ließ.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Perdón por hacerte esperar.",
+  "fr": "Désolé de t'avoir fait attendre.",
+  "ar": "آسف لأنني جعلتك تنتظر."
  },
  {
   "tr": "Yoldayım.",
   "en": "I am on my way.",
   "de": "Ich bin unterwegs.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ya voy de camino.",
+  "fr": "J'arrive.",
+  "ar": "أنا قادم في الطريق."
  },
  {
   "tr": "Benden.",
   "en": "It is on me.",
   "de": "Das geht auf mich.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Pago yo.",
+  "fr": "C'est ma tournée.",
+  "ar": "الحساب علي."
  },
  {
   "tr": "Başın sağ olsun.",
   "en": "I am sorry for your loss.",
   "de": "Mein Beileid.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te acompaño en el sentimiento.",
+  "fr": "Je suis désolé pour ta perte.",
+  "ar": "البقاء لله."
  },
  {
   "tr": "Geçmiş olsun.",
   "en": "Get well soon.",
   "de": "Gute Besserung.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Que te recuperes pronto.",
+  "fr": "Remets-toi vite.",
+  "ar": "أتمنى لك الشفاء العاجل."
  },
  {
   "tr": "Sınavda bol şans.",
   "en": "Good luck with the exam.",
   "de": "Viel Glück bei der Prüfung.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Suerte en el examen.",
+  "fr": "Bonne chance pour l'examen.",
+  "ar": "بالتوفيق في الامتحان."
  },
  {
   "tr": "Doğum günün kutlu olsun!",
   "en": "Happy birthday to you!",
   "de": "Alles Gute zum Geburtstag!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Feliz cumpleaños a ti!",
+  "fr": "Joyeux anniversaire à toi !",
+  "ar": "كل عام وأنت بخير!"
  },
  {
   "tr": "Buyur, kendin al.",
   "en": "Help yourself.",
   "de": "Bedien dich.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Sírvete.",
+  "fr": "Sers-toi.",
+  "ar": "تفضل وخذ بنفسك."
  },
  {
   "tr": "Doydum, teşekkürler.",
   "en": "I am full, thank you.",
   "de": "Ich bin satt, danke.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ya no puedo más, gracias.",
+  "fr": "Je suis rassasié, merci.",
+  "ar": "اكتفيت، شكرا."
  },
  {
   "tr": "Tanıştığımıza memnun oldum.",
   "en": "It was nice meeting you.",
   "de": "Es war schön, dich kennenzulernen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ha sido un placer conocerte.",
+  "fr": "Ravi d'avoir fait ta connaissance.",
+  "ar": "سعدت بالتعرف عليك."
  },
  {
   "tr": "Ne iş yapıyorsun?",
   "en": "What do you do for a living?",
   "de": "Was machst du beruflich?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿En qué trabajas?",
+  "fr": "Quel métier fais-tu ?",
+  "ar": "ما مهنتك؟"
  },
  {
   "tr": "Aslen nerelisin?",
   "en": "Where are you from originally?",
   "de": "Woher kommst du ursprünglich?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿De dónde eres originalmente?",
+  "fr": "Tu es d'où à l'origine ?",
+  "ar": "من أين أنت في الأصل؟"
  },
  {
   "tr": "Kardeşin var mı?",
   "en": "Do you have any siblings?",
   "de": "Hast du Geschwister?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tienes algún hermano?",
+  "fr": "As-tu des frères ou des sœurs ?",
+  "ar": "هل عندك إخوة؟"
  },
  {
   "tr": "Hobilerin neler?",
   "en": "What are your hobbies?",
   "de": "Was sind deine Hobbys?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuáles son tus aficiones?",
+  "fr": "Quels sont tes passe-temps ?",
+  "ar": "ما هي هواياتك؟"
  },
  {
   "tr": "Ne yapıyorsun?",
   "en": "What are you up to?",
   "de": "Was machst du gerade?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿En qué andas?",
+  "fr": "Tu fabriques quoi ?",
+  "ar": "بم أنت مشغول؟"
  },
  {
   "tr": "Önümde çok iş var.",
   "en": "I have a lot on my plate.",
   "de": "Ich habe viel zu tun.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo muchas cosas entre manos.",
+  "fr": "J'ai du pain sur la planche.",
+  "ar": "لدي أعباء كثيرة."
  },
  {
   "tr": "Bana yardım eder misin?",
   "en": "Can you give me a hand?",
   "de": "Kannst du mir helfen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me echas una mano?",
+  "fr": "Tu peux me donner un coup de main ?",
+  "ar": "هل تمد لي يد العون؟"
  },
  {
   "tr": "Bana bir iyilik yapar mısın?",
   "en": "Could you do me a favor?",
   "de": "Könntest du mir einen Gefallen tun?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podrías hacerme un favor?",
+  "fr": "Pourrais-tu me rendre un service ?",
+  "ar": "هل يمكنك أن تخدمني خدمة؟"
  },
  {
   "tr": "Yardımın için çok teşekkürler.",
   "en": "Thanks a lot for your help.",
   "de": "Vielen Dank für deine Hilfe.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Muchísimas gracias por tu ayuda.",
+  "fr": "Merci beaucoup pour ton aide.",
+  "ar": "شكرا جزيلا على مساعدتك."
  },
  {
   "tr": "Minnettarım.",
   "en": "I appreciate it.",
   "de": "Ich weiß das zu schätzen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te lo agradezco.",
+  "fr": "Je t'en suis reconnaissant.",
+  "ar": "أنا ممتن لك."
  },
  {
   "tr": "Pardon, geçebilir miyim?",
   "en": "Excuse me, may I pass?",
   "de": "Entschuldigung, darf ich vorbei?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Perdón, ¿me deja pasar?",
+  "fr": "Pardon, je peux passer ?",
+  "ar": "عفوا، هل يمكنني المرور؟"
  },
  {
   "tr": "Affedersiniz.",
   "en": "Pardon me.",
   "de": "Verzeihung.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Perdone.",
+  "fr": "Je vous demande pardon.",
+  "ar": "معذرة."
  },
  {
   "tr": "Efendim, anlayamadım?",
   "en": "I beg your pardon?",
   "de": "Wie bitte?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cómo dice?",
+  "fr": "Pardon, vous disiez ?",
+  "ar": "عفوا، ماذا قلت؟"
  },
  {
   "tr": "Bunu kastetmemiştim.",
   "en": "That is not what I meant.",
   "de": "Das habe ich nicht gemeint.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No quería decir eso.",
+  "fr": "Ce n'est pas ce que je voulais dire.",
+  "ar": "لم أقصد ذلك."
  },
  {
   "tr": "Sana tamamen katılıyorum.",
   "en": "I totally agree with you.",
   "de": "Ich stimme dir völlig zu.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy totalmente de acuerdo contigo.",
+  "fr": "Je suis tout à fait d'accord avec toi.",
+  "ar": "أوافقك الرأي تماما."
  },
  {
   "tr": "Bundan emin değilim.",
   "en": "I am not sure about that.",
   "de": "Da bin ich mir nicht sicher.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No estoy muy convencido.",
+  "fr": "Je n'en suis pas si sûr.",
+  "ar": "لست واثقا من ذلك."
  },
  {
   "tr": "Haklısın.",
   "en": "You have a point there.",
   "de": "Da hast du recht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ahí tienes razón.",
+  "fr": "Là, tu marques un point.",
+  "ar": "معك حق في هذه."
  },
  {
   "tr": "Duruma göre değişir.",
   "en": "It depends.",
   "de": "Es kommt darauf an.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Depende.",
+  "fr": "Ça dépend.",
+  "ar": "يعتمد على الظروف."
  },
  {
   "tr": "Olamaz!",
   "en": "No way!",
   "de": "Auf keinen Fall!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Ni hablar!",
+  "fr": "Pas possible !",
+  "ar": "مستحيل!"
  },
  {
   "tr": "Şaka yapıyor olmalısın.",
   "en": "You must be joking.",
   "de": "Du machst wohl Witze.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Debes de estar de broma.",
+  "fr": "Tu plaisantes, j'espère.",
+  "ar": "لا بد أنك تمزح."
  },
  {
   "tr": "Bunun için endişelenme.",
   "en": "Don't worry about it.",
   "de": "Mach dir darüber keine Sorgen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No le des más vueltas.",
+  "fr": "Ne t'en fais pas pour ça.",
+  "ar": "لا تشغل بالك بهذا."
  },
  {
   "tr": "Uzun bir hikaye.",
   "en": "It is a long story.",
   "de": "Das ist eine lange Geschichte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Es largo de contar.",
+  "fr": "Ce serait long à expliquer.",
+  "ar": "شرحها يطول."
  },
  {
   "tr": "Ne tesadüf!",
   "en": "What a coincidence!",
   "de": "Was für ein Zufall!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Qué casualidad!",
+  "fr": "Quelle coïncidence !",
+  "ar": "يا لها من صدفة!"
  },
  {
   "tr": "Gerçekten dört gözle bekliyorum.",
   "en": "I am really looking forward to it.",
   "de": "Ich freue mich wirklich darauf.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo muchísimas ganas.",
+  "fr": "J'ai vraiment hâte d'y être.",
+  "ar": "أنا أتطلع إلى ذلك بشوق."
  },
  {
   "tr": "Sabırsızlanıyorum!",
   "en": "I can not wait!",
   "de": "Ich kann es kaum erwarten!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Me muero de ganas!",
+  "fr": "J'ai trop hâte !",
+  "ar": "لا أطيق الانتظار!"
  },
  {
   "tr": "Bugün çok yorgunum.",
   "en": "I am so tired today.",
   "de": "Ich bin heute so müde.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hoy estoy agotado.",
+  "fr": "Je suis crevé aujourd'hui.",
+  "ar": "أنا منهك اليوم."
  },
  {
   "tr": "Biraz uykuya ihtiyacım var.",
   "en": "I could use some sleep.",
   "de": "Etwas Schlaf könnte ich gebrauchen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me vendría bien dormir.",
+  "fr": "Un peu de sommeil me ferait du bien.",
+  "ar": "أنا بحاجة إلى قسط من النوم."
  },
  {
   "tr": "Açlıktan ölüyorum!",
   "en": "I am starving!",
   "de": "Ich verhungere!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Me muero de hambre!",
+  "fr": "Je meurs de faim !",
+  "ar": "أكاد أموت جوعا!"
  },
  {
   "tr": "Kahve için can atıyorum.",
   "en": "I am dying for a coffee.",
   "de": "Ich brauche dringend einen Kaffee.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me muero por un café.",
+  "fr": "Je rêve d'un café.",
+  "ar": "أتحرق شوقا لفنجان قهوة."
  },
  {
   "tr": "Dışarısı buz gibi.",
   "en": "It is freezing outside.",
   "de": "Draußen ist es eiskalt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hace un frío que pela.",
+  "fr": "On gèle dehors.",
+  "ar": "البرد قارس بالخارج."
  },
  {
   "tr": "Bugün hava çok sıcak.",
   "en": "It is boiling hot today.",
   "de": "Heute ist es kochend heiß.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hoy hace un calor sofocante.",
+  "fr": "Il fait une chaleur étouffante aujourd'hui.",
+  "ar": "الحر شديد اليوم."
  },
  {
   "tr": "Yağmur yağacak gibi görünüyor.",
   "en": "It looks like it is going to rain.",
   "de": "Es sieht nach Regen aus.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Parece que se avecina lluvia.",
+  "fr": "On dirait que la pluie arrive.",
+  "ar": "يبدو أن المطر قادم."
  },
  {
   "tr": "Yarının hava tahmini ne?",
   "en": "What is the forecast for tomorrow?",
   "de": "Wie ist die Vorhersage für morgen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuál es el pronóstico para mañana?",
+  "fr": "Que dit la météo pour demain ?",
+  "ar": "ماذا تقول النشرة الجوية للغد؟"
  },
  {
   "tr": "Bir seyahat için para biriktiriyorum.",
   "en": "I am saving up for a trip.",
   "de": "Ich spare auf eine Reise.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy juntando dinero para un viaje.",
+  "fr": "Je mets de l'argent de côté pour un voyage.",
+  "ar": "أنا أوفر المال للسفر."
  },
  {
   "tr": "Diyetteyim.",
   "en": "I am on a diet.",
   "de": "Ich mache eine Diät.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy a dieta.",
+  "fr": "Je suis au régime.",
+  "ar": "أنا أتبع حمية."
  },
  {
   "tr": "Haftada üç kez spor yapıyorum.",
   "en": "I work out three times a week.",
   "de": "Ich trainiere dreimal pro Woche.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hago ejercicio tres veces por semana.",
+  "fr": "Je fais du sport trois fois par semaine.",
+  "ar": "أتمرن ثلاث مرات في الأسبوع."
  },
  {
   "tr": "Yemek yapmayı öğreniyorum.",
   "en": "I am learning to cook.",
   "de": "Ich lerne kochen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy aprendiendo cocina.",
+  "fr": "J'apprends à faire la cuisine.",
+  "ar": "أنا أتعلم فن الطهي."
  },
  {
   "tr": "Alışıyorum.",
   "en": "I am getting used to it.",
   "de": "Ich gewöhne mich daran.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me estoy acostumbrando.",
+  "fr": "Je commence à m'y habituer.",
+  "ar": "بدأت أتعود على الأمر."
  },
  {
   "tr": "Burada yeniyim.",
   "en": "I am new here.",
   "de": "Ich bin neu hier.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Soy nuevo por aquí.",
+  "fr": "Je viens d'arriver ici.",
+  "ar": "أنا جديد في هذا المكان."
  },
  {
   "tr": "Lütfen rahatınıza bakın.",
   "en": "Please make yourself comfortable.",
   "de": "Machen Sie es sich bitte bequem.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Poneos cómodos, por favor.",
+  "fr": "Mettez-vous à l'aise, je vous en prie.",
+  "ar": "تفضلوا بالراحة."
  },
  {
   "tr": "Pencereyi açmamın sakıncası var mı?",
   "en": "Do you mind if I open the window?",
   "de": "Stört es dich, wenn ich das Fenster öffne?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Te molesta si abro la ventana?",
+  "fr": "Ça te dérange si j'ouvre la fenêtre ?",
+  "ar": "هل يزعجك أن أفتح النافذة؟"
  },
  {
   "tr": "Müziği kısar mısın?",
   "en": "Would you mind turning down the music?",
   "de": "Würdest du bitte die Musik leiser machen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Te importaría bajar la música?",
+  "fr": "Tu veux bien baisser la musique ?",
+  "ar": "هلا خفضت صوت الموسيقى؟"
  },
  {
   "tr": "Seni ilgilendirmez.",
   "en": "That is none of your business.",
   "de": "Das geht dich nichts an.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Eso no es asunto tuyo.",
+  "fr": "Ça ne te regarde pas.",
+  "ar": "هذا ليس من شأنك."
  },
  {
   "tr": "Fikrimi değiştirdim.",
   "en": "I have changed my mind.",
   "de": "Ich habe es mir anders überlegt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He cambiado de opinión.",
+  "fr": "J'ai changé d'avis.",
+  "ar": "لقد غيرت رأيي."
  },
  {
   "tr": "Bildiğim kadarıyla dokuzda başlıyor.",
   "en": "As far as I know, it starts at nine.",
   "de": "Soweit ich weiß, beginnt es um neun.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Que yo sepa, empieza a las nueve.",
+  "fr": "Autant que je sache, ça commence à neuf heures.",
+  "ar": "حسب علمي، يبدأ في التاسعة."
  },
  {
   "tr": "Bir şey değişirse haber ver.",
   "en": "Let me know if anything changes.",
   "de": "Sag Bescheid, falls sich etwas ändert.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Avísame si cambia algo.",
+  "fr": "Préviens-moi s'il y a du changement.",
+  "ar": "أعلمني إن تغير شيء."
  },
  {
   "tr": "Senin için dua edeceğim.",
   "en": "I will keep my fingers crossed.",
   "de": "Ich drücke dir die Daumen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Cruzaré los dedos.",
+  "fr": "Je croiserai les doigts.",
+  "ar": "سأدعو لك بالتوفيق."
  },
  {
   "tr": "Seni tekrar görmek güzel.",
   "en": "Nice to see you again.",
   "de": "Schön, dich wieder zu sehen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me alegro de volver a verte.",
+  "fr": "Content de te revoir.",
+  "ar": "سعيد برؤيتك مجددا."
  },
  {
   "tr": "Ailene selam söyle.",
   "en": "Say hi to your family.",
   "de": "Grüß deine Familie.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Saludos a tu familia.",
+  "fr": "Le bonjour à ta famille.",
+  "ar": "سلم لي على أهلك."
  },
  {
   "tr": "Dikkatli sür.",
   "en": "Drive carefully.",
   "de": "Fahr vorsichtig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Conduce con cuidado.",
+  "fr": "Sois prudent au volant.",
+  "ar": "قد بحذر."
  },
  {
   "tr": "Eve varınca bana mesaj at.",
   "en": "Text me when you get home.",
   "de": "Schreib mir, wenn du zu Hause bist.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Escríbeme cuando llegues a casa.",
+  "fr": "Envoie-moi un message quand tu arrives chez toi.",
+  "ar": "راسلني عند وصولك إلى البيت."
  },
  {
   "tr": "İyi uykular.",
   "en": "Sleep tight.",
   "de": "Schlaf gut.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Que duermas bien.",
+  "fr": "Dors bien.",
+  "ar": "نوما هنيئا."
  },
  {
   "tr": "Afganistan",
@@ -81061,595 +81410,892 @@
   "tr": "Toplantıyı başka bir zamana alabilir miyiz?",
   "en": "Could we reschedule the meeting?",
   "de": "Könnten wir das Meeting verschieben?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podríamos cambiar la fecha de la reunión?",
+  "fr": "Pourrions-nous déplacer la réunion ?",
+  "ar": "هل يمكننا تغيير موعد الاجتماع؟"
  },
  {
   "tr": "Raporu öğlene kadar sana göndereceğim.",
   "en": "I will send you the report by noon.",
   "de": "Ich schicke dir den Bericht bis mittags.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te enviaré el informe antes del mediodía.",
+  "fr": "Je t'enverrai le rapport avant midi.",
+  "ar": "سأرسل لك التقرير قبل الظهر."
  },
  {
   "tr": "Bu konuda sana döneceğim.",
   "en": "Let me get back to you on that.",
   "de": "Ich komme darauf zurück.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ya te diré algo sobre eso.",
+  "fr": "Je vous redirai cela plus tard.",
+  "ar": "سأعود إليك بخصوص هذا."
  },
  {
   "tr": "Özel olarak konuşabilir miyiz?",
   "en": "Can we talk in private?",
   "de": "Können wir unter vier Augen sprechen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podemos hablar en privado?",
+  "fr": "On peut parler en privé ?",
+  "ar": "هل يمكننا التحدث على انفراد؟"
  },
  {
   "tr": "Maalesef katılamayacağım.",
   "en": "I am afraid I cannot attend.",
   "de": "Leider kann ich nicht teilnehmen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me temo que no podré asistir.",
+  "fr": "Je crains de ne pas pouvoir venir.",
+  "ar": "أخشى أنني لن أستطيع الحضور."
  },
  {
   "tr": "Burada kim sorumlu?",
   "en": "Who is in charge here?",
   "de": "Wer ist hier zuständig?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Quién es el responsable aquí?",
+  "fr": "Qui est le responsable ici ?",
+  "ar": "من المسؤول هنا؟"
  },
  {
   "tr": "Lütfen bu formu doldurun.",
   "en": "Please fill out this form.",
   "de": "Bitte füllen Sie dieses Formular aus.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Rellene este formulario, por favor.",
+  "fr": "Veuillez remplir ce formulaire.",
+  "ar": "يرجى تعبئة هذا النموذج."
  },
  {
   "tr": "Bir hesap açmak istiyorum.",
   "en": "I would like to open an account.",
   "de": "Ich möchte ein Konto eröffnen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me gustaría abrir una cuenta.",
+  "fr": "J'aimerais ouvrir un compte bancaire.",
+  "ar": "أود فتح حساب مصرفي."
  },
  {
   "tr": "Biraz nakit çekmem lazım.",
   "en": "I need to withdraw some cash.",
   "de": "Ich muss etwas Bargeld abheben.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesito sacar algo de efectivo.",
+  "fr": "J'ai besoin de retirer du liquide.",
+  "ar": "أحتاج إلى سحب بعض النقود."
  },
  {
   "tr": "Bu paketi göndermek istiyorum.",
   "en": "I would like to send this package.",
   "de": "Ich möchte dieses Paket verschicken.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me gustaría mandar este paquete.",
+  "fr": "J'aimerais expédier ce colis.",
+  "ar": "أود إرسال هذه الرزمة."
  },
  {
   "tr": "Bir pul alabilir miyim lütfen?",
   "en": "Could I have a stamp, please?",
   "de": "Könnte ich bitte eine Briefmarke haben?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me da un sello, por favor?",
+  "fr": "Puis-je avoir un timbre, s'il vous plaît ?",
+  "ar": "هل يمكنني الحصول على طابع من فضلك؟"
  },
  {
   "tr": "Saçımı kestirmek istiyorum.",
   "en": "I would like a haircut.",
   "de": "Ich möchte einen Haarschnitt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quisiera cortarme el pelo.",
+  "fr": "Je voudrais une coupe de cheveux.",
+  "ar": "أريد قص شعري."
  },
  {
   "tr": "Sadece ucundan alın lütfen.",
   "en": "Just a trim, please.",
   "de": "Nur etwas kürzen, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Solo las puntas, por favor.",
+  "fr": "Juste les pointes, s'il vous plaît.",
+  "ar": "قص الأطراف فقط من فضلك."
  },
  {
   "tr": "Aylık üyelik ne kadar?",
   "en": "How much is a monthly membership?",
   "de": "Wie viel kostet eine Monatsmitgliedschaft?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuánto es la cuota mensual?",
+  "fr": "Combien coûte l'abonnement mensuel ?",
+  "ar": "كم الاشتراك الشهري؟"
  },
  {
   "tr": "Soyunma odaları nerede?",
   "en": "Where are the changing rooms?",
   "de": "Wo sind die Umkleidekabinen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Dónde están los vestuarios?",
+  "fr": "Où sont les vestiaires ?",
+  "ar": "أين غرف تبديل الملابس؟"
  },
  {
   "tr": "Dizüstü bilgisayarım açılmıyor.",
   "en": "My laptop will not turn on.",
   "de": "Mein Laptop geht nicht an.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mi portátil no se enciende.",
+  "fr": "Mon ordinateur portable ne s'allume pas.",
+  "ar": "حاسوبي المحمول لا يشتغل."
  },
  {
   "tr": "Kapatıp açmayı denedin mi?",
   "en": "Have you tried turning it off and on again?",
   "de": "Hast du versucht, ihn aus- und wieder einzuschalten?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Has probado a apagarlo y encenderlo?",
+  "fr": "Tu as essayé de l'éteindre et de le rallumer ?",
+  "ar": "هل جربت إطفاءه وتشغيله من جديد؟"
  },
  {
   "tr": "Ekran çatlak.",
   "en": "The screen is cracked.",
   "de": "Der Bildschirm ist gesprungen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La pantalla está rota.",
+  "fr": "L'écran est fissuré.",
+  "ar": "الشاشة مشروخة."
  },
  {
   "tr": "Daire hâlâ müsait mi?",
   "en": "Is the apartment still available?",
   "de": "Ist die Wohnung noch frei?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Sigue disponible el piso?",
+  "fr": "L'appartement est-il toujours libre ?",
+  "ar": "هل الشقة ما زالت متاحة؟"
  },
  {
   "tr": "Kira ne kadar?",
   "en": "How much is the rent?",
   "de": "Wie hoch ist die Miete?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuánto es el alquiler?",
+  "fr": "À combien s'élève le loyer ?",
+  "ar": "كم الإيجار؟"
  },
  {
   "tr": "Faturalar dahil mi?",
   "en": "Are utilities included?",
   "de": "Sind die Nebenkosten inklusive?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Están incluidos los gastos?",
+  "fr": "Les charges sont-elles comprises ?",
+  "ar": "هل الفواتير مشمولة؟"
  },
  {
   "tr": "Komşular çok gürültülü.",
   "en": "The neighbors are very noisy.",
   "de": "Die Nachbarn sind sehr laut.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Los vecinos hacen mucho ruido.",
+  "fr": "Les voisins sont très bruyants.",
+  "ar": "الجيران مزعجون جدا."
  },
  {
   "tr": "Biraz sessiz olabilir misiniz lütfen?",
   "en": "Could you keep it down, please?",
   "de": "Könnten Sie bitte leiser sein?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podrían bajar la voz, por favor?",
+  "fr": "Pourriez-vous faire moins de bruit, s'il vous plaît ?",
+  "ar": "هل يمكنكم خفض أصواتكم من فضلكم؟"
  },
  {
   "tr": "Üzgünüm, benim hatamdı.",
   "en": "I am sorry, it was my fault.",
   "de": "Es tut mir leid, es war mein Fehler.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Lo siento, ha sido culpa mía.",
+  "fr": "Je suis navré, c'était ma faute.",
+  "ar": "أنا آسف، كان الخطأ مني."
  },
  {
   "tr": "Gecikme için özür dilerim.",
   "en": "I apologize for the delay.",
   "de": "Ich entschuldige mich für die Verspätung.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Le pido disculpas por el retraso.",
+  "fr": "Je vous prie d'excuser ce retard.",
+  "ar": "أعتذر عن التأخير."
  },
  {
   "tr": "Bir şikayette bulunmak istiyorum.",
   "en": "I would like to make a complaint.",
   "de": "Ich möchte mich beschweren.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quisiera poner una queja.",
+  "fr": "Je voudrais faire une réclamation.",
+  "ar": "أود تقديم شكوى."
  },
  {
   "tr": "Bu sipariş ettiğim şey değil.",
   "en": "This is not what I ordered.",
   "de": "Das habe ich nicht bestellt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Esto no es lo que he pedido.",
+  "fr": "Ce n'est pas ce que j'ai commandé.",
+  "ar": "ليس هذا ما طلبته."
  },
  {
   "tr": "Para iadesi alabilir miyim?",
   "en": "Can I get a refund?",
   "de": "Kann ich eine Rückerstattung bekommen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me pueden devolver el dinero?",
+  "fr": "Puis-je être remboursé ?",
+  "ar": "هل يمكنني استرداد المبلغ؟"
  },
  {
   "tr": "Bence çok pahalı.",
   "en": "In my opinion, it is too expensive.",
   "de": "Meiner Meinung nach ist es zu teuer.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "A mi parecer, es demasiado caro.",
+  "fr": "Selon moi, c'est trop cher.",
+  "ar": "أرى أنه غال جدا."
  },
  {
   "tr": "Bu fikir hakkında ne düşünüyorsun?",
   "en": "What do you think about this idea?",
   "de": "Was hältst du von dieser Idee?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué te parece esta idea?",
+  "fr": "Que penses-tu de cette idée ?",
+  "ar": "ما رأيك في هذه الفكرة؟"
  },
  {
   "tr": "Acılı yemeğin pek hayranı değilim.",
   "en": "I am not a big fan of spicy food.",
   "de": "Ich bin kein großer Fan von scharfem Essen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No me entusiasma la comida picante.",
+  "fr": "Je ne raffole pas des plats épicés.",
+  "ar": "لا أميل كثيرا إلى الطعام الحار."
  },
  {
   "tr": "Çayı kahveye tercih ederim.",
   "en": "I prefer tea to coffee.",
   "de": "Ich mag Tee lieber als Kaffee.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Prefiero el té al café.",
+  "fr": "Je préfère le thé au café.",
+  "ar": "أفضل الشاي على القهوة."
  },
  {
   "tr": "Yürüyüşe çıkmak ister misin?",
   "en": "Do you feel like going for a walk?",
   "de": "Hast du Lust, spazieren zu gehen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Te apetece dar un paseo?",
+  "fr": "Ça te dit d'aller marcher ?",
+  "ar": "هل لديك رغبة في التنزه؟"
  },
  {
   "tr": "Pizza söylesek nasıl olur?",
   "en": "What do you say we order pizza?",
   "de": "Wie wäre es, wenn wir Pizza bestellen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué tal si pedimos pizza?",
+  "fr": "Et si on commandait une pizza ?",
+  "ar": "ما رأيك أن نطلب بيتزا؟"
  },
  {
   "tr": "Sinemaya gitmeye ne dersin?",
   "en": "How about going to the cinema?",
   "de": "Wie wäre es mit Kino?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Y si vamos al cine?",
+  "fr": "Que dirais-tu d'aller au cinéma ?",
+  "ar": "ما رأيك بالذهاب إلى السينما؟"
  },
  {
   "tr": "Bu akşam için planlarım var.",
   "en": "I have plans for tonight.",
   "de": "Ich habe heute Abend schon etwas vor.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ya tengo planes para esta noche.",
+  "fr": "J'ai quelque chose de prévu ce soir.",
+  "ar": "لدي ارتباط هذه الليلة."
  },
  {
   "tr": "Cumartesi bir şey yapıyor musun?",
   "en": "Are you doing anything on Saturday?",
   "de": "Hast du am Samstag etwas vor?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Haces algo el sábado?",
+  "fr": "Tu fais quelque chose samedi ?",
+  "ar": "هل لديك شيء يوم السبت؟"
  },
  {
   "tr": "Temmuzda seyahat etmeyi planlıyorum.",
   "en": "I am planning to travel in July.",
   "de": "Ich plane im Juli zu verreisen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Pienso viajar en julio.",
+  "fr": "Je compte voyager en juillet.",
+  "ar": "أخطط للسفر في تموز."
  },
  {
   "tr": "Daha fazla su içmelisin.",
   "en": "You should drink more water.",
   "de": "Du solltest mehr Wasser trinken.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Deberías beber más agua.",
+  "fr": "Tu devrais boire plus d'eau.",
+  "ar": "عليك أن تشرب المزيد من الماء."
  },
  {
   "tr": "Bir doktora görünsen iyi olur.",
   "en": "You had better see a doctor.",
   "de": "Du solltest besser zum Arzt gehen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Más te vale ir al médico.",
+  "fr": "Tu ferais mieux de consulter un médecin.",
+  "ar": "من الأفضل أن تراجع طبيبا."
  },
  {
   "tr": "Biraz dinlenmeye çalış.",
   "en": "Try to get some rest.",
   "de": "Versuch, dich etwas auszuruhen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Intenta descansar un poco.",
+  "fr": "Essaie de te reposer.",
+  "ar": "حاول أن ترتاح قليلا."
  },
  {
   "tr": "Neden bir gün izin almıyorsun?",
   "en": "Why don't you take a day off?",
   "de": "Warum nimmst du dir nicht einen Tag frei?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Por qué no te tomas un día libre?",
+  "fr": "Pourquoi ne prends-tu pas un jour de congé ?",
+  "ar": "لم لا تأخذ يوم إجازة؟"
  },
  {
   "tr": "İki kişilik bir masa ayırtmak istiyorum.",
   "en": "I would like to book a table for two.",
   "de": "Ich möchte einen Tisch für zwei reservieren.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quisiera reservar una mesa para dos personas.",
+  "fr": "J'aimerais réserver pour deux personnes.",
+  "ar": "أود حجز طاولة لاثنين."
  },
  {
   "tr": "Vejetaryen seçenekleriniz var mı?",
   "en": "Do you have any vegetarian options?",
   "de": "Haben Sie vegetarische Gerichte?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tienen opciones vegetarianas?",
+  "fr": "Avez-vous des choix végétariens ?",
+  "ar": "هل لديكم خيارات نباتية؟"
  },
  {
   "tr": "Günün yemeği nedir?",
   "en": "What is the special of the day?",
   "de": "Was ist das Tagesgericht?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuál es el plato del día?",
+  "fr": "Quel est le plat du jour ?",
+  "ar": "ما طبق اليوم؟"
  },
  {
   "tr": "Tatlı menüsüne bakabilir miyim?",
   "en": "Could I see the dessert menu?",
   "de": "Könnte ich die Dessertkarte sehen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedo ver la carta de postres?",
+  "fr": "Pourrais-je voir la carte des desserts ?",
+  "ar": "هل يمكنني رؤية قائمة الحلويات؟"
  },
  {
   "tr": "Yemek mükemmeldi.",
   "en": "The food was excellent.",
   "de": "Das Essen war ausgezeichnet.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La comida estaba excelente.",
+  "fr": "Le repas était excellent.",
+  "ar": "كان الطعام ممتازا."
  },
  {
   "tr": "Buralarda banka var mı?",
   "en": "Is there a bank around here?",
   "de": "Gibt es hier in der Nähe eine Bank?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Hay algún banco por aquí?",
+  "fr": "Y a-t-il une banque dans le coin ?",
+  "ar": "هل يوجد مصرف في الجوار؟"
  },
  {
   "tr": "İkinci sokaktan sağa dön.",
   "en": "Take the second street on the right.",
   "de": "Nehmen Sie die zweite Straße rechts.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Gire por la segunda calle a la derecha.",
+  "fr": "Prenez la deuxième rue à droite.",
+  "ar": "خذ الشارع الثاني على اليمين."
  },
  {
   "tr": "Solunuzda.",
   "en": "It is on your left.",
   "de": "Es ist auf Ihrer linken Seite.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Está a su izquierda.",
+  "fr": "C'est sur votre gauche.",
+  "ar": "إنه على يسارك."
  },
  {
   "tr": "Kaçırmazsınız.",
   "en": "You cannot miss it.",
   "de": "Sie können es nicht verfehlen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No tiene pérdida.",
+  "fr": "Vous ne pouvez pas le manquer.",
+  "ar": "لن يفوتك."
  },
  {
   "tr": "Bu otobüs merkeze gidiyor mu?",
   "en": "Does this bus go downtown?",
   "de": "Fährt dieser Bus in die Innenstadt?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Va este autobús al centro?",
+  "fr": "Ce bus va-t-il en centre-ville ?",
+  "ar": "هل تتجه هذه الحافلة إلى وسط المدينة؟"
  },
  {
   "tr": "Trenler ne sıklıkla kalkıyor?",
   "en": "How often do the trains run?",
   "de": "Wie oft fahren die Züge?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cada cuánto pasan los trenes?",
+  "fr": "À quelle fréquence passent les trains ?",
+  "ar": "كل كم من الوقت تمر القطارات؟"
  },
  {
   "tr": "Berlin için doğru peron burası mı?",
   "en": "Is this the right platform for Berlin?",
   "de": "Ist das der richtige Bahnsteig nach Berlin?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Es este el andén para Berlín?",
+  "fr": "C'est le bon quai pour Berlin ?",
+  "ar": "هل هذا هو الرصيف الصحيح إلى برلين؟"
  },
  {
   "tr": "Lütfen emniyet kemerlerinizi bağlayın.",
   "en": "Please fasten your seatbelts.",
   "de": "Bitte schnallen Sie sich an.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Abróchense los cinturones, por favor.",
+  "fr": "Veuillez attacher vos ceintures.",
+  "ar": "يرجى ربط أحزمة الأمان."
  },
  {
   "tr": "Vizeye ihtiyacım var mı?",
   "en": "Do I need a visa?",
   "de": "Brauche ich ein Visum?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Necesito visado?",
+  "fr": "Est-ce qu'il me faut un visa ?",
+  "ar": "هل أحتاج إلى تأشيرة؟"
  },
  {
   "tr": "Buraya iş için geldim.",
   "en": "I am here on business.",
   "de": "Ich bin geschäftlich hier.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy aquí por negocios.",
+  "fr": "Je suis ici pour affaires.",
+  "ar": "أنا هنا في رحلة عمل."
  },
  {
   "tr": "Cam kenarı istiyorum.",
   "en": "I would like a window seat.",
   "de": "Ich hätte gern einen Fensterplatz.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me gustaría ir junto a la ventanilla.",
+  "fr": "J'aimerais être côté hublot.",
+  "ar": "أود الجلوس بجانب النافذة."
  },
  {
   "tr": "Euro kabul ediyor musunuz?",
   "en": "Do you accept euros?",
   "de": "Akzeptieren Sie Euro?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Aceptan euros?",
+  "fr": "Prenez-vous les euros ?",
+  "ar": "هل تقبلون اليورو؟"
  },
  {
   "tr": "Nerede para bozdurabilirim?",
   "en": "Where can I exchange money?",
   "de": "Wo kann ich Geld wechseln?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Dónde puedo cambiar divisas?",
+  "fr": "Où puis-je changer des devises ?",
+  "ar": "أين يمكنني صرف العملة؟"
  },
  {
   "tr": "Bizim fotoğrafımızı çeker misiniz?",
   "en": "Can you take our picture?",
   "de": "Können Sie ein Foto von uns machen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puede sacarnos una foto?",
+  "fr": "Pouvez-vous nous photographier ?",
+  "ar": "هل يمكنك أن تصورنا؟"
  },
  {
   "tr": "Çok güzel bir manzara.",
   "en": "It is a beautiful view.",
   "de": "Es ist eine schöne Aussicht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Es una vista preciosa.",
+  "fr": "C'est une très belle vue.",
+  "ar": "إنه منظر رائع."
  },
  {
   "tr": "Bu gerçekten çok nazik bir davranış.",
   "en": "That is really kind of you.",
   "de": "Das ist wirklich nett von dir.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Es muy amable de tu parte.",
+  "fr": "C'est vraiment gentil à toi.",
+  "ar": "هذا لطف كبير منك."
  },
  {
   "tr": "Sana borçluyum.",
   "en": "I owe you one.",
   "de": "Ich schulde dir was.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te debo una.",
+  "fr": "Je te revaudrai ça.",
+  "ar": "أنا مدين لك بمعروف."
  },
  {
   "tr": "Hayatımı kurtardın.",
   "en": "You saved my life.",
   "de": "Du hast mir das Leben gerettet.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me has salvado la vida.",
+  "fr": "Tu m'as sauvé la vie.",
+  "ar": "لقد أنقذت حياتي."
  },
  {
   "tr": "Seninle çok gurur duyuyorum.",
   "en": "I am so proud of you.",
   "de": "Ich bin so stolz auf dich.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No sabes lo orgulloso que estoy de ti.",
+  "fr": "Qu'est-ce que je suis fier de toi.",
+  "ar": "كم أنا فخور بك."
  },
  {
   "tr": "Sen harikasın.",
   "en": "You are the best.",
   "de": "Du bist der Beste.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Eres el mejor.",
+  "fr": "Tu es le meilleur.",
+  "ar": "أنت الأفضل."
  },
  {
   "tr": "Seni çok özledim.",
   "en": "I miss you a lot.",
   "de": "Ich vermisse dich sehr.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te echo muchísimo de menos.",
+  "fr": "Tu me manques beaucoup.",
+  "ar": "أشتاق إليك كثيرا."
  },
  {
   "tr": "Seni düşünüyordum.",
   "en": "I have been thinking about you.",
   "de": "Ich habe an dich gedacht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He estado pensando en ti.",
+  "fr": "J'ai pensé à toi.",
+  "ar": "كنت أفكر فيك."
  },
  {
   "tr": "Utanma.",
   "en": "Don't be shy.",
   "de": "Sei nicht schüchtern.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No seas tímido.",
+  "fr": "Ne sois pas timide.",
+  "ar": "لا تخجل."
  },
  {
   "tr": "Rahatla, her şey yolunda.",
   "en": "Relax, everything is fine.",
   "de": "Entspann dich, alles ist gut.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tranquilo, todo está bien.",
+  "fr": "Détends-toi, tout va bien.",
+  "ar": "اطمئن، كل شيء على ما يرام."
  },
  {
   "tr": "Tam çıkmak üzereyim.",
   "en": "I am about to leave.",
   "de": "Ich bin gerade im Begriff zu gehen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy a punto de salir.",
+  "fr": "Je suis sur le point de partir.",
+  "ar": "أنا على وشك المغادرة."
  },
  {
   "tr": "Bu harika bir haber!",
   "en": "That is amazing news!",
   "de": "Das sind tolle Neuigkeiten!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Es una noticia increíble!",
+  "fr": "C'est une nouvelle formidable !",
+  "ar": "يا له من خبر رائع!"
  },
  {
   "tr": "Zor inanıyorum.",
   "en": "I can hardly believe it.",
   "de": "Ich kann es kaum glauben.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me cuesta creerlo.",
+  "fr": "J'ai du mal à le croire.",
+  "ar": "أكاد لا أصدق."
  },
  {
   "tr": "Güzel bir plana benziyor.",
   "en": "That sounds like a plan.",
   "de": "Das klingt nach einem Plan.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me parece un buen plan.",
+  "fr": "Ça m'a l'air d'un bon plan.",
+  "ar": "تبدو خطة جيدة."
  },
  {
   "tr": "Aynı fikirdeyim.",
   "en": "I am on the same page.",
   "de": "Wir sind uns einig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estamos en la misma sintonía.",
+  "fr": "Je suis sur la même longueur d'onde.",
+  "ar": "نحن على نفس الرأي."
  },
  {
   "tr": "Hadi başlayalım.",
   "en": "Let's get started.",
   "de": "Fangen wir an.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Empecemos!",
+  "fr": "Allez, on commence !",
+  "ar": "هيا نبدأ!"
  },
  {
   "tr": "Bugünlük bitirelim.",
   "en": "Let's wrap up for today.",
   "de": "Lass uns für heute Schluss machen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Dejémoslo por hoy.",
+  "fr": "Arrêtons-nous là pour aujourd'hui.",
+  "ar": "لنكتف بهذا القدر اليوم."
  },
  {
   "tr": "Görüşürüz.",
   "en": "See you around.",
   "de": "Bis demnächst.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Nos vemos por ahí.",
+  "fr": "À un de ces jours.",
+  "ar": "إلى اللقاء."
  },
  {
   "tr": "İyi hafta sonları.",
   "en": "Have a nice weekend.",
   "de": "Schönes Wochenende.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Que pases un buen fin de semana.",
+  "fr": "Bon week-end.",
+  "ar": "عطلة سعيدة."
  },
  {
   "tr": "Afiyet olsun.",
   "en": "Enjoy your meal.",
   "de": "Guten Appetit.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Que aproveche.",
+  "fr": "Régalez-vous.",
+  "ar": "صحة وعافية."
  },
  {
   "tr": "Dikkat et!",
   "en": "Watch out!",
   "de": "Pass auf!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Cuidado!",
+  "fr": "Attention !",
+  "ar": "احذر!"
  },
  {
   "tr": "İmdat!",
   "en": "Help!",
   "de": "Hilfe!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Socorro!",
+  "fr": "Au secours !",
+  "ar": "النجدة!"
  },
  {
   "tr": "Bir kaza oldu.",
   "en": "There has been an accident.",
   "de": "Es hat einen Unfall gegeben.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ha habido un accidente.",
+  "fr": "Il y a eu un accident.",
+  "ar": "وقع حادث."
  },
  {
   "tr": "Cüzdanım çalındı.",
   "en": "My wallet was stolen.",
   "de": "Mein Geldbeutel wurde gestohlen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me han robado la cartera.",
+  "fr": "On m'a volé mon portefeuille.",
+  "ar": "سرقت محفظتي."
  },
  {
   "tr": "Anahtarlarımı kaybettim.",
   "en": "I have lost my keys.",
   "de": "Ich habe meine Schlüssel verloren.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He perdido las llaves.",
+  "fr": "J'ai égaré mes clés.",
+  "ar": "فقدت مفاتيحي."
  },
  {
   "tr": "Kendimi dışarıda kilitledim.",
   "en": "I locked myself out.",
   "de": "Ich habe mich ausgesperrt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me he quedado fuera sin llaves.",
+  "fr": "Je me suis enfermé dehors.",
+  "ar": "أغلق الباب وأنا في الخارج بلا مفتاح."
  },
  {
   "tr": "Mutfakta bir sızıntı var.",
   "en": "There is a leak in the kitchen.",
   "de": "In der Küche ist ein Leck.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hay una fuga en la cocina.",
+  "fr": "Il y a une fuite dans la cuisine.",
+  "ar": "هناك تسرب في المطبخ."
  },
  {
   "tr": "Elektrik kesildi.",
   "en": "The power is out.",
   "de": "Der Strom ist ausgefallen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se ha ido la luz.",
+  "fr": "Il y a une coupure de courant.",
+  "ar": "انقطع التيار الكهربائي."
  },
  {
   "tr": "Yeni bir pile ihtiyacım var.",
   "en": "I need a new battery.",
   "de": "Ich brauche eine neue Batterie.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesito una pila nueva.",
+  "fr": "Il me faut une nouvelle pile.",
+  "ar": "أحتاج إلى بطارية جديدة."
  },
  {
   "tr": "Stokta yok.",
   "en": "It is out of stock.",
   "de": "Es ist nicht vorrätig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Está agotado.",
+  "fr": "C'est en rupture de stock.",
+  "ar": "نفد من المخزون."
  },
  {
   "tr": "Taksitle ödeyebilir miyim?",
   "en": "Can I pay in installments?",
   "de": "Kann ich in Raten zahlen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedo pagar a plazos?",
+  "fr": "Je peux payer en plusieurs fois ?",
+  "ar": "هل يمكنني الدفع بالتقسيط؟"
  },
  {
   "tr": "Lütfen buraya imza atın.",
   "en": "Please sign here.",
   "de": "Bitte unterschreiben Sie hier.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Firme aquí, por favor.",
+  "fr": "Signez ici, s'il vous plaît.",
+  "ar": "وقع هنا من فضلك."
  },
  {
   "tr": "Bunu yazabilir misiniz?",
   "en": "Could you write that down?",
   "de": "Könnten Sie das aufschreiben?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría apuntarlo?",
+  "fr": "Pourriez-vous me le noter ?",
+  "ar": "هل يمكنك كتابة ذلك؟"
  },
  {
   "tr": "Tuvaletinizi kullanabilir miyim?",
   "en": "Can I use your restroom?",
   "de": "Darf ich Ihre Toilette benutzen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedo usar el aseo?",
+  "fr": "Puis-je utiliser vos toilettes ?",
+  "ar": "هل يمكنني استخدام دورة المياه؟"
  },
  {
   "tr": "Bunu nasıl açarım?",
   "en": "How do I turn this on?",
   "de": "Wie schalte ich das ein?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cómo se enciende esto?",
+  "fr": "Comment on allume ça ?",
+  "ar": "كيف أشغل هذا؟"
  },
  {
   "tr": "Hangisini önerirsiniz?",
   "en": "Which one do you recommend?",
   "de": "Welches empfehlen Sie?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuál me recomienda?",
+  "fr": "Lequel me conseillez-vous ?",
+  "ar": "أيها تنصحني به؟"
  },
  {
   "tr": "Üzerinde düşüneceğim.",
   "en": "I will think it over.",
   "de": "Ich überlege es mir.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Lo consultaré con la almohada.",
+  "fr": "Je vais y songer.",
+  "ar": "سأمعن التفكير فيه."
  },
  {
   "tr": "Tam da ihtiyacım olan şey bu.",
   "en": "That is exactly what I need.",
   "de": "Genau das brauche ich.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Es justo lo que necesito.",
+  "fr": "C'est exactement ce qu'il me faut.",
+  "ar": "هذا ما أحتاجه بالضبط."
  },
  {
   "tr": "yakut",
@@ -86506,481 +87152,721 @@
   "tr": "Size nasıl yardımcı olabilirim?",
   "en": "How may I help you?",
   "de": "Wie kann ich Ihnen helfen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿En qué puedo ayudarle?",
+  "fr": "Que puis-je faire pour vous ?",
+  "ar": "كيف يمكنني أن أخدمك؟"
  },
  {
   "tr": "Daha ucuz bir şey var mı?",
   "en": "Do you have anything cheaper?",
   "de": "Haben Sie etwas Günstigeres?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tiene algo más barato?",
+  "fr": "Avez-vous quelque chose de moins cher ?",
+  "ar": "هل لديكم شيء أرخص؟"
  },
  {
   "tr": "Neyden yapılmış?",
   "en": "What is it made of?",
   "de": "Woraus ist es gemacht?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿De qué está hecho?",
+  "fr": "C'est en quelle matière ?",
+  "ar": "مم صنع؟"
  },
  {
   "tr": "Bunu alıyorum.",
   "en": "I will take it.",
   "de": "Ich nehme es.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me quedo con este.",
+  "fr": "Je vais le prendre.",
+  "ar": "سأشتريه."
  },
  {
   "tr": "Sadece göz atıyorum.",
   "en": "I am just browsing.",
   "de": "Ich schaue mich nur um.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Solo estoy echando un vistazo.",
+  "fr": "Je jette juste un coup d'œil.",
+  "ar": "أنا ألقي نظرة فقط."
  },
  {
   "tr": "Poşet ister misiniz?",
   "en": "Do you need a bag?",
   "de": "Brauchen Sie eine Tüte?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Quiere una bolsa?",
+  "fr": "Voulez-vous un sac ?",
+  "ar": "هل تريد كيسا؟"
  },
  {
   "tr": "Fiyatı biraz düşürebilir misiniz?",
   "en": "Could you lower the price a bit?",
   "de": "Könnten Sie den Preis etwas senken?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría rebajar un poco el precio?",
+  "fr": "Pourriez-vous baisser un peu le prix ?",
+  "ar": "هل يمكنك تخفيض السعر قليلا؟"
  },
  {
   "tr": "Bütçemin biraz üstünde.",
   "en": "It is a bit over my budget.",
   "de": "Das ist etwas über meinem Budget.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se pasa un poco de mi presupuesto.",
+  "fr": "C'est un peu au-dessus de mon budget.",
+  "ar": "إنه فوق ميزانيتي قليلا."
  },
  {
   "tr": "Benim için ayırabilir misiniz?",
   "en": "Can you hold it for me?",
   "de": "Können Sie es für mich zurücklegen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me lo puede reservar?",
+  "fr": "Pouvez-vous me le mettre de côté ?",
+  "ar": "هل يمكنك حجزه لي؟"
  },
  {
   "tr": "Dört kişilik bir masaya ihtiyacım var.",
   "en": "I need a table for four.",
   "de": "Ich brauche einen Tisch für vier.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesito una mesa para cuatro.",
+  "fr": "Il me faut une table pour quatre.",
+  "ar": "أحتاج طاولة لأربعة أشخاص."
  },
  {
   "tr": "Günün çorbasını alacağım.",
   "en": "I will have the soup of the day.",
   "de": "Ich nehme die Tagessuppe.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tomaré la sopa del día.",
+  "fr": "Je vais prendre la soupe du jour.",
+  "ar": "سأتناول حساء اليوم."
  },
  {
   "tr": "Biraz su alabilir miyiz?",
   "en": "Could we get some water?",
   "de": "Könnten wir etwas Wasser bekommen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Nos trae un poco de agua?",
+  "fr": "Pourrions-nous avoir de l'eau ?",
+  "ar": "هل يمكننا الحصول على بعض الماء؟"
  },
  {
   "tr": "Servis dahil mi?",
   "en": "Is the service included?",
   "de": "Ist die Bedienung inbegriffen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Está incluido el servicio?",
+  "fr": "Le service est-il compris ?",
+  "ar": "هل الخدمة مشمولة في السعر؟"
  },
  {
   "tr": "Her şey mükemmeldi.",
   "en": "Everything was perfect.",
   "de": "Alles war perfekt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Todo ha estado perfecto.",
+  "fr": "Tout était parfait.",
+  "ar": "كان كل شيء مثاليا."
  },
  {
   "tr": "Bu çok tuzlu.",
   "en": "This is too salty.",
   "de": "Das ist zu salzig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Esto está demasiado salado.",
+  "fr": "C'est trop salé.",
+  "ar": "هذا مالح جدا."
  },
  {
   "tr": "Bunu ısıtabilir misiniz?",
   "en": "Could you heat this up?",
   "de": "Könnten Sie das aufwärmen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría calentar esto?",
+  "fr": "Pourriez-vous réchauffer ceci ?",
+  "ar": "هل يمكنك تسخين هذا؟"
  },
  {
   "tr": "Park için ödeme yapmam gerekiyor mu?",
   "en": "Do I have to pay for parking?",
   "de": "Muss ich fürs Parken bezahlen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Hay que pagar por aparcar?",
+  "fr": "Faut-il payer le stationnement ?",
+  "ar": "هل يجب أن أدفع مقابل الركن؟"
  },
  {
   "tr": "Beni bırakabilir misin?",
   "en": "Could you give me a ride?",
   "de": "Könntest du mich mitnehmen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podrías llevarme en coche?",
+  "fr": "Tu pourrais me déposer ?",
+  "ar": "هل يمكنك أن توصلني؟"
  },
  {
   "tr": "Arabada çabuk midem bulanır.",
   "en": "I get carsick easily.",
   "de": "Mir wird im Auto schnell schlecht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me mareo fácilmente en el coche.",
+  "fr": "J'ai facilement le mal des transports.",
+  "ar": "أصاب بالغثيان بسهولة في السيارة."
  },
  {
   "tr": "Beni havalimanına götürün lütfen.",
   "en": "Please take me to the airport.",
   "de": "Bitte bringen Sie mich zum Flughafen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Lléveme al aeropuerto, por favor.",
+  "fr": "Conduisez-moi à l'aéroport, s'il vous plaît.",
+  "ar": "خذني إلى المطار من فضلك."
  },
  {
   "tr": "Ücret ne kadar?",
   "en": "How much is the fare?",
   "de": "Wie hoch ist der Fahrpreis?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuánto es el billete?",
+  "fr": "Quel est le prix de la course ?",
+  "ar": "كم الأجرة؟"
  },
  {
   "tr": "Lütfen burada durun.",
   "en": "Please stop here.",
   "de": "Bitte halten Sie hier an.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Pare aquí, si es tan amable.",
+  "fr": "Arrêtez-moi ici, je vous prie.",
+  "ar": "قف هنا لو سمحت."
  },
  {
   "tr": "Tek kişilik oda istiyorum.",
   "en": "I would like a single room.",
   "de": "Ich möchte ein Einzelzimmer.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quisiera una habitación individual.",
+  "fr": "Je voudrais une chambre simple.",
+  "ar": "أريد غرفة لشخص واحد."
  },
  {
   "tr": "Oda çok gürültülü.",
   "en": "The room is too noisy.",
   "de": "Das Zimmer ist zu laut.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hay demasiado ruido en la habitación.",
+  "fr": "La chambre est trop bruyante.",
+  "ar": "في الغرفة ضجيج كثير."
  },
  {
   "tr": "Sıcak su yok.",
   "en": "There is no hot water.",
   "de": "Es gibt kein heißes Wasser.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No hay agua caliente.",
+  "fr": "Il n'y a pas d'eau chaude.",
+  "ar": "لا يوجد ماء ساخن."
  },
  {
   "tr": "Fazladan bir havlu alabilir miyim?",
   "en": "Could I have an extra towel?",
   "de": "Könnte ich noch ein Handtuch haben?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me da otra toalla?",
+  "fr": "Puis-je avoir une serviette en plus ?",
+  "ar": "هل يمكنني الحصول على منشفة إضافية؟"
  },
  {
   "tr": "Bavulumu burada bırakabilir miyim?",
   "en": "May I leave my luggage here?",
   "de": "Darf ich mein Gepäck hier lassen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me permite dejar aquí las maletas?",
+  "fr": "Puis-je déposer mes valises ici ?",
+  "ar": "هل تسمح لي بترك حقائبي هنا؟"
  },
  {
   "tr": "Wi-Fi şifresi nedir?",
   "en": "What is the Wi-Fi password?",
   "de": "Wie lautet das WLAN-Passwort?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuál es la clave del wifi?",
+  "fr": "C'est quoi le code Wi-Fi ?",
+  "ar": "ما هي كلمة سر الشبكة؟"
  },
  {
   "tr": "Rezervasyonumu iptal etmek istiyorum.",
   "en": "I would like to cancel my booking.",
   "de": "Ich möchte meine Buchung stornieren.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quiero anular mi reserva.",
+  "fr": "Je souhaite annuler ma réservation.",
+  "ar": "أرغب في إلغاء الحجز."
  },
  {
   "tr": "Sırtım ağrıyor.",
   "en": "I have a sore back.",
   "de": "Ich habe Rückenschmerzen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo dolor de espalda.",
+  "fr": "J'ai le dos endolori.",
+  "ar": "أعاني من ألم في ظهري."
  },
  {
   "tr": "Geceleri uyuyamıyorum.",
   "en": "I cannot sleep at night.",
   "de": "Ich kann nachts nicht schlafen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No puedo dormir por las noches.",
+  "fr": "Je n'arrive pas à dormir la nuit.",
+  "ar": "لا أستطيع النوم ليلا."
  },
  {
   "tr": "Son zamanlarda stresliyim.",
   "en": "I have been feeling stressed lately.",
   "de": "Ich fühle mich in letzter Zeit gestresst.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Últimamente me siento estresado.",
+  "fr": "Je me sens stressé ces derniers temps.",
+  "ar": "أشعر بالتوتر في الآونة الأخيرة."
  },
  {
   "tr": "Alerjiniz var mı?",
   "en": "Do you have any allergies?",
   "de": "Haben Sie irgendwelche Allergien?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tiene alguna alergia?",
+  "fr": "Avez-vous des allergies ?",
+  "ar": "هل تعاني من أي حساسية؟"
  },
  {
   "tr": "Ağzınızı açın lütfen.",
   "en": "Open your mouth, please.",
   "de": "Machen Sie bitte den Mund auf.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Abra la boca, por favor.",
+  "fr": "Ouvrez la bouche, s'il vous plaît.",
+  "ar": "افتح فمك من فضلك."
  },
  {
   "tr": "Derin bir nefes alın.",
   "en": "Breathe in deeply.",
   "de": "Atmen Sie tief ein.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Respire hondo.",
+  "fr": "Respirez profondément.",
+  "ar": "خذ نفسا عميقا."
  },
  {
   "tr": "Daha fazla dinlenmeye ihtiyacın var.",
   "en": "You need more rest.",
   "de": "Du brauchst mehr Ruhe.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesitas descansar más.",
+  "fr": "Tu as besoin de plus de repos.",
+  "ar": "تحتاج إلى مزيد من الراحة."
  },
  {
   "tr": "Hadi selfie çekelim.",
   "en": "Let's take a selfie.",
   "de": "Lass uns ein Selfie machen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Hagámonos un selfi!",
+  "fr": "Faisons un selfie !",
+  "ar": "هيا نلتقط صورة ذاتية!"
  },
  {
   "tr": "Fotoğrafları bana gönder.",
   "en": "Send me the photos.",
   "de": "Schick mir die Fotos.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mándame las fotos.",
+  "fr": "Envoie-moi les photos.",
+  "ar": "أرسل لي الصور."
  },
  {
   "tr": "O videoyu gördün mü?",
   "en": "Did you see that video?",
   "de": "Hast du das Video gesehen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Has visto ese vídeo?",
+  "fr": "Tu as vu cette vidéo ?",
+  "ar": "هل شاهدت ذلك المقطع؟"
  },
  {
   "tr": "Az önce bir hikaye paylaştım.",
   "en": "I just posted a story.",
   "de": "Ich habe gerade eine Story gepostet.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Acabo de subir una historia.",
+  "fr": "Je viens de publier une story.",
+  "ar": "نشرت قصة للتو."
  },
  {
   "tr": "Şarjım bitmek üzere.",
   "en": "My battery is almost dead.",
   "de": "Mein Akku ist fast leer.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me queda muy poca batería.",
+  "fr": "Ma batterie est presque vide.",
+  "ar": "بطاريتي على وشك النفاد."
  },
  {
   "tr": "Burada sinyal yok.",
   "en": "There is no signal here.",
   "de": "Hier gibt es kein Netz.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Aquí no hay cobertura.",
+  "fr": "Il n'y a pas de réseau ici.",
+  "ar": "لا توجد تغطية هنا."
  },
  {
   "tr": "Adresi sana mesajla göndereceğim.",
   "en": "I will text you the address.",
   "de": "Ich schicke dir die Adresse per SMS.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te mandaré la dirección por mensaje.",
+  "fr": "Je t'enverrai l'adresse par SMS.",
+  "ar": "سأرسل لك العنوان في رسالة."
  },
  {
   "tr": "Telefonunuzu kapatın lütfen.",
   "en": "Turn off your phone, please.",
   "de": "Bitte schalten Sie Ihr Handy aus.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Apague el teléfono, por favor.",
+  "fr": "Éteignez votre téléphone, s'il vous plaît.",
+  "ar": "أغلق هاتفك من فضلك."
  },
  {
   "tr": "Lütfen kütüphanede sessiz olun.",
   "en": "Please be quiet in the library.",
   "de": "Bitte seien Sie leise in der Bibliothek.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Guarden silencio en la biblioteca, por favor.",
+  "fr": "Veuillez garder le silence à la bibliothèque.",
+  "ar": "يرجى التزام الهدوء في المكتبة."
  },
  {
   "tr": "Bu kitabı ödünç alabilir miyim?",
   "en": "Can I check out this book?",
   "de": "Kann ich dieses Buch ausleihen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedo llevarme este libro prestado?",
+  "fr": "Puis-je emprunter ce livre ?",
+  "ar": "هل يمكنني استعارة هذا الكتاب؟"
  },
  {
   "tr": "Gelecek cuma teslim.",
   "en": "It is due next Friday.",
   "de": "Es ist nächsten Freitag fällig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hay que devolverlo el viernes que viene.",
+  "fr": "À rendre vendredi prochain.",
+  "ar": "موعد التسليم الجمعة القادمة."
  },
  {
   "tr": "Ödevini yaptın mı?",
   "en": "Did you do your homework?",
   "de": "Hast du deine Hausaufgaben gemacht?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Has hecho los deberes?",
+  "fr": "Tu as fait tes devoirs ?",
+  "ar": "هل أنجزت واجبك؟"
  },
  {
   "tr": "Yarın sınavım var.",
   "en": "I have an exam tomorrow.",
   "de": "Ich habe morgen eine Prüfung.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mañana tengo un examen.",
+  "fr": "J'ai un examen demain.",
+  "ar": "عندي امتحان غدا."
  },
  {
   "tr": "Sınavda kaldım.",
   "en": "I failed the test.",
   "de": "Ich bin durch die Prüfung gefallen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He suspendido la prueba.",
+  "fr": "J'ai raté le contrôle.",
+  "ar": "رسبت في الاختبار."
  },
  {
   "tr": "Parlak bir başarıyla geçtim.",
   "en": "I passed with flying colors.",
   "de": "Ich habe mit Bravour bestanden.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He aprobado con nota.",
+  "fr": "J'ai réussi haut la main.",
+  "ar": "نجحت بتفوق باهر."
  },
  {
   "tr": "Bu problemde bana yardım eder misin?",
   "en": "Can you help me with this problem?",
   "de": "Kannst du mir bei dieser Aufgabe helfen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me ayudas con este problema?",
+  "fr": "Tu peux m'aider à résoudre ce problème ?",
+  "ar": "هل تساعدني في هذه المسألة؟"
  },
  {
   "tr": "Tekrar anlatayım.",
   "en": "Let me explain it again.",
   "de": "Lass es mich noch einmal erklären.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Te lo explico otra vez.",
+  "fr": "Je vais vous le réexpliquer.",
+  "ar": "دعني أشرح ثانية."
  },
  {
   "tr": "Şimdi anladım.",
   "en": "I got it now.",
   "de": "Jetzt hab ich es.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ya lo he entendido.",
+  "fr": "Ça y est, j'ai compris.",
+  "ar": "الآن فهمت."
  },
  {
   "tr": "Biliyorsanız elinizi kaldırın.",
   "en": "Raise your hand if you know.",
   "de": "Hebt die Hand, wenn ihr es wisst.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Levantad la mano si lo sabéis.",
+  "fr": "Levez la main si vous savez.",
+  "ar": "ارفعوا أيديكم إن كنتم تعرفون."
  },
  {
   "tr": "Birlikte pratik yapalım.",
   "en": "Let's practice together.",
   "de": "Lass uns zusammen üben.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Practiquemos juntos.",
+  "fr": "Entraînons-nous ensemble.",
+  "ar": "لنتدرب معا."
  },
  {
   "tr": "Üzerinde çalışıyorum.",
   "en": "I am working on it.",
   "de": "Ich arbeite daran.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy en ello.",
+  "fr": "J'y travaille.",
+  "ar": "أنا أعمل على ذلك."
  },
  {
   "tr": "Son tarih sıkışık.",
   "en": "The deadline is tight.",
   "de": "Die Frist ist knapp.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "El plazo es muy ajustado.",
+  "fr": "Le délai est serré.",
+  "ar": "المهلة ضيقة."
  },
  {
   "tr": "Ben hallederim.",
   "en": "I will take care of it.",
   "de": "Ich kümmere mich darum.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Yo me encargo.",
+  "fr": "Je m'en charge.",
+  "ar": "سأتولى الأمر."
  },
  {
   "tr": "Bir toplantı planlayalım.",
   "en": "Let's schedule a meeting.",
   "de": "Lass uns ein Meeting ansetzen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Programemos una reunión.",
+  "fr": "Fixons une réunion.",
+  "ar": "لنحدد موعدا لاجتماع."
  },
  {
   "tr": "Dosyayı bana gönderebilir misin?",
   "en": "Can you send me the file?",
   "de": "Kannst du mir die Datei schicken?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me puedes enviar el archivo?",
+  "fr": "Tu peux me transmettre le fichier ?",
+  "ar": "هل يمكنك أن ترسل لي الملف؟"
  },
  {
   "tr": "Yarın ofiste olmayacağım.",
   "en": "I will be out of office tomorrow.",
   "de": "Ich bin morgen nicht im Büro.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mañana no estaré en la oficina.",
+  "fr": "Je serai absent du bureau demain.",
+  "ar": "سأكون خارج المكتب غدا."
  },
  {
   "tr": "Lütfen cumaya kadar haber verin.",
   "en": "Please let me know by Friday.",
   "de": "Bitte geben Sie mir bis Freitag Bescheid.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Por favor, avísenme antes del viernes.",
+  "fr": "Merci de me tenir informé avant vendredi.",
+  "ar": "يرجى إبلاغي قبل يوم الجمعة."
  },
  {
   "tr": "Bütçe hakkında konuşmamız gerek.",
   "en": "We need to talk about the budget.",
   "de": "Wir müssen über das Budget sprechen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tenemos que hablar del presupuesto.",
+  "fr": "Il faut que nous parlions du budget.",
+  "ar": "علينا التحدث عن الميزانية."
  },
  {
   "tr": "Bu harika bir fikir.",
   "en": "That is a great idea.",
   "de": "Das ist eine tolle Idee.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Es una idea estupenda.",
+  "fr": "C'est une excellente idée.",
+  "ar": "إنها فكرة ممتازة."
  },
  {
   "tr": "Bence beklemeliyiz.",
   "en": "I think we should wait.",
   "de": "Ich denke, wir sollten warten.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Creo que deberíamos esperar.",
+  "fr": "Je pense que nous devrions attendre.",
+  "ar": "أظن أن علينا الانتظار."
  },
  {
   "tr": "Bunu açıklayabilir misin?",
   "en": "Could you clarify that?",
   "de": "Könntest du das klarstellen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podrías aclarar eso?",
+  "fr": "Pourrais-tu préciser ce point ?",
+  "ar": "هل يمكنك توضيح ذلك؟"
  },
  {
   "tr": "Dürüst olmak gerekirse, hoşlanmadım.",
   "en": "To be honest, I do not like it.",
   "de": "Ehrlich gesagt gefällt es mir nicht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Sinceramente, no me gusta.",
+  "fr": "Franchement, je n'aime pas ça.",
+  "ar": "صراحة، لا يعجبني."
  },
  {
   "tr": "Bunu duyduğuma üzüldüm.",
   "en": "I am sorry to hear that.",
   "de": "Das tut mir leid zu hören.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Siento oír eso.",
+  "fr": "Je suis désolé de l'apprendre.",
+  "ar": "يؤسفني سماع ذلك."
  },
  {
   "tr": "Çok yorgun olmalısın.",
   "en": "You must be exhausted.",
   "de": "Du musst erschöpft sein.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Debes de estar agotado.",
+  "fr": "Tu dois être épuisé.",
+  "ar": "لا بد أنك منهك."
  },
  {
   "tr": "Hayallerinden vazgeçme.",
   "en": "Don't give up on your dreams.",
   "de": "Gib deine Träume nicht auf.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No renuncies a tus sueños.",
+  "fr": "Ne renonce pas à tes rêves.",
+  "ar": "لا تتخل عن أحلامك."
  },
  {
   "tr": "Her şeyin bir nedeni vardır.",
   "en": "Everything happens for a reason.",
   "de": "Alles geschieht aus einem Grund.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Todo pasa por algo.",
+  "fr": "Rien n'arrive par hasard.",
+  "ar": "كل شيء يحدث لسبب."
  },
  {
   "tr": "Daha kötü olabilirdi.",
   "en": "It could be worse.",
   "de": "Es könnte schlimmer sein.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Podría ser peor.",
+  "fr": "Ça pourrait être pire.",
+  "ar": "كان يمكن أن يكون أسوأ."
  },
  {
   "tr": "Zaman uçuyor.",
   "en": "Time flies.",
   "de": "Die Zeit vergeht wie im Flug.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "El tiempo vuela.",
+  "fr": "Le temps file.",
+  "ar": "الوقت يمر بسرعة."
  },
  {
   "tr": "Ne kadar erken olursa o kadar iyi.",
   "en": "The sooner the better.",
   "de": "Je früher, desto besser.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Cuanto antes, mejor.",
+  "fr": "Le plus tôt sera le mieux.",
+  "ar": "كلما كان أبكر كان أفضل."
  },
  {
   "tr": "Ne güzel bir sürpriz!",
   "en": "What a lovely surprise!",
   "de": "Was für eine schöne Überraschung!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Qué sorpresa tan agradable!",
+  "fr": "Quelle agréable surprise !",
+  "ar": "يا لها من مفاجأة جميلة!"
  },
  {
   "tr": "Burada her zaman hoş geldin.",
   "en": "You are always welcome here.",
   "de": "Du bist hier jederzeit willkommen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Aquí siempre eres bienvenido.",
+  "fr": "Tu seras toujours le bienvenu ici.",
+  "ar": "أنت مرحب بك هنا دائما."
  },
  {
   "tr": "Seni istasyonda uğurlayacağım.",
   "en": "I will see you off at the station.",
   "de": "Ich bringe dich zum Bahnhof.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Iré a despedirte a la estación.",
+  "fr": "Je t'accompagnerai à la gare pour te dire au revoir.",
+  "ar": "سأودعك في المحطة."
  },
  {
   "tr": "Ailene selamlarımı ilet.",
   "en": "Give my regards to your parents.",
   "de": "Grüß deine Eltern von mir.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Recuerdos a tus padres.",
+  "fr": "Transmets mes amitiés à tes parents.",
+  "ar": "بلغ سلامي لوالديك."
  },
  {
   "tr": "Bunu daha sık yapmalıyız.",
   "en": "We should do this more often.",
   "de": "Das sollten wir öfter machen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Deberíamos hacer esto más a menudo.",
+  "fr": "On devrait faire ça plus souvent.",
+  "ar": "علينا أن نفعل هذا أكثر."
  },
  {
   "tr": "örs",
@@ -87580,427 +88466,640 @@
   "tr": "Geç kalıyorum.",
   "en": "I am running late.",
   "de": "Ich bin spät dran.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se me está haciendo tarde.",
+  "fr": "Je vais être en retard.",
+  "ar": "أنا أتأخر."
  },
  {
   "tr": "Otobüsü kaçırdım.",
   "en": "I missed the bus.",
   "de": "Ich habe den Bus verpasst.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He perdido el autobús.",
+  "fr": "J'ai raté le bus.",
+  "ar": "فاتتني الحافلة."
  },
  {
   "tr": "Hangi perondan kalkıyor?",
   "en": "Which platform does it leave from?",
   "de": "Von welchem Gleis fährt er ab?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿De qué andén sale?",
+  "fr": "De quel quai part-il ?",
+  "ar": "من أي رصيف ينطلق؟"
  },
  {
   "tr": "Tren değiştirmem gerekiyor mu?",
   "en": "Do I need to change trains?",
   "de": "Muss ich umsteigen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tengo que hacer transbordo?",
+  "fr": "Est-ce que je dois changer de train ?",
+  "ar": "هل علي تغيير القطار؟"
  },
  {
   "tr": "Bir gidiş dönüş bileti lütfen.",
   "en": "One return ticket, please.",
   "de": "Eine Rückfahrkarte, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Uno de ida y vuelta, por favor.",
+  "fr": "Un billet aller-retour, je vous prie.",
+  "ar": "تذكرة واحدة ذهابا وإيابا من فضلك."
  },
  {
   "tr": "En yakın metro istasyonu nerede?",
   "en": "Where is the nearest metro station?",
   "de": "Wo ist die nächste U-Bahn-Station?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Dónde está la estación de metro más cercana?",
+  "fr": "Où est la station de métro la plus proche ?",
+  "ar": "أين أقرب محطة مترو؟"
  },
  {
   "tr": "Ne zaman ineceğimi söyler misiniz?",
   "en": "Could you tell me when to get off?",
   "de": "Könnten Sie mir sagen, wann ich aussteigen muss?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me avisa cuando tenga que bajar?",
+  "fr": "Pourriez-vous me dire quand descendre ?",
+  "ar": "هل يمكنك إخباري متى أنزل؟"
  },
  {
   "tr": "Kayboldum.",
   "en": "I am lost.",
   "de": "Ich habe mich verlaufen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me he extraviado.",
+  "fr": "Je suis perdu.",
+  "ar": "أنا تائه."
  },
  {
   "tr": "Trafik ışıklarında sola dönün.",
   "en": "Turn left at the traffic lights.",
   "de": "Biegen Sie an der Ampel links ab.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Gire a la izquierda en el semáforo.",
+  "fr": "Tournez à gauche aux feux.",
+  "ar": "انعطف يسارا عند إشارة المرور."
  },
  {
   "tr": "On dakikalık bir yürüyüş.",
   "en": "It is a ten-minute walk.",
   "de": "Es sind zehn Minuten zu Fuß.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Son diez minutos a pie.",
+  "fr": "C'est à dix minutes à pied.",
+  "ar": "تبعد عشر دقائق مشيا."
  },
  {
   "tr": "Fişiniz var mı?",
   "en": "Do you have a receipt?",
   "de": "Haben Sie den Kassenbon?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Tiene el tique?",
+  "fr": "Avez-vous le ticket de caisse ?",
+  "ar": "هل معك الإيصال؟"
  },
  {
   "tr": "Soyunma odası nerede?",
   "en": "Where is the fitting room?",
   "de": "Wo ist die Umkleidekabine?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Dónde está el probador?",
+  "fr": "Où est la cabine d'essayage ?",
+  "ar": "أين غرفة القياس؟"
  },
  {
   "tr": "Bu renk sana yakışıyor.",
   "en": "This color suits you.",
   "de": "Diese Farbe steht dir.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Este color te favorece.",
+  "fr": "Cette couleur te va bien.",
+  "ar": "هذا اللون يليق بك."
  },
  {
   "tr": "Fındık alerjim var.",
   "en": "I am allergic to nuts.",
   "de": "Ich bin allergisch gegen Nüsse.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo alergia a los frutos secos.",
+  "fr": "J'ai une allergie aux fruits à coque.",
+  "ar": "أنا أتحسس من المكسرات."
  },
  {
   "tr": "Ben vejetaryenim.",
   "en": "I am a vegetarian.",
   "de": "Ich bin Vegetarier.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No como carne, soy vegetariano.",
+  "fr": "Je suis végétarienne.",
+  "ar": "أنا شخص نباتي."
  },
  {
   "tr": "Menüye bakabilir miyim?",
   "en": "Could I see the menu?",
   "de": "Könnte ich die Speisekarte sehen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría ver la carta?",
+  "fr": "Pourrais-je voir la carte ?",
+  "ar": "هل لي أن أرى القائمة؟"
  },
  {
   "tr": "Orta pişmiş lütfen.",
   "en": "Medium rare, please.",
   "de": "Medium rare, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Poco hecho al punto, por favor.",
+  "fr": "Saignant à point, s'il vous plaît.",
+  "ar": "متوسطة قليلة النضج من فضلك."
  },
  {
   "tr": "Hesap lütfen.",
   "en": "The check, please.",
   "de": "Die Rechnung, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La cuenta, por favor.",
+  "fr": "La note, s'il vous plaît.",
+  "ar": "الحساب من فضلك."
  },
  {
   "tr": "Bu muhteşem tadıyor.",
   "en": "This tastes amazing.",
   "de": "Das schmeckt fantastisch.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Esto sabe de maravilla.",
+  "fr": "C'est un vrai régal.",
+  "ar": "طعم هذا مذهل."
  },
  {
   "tr": "Doydum.",
   "en": "I am full.",
   "de": "Ich bin satt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy que reviento.",
+  "fr": "Je suis repu.",
+  "ar": "امتلأت تماما."
  },
  {
   "tr": "Açlıktan ölüyorum.",
   "en": "I am starving.",
   "de": "Ich verhungere.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy muerto de hambre.",
+  "fr": "J'ai une faim de loup.",
+  "ar": "أنا جائع جدا."
  },
  {
   "tr": "Biraz daha ister misiniz?",
   "en": "Would you like some more?",
   "de": "Möchten Sie noch etwas?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Quiere un poco más?",
+  "fr": "Voulez-vous en reprendre ?",
+  "ar": "هل تريد المزيد؟"
  },
  {
   "tr": "Yeni işin için tebrikler.",
   "en": "Congratulations on your new job.",
   "de": "Glückwunsch zum neuen Job.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Felicidades por el nuevo empleo.",
+  "fr": "Félicitations pour ton nouveau poste.",
+  "ar": "تهانينا على وظيفتك الجديدة."
  },
  {
   "tr": "Yıldönümünüz kutlu olsun!",
   "en": "Happy anniversary!",
   "de": "Alles Gute zum Jahrestag!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Feliz aniversario!",
+  "fr": "Joyeux anniversaire de mariage !",
+  "ar": "ذكرى سنوية سعيدة!"
  },
  {
   "tr": "Başınız sağ olsun.",
   "en": "My condolences.",
   "de": "Mein Beileid.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mi más sentido pésame.",
+  "fr": "Mes sincères condoléances.",
+  "ar": "خالص التعازي."
  },
  {
   "tr": "Mülakatta bol şans.",
   "en": "Good luck with the interview.",
   "de": "Viel Glück beim Vorstellungsgespräch.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mucha suerte en la entrevista.",
+  "fr": "Bonne chance pour l'entretien.",
+  "ar": "بالتوفيق في المقابلة."
  },
  {
   "tr": "Paltonuzu alabilir miyim?",
   "en": "Can I take your coat?",
   "de": "Darf ich Ihnen den Mantel abnehmen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me permite su abrigo?",
+  "fr": "Puis-je prendre votre manteau ?",
+  "ar": "هل يمكنني أخذ معطفك؟"
  },
  {
   "tr": "Lütfen ayakkabılarınızı çıkarın.",
   "en": "Please take off your shoes.",
   "de": "Bitte ziehen Sie die Schuhe aus.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quítense los zapatos, por favor.",
+  "fr": "Veuillez retirer vos chaussures.",
+  "ar": "يرجى خلع أحذيتكم."
  },
  {
   "tr": "Çantama göz kulak olur musunuz?",
   "en": "Could you keep an eye on my bag?",
   "de": "Könnten Sie auf meine Tasche aufpassen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me vigila el bolso un momento?",
+  "fr": "Pourriez-vous garder un œil sur mon sac ?",
+  "ar": "هل يمكنك أن تنتبه لحقيبتي؟"
  },
  {
   "tr": "Adınızı duyamadım.",
   "en": "I did not catch your name.",
   "de": "Ich habe Ihren Namen nicht verstanden.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No he oído bien su nombre.",
+  "fr": "Je n'ai pas entendu votre nom.",
+  "ar": "لم أسمع اسمكم."
  },
  {
   "tr": "Bunu tekrar söyler misiniz?",
   "en": "Could you say that again?",
   "de": "Könnten Sie das noch einmal sagen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Podría repetirlo?",
+  "fr": "Pourriez-vous redire cela ?",
+  "ar": "هل يمكنك قول ذلك مرة أخرى؟"
  },
  {
   "tr": "Anlamadım.",
   "en": "I did not understand.",
   "de": "Ich habe es nicht verstanden.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No lo he entendido.",
+  "fr": "Je n'ai pas compris.",
+  "ar": "لم أفهم الأمر."
  },
  {
   "tr": "İngilizcem pek iyi değil.",
   "en": "My English is not very good.",
   "de": "Mein Englisch ist nicht sehr gut.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mi inglés no es muy bueno.",
+  "fr": "Mon anglais n'est pas très bon.",
+  "ar": "إنجليزيتي ليست جيدة كثيرا."
  },
  {
   "tr": "Çok iyi konuşuyorsunuz.",
   "en": "You speak very well.",
   "de": "Sie sprechen sehr gut.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Habla usted muy bien.",
+  "fr": "Vous parlez très bien.",
+  "ar": "أنت تتحدث بشكل جيد جدا."
  },
  {
   "tr": "Almanca öğreniyorum.",
   "en": "I am learning German.",
   "de": "Ich lerne Deutsch.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Estoy aprendiendo alemán.",
+  "fr": "J'apprends l'allemand.",
+  "ar": "أنا أتعلم الألمانية."
  },
  {
   "tr": "Beklediğimden zor.",
   "en": "It is harder than I expected.",
   "de": "Es ist schwerer, als ich erwartet habe.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Es más difícil de lo que esperaba.",
+  "fr": "C'est plus dur que je ne le pensais.",
+  "ar": "إنه أصعب مما توقعت."
  },
  {
   "tr": "Günde on yeni kelime öğreniyorum.",
   "en": "I learn ten new words a day.",
   "de": "Ich lerne zehn neue Wörter am Tag.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Aprendo diez palabras nuevas al día.",
+  "fr": "J'apprends dix nouveaux mots par jour.",
+  "ar": "أتعلم عشر كلمات جديدة يوميا."
  },
  {
   "tr": "Kelimeleri çabuk unutuyorum.",
   "en": "I forget words quickly.",
   "de": "Ich vergesse Wörter schnell.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Olvido las palabras enseguida.",
+  "fr": "J'oublie vite les mots.",
+  "ar": "أنسى الكلمات بسرعة."
  },
  {
   "tr": "Benden sonra tekrar edin.",
   "en": "Repeat after me.",
   "de": "Sprechen Sie mir nach.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Repitan después de mí.",
+  "fr": "Répétez après moi.",
+  "ar": "رددوا ورائي."
  },
  {
   "tr": "Telaffuzun harika.",
   "en": "Your pronunciation is great.",
   "de": "Deine Aussprache ist großartig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tienes una pronunciación estupenda.",
+  "fr": "Ta prononciation est excellente.",
+  "ar": "نطقك رائع."
  },
  {
   "tr": "Sesli oku.",
   "en": "Read it out loud.",
   "de": "Lies es laut vor.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Léelo en voz alta.",
+  "fr": "Lis-le à voix haute.",
+  "ar": "اقرأه بصوت مرتفع."
  },
  {
   "tr": "Not et.",
   "en": "Write it down.",
   "de": "Schreib es auf.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Anótalo.",
+  "fr": "Note-le.",
+  "ar": "دونه."
  },
  {
   "tr": "Yazımını kontrol et.",
   "en": "Check your spelling.",
   "de": "Überprüfe deine Rechtschreibung.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Revisa la ortografía.",
+  "fr": "Vérifie ton orthographe.",
+  "ar": "راجع إملاءك."
  },
  {
   "tr": "Dersi tekrar edelim.",
   "en": "Let's review the lesson.",
   "de": "Lass uns die Lektion wiederholen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Repasemos la lección.",
+  "fr": "Révisons la leçon.",
+  "ar": "لنراجع الدرس."
  },
  {
   "tr": "Kim ilk gitmek ister?",
   "en": "Who wants to go first?",
   "de": "Wer möchte als Erster?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Quién quiere empezar?",
+  "fr": "Qui veut passer en premier ?",
+  "ar": "من يريد أن يبدأ أولا؟"
  },
  {
   "tr": "Süre doldu.",
   "en": "Time is up.",
   "de": "Die Zeit ist um.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se acabó el tiempo.",
+  "fr": "C'est l'heure, on arrête.",
+  "ar": "انتهى الوقت."
  },
  {
   "tr": "Bu doğru.",
   "en": "That is correct.",
   "de": "Das ist richtig.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Correcto.",
+  "fr": "C'est exact.",
+  "ar": "هذا صحيح."
  },
  {
   "tr": "Pek değil.",
   "en": "Not quite.",
   "de": "Nicht ganz.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No exactamente.",
+  "fr": "Pas tout à fait.",
+  "ar": "ليس تماما."
  },
  {
   "tr": "Aferin!",
   "en": "Well done!",
   "de": "Gut gemacht!",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Muy bien hecho!",
+  "fr": "Très bien joué !",
+  "ar": "أحسنت صنعا!"
  },
  {
   "tr": "Yarın için ödev ne?",
   "en": "What is the homework for tomorrow?",
   "de": "Was ist die Hausaufgabe für morgen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué deberes hay para mañana?",
+  "fr": "Quels sont les devoirs pour demain ?",
+  "ar": "ما واجب الغد؟"
  },
  {
   "tr": "Ders bitti.",
   "en": "Class dismissed.",
   "de": "Der Unterricht ist beendet.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se acabó la clase.",
+  "fr": "Le cours est terminé.",
+  "ar": "انتهى الدرس."
  },
  {
   "tr": "Film saat kaçta başlıyor?",
   "en": "What time does the movie start?",
   "de": "Um wie viel Uhr beginnt der Film?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿A qué hora empieza la película?",
+  "fr": "À quelle heure commence le film ?",
+  "ar": "متى يبدأ الفيلم؟"
  },
  {
   "tr": "İki bilet lütfen.",
   "en": "Two tickets, please.",
   "de": "Zwei Karten, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Dos entradas, por favor.",
+  "fr": "Deux places, s'il vous plaît.",
+  "ar": "تذكرتان من فضلك."
  },
  {
   "tr": "Patlamış mısır istiyorum.",
   "en": "I would like popcorn.",
   "de": "Ich möchte Popcorn.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quiero palomitas.",
+  "fr": "Je voudrais du pop-corn.",
+  "ar": "أريد فشارا."
  },
  {
   "tr": "Film harikaydı.",
   "en": "The movie was fantastic.",
   "de": "Der Film war fantastisch.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La película ha sido fantástica.",
+  "fr": "Le film était formidable.",
+  "ar": "كان الفيلم رائعا."
  },
  {
   "tr": "Spoiler yok lütfen.",
   "en": "No spoilers, please.",
   "de": "Keine Spoiler, bitte.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Sin destripar el final, por favor.",
+  "fr": "Pas de spoilers, s'il te plaît.",
+  "ar": "لا تحرق الأحداث من فضلك."
  },
  {
   "tr": "Ne tür müzik seversin?",
   "en": "What kind of music do you like?",
   "de": "Welche Art von Musik magst du?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué música te gusta?",
+  "fr": "Quel genre de musique aimes-tu ?",
+  "ar": "أي نوع من الموسيقى تحب؟"
  },
  {
   "tr": "Sesi aç.",
   "en": "Turn up the volume.",
   "de": "Mach lauter.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Sube el volumen.",
+  "fr": "Monte le son.",
+  "ar": "ارفع الصوت."
  },
  {
   "tr": "Gitar çalabilir misin?",
   "en": "Can you play the guitar?",
   "de": "Kannst du Gitarre spielen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Sabes tocar la guitarra?",
+  "fr": "Tu sais jouer de la guitare ?",
+  "ar": "هل تعرف العزف على الغيتار؟"
  },
  {
   "tr": "Dışarıda sağanak yağış var.",
   "en": "It is pouring outside.",
   "de": "Draußen schüttet es.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Está diluviando fuera.",
+  "fr": "Il pleut à verse dehors.",
+  "ar": "المطر ينهمر في الخارج."
  },
  {
   "tr": "Bugün hava buz gibi.",
   "en": "It is freezing today.",
   "de": "Heute ist es eiskalt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hoy hace un frío tremendo.",
+  "fr": "Il fait un froid glacial aujourd'hui.",
+  "ar": "الجو متجمد اليوم."
  },
  {
   "tr": "Güneş parlıyor.",
   "en": "The sun is shining.",
   "de": "Die Sonne scheint.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "El sol brilla.",
+  "fr": "Le soleil brille.",
+  "ar": "الشمس ساطعة."
  },
  {
   "tr": "Biraz temiz havaya ihtiyacım var.",
   "en": "I need some fresh air.",
   "de": "Ich brauche frische Luft.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesito un poco de aire fresco.",
+  "fr": "J'ai besoin de prendre l'air.",
+  "ar": "أحتاج إلى بعض الهواء النقي."
  },
  {
   "tr": "Seni alırım.",
   "en": "I will pick you up.",
   "de": "Ich hole dich ab.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Pasaré a recogerte.",
+  "fr": "Je passerai te prendre.",
+  "ar": "سأمر لأقلك."
  },
  {
   "tr": "İptal etmek zorundayım.",
   "en": "I have to cancel.",
   "de": "Ich muss absagen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo que anularlo.",
+  "fr": "Je suis obligé d'annuler.",
+  "ar": "أنا مضطر إلى الإلغاء."
  },
  {
   "tr": "Zamanın nasıl geçtiğini anlamadım.",
   "en": "I lost track of time.",
   "de": "Ich habe die Zeit vergessen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se me ha pasado el tiempo volando.",
+  "fr": "Je n'ai pas vu le temps passer.",
+  "ar": "لم أشعر بمرور الوقت."
  },
  {
   "tr": "Uzun zamandır görüşemedik.",
   "en": "Long time no see.",
   "de": "Lange nicht gesehen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Cuánto tiempo!",
+  "fr": "Ça fait un bail !",
+  "ar": "مضى وقت طويل لم نلتق!"
  },
  {
   "tr": "Sana anlatacak çok şeyim var.",
   "en": "I have so much to tell you.",
   "de": "Ich habe dir so viel zu erzählen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo tantas cosas que contarte.",
+  "fr": "J'ai tellement de choses à te raconter.",
+  "ar": "لدي الكثير لأحكيه لك."
  },
  {
   "tr": "Neler yapıyorsun?",
   "en": "What have you been up to?",
   "de": "Was hast du so gemacht?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Qué has estado haciendo?",
+  "fr": "Qu'est-ce que tu deviens ?",
+  "ar": "ماذا كنت تفعل طوال هذه المدة؟"
  },
  {
   "tr": "Kendine iyi bak.",
   "en": "Take care of yourself.",
   "de": "Pass auf dich auf.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Cuídate mucho.",
+  "fr": "Prends bien soin de toi.",
+  "ar": "انتبه لنفسك."
  },
  {
   "tr": "Sonra konuşuruz.",
   "en": "Talk to you later.",
   "de": "Wir sprechen später.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hablamos luego.",
+  "fr": "On se reparle plus tard.",
+  "ar": "نتحدث لاحقا."
  },
  {
   "tr": "suç ortağı",
@@ -89104,229 +90203,343 @@
   "tr": "Biraz kilo vermem gerek.",
   "en": "I need to lose some weight.",
   "de": "Ich muss etwas abnehmen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesito adelgazar un poco.",
+  "fr": "J'ai besoin de perdre un peu de poids.",
+  "ar": "أحتاج إلى إنقاص بعض وزني."
  },
  {
   "tr": "Haftada üç kez spor salonuna giderim.",
   "en": "I go to the gym three times a week.",
   "de": "Ich gehe dreimal die Woche ins Fitnessstudio.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Voy al gimnasio tres veces por semana.",
+  "fr": "Je vais à la salle trois fois par semaine.",
+  "ar": "أذهب إلى النادي ثلاث مرات أسبوعيا."
  },
  {
   "tr": "Bana katılmak ister misin?",
   "en": "Do you want to join me?",
   "de": "Willst du mitkommen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Quieres acompañarme?",
+  "fr": "Tu veux te joindre à moi ?",
+  "ar": "هل تريد أن تنضم إلي؟"
  },
  {
   "tr": "Bileğimi burktum.",
   "en": "I sprained my ankle.",
   "de": "Ich habe mir den Knöchel verstaucht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me he hecho un esguince de tobillo.",
+  "fr": "Je me suis foulé la cheville.",
+  "ar": "التوى كاحلي."
  },
  {
   "tr": "Parmağımı kestim.",
   "en": "I cut my finger.",
   "de": "Ich habe mir in den Finger geschnitten.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me he cortado el dedo.",
+  "fr": "Je me suis coupé le doigt.",
+  "ar": "جرحت إصبعي."
  },
  {
   "tr": "Yemeklerden sonra iki hap alın.",
   "en": "Take two pills after meals.",
   "de": "Nehmen Sie nach den Mahlzeiten zwei Tabletten.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tome dos pastillas después de las comidas.",
+  "fr": "Prenez deux cachets après les repas.",
+  "ar": "تناول حبتين بعد الوجبات."
  },
  {
   "tr": "Burnum akıyor.",
   "en": "I have a runny nose.",
   "de": "Meine Nase läuft.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me gotea la nariz.",
+  "fr": "J'ai le nez qui coule.",
+  "ar": "أنفي يسيل."
  },
  {
   "tr": "Sanırım grip oldum.",
   "en": "I think I caught the flu.",
   "de": "Ich glaube, ich habe die Grippe.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Creo que he pillado la gripe.",
+  "fr": "Je crois que j'ai attrapé la grippe.",
+  "ar": "أظن أنني أصبت بالإنفلونزا."
  },
  {
   "tr": "Bol sıvı için.",
   "en": "Drink plenty of fluids.",
   "de": "Trinken Sie viel Flüssigkeit.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Beba mucho líquido.",
+  "fr": "Buvez beaucoup de liquides.",
+  "ar": "أكثر من شرب السوائل."
  },
  {
   "tr": "Bir uzmana görünmem gerek.",
   "en": "I need to see a specialist.",
   "de": "Ich muss zu einem Facharzt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Necesito ver a un especialista.",
+  "fr": "Il faut que je consulte un spécialiste.",
+  "ar": "أحتاج إلى مراجعة أخصائي."
  },
  {
   "tr": "Saat dokuzda randevum var.",
   "en": "I have an appointment at nine.",
   "de": "Ich habe um neun Uhr einen Termin.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo cita a las nueve.",
+  "fr": "J'ai rendez-vous à neuf heures.",
+  "ar": "لدي موعد في التاسعة."
  },
  {
   "tr": "Doktor ne zaman müsait?",
   "en": "When is the doctor available?",
   "de": "Wann ist der Arzt erreichbar?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuándo puede atenderme el médico?",
+  "fr": "Quand le médecin est-il disponible ?",
+  "ar": "متى يكون الطبيب متاحا؟"
  },
  {
   "tr": "Musluk damlatıyor.",
   "en": "The tap is leaking.",
   "de": "Der Wasserhahn tropft.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "El grifo gotea.",
+  "fr": "Le robinet fuit.",
+  "ar": "الصنبور يقطر."
  },
  {
   "tr": "Isıtma çalışmıyor.",
   "en": "The heating does not work.",
   "de": "Die Heizung funktioniert nicht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La calefacción no funciona.",
+  "fr": "Le chauffage ne marche pas.",
+  "ar": "التدفئة لا تعمل."
  },
  {
   "tr": "Müziği kısar mısın?",
   "en": "Could you turn down the music?",
   "de": "Könntest du die Musik leiser machen?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Puedes poner la música más baja?",
+  "fr": "Peux-tu mettre la musique moins fort ?",
+  "ar": "هل يمكنك تخفيض صوت الموسيقى؟"
  },
  {
   "tr": "Çamaşır yıkamam gerek.",
   "en": "I need to do the laundry.",
   "de": "Ich muss Wäsche waschen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Tengo que poner la lavadora.",
+  "fr": "Je dois faire la lessive.",
+  "ar": "علي أن أغسل الملابس."
  },
  {
   "tr": "Bulaşıkları kim yıkayacak?",
   "en": "Who will do the dishes?",
   "de": "Wer spült das Geschirr?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Quién va a fregar los platos?",
+  "fr": "Qui va faire la vaisselle ?",
+  "ar": "من سيغسل الأطباق؟"
  },
  {
   "tr": "Çöpü çıkar lütfen.",
   "en": "Take out the trash, please.",
   "de": "Bring bitte den Müll raus.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Saca la basura, por favor.",
+  "fr": "Sors les poubelles, s'il te plaît.",
+  "ar": "أخرج القمامة من فضلك."
  },
  {
   "tr": "Kapıyı kilitlemeyi unutma.",
   "en": "Don't forget to lock the door.",
   "de": "Vergiss nicht, die Tür abzuschließen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "No olvides echar la llave.",
+  "fr": "N'oublie pas de verrouiller la porte.",
+  "ar": "لا تنس إقفال الباب بالمفتاح."
  },
  {
   "tr": "Uyan, geç oldu.",
   "en": "Wake up, it is late.",
   "de": "Wach auf, es ist spät.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Despierta, que es tarde.",
+  "fr": "Réveille-toi, il est tard.",
+  "ar": "استيقظ، لقد تأخر الوقت."
  },
  {
   "tr": "Uyuyakaldım.",
   "en": "I overslept.",
   "de": "Ich habe verschlafen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me he quedado dormido.",
+  "fr": "Je ne me suis pas réveillé à temps.",
+  "ar": "غلبني النوم وتأخرت."
  },
  {
   "tr": "Kabus gördüm.",
   "en": "I had a nightmare.",
   "de": "Ich hatte einen Albtraum.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "He tenido una pesadilla.",
+  "fr": "J'ai fait un cauchemar.",
+  "ar": "رأيت كابوسا."
  },
  {
   "tr": "Yatmaya gidiyorum.",
   "en": "I am going to bed.",
   "de": "Ich gehe ins Bett.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Me voy a acostar.",
+  "fr": "Je vais au lit.",
+  "ar": "سآوي إلى الفراش."
  },
  {
   "tr": "Hadi pizza sipariş edelim.",
   "en": "Let's order a pizza.",
   "de": "Lass uns eine Pizza bestellen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¡Pidamos una pizza!",
+  "fr": "Commandons une pizza !",
+  "ar": "هيا نطلب بيتزا!"
  },
  {
   "tr": "Teslimat ne kadar sürüyor?",
   "en": "How long is the delivery?",
   "de": "Wie lange dauert die Lieferung?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Cuánto tarda el reparto?",
+  "fr": "Combien de temps prend la livraison ?",
+  "ar": "كم يستغرق التوصيل؟"
  },
  {
   "tr": "Siparişiniz yolda.",
   "en": "Your order is on its way.",
   "de": "Ihre Bestellung ist unterwegs.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Su pedido está en camino.",
+  "fr": "Votre commande est en route.",
+  "ar": "طلبك في الطريق."
  },
  {
   "tr": "Paketim gelmedi.",
   "en": "My package has not arrived.",
   "de": "Mein Paket ist nicht angekommen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Mi paquete no ha llegado.",
+  "fr": "Mon colis n'est pas arrivé.",
+  "ar": "لم يصل طردي."
  },
  {
   "tr": "Müdürle görüşmek istiyorum.",
   "en": "I would like to speak to the manager.",
   "de": "Ich möchte mit dem Geschäftsführer sprechen.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quisiera hablar con el encargado.",
+  "fr": "Je voudrais parler au responsable.",
+  "ar": "أود التحدث إلى المدير."
  },
  {
   "tr": "Şikayette bulunmak istiyorum.",
   "en": "I want to file a complaint.",
   "de": "Ich möchte mich beschweren.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Quiero presentar una reclamación.",
+  "fr": "Je veux déposer une plainte.",
+  "ar": "أريد رفع شكوى."
  },
  {
   "tr": "Paranızı iade edeceğiz.",
   "en": "We will refund your money.",
   "de": "Wir erstatten Ihnen das Geld.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Le devolveremos el dinero.",
+  "fr": "Nous vous rembourserons.",
+  "ar": "سنعيد لك مالك."
  },
  {
   "tr": "Lütfen mesaj bırakın.",
   "en": "Please leave a message.",
   "de": "Bitte hinterlassen Sie eine Nachricht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Deje un mensaje, por favor.",
+  "fr": "Veuillez laisser un message.",
+  "ar": "يرجى ترك رسالة."
  },
  {
   "tr": "Yanlış numara.",
   "en": "You have the wrong number.",
   "de": "Sie haben sich verwählt.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Se ha equivocado de número.",
+  "fr": "Vous avez le mauvais numéro.",
+  "ar": "اتصلت برقم خاطئ."
  },
  {
   "tr": "Beni duyabiliyor musun?",
   "en": "Can you hear me?",
   "de": "Kannst du mich hören?",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "¿Me oyes?",
+  "fr": "Tu m'entends ?",
+  "ar": "هل تسمعني؟"
  },
  {
   "tr": "Seni hemen geri arayacağım.",
   "en": "I will call you right back.",
   "de": "Ich rufe dich gleich zurück.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Ahora mismo te llamo.",
+  "fr": "Je te rappelle tout de suite.",
+  "ar": "سأتصل بك حالا."
  },
  {
   "tr": "Bu akşam görüntülü konuşalım.",
   "en": "Let's video call tonight.",
   "de": "Lass uns heute Abend videotelefonieren.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Hagamos una videollamada esta noche.",
+  "fr": "Faisons un appel vidéo ce soir.",
+  "ar": "لنجر مكالمة فيديو الليلة."
  },
  {
   "tr": "Web sitesi yüklenmiyor.",
   "en": "The website is not loading.",
   "de": "Die Website lädt nicht.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "La página web no carga.",
+  "fr": "Le site ne se charge pas.",
+  "ar": "الموقع لا يفتح."
  },
  {
   "tr": "Önce uygulamayı güncelle.",
   "en": "Update the app first.",
   "de": "Aktualisiere zuerst die App.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Primero actualiza la aplicación.",
+  "fr": "Mets d'abord l'application à jour.",
+  "ar": "حدث التطبيق أولا."
  },
  {
   "tr": "Çalışmanı sık sık kaydet.",
   "en": "Save your work often.",
   "de": "Speichere deine Arbeit oft.",
-  "level": "DAILY"
+  "level": "DAILY",
+  "es": "Guarda tu trabajo a menudo.",
+  "fr": "Enregistre souvent ton travail.",
+  "ar": "احفظ عملك باستمرار."
  },
  {
   "tr": "kitabevi",

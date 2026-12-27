@@ -1,0 +1,252 @@
+4804|¿Me puede sujetar esto?|Tu peux me tenir ça ?|هل يمكنك أن تمسك هذا لي؟
+4805|¿Puedes vigilar mi bolso?|Tu peux surveiller mon sac ?|هل يمكنك مراقبة حقيبتي؟
+4806|¿Le importa que me siente aquí?|Ça vous dérange si je m'assois ici ?|هل تمانع أن أجلس هنا؟
+4807|¿Le importaría abrir la ventana?|Cela vous dérangerait d'ouvrir la fenêtre ?|هل تمانع فتح النافذة؟
+4808|¿Me prestas un cargador?|Je peux emprunter un chargeur ?|هل يمكنني استعارة شاحن؟
+4809|Se me ha acabado la batería del móvil.|Mon téléphone n'a plus de batterie.|نفد شحن هاتفي.
+4810|El internet va muy lento.|La connexion Internet est très lente.|الإنترنت بطيء جدا.
+4811|No puedo abrir el archivo.|Je n'arrive pas à ouvrir le fichier.|لا أستطيع فتح الملف.
+4812|¿Puedes mandarlo por correo?|Tu peux l'envoyer par e-mail ?|هل يمكنك إرساله بالبريد الإلكتروني؟
+4813|Luego te escribo.|Je t'écrirai plus tard.|سأراسلك لاحقا.
+4814|No recibí tu mensaje.|Je n'ai pas reçu ton message.|لم تصلني رسالتك.
+4815|Llámame, por favor.|Rappelle-moi, s'il te plaît.|عاود الاتصال بي من فضلك.
+4816|No te oigo bien.|Je ne t'entends pas bien.|لا أسمعك جيدا.
+4817|¿Puedes esperar en línea?|Tu peux patienter en ligne ?|هل يمكنك البقاء على الخط؟
+4818|Estemos en contacto.|Restons en lien.|لنبق على تواصل دائم.
+4819|No te olvides de llamarme.|N'oublie pas de m'appeler.|لا تنس أن تتصل بي.
+4820|Acuérdate de cerrar la puerta con llave.|Pense à fermer la porte à clé.|تذكر أن تقفل الباب.
+4821|Asegúrate de apagar las luces.|N'oublie pas d'éteindre les lumières.|تأكد من إطفاء الأنوار.
+4822|Volveré pronto.|Je reviens bientôt.|سأعود قريبا.
+4823|Nos vemos en un rato.|À tout à l'heure.|أراك بعد قليل.
+4824|Que tengas un buen vuelo.|Bon vol.|رحلة طيران موفقة.
+4825|¡Bienvenido a casa!|Bienvenue à la maison !|أهلا بعودتك إلى البيت!
+4826|¡Enhorabuena por tu nuevo trabajo!|Félicitations pour ton nouveau travail !|مبروك على عملك الجديد!
+4827|Estoy muy orgulloso de ti.|Je suis tellement fier de toi.|أنا فخور بك جدا.
+4828|Te lo mereces.|Tu le mérites.|أنت تستحق ذلك.
+4829|¡Anímate!|Courage !|ابتهج!
+4830|Todo mejorará.|Ça ira mieux.|ستتحسن الأمور.
+4831|Aquí me tienes.|Je suis là pour toi.|أنا هنا من أجلك.
+4832|No te rindas.|N'abandonne pas.|لا تيأس.
+4833|Tú puedes.|Tu peux le faire.|أنت تستطيع فعلها.
+4834|Me enorgullece ser tu amigo.|Je suis fier d'être ton ami.|أنا فخور بكوني صديقك.
+4835|¿Me indica cómo llegar al parque?|Pouvez-vous m'indiquer le chemin du parc ?|هل يمكنك أن تدلني على طريق الحديقة؟
+4836|¿Se puede ir andando a la estación?|La gare est-elle accessible à pied ?|هل المحطة على مسافة يمكن مشيها؟
+4837|¿Me pone un vaso de agua, por favor?|Puis-je avoir un verre d'eau, s'il vous plaît ?|هل يمكنني الحصول على كوب ماء من فضلك؟
+4838|Quisiera cancelar mi reserva.|Je voudrais annuler ma réservation.|أريد إلغاء حجزي.
+4839|¿Hay alguna farmacia de guardia?|Y a-t-il une pharmacie ouverte la nuit ?|هل توجد صيدلية مفتوحة ليلا؟
+4840|¿Puede recomendarme un buen médico?|Pouvez-vous me conseiller un bon médecin ?|هل يمكنك أن تنصحني بطبيب جيد؟
+4841|Han cancelado mi vuelo.|Mon vol a été annulé.|ألغيت رحلتي الجوية.
+4842|¿Dónde recojo el equipaje?|Où dois-je récupérer mes bagages ?|من أين أستلم أمتعتي؟
+4843|No tengo nada que declarar.|Je n'ai rien à déclarer.|ليس لدي ما أصرح به.
+4844|¿Cuánto tiempo se va a quedar?|Combien de temps restez-vous ?|كم ستمكث؟
+4845|¿Cuál es el motivo de su visita?|Quel est le but de votre visite ?|ما الغرض من زيارتك؟
+4846|¿Dónde puedo conseguir una tarjeta SIM?|Où puis-je acheter une carte SIM ?|من أين أحصل على شريحة هاتف؟
+4847|¿Se puede beber el agua del grifo?|L'eau du robinet est-elle potable ?|هل ماء الصنبور صالح للشرب؟
+4848|¿Qué me recomienda ver aquí?|Que me conseillez-vous de voir ici ?|ماذا تنصحني أن أشاهد هنا؟
+4849|Quisiera reservar mesa para esta noche.|Je voudrais réserver une table pour ce soir.|أريد حجز طاولة لهذه الليلة.
+4850|La habitación está demasiado caliente.|Il fait trop chaud dans la chambre.|الغرفة حارة جدا.
+4851|¿Me da una manta más?|Puis-je avoir une couverture supplémentaire ?|هل يمكنني الحصول على بطانية إضافية؟
+4852|¿Hay servicio de lavandería?|Y a-t-il un service de blanchisserie ?|هل توجد خدمة غسيل الملابس؟
+4853|¿Cómo llego a la playa?|Comment aller à la plage ?|كيف أصل إلى الشاطئ؟
+4854|¿Puede tomarnos nota ahora?|Pouvez-vous prendre notre commande maintenant ?|هل يمكنك أخذ طلبنا الآن؟
+4855|¡Está riquísimo!|C'est délicieux !|هذا لذيذ للغاية!
+4856|¿Me das la receta?|Je peux avoir la recette ?|هل يمكنني الحصول على الوصفة؟
+4857|Estoy lleno, gracias.|J'ai assez mangé, merci.|شبعت، شكرا لك.
+4858|Hasta la próxima.|À la prochaine.|أراك في المرة القادمة.
+7861|¿Me rellena el vaso?|Puis-je avoir une autre tournée ?|هل يمكنني الحصول على واحد آخر؟
+7862|La quiero al punto, por favor.|À point, s'il vous plaît.|أريدها متوسطة النضج من فضلك.
+7863|¿Lleva frutos secos este plato?|Ce plat contient-il des noix ?|هل يحتوي هذا الطبق على مكسرات؟
+7864|Solo estamos mirando, gracias.|Nous regardons seulement, merci.|نحن نتفرج فقط، شكرا.
+7865|¿Tiene esto en una talla más grande?|Vous l'avez en plus grand ?|هل لديكم مقاس أكبر من هذا؟
+7866|¿Puedo probarme esto?|Je peux essayer ça ?|هل يمكنني قياس هذا؟
+7867|No me vale.|Ce n'est pas à ma taille.|لم يناسبني.
+7868|¿Tiene esto algún descuento?|Y a-t-il une remise sur cet article ?|هل على هذا خصم؟
+7869|Me gustaría devolver esto.|J'aimerais rapporter cet article.|أود إرجاع هذا المنتج.
+7870|¿Reparten en mi dirección?|Livrez-vous à mon adresse ?|هل توصلون إلى عنواني؟
+7871|Tengo una reserva a nombre de Yilmaz.|J'ai une réservation au nom de Yilmaz.|لدي حجز باسم يلماز.
+7872|¿Podrían despertarme a las siete?|Pourriez-vous me réveiller à sept heures ?|هل يمكنكم إيقاظي الساعة السابعة؟
+7873|El aire acondicionado está estropeado.|Le climatiseur est en panne.|مكيف الهواء معطل.
+7874|¿Cómo se va a la estación?|Comment je fais pour aller à la gare ?|كيف أذهب إلى المحطة؟
+7875|¿Qué autobús va al aeropuerto?|Quel bus va à l'aéroport ?|أي حافلة تذهب إلى المطار؟
+7876|¿Para este tren en Ankara?|Ce train s'arrête-t-il à Ankara ?|هل يتوقف هذا القطار في أنقرة؟
+7877|Me parece que estoy perdido.|Il me semble que je me suis égaré.|يبدو أنني ضعت.
+7878|¿Podría indicármelo en el plano?|Pourriez-vous me l'indiquer sur le plan ?|هل يمكنك أن ترشدني على الخريطة؟
+7879|Mi equipaje no ha llegado.|Mes bagages ne sont pas arrivés.|لم تصل أمتعتي.
+7880|¿A qué hora cierra el museo?|À quelle heure ferme le musée ?|متى يغلق المتحف؟
+7881|Tengo alergia a la penicilina.|J'ai une allergie à la pénicilline.|أنا أتحسس من البنسلين.
+7882|¿Desde cuándo tiene estos síntomas?|Depuis quand avez-vous ces symptômes ?|منذ متى تعاني من هذه الأعراض؟
+7883|Tómelo dos veces al día después de comer.|Prenez ceci deux fois par jour après les repas.|تناول هذا مرتين يوميا بعد الأكل.
+7884|¿Podría hablar más lento?|Pourriez-vous ralentir un peu ?|هل يمكنك أن تتكلم بتمهل؟
+7885|No he pillado eso.|Je n'ai pas compris ce passage.|لم أفهم ذلك.
+7886|¿Qué quiere decir esta palabra?|Que veut dire ce mot ?|ما معنى هذه الكلمة؟
+7887|¿Podría deletrearlo, por favor?|Pourriez-vous l'épeler, s'il vous plaît ?|هل يمكنك تهجئته من فضلك؟
+7888|Espera un segundo.|Attends une seconde.|انتظر ثانية.
+7889|Luego te devuelvo la llamada.|Je vous rappelle.|سأتصل بك لاحقا.
+7890|¿Puedo dejar un recado?|Puis-je laisser un message ?|هل يمكنني ترك رسالة؟
+7891|¿Hay wifi aquí?|Il y a du Wi-Fi ici ?|هل يوجد واي فاي هنا؟
+7892|La conexión va muy lenta.|La connexion est très lente.|الاتصال بطيء جدا.
+7893|He olvidado mi contraseña.|J'ai oublié mon mot de passe.|نسيت كلمة المرور.
+7894|Nos vemos en la entrada.|Retrouvons-nous à l'entrée.|لنلتق عند المدخل.
+7895|¿Estás libre este fin de semana?|Tu es libre ce week-end ?|هل أنت متفرغ نهاية هذا الأسبوع؟
+7896|Voy un poco tarde.|Je suis un peu en retard.|سأتأخر قليلا.
+7897|Perdón por hacerte esperar.|Désolé de t'avoir fait attendre.|آسف لأنني جعلتك تنتظر.
+7898|Ya voy de camino.|J'arrive.|أنا قادم في الطريق.
+7899|Pago yo.|C'est ma tournée.|الحساب علي.
+7900|Te acompaño en el sentimiento.|Je suis désolé pour ta perte.|البقاء لله.
+7901|Que te recuperes pronto.|Remets-toi vite.|أتمنى لك الشفاء العاجل.
+7902|Suerte en el examen.|Bonne chance pour l'examen.|بالتوفيق في الامتحان.
+7903|¡Feliz cumpleaños a ti!|Joyeux anniversaire à toi !|كل عام وأنت بخير!
+7904|Sírvete.|Sers-toi.|تفضل وخذ بنفسك.
+7905|Ya no puedo más, gracias.|Je suis rassasié, merci.|اكتفيت، شكرا.
+7906|Ha sido un placer conocerte.|Ravi d'avoir fait ta connaissance.|سعدت بالتعرف عليك.
+7907|¿En qué trabajas?|Quel métier fais-tu ?|ما مهنتك؟
+7908|¿De dónde eres originalmente?|Tu es d'où à l'origine ?|من أين أنت في الأصل؟
+7909|¿Tienes algún hermano?|As-tu des frères ou des sœurs ?|هل عندك إخوة؟
+7910|¿Cuáles son tus aficiones?|Quels sont tes passe-temps ?|ما هي هواياتك؟
+7911|¿En qué andas?|Tu fabriques quoi ?|بم أنت مشغول؟
+7912|Tengo muchas cosas entre manos.|J'ai du pain sur la planche.|لدي أعباء كثيرة.
+7913|¿Me echas una mano?|Tu peux me donner un coup de main ?|هل تمد لي يد العون؟
+7914|¿Podrías hacerme un favor?|Pourrais-tu me rendre un service ?|هل يمكنك أن تخدمني خدمة؟
+7915|Muchísimas gracias por tu ayuda.|Merci beaucoup pour ton aide.|شكرا جزيلا على مساعدتك.
+7916|Te lo agradezco.|Je t'en suis reconnaissant.|أنا ممتن لك.
+7917|Perdón, ¿me deja pasar?|Pardon, je peux passer ?|عفوا، هل يمكنني المرور؟
+7918|Perdone.|Je vous demande pardon.|معذرة.
+7919|¿Cómo dice?|Pardon, vous disiez ?|عفوا، ماذا قلت؟
+7920|No quería decir eso.|Ce n'est pas ce que je voulais dire.|لم أقصد ذلك.
+7921|Estoy totalmente de acuerdo contigo.|Je suis tout à fait d'accord avec toi.|أوافقك الرأي تماما.
+7922|No estoy muy convencido.|Je n'en suis pas si sûr.|لست واثقا من ذلك.
+7923|Ahí tienes razón.|Là, tu marques un point.|معك حق في هذه.
+7924|Depende.|Ça dépend.|يعتمد على الظروف.
+7925|¡Ni hablar!|Pas possible !|مستحيل!
+7926|Debes de estar de broma.|Tu plaisantes, j'espère.|لا بد أنك تمزح.
+7927|No le des más vueltas.|Ne t'en fais pas pour ça.|لا تشغل بالك بهذا.
+7928|Es largo de contar.|Ce serait long à expliquer.|شرحها يطول.
+7929|¡Qué casualidad!|Quelle coïncidence !|يا لها من صدفة!
+7930|Tengo muchísimas ganas.|J'ai vraiment hâte d'y être.|أنا أتطلع إلى ذلك بشوق.
+7931|¡Me muero de ganas!|J'ai trop hâte !|لا أطيق الانتظار!
+7932|Hoy estoy agotado.|Je suis crevé aujourd'hui.|أنا منهك اليوم.
+7933|Me vendría bien dormir.|Un peu de sommeil me ferait du bien.|أنا بحاجة إلى قسط من النوم.
+7934|¡Me muero de hambre!|Je meurs de faim !|أكاد أموت جوعا!
+7935|Me muero por un café.|Je rêve d'un café.|أتحرق شوقا لفنجان قهوة.
+7936|Hace un frío que pela.|On gèle dehors.|البرد قارس بالخارج.
+7937|Hoy hace un calor sofocante.|Il fait une chaleur étouffante aujourd'hui.|الحر شديد اليوم.
+7938|Parece que se avecina lluvia.|On dirait que la pluie arrive.|يبدو أن المطر قادم.
+7939|¿Cuál es el pronóstico para mañana?|Que dit la météo pour demain ?|ماذا تقول النشرة الجوية للغد؟
+7940|Estoy juntando dinero para un viaje.|Je mets de l'argent de côté pour un voyage.|أنا أوفر المال للسفر.
+7941|Estoy a dieta.|Je suis au régime.|أنا أتبع حمية.
+7942|Hago ejercicio tres veces por semana.|Je fais du sport trois fois par semaine.|أتمرن ثلاث مرات في الأسبوع.
+7943|Estoy aprendiendo cocina.|J'apprends à faire la cuisine.|أنا أتعلم فن الطهي.
+7944|Me estoy acostumbrando.|Je commence à m'y habituer.|بدأت أتعود على الأمر.
+7945|Soy nuevo por aquí.|Je viens d'arriver ici.|أنا جديد في هذا المكان.
+7946|Poneos cómodos, por favor.|Mettez-vous à l'aise, je vous en prie.|تفضلوا بالراحة.
+7947|¿Te molesta si abro la ventana?|Ça te dérange si j'ouvre la fenêtre ?|هل يزعجك أن أفتح النافذة؟
+7948|¿Te importaría bajar la música?|Tu veux bien baisser la musique ?|هلا خفضت صوت الموسيقى؟
+7949|Eso no es asunto tuyo.|Ça ne te regarde pas.|هذا ليس من شأنك.
+7950|He cambiado de opinión.|J'ai changé d'avis.|لقد غيرت رأيي.
+7951|Que yo sepa, empieza a las nueve.|Autant que je sache, ça commence à neuf heures.|حسب علمي، يبدأ في التاسعة.
+7952|Avísame si cambia algo.|Préviens-moi s'il y a du changement.|أعلمني إن تغير شيء.
+7953|Cruzaré los dedos.|Je croiserai les doigts.|سأدعو لك بالتوفيق.
+7954|Me alegro de volver a verte.|Content de te revoir.|سعيد برؤيتك مجددا.
+7955|Saludos a tu familia.|Le bonjour à ta famille.|سلم لي على أهلك.
+7956|Conduce con cuidado.|Sois prudent au volant.|قد بحذر.
+7957|Escríbeme cuando llegues a casa.|Envoie-moi un message quand tu arrives chez toi.|راسلني عند وصولك إلى البيت.
+7958|Que duermas bien.|Dors bien.|نوما هنيئا.
+8923|¿Podríamos cambiar la fecha de la reunión?|Pourrions-nous déplacer la réunion ?|هل يمكننا تغيير موعد الاجتماع؟
+8924|Te enviaré el informe antes del mediodía.|Je t'enverrai le rapport avant midi.|سأرسل لك التقرير قبل الظهر.
+8925|Ya te diré algo sobre eso.|Je vous redirai cela plus tard.|سأعود إليك بخصوص هذا.
+8926|¿Podemos hablar en privado?|On peut parler en privé ?|هل يمكننا التحدث على انفراد؟
+8927|Me temo que no podré asistir.|Je crains de ne pas pouvoir venir.|أخشى أنني لن أستطيع الحضور.
+8928|¿Quién es el responsable aquí?|Qui est le responsable ici ?|من المسؤول هنا؟
+8929|Rellene este formulario, por favor.|Veuillez remplir ce formulaire.|يرجى تعبئة هذا النموذج.
+8930|Me gustaría abrir una cuenta.|J'aimerais ouvrir un compte bancaire.|أود فتح حساب مصرفي.
+8931|Necesito sacar algo de efectivo.|J'ai besoin de retirer du liquide.|أحتاج إلى سحب بعض النقود.
+8932|Me gustaría mandar este paquete.|J'aimerais expédier ce colis.|أود إرسال هذه الرزمة.
+8933|¿Me da un sello, por favor?|Puis-je avoir un timbre, s'il vous plaît ?|هل يمكنني الحصول على طابع من فضلك؟
+8934|Quisiera cortarme el pelo.|Je voudrais une coupe de cheveux.|أريد قص شعري.
+8935|Solo las puntas, por favor.|Juste les pointes, s'il vous plaît.|قص الأطراف فقط من فضلك.
+8936|¿Cuánto es la cuota mensual?|Combien coûte l'abonnement mensuel ?|كم الاشتراك الشهري؟
+8937|¿Dónde están los vestuarios?|Où sont les vestiaires ?|أين غرف تبديل الملابس؟
+8938|Mi portátil no se enciende.|Mon ordinateur portable ne s'allume pas.|حاسوبي المحمول لا يشتغل.
+8939|¿Has probado a apagarlo y encenderlo?|Tu as essayé de l'éteindre et de le rallumer ?|هل جربت إطفاءه وتشغيله من جديد؟
+8940|La pantalla está rota.|L'écran est fissuré.|الشاشة مشروخة.
+8941|¿Sigue disponible el piso?|L'appartement est-il toujours libre ?|هل الشقة ما زالت متاحة؟
+8942|¿Cuánto es el alquiler?|À combien s'élève le loyer ?|كم الإيجار؟
+8943|¿Están incluidos los gastos?|Les charges sont-elles comprises ?|هل الفواتير مشمولة؟
+8944|Los vecinos hacen mucho ruido.|Les voisins sont très bruyants.|الجيران مزعجون جدا.
+8945|¿Podrían bajar la voz, por favor?|Pourriez-vous faire moins de bruit, s'il vous plaît ?|هل يمكنكم خفض أصواتكم من فضلكم؟
+8946|Lo siento, ha sido culpa mía.|Je suis navré, c'était ma faute.|أنا آسف، كان الخطأ مني.
+8947|Le pido disculpas por el retraso.|Je vous prie d'excuser ce retard.|أعتذر عن التأخير.
+8948|Quisiera poner una queja.|Je voudrais faire une réclamation.|أود تقديم شكوى.
+8949|Esto no es lo que he pedido.|Ce n'est pas ce que j'ai commandé.|ليس هذا ما طلبته.
+8950|¿Me pueden devolver el dinero?|Puis-je être remboursé ?|هل يمكنني استرداد المبلغ؟
+8951|A mi parecer, es demasiado caro.|Selon moi, c'est trop cher.|أرى أنه غال جدا.
+8952|¿Qué te parece esta idea?|Que penses-tu de cette idée ?|ما رأيك في هذه الفكرة؟
+8953|No me entusiasma la comida picante.|Je ne raffole pas des plats épicés.|لا أميل كثيرا إلى الطعام الحار.
+8954|Prefiero el té al café.|Je préfère le thé au café.|أفضل الشاي على القهوة.
+8955|¿Te apetece dar un paseo?|Ça te dit d'aller marcher ?|هل لديك رغبة في التنزه؟
+8956|¿Qué tal si pedimos pizza?|Et si on commandait une pizza ?|ما رأيك أن نطلب بيتزا؟
+8957|¿Y si vamos al cine?|Que dirais-tu d'aller au cinéma ?|ما رأيك بالذهاب إلى السينما؟
+8958|Ya tengo planes para esta noche.|J'ai quelque chose de prévu ce soir.|لدي ارتباط هذه الليلة.
+8959|¿Haces algo el sábado?|Tu fais quelque chose samedi ?|هل لديك شيء يوم السبت؟
+8960|Pienso viajar en julio.|Je compte voyager en juillet.|أخطط للسفر في تموز.
+8961|Deberías beber más agua.|Tu devrais boire plus d'eau.|عليك أن تشرب المزيد من الماء.
+8962|Más te vale ir al médico.|Tu ferais mieux de consulter un médecin.|من الأفضل أن تراجع طبيبا.
+8963|Intenta descansar un poco.|Essaie de te reposer.|حاول أن ترتاح قليلا.
+8964|¿Por qué no te tomas un día libre?|Pourquoi ne prends-tu pas un jour de congé ?|لم لا تأخذ يوم إجازة؟
+8965|Quisiera reservar una mesa para dos personas.|J'aimerais réserver pour deux personnes.|أود حجز طاولة لاثنين.
+8966|¿Tienen opciones vegetarianas?|Avez-vous des choix végétariens ?|هل لديكم خيارات نباتية؟
+8967|¿Cuál es el plato del día?|Quel est le plat du jour ?|ما طبق اليوم؟
+8968|¿Puedo ver la carta de postres?|Pourrais-je voir la carte des desserts ?|هل يمكنني رؤية قائمة الحلويات؟
+8969|La comida estaba excelente.|Le repas était excellent.|كان الطعام ممتازا.
+8970|¿Hay algún banco por aquí?|Y a-t-il une banque dans le coin ?|هل يوجد مصرف في الجوار؟
+8971|Gire por la segunda calle a la derecha.|Prenez la deuxième rue à droite.|خذ الشارع الثاني على اليمين.
+8972|Está a su izquierda.|C'est sur votre gauche.|إنه على يسارك.
+8973|No tiene pérdida.|Vous ne pouvez pas le manquer.|لن يفوتك.
+8974|¿Va este autobús al centro?|Ce bus va-t-il en centre-ville ?|هل تتجه هذه الحافلة إلى وسط المدينة؟
+8975|¿Cada cuánto pasan los trenes?|À quelle fréquence passent les trains ?|كل كم من الوقت تمر القطارات؟
+8976|¿Es este el andén para Berlín?|C'est le bon quai pour Berlin ?|هل هذا هو الرصيف الصحيح إلى برلين؟
+8977|Abróchense los cinturones, por favor.|Veuillez attacher vos ceintures.|يرجى ربط أحزمة الأمان.
+8978|¿Necesito visado?|Est-ce qu'il me faut un visa ?|هل أحتاج إلى تأشيرة؟
+8979|Estoy aquí por negocios.|Je suis ici pour affaires.|أنا هنا في رحلة عمل.
+8980|Me gustaría ir junto a la ventanilla.|J'aimerais être côté hublot.|أود الجلوس بجانب النافذة.
+8981|¿Aceptan euros?|Prenez-vous les euros ?|هل تقبلون اليورو؟
+8982|¿Dónde puedo cambiar divisas?|Où puis-je changer des devises ?|أين يمكنني صرف العملة؟
+8983|¿Puede sacarnos una foto?|Pouvez-vous nous photographier ?|هل يمكنك أن تصورنا؟
+8984|Es una vista preciosa.|C'est une très belle vue.|إنه منظر رائع.
+8985|Es muy amable de tu parte.|C'est vraiment gentil à toi.|هذا لطف كبير منك.
+8986|Te debo una.|Je te revaudrai ça.|أنا مدين لك بمعروف.
+8987|Me has salvado la vida.|Tu m'as sauvé la vie.|لقد أنقذت حياتي.
+8988|No sabes lo orgulloso que estoy de ti.|Qu'est-ce que je suis fier de toi.|كم أنا فخور بك.
+8989|Eres el mejor.|Tu es le meilleur.|أنت الأفضل.
+8990|Te echo muchísimo de menos.|Tu me manques beaucoup.|أشتاق إليك كثيرا.
+8991|He estado pensando en ti.|J'ai pensé à toi.|كنت أفكر فيك.
+8992|No seas tímido.|Ne sois pas timide.|لا تخجل.
+8993|Tranquilo, todo está bien.|Détends-toi, tout va bien.|اطمئن، كل شيء على ما يرام.
+8994|Estoy a punto de salir.|Je suis sur le point de partir.|أنا على وشك المغادرة.
+8995|¡Es una noticia increíble!|C'est une nouvelle formidable !|يا له من خبر رائع!
+8996|Me cuesta creerlo.|J'ai du mal à le croire.|أكاد لا أصدق.
+8997|Me parece un buen plan.|Ça m'a l'air d'un bon plan.|تبدو خطة جيدة.
+8998|Estamos en la misma sintonía.|Je suis sur la même longueur d'onde.|نحن على نفس الرأي.
+8999|¡Empecemos!|Allez, on commence !|هيا نبدأ!
+9000|Dejémoslo por hoy.|Arrêtons-nous là pour aujourd'hui.|لنكتف بهذا القدر اليوم.
+9001|Nos vemos por ahí.|À un de ces jours.|إلى اللقاء.
+9002|Que pases un buen fin de semana.|Bon week-end.|عطلة سعيدة.
+9003|Que aproveche.|Régalez-vous.|صحة وعافية.
+9004|¡Cuidado!|Attention !|احذر!
+9005|¡Socorro!|Au secours !|النجدة!
+9006|Ha habido un accidente.|Il y a eu un accident.|وقع حادث.
+9007|Me han robado la cartera.|On m'a volé mon portefeuille.|سرقت محفظتي.
+9008|He perdido las llaves.|J'ai égaré mes clés.|فقدت مفاتيحي.
+9009|Me he quedado fuera sin llaves.|Je me suis enfermé dehors.|أغلق الباب وأنا في الخارج بلا مفتاح.
+9010|Hay una fuga en la cocina.|Il y a une fuite dans la cuisine.|هناك تسرب في المطبخ.
+9011|Se ha ido la luz.|Il y a une coupure de courant.|انقطع التيار الكهربائي.
+9012|Necesito una pila nueva.|Il me faut une nouvelle pile.|أحتاج إلى بطارية جديدة.
+9013|Está agotado.|C'est en rupture de stock.|نفد من المخزون.
+9014|¿Puedo pagar a plazos?|Je peux payer en plusieurs fois ?|هل يمكنني الدفع بالتقسيط؟
+9015|Firme aquí, por favor.|Signez ici, s'il vous plaît.|وقع هنا من فضلك.
+9016|¿Podría apuntarlo?|Pourriez-vous me le noter ?|هل يمكنك كتابة ذلك؟
+9017|¿Puedo usar el aseo?|Puis-je utiliser vos toilettes ?|هل يمكنني استخدام دورة المياه؟
+9018|¿Cómo se enciende esto?|Comment on allume ça ?|كيف أشغل هذا؟
+9019|¿Cuál me recomienda?|Lequel me conseillez-vous ?|أيها تنصحني به؟
+9020|Lo consultaré con la almohada.|Je vais y songer.|سأمعن التفكير فيه.
+9021|Es justo lo que necesito.|C'est exactement ce qu'il me faut.|هذا ما أحتاجه بالضبط.

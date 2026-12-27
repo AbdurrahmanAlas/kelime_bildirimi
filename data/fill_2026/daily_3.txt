@@ -1,0 +1,189 @@
+9561|¿En qué puedo ayudarle?|Que puis-je faire pour vous ?|كيف يمكنني أن أخدمك؟
+9562|¿Tiene algo más barato?|Avez-vous quelque chose de moins cher ?|هل لديكم شيء أرخص؟
+9563|¿De qué está hecho?|C'est en quelle matière ?|مم صنع؟
+9564|Me quedo con este.|Je vais le prendre.|سأشتريه.
+9565|Solo estoy echando un vistazo.|Je jette juste un coup d'œil.|أنا ألقي نظرة فقط.
+9566|¿Quiere una bolsa?|Voulez-vous un sac ?|هل تريد كيسا؟
+9567|¿Podría rebajar un poco el precio?|Pourriez-vous baisser un peu le prix ?|هل يمكنك تخفيض السعر قليلا؟
+9568|Se pasa un poco de mi presupuesto.|C'est un peu au-dessus de mon budget.|إنه فوق ميزانيتي قليلا.
+9569|¿Me lo puede reservar?|Pouvez-vous me le mettre de côté ?|هل يمكنك حجزه لي؟
+9570|Necesito una mesa para cuatro.|Il me faut une table pour quatre.|أحتاج طاولة لأربعة أشخاص.
+9571|Tomaré la sopa del día.|Je vais prendre la soupe du jour.|سأتناول حساء اليوم.
+9572|¿Nos trae un poco de agua?|Pourrions-nous avoir de l'eau ?|هل يمكننا الحصول على بعض الماء؟
+9573|¿Está incluido el servicio?|Le service est-il compris ?|هل الخدمة مشمولة في السعر؟
+9574|Todo ha estado perfecto.|Tout était parfait.|كان كل شيء مثاليا.
+9575|Esto está demasiado salado.|C'est trop salé.|هذا مالح جدا.
+9576|¿Podría calentar esto?|Pourriez-vous réchauffer ceci ?|هل يمكنك تسخين هذا؟
+9577|¿Hay que pagar por aparcar?|Faut-il payer le stationnement ?|هل يجب أن أدفع مقابل الركن؟
+9578|¿Podrías llevarme en coche?|Tu pourrais me déposer ?|هل يمكنك أن توصلني؟
+9579|Me mareo fácilmente en el coche.|J'ai facilement le mal des transports.|أصاب بالغثيان بسهولة في السيارة.
+9580|Lléveme al aeropuerto, por favor.|Conduisez-moi à l'aéroport, s'il vous plaît.|خذني إلى المطار من فضلك.
+9581|¿Cuánto es el billete?|Quel est le prix de la course ?|كم الأجرة؟
+9582|Pare aquí, si es tan amable.|Arrêtez-moi ici, je vous prie.|قف هنا لو سمحت.
+9583|Quisiera una habitación individual.|Je voudrais une chambre simple.|أريد غرفة لشخص واحد.
+9584|Hay demasiado ruido en la habitación.|La chambre est trop bruyante.|في الغرفة ضجيج كثير.
+9585|No hay agua caliente.|Il n'y a pas d'eau chaude.|لا يوجد ماء ساخن.
+9586|¿Me da otra toalla?|Puis-je avoir une serviette en plus ?|هل يمكنني الحصول على منشفة إضافية؟
+9587|¿Me permite dejar aquí las maletas?|Puis-je déposer mes valises ici ?|هل تسمح لي بترك حقائبي هنا؟
+9588|¿Cuál es la clave del wifi?|C'est quoi le code Wi-Fi ?|ما هي كلمة سر الشبكة؟
+9589|Quiero anular mi reserva.|Je souhaite annuler ma réservation.|أرغب في إلغاء الحجز.
+9590|Tengo dolor de espalda.|J'ai le dos endolori.|أعاني من ألم في ظهري.
+9591|No puedo dormir por las noches.|Je n'arrive pas à dormir la nuit.|لا أستطيع النوم ليلا.
+9592|Últimamente me siento estresado.|Je me sens stressé ces derniers temps.|أشعر بالتوتر في الآونة الأخيرة.
+9593|¿Tiene alguna alergia?|Avez-vous des allergies ?|هل تعاني من أي حساسية؟
+9594|Abra la boca, por favor.|Ouvrez la bouche, s'il vous plaît.|افتح فمك من فضلك.
+9595|Respire hondo.|Respirez profondément.|خذ نفسا عميقا.
+9596|Necesitas descansar más.|Tu as besoin de plus de repos.|تحتاج إلى مزيد من الراحة.
+9597|¡Hagámonos un selfi!|Faisons un selfie !|هيا نلتقط صورة ذاتية!
+9598|Mándame las fotos.|Envoie-moi les photos.|أرسل لي الصور.
+9599|¿Has visto ese vídeo?|Tu as vu cette vidéo ?|هل شاهدت ذلك المقطع؟
+9600|Acabo de subir una historia.|Je viens de publier une story.|نشرت قصة للتو.
+9601|Me queda muy poca batería.|Ma batterie est presque vide.|بطاريتي على وشك النفاد.
+9602|Aquí no hay cobertura.|Il n'y a pas de réseau ici.|لا توجد تغطية هنا.
+9603|Te mandaré la dirección por mensaje.|Je t'enverrai l'adresse par SMS.|سأرسل لك العنوان في رسالة.
+9604|Apague el teléfono, por favor.|Éteignez votre téléphone, s'il vous plaît.|أغلق هاتفك من فضلك.
+9605|Guarden silencio en la biblioteca, por favor.|Veuillez garder le silence à la bibliothèque.|يرجى التزام الهدوء في المكتبة.
+9606|¿Puedo llevarme este libro prestado?|Puis-je emprunter ce livre ?|هل يمكنني استعارة هذا الكتاب؟
+9607|Hay que devolverlo el viernes que viene.|À rendre vendredi prochain.|موعد التسليم الجمعة القادمة.
+9608|¿Has hecho los deberes?|Tu as fait tes devoirs ?|هل أنجزت واجبك؟
+9609|Mañana tengo un examen.|J'ai un examen demain.|عندي امتحان غدا.
+9610|He suspendido la prueba.|J'ai raté le contrôle.|رسبت في الاختبار.
+9611|He aprobado con nota.|J'ai réussi haut la main.|نجحت بتفوق باهر.
+9612|¿Me ayudas con este problema?|Tu peux m'aider à résoudre ce problème ?|هل تساعدني في هذه المسألة؟
+9613|Te lo explico otra vez.|Je vais vous le réexpliquer.|دعني أشرح ثانية.
+9614|Ya lo he entendido.|Ça y est, j'ai compris.|الآن فهمت.
+9615|Levantad la mano si lo sabéis.|Levez la main si vous savez.|ارفعوا أيديكم إن كنتم تعرفون.
+9616|Practiquemos juntos.|Entraînons-nous ensemble.|لنتدرب معا.
+9617|Estoy en ello.|J'y travaille.|أنا أعمل على ذلك.
+9618|El plazo es muy ajustado.|Le délai est serré.|المهلة ضيقة.
+9619|Yo me encargo.|Je m'en charge.|سأتولى الأمر.
+9620|Programemos una reunión.|Fixons une réunion.|لنحدد موعدا لاجتماع.
+9621|¿Me puedes enviar el archivo?|Tu peux me transmettre le fichier ?|هل يمكنك أن ترسل لي الملف؟
+9622|Mañana no estaré en la oficina.|Je serai absent du bureau demain.|سأكون خارج المكتب غدا.
+9623|Por favor, avísenme antes del viernes.|Merci de me tenir informé avant vendredi.|يرجى إبلاغي قبل يوم الجمعة.
+9624|Tenemos que hablar del presupuesto.|Il faut que nous parlions du budget.|علينا التحدث عن الميزانية.
+9625|Es una idea estupenda.|C'est une excellente idée.|إنها فكرة ممتازة.
+9626|Creo que deberíamos esperar.|Je pense que nous devrions attendre.|أظن أن علينا الانتظار.
+9627|¿Podrías aclarar eso?|Pourrais-tu préciser ce point ?|هل يمكنك توضيح ذلك؟
+9628|Sinceramente, no me gusta.|Franchement, je n'aime pas ça.|صراحة، لا يعجبني.
+9629|Siento oír eso.|Je suis désolé de l'apprendre.|يؤسفني سماع ذلك.
+9630|Debes de estar agotado.|Tu dois être épuisé.|لا بد أنك منهك.
+9631|No renuncies a tus sueños.|Ne renonce pas à tes rêves.|لا تتخل عن أحلامك.
+9632|Todo pasa por algo.|Rien n'arrive par hasard.|كل شيء يحدث لسبب.
+9633|Podría ser peor.|Ça pourrait être pire.|كان يمكن أن يكون أسوأ.
+9634|El tiempo vuela.|Le temps file.|الوقت يمر بسرعة.
+9635|Cuanto antes, mejor.|Le plus tôt sera le mieux.|كلما كان أبكر كان أفضل.
+9636|¡Qué sorpresa tan agradable!|Quelle agréable surprise !|يا لها من مفاجأة جميلة!
+9637|Aquí siempre eres bienvenido.|Tu seras toujours le bienvenu ici.|أنت مرحب بك هنا دائما.
+9638|Iré a despedirte a la estación.|Je t'accompagnerai à la gare pour te dire au revoir.|سأودعك في المحطة.
+9639|Recuerdos a tus padres.|Transmets mes amitiés à tes parents.|بلغ سلامي لوالديك.
+9640|Deberíamos hacer esto más a menudo.|On devrait faire ça plus souvent.|علينا أن نفعل هذا أكثر.
+9707|Se me está haciendo tarde.|Je vais être en retard.|أنا أتأخر.
+9708|He perdido el autobús.|J'ai raté le bus.|فاتتني الحافلة.
+9709|¿De qué andén sale?|De quel quai part-il ?|من أي رصيف ينطلق؟
+9710|¿Tengo que hacer transbordo?|Est-ce que je dois changer de train ?|هل علي تغيير القطار؟
+9711|Uno de ida y vuelta, por favor.|Un billet aller-retour, je vous prie.|تذكرة واحدة ذهابا وإيابا من فضلك.
+9712|¿Dónde está la estación de metro más cercana?|Où est la station de métro la plus proche ?|أين أقرب محطة مترو؟
+9713|¿Me avisa cuando tenga que bajar?|Pourriez-vous me dire quand descendre ?|هل يمكنك إخباري متى أنزل؟
+9714|Me he extraviado.|Je suis perdu.|أنا تائه.
+9715|Gire a la izquierda en el semáforo.|Tournez à gauche aux feux.|انعطف يسارا عند إشارة المرور.
+9716|Son diez minutos a pie.|C'est à dix minutes à pied.|تبعد عشر دقائق مشيا.
+9717|¿Tiene el tique?|Avez-vous le ticket de caisse ?|هل معك الإيصال؟
+9718|¿Dónde está el probador?|Où est la cabine d'essayage ?|أين غرفة القياس؟
+9719|Este color te favorece.|Cette couleur te va bien.|هذا اللون يليق بك.
+9720|Tengo alergia a los frutos secos.|J'ai une allergie aux fruits à coque.|أنا أتحسس من المكسرات.
+9721|No como carne, soy vegetariano.|Je suis végétarienne.|أنا شخص نباتي.
+9722|¿Podría ver la carta?|Pourrais-je voir la carte ?|هل لي أن أرى القائمة؟
+9723|Poco hecho al punto, por favor.|Saignant à point, s'il vous plaît.|متوسطة قليلة النضج من فضلك.
+9724|La cuenta, por favor.|La note, s'il vous plaît.|الحساب من فضلك.
+9725|Esto sabe de maravilla.|C'est un vrai régal.|طعم هذا مذهل.
+9726|Estoy que reviento.|Je suis repu.|امتلأت تماما.
+9727|Estoy muerto de hambre.|J'ai une faim de loup.|أنا جائع جدا.
+9728|¿Quiere un poco más?|Voulez-vous en reprendre ?|هل تريد المزيد؟
+9729|Felicidades por el nuevo empleo.|Félicitations pour ton nouveau poste.|تهانينا على وظيفتك الجديدة.
+9730|¡Feliz aniversario!|Joyeux anniversaire de mariage !|ذكرى سنوية سعيدة!
+9731|Mi más sentido pésame.|Mes sincères condoléances.|خالص التعازي.
+9732|Mucha suerte en la entrevista.|Bonne chance pour l'entretien.|بالتوفيق في المقابلة.
+9733|¿Me permite su abrigo?|Puis-je prendre votre manteau ?|هل يمكنني أخذ معطفك؟
+9734|Quítense los zapatos, por favor.|Veuillez retirer vos chaussures.|يرجى خلع أحذيتكم.
+9735|¿Me vigila el bolso un momento?|Pourriez-vous garder un œil sur mon sac ?|هل يمكنك أن تنتبه لحقيبتي؟
+9736|No he oído bien su nombre.|Je n'ai pas entendu votre nom.|لم أسمع اسمكم.
+9737|¿Podría repetirlo?|Pourriez-vous redire cela ?|هل يمكنك قول ذلك مرة أخرى؟
+9738|No lo he entendido.|Je n'ai pas compris.|لم أفهم الأمر.
+9739|Mi inglés no es muy bueno.|Mon anglais n'est pas très bon.|إنجليزيتي ليست جيدة كثيرا.
+9740|Habla usted muy bien.|Vous parlez très bien.|أنت تتحدث بشكل جيد جدا.
+9741|Estoy aprendiendo alemán.|J'apprends l'allemand.|أنا أتعلم الألمانية.
+9742|Es más difícil de lo que esperaba.|C'est plus dur que je ne le pensais.|إنه أصعب مما توقعت.
+9743|Aprendo diez palabras nuevas al día.|J'apprends dix nouveaux mots par jour.|أتعلم عشر كلمات جديدة يوميا.
+9744|Olvido las palabras enseguida.|J'oublie vite les mots.|أنسى الكلمات بسرعة.
+9745|Repitan después de mí.|Répétez après moi.|رددوا ورائي.
+9746|Tienes una pronunciación estupenda.|Ta prononciation est excellente.|نطقك رائع.
+9747|Léelo en voz alta.|Lis-le à voix haute.|اقرأه بصوت مرتفع.
+9748|Anótalo.|Note-le.|دونه.
+9749|Revisa la ortografía.|Vérifie ton orthographe.|راجع إملاءك.
+9750|Repasemos la lección.|Révisons la leçon.|لنراجع الدرس.
+9751|¿Quién quiere empezar?|Qui veut passer en premier ?|من يريد أن يبدأ أولا؟
+9752|Se acabó el tiempo.|C'est l'heure, on arrête.|انتهى الوقت.
+9753|Correcto.|C'est exact.|هذا صحيح.
+9754|No exactamente.|Pas tout à fait.|ليس تماما.
+9755|¡Muy bien hecho!|Très bien joué !|أحسنت صنعا!
+9756|¿Qué deberes hay para mañana?|Quels sont les devoirs pour demain ?|ما واجب الغد؟
+9757|Se acabó la clase.|Le cours est terminé.|انتهى الدرس.
+9758|¿A qué hora empieza la película?|À quelle heure commence le film ?|متى يبدأ الفيلم؟
+9759|Dos entradas, por favor.|Deux places, s'il vous plaît.|تذكرتان من فضلك.
+9760|Quiero palomitas.|Je voudrais du pop-corn.|أريد فشارا.
+9761|La película ha sido fantástica.|Le film était formidable.|كان الفيلم رائعا.
+9762|Sin destripar el final, por favor.|Pas de spoilers, s'il te plaît.|لا تحرق الأحداث من فضلك.
+9763|¿Qué música te gusta?|Quel genre de musique aimes-tu ?|أي نوع من الموسيقى تحب؟
+9764|Sube el volumen.|Monte le son.|ارفع الصوت.
+9765|¿Sabes tocar la guitarra?|Tu sais jouer de la guitare ?|هل تعرف العزف على الغيتار؟
+9766|Está diluviando fuera.|Il pleut à verse dehors.|المطر ينهمر في الخارج.
+9767|Hoy hace un frío tremendo.|Il fait un froid glacial aujourd'hui.|الجو متجمد اليوم.
+9768|El sol brilla.|Le soleil brille.|الشمس ساطعة.
+9769|Necesito un poco de aire fresco.|J'ai besoin de prendre l'air.|أحتاج إلى بعض الهواء النقي.
+9770|Pasaré a recogerte.|Je passerai te prendre.|سأمر لأقلك.
+9771|Tengo que anularlo.|Je suis obligé d'annuler.|أنا مضطر إلى الإلغاء.
+9772|Se me ha pasado el tiempo volando.|Je n'ai pas vu le temps passer.|لم أشعر بمرور الوقت.
+9773|¡Cuánto tiempo!|Ça fait un bail !|مضى وقت طويل لم نلتق!
+9774|Tengo tantas cosas que contarte.|J'ai tellement de choses à te raconter.|لدي الكثير لأحكيه لك.
+9775|¿Qué has estado haciendo?|Qu'est-ce que tu deviens ?|ماذا كنت تفعل طوال هذه المدة؟
+9776|Cuídate mucho.|Prends bien soin de toi.|انتبه لنفسك.
+9777|Hablamos luego.|On se reparle plus tard.|نتحدث لاحقا.
+9900|Necesito adelgazar un poco.|J'ai besoin de perdre un peu de poids.|أحتاج إلى إنقاص بعض وزني.
+9901|Voy al gimnasio tres veces por semana.|Je vais à la salle trois fois par semaine.|أذهب إلى النادي ثلاث مرات أسبوعيا.
+9902|¿Quieres acompañarme?|Tu veux te joindre à moi ?|هل تريد أن تنضم إلي؟
+9903|Me he hecho un esguince de tobillo.|Je me suis foulé la cheville.|التوى كاحلي.
+9904|Me he cortado el dedo.|Je me suis coupé le doigt.|جرحت إصبعي.
+9905|Tome dos pastillas después de las comidas.|Prenez deux cachets après les repas.|تناول حبتين بعد الوجبات.
+9906|Me gotea la nariz.|J'ai le nez qui coule.|أنفي يسيل.
+9907|Creo que he pillado la gripe.|Je crois que j'ai attrapé la grippe.|أظن أنني أصبت بالإنفلونزا.
+9908|Beba mucho líquido.|Buvez beaucoup de liquides.|أكثر من شرب السوائل.
+9909|Necesito ver a un especialista.|Il faut que je consulte un spécialiste.|أحتاج إلى مراجعة أخصائي.
+9910|Tengo cita a las nueve.|J'ai rendez-vous à neuf heures.|لدي موعد في التاسعة.
+9911|¿Cuándo puede atenderme el médico?|Quand le médecin est-il disponible ?|متى يكون الطبيب متاحا؟
+9912|El grifo gotea.|Le robinet fuit.|الصنبور يقطر.
+9913|La calefacción no funciona.|Le chauffage ne marche pas.|التدفئة لا تعمل.
+9914|¿Puedes poner la música más baja?|Peux-tu mettre la musique moins fort ?|هل يمكنك تخفيض صوت الموسيقى؟
+9915|Tengo que poner la lavadora.|Je dois faire la lessive.|علي أن أغسل الملابس.
+9916|¿Quién va a fregar los platos?|Qui va faire la vaisselle ?|من سيغسل الأطباق؟
+9917|Saca la basura, por favor.|Sors les poubelles, s'il te plaît.|أخرج القمامة من فضلك.
+9918|No olvides echar la llave.|N'oublie pas de verrouiller la porte.|لا تنس إقفال الباب بالمفتاح.
+9919|Despierta, que es tarde.|Réveille-toi, il est tard.|استيقظ، لقد تأخر الوقت.
+9920|Me he quedado dormido.|Je ne me suis pas réveillé à temps.|غلبني النوم وتأخرت.
+9921|He tenido una pesadilla.|J'ai fait un cauchemar.|رأيت كابوسا.
+9922|Me voy a acostar.|Je vais au lit.|سآوي إلى الفراش.
+9923|¡Pidamos una pizza!|Commandons une pizza !|هيا نطلب بيتزا!
+9924|¿Cuánto tarda el reparto?|Combien de temps prend la livraison ?|كم يستغرق التوصيل؟
+9925|Su pedido está en camino.|Votre commande est en route.|طلبك في الطريق.
+9926|Mi paquete no ha llegado.|Mon colis n'est pas arrivé.|لم يصل طردي.
+9927|Quisiera hablar con el encargado.|Je voudrais parler au responsable.|أود التحدث إلى المدير.
+9928|Quiero presentar una reclamación.|Je veux déposer une plainte.|أريد رفع شكوى.
+9929|Le devolveremos el dinero.|Nous vous rembourserons.|سنعيد لك مالك.
+9930|Deje un mensaje, por favor.|Veuillez laisser un message.|يرجى ترك رسالة.
+9931|Se ha equivocado de número.|Vous avez le mauvais numéro.|اتصلت برقم خاطئ.
+9932|¿Me oyes?|Tu m'entends ?|هل تسمعني؟
+9933|Ahora mismo te llamo.|Je te rappelle tout de suite.|سأتصل بك حالا.
+9934|Hagamos una videollamada esta noche.|Faisons un appel vidéo ce soir.|لنجر مكالمة فيديو الليلة.
+9935|La página web no carga.|Le site ne se charge pas.|الموقع لا يفتح.
+9936|Primero actualiza la aplicación.|Mets d'abord l'application à jour.|حدث التطبيق أولا.
+9937|Guarda tu trabajo a menudo.|Enregistre souvent ton travail.|احفظ عملك باستمرار.
