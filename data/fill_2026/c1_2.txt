@@ -1,0 +1,260 @@
+3705|abrupto|abrupt|مباغت
+3706|absorber|absorber|يمتص
+3707|abstracto|abstrait|مجرد
+3708|alojar, adaptar|héberger, accommoder|يؤوي
+3709|rendición de cuentas|obligation de rendre compte|المساءلة
+3710|adquisición|acquisition|اقتناء
+3711|adaptación|adaptation|تكيف
+3712|lindar|jouxter|يلاصق
+3713|admisión|admission|قبول
+3714|adolescencia|adolescence|المراهقة
+3715|advenimiento|avènement|مقدم
+3716|adverso|défavorable|معاكس
+3717|afiliación|affiliation|انتساب
+3718|afirmar|confirmer|يثبت
+3719|secuelas|lendemains, séquelles|تبعات
+3720|agresión|agressivité|عدوانية
+3721|orden del día|ordre du jour|جدول أعمال
+3722|alegación|allégation|ادعاء
+3723|lealtad|allégeance|ولاء
+3724|alteración|modification|تغيير
+3725|enmienda|amendement|تعديل قانوني
+3726|análogo|analogue|مناظر
+3727|anónimo|anonyme|مجهول الهوية
+3728|antagonista|antagoniste|خصم
+3729|apéndice|appendice|ملحق
+3730|aplicable|applicable|قابل للتطبيق
+3731|tasar|apprécier la valeur|يثمن
+3732|aprensión|appréhension|توجس
+3733|arbitrar|arbitrer|يحكم في النزاع
+3734|arcaico|archaïque|عتيق
+3735|aspiración|aspiration|تطلع
+3736|agresión física|agression|اعتداء
+3737|autorizar|autoriser|يفوض
+3738|autónomo|autonome|مستقل ذاتيا
+3739|ávido|avide|شغوف
+3740|telón de fondo|toile de fond|خلفية المشهد
+3741|estéril|aride, stérile|قاحل
+3742|bilateral|bilatéral|ثنائي
+3743|plano maestro|plan directeur|مخطط
+3744|acceso, combate|accès, combat|نوبة
+3745|burocrático|bureaucratique|إداري بيروقراطي
+3746|floreciente|en plein essor|مزدهر بسرعة
+3747|calamidad|calamité|نكبة
+3748|sacar partido|tirer parti|يستغل الفرصة
+3749|catástrofe|catastrophe|كارثة
+3750|censurar|censurer|يفرض الرقابة
+3751|cronológico|chronologique|زمني التسلسل
+3752|circular|circuler|يتداول
+3753|cívico|civique|مدني
+3754|enfrentamiento|affrontement|تصادم
+3755|cognitivo|cognitif|إدراكي
+3756|colaboración|collaboration|تعاون مشترك
+3757|colectivo|collectif|جماعي
+3758|compatible|compatible|متوافق
+3759|complejidad|complexité|تعقيد
+3760|cumplimiento|conformité|امتثال
+3761|compuesto|composé|مركب
+3762|comprensión|compréhension|استيعاب
+3763|arreglo mutuo|compromis|حل وسط
+3764|ocultar|dissimuler|يخفي
+3765|concesión|concession|تنازل
+3766|confrontar|affronter|يواجه
+3767|congregarse|se rassembler|يحتشد
+3768|concienzudo|consciencieux|حي الضمير
+3769|componente, elector|constituant, électeur|مكون، ناخب
+3770|convocar|convoquer|يعقد اجتماعا
+3771|convencional|conventionnel|متعارف عليه
+3772|declarar culpable|reconnaître coupable|يدين قضائيا
+3773|correlacionar|corréler|يربط إحصائيا
+3774|contrarrestar|contrer|يقاوم
+3775|punto muerto|impasse|طريق مسدود
+3776|escombros|débris|أنقاض
+3777|deficiencia|carence|قصور
+3778|déficit|déficit|عجز
+3779|desviar|détourner, dévier|يصرف
+3780|delegado|délégué|مندوب
+3781|desplegar|déployer des troupes|ينشر القوات
+3782|devastar|dévaster|يدمر
+3783|idear|concevoir un moyen|يستنبط
+3784|diferenciar|différencier|يميز
+3785|dar de alta, descargar|libérer, décharger|يسرح المريض
+3786|discreción|discrétion|حسن التقدير
+3787|desmantelar|démanteler|يفكك
+3788|despachar|dépêcher|يوفد
+3789|desplazar|déplacer de force|يشرد
+3790|deshacerse de residuos|éliminer|يتخلص نهائيا
+3791|disolver|dissoudre|يذيب
+3792|distinción|distinction|تمييز
+3793|desviar el rumbo|détourner|يحول المسار
+3794|doctrina|doctrine|عقيدة فكرية
+3795|dominio|domaine|مجال
+3796|recesión leve|ralentissement|تراجع
+3797|duradero|durable|متين
+3798|embarcarse|s'embarquer|يشرع في
+3799|encarnar|incarner|يجسد
+3800|promulgar|promulguer|يسن
+3801|captar, involucrar|engager, impliquer|يشرك
+3802|ilustrar|éclairer|يبصر
+3803|sobrevenir|s'ensuivre|يعقب
+3804|equivalente|équivalent|معادل
+3805|hacer erupción|entrer en éruption|يثور البركان
+3806|esencia|essence|جوهر
+3807|eterno|éternel|أبدي
+3808|extravagante|extravagant|مسرف
+3809|facción|faction|فصيل
+3810|fatal|fatal|مميت
+3811|florecer|fleurir|يينع
+3812|fragmento|fragment|شظية صغيرة
+3813|vistazo|aperçu|لمحة
+3814|gratitud|gratitude|امتنان
+3815|sombrío|lugubre, sévère|متجهم
+3816|jerarquía|hiérarchie|تسلسل هرمي
+3817|ideología|idéologie|أيديولوجيا
+3818|ilusión óptica|illusion|وهم
+3819|deteriorar|altérer|يضعف
+3820|implícito|implicite|ضمني
+3821|inclinación|inclination|ميل نفسي
+3822|incremento|incrément|زيادة تدريجية
+3823|infligir|infliger|ينزل بغيره
+3824|inspirar|inspirer|يوحي
+3825|instinto|instinct|غريزة
+3826|intelecto|intellect|عقل
+3827|íntimo|intime|حميم
+3828|inválido|non valable|باطل
+3829|ironía|ironie|سخرية القدر
+3830|peligro grave|danger|مهلكة
+3831|judicial|judiciaire|قضائي
+3977|parentesco|parenté|قرابة
+3978|hito emblemático|point de repère|معلم
+3979|sujeto a responsabilidad|passible, responsable|مسؤول قانونا
+3980|mandato|mandat|تفويض
+3981|maximizar|maximiser|يعظم
+3982|hacer de mediador|servir de médiateur|يقوم بالوساطة
+3983|mérito|mérite|استحقاق
+3984|logro clave|jalon|محطة بارزة
+3985|impulso|élan|زخم
+3986|monetario|monétaire|نقدي
+3987|monopolio|monopole|احتكار
+3988|negligencia|négligence|إهمال
+3989|negociar|négocier|يتفاوض
+3990|simbólico, nominal|nominal|اسمي
+3991|novedad|nouveauté|طرافة
+3992|criar, nutrir|nourrir, élever|ينمي
+3993|oscuro, poco conocido|obscur|مغمور
+3994|obstruir|obstruer|يسد الطريق
+3995|oprimir|opprimer|يضطهد
+3996|óptimo|optimal|أمثل
+3997|orquestar|orchestrer|ينسق
+3998|orientación|orientation|توجه
+3999|pesar más que|l'emporter sur|يرجح على
+4000|paradigma|paradigme|نموذج فكري
+4001|partidista|partisan|متحزب
+4002|patente|brevet|براءة اختراع
+4003|periférico|périphérique|طرفي
+4004|localizar con exactitud|situer précisément|يحدد بالضبط
+4005|promesa solemne|serment|تعهد
+4006|desplomarse|plonger|يهوي
+4007|sondeo|sondage|استطلاع
+4008|representar|représenter sous les traits|يجسد الشخصية
+4009|posponer|reporter|يرجئ الموعد
+4010|potente|puissant|قوي المفعول
+4011|precaución|précaution|احتياط
+4012|precedente|précédent|سابقة
+4013|premisa|prémisse|مقدمة منطقية
+4014|prestigio|prestige|هيبة
+4015|prevalecer|prévaloir|يسود
+4016|procedimiento|procédure|إجراء
+4017|proclamar|proclamer|يعلن
+4018|proyección|projection|إسقاط مستقبلي
+4019|prominente|éminent, en vue|بارز
+4020|promover, ascender|promouvoir|يروج، يرقي
+4021|pronto, rápido|prompt|فوري
+4022|proporción|proportion|نسبة
+4023|propuesta|proposition|طرح
+4024|protocolo|protocole|بروتوكول
+4025|provisión, disposición|disposition, fourniture|مخصص، بند
+4026|provocar|provoquer|يستفز
+4027|perseguir un objetivo|poursuivre un but|يسعى وراء
+4028|cuota|quota|حصة
+4029|radical|radical|راديكالي
+4030|racional|rationnel|عقلاني
+4031|rebelde|rebelle|متمرد
+4032|recesión|récession|ركود
+4033|reconciliar|réconcilier|يصالح
+4034|refinar|raffiner|يصقل
+4035|reforma|réforme|إصلاح
+4036|régimen|régime|نظام حكم
+4037|reticencia|réticence|عدم رغبة
+4038|dependencia|dépendance|اتكال
+4039|volver, prestar|rendre|يجعله
+4040|renovar|renouveler|يجدد
+4041|reprimir|réprimer|يقمع
+4042|residir|résider|يقيم
+4043|resolver|résoudre|يعقد العزم
+4044|restaurar|restaurer|يرمم
+4045|refrenar|refréner|يكبح الجماح
+4046|restringir|restreindre|يحد من
+4047|retener|conserver|يحتفظ
+4048|recuperar datos|récupérer|يسترجع
+4049|revisar y corregir|réviser|ينقح
+4050|revuelta|révolte|ثورة
+4051|rígido|rigide|متصلب
+4052|rotar|pivoter|يدور
+4053|despiadado|impitoyable|لا يرحم
+4054|sanción|sanction|عقوبة
+4055|ámbito|portée|نطاق
+4056|segmento|segment|قطاع
+4057|secuencia|séquence|تسلسل
+4058|hacer añicos|fracasser|يهشم
+4059|simular|simuler|يحاكي
+4060|esbelto|svelte|نحيف
+4061|único|seul, unique|وحيد
+4062|soberano|souverain|ذو سيادة
+4063|especular|spéculer|يضارب
+4064|estancado|stagnant|راكد
+4065|estimular|stimuler|يحفز
+4066|estipular|stipuler|يشترط
+4067|subordinado|subordonné|مرؤوس
+4068|sutil|subtil|خفي دقيق
+4069|tener éxito, suceder|réussir, succéder|ينجح، يخلف
+4070|sucesivo|successif|متعاقب
+4071|bastar|suffire|يكفي
+4072|convocar|convoquer, sommer|يستدعي
+4073|supervisar|superviser|يشرف
+4074|sofocar|étouffer une révolte|يخمد بالقوة
+4075|supremo|suprême|أعلى
+4076|oleada|afflux soudain|طفرة
+4077|excedente|excédent|فائض
+4078|susceptible|sensible à|عرضة
+4079|suspender|suspendre|يعلق
+4080|simbólico|symbolique|رمزي
+4081|afrontar|s'attaquer à|يتصدى لـ
+4082|rescindir|résilier|ينهي
+4083|temática|thème|محور الموضوع
+4084|prosperar|prospérer|يزدهر
+4085|tolerar|tolérer|يتسامح مع
+4086|transformar|transformer|يحول
+4087|transición|transition|انتقال
+4088|transparente|transparent|شفاف
+4089|agitación|tumulte|اضطراب
+4090|último, definitivo|ultime|نهائي
+4091|subyacente|sous-jacent|باطن
+4092|unificar|unifier|يوحد
+4093|defender, sostener|faire valoir, maintenir|يصون
+4094|instar|exhorter|يحث
+4095|utilizar|utiliser|يوظف
+4096|válido|valable|ساري المفعول
+4097|variar|varier|يتفاوت
+4098|verificar|vérifier|يتأكد من
+4099|versátil|polyvalent|متعدد المواهب
+4100|vigoroso|vigoureux|مفعم بالقوة
+4101|violar|violer une règle|ينتهك
+4102|virtual|virtuel|افتراضي رقمي
+4103|visualizar|visualiser|يتصور ذهنيا
+4104|volumen|volume|حجم
+4105|voluntario|volontaire|تطوعي
+4106|justificar, orden judicial|justifier, mandat|يستوجب
+4107|retirar|retirer|يسحب
+4108|resistir|résister à|يقاوم الصعاب
+4109|producir, ceder|produire, céder|يغل، يذعن

@@ -1,0 +1,302 @@
+550|señalar|signaler|يبين
+1297|ambiguo|ambigu|ملتبس
+1298|exhaustivo|complet|شامل
+1299|consecuencia|conséquence|عاقبة
+1300|contradecir|contredire|يناقض
+1301|deliberado|délibéré|متعمد
+1302|menguar|amoindrir|يتضاءل
+1303|detallar|développer en détail|يسهب في التفاصيل
+1304|eliminar|éliminer|يزيل
+1305|emerger|émerger|يبزغ
+1306|potenciar|rehausser|يعزز
+1307|enorme|énorme|هائل
+1308|garantizar|garantir|يضمن
+1309|evaluar|évaluer|يقيم
+1310|evolucionar|évoluer|يتطور
+1311|exagerar|exagérer|يبالغ
+1312|exceder|excéder|يتجاوز
+1313|explícito|explicite|صريح
+1314|fluctuar|fluctuer|يتذبذب
+1315|fundamental|fondamental|جوهري
+1316|obstaculizar|entraver|يعرقل
+1317|implementar|mettre en œuvre|ينفذ
+1318|implicación|implication|مغزى ضمني
+1319|incentivo|incitation|حافز
+1320|inherente|inhérent|ملازم
+1321|perspicacia|perspicacité|بصيرة
+1322|integrar|intégrer|يدمج
+1323|intenso|intense|شديد
+1324|interpretar|interpréter|يفسر
+1325|aislar|isoler|يعزل
+1326|justificar|justifier|يبرر
+1327|legítimo|légitime|شرعي
+1328|magnitud|ampleur|مقدار
+1329|obligatorio|obligatoire|إلزامي
+1330|mitigar|atténuer|يلطف
+1331|noción|notion|مفهوم
+1332|impedimento|entrave|عائق
+1333|resultado|résultat|نتيجة
+1334|fenómeno|phénomène|ظاهرة
+1335|predominante|prédominant|سائد
+1336|preliminar|préliminaire|تمهيدي
+1337|extendido, frecuente|répandu|متفش
+1338|profundo|profond|عميق
+1339|prohibir|interdire|يحظر
+1340|reacio|réticent|متردد
+1341|fiable|fiable|موثوق
+1342|resiliente|résilient|مرن صامد
+1343|escrutar|scruter|يمحص
+1344|posterior|ultérieur|لاحق
+1345|sustancial|substantiel|كبير الحجم
+1346|tangible|tangible|ملموس
+1347|minucioso|minutieux|دقيق شامل
+1348|desencadenar|déclencher|يطلق الشرارة
+1349|socavar|saper|يقوض
+1350|sin precedentes|sans précédent|غير مسبوق
+1351|vago|vague|مبهم
+1352|viable|viable|قابل للتطبيق
+1353|vulnerable|vulnérable|معرض للأذى
+1354|generalizado|généralisé|واسع الانتشار
+1355|abundante|abondant|وفير
+1356|acumular|amasser|يراكم
+1357|reconocer|reconnaître|يقر
+1358|adecuado|adéquat|ملائم الكفاية
+1359|abogar por|prôner|يناصر
+1360|asignar|allouer|يخصص
+1361|prever|anticiper|يستبق
+1362|arbitrario|arbitraire|تعسفي
+1363|coherente|cohérent|متماسك
+1364|convincente|convaincant|مقنع
+1365|recopilar|compiler|يجمع ويصنف
+1366|comprender, constar de|comprendre, se composer de|يتألف من
+1367|concebir|concevoir|يتصور الفكرة
+1368|constreñir|contraindre|يقيد
+1369|engorroso|encombrant|مرهق
+1370|diverso|diversifié|متباين
+1371|dominar|dominer|يهيمن
+1372|esquivo|insaisissable|مراوغ
+1711|responsable (que rinde cuentas)|redevable|خاضع للمساءلة
+1712|ambigüedad|ambiguïté|غموض
+1713|elocuente, articular|éloquent, articuler|فصيح
+1714|auténtico|authentique|أصيل
+1715|referencia comparativa|point de référence|معيار مرجعي
+1716|burocracia|bureaucratie|بيروقراطية
+1717|colaborar|collaborer|يتعاون
+1718|compensar|compenser|يعوض
+1719|complementar|compléter|يكمل
+1720|acatar|se conformer|يمتثل
+1721|consecutivo|consécutif|متتال
+1722|restricción|contrainte|قيد
+1723|controvertido|controversé|مثير للجدل
+1724|creíble|crédible|قابل للتصديق
+1725|discrepancia|divergence|تفاوت
+1726|desestimar, destituir|rejeter, congédier|يصرف النظر، يقيل
+1727|dispersarse|se disperser|يتفرق
+1728|distinto|distinct|متميز
+1729|apto, elegible|éligible|مؤهل
+1730|hacer cumplir|faire respecter|يفرض التطبيق
+1731|formular|formuler|يصوغ
+1732|insinuar|sous-entendre|يعني ضمنا
+1733|inevitablemente|inévitablement|حتما
+1734|iniciativa|initiative|مبادرة
+1735|mediar en el asunto|s'interposer|يتوسط للتدخل
+1736|intrincado|complexe, enchevêtré|متشابك
+1737|insignificante|négligeable|ضئيل لا يذكر
+1738|abrumador|accablant|ساحق
+1739|percibir|percevoir|يدرك
+1740|persistente|persistant|مستمر بإلحاح
+1741|preceder|précéder|يسبق
+1742|perspectiva de futuro|perspective|احتمال مرتقب
+1743|escrutinio|examen minutieux|تدقيق
+1744|suplemento|supplément|مكمل
+1745|sostener|soutenir|يديم
+1746|provisional|provisoire|مبدئي
+1894|si bien|quoique, bien que|وإن كان
+1895|en medio de|au milieu de|وسط
+1896|aseverar|affirmer|يجزم
+1897|reacción en contra|retour de bâton|رد فعل عكسي
+1898|directo, sin filo|franc, émoussé|صريح، غير حاد
+1899|sortear|contourner|يتخطى
+1900|comenzar|débuter|يستهل
+1901|condenar|condamner|يدين
+1902|contemplar|envisager|يتأمل
+1903|sostener que|soutenir que|يزعم
+1904|acumulativo|cumulatif|تراكمي
+1905|frenar|juguler|يلجم
+1906|perjudicial|préjudiciable|مضر
+1907|discurso|discours|خطاب
+1908|trastocar|perturber|يربك السير
+1909|menguar|s'amenuiser|يتناقص
+1910|respaldar|cautionner|يؤيد
+1911|equilibrio|équilibre|توازن دقيق
+1912|fomentar|favoriser|يرعى
+1913|calibrar|jauger|يقدر المقياس
+1914|heterogéneo|hétérogène|غير متجانس
+1915|depender de|reposer sur|يتوقف على
+1916|imperativo|impératif|حتمي
+1917|incidencia|incidence|معدل الحدوث
+1918|inducir|induire|يستحث
+1919|inhibir|inhiber|يثبط
+1920|instigar|fomenter|يحرض
+1921|intacto|intact|سليم
+1922|poner en peligro|mettre en péril|يعرض للخطر
+1923|indulgente|indulgent|متساهل
+1924|meticulosamente|méticuleusement|بعناية فائقة
+1925|atenuación|atténuation|تخفيف الأثر
+1926|matiz|nuance|فارق دقيق
+1927|obligar|obliger|يلزم
+1928|renovar a fondo|refondre|يصلح جذريا
+1929|primordial|primordial|بالغ الأهمية
+1930|apuro|situation désespérée|محنة
+1931|crucial|crucial|محوري
+1932|abstenerse|s'abstenir|يمتنع
+1933|renunciar a|céder|يتنازل عن
+1934|reprender|réprimander|يؤنب
+1935|riguroso|rigoureux|صارم
+1936|escaso|rare|شحيح
+2039|acatar, soportar|respecter, supporter|يلتزم، يطيق
+2040|absurdo|absurde|سخيف
+2041|agilizar|accélérer|يعجل
+2042|accesible|accessible|سهل المنال
+2043|aclamación|acclamations|إشادة
+2044|agudo|aigu|حاد
+2045|acaudalado|aisé, riche|ميسور
+2046|total agregado|agrégat|إجمالي
+2047|ágil|agile|رشيق
+2048|agitar, inquietar|agiter|يهيج
+2049|alienar|aliéner|ينفر
+2050|analogía|analogie|قياس تشبيهي
+2051|anécdota|anecdote|طرفة
+2052|anexar|annexer|يضم
+2053|aparato|appareil|جهاز
+2054|valoración|estimation|تثمين
+2055|aprensivo|craintif|متوجس
+2056|aptitud|aptitude|استعداد فطري
+2057|palestra|arène|ساحة
+2058|ascender|gravir|يصعد
+2059|aspirar|aspirer à|يطمح
+2060|ensamblar|assembler, monter|يجمع القطع
+2061|asertivo|assuré, assertif|حازم
+2062|activo, baza|atout|أصل ثمين
+2063|asegurar|assurer|يؤكد لـ
+2064|asombrar|étonner|يدهش
+2065|audacia|audace|جرأة
+2066|autonomía|autonomie|استقلالية
+2067|evitar|conjurer|يدرأ
+2068|desconcertar|déconcerter|يحير
+2069|desolador|sombre|قاتم
+2070|impulsar|stimuler|ينشط
+2071|infracción|violation|خرق
+2072|brevedad|brièveté|إيجاز
+2073|enérgico|vif|نشيط
+2074|grueso, volumen|masse|معظم
+2075|carga|fardeau|عبء
+2076|cautivar|captiver|يأسر
+2077|catalizador|catalyseur|محفز
+2078|cautela|prudence|حيطة
+2079|atesorar|chérir|يعتز بـ
+2080|crónico|chronique|مزمن
+2081|claridad|clarté|وضوح
+2082|cohesión|cohésion|تلاحم
+2083|conmemorar|commémorer|يحيي الذكرى
+2084|mercancía|marchandise|سلعة
+2085|compeler|forcer|يجبر
+2086|competente|compétent|كفء
+2087|compostura|sang-froid|رباطة جأش
+2088|conceder|concéder|يسلم بـ
+2089|propicio|propice|مؤات
+2090|conferir|conférer|يمنح
+2091|configuración|configuration|تهيئة
+2092|confinar|confiner|يحصر
+2093|ajustarse a|se conformer à|يساير المعايير
+2094|consenso|consensus|إجماع
+2095|consolidar|consolider|يرسخ
+2096|desprecio|mépris|ازدراء
+2097|supeditado|subordonné à|مشروط
+2098|contradicción|contradiction|تناقض
+2099|converger|converger|يتقارب
+2100|cordial|cordial|ودي
+2101|corroborar|corroborer|يعضد
+2102|credibilidad|crédibilité|مصداقية
+2103|criterio|critère|محك
+2104|amortiguar|atténuer l'ardeur|يخمد
+2105|decisivo|décisif|حاسم
+2106|dedicar|consacrer|يكرس
+2107|predeterminado|par défaut|افتراضي
+2108|desafiar|défier|يتحدى
+2109|denotar|dénoter|يدل على
+2110|retratar|dépeindre|يصور
+2111|privar|priver|يحرم
+2112|designar|désigner|يعين
+2113|desviarse|dévier|ينحرف
+2114|discreto|discret|كتوم
+2115|disfrazar|déguiser|يموه
+2116|eliminación de residuos|élimination, mise au rebut|التصرف في الشيء
+2117|diseminar|disséminer|يعمم
+2118|distorsionar|déformer les faits|يحرف
+2119|divergir|diverger|يتشعب
+2120|latente, inactivo|dormant|خامد
+2121|drástico|drastique|جذري
+2122|duración|durée|مدة
+2123|dinámico|dynamique|ديناميكي
+2124|suscitar|susciter|يستدر
+2125|eminente|éminent|مرموق
+2126|empírico|empirique|تجريبي
+2127|abarcar|englober|يشمل
+2128|enigmático|énigmatique|غامض كاللغز
+2129|enriquecer|enrichir|يثري
+2130|conllevar|entraîner|يستتبع
+2131|entidad|entité|كيان
+2132|vislumbrar|envisager l'avenir|يتخيل مستقبلا
+2133|equiparar|assimiler à|يساوي بين
+2134|erosionar|éroder|يحت
+2135|intensificarse|s'intensifier, dégénérer|يتصاعد
+2136|evocar|évoquer|يستدعي إلى الذهن
+2137|exento|exempt|معفى
+2138|ejercer|exercer|يبذل
+2139|exhaustivo|exhaustif|مستفيض
+2140|expeditar|hâter|يسرع الإنجاز
+2141|caducar|expirer|تنتهي صلاحيته
+2142|extraer|extraire|يستخرج
+2143|fluido|courant, fluide|طليق
+2144|venidero|à venir|قادم
+2145|frágil|fragile|سهل الكسر
+2146|gradual|graduel|تدريجي
+2147|captar|saisir|يستوعب
+2148|queja|grief|مظلمة
+2149|entorpecer|gêner|يعيق
+2150|armonioso|harmonieux|متناغم
+2151|hipotético|hypothétique|افتراضي نظري
+2152|incorporar|incorporer|يضم إلى
+2153|consentir|se laisser aller|يدلل
+2154|ingenioso|ingénieux|بارع
+2155|innovador|novateur|مبتكر
+2156|integral|intégral|جزء لا يتجزأ
+2157|integridad|intégrité|نزاهة
+2158|intensificar|intensifier|يشتد
+2159|interino|intérimaire|مؤقت
+2160|intimidar|intimider|يرهب
+2161|invocar|invoquer|يستشهد بـ
+2162|irrelevante|non pertinent|غير ذي صلة
+2163|jerga profesional|jargon|مصطلحات المهنة
+2164|entusiasta|vif, passionné|متلهف
+2165|lapso, descuido|défaillance|هفوة
+2166|latente|latent|كامن
+2167|palanca de influencia|levier|ورقة ضغط
+2168|responsabilidad legal|responsabilité légale|مسؤولية قانونية
+2169|persistir|s'attarder|يطيل البقاء
+2170|lucrativo|lucratif|مربح ماديا
+2171|manifestar|manifester|يبدي
+2172|marginal|marginal|هامشي
+2173|exiguo|maigre|هزيل
+2174|fusionarse|fusionner|يندمج
+2175|migrar|migrer|يهاجر
+2176|movilizar|mobiliser|يعبئ
+2177|moderado|modéré|معتدل
+2178|monitorizar|surveiller|يراقب
+2179|móvil, motivo|mobile|باعث
+2180|mutuo|mutuel|متبادل
+2181|narrativa|récit|سردية
+2182|descuidar|négliger|يهمل
+2183|neutral|neutre|محايد
+2184|destacado|notable, marquant|جدير بالذكر
