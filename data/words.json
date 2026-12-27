@@ -93272,2005 +93272,3007 @@
   "tr": "asistan, yardımcı eğitmen",
   "en": "teaching assistant",
   "de": "Lehrassistent",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "profesor asistente",
+  "fr": "assistant d'enseignement",
+  "ar": "مساعد تدريس"
  },
  {
   "tr": "görüşme saatleri",
   "en": "office hours",
   "de": "Sprechstunde",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "horario de tutoría",
+  "fr": "heures de permanence",
+  "ar": "الساعات المكتبية"
  },
  {
   "tr": "dönem ödevi",
   "en": "term paper",
   "de": "Seminararbeit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "trabajo trimestral",
+  "fr": "dissertation de fin de trimestre",
+  "ar": "بحث الفصل"
  },
  {
   "tr": "final sınavı",
   "en": "final exam",
   "de": "Abschlussprüfung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "examen final",
+  "fr": "examen final",
+  "ar": "الامتحان النهائي"
  },
  {
   "tr": "not ortalaması",
   "en": "grade point average",
   "de": "Notendurchschnitt",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "nota media",
+  "fr": "moyenne générale",
+  "ar": "المعدل التراكمي"
  },
  {
   "tr": "kredi saati",
   "en": "credit hour",
   "de": "Semesterwochenstunde",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "crédito académico",
+  "fr": "crédit universitaire",
+  "ar": "ساعة معتمدة"
  },
  {
   "tr": "yüksek lisans öğrencisi",
   "en": "graduate student",
   "de": "Doktorand",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "estudiante de posgrado",
+  "fr": "étudiant de troisième cycle",
+  "ar": "طالب دراسات عليا"
  },
  {
   "tr": "dekan",
   "en": "dean",
   "de": "Dekan",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "decano",
+  "fr": "doyen",
+  "ar": "عميد الكلية"
  },
  {
   "tr": "öğrenci işleri",
   "en": "registrar",
   "de": "Studentensekretariat",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "secretaría académica",
+  "fr": "service de la scolarité",
+  "ar": "مكتب التسجيل"
  },
  {
   "tr": "kabul, kayıt",
   "en": "admissions",
   "de": "Zulassung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "admisiones",
+  "fr": "admissions",
+  "ar": "القبول"
  },
  {
   "tr": "başvuru formu",
   "en": "application form",
   "de": "Bewerbungsformular",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "formulario de solicitud",
+  "fr": "formulaire de candidature",
+  "ar": "استمارة الطلب"
  },
  {
   "tr": "referans mektubu",
   "en": "recommendation letter",
   "de": "Empfehlungsschreiben",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "carta de recomendación",
+  "fr": "lettre de recommandation",
+  "ar": "خطاب توصية"
  },
  {
   "tr": "kişisel yazı (niyet mektubu)",
   "en": "personal statement",
   "de": "persönliches Statement",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "carta de motivación",
+  "fr": "lettre de motivation personnelle",
+  "ar": "البيان الشخصي"
  },
  {
   "tr": "yurt",
   "en": "campus housing",
   "de": "Wohnheim",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "residencia universitaria",
+  "fr": "logement sur le campus",
+  "ar": "السكن الجامعي"
  },
  {
   "tr": "yemek paketi",
   "en": "meal plan",
   "de": "Verpflegungsplan",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "plan de comidas",
+  "fr": "forfait repas",
+  "ar": "اشتراك الوجبات"
  },
  {
   "tr": "öğrenci birliği",
   "en": "student union",
   "de": "Studentenvertretung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "asociación de estudiantes",
+  "fr": "syndicat étudiant",
+  "ar": "اتحاد الطلاب"
  },
  {
   "tr": "harç muafiyeti",
   "en": "tuition waiver",
   "de": "Studiengebührenerlass",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "exención de matrícula",
+  "fr": "exonération des frais de scolarité",
+  "ar": "إعفاء من الرسوم الدراسية"
  },
  {
   "tr": "maddi yardım",
   "en": "financial aid",
   "de": "finanzielle Unterstützung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ayuda económica",
+  "fr": "aide financière",
+  "ar": "المساعدة المالية"
  },
  {
   "tr": "çalışarak okuma programı",
   "en": "work-study",
   "de": "Werkstudium",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "programa de estudio y trabajo",
+  "fr": "programme travail-études",
+  "ar": "برنامج العمل مع الدراسة"
  },
  {
   "tr": "staj programı",
   "en": "internship program",
   "de": "Praktikumsprogramm",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "programa de prácticas",
+  "fr": "programme de stage",
+  "ar": "برنامج التدريب العملي"
  },
  {
   "tr": "araştırma görevlisi",
   "en": "research assistant",
   "de": "wissenschaftlicher Mitarbeiter",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ayudante de investigación",
+  "fr": "assistant de recherche",
+  "ar": "مساعد باحث"
  },
  {
   "tr": "laboratuvar raporu",
   "en": "lab report",
   "de": "Laborbericht",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "informe de laboratorio",
+  "fr": "compte rendu de TP",
+  "ar": "تقرير المختبر"
  },
  {
   "tr": "saha çalışması",
   "en": "fieldwork",
   "de": "Feldarbeit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "trabajo de campo",
+  "fr": "travail de terrain",
+  "ar": "العمل الميداني"
  },
  {
   "tr": "grup projesi",
   "en": "group project",
   "de": "Gruppenprojekt",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "trabajo en grupo",
+  "fr": "projet de groupe",
+  "ar": "مشروع جماعي"
  },
  {
   "tr": "sunum",
   "en": "presentation",
   "de": "Präsentation",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "presentación",
+  "fr": "exposé",
+  "ar": "عرض تقديمي"
  },
  {
   "tr": "dağıtılan not",
   "en": "handout",
   "de": "Handout",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "material de clase",
+  "fr": "polycopié",
+  "ar": "مطبوعة موزعة"
  },
  {
   "tr": "süre uzatımı",
   "en": "deadline extension",
   "de": "Fristverlängerung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "prórroga del plazo",
+  "fr": "report d'échéance",
+  "ar": "تمديد الموعد النهائي"
  },
  {
   "tr": "geç teslim",
   "en": "late submission",
   "de": "verspätete Abgabe",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "entrega fuera de plazo",
+  "fr": "remise tardive",
+  "ar": "تسليم متأخر"
  },
  {
   "tr": "intihal politikası",
   "en": "plagiarism policy",
   "de": "Plagiatsrichtlinie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "normativa sobre plagio",
+  "fr": "règlement contre le plagiat",
+  "ar": "سياسة الانتحال"
  },
  {
   "tr": "atıf biçimi",
   "en": "citation style",
   "de": "Zitierstil",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "estilo de citación",
+  "fr": "norme de citation",
+  "ar": "أسلوب التوثيق"
  },
  {
   "tr": "kaynakça listesi",
   "en": "reference list",
   "de": "Literaturverzeichnis",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "lista de referencias",
+  "fr": "liste des références",
+  "ar": "قائمة المراجع"
  },
  {
   "tr": "özet",
   "en": "abstract summary",
   "de": "Zusammenfassung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "resumen",
+  "fr": "résumé analytique",
+  "ar": "مستخلص"
  },
  {
   "tr": "jeoloji dersi",
   "en": "geology lecture",
   "de": "Geologievorlesung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "clase de geología",
+  "fr": "cours de géologie",
+  "ar": "محاضرة الجيولوجيا"
  },
  {
   "tr": "antropoloji dersi",
   "en": "anthropology class",
   "de": "Anthropologiekurs",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "clase de antropología",
+  "fr": "cours d'anthropologie",
+  "ar": "حصة الأنثروبولوجيا"
  },
  {
   "tr": "astronomi dersi",
   "en": "astronomy lecture",
   "de": "Astronomievorlesung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "clase de astronomía",
+  "fr": "cours d'astronomie",
+  "ar": "محاضرة الفلك"
  },
  {
   "tr": "biyoloji laboratuvarı",
   "en": "biology lab",
   "de": "Biologielabor",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "laboratorio de biología",
+  "fr": "laboratoire de biologie",
+  "ar": "مختبر الأحياء"
  },
  {
   "tr": "fizik problemi",
   "en": "physics problem",
   "de": "Physikaufgabe",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "problema de física",
+  "fr": "problème de physique",
+  "ar": "مسألة فيزياء"
  },
  {
   "tr": "sanat tarihi",
   "en": "art history",
   "de": "Kunstgeschichte",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "historia del arte",
+  "fr": "histoire de l'art",
+  "ar": "تاريخ الفن"
  },
  {
   "tr": "rönesans sanatı",
   "en": "renaissance art",
   "de": "Kunst der Renaissance",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "arte renacentista",
+  "fr": "art de la Renaissance",
+  "ar": "فن عصر النهضة"
  },
  {
   "tr": "kübizm",
   "en": "cubism",
   "de": "Kubismus",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cubismo",
+  "fr": "cubisme",
+  "ar": "التكعيبية"
  },
  {
   "tr": "duvar resmi",
   "en": "mural",
   "de": "Wandgemälde",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "mural",
+  "fr": "peinture murale",
+  "ar": "لوحة جدارية"
  },
  {
   "tr": "fresk",
   "en": "fresco",
   "de": "Fresko",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "fresco",
+  "fr": "fresque",
+  "ar": "الفريسكو"
  },
  {
   "tr": "tekstil",
   "en": "textile",
   "de": "Textil",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "textil",
+  "fr": "textile",
+  "ar": "منسوجات"
  },
  {
   "tr": "dokumacılık",
   "en": "weaving",
   "de": "Weberei",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "tejeduría",
+  "fr": "tissage",
+  "ar": "الحياكة"
  },
  {
   "tr": "çivi yazısı",
   "en": "cuneiform",
   "de": "Keilschrift",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "escritura cuneiforme",
+  "fr": "cunéiforme",
+  "ar": "الخط المسماري"
  },
  {
   "tr": "hiyeroglif",
   "en": "hieroglyph",
   "de": "Hieroglyphe",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "jeroglífico",
+  "fr": "hiéroglyphe",
+  "ar": "الهيروغليفية"
  },
  {
   "tr": "kazı",
   "en": "excavation",
   "de": "Ausgrabung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "excavación",
+  "fr": "fouille",
+  "ar": "التنقيب"
  },
  {
   "tr": "kalıntılar",
   "en": "ruins",
   "de": "Ruinen",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ruinas",
+  "fr": "ruines",
+  "ar": "الأطلال"
  },
  {
   "tr": "Antik Mısır",
   "en": "ancient Egypt",
   "de": "das alte Ägypten",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "antiguo Egipto",
+  "fr": "Égypte ancienne",
+  "ar": "مصر القديمة"
  },
  {
   "tr": "Mezopotamya",
   "en": "Mesopotamia",
   "de": "Mesopotamien",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "Mesopotamia",
+  "fr": "Mésopotamie",
+  "ar": "بلاد الرافدين"
  },
  {
   "tr": "Roma İmparatorluğu",
   "en": "Roman Empire",
   "de": "Römisches Reich",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "Imperio romano",
+  "fr": "Empire romain",
+  "ar": "الإمبراطورية الرومانية"
  },
  {
   "tr": "feodalizm",
   "en": "feudalism",
   "de": "Feudalismus",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "feudalismo",
+  "fr": "féodalité",
+  "ar": "الإقطاع"
  },
  {
   "tr": "monarşi",
   "en": "monarchy",
   "de": "Monarchie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "monarquía",
+  "fr": "monarchie",
+  "ar": "الملكية"
  },
  {
   "tr": "deniz yolculuğu",
   "en": "voyage",
   "de": "Seereise",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "travesía marítima",
+  "fr": "traversée",
+  "ar": "رحلة بحرية"
  },
  {
   "tr": "yerleşim",
   "en": "settlement",
   "de": "Siedlung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "asentamiento",
+  "fr": "colonie de peuplement",
+  "ar": "مستوطنة"
  },
  {
   "tr": "ticaret yolu",
   "en": "trade route",
   "de": "Handelsroute",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ruta comercial",
+  "fr": "route commerciale",
+  "ar": "طريق تجاري"
  },
  {
   "tr": "İpek Yolu",
   "en": "silk road",
   "de": "Seidenstraße",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "Ruta de la Seda",
+  "fr": "route de la soie",
+  "ar": "طريق الحرير"
  },
  {
   "tr": "takas",
   "en": "bartering",
   "de": "Tauschhandel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "trueque",
+  "fr": "troc",
+  "ar": "المقايضة"
  },
  {
   "tr": "darphane",
   "en": "mint",
   "de": "Münzprägeanstalt",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "casa de la moneda",
+  "fr": "hôtel de la Monnaie",
+  "ar": "دار سك العملة"
  },
  {
   "tr": "vergi tahsildarı",
   "en": "tax collector",
   "de": "Steuereintreiber",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "recaudador de impuestos",
+  "fr": "percepteur",
+  "ar": "جابي الضرائب"
  },
  {
   "tr": "buzulların geri çekilmesi",
   "en": "glacier retreat",
   "de": "Gletscherrückgang",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "retroceso de los glaciares",
+  "fr": "recul des glaciers",
+  "ar": "انحسار الأنهار الجليدية"
  },
  {
   "tr": "buzul çağı",
   "en": "ice age",
   "de": "Eiszeit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "era glacial",
+  "fr": "ère glaciaire",
+  "ar": "العصر الجليدي"
  },
  {
   "tr": "fosil kayıtları",
   "en": "fossil record",
   "de": "Fossilienbestand",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "registro fósil",
+  "fr": "registre fossile",
+  "ar": "السجل الأحفوري"
  },
  {
   "tr": "göç düzeni",
   "en": "migration pattern",
   "de": "Wanderungsmuster",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "patrón migratorio",
+  "fr": "schéma migratoire",
+  "ar": "نمط الهجرة"
  },
  {
   "tr": "tozlaşma",
   "en": "pollination",
   "de": "Bestäubung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "polinización",
+  "fr": "pollinisation",
+  "ar": "التلقيح"
  },
  {
   "tr": "çimlenme",
   "en": "germination",
   "de": "Keimung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "germinación",
+  "fr": "germination",
+  "ar": "الإنبات"
  },
  {
   "tr": "fotosentez süreci",
   "en": "photosynthesis process",
   "de": "Photosyntheseprozess",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "proceso de fotosíntesis",
+  "fr": "processus de photosynthèse",
+  "ar": "عملية البناء الضوئي"
  },
  {
   "tr": "ekosistem dengesi",
   "en": "ecosystem balance",
   "de": "ökologisches Gleichgewicht",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "equilibrio del ecosistema",
+  "fr": "équilibre de l'écosystème",
+  "ar": "توازن النظام البيئي"
  },
  {
   "tr": "simbiyoz",
   "en": "symbiosis",
   "de": "Symbiose",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "simbiosis",
+  "fr": "symbiose",
+  "ar": "التعايش التكافلي"
  },
  {
   "tr": "parazit",
   "en": "parasite",
   "de": "Parasit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "parásito",
+  "fr": "parasite",
+  "ar": "طفيلي"
  },
  {
   "tr": "konak organizma",
   "en": "host organism",
   "de": "Wirtsorganismus",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "organismo huésped",
+  "fr": "organisme hôte",
+  "ar": "الكائن المضيف"
  },
  {
   "tr": "doğal seçilim",
   "en": "natural selection",
   "de": "natürliche Selektion",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "selección natural",
+  "fr": "sélection naturelle",
+  "ar": "الانتخاب الطبيعي"
  },
  {
   "tr": "uyum süreci",
   "en": "adaptation process",
   "de": "Anpassungsprozess",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "proceso de adaptación",
+  "fr": "processus d'adaptation",
+  "ar": "عملية التكيف"
  },
  {
   "tr": "bölge, toprak",
   "en": "territory",
   "de": "Revier",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "territorio",
+  "fr": "territoire",
+  "ar": "إقليم"
  },
  {
   "tr": "omurgalı",
   "en": "vertebrate",
   "de": "Wirbeltier",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "vertebrado",
+  "fr": "vertébré",
+  "ar": "فقاري"
  },
  {
   "tr": "omurgasız",
   "en": "invertebrate",
   "de": "wirbelloses Tier",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "invertebrado",
+  "fr": "invertébré",
+  "ar": "لافقاري"
  },
  {
   "tr": "kabuklu deniz canlısı",
   "en": "crustacean",
   "de": "Krebstier",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "crustáceo",
+  "fr": "crustacé",
+  "ar": "حيوان قشري"
  },
  {
   "tr": "yumuşakça",
   "en": "mollusk",
   "de": "Weichtier",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "molusco",
+  "fr": "mollusque",
+  "ar": "رخويات"
  },
  {
   "tr": "plankton",
   "en": "plankton",
   "de": "Plankton",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "plancton",
+  "fr": "plancton",
+  "ar": "العوالق"
  },
  {
   "tr": "mercan resifi",
   "en": "coral reef",
   "de": "Korallenriff",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "arrecife de coral",
+  "fr": "récif corallien",
+  "ar": "الشعاب المرجانية"
  },
  {
   "tr": "gel-git havuzu",
   "en": "tide pool",
   "de": "Gezeitentümpel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "charca de marea",
+  "fr": "mare résiduelle de marée",
+  "ar": "بركة المد والجزر"
  },
  {
   "tr": "haliç, nehir ağzı",
   "en": "estuary",
   "de": "Flussmündung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "estuario",
+  "fr": "estuaire",
+  "ar": "مصب النهر"
  },
  {
   "tr": "sulak alanlar",
   "en": "wetlands",
   "de": "Feuchtgebiete",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "humedales",
+  "fr": "zones humides",
+  "ar": "الأراضي الرطبة"
  },
  {
   "tr": "tundra ekosistemi",
   "en": "tundra ecosystem",
   "de": "Tundra-Ökosystem",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ecosistema de tundra",
+  "fr": "écosystème de toundra",
+  "ar": "النظام البيئي للتندرا"
  },
  {
   "tr": "yağmur ormanı çatısı",
   "en": "rainforest canopy",
   "de": "Blätterdach des Regenwalds",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "dosel de la selva",
+  "fr": "canopée tropicale",
+  "ar": "ظلة الغابة المطيرة"
  },
  {
   "tr": "alt tabaka (orman)",
   "en": "understory",
   "de": "Unterholz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sotobosque",
+  "fr": "sous-bois",
+  "ar": "الطبقة السفلى للغابة"
  },
  {
   "tr": "koşullanma",
   "en": "conditioning",
   "de": "Konditionierung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "condicionamiento",
+  "fr": "conditionnement",
+  "ar": "الإشراط"
  },
  {
   "tr": "pekiştirme",
   "en": "reinforcement",
   "de": "Verstärkung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "refuerzo",
+  "fr": "renforcement",
+  "ar": "التعزيز"
  },
  {
   "tr": "refleks",
   "en": "reflex",
   "de": "Reflex",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "reflejo",
+  "fr": "réflexe",
+  "ar": "منعكس"
  },
  {
   "tr": "kısa süreli bellek",
   "en": "short-term memory",
   "de": "Kurzzeitgedächtnis",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "memoria a corto plazo",
+  "fr": "mémoire à court terme",
+  "ar": "الذاكرة قصيرة المدى"
  },
  {
   "tr": "uzun süreli bellek",
   "en": "long-term memory",
   "de": "Langzeitgedächtnis",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "memoria a largo plazo",
+  "fr": "mémoire à long terme",
+  "ar": "الذاكرة طويلة المدى"
  },
  {
   "tr": "bilişsel gelişim",
   "en": "cognitive development",
   "de": "kognitive Entwicklung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "desarrollo cognitivo",
+  "fr": "développement cognitif",
+  "ar": "التطور المعرفي"
  },
  {
   "tr": "özsaygı",
   "en": "self-esteem",
   "de": "Selbstwertgefühl",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "autoestima",
+  "fr": "estime de soi",
+  "ar": "تقدير الذات"
  },
  {
   "tr": "kişilik özelliği",
   "en": "personality trait",
   "de": "Persönlichkeitsmerkmal",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "rasgo de personalidad",
+  "fr": "trait de personnalité",
+  "ar": "سمة شخصية"
  },
  {
   "tr": "içe dönük kişi",
   "en": "introvert",
   "de": "Introvertierter",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "introvertido",
+  "fr": "introverti",
+  "ar": "شخص انطوائي"
  },
  {
   "tr": "dışa dönük kişi",
   "en": "extrovert",
   "de": "Extrovertierter",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "extrovertido",
+  "fr": "extraverti",
+  "ar": "شخص منفتح اجتماعيا"
  },
  {
   "tr": "bilinçaltı",
   "en": "subconscious",
   "de": "Unterbewusstsein",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "subconsciente",
+  "fr": "subconscient",
+  "ar": "العقل الباطن"
  },
  {
   "tr": "halüsinasyon",
   "en": "hallucination",
   "de": "Halluzination",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "alucinación",
+  "fr": "hallucination",
+  "ar": "هلوسة"
  },
  {
   "tr": "fobi",
   "en": "phobia",
   "de": "Phobie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "fobia",
+  "fr": "phobie",
+  "ar": "رهاب"
  },
  {
   "tr": "danışmanlık",
   "en": "counseling",
   "de": "Beratung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "orientación psicológica",
+  "fr": "accompagnement psychologique",
+  "ar": "الإرشاد النفسي"
  },
  {
   "tr": "uyum",
   "en": "conformity",
   "de": "Konformität",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "conformidad",
+  "fr": "conformisme",
+  "ar": "المسايرة"
  },
  {
   "tr": "itaat",
   "en": "obedience",
   "de": "Gehorsam",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "obediencia",
+  "fr": "obéissance",
+  "ar": "الطاعة"
  },
  {
   "tr": "içsel motivasyon",
   "en": "intrinsic motivation",
   "de": "intrinsische Motivation",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "motivación intrínseca",
+  "fr": "motivation intrinsèque",
+  "ar": "الدافع الداخلي"
  },
  {
   "tr": "dışsal motivasyon",
   "en": "extrinsic motivation",
   "de": "extrinsische Motivation",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "motivación extrínseca",
+  "fr": "motivation extrinsèque",
+  "ar": "الدافع الخارجي"
  },
  {
   "tr": "öğrenme stili",
   "en": "learning style",
   "de": "Lernstil",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "estilo de aprendizaje",
+  "fr": "style d'apprentissage",
+  "ar": "أسلوب التعلم"
  },
  {
   "tr": "eleştirel düşünme",
   "en": "critical thinking",
   "de": "kritisches Denken",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "pensamiento crítico",
+  "fr": "esprit critique",
+  "ar": "التفكير النقدي"
  },
  {
   "tr": "problem çözme",
   "en": "problem solving",
   "de": "Problemlösung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "resolución de problemas",
+  "fr": "résolution de problèmes",
+  "ar": "حل المشكلات"
  },
  {
   "tr": "beyin fırtınası",
   "en": "brainstorming",
   "de": "Brainstorming",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "lluvia de ideas",
+  "fr": "remue-méninges",
+  "ar": "العصف الذهني"
  },
  {
   "tr": "şiir",
   "en": "poetry",
   "de": "Poesie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "poesía",
+  "fr": "poésie",
+  "ar": "الشعر"
  },
  {
   "tr": "ton, üslup",
   "en": "tone",
   "de": "Ton (Stil)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "tono",
+  "fr": "ton",
+  "ar": "النبرة"
  },
  {
   "tr": "önceden sezdirme",
   "en": "foreshadowing",
   "de": "Vorausdeutung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "presagio narrativo",
+  "fr": "préfiguration",
+  "ar": "التمهيد للأحداث"
  },
  {
   "tr": "konçerto",
   "en": "concerto",
   "de": "Konzert (Musikstück)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "concierto (obra)",
+  "fr": "concerto",
+  "ar": "كونشرتو"
  },
  {
   "tr": "tempo",
   "en": "tempo",
   "de": "Tempo",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "tempo",
+  "fr": "tempo",
+  "ar": "إيقاع السرعة"
  },
  {
   "tr": "akor",
   "en": "chord",
   "de": "Akkord",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "acorde",
+  "fr": "accord musical",
+  "ar": "وتر موسيقي مركب"
  },
  {
   "tr": "doğaçlama",
   "en": "improvisation",
   "de": "Improvisation",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "improvisación",
+  "fr": "improvisation",
+  "ar": "الارتجال"
  },
  {
   "tr": "halk müziği",
   "en": "folk music",
   "de": "Volksmusik",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "música folclórica",
+  "fr": "musique folklorique",
+  "ar": "الموسيقى الشعبية"
  },
  {
   "tr": "dil edinimi",
   "en": "language acquisition",
   "de": "Spracherwerb",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "adquisición del lenguaje",
+  "fr": "acquisition du langage",
+  "ar": "اكتساب اللغة"
  },
  {
   "tr": "kelime dağarcığı geliştirme",
   "en": "vocabulary building",
   "de": "Wortschatzaufbau",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ampliación de vocabulario",
+  "fr": "enrichissement du vocabulaire",
+  "ar": "تنمية المفردات"
  },
  {
   "tr": "dilbilgisi kuralı",
   "en": "grammar rule",
   "de": "Grammatikregel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "regla gramatical",
+  "fr": "règle de grammaire",
+  "ar": "قاعدة نحوية"
  },
  {
   "tr": "aksan, şive",
   "en": "accent",
   "de": "Akzent",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "acento",
+  "fr": "accent",
+  "ar": "لكنة"
  },
  {
   "tr": "işaret dili",
   "en": "sign language",
   "de": "Gebärdensprache",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "lengua de signos",
+  "fr": "langue des signes",
+  "ar": "لغة الإشارة"
  },
  {
   "tr": "Braille alfabesi",
   "en": "braille",
   "de": "Brailleschrift",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "braille",
+  "fr": "braille",
+  "ar": "طريقة برايل"
  },
  {
   "tr": "yazı sistemi",
   "en": "writing system",
   "de": "Schriftsystem",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sistema de escritura",
+  "fr": "système d'écriture",
+  "ar": "نظام الكتابة"
  },
  {
   "tr": "matbaa",
   "en": "printing press",
   "de": "Druckerpresse",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "imprenta",
+  "fr": "presse à imprimer",
+  "ar": "المطبعة"
  },
  {
   "tr": "üst toprak",
   "en": "topsoil",
   "de": "Mutterboden",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "capa superior del suelo",
+  "fr": "terre arable",
+  "ar": "التربة السطحية"
  },
  {
   "tr": "erozyon kontrolü",
   "en": "erosion control",
   "de": "Erosionsschutz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "control de la erosión",
+  "fr": "lutte contre l'érosion",
+  "ar": "مكافحة التعرية"
  },
  {
   "tr": "yeraltı su tabakası",
   "en": "aquifer",
   "de": "Grundwasserleiter",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "acuífero",
+  "fr": "aquifère",
+  "ar": "طبقة المياه الجوفية"
  },
  {
   "tr": "su havzası",
   "en": "watershed",
   "de": "Wasserscheide",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cuenca hidrográfica",
+  "fr": "bassin versant",
+  "ar": "مستجمع المياه"
  },
  {
   "tr": "yeraltı suyu",
   "en": "groundwater",
   "de": "Grundwasser",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "aguas subterráneas",
+  "fr": "eaux souterraines",
+  "ar": "المياه الجوفية"
  },
  {
   "tr": "tortul",
   "en": "sediment",
   "de": "Sediment",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sedimento",
+  "fr": "sédiment",
+  "ar": "رواسب"
  },
  {
   "tr": "tektonik plakalar",
   "en": "tectonic plates",
   "de": "tektonische Platten",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "placas tectónicas",
+  "fr": "plaques tectoniques",
+  "ar": "الصفائح التكتونية"
  },
  {
   "tr": "sismik dalga",
   "en": "seismic wave",
   "de": "Erdbebenwelle",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "onda sísmica",
+  "fr": "onde sismique",
+  "ar": "موجة زلزالية"
  },
  {
   "tr": "şiddet ölçeği",
   "en": "magnitude scale",
   "de": "Magnitudenskala",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "escala de magnitud",
+  "fr": "échelle de magnitude",
+  "ar": "مقياس قوة الزلزال"
  },
  {
   "tr": "kül bulutu",
   "en": "ash cloud",
   "de": "Aschewolke",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "nube de ceniza",
+  "fr": "nuage de cendres",
+  "ar": "سحابة رماد"
  },
  {
   "tr": "tsunami uyarısı",
   "en": "tsunami warning",
   "de": "Tsunamiwarnung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "alerta de tsunami",
+  "fr": "alerte au tsunami",
+  "ar": "إنذار تسونامي"
  },
  {
   "tr": "kasırga mevsimi",
   "en": "hurricane season",
   "de": "Hurrikansaison",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "temporada de huracanes",
+  "fr": "saison des ouragans",
+  "ar": "موسم الأعاصير"
  },
  {
   "tr": "sıcak hava dalgası",
   "en": "heat wave",
   "de": "Hitzewelle",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ola de calor",
+  "fr": "canicule",
+  "ar": "موجة حر"
  },
  {
   "tr": "soğuk cephe",
   "en": "cold front",
   "de": "Kaltfront",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "frente frío",
+  "fr": "front froid",
+  "ar": "جبهة باردة"
  },
  {
   "tr": "atmosfer basıncı",
   "en": "atmospheric pressure",
   "de": "Luftdruck",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "presión atmosférica",
+  "fr": "pression atmosphérique",
+  "ar": "الضغط الجوي"
  },
  {
   "tr": "partikül",
   "en": "particulate",
   "de": "Feinstaub",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "partículas en suspensión",
+  "fr": "particules fines",
+  "ar": "جسيمات دقيقة"
  },
  {
   "tr": "rüzgar çiftliği",
   "en": "wind farm",
   "de": "Windpark",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "parque eólico",
+  "fr": "parc éolien",
+  "ar": "مزرعة رياح"
  },
  {
   "tr": "nükleer santral",
   "en": "nuclear plant",
   "de": "Kernkraftwerk",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "central nuclear",
+  "fr": "centrale nucléaire",
+  "ar": "محطة نووية"
  },
  {
   "tr": "elektrik şebekesi",
   "en": "power grid",
   "de": "Stromnetz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "red eléctrica",
+  "fr": "réseau électrique",
+  "ar": "شبكة الكهرباء"
  },
  {
   "tr": "enerji verimliliği",
   "en": "energy efficiency",
   "de": "Energieeffizienz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "eficiencia energética",
+  "fr": "efficacité énergétique",
+  "ar": "كفاءة الطاقة"
  },
  {
   "tr": "milli park",
   "en": "national park",
   "de": "Nationalpark",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "parque nacional",
+  "fr": "parc national",
+  "ar": "حديقة وطنية"
  },
  {
   "tr": "su ürünleri yetiştiriciliği",
   "en": "aquaculture",
   "de": "Aquakultur",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "acuicultura",
+  "fr": "aquaculture",
+  "ar": "الاستزراع المائي"
  },
  {
   "tr": "ürün rotasyonu",
   "en": "crop rotation",
   "de": "Fruchtfolge",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "rotación de cultivos",
+  "fr": "rotation des cultures",
+  "ar": "الدورة الزراعية"
  },
  {
   "tr": "hasat verimi",
   "en": "harvest yield",
   "de": "Ernteertrag",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "rendimiento de la cosecha",
+  "fr": "rendement des récoltes",
+  "ar": "غلة المحصول"
  },
  {
   "tr": "genetiği değiştirilmiş",
   "en": "genetically modified",
   "de": "gentechnisch verändert",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "modificado genéticamente",
+  "fr": "génétiquement modifié",
+  "ar": "معدل وراثيا"
  },
  {
   "tr": "gıda güvenliği",
   "en": "food security",
   "de": "Ernährungssicherheit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "seguridad alimentaria",
+  "fr": "sécurité alimentaire",
+  "ar": "الأمن الغذائي"
  },
  {
   "tr": "yetersiz beslenme oranı",
   "en": "malnutrition rate",
   "de": "Mangelernährungsrate",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "tasa de desnutrición",
+  "fr": "taux de malnutrition",
+  "ar": "معدل سوء التغذية"
  },
  {
   "tr": "telekonferans",
   "en": "conference call",
   "de": "Telefonkonferenz",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "teleconferencia",
+  "fr": "conférence téléphonique",
+  "ar": "مكالمة جماعية"
  },
  {
   "tr": "toplantı tutanağı",
   "en": "minutes of the meeting",
   "de": "Sitzungsprotokoll",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "acta de la reunión",
+  "fr": "procès-verbal de réunion",
+  "ar": "محضر الاجتماع"
  },
  {
   "tr": "üç aylık rapor",
   "en": "quarterly report",
   "de": "Quartalsbericht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "informe trimestral",
+  "fr": "rapport trimestriel",
+  "ar": "تقرير ربع سنوي"
  },
  {
   "tr": "yıllık rapor",
   "en": "annual report",
   "de": "Jahresbericht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "informe anual",
+  "fr": "rapport annuel",
+  "ar": "التقرير السنوي"
  },
  {
   "tr": "kâr ve zarar",
   "en": "profit and loss",
   "de": "Gewinn und Verlust",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pérdidas y ganancias",
+  "fr": "pertes et profits",
+  "ar": "الأرباح والخسائر"
  },
  {
   "tr": "bütçe tahmini",
   "en": "budget forecast",
   "de": "Budgetprognose",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "previsión presupuestaria",
+  "fr": "prévision budgétaire",
+  "ar": "توقعات الميزانية"
  },
  {
   "tr": "masraf raporu",
   "en": "expense report",
   "de": "Spesenabrechnung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "informe de gastos",
+  "fr": "note de frais",
+  "ar": "تقرير المصروفات"
  },
  {
   "tr": "geri ödeme",
   "en": "reimbursement",
   "de": "Kostenerstattung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "reembolso",
+  "fr": "remboursement",
+  "ar": "تعويض النفقات"
  },
  {
   "tr": "teslim tarihi",
   "en": "delivery date",
   "de": "Liefertermin",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fecha de entrega",
+  "fr": "date de livraison",
+  "ar": "تاريخ التسليم"
  },
  {
   "tr": "gönderim adresi",
   "en": "shipping address",
   "de": "Lieferadresse",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "dirección de envío",
+  "fr": "adresse de livraison",
+  "ar": "عنوان الشحن"
  },
  {
   "tr": "takip numarası",
   "en": "tracking number",
   "de": "Sendungsnummer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "número de seguimiento",
+  "fr": "numéro de suivi",
+  "ar": "رقم التتبع"
  },
  {
   "tr": "envanter, stok",
   "en": "inventory",
   "de": "Inventar",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "inventario",
+  "fr": "inventaire",
+  "ar": "المخزون"
  },
  {
   "tr": "stok seviyesi",
   "en": "stock level",
   "de": "Lagerbestand",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "nivel de existencias",
+  "fr": "niveau des stocks",
+  "ar": "مستوى المخزون"
  },
  {
   "tr": "stokta yok",
   "en": "out of stock",
   "de": "nicht vorrätig",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "agotado",
+  "fr": "en rupture de stock",
+  "ar": "غير متوفر بالمخزن"
  },
  {
   "tr": "stok gelince gönderilecek sipariş",
   "en": "back order",
   "de": "Nachbestellung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pedido pendiente",
+  "fr": "commande en souffrance",
+  "ar": "طلبية مؤجلة"
  },
  {
   "tr": "tedarikçi",
   "en": "supplier",
   "de": "Lieferant",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "proveedor",
+  "fr": "fournisseur",
+  "ar": "المورد"
  },
  {
   "tr": "satıcı",
   "en": "vendor",
   "de": "Anbieter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "vendedor",
+  "fr": "vendeur",
+  "ar": "البائع"
  },
  {
   "tr": "sözleşme yenileme",
   "en": "contract renewal",
   "de": "Vertragsverlängerung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "renovación del contrato",
+  "fr": "renouvellement de contrat",
+  "ar": "تجديد العقد"
  },
  {
   "tr": "şartlar ve koşullar",
   "en": "terms and conditions",
   "de": "Geschäftsbedingungen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "términos y condiciones",
+  "fr": "conditions générales",
+  "ar": "الشروط والأحكام"
  },
  {
   "tr": "garanti süresi",
   "en": "warranty period",
   "de": "Garantiezeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "período de garantía",
+  "fr": "période de garantie",
+  "ar": "مدة الضمان"
  },
  {
   "tr": "iade politikası",
   "en": "return policy",
   "de": "Rückgaberecht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "política de devoluciones",
+  "fr": "politique de retour",
+  "ar": "سياسة الإرجاع"
  },
  {
   "tr": "yardım masası",
   "en": "help desk",
   "de": "Helpdesk",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "servicio de soporte",
+  "fr": "service d'assistance",
+  "ar": "مكتب المساعدة"
  },
  {
   "tr": "şikayet yönetimi",
   "en": "complaint handling",
   "de": "Beschwerdemanagement",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "gestión de quejas",
+  "fr": "traitement des réclamations",
+  "ar": "معالجة الشكاوى"
  },
  {
   "tr": "servis ücreti",
   "en": "service charge",
   "de": "Servicegebühr",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cargo por servicio",
+  "fr": "frais de service",
+  "ar": "رسوم الخدمة"
  },
  {
   "tr": "indirim kodu",
   "en": "discount code",
   "de": "Rabattcode",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "código de descuento",
+  "fr": "code de réduction",
+  "ar": "رمز الخصم"
  },
  {
   "tr": "toplu sipariş",
   "en": "bulk order",
   "de": "Großbestellung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pedido al por mayor",
+  "fr": "commande en gros",
+  "ar": "طلبية بالجملة"
  },
  {
   "tr": "toptan",
   "en": "wholesale",
   "de": "Großhandel",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "al por mayor",
+  "fr": "vente en gros",
+  "ar": "بالجملة"
  },
  {
   "tr": "perakende fiyat",
   "en": "retail price",
   "de": "Verkaufspreis",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "precio de venta al público",
+  "fr": "prix de détail",
+  "ar": "سعر التجزئة"
  },
  {
   "tr": "fiyat listesi",
   "en": "price list",
   "de": "Preisliste",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "lista de precios",
+  "fr": "tarif",
+  "ar": "قائمة الأسعار"
  },
  {
   "tr": "fiyat teklifi",
   "en": "quotation",
   "de": "Kostenvoranschlag",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "presupuesto (oferta)",
+  "fr": "devis",
+  "ar": "عرض سعر"
  },
  {
   "tr": "teslim edilecek ürün",
   "en": "deliverable",
   "de": "Liefergegenstand",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "entregable",
+  "fr": "livrable",
+  "ar": "المنتج المطلوب تسليمه"
  },
  {
   "tr": "paydaş",
   "en": "stakeholder",
   "de": "Stakeholder",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "parte interesada",
+  "fr": "partie prenante",
+  "ar": "صاحب المصلحة"
  },
  {
   "tr": "bölüm müdürü",
   "en": "department head",
   "de": "Abteilungsleiter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "jefe de departamento",
+  "fr": "chef de service",
+  "ar": "رئيس القسم"
  },
  {
   "tr": "iş ilanı, boş kadro",
   "en": "job vacancy",
   "de": "offene Stelle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "puesto vacante",
+  "fr": "poste à pourvoir",
+  "ar": "وظيفة شاغرة"
  },
  {
   "tr": "özgeçmiş",
   "en": "résumé",
   "de": "Lebenslauf",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "currículum",
+  "fr": "CV",
+  "ar": "السيرة الذاتية"
  },
  {
   "tr": "referans kontrolü",
   "en": "reference check",
   "de": "Referenzprüfung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "comprobación de referencias",
+  "fr": "vérification des références",
+  "ar": "التحقق من المراجع"
  },
  {
   "tr": "deneme süresi",
   "en": "probation period",
   "de": "Probezeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "período de prueba",
+  "fr": "période probatoire",
+  "ar": "فترة الاختبار"
  },
  {
   "tr": "maaş pazarlığı",
   "en": "salary negotiation",
   "de": "Gehaltsverhandlung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "negociación salarial",
+  "fr": "négociation salariale",
+  "ar": "التفاوض على الراتب"
  },
  {
   "tr": "zam",
   "en": "pay raise",
   "de": "Gehaltserhöhung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "aumento de sueldo",
+  "fr": "augmentation de salaire",
+  "ar": "زيادة الراتب"
  },
  {
   "tr": "yan haklar paketi",
   "en": "benefits package",
   "de": "Sozialleistungen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "paquete de prestaciones",
+  "fr": "avantages sociaux",
+  "ar": "حزمة المزايا"
  },
  {
   "tr": "ücretli izin",
   "en": "paid leave",
   "de": "bezahlter Urlaub",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "permiso remunerado",
+  "fr": "congé payé",
+  "ar": "إجازة مدفوعة"
  },
  {
   "tr": "ebeveyn izni",
   "en": "parental leave",
   "de": "Elternzeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "permiso parental",
+  "fr": "congé parental",
+  "ar": "إجازة والدية"
  },
  {
   "tr": "iş seyahati",
   "en": "business trip",
   "de": "Geschäftsreise",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "viaje de negocios",
+  "fr": "voyage d'affaires",
+  "ar": "رحلة عمل"
  },
  {
   "tr": "seyahat programı",
   "en": "travel itinerary",
   "de": "Reiseplan",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "itinerario de viaje",
+  "fr": "itinéraire de voyage",
+  "ar": "برنامج الرحلة"
  },
  {
   "tr": "aktarmalı uçuş",
   "en": "connecting flight",
   "de": "Anschlussflug",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "vuelo de conexión",
+  "fr": "vol en correspondance",
+  "ar": "رحلة مواصلة"
  },
  {
   "tr": "uçuş gecikmesi",
   "en": "flight delay",
   "de": "Flugverspätung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "retraso del vuelo",
+  "fr": "retard de vol",
+  "ar": "تأخر الرحلة"
  },
  {
   "tr": "rezervasyon onayı",
   "en": "booking confirmation",
   "de": "Buchungsbestätigung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "confirmación de reserva",
+  "fr": "confirmation de réservation",
+  "ar": "تأكيد الحجز"
  },
  {
   "tr": "araç kiralama",
   "en": "car rental",
   "de": "Autovermietung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "alquiler de coches",
+  "fr": "location de voitures",
+  "ar": "تأجير السيارات"
  },
  {
   "tr": "otel rezervasyonu",
   "en": "hotel reservation",
   "de": "Hotelreservierung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "reserva de hotel",
+  "fr": "réservation d'hôtel",
+  "ar": "حجز فندق"
  },
  {
   "tr": "oda servisi",
   "en": "room service",
   "de": "Zimmerservice",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "servicio de habitaciones",
+  "fr": "service en chambre",
+  "ar": "خدمة الغرف"
  },
  {
   "tr": "toplantı odası",
   "en": "conference room",
   "de": "Konferenzraum",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sala de conferencias",
+  "fr": "salle de conférence",
+  "ar": "قاعة الاجتماعات"
  },
  {
   "tr": "fotokopi makinesi",
   "en": "photocopier",
   "de": "Kopierer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fotocopiadora",
+  "fr": "photocopieuse",
+  "ar": "آلة تصوير المستندات"
  },
  {
   "tr": "kırtasiye",
   "en": "stationery",
   "de": "Schreibwaren",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "material de papelería",
+  "fr": "papeterie",
+  "ar": "القرطاسية"
  },
  {
   "tr": "dosya dolabı",
   "en": "filing cabinet",
   "de": "Aktenschrank",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "archivador",
+  "fr": "classeur à tiroirs",
+  "ar": "خزانة الملفات"
  },
  {
   "tr": "ofis malzemeleri",
   "en": "office supplies",
   "de": "Büromaterial",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "material de oficina",
+  "fr": "fournitures de bureau",
+  "ar": "لوازم المكتب"
  },
  {
   "tr": "not, dahili yazı",
   "en": "memo",
   "de": "Mitteilung (intern)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "memorándum",
+  "fr": "note de service",
+  "ar": "مذكرة داخلية"
  },
  {
   "tr": "e-posta eki",
   "en": "email attachment",
   "de": "E-Mail-Anhang",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "archivo adjunto",
+  "fr": "pièce jointe",
+  "ar": "مرفق البريد"
  },
  {
   "tr": "sesli mesaj",
   "en": "voicemail",
   "de": "Mailbox",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "buzón de voz",
+  "fr": "messagerie vocale",
+  "ar": "البريد الصوتي"
  },
  {
   "tr": "dahili numara",
   "en": "extension number",
   "de": "Durchwahl",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "número de extensión",
+  "fr": "numéro de poste",
+  "ar": "رقم التحويلة"
  },
  {
   "tr": "santral",
   "en": "switchboard",
   "de": "Telefonzentrale",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "centralita",
+  "fr": "standard téléphonique",
+  "ar": "مقسم الهاتف"
  },
  {
   "tr": "resepsiyon masası",
   "en": "receptionist desk",
   "de": "Empfangstresen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "mostrador de recepción",
+  "fr": "bureau d'accueil",
+  "ar": "مكتب الاستقبال"
  },
  {
   "tr": "ziyaretçi kartı",
   "en": "visitor badge",
   "de": "Besucherausweis",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pase de visitante",
+  "fr": "badge visiteur",
+  "ar": "بطاقة الزائر"
  },
  {
   "tr": "güvenlik kontrolü",
   "en": "security check",
   "de": "Sicherheitskontrolle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "control de seguridad",
+  "fr": "contrôle de sécurité",
+  "ar": "التفتيش الأمني"
  },
  {
   "tr": "kıyafet kuralı",
   "en": "dress code",
   "de": "Kleiderordnung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "código de vestimenta",
+  "fr": "code vestimentaire",
+  "ar": "قواعد اللباس"
  },
  {
   "tr": "ekip çalışması etkinliği",
   "en": "team building",
   "de": "Teambuilding",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "actividad de cohesión de equipo",
+  "fr": "activité de cohésion d'équipe",
+  "ar": "نشاط بناء الفريق"
  },
  {
   "tr": "eğitim oturumu",
   "en": "training session",
   "de": "Schulung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sesión de formación",
+  "fr": "séance de formation",
+  "ar": "جلسة تدريبية"
  },
  {
   "tr": "atölye",
   "en": "workshop",
   "de": "Workshop",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "taller",
+  "fr": "atelier",
+  "ar": "ورشة عمل"
  },
  {
   "tr": "seminer kaydı",
   "en": "seminar registration",
   "de": "Seminaranmeldung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "inscripción al seminario",
+  "fr": "inscription au séminaire",
+  "ar": "التسجيل في الندوة"
  },
  {
   "tr": "ticaret fuarı",
   "en": "trade fair",
   "de": "Messe",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "feria comercial",
+  "fr": "salon professionnel",
+  "ar": "معرض تجاري"
  },
  {
   "tr": "fuar standı",
   "en": "exhibition booth",
   "de": "Messestand",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "estand de exposición",
+  "fr": "stand d'exposition",
+  "ar": "جناح العرض"
  },
  {
   "tr": "basın bülteni",
   "en": "press release",
   "de": "Pressemitteilung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "comunicado de prensa",
+  "fr": "communiqué de presse",
+  "ar": "بيان صحفي"
  },
  {
   "tr": "sosyal medya kampanyası",
   "en": "social media campaign",
   "de": "Social-Media-Kampagne",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "campaña en redes sociales",
+  "fr": "campagne sur les réseaux sociaux",
+  "ar": "حملة على وسائل التواصل"
  },
  {
   "tr": "müşteri geri bildirimi",
   "en": "customer feedback",
   "de": "Kundenfeedback",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "opinión del cliente",
+  "fr": "retour client",
+  "ar": "ملاحظات العملاء"
  },
  {
   "tr": "memnuniyet anketi",
   "en": "satisfaction survey",
   "de": "Zufriedenheitsumfrage",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "encuesta de satisfacción",
+  "fr": "enquête de satisfaction",
+  "ar": "استبيان الرضا"
  },
  {
   "tr": "sadakat programı",
   "en": "loyalty program",
   "de": "Treueprogramm",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "programa de fidelización",
+  "fr": "programme de fidélité",
+  "ar": "برنامج الولاء"
  },
  {
   "tr": "ücretsiz deneme",
   "en": "free trial",
   "de": "kostenlose Testphase",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "prueba gratuita",
+  "fr": "essai gratuit",
+  "ar": "تجربة مجانية"
  },
  {
   "tr": "abonelik",
   "en": "subscription",
   "de": "Abonnement",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "suscripción",
+  "fr": "abonnement",
+  "ar": "اشتراك"
  },
  {
   "tr": "yenileme bildirimi",
   "en": "renewal notice",
   "de": "Verlängerungshinweis",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "aviso de renovación",
+  "fr": "avis de renouvellement",
+  "ar": "إشعار التجديد"
  },
  {
   "tr": "gecikme ücreti",
   "en": "late fee",
   "de": "Mahngebühr",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "recargo por demora",
+  "fr": "pénalité de retard",
+  "ar": "غرامة التأخير"
  },
  {
   "tr": "gecikmiş ödeme",
   "en": "overdue payment",
   "de": "überfälliger Betrag",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pago atrasado",
+  "fr": "paiement en retard",
+  "ar": "دفعة متأخرة"
  },
  {
   "tr": "ödeme koşulları",
   "en": "payment terms",
   "de": "Zahlungsbedingungen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "condiciones de pago",
+  "fr": "modalités de paiement",
+  "ar": "شروط الدفع"
  },
  {
   "tr": "kredi başvurusu",
   "en": "loan application",
   "de": "Kreditantrag",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "solicitud de préstamo",
+  "fr": "demande de prêt",
+  "ar": "طلب قرض"
  },
  {
   "tr": "faiz ödemesi",
   "en": "interest payment",
   "de": "Zinszahlung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pago de intereses",
+  "fr": "paiement des intérêts",
+  "ar": "دفع الفوائد"
  },
  {
   "tr": "birleşme ve satın alma",
   "en": "merger and acquisition",
   "de": "Fusionen und Übernahmen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fusiones y adquisiciones",
+  "fr": "fusion-acquisition",
+  "ar": "الاندماج والاستحواذ"
  },
  {
   "tr": "genel merkez",
   "en": "headquarters",
   "de": "Hauptsitz",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sede central",
+  "fr": "siège social",
+  "ar": "المقر الرئيسي"
  },
  {
   "tr": "şube",
   "en": "branch office",
   "de": "Zweigstelle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sucursal",
+  "fr": "succursale",
+  "ar": "فرع"
  },
  {
   "tr": "bayi sahibi",
   "en": "franchise owner",
   "de": "Franchisenehmer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "propietario de franquicia",
+  "fr": "franchisé",
+  "ar": "صاحب الامتياز"
  },
  {
   "tr": "marka bağlılığı",
   "en": "brand loyalty",
   "de": "Markentreue",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fidelidad a la marca",
+  "fr": "fidélité à la marque",
+  "ar": "الولاء للعلامة التجارية"
  },
  {
   "tr": "tüketici davranışı",
   "en": "consumer behavior",
   "de": "Konsumentenverhalten",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "comportamiento del consumidor",
+  "fr": "comportement du consommateur",
+  "ar": "سلوك المستهلك"
  },
  {
   "tr": "reklam kampanyası",
   "en": "advertising campaign",
   "de": "Werbekampagne",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "campaña publicitaria",
+  "fr": "campagne publicitaire",
+  "ar": "حملة إعلانية"
  },
  {
   "tr": "fiyatlandırma stratejisi",
   "en": "pricing strategy",
   "de": "Preisstrategie",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "estrategia de precios",
+  "fr": "stratégie tarifaire",
+  "ar": "استراتيجية التسعير"
  },
  {
   "tr": "ürün lansmanı",
   "en": "product launch",
   "de": "Produkteinführung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "lanzamiento de producto",
+  "fr": "lancement de produit",
+  "ar": "إطلاق المنتج"
  },
  {
   "tr": "rekabet avantajı",
   "en": "competitive advantage",
   "de": "Wettbewerbsvorteil",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "ventaja competitiva",
+  "fr": "avantage concurrentiel",
+  "ar": "ميزة تنافسية"
  },
  {
   "tr": "tedarik zinciri",
   "en": "supply chain",
   "de": "Lieferkette",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cadena de suministro",
+  "fr": "chaîne d'approvisionnement",
+  "ar": "سلسلة التوريد"
  },
  {
   "tr": "dış kaynak kullanımı",
   "en": "outsourcing",
   "de": "Outsourcing",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "externalización",
+  "fr": "externalisation",
+  "ar": "التعهيد الخارجي"
  },
  {
   "tr": "seri üretim",
   "en": "mass production",
   "de": "Massenproduktion",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "producción en masa",
+  "fr": "production de masse",
+  "ar": "الإنتاج الضخم"
  },
  {
   "tr": "montaj hattı",
   "en": "assembly line",
   "de": "Fließband",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cadena de montaje",
+  "fr": "chaîne de montage",
+  "ar": "خط التجميع"
  },
  {
   "tr": "işçi sendikası",
   "en": "labor union",
   "de": "Gewerkschaft",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sindicato",
+  "fr": "syndicat ouvrier",
+  "ar": "نقابة عمالية"
  },
  {
   "tr": "başa baş noktası",
   "en": "break-even point",
   "de": "Gewinnschwelle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "punto de equilibrio",
+  "fr": "seuil de rentabilité",
+  "ar": "نقطة التعادل"
  },
  {
   "tr": "değer kaybı, amortisman",
   "en": "depreciation",
   "de": "Abschreibung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "depreciación",
+  "fr": "dépréciation",
+  "ar": "الإهلاك"
  },
  {
   "tr": "enflasyon oranı",
   "en": "inflation rate",
   "de": "Inflationsrate",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "tasa de inflación",
+  "fr": "taux d'inflation",
+  "ar": "معدل التضخم"
  },
  {
   "tr": "borsa çöküşü",
   "en": "stock market crash",
   "de": "Börsencrash",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "desplome bursátil",
+  "fr": "krach boursier",
+  "ar": "انهيار البورصة"
  },
  {
   "tr": "yatırım fonu",
   "en": "mutual fund",
   "de": "Investmentfonds",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fondo de inversión",
+  "fr": "fonds commun de placement",
+  "ar": "صندوق استثمار مشترك"
  },
  {
   "tr": "vergi dilimi",
   "en": "tax bracket",
   "de": "Steuerklasse",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "tramo impositivo",
+  "fr": "tranche d'imposition",
+  "ar": "شريحة ضريبية"
  },
  {
   "tr": "vergi kaçırma",
   "en": "tax evasion",
   "de": "Steuerhinterziehung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "evasión fiscal",
+  "fr": "fraude fiscale",
+  "ar": "التهرب الضريبي"
  },
  {
   "tr": "güvenlik duvarı",
   "en": "firewall",
   "de": "Firewall",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cortafuegos",
+  "fr": "pare-feu",
+  "ar": "جدار الحماية"
  },
  {
   "tr": "siber güvenlik",
   "en": "cybersecurity",
   "de": "Cybersicherheit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "ciberseguridad",
+  "fr": "cybersécurité",
+  "ar": "الأمن السيبراني"
  },
  {
   "tr": "veri ihlali",
   "en": "data breach",
   "de": "Datenleck",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "filtración de datos",
+  "fr": "fuite de données",
+  "ar": "اختراق البيانات"
  },
  {
   "tr": "bulut depolama",
   "en": "cloud storage",
   "de": "Cloud-Speicher",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "almacenamiento en la nube",
+  "fr": "stockage en nuage",
+  "ar": "التخزين السحابي"
  },
  {
   "tr": "kablosuz ağ",
   "en": "wireless network",
   "de": "WLAN-Netzwerk",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "red inalámbrica",
+  "fr": "réseau sans fil",
+  "ar": "شبكة لاسلكية"
  },
  {
   "tr": "ön eleme listesi",
   "en": "shortlist",
   "de": "engere Auswahl",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "lista de preseleccionados",
+  "fr": "liste de présélection",
+  "ar": "القائمة المختصرة"
  },
  {
   "tr": "yetenek avcısı",
   "en": "headhunter",
   "de": "Headhunter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cazatalentos",
+  "fr": "chasseur de têtes",
+  "ar": "صائد المواهب"
  },
  {
   "tr": "işten çıkarma",
   "en": "layoff",
   "de": "Entlassung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "despido colectivo",
+  "fr": "licenciement économique",
+  "ar": "تسريح العمال"
  },
  {
   "tr": "kıdem tazminatı",
   "en": "severance",
   "de": "Abfindung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "indemnización por despido",
+  "fr": "indemnité de départ",
+  "ar": "مكافأة نهاية الخدمة"
  },
  {
   "tr": "fazla mesai ücreti",
   "en": "overtime pay",
   "de": "Überstundenvergütung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "paga de horas extra",
+  "fr": "rémunération des heures supplémentaires",
+  "ar": "أجر العمل الإضافي"
  },
  {
   "tr": "gece vardiyası",
   "en": "night shift",
   "de": "Nachtschicht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "turno de noche",
+  "fr": "poste de nuit",
+  "ar": "وردية ليلية"
  },
  {
   "tr": "yarı zamanlı",
   "en": "part-time",
   "de": "Teilzeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "a tiempo parcial",
+  "fr": "à temps partiel",
+  "ar": "بدوام جزئي"
  },
  {
   "tr": "tam zamanlı",
   "en": "full-time",
   "de": "Vollzeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "a tiempo completo",
+  "fr": "à temps plein",
+  "ar": "بدوام كامل"
  },
  {
   "tr": "müteahhit, yüklenici",
   "en": "contractor",
   "de": "Auftragnehmer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "contratista",
+  "fr": "entrepreneur sous-traitant",
+  "ar": "مقاول"
  },
  {
   "tr": "geçici istihdam bürosu",
   "en": "temp agency",
   "de": "Zeitarbeitsfirma",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "agencia de trabajo temporal",
+  "fr": "agence d'intérim",
+  "ar": "وكالة توظيف مؤقت"
  },
  {
   "tr": "stajyer, eğitim gören",
   "en": "trainee",
   "de": "Auszubildender",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "aprendiz",
+  "fr": "stagiaire en formation",
+  "ar": "متدرب"
  },
  {
   "tr": "stajyer",
   "en": "intern",
   "de": "Praktikant",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "becario de prácticas",
+  "fr": "stagiaire",
+  "ar": "متدرب في الشركة"
  },
  {
   "tr": "genel müdür",
   "en": "CEO",
   "de": "Geschäftsführer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "director ejecutivo",
+  "fr": "PDG",
+  "ar": "الرئيس التنفيذي"
  },
  {
   "tr": "yönetim kurulu",
   "en": "board of directors",
   "de": "Vorstand",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "consejo de administración",
+  "fr": "conseil d'administration",
+  "ar": "مجلس الإدارة"
  },
  {
   "tr": "hissedarlar toplantısı",
   "en": "shareholder meeting",
   "de": "Aktionärsversammlung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "junta de accionistas",
+  "fr": "réunion des actionnaires",
+  "ar": "اجتماع المساهمين"
  },
  {
   "tr": "genel kurul toplantısı",
   "en": "annual general meeting",
   "de": "Jahreshauptversammlung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "junta general anual",
+  "fr": "assemblée générale annuelle",
+  "ar": "الجمعية العمومية السنوية"
  },
  {
   "tr": "gündem maddesi",
   "en": "agenda item",
   "de": "Tagesordnungspunkt",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "punto del orden del día",
+  "fr": "point à l'ordre du jour",
+  "ar": "بند في جدول الأعمال"
  },
  {
   "tr": "toplantı yeter sayısı",
   "en": "quorum",
   "de": "Beschlussfähigkeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "quórum",
+  "fr": "quorum",
+  "ar": "النصاب القانوني"
  },
  {
   "tr": "başkan",
   "en": "chairperson",
   "de": "Vorsitzender",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "presidente de la junta",
+  "fr": "président de séance",
+  "ar": "رئيس الجلسة"
  },
  {
   "tr": "saymanı",
   "en": "treasurer",
   "de": "Schatzmeister",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "tesorero",
+  "fr": "trésorier",
+  "ar": "أمين الصندوق"
  },
  {
   "tr": "denetçi",
   "en": "auditor",
   "de": "Prüfer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "auditor",
+  "fr": "auditeur",
+  "ar": "مدقق الحسابات"
  },
  {
   "tr": "analist",
   "en": "analyst",
   "de": "Analyst",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "analista",
+  "fr": "analyste",
+  "ar": "محلل"
  },
  {
   "tr": "yönetici, idareci",
   "en": "administrator",
   "de": "Verwalter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "administrador",
+  "fr": "administrateur",
+  "ar": "إداري"
  },
  {
   "tr": "koordinatör",
   "en": "coordinator",
   "de": "Koordinator",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "coordinador",
+  "fr": "coordinateur",
+  "ar": "منسق"
  },
  {
   "tr": "müdür yardımcısı",
   "en": "assistant manager",
   "de": "stellvertretender Leiter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "subdirector",
+  "fr": "directeur adjoint",
+  "ar": "مساعد المدير"
  },
  {
   "tr": "satış temsilcisi",
   "en": "sales representative",
   "de": "Handelsvertreter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "representante de ventas",
+  "fr": "représentant commercial",
+  "ar": "مندوب المبيعات"
  },
  {
   "tr": "müşteri yöneticisi",
   "en": "account manager",
   "de": "Kundenbetreuer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "gestor de cuentas",
+  "fr": "chargé de compte",
+  "ar": "مدير حسابات العملاء"
  },
  {
   "tr": "müşteri temsilcisi",
   "en": "customer representative",
   "de": "Kundenberater",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "agente de atención al cliente",
+  "fr": "conseiller clientèle",
+  "ar": "ممثل خدمة العملاء"
  },
  {
   "tr": "teknisyen",
   "en": "technician",
   "de": "Techniker",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "técnico",
+  "fr": "technicien",
+  "ar": "فني"
  },
  {
   "tr": "geliştirici",
   "en": "developer",
   "de": "Entwickler",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "desarrollador",
+  "fr": "développeur",
+  "ar": "مطور"
  },
  {
   "tr": "defter tutan",
   "en": "bookkeeper",
   "de": "Buchhalter (Buchführung)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "tenedor de libros",
+  "fr": "comptable teneur de livres",
+  "ar": "ماسك الدفاتر"
  },
  {
   "tr": "bordro memuru",
   "en": "payroll clerk",
   "de": "Lohnbuchhalter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "encargado de nóminas",
+  "fr": "gestionnaire de paie",
+  "ar": "موظف الرواتب"
  },
  {
   "tr": "mağaza görevlisi",
   "en": "store clerk",
   "de": "Verkäufer (Laden)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "empleado de tienda",
+  "fr": "employé de magasin",
+  "ar": "موظف المتجر"
  },
  {
   "tr": "tezgahtar",
   "en": "shop assistant",
   "de": "Verkaufshilfe",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "dependiente",
+  "fr": "vendeur en boutique",
+  "ar": "بائع في محل"
  },
  {
   "tr": "depo çalışanı",
   "en": "warehouse worker",
   "de": "Lagerarbeiter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "mozo de almacén",
+  "fr": "magasinier",
+  "ar": "عامل المستودع"
  },
  {
   "tr": "yükleme rampası",
   "en": "loading dock",
   "de": "Laderampe",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "muelle de carga",
+  "fr": "quai de chargement",
+  "ar": "رصيف التحميل"
  },
  {
   "tr": "teslimat kamyonu",
   "en": "delivery truck",
   "de": "Lieferwagen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "camión de reparto",
+  "fr": "camion de livraison",
+  "ar": "شاحنة التوصيل"
  },
  {
   "tr": "kurye hizmeti",
   "en": "courier service",
   "de": "Kurierdienst",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "servicio de mensajería",
+  "fr": "service de messagerie",
+  "ar": "خدمة البريد السريع"
  },
  {
   "tr": "hızlı teslimat",
   "en": "express delivery",
   "de": "Expresslieferung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "entrega exprés",
+  "fr": "livraison express",
+  "ar": "توصيل سريع"
  },
  {
   "tr": "ertesi gün gönderim",
   "en": "overnight shipping",
   "de": "Übernachtversand",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "envío en 24 horas",
+  "fr": "expédition en 24 heures",
+  "ar": "شحن لليوم التالي"
  },
  {
   "tr": "yük taşımacılığı",
   "en": "freight",
   "de": "Fracht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "transporte de mercancías",
+  "fr": "fret",
+  "ar": "شحن البضائع"
  },
  {
   "tr": "gümrük işlemi",
   "en": "customs clearance",
   "de": "Zollabfertigung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "despacho de aduanas",
+  "fr": "dédouanement",
+  "ar": "التخليص الجمركي"
  },
  {
   "tr": "ithalat vergisi",
   "en": "import duty",
   "de": "Einfuhrzoll",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "arancel de importación",
+  "fr": "droits d'importation",
+  "ar": "رسوم الاستيراد"
  },
  {
   "tr": "ihracat lisansı",
   "en": "export license",
   "de": "Exportlizenz",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "licencia de exportación",
+  "fr": "licence d'exportation",
+  "ar": "رخصة التصدير"
  },
  {
   "tr": "ticaret anlaşması",
   "en": "trade agreement",
   "de": "Handelsabkommen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "acuerdo comercial",
+  "fr": "accord commercial",
+  "ar": "اتفاقية تجارية"
  },
  {
   "tr": "gümrük engeli",
   "en": "tariff barrier",
   "de": "Zollschranke",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "barrera arancelaria",
+  "fr": "barrière tarifaire",
+  "ar": "حاجز جمركي"
  },
  {
   "tr": "taşınma, yer değiştirme",
   "en": "relocation",
   "de": "Umzug (Versetzung)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "traslado",
+  "fr": "réinstallation",
+  "ar": "الانتقال إلى مقر جديد"
  },
  {
   "tr": "nakliye şirketi",
   "en": "moving company",
   "de": "Umzugsfirma",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "empresa de mudanzas",
+  "fr": "entreprise de déménagement",
+  "ar": "شركة نقل الأثاث"
  },
  {
   "tr": "kira sözleşmesi",
   "en": "lease agreement",
   "de": "Mietvertrag",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "contrato de arrendamiento",
+  "fr": "contrat de bail",
+  "ar": "عقد الإيجار"
  },
  {
   "tr": "kira artışı",
   "en": "rent increase",
   "de": "Mieterhöhung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "subida del alquiler",
+  "fr": "hausse de loyer",
+  "ar": "زيادة الإيجار"
  },
  {
   "tr": "güvence bedeli",
   "en": "security deposit",
   "de": "Kaution (Miete)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fianza",
+  "fr": "dépôt de garantie",
+  "ar": "مبلغ التأمين"
  },
  {
   "tr": "fatura (elektrik, su)",
   "en": "utility bill",
   "de": "Nebenkostenabrechnung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "factura de suministros",
+  "fr": "facture de services publics",
+  "ar": "فاتورة المرافق"
  },
  {
   "tr": "bakım talebi",
   "en": "maintenance request",
   "de": "Wartungsanfrage",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "solicitud de mantenimiento",
+  "fr": "demande d'entretien",
+  "ar": "طلب صيانة"
  },
  {
   "tr": "tamir hizmeti",
   "en": "repair service",
   "de": "Reparaturdienst",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "servicio de reparación",
+  "fr": "service de réparation",
+  "ar": "خدمة التصليح"
  },
  {
   "tr": "tesisat",
   "en": "plumbing",
   "de": "Sanitärinstallation",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fontanería",
+  "fr": "plomberie",
+  "ar": "السباكة"
  },
  {
   "tr": "elektrikçi hizmeti",
   "en": "electrician service",
   "de": "Elektrikerdienst",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "servicio de electricista",
+  "fr": "service d'électricien",
+  "ar": "خدمة كهربائي"
  },
  {
   "tr": "inşaat alanı",
   "en": "construction site",
   "de": "Baustelle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "obra en construcción",
+  "fr": "chantier",
+  "ar": "موقع البناء"
  },
  {
   "tr": "yapı ruhsatı",
   "en": "building permit",
   "de": "Baugenehmigung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "licencia de obras",
+  "fr": "permis de construire",
+  "ar": "رخصة البناء"
  },
  {
   "tr": "kat planı",
   "en": "floor plan",
   "de": "Grundriss",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "plano de planta",
+  "fr": "plan d'étage",
+  "ar": "مخطط الطابق"
  },
  {
   "tr": "mimarlık ofisi",
   "en": "architect firm",
   "de": "Architekturbüro",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "estudio de arquitectura",
+  "fr": "cabinet d'architectes",
+  "ar": "مكتب هندسة معمارية"
  },
  {
   "tr": "emlak vergisi",
   "en": "property tax",
   "de": "Grundsteuer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "impuesto sobre bienes inmuebles",
+  "fr": "taxe foncière",
+  "ar": "ضريبة العقارات"
  },
  {
   "tr": "konut kredisi taksiti",
   "en": "mortgage payment",
   "de": "Hypothekenzahlung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cuota hipotecaria",
+  "fr": "mensualité hypothécaire",
+  "ar": "قسط الرهن العقاري"
  },
  {
   "tr": "ekspertiz değeri",
   "en": "appraisal value",
   "de": "Schätzwert",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "valor de tasación",
+  "fr": "valeur d'expertise",
+  "ar": "القيمة التقديرية"
  },
  {
   "tr": "ilan",
   "en": "listing",
   "de": "Inserat",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "anuncio inmobiliario",
+  "fr": "annonce immobilière",
+  "ar": "إعلان عقاري"
  },
  {
   "tr": "açık ev günü",
   "en": "open house",
   "de": "Tag der offenen Tür (Immobilie)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "jornada de puertas abiertas",
+  "fr": "journée portes ouvertes",
+  "ar": "يوم معاينة مفتوح"
  },
  {
   "tr": "boşluk oranı",
   "en": "vacancy rate",
   "de": "Leerstandsquote",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "tasa de desocupación",
+  "fr": "taux de vacance",
+  "ar": "معدل الشغور"
  },
  {
   "tr": "park izni",
   "en": "parking permit",
   "de": "Parkausweis",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "permiso de aparcamiento",
+  "fr": "permis de stationnement",
+  "ar": "تصريح ركن"
  },
  {
   "tr": "resmi duyuru",
   "en": "public notice",
   "de": "öffentliche Bekanntmachung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "aviso público",
+  "fr": "avis au public",
+  "ar": "إعلان رسمي"
  },
  {
   "tr": "belediye meclisi",
   "en": "city council",
   "de": "Stadtrat",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "concejo municipal",
+  "fr": "conseil municipal",
+  "ar": "المجلس البلدي"
  },
  {
   "tr": "çevresel etki",
   "en": "environmental impact",
   "de": "Umweltauswirkung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "impacto ambiental",
+  "fr": "impact environnemental",
+  "ar": "الأثر البيئي"
  },
  {
   "tr": "geri dönüşüm programı",
   "en": "recycling program",
   "de": "Recyclingprogramm",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "programa de reciclaje",
+  "fr": "programme de recyclage",
+  "ar": "برنامج إعادة التدوير"
  },
  {
   "tr": "enerji tasarrufu",
   "en": "energy saving",
   "de": "Energiesparen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "ahorro de energía",
+  "fr": "économie d'énergie",
+  "ar": "توفير الطاقة"
  },
  {
   "tr": "atık bertarafı",
   "en": "waste disposal",
   "de": "Abfallentsorgung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "eliminación de residuos",
+  "fr": "élimination des déchets",
+  "ar": "التخلص من النفايات"
  },
  {
   "tr": "oturma izni",

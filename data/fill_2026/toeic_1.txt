@@ -1,0 +1,183 @@
+10392|teleconferencia|conférence téléphonique|مكالمة جماعية
+10393|acta de la reunión|procès-verbal de réunion|محضر الاجتماع
+10394|informe trimestral|rapport trimestriel|تقرير ربع سنوي
+10395|informe anual|rapport annuel|التقرير السنوي
+10396|pérdidas y ganancias|pertes et profits|الأرباح والخسائر
+10397|previsión presupuestaria|prévision budgétaire|توقعات الميزانية
+10398|informe de gastos|note de frais|تقرير المصروفات
+10399|reembolso|remboursement|تعويض النفقات
+10400|fecha de entrega|date de livraison|تاريخ التسليم
+10401|dirección de envío|adresse de livraison|عنوان الشحن
+10402|número de seguimiento|numéro de suivi|رقم التتبع
+10403|inventario|inventaire|المخزون
+10404|nivel de existencias|niveau des stocks|مستوى المخزون
+10405|agotado|en rupture de stock|غير متوفر بالمخزن
+10406|pedido pendiente|commande en souffrance|طلبية مؤجلة
+10407|proveedor|fournisseur|المورد
+10408|vendedor|vendeur|البائع
+10409|renovación del contrato|renouvellement de contrat|تجديد العقد
+10410|términos y condiciones|conditions générales|الشروط والأحكام
+10411|período de garantía|période de garantie|مدة الضمان
+10412|política de devoluciones|politique de retour|سياسة الإرجاع
+10413|servicio de soporte|service d'assistance|مكتب المساعدة
+10414|gestión de quejas|traitement des réclamations|معالجة الشكاوى
+10415|cargo por servicio|frais de service|رسوم الخدمة
+10416|código de descuento|code de réduction|رمز الخصم
+10417|pedido al por mayor|commande en gros|طلبية بالجملة
+10418|al por mayor|vente en gros|بالجملة
+10419|precio de venta al público|prix de détail|سعر التجزئة
+10420|lista de precios|tarif|قائمة الأسعار
+10421|presupuesto (oferta)|devis|عرض سعر
+10422|entregable|livrable|المنتج المطلوب تسليمه
+10423|parte interesada|partie prenante|صاحب المصلحة
+10424|jefe de departamento|chef de service|رئيس القسم
+10425|puesto vacante|poste à pourvoir|وظيفة شاغرة
+10426|currículum|CV|السيرة الذاتية
+10427|comprobación de referencias|vérification des références|التحقق من المراجع
+10428|período de prueba|période probatoire|فترة الاختبار
+10429|negociación salarial|négociation salariale|التفاوض على الراتب
+10430|aumento de sueldo|augmentation de salaire|زيادة الراتب
+10431|paquete de prestaciones|avantages sociaux|حزمة المزايا
+10432|permiso remunerado|congé payé|إجازة مدفوعة
+10433|permiso parental|congé parental|إجازة والدية
+10434|viaje de negocios|voyage d'affaires|رحلة عمل
+10435|itinerario de viaje|itinéraire de voyage|برنامج الرحلة
+10436|vuelo de conexión|vol en correspondance|رحلة مواصلة
+10437|retraso del vuelo|retard de vol|تأخر الرحلة
+10438|confirmación de reserva|confirmation de réservation|تأكيد الحجز
+10439|alquiler de coches|location de voitures|تأجير السيارات
+10440|reserva de hotel|réservation d'hôtel|حجز فندق
+10441|servicio de habitaciones|service en chambre|خدمة الغرف
+10442|sala de conferencias|salle de conférence|قاعة الاجتماعات
+10443|fotocopiadora|photocopieuse|آلة تصوير المستندات
+10444|material de papelería|papeterie|القرطاسية
+10445|archivador|classeur à tiroirs|خزانة الملفات
+10446|material de oficina|fournitures de bureau|لوازم المكتب
+10447|memorándum|note de service|مذكرة داخلية
+10448|archivo adjunto|pièce jointe|مرفق البريد
+10449|buzón de voz|messagerie vocale|البريد الصوتي
+10450|número de extensión|numéro de poste|رقم التحويلة
+10451|centralita|standard téléphonique|مقسم الهاتف
+10452|mostrador de recepción|bureau d'accueil|مكتب الاستقبال
+10453|pase de visitante|badge visiteur|بطاقة الزائر
+10454|control de seguridad|contrôle de sécurité|التفتيش الأمني
+10455|código de vestimenta|code vestimentaire|قواعد اللباس
+10456|actividad de cohesión de equipo|activité de cohésion d'équipe|نشاط بناء الفريق
+10457|sesión de formación|séance de formation|جلسة تدريبية
+10458|taller|atelier|ورشة عمل
+10459|inscripción al seminario|inscription au séminaire|التسجيل في الندوة
+10460|feria comercial|salon professionnel|معرض تجاري
+10461|estand de exposición|stand d'exposition|جناح العرض
+10462|comunicado de prensa|communiqué de presse|بيان صحفي
+10463|campaña en redes sociales|campagne sur les réseaux sociaux|حملة على وسائل التواصل
+10464|opinión del cliente|retour client|ملاحظات العملاء
+10465|encuesta de satisfacción|enquête de satisfaction|استبيان الرضا
+10466|programa de fidelización|programme de fidélité|برنامج الولاء
+10467|prueba gratuita|essai gratuit|تجربة مجانية
+10468|suscripción|abonnement|اشتراك
+10469|aviso de renovación|avis de renouvellement|إشعار التجديد
+10470|recargo por demora|pénalité de retard|غرامة التأخير
+10471|pago atrasado|paiement en retard|دفعة متأخرة
+10472|condiciones de pago|modalités de paiement|شروط الدفع
+10473|solicitud de préstamo|demande de prêt|طلب قرض
+10474|pago de intereses|paiement des intérêts|دفع الفوائد
+10475|fusiones y adquisiciones|fusion-acquisition|الاندماج والاستحواذ
+10476|sede central|siège social|المقر الرئيسي
+10477|sucursal|succursale|فرع
+10478|propietario de franquicia|franchisé|صاحب الامتياز
+10479|fidelidad a la marca|fidélité à la marque|الولاء للعلامة التجارية
+10480|comportamiento del consumidor|comportement du consommateur|سلوك المستهلك
+10481|campaña publicitaria|campagne publicitaire|حملة إعلانية
+10482|estrategia de precios|stratégie tarifaire|استراتيجية التسعير
+10483|lanzamiento de producto|lancement de produit|إطلاق المنتج
+10484|ventaja competitiva|avantage concurrentiel|ميزة تنافسية
+10485|cadena de suministro|chaîne d'approvisionnement|سلسلة التوريد
+10486|externalización|externalisation|التعهيد الخارجي
+10487|producción en masa|production de masse|الإنتاج الضخم
+10488|cadena de montaje|chaîne de montage|خط التجميع
+10489|sindicato|syndicat ouvrier|نقابة عمالية
+10490|punto de equilibrio|seuil de rentabilité|نقطة التعادل
+10491|depreciación|dépréciation|الإهلاك
+10492|tasa de inflación|taux d'inflation|معدل التضخم
+10493|desplome bursátil|krach boursier|انهيار البورصة
+10494|fondo de inversión|fonds commun de placement|صندوق استثمار مشترك
+10495|tramo impositivo|tranche d'imposition|شريحة ضريبية
+10496|evasión fiscal|fraude fiscale|التهرب الضريبي
+10497|cortafuegos|pare-feu|جدار الحماية
+10498|ciberseguridad|cybersécurité|الأمن السيبراني
+10499|filtración de datos|fuite de données|اختراق البيانات
+10500|almacenamiento en la nube|stockage en nuage|التخزين السحابي
+10501|red inalámbrica|réseau sans fil|شبكة لاسلكية
+10502|lista de preseleccionados|liste de présélection|القائمة المختصرة
+10503|cazatalentos|chasseur de têtes|صائد المواهب
+10504|despido colectivo|licenciement économique|تسريح العمال
+10505|indemnización por despido|indemnité de départ|مكافأة نهاية الخدمة
+10506|paga de horas extra|rémunération des heures supplémentaires|أجر العمل الإضافي
+10507|turno de noche|poste de nuit|وردية ليلية
+10508|a tiempo parcial|à temps partiel|بدوام جزئي
+10509|a tiempo completo|à temps plein|بدوام كامل
+10510|contratista|entrepreneur sous-traitant|مقاول
+10511|agencia de trabajo temporal|agence d'intérim|وكالة توظيف مؤقت
+10512|aprendiz|stagiaire en formation|متدرب
+10513|becario de prácticas|stagiaire|متدرب في الشركة
+10514|director ejecutivo|PDG|الرئيس التنفيذي
+10515|consejo de administración|conseil d'administration|مجلس الإدارة
+10516|junta de accionistas|réunion des actionnaires|اجتماع المساهمين
+10517|junta general anual|assemblée générale annuelle|الجمعية العمومية السنوية
+10518|punto del orden del día|point à l'ordre du jour|بند في جدول الأعمال
+10519|quórum|quorum|النصاب القانوني
+10520|presidente de la junta|président de séance|رئيس الجلسة
+10521|tesorero|trésorier|أمين الصندوق
+10522|auditor|auditeur|مدقق الحسابات
+10523|analista|analyste|محلل
+10524|administrador|administrateur|إداري
+10525|coordinador|coordinateur|منسق
+10526|subdirector|directeur adjoint|مساعد المدير
+10527|representante de ventas|représentant commercial|مندوب المبيعات
+10528|gestor de cuentas|chargé de compte|مدير حسابات العملاء
+10529|agente de atención al cliente|conseiller clientèle|ممثل خدمة العملاء
+10530|técnico|technicien|فني
+10531|desarrollador|développeur|مطور
+10532|tenedor de libros|comptable teneur de livres|ماسك الدفاتر
+10533|encargado de nóminas|gestionnaire de paie|موظف الرواتب
+10534|empleado de tienda|employé de magasin|موظف المتجر
+10535|dependiente|vendeur en boutique|بائع في محل
+10536|mozo de almacén|magasinier|عامل المستودع
+10537|muelle de carga|quai de chargement|رصيف التحميل
+10538|camión de reparto|camion de livraison|شاحنة التوصيل
+10539|servicio de mensajería|service de messagerie|خدمة البريد السريع
+10540|entrega exprés|livraison express|توصيل سريع
+10541|envío en 24 horas|expédition en 24 heures|شحن لليوم التالي
+10542|transporte de mercancías|fret|شحن البضائع
+10543|despacho de aduanas|dédouanement|التخليص الجمركي
+10544|arancel de importación|droits d'importation|رسوم الاستيراد
+10545|licencia de exportación|licence d'exportation|رخصة التصدير
+10546|acuerdo comercial|accord commercial|اتفاقية تجارية
+10547|barrera arancelaria|barrière tarifaire|حاجز جمركي
+10548|traslado|réinstallation|الانتقال إلى مقر جديد
+10549|empresa de mudanzas|entreprise de déménagement|شركة نقل الأثاث
+10550|contrato de arrendamiento|contrat de bail|عقد الإيجار
+10551|subida del alquiler|hausse de loyer|زيادة الإيجار
+10552|fianza|dépôt de garantie|مبلغ التأمين
+10553|factura de suministros|facture de services publics|فاتورة المرافق
+10554|solicitud de mantenimiento|demande d'entretien|طلب صيانة
+10555|servicio de reparación|service de réparation|خدمة التصليح
+10556|fontanería|plomberie|السباكة
+10557|servicio de electricista|service d'électricien|خدمة كهربائي
+10558|obra en construcción|chantier|موقع البناء
+10559|licencia de obras|permis de construire|رخصة البناء
+10560|plano de planta|plan d'étage|مخطط الطابق
+10561|estudio de arquitectura|cabinet d'architectes|مكتب هندسة معمارية
+10562|impuesto sobre bienes inmuebles|taxe foncière|ضريبة العقارات
+10563|cuota hipotecaria|mensualité hypothécaire|قسط الرهن العقاري
+10564|valor de tasación|valeur d'expertise|القيمة التقديرية
+10565|anuncio inmobiliario|annonce immobilière|إعلان عقاري
+10566|jornada de puertas abiertas|journée portes ouvertes|يوم معاينة مفتوح
+10567|tasa de desocupación|taux de vacance|معدل الشغور
+10568|permiso de aparcamiento|permis de stationnement|تصريح ركن
+10569|aviso público|avis au public|إعلان رسمي
+10570|concejo municipal|conseil municipal|المجلس البلدي
+10571|impacto ambiental|impact environnemental|الأثر البيئي
+10572|programa de reciclaje|programme de recyclage|برنامج إعادة التدوير
+10573|ahorro de energía|économie d'énergie|توفير الطاقة
+10574|eliminación de residuos|élimination des déchets|التخلص من النفايات

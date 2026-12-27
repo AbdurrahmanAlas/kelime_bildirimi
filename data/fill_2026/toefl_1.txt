@@ -1,0 +1,151 @@
+10241|profesor asistente|assistant d'enseignement|مساعد تدريس
+10242|horario de tutoría|heures de permanence|الساعات المكتبية
+10243|trabajo trimestral|dissertation de fin de trimestre|بحث الفصل
+10244|examen final|examen final|الامتحان النهائي
+10245|nota media|moyenne générale|المعدل التراكمي
+10246|crédito académico|crédit universitaire|ساعة معتمدة
+10247|estudiante de posgrado|étudiant de troisième cycle|طالب دراسات عليا
+10248|decano|doyen|عميد الكلية
+10249|secretaría académica|service de la scolarité|مكتب التسجيل
+10250|admisiones|admissions|القبول
+10251|formulario de solicitud|formulaire de candidature|استمارة الطلب
+10252|carta de recomendación|lettre de recommandation|خطاب توصية
+10253|carta de motivación|lettre de motivation personnelle|البيان الشخصي
+10254|residencia universitaria|logement sur le campus|السكن الجامعي
+10255|plan de comidas|forfait repas|اشتراك الوجبات
+10256|asociación de estudiantes|syndicat étudiant|اتحاد الطلاب
+10257|exención de matrícula|exonération des frais de scolarité|إعفاء من الرسوم الدراسية
+10258|ayuda económica|aide financière|المساعدة المالية
+10259|programa de estudio y trabajo|programme travail-études|برنامج العمل مع الدراسة
+10260|programa de prácticas|programme de stage|برنامج التدريب العملي
+10261|ayudante de investigación|assistant de recherche|مساعد باحث
+10262|informe de laboratorio|compte rendu de TP|تقرير المختبر
+10263|trabajo de campo|travail de terrain|العمل الميداني
+10264|trabajo en grupo|projet de groupe|مشروع جماعي
+10265|presentación|exposé|عرض تقديمي
+10266|material de clase|polycopié|مطبوعة موزعة
+10267|prórroga del plazo|report d'échéance|تمديد الموعد النهائي
+10268|entrega fuera de plazo|remise tardive|تسليم متأخر
+10269|normativa sobre plagio|règlement contre le plagiat|سياسة الانتحال
+10270|estilo de citación|norme de citation|أسلوب التوثيق
+10271|lista de referencias|liste des références|قائمة المراجع
+10272|resumen|résumé analytique|مستخلص
+10273|clase de geología|cours de géologie|محاضرة الجيولوجيا
+10274|clase de antropología|cours d'anthropologie|حصة الأنثروبولوجيا
+10275|clase de astronomía|cours d'astronomie|محاضرة الفلك
+10276|laboratorio de biología|laboratoire de biologie|مختبر الأحياء
+10277|problema de física|problème de physique|مسألة فيزياء
+10278|historia del arte|histoire de l'art|تاريخ الفن
+10279|arte renacentista|art de la Renaissance|فن عصر النهضة
+10280|cubismo|cubisme|التكعيبية
+10281|mural|peinture murale|لوحة جدارية
+10282|fresco|fresque|الفريسكو
+10283|textil|textile|منسوجات
+10284|tejeduría|tissage|الحياكة
+10285|escritura cuneiforme|cunéiforme|الخط المسماري
+10286|jeroglífico|hiéroglyphe|الهيروغليفية
+10287|excavación|fouille|التنقيب
+10288|ruinas|ruines|الأطلال
+10289|antiguo Egipto|Égypte ancienne|مصر القديمة
+10290|Mesopotamia|Mésopotamie|بلاد الرافدين
+10291|Imperio romano|Empire romain|الإمبراطورية الرومانية
+10292|feudalismo|féodalité|الإقطاع
+10293|monarquía|monarchie|الملكية
+10294|travesía marítima|traversée|رحلة بحرية
+10295|asentamiento|colonie de peuplement|مستوطنة
+10296|ruta comercial|route commerciale|طريق تجاري
+10297|Ruta de la Seda|route de la soie|طريق الحرير
+10298|trueque|troc|المقايضة
+10299|casa de la moneda|hôtel de la Monnaie|دار سك العملة
+10300|recaudador de impuestos|percepteur|جابي الضرائب
+10301|retroceso de los glaciares|recul des glaciers|انحسار الأنهار الجليدية
+10302|era glacial|ère glaciaire|العصر الجليدي
+10303|registro fósil|registre fossile|السجل الأحفوري
+10304|patrón migratorio|schéma migratoire|نمط الهجرة
+10305|polinización|pollinisation|التلقيح
+10306|germinación|germination|الإنبات
+10307|proceso de fotosíntesis|processus de photosynthèse|عملية البناء الضوئي
+10308|equilibrio del ecosistema|équilibre de l'écosystème|توازن النظام البيئي
+10309|simbiosis|symbiose|التعايش التكافلي
+10310|parásito|parasite|طفيلي
+10311|organismo huésped|organisme hôte|الكائن المضيف
+10312|selección natural|sélection naturelle|الانتخاب الطبيعي
+10313|proceso de adaptación|processus d'adaptation|عملية التكيف
+10314|territorio|territoire|إقليم
+10315|vertebrado|vertébré|فقاري
+10316|invertebrado|invertébré|لافقاري
+10317|crustáceo|crustacé|حيوان قشري
+10318|molusco|mollusque|رخويات
+10319|plancton|plancton|العوالق
+10320|arrecife de coral|récif corallien|الشعاب المرجانية
+10321|charca de marea|mare résiduelle de marée|بركة المد والجزر
+10322|estuario|estuaire|مصب النهر
+10323|humedales|zones humides|الأراضي الرطبة
+10324|ecosistema de tundra|écosystème de toundra|النظام البيئي للتندرا
+10325|dosel de la selva|canopée tropicale|ظلة الغابة المطيرة
+10326|sotobosque|sous-bois|الطبقة السفلى للغابة
+10327|condicionamiento|conditionnement|الإشراط
+10328|refuerzo|renforcement|التعزيز
+10329|reflejo|réflexe|منعكس
+10330|memoria a corto plazo|mémoire à court terme|الذاكرة قصيرة المدى
+10331|memoria a largo plazo|mémoire à long terme|الذاكرة طويلة المدى
+10332|desarrollo cognitivo|développement cognitif|التطور المعرفي
+10333|autoestima|estime de soi|تقدير الذات
+10334|rasgo de personalidad|trait de personnalité|سمة شخصية
+10335|introvertido|introverti|شخص انطوائي
+10336|extrovertido|extraverti|شخص منفتح اجتماعيا
+10337|subconsciente|subconscient|العقل الباطن
+10338|alucinación|hallucination|هلوسة
+10339|fobia|phobie|رهاب
+10340|orientación psicológica|accompagnement psychologique|الإرشاد النفسي
+10341|conformidad|conformisme|المسايرة
+10342|obediencia|obéissance|الطاعة
+10343|motivación intrínseca|motivation intrinsèque|الدافع الداخلي
+10344|motivación extrínseca|motivation extrinsèque|الدافع الخارجي
+10345|estilo de aprendizaje|style d'apprentissage|أسلوب التعلم
+10346|pensamiento crítico|esprit critique|التفكير النقدي
+10347|resolución de problemas|résolution de problèmes|حل المشكلات
+10348|lluvia de ideas|remue-méninges|العصف الذهني
+10349|poesía|poésie|الشعر
+10350|tono|ton|النبرة
+10351|presagio narrativo|préfiguration|التمهيد للأحداث
+10352|concierto (obra)|concerto|كونشرتو
+10353|tempo|tempo|إيقاع السرعة
+10354|acorde|accord musical|وتر موسيقي مركب
+10355|improvisación|improvisation|الارتجال
+10356|música folclórica|musique folklorique|الموسيقى الشعبية
+10357|adquisición del lenguaje|acquisition du langage|اكتساب اللغة
+10358|ampliación de vocabulario|enrichissement du vocabulaire|تنمية المفردات
+10359|regla gramatical|règle de grammaire|قاعدة نحوية
+10360|acento|accent|لكنة
+10361|lengua de signos|langue des signes|لغة الإشارة
+10362|braille|braille|طريقة برايل
+10363|sistema de escritura|système d'écriture|نظام الكتابة
+10364|imprenta|presse à imprimer|المطبعة
+10365|capa superior del suelo|terre arable|التربة السطحية
+10366|control de la erosión|lutte contre l'érosion|مكافحة التعرية
+10367|acuífero|aquifère|طبقة المياه الجوفية
+10368|cuenca hidrográfica|bassin versant|مستجمع المياه
+10369|aguas subterráneas|eaux souterraines|المياه الجوفية
+10370|sedimento|sédiment|رواسب
+10371|placas tectónicas|plaques tectoniques|الصفائح التكتونية
+10372|onda sísmica|onde sismique|موجة زلزالية
+10373|escala de magnitud|échelle de magnitude|مقياس قوة الزلزال
+10374|nube de ceniza|nuage de cendres|سحابة رماد
+10375|alerta de tsunami|alerte au tsunami|إنذار تسونامي
+10376|temporada de huracanes|saison des ouragans|موسم الأعاصير
+10377|ola de calor|canicule|موجة حر
+10378|frente frío|front froid|جبهة باردة
+10379|presión atmosférica|pression atmosphérique|الضغط الجوي
+10380|partículas en suspensión|particules fines|جسيمات دقيقة
+10381|parque eólico|parc éolien|مزرعة رياح
+10382|central nuclear|centrale nucléaire|محطة نووية
+10383|red eléctrica|réseau électrique|شبكة الكهرباء
+10384|eficiencia energética|efficacité énergétique|كفاءة الطاقة
+10385|parque nacional|parc national|حديقة وطنية
+10386|acuicultura|aquaculture|الاستزراع المائي
+10387|rotación de cultivos|rotation des cultures|الدورة الزراعية
+10388|rendimiento de la cosecha|rendement des récoltes|غلة المحصول
+10389|modificado genéticamente|génétiquement modifié|معدل وراثيا
+10390|seguridad alimentaria|sécurité alimentaire|الأمن الغذائي
+10391|tasa de desnutrición|taux de malnutrition|معدل سوء التغذية
