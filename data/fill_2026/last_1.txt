@@ -1,0 +1,347 @@
+10783|toma de apuntes|prise de notes en cours|تدوين المحاضرات
+10784|honestidad académica|intégrité académique|النزاهة الأكاديمية
+10785|tutoría entre compañeros|tutorat entre pairs|تعليم الأقران
+10786|estudiar en el extranjero|études à l'étranger|الدراسة في الخارج
+10787|programa de intercambio|programme d'échange|برنامج التبادل
+10788|cuadro de honor|tableau d'honneur|لوحة الشرف
+10789|defensa de tesis|soutenance de thèse|مناقشة الأطروحة
+10790|doctorando|doctorant|مرشح للدكتوراه
+10791|posdoctoral|postdoctoral|ما بعد الدكتوراه
+10792|plaza fija de profesor|titularisation|التثبيت الأكاديمي
+10793|año sabático|année sabbatique|إجازة تفرغ علمي
+10794|propuesta de subvención|demande de subvention|مقترح المنحة
+10795|organismo financiador|organisme de financement|الجهة الممولة
+10796|ética de la investigación|éthique de la recherche|أخلاقيات البحث
+10797|consentimiento informado|consentement éclairé|الموافقة المستنيرة
+10798|experimento de control|expérience témoin|تجربة ضابطة
+10799|estudio piloto|étude pilote|دراسة استطلاعية
+10800|recogida de datos|collecte des données|جمع البيانات
+10801|análisis de datos|analyse des données|تحليل البيانات
+10802|valor atípico|valeur aberrante|قيمة شاذة
+10803|intervalo de confianza|intervalle de confiance|فترة الثقة
+10804|muestra aleatoria|échantillon aléatoire|عينة عشوائية
+10805|sesgo de muestreo|biais d'échantillonnage|تحيز المعاينة
+10806|correlación frente a causalidad|corrélation ou causalité|الارتباط مقابل السببية
+10807|relación causal|relation de cause à effet|علاقة سببية
+10808|variable independiente|variable indépendante|المتغير المستقل
+10809|variable dependiente|variable dépendante|المتغير التابع
+10810|hipótesis nula|hypothèse nulle|الفرضية الصفرية
+10811|valor p|valeur p|القيمة الاحتمالية
+10812|análisis de regresión|analyse de régression|تحليل الانحدار
+10813|per cápita|par habitant|للفرد الواحد
+10814|punto porcentual|point de pourcentage|نقطة مئوية
+10815|mediana|médiane|الوسيط
+10816|probabilidades|cotes|الأرجحية
+10817|aproximación|approximation|قيمة تقريبية
+10818|redondeo|arrondi|التقريب
+10819|trigonometría|trigonométrie|حساب المثلثات
+10820|exponente|exposant|الأس
+10821|raíz cuadrada|racine carrée|الجذر التربيعي
+10822|teoría de grafos|théorie des graphes|نظرية المخططات
+10823|número primo|nombre premier|عدد أولي
+10824|teorema geométrico|théorème de géométrie|مبرهنة هندسية
+10825|rectas paralelas|droites parallèles|خطوط متوازية
+10826|perpendicular|perpendiculaire|متعامد
+10827|área de superficie|aire de surface|المساحة السطحية
+10828|energía cinética|énergie cinétique|الطاقة الحركية
+10829|energía potencial|énergie potentielle|الطاقة الكامنة
+10830|energía térmica|énergie thermique|الطاقة الحرارية
+10831|transferencia de calor|transfert de chaleur|انتقال الحرارة
+10832|conducción térmica|conduction|التوصيل
+10833|convección|convection|الحمل الحراري
+10834|onda electromagnética|onde électromagnétique|موجة كهرومغناطيسية
+10835|luz visible|lumière visible|الضوء المرئي
+10836|ultravioleta|ultraviolet|فوق بنفسجي
+10837|infrarrojo|infrarouge|تحت أحمر
+10838|onda sonora|onde sonore|موجة صوتية
+10839|altura del sonido|hauteur du son|حدة الصوت
+10840|decibelio|décibel|ديسيبل
+10841|reflexión|réflexion|انعكاس
+10842|refracción|réfraction|انكسار
+10843|prisma|prisme|منشور زجاجي
+10844|aumento óptico|grossissement|التكبير
+10845|seguro de viaje|assurance voyage|تأمين السفر
+10846|comisión de la tarjeta|frais de carte bancaire|رسوم البطاقة الائتمانية
+10847|operación en el extranjero|transaction à l'étranger|معاملة خارجية
+10848|llamada despertador|service de réveil|خدمة الإيقاظ
+10849|reserva de grupo|réservation de groupe|حجز جماعي
+10850|límite de datos|volume de données|حصة البيانات
+10851|cargo por itinerancia|frais d'itinérance|رسوم التجوال
+10852|proveedor de internet|fournisseur d'accès à Internet|مزود الإنترنت
+10853|rúter|routeur|موجه الإنترنت
+10854|conexión por cable|connexion par câble|اتصال سلكي
+10855|cancelación de contrato|résiliation de contrat|إلغاء العقد
+10856|comparación de precios|comparaison des prix|مقارنة الأسعار
+10857|política de privacidad|politique de confidentialité|سياسة الخصوصية
+10858|correo basura|courrier indésirable|بريد مزعج
+10859|restablecimiento de contraseña|réinitialisation du mot de passe|إعادة تعيين كلمة المرور
+10860|inicio de sesión en dos pasos|connexion à deux facteurs|الدخول بخطوتين
+10861|aplicación de pagos|application de paiement|تطبيق الدفع
+10862|pago sin contacto|paiement sans contact|الدفع اللاتلامسي
+10863|billete electrónico|billet électronique|تذكرة إلكترونية
+10864|recibo por correo electrónico|reçu par e-mail|إيصال بالبريد الإلكتروني
+10865|inscripción de nacimiento|déclaration de naissance|تسجيل المواليد
+10866|registro de matrimonio|enregistrement du mariage|تسجيل الزواج
+10867|cambio de nombre|changement de nom|تغيير الاسم
+10868|papeles del divorcio|papiers du divorce|أوراق الطلاق
+10869|vista por la custodia|audience pour la garde|جلسة الحضانة
+10870|fecha del juicio|date d'audience|موعد المحكمة
+10871|honorarios del abogado|honoraires d'avocat|أتعاب المحامي
+10872|asistencia jurídica gratuita|aide juridictionnelle|المساعدة القانونية
+10873|cita con el notario|rendez-vous chez le notaire|موعد كاتب العدل
+10874|poder notarial|procuration|توكيل رسمي
+10875|copia compulsada|copie certifiée conforme|نسخة مصدقة
+10876|apostilla|apostille|تصديق أبوستيل
+10877|certificación de traducción|certification de traduction|تصديق الترجمة
+10878|registro de domicilio|déclaration de domicile|تسجيل الإقامة
+10879|baja del padrón|radiation du registre|إلغاء التسجيل
+10880|identificación fiscal|identification fiscale|التعريف الضريبي
+10881|oficina de Hacienda|centre des impôts|مصلحة الضرائب
+10882|asesor fiscal|conseiller fiscal|مستشار ضريبي
+10883|declaración de la renta|déclaration de revenus|إقرار ضريبة الدخل
+10884|impuesto eclesiástico|impôt religieux|ضريبة الكنيسة
+10885|canon audiovisual|redevance audiovisuelle|رسوم البث
+10886|licencia de radio|licence radio|رخصة الراديو
+10887|tasa de basuras|taxe sur les ordures|رسوم النفايات
+10888|impuesto por tener perro|taxe sur les chiens|ضريبة الكلاب
+10889|inscripción de la propiedad|enregistrement immobilier|تسجيل العقار
+10890|registro de la propiedad|cadastre|السجل العقاري
+10891|oficina de urbanismo|service de l'urbanisme|دائرة رقابة البناء
+10892|permiso urbanístico|autorisation d'urbanisme|إذن التخطيط العمراني
+10893|consejo de barrio|conseil de quartier|مجلس الحي
+10894|tarjeta censal|carte d'électeur|بطاقة الناخب
+10895|colegio electoral|bureau de vote|مركز الاقتراع
+10896|voto por correo|vote par correspondance|التصويت بالبريد
+10897|solicitud de nacionalidad|demande de nationalité|طلب الجنسية
+10898|naturalización|naturalisation|التجنيس
+10899|doble nacionalidad|double nationalité|ازدواج الجنسية
+10900|renovación del pasaporte|renouvellement de passeport|تجديد جواز السفر
+10901|documento de identidad|carte d'identité|بطاقة الهوية
+10902|foto de carné|photo d'identité|صورة شخصية رسمية
+10903|reserva de cita|prise de rendez-vous|حجز موعد
+10904|número de turno|numéro d'attente|رقم الدور
+10905|número de ventanilla|numéro de guichet|رقم الشباك
+10906|formulario para rellenar|formulaire à remplir|استمارة للتعبئة
+10907|firma|signature|التوقيع
+10908|sello oficial|sceau officiel|الختم الرسمي
+10909|plazo de tramitación|délai de traitement|مدة المعالجة
+10910|tasa de solicitud|frais de dossier|رسوم الطلب
+10911|carta de rechazo|lettre de refus|خطاب الرفض
+10912|plazo de recurso|délai de recours|مهلة الاعتراض
+10913|recordatorio de plazo|rappel d'échéance|تذكير بالمهلة
+10914|recargo por reclamación|frais de rappel|رسوم التذكير
+10915|recordatorio de pago|rappel de paiement|تذكير بالدفع
+10916|último aviso|dernier avertissement|إنذار أخير
+10917|cobro de deudas|recouvrement de créances|تحصيل الديون
+10918|consulta de solvencia|vérification de solvabilité|الاستعلام الائتماني
+10919|agencia de información crediticia|agence d'évaluation du crédit|مكتب الاستعلام الائتماني
+10920|transferencia bancaria|virement bancaire|حوالة مصرفية
+10921|orden de domiciliación|mandat de prélèvement|تفويض الخصم المباشر
+10922|comisión por descubierto|frais de découvert|رسوم السحب على المكشوف
+10923|depósito a plazo fijo|dépôt à terme|وديعة لأجل
+10924|caja de ahorro para la vivienda|société d'épargne-logement|بنك الادخار السكني
+10925|préstamo para vivienda|prêt immobilier|قرض السكن
+10926|plan de amortización|plan de remboursement|خطة السداد
+10927|seguro de responsabilidad civil|assurance responsabilité civile|تأمين المسؤولية
+10928|seguro del hogar|assurance habitation|تأمين المنزل
+10929|seguro del coche|assurance auto|تأمين السيارة
+10930|seguro de defensa jurídica|protection juridique|تأمين الحماية القانونية
+10931|seguro de accidentes|assurance accidents|تأمين الحوادث
+10932|seguro de invalidez|assurance invalidité|تأمين العجز
+10933|seguro de vida|assurance vie|تأمين على الحياة
+10934|seguro de pensiones|assurance retraite|تأمين التقاعد
+10935|parte de daños|constat de dommages|تقرير الأضرار
+10936|reclamación al seguro|déclaration de sinistre|مطالبة التأمين
+10937|franquicia del seguro|montant de la franchise|مبلغ التحمل
+10938|subsidio por enfermedad|indemnités journalières de maladie|بدل المرض
+10939|seguro de desempleo|assurance chômage|تأمين البطالة
+10940|demandante de empleo|demandeur d'emploi|باحث عن عمل
+10941|reinserción|réinsertion|إعادة الإدماج
+10942|reciclaje profesional|reconversion|إعادة التأهيل المهني
+10943|certificado de idioma B1|certificat de langue B1|شهادة لغة B1
+10944|certificado de idioma B2|certificat de langue B2|شهادة لغة B2
+10945|admisión universitaria|admission à l'université|القبول الجامعي
+10946|plazo de solicitud|date limite de candidature|آخر موعد للتقديم
+10947|tasa de matrícula|frais d'inscription|رسوم القيد
+10948|cuota semestral|cotisation semestrielle|رسوم الفصل الدراسي
+10949|abono semestral de transporte|titre de transport semestriel|تذكرة الفصل للمواصلات
+10950|carné de estudiante|carte d'étudiant|البطاقة الطلابية
+10951|horario de clases|emploi du temps des cours|جدول المحاضرات
+10952|aula de seminarios|salle de séminaire|قاعة الندوات
+10953|director de tesis|directeur de thèse|المشرف على الأطروحة
+10954|fuga de cerebros|fuite des cerveaux|هجرة العقول
+10955|sociedad envejecida|société vieillissante|مجتمع آخذ في الشيخوخة
+10956|diferencia en la esperanza de vida|écart d'espérance de vie|الفارق في متوسط العمر
+10957|red de transporte público|réseau de transports en commun|منظومة النقل العام
+10958|atasco de tráfico|embouteillage|الازدحام المروري
+10959|coche compartido|covoiturage|تشارك السيارات
+10960|peaje urbano|péage urbain|رسوم الازدحام
+10961|punto de recarga|borne de recharge|محطة شحن
+10962|coche híbrido|voiture hybride|سيارة هجينة
+10963|eficiencia del combustible|économie de carburant|كفاءة استهلاك الوقود
+10964|norma de emisiones|norme d'émissions|معيار الانبعاثات
+10965|calidad del aire|qualité de l'air|جودة الهواء
+10966|contaminación acústica|pollution sonore|التلوث الضوضائي
+10967|contaminación lumínica|pollution lumineuse|التلوث الضوئي
+10968|escasez de agua|pénurie d'eau|شح المياه
+10969|tratamiento del agua|traitement de l'eau|معالجة المياه
+10970|red de alcantarillado|réseau d'égouts|شبكة الصرف الصحي
+10971|incineración|incinération|حرق النفايات
+10972|compostaje|compostage|صنع السماد العضوي
+10973|prohibición del plástico|interdiction du plastique|حظر البلاستيك
+10974|plástico de un solo uso|plastique à usage unique|بلاستيك أحادي الاستخدام
+10975|microplástico|microplastique|جزيئات البلاستيك الدقيقة
+10976|acidificación de los océanos|acidification des océans|تحمض المحيطات
+10977|subida del nivel del mar|montée du niveau de la mer|ارتفاع مستوى البحر
+10978|barrera contra inundaciones|barrière anti-inondation|حاجز الفيضانات
+10979|marejada ciclónica|onde de tempête|مد العاصفة
+10980|isla de calor|îlot de chaleur|جزيرة حرارية
+10981|cubierta verde|toit végétalisé|سطح أخضر
+10982|agricultura urbana|agriculture urbaine|الزراعة الحضرية
+10983|granja vertical|ferme verticale|مزرعة رأسية
+10984|desperdicio de alimentos|gaspillage alimentaire|هدر الطعام
+10985|ayuda contra la hambruna|secours contre la famine|إغاثة المجاعة
+10986|agricultura de subsistencia|agriculture de subsistance|زراعة الكفاف
+10987|cultivo comercial|culture de rente|محصول نقدي
+10988|monocultivo|monoculture|الزراعة الأحادية
+10989|subvención agrícola|subvention agricole|الدعم الزراعي
+10990|reforma agraria|réforme agraire|الإصلاح الزراعي
+10991|éxodo rural|exode rural|النزوح الريفي
+10992|megaciudad|mégapole|مدينة عملاقة
+10993|asentamiento informal|bidonville|حي عشوائي
+10994|vivienda asequible|logement abordable|سكن ميسور التكلفة
+10995|sinhogarismo|sans-abrisme|التشرد
+10996|vivienda social|logement social|الإسكان الاجتماعي
+10997|control de alquileres|encadrement des loyers|ضبط الإيجارات
+10998|cinturón metropolitano|grande couronne|حزام الضواحي
+10999|espacio público|espace public|الفضاء العام
+11000|peatonalización|piétonnisation|تحويل الشوارع للمشاة
+11001|infraestructura ciclista|aménagements cyclables|البنية التحتية للدراجات
+11002|ciudad inteligente|ville intelligente|مدينة ذكية
+11003|datos masivos|mégadonnées|البيانات الضخمة
+11004|internet de las cosas|Internet des objets|إنترنت الأشياء
+11005|red 5G|réseau 5G|شبكة الجيل الخامس
+11006|centro de datos|centre de données|مركز البيانات
+11007|granja de servidores|ferme de serveurs|مزرعة خوادم
+11008|licencia de software|licence logicielle|ترخيص البرمجيات
+11009|infracción de derechos de autor|violation du droit d'auteur|انتهاك حقوق النشر
+11010|propiedad intelectual|propriété intellectuelle|الملكية الفكرية
+11011|regalías|redevances|عوائد الملكية
+11012|piratería|piratage|القرصنة
+11013|derechos digitales|droits numériques|الحقوق الرقمية
+11014|neutralidad de la red|neutralité du net|حياد الشبكة
+11015|privacidad en línea|vie privée en ligne|الخصوصية على الإنترنت
+11016|reconocimiento facial|reconnaissance faciale|التعرف على الوجوه
+11017|biometría|biométrie|القياسات الحيوية
+11018|ultrafalso|hypertrucage|التزييف العميق
+11019|verificación de datos|vérification des faits|تدقيق الحقائق
+11020|alfabetización mediática|éducation aux médias|التربية الإعلامية
+11021|cámara de eco|chambre d'écho|غرفة الصدى
+11022|burbuja de filtros|bulle de filtres|فقاعة الترشيح
+11023|contenido viral|contenu viral|محتوى واسع الانتشار
+11024|contenido generado por usuarios|contenu généré par les utilisateurs|محتوى المستخدمين
+11025|periodismo ciudadano|journalisme citoyen|صحافة المواطن
+11026|denunciante|lanceur d'alerte|المبلغ عن المخالفات
+11027|periodismo de investigación|journalisme d'investigation|الصحافة الاستقصائية
+11028|sondeo de opinión|sondage d'opinion|استطلاع الرأي العام
+11029|líder de opinión|leader d'opinion|قائد الرأي
+11030|movimiento social|mouvement social|حركة اجتماعية
+11031|movimiento de base|mouvement de terrain|حراك شعبي قاعدي
+11032|activismo|militantisme|النشاط الحقوقي
+11033|cabildeo|lobbying|الضغط السياسي
+11034|laboratorio de ideas|groupe de réflexion|مركز أبحاث
+11035|organización no gubernamental|organisation non gouvernementale|منظمة غير حكومية
+11036|voluntariado|bénévolat|العمل التطوعي
+11037|participación ciudadana|engagement citoyen|المشاركة المدنية
+11038|fijación de la agenda|mise à l'agenda|ترتيب الأولويات
+11039|plan de acción|plan d'action|خطة عمل
+11040|reunión de seguimiento|réunion de suivi|اجتماع متابعة
+11041|sesión de lluvia de ideas|séance de remue-méninges|جلسة عصف ذهني
+11042|actualización de estado|point d'avancement|تحديث الوضع
+11043|informe de avance|rapport d'avancement|تقرير سير العمل
+11044|indicador de rendimiento|indicateur de performance|مؤشر الأداء
+11045|cifra clave|chiffre clé|رقم رئيسي
+11046|segmento de mercado|segment de marché|شريحة سوقية
+11047|nicho de mercado|marché de niche|سوق متخصصة
+11048|base de clientes|clientèle|قاعدة العملاء
+11049|retención de clientes|fidélisation de la clientèle|الاحتفاظ بالعملاء
+11050|captación de clientes|acquisition de clients|اكتساب العملاء
+11051|generación de contactos comerciales|génération de prospects|توليد العملاء المحتملين
+11052|embudo de ventas|entonnoir de vente|قمع المبيعات
+11053|porcentaje de clics|taux de clics|نسبة النقر
+11054|retorno de la inversión|retour sur investissement|العائد على الاستثمار
+11055|análisis de coste-beneficio|analyse coûts-avantages|تحليل التكلفة والعائد
+11056|evaluación de riesgos|évaluation des risques|تقييم المخاطر
+11057|plan de contingencia|plan de secours|خطة الطوارئ
+11058|continuidad del negocio|continuité des activités|استمرارية الأعمال
+11059|diligencia debida|audit préalable|العناية الواجبة
+11060|aprobación reglamentaria|homologation réglementaire|الموافقة التنظيمية
+11061|tasa de licencia|frais de licence|رسوم الترخيص
+11062|solicitud de patente|demande de brevet|طلب براءة اختراع
+11063|retirada de productos|rappel de produit|سحب المنتج
+11064|control de calidad|contrôle de qualité|مراقبة الجودة
+11065|garantía de calidad|assurance qualité|ضمان الجودة
+11066|defecto|défaut|عيب
+11067|línea de producción|ligne de production|خط الإنتاج
+11068|jefe de turno|chef d'équipe de poste|مشرف الوردية
+11069|planta de fábrica|atelier de l'usine|أرضية المصنع
+11070|programa de mantenimiento|calendrier d'entretien|جدول الصيانة
+11071|piezas de repuesto|pièces de rechange|قطع الغيار
+11072|maquinaria|machines|الآلات
+11073|arrendamiento de equipos|location de matériel|استئجار المعدات
+11074|rotación de existencias|rotation des stocks|معدل دوران المخزون
+11075|justo a tiempo|juste-à-temps|الإنتاج في الوقت المحدد
+11076|plazo de entrega|délai d'approvisionnement|مهلة التوريد
+11077|confirmación de pedido|confirmation de commande|تأكيد الطلب
+11078|lista de embalaje|liste de colisage|قائمة التعبئة
+11079|conocimiento de embarque|connaissement|بوليصة الشحن
+11080|contenedor marítimo|conteneur maritime|حاوية شحن
+11081|autoridad portuaria|autorité portuaire|هيئة الميناء
+11082|agente de aduanas|courtier en douane|مخلص جمركي
+11083|barrera comercial|obstacle au commerce|عائق تجاري
+11084|cupo de importación|quota d'importation|حصة الاستيراد
+11085|zona de libre comercio|zone de libre-échange|منطقة التجارة الحرة
+11086|riesgo cambiario|risque de change|مخاطر سعر الصرف
+11087|cobertura de riesgos|couverture de risque|التحوط
+11088|calificación crediticia|notation de crédit|التصنيف الائتماني
+11089|rendimiento de los bonos|rendement obligataire|عائد السندات
+11090|plusvalías|plus-values|الأرباح الرأسمالية
+11091|inversión en acciones|investissement en actions|استثمار في الأسهم
+11092|capital privado|capital-investissement|الملكية الخاصة
+11093|financiación de empresas emergentes|financement de jeunes pousses|تمويل الشركات الناشئة
+11094|capital semilla|capital d'amorçage|التمويل التأسيسي
+11095|inversor ángel|investisseur providentiel|مستثمر ملائكي
+11096|oferta pública inicial|introduction en bourse|الاكتتاب العام الأولي
+11097|oferta de adquisición|offre publique d'achat|عرض استحواذ
+11098|adquisición hostil|prise de contrôle hostile|استحواذ عدائي
+11099|empresa conjunta|coentreprise|مشروع مشترك
+11100|alianza estratégica|alliance stratégique|تحالف استراتيجي
+11101|socio comercial|partenaire d'affaires|شريك تجاري
+11102|socio capitalista|commanditaire|شريك صامت
+11103|empresario individual|entrepreneur individuel|صاحب مؤسسة فردية
+11104|sociedad limitada|société à responsabilité limitée|شركة محدودة المسؤولية
+11105|contrato de sociedad|contrat d'association|عقد الشراكة
+11106|estatutos sociales|statuts de la société|النظام الأساسي
+11107|acuerdo del consejo|résolution du conseil|قرار مجلس الإدارة
+11108|cuentas anuales|comptes annuels|الحسابات السنوية
+11109|informe de auditoría|rapport d'audit|تقرير التدقيق
+11110|declaración de impuestos|déclaration fiscale|تقديم الإقرار الضريبي
+11111|impuesto sobre el valor añadido|taxe sur la valeur ajoutée|ضريبة القيمة المضافة
+11112|impuesto sobre las ventas|taxe sur les ventes|ضريبة المبيعات
+11113|retención en origen|retenue à la source|ضريبة الاستقطاع
+11114|devolución de impuestos|remboursement d'impôt|استرداد الضريبة
+11115|impuesto sobre la nómina|taxe sur les salaires|ضريبة الرواتب
+11116|cotizaciones sociales|cotisations sociales|اشتراكات الضمان الاجتماعي
+11117|opciones sobre acciones para empleados|stock-options des salariés|خيار أسهم الموظفين
+11118|sistema de primas|système de primes|نظام المكافآت
+11119|prima de rendimiento|prime de performance|مكافأة الأداء
+11120|rotación de personal|rotation du personnel|معدل دوران الموظفين
+11121|rotación de puestos|rotation des postes|التدوير الوظيفي
+11122|criterios de ascenso|critères de promotion|معايير الترقية
+11123|planificación de la sucesión|plan de succession|تخطيط التعاقب الوظيفي
+11124|déficit de competencias|déficit de compétences|فجوة المهارات
+11125|mejora de competencias|montée en compétences|تطوير المهارات
+11126|formación en el puesto|formation sur le tas|التدريب أثناء العمل
+11127|programa de mentoría|programme de mentorat|برنامج التوجيه
+11128|entrevista de salida|entretien de départ|مقابلة نهاية الخدمة
+11129|carta de dimisión|avis de démission|إشعار الاستقالة

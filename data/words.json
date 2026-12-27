@@ -98150,2083 +98150,3124 @@
   "tr": "ders notu alma",
   "en": "lecture note-taking",
   "de": "Mitschreiben (Vorlesung)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "toma de apuntes",
+  "fr": "prise de notes en cours",
+  "ar": "تدوين المحاضرات"
  },
  {
   "tr": "akademik dürüstlük",
   "en": "academic integrity",
   "de": "akademische Integrität",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "honestidad académica",
+  "fr": "intégrité académique",
+  "ar": "النزاهة الأكاديمية"
  },
  {
   "tr": "akran eğitimi",
   "en": "peer tutoring",
   "de": "Peer-Tutoring",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "tutoría entre compañeros",
+  "fr": "tutorat entre pairs",
+  "ar": "تعليم الأقران"
  },
  {
   "tr": "yurtdışında okumak",
   "en": "study abroad",
   "de": "Auslandsstudium",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "estudiar en el extranjero",
+  "fr": "études à l'étranger",
+  "ar": "الدراسة في الخارج"
  },
  {
   "tr": "değişim programı",
   "en": "exchange program",
   "de": "Austauschprogramm",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "programa de intercambio",
+  "fr": "programme d'échange",
+  "ar": "برنامج التبادل"
  },
  {
   "tr": "onur listesi",
   "en": "honor roll",
   "de": "Bestenliste",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cuadro de honor",
+  "fr": "tableau d'honneur",
+  "ar": "لوحة الشرف"
  },
  {
   "tr": "tez savunması",
   "en": "thesis defense",
   "de": "Verteidigung der Abschlussarbeit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "defensa de tesis",
+  "fr": "soutenance de thèse",
+  "ar": "مناقشة الأطروحة"
  },
  {
   "tr": "doktora adayı",
   "en": "doctoral candidate",
   "de": "Doktorand (Kandidat)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "doctorando",
+  "fr": "doctorant",
+  "ar": "مرشح للدكتوراه"
  },
  {
   "tr": "doktora sonrası",
   "en": "postdoctoral",
   "de": "Postdoc-",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "posdoctoral",
+  "fr": "postdoctoral",
+  "ar": "ما بعد الدكتوراه"
  },
  {
   "tr": "kadro (akademik)",
   "en": "tenure",
   "de": "feste Anstellung (Professur)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "plaza fija de profesor",
+  "fr": "titularisation",
+  "ar": "التثبيت الأكاديمي"
  },
  {
   "tr": "akademik izin yılı",
   "en": "sabbatical",
   "de": "Forschungssemester",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "año sabático",
+  "fr": "année sabbatique",
+  "ar": "إجازة تفرغ علمي"
  },
  {
   "tr": "hibe önerisi",
   "en": "grant proposal",
   "de": "Förderantrag",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "propuesta de subvención",
+  "fr": "demande de subvention",
+  "ar": "مقترح المنحة"
  },
  {
   "tr": "fon sağlayıcı kurum",
   "en": "funding body",
   "de": "Förderinstitution",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "organismo financiador",
+  "fr": "organisme de financement",
+  "ar": "الجهة الممولة"
  },
  {
   "tr": "araştırma etiği",
   "en": "research ethics",
   "de": "Forschungsethik",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ética de la investigación",
+  "fr": "éthique de la recherche",
+  "ar": "أخلاقيات البحث"
  },
  {
   "tr": "bilgilendirilmiş onam",
   "en": "informed consent",
   "de": "informierte Einwilligung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "consentimiento informado",
+  "fr": "consentement éclairé",
+  "ar": "الموافقة المستنيرة"
  },
  {
   "tr": "kontrol deneyi",
   "en": "control experiment",
   "de": "Kontrollversuch",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "experimento de control",
+  "fr": "expérience témoin",
+  "ar": "تجربة ضابطة"
  },
  {
   "tr": "pilot çalışma",
   "en": "pilot study",
   "de": "Pilotstudie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "estudio piloto",
+  "fr": "étude pilote",
+  "ar": "دراسة استطلاعية"
  },
  {
   "tr": "veri toplama",
   "en": "data collection",
   "de": "Datenerhebung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "recogida de datos",
+  "fr": "collecte des données",
+  "ar": "جمع البيانات"
  },
  {
   "tr": "veri analizi",
   "en": "data analysis",
   "de": "Datenanalyse",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "análisis de datos",
+  "fr": "analyse des données",
+  "ar": "تحليل البيانات"
  },
  {
   "tr": "aykırı değer",
   "en": "outlier",
   "de": "Ausreißer",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "valor atípico",
+  "fr": "valeur aberrante",
+  "ar": "قيمة شاذة"
  },
  {
   "tr": "güven aralığı",
   "en": "confidence interval",
   "de": "Konfidenzintervall",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "intervalo de confianza",
+  "fr": "intervalle de confiance",
+  "ar": "فترة الثقة"
  },
  {
   "tr": "rastgele örneklem",
   "en": "random sample",
   "de": "Zufallsstichprobe",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "muestra aleatoria",
+  "fr": "échantillon aléatoire",
+  "ar": "عينة عشوائية"
  },
  {
   "tr": "örnekleme yanlılığı",
   "en": "sampling bias",
   "de": "Stichprobenverzerrung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sesgo de muestreo",
+  "fr": "biais d'échantillonnage",
+  "ar": "تحيز المعاينة"
  },
  {
   "tr": "korelasyon ile nedensellik",
   "en": "correlation versus causation",
   "de": "Korrelation und Kausalität",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "correlación frente a causalidad",
+  "fr": "corrélation ou causalité",
+  "ar": "الارتباط مقابل السببية"
  },
  {
   "tr": "nedensel ilişki",
   "en": "causal relationship",
   "de": "Kausalzusammenhang",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "relación causal",
+  "fr": "relation de cause à effet",
+  "ar": "علاقة سببية"
  },
  {
   "tr": "bağımsız değişken",
   "en": "independent variable",
   "de": "unabhängige Variable",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "variable independiente",
+  "fr": "variable indépendante",
+  "ar": "المتغير المستقل"
  },
  {
   "tr": "bağımlı değişken",
   "en": "dependent variable",
   "de": "abhängige Variable",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "variable dependiente",
+  "fr": "variable dépendante",
+  "ar": "المتغير التابع"
  },
  {
   "tr": "sıfır hipotezi",
   "en": "null hypothesis",
   "de": "Nullhypothese",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "hipótesis nula",
+  "fr": "hypothèse nulle",
+  "ar": "الفرضية الصفرية"
  },
  {
   "tr": "p değeri",
   "en": "p-value",
   "de": "p-Wert",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "valor p",
+  "fr": "valeur p",
+  "ar": "القيمة الاحتمالية"
  },
  {
   "tr": "regresyon analizi",
   "en": "regression analysis",
   "de": "Regressionsanalyse",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "análisis de regresión",
+  "fr": "analyse de régression",
+  "ar": "تحليل الانحدار"
  },
  {
   "tr": "kişi başına",
   "en": "per capita",
   "de": "pro Kopf",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "per cápita",
+  "fr": "par habitant",
+  "ar": "للفرد الواحد"
  },
  {
   "tr": "yüzde puanı",
   "en": "percentage point",
   "de": "Prozentpunkt",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "punto porcentual",
+  "fr": "point de pourcentage",
+  "ar": "نقطة مئوية"
  },
  {
   "tr": "ortanca",
   "en": "median",
   "de": "Median",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "mediana",
+  "fr": "médiane",
+  "ar": "الوسيط"
  },
  {
   "tr": "ihtimal, oran",
   "en": "odds",
   "de": "Chancen",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "probabilidades",
+  "fr": "cotes",
+  "ar": "الأرجحية"
  },
  {
   "tr": "yaklaşık değer",
   "en": "approximation",
   "de": "Näherung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "aproximación",
+  "fr": "approximation",
+  "ar": "قيمة تقريبية"
  },
  {
   "tr": "yuvarlama",
   "en": "rounding",
   "de": "Rundung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "redondeo",
+  "fr": "arrondi",
+  "ar": "التقريب"
  },
  {
   "tr": "trigonometri",
   "en": "trigonometry",
   "de": "Trigonometrie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "trigonometría",
+  "fr": "trigonométrie",
+  "ar": "حساب المثلثات"
  },
  {
   "tr": "üs",
   "en": "exponent",
   "de": "Exponent",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "exponente",
+  "fr": "exposant",
+  "ar": "الأس"
  },
  {
   "tr": "karekök",
   "en": "square root",
   "de": "Quadratwurzel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "raíz cuadrada",
+  "fr": "racine carrée",
+  "ar": "الجذر التربيعي"
  },
  {
   "tr": "çizge kuramı",
   "en": "graph theory",
   "de": "Graphentheorie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "teoría de grafos",
+  "fr": "théorie des graphes",
+  "ar": "نظرية المخططات"
  },
  {
   "tr": "asal sayı",
   "en": "prime number",
   "de": "Primzahl",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "número primo",
+  "fr": "nombre premier",
+  "ar": "عدد أولي"
  },
  {
   "tr": "geometri teoremi",
   "en": "geometry theorem",
   "de": "geometrischer Satz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "teorema geométrico",
+  "fr": "théorème de géométrie",
+  "ar": "مبرهنة هندسية"
  },
  {
   "tr": "paralel doğrular",
   "en": "parallel lines",
   "de": "parallele Linien",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "rectas paralelas",
+  "fr": "droites parallèles",
+  "ar": "خطوط متوازية"
  },
  {
   "tr": "dik",
   "en": "perpendicular",
   "de": "senkrecht",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "perpendicular",
+  "fr": "perpendiculaire",
+  "ar": "متعامد"
  },
  {
   "tr": "yüzey alanı",
   "en": "surface area",
   "de": "Oberfläche (Fläche)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "área de superficie",
+  "fr": "aire de surface",
+  "ar": "المساحة السطحية"
  },
  {
   "tr": "kinetik enerji",
   "en": "kinetic energy",
   "de": "kinetische Energie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "energía cinética",
+  "fr": "énergie cinétique",
+  "ar": "الطاقة الحركية"
  },
  {
   "tr": "potansiyel enerji",
   "en": "potential energy",
   "de": "potenzielle Energie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "energía potencial",
+  "fr": "énergie potentielle",
+  "ar": "الطاقة الكامنة"
  },
  {
   "tr": "ısıl enerji",
   "en": "thermal energy",
   "de": "Wärmeenergie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "energía térmica",
+  "fr": "énergie thermique",
+  "ar": "الطاقة الحرارية"
  },
  {
   "tr": "ısı transferi",
   "en": "heat transfer",
   "de": "Wärmeübertragung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "transferencia de calor",
+  "fr": "transfert de chaleur",
+  "ar": "انتقال الحرارة"
  },
  {
   "tr": "iletim",
   "en": "conduction",
   "de": "Wärmeleitung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "conducción térmica",
+  "fr": "conduction",
+  "ar": "التوصيل"
  },
  {
   "tr": "taşınım (konveksiyon)",
   "en": "convection",
   "de": "Konvektion",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "convección",
+  "fr": "convection",
+  "ar": "الحمل الحراري"
  },
  {
   "tr": "elektromanyetik dalga",
   "en": "electromagnetic wave",
   "de": "elektromagnetische Welle",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "onda electromagnética",
+  "fr": "onde électromagnétique",
+  "ar": "موجة كهرومغناطيسية"
  },
  {
   "tr": "görünür ışık",
   "en": "visible light",
   "de": "sichtbares Licht",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "luz visible",
+  "fr": "lumière visible",
+  "ar": "الضوء المرئي"
  },
  {
   "tr": "morötesi",
   "en": "ultraviolet",
   "de": "ultraviolett",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ultravioleta",
+  "fr": "ultraviolet",
+  "ar": "فوق بنفسجي"
  },
  {
   "tr": "kızılötesi",
   "en": "infrared",
   "de": "Infrarot",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "infrarrojo",
+  "fr": "infrarouge",
+  "ar": "تحت أحمر"
  },
  {
   "tr": "ses dalgası",
   "en": "sound wave",
   "de": "Schallwelle",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "onda sonora",
+  "fr": "onde sonore",
+  "ar": "موجة صوتية"
  },
  {
   "tr": "ses perdesi",
   "en": "pitch",
   "de": "Tonhöhe",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "altura del sonido",
+  "fr": "hauteur du son",
+  "ar": "حدة الصوت"
  },
  {
   "tr": "desibel",
   "en": "decibel",
   "de": "Dezibel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "decibelio",
+  "fr": "décibel",
+  "ar": "ديسيبل"
  },
  {
   "tr": "yansıma",
   "en": "reflection",
   "de": "Reflexion",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "reflexión",
+  "fr": "réflexion",
+  "ar": "انعكاس"
  },
  {
   "tr": "kırılma",
   "en": "refraction",
   "de": "Brechung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "refracción",
+  "fr": "réfraction",
+  "ar": "انكسار"
  },
  {
   "tr": "prizma",
   "en": "prism",
   "de": "Prisma",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "prisma",
+  "fr": "prisme",
+  "ar": "منشور زجاجي"
  },
  {
   "tr": "büyütme",
   "en": "magnification",
   "de": "Vergrößerung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "aumento óptico",
+  "fr": "grossissement",
+  "ar": "التكبير"
  },
  {
   "tr": "seyahat sigortası",
   "en": "travel insurance",
   "de": "die Reiseversicherung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "seguro de viaje",
+  "fr": "assurance voyage",
+  "ar": "تأمين السفر"
  },
  {
   "tr": "kredi kartı ücreti",
   "en": "credit card fee",
   "de": "die Kreditkartengebühr",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "comisión de la tarjeta",
+  "fr": "frais de carte bancaire",
+  "ar": "رسوم البطاقة الائتمانية"
  },
  {
   "tr": "yurtdışı işlem",
   "en": "foreign transaction",
   "de": "der Auslandseinsatz (Karte)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "operación en el extranjero",
+  "fr": "transaction à l'étranger",
+  "ar": "معاملة خارجية"
  },
  {
   "tr": "uyandırma servisi",
   "en": "wake-up call",
   "de": "der Weckruf",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "llamada despertador",
+  "fr": "service de réveil",
+  "ar": "خدمة الإيقاظ"
  },
  {
   "tr": "grup rezervasyonu",
   "en": "group reservation",
   "de": "die Gruppenreservierung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "reserva de grupo",
+  "fr": "réservation de groupe",
+  "ar": "حجز جماعي"
  },
  {
   "tr": "veri kotası",
   "en": "data volume",
   "de": "das Datenvolumen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "límite de datos",
+  "fr": "volume de données",
+  "ar": "حصة البيانات"
  },
  {
   "tr": "dolaşım ücreti",
   "en": "roaming charge",
   "de": "die Roaminggebühr",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cargo por itinerancia",
+  "fr": "frais d'itinérance",
+  "ar": "رسوم التجوال"
  },
  {
   "tr": "internet sağlayıcı",
   "en": "internet provider",
   "de": "der Internetanbieter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "proveedor de internet",
+  "fr": "fournisseur d'accès à Internet",
+  "ar": "مزود الإنترنت"
  },
  {
   "tr": "yönlendirici (modem)",
   "en": "router",
   "de": "der Router",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "rúter",
+  "fr": "routeur",
+  "ar": "موجه الإنترنت"
  },
  {
   "tr": "kablolu bağlantı",
   "en": "cable connection",
   "de": "der Kabelanschluss",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "conexión por cable",
+  "fr": "connexion par câble",
+  "ar": "اتصال سلكي"
  },
  {
   "tr": "sözleşme iptali",
   "en": "contract cancellation",
   "de": "die Vertragskündigung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cancelación de contrato",
+  "fr": "résiliation de contrat",
+  "ar": "إلغاء العقد"
  },
  {
   "tr": "fiyat karşılaştırması",
   "en": "price comparison",
   "de": "der Preisvergleich",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "comparación de precios",
+  "fr": "comparaison des prix",
+  "ar": "مقارنة الأسعار"
  },
  {
   "tr": "gizlilik politikası",
   "en": "privacy policy",
   "de": "die Datenschutzerklärung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "política de privacidad",
+  "fr": "politique de confidentialité",
+  "ar": "سياسة الخصوصية"
  },
  {
   "tr": "istenmeyen e-posta",
   "en": "spam mail",
   "de": "die Spam-Mail",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "correo basura",
+  "fr": "courrier indésirable",
+  "ar": "بريد مزعج"
  },
  {
   "tr": "şifre sıfırlama",
   "en": "password reset",
   "de": "das Zurücksetzen des Passworts",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "restablecimiento de contraseña",
+  "fr": "réinitialisation du mot de passe",
+  "ar": "إعادة تعيين كلمة المرور"
  },
  {
   "tr": "iki adımlı giriş",
   "en": "two-factor login",
   "de": "die Zwei-Faktor-Anmeldung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "inicio de sesión en dos pasos",
+  "fr": "connexion à deux facteurs",
+  "ar": "الدخول بخطوتين"
  },
  {
   "tr": "ödeme uygulaması",
   "en": "payment app",
   "de": "die Bezahl-App",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "aplicación de pagos",
+  "fr": "application de paiement",
+  "ar": "تطبيق الدفع"
  },
  {
   "tr": "temassız ödeme",
   "en": "contactless payment",
   "de": "das kontaktlose Bezahlen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "pago sin contacto",
+  "fr": "paiement sans contact",
+  "ar": "الدفع اللاتلامسي"
  },
  {
   "tr": "e-bilet",
   "en": "e-ticket",
   "de": "das E-Ticket",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "billete electrónico",
+  "fr": "billet électronique",
+  "ar": "تذكرة إلكترونية"
  },
  {
   "tr": "e-posta ile fiş",
   "en": "receipt by email",
   "de": "der Beleg per E-Mail",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "recibo por correo electrónico",
+  "fr": "reçu par e-mail",
+  "ar": "إيصال بالبريد الإلكتروني"
  },
  {
   "tr": "doğum kaydı",
   "en": "birth registration",
   "de": "die Geburtsanmeldung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "inscripción de nacimiento",
+  "fr": "déclaration de naissance",
+  "ar": "تسجيل المواليد"
  },
  {
   "tr": "evlilik kaydı",
   "en": "marriage registration",
   "de": "die Eheschließungsanmeldung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "registro de matrimonio",
+  "fr": "enregistrement du mariage",
+  "ar": "تسجيل الزواج"
  },
  {
   "tr": "isim değişikliği",
   "en": "name change",
   "de": "die Namensänderung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cambio de nombre",
+  "fr": "changement de nom",
+  "ar": "تغيير الاسم"
  },
  {
   "tr": "boşanma belgeleri",
   "en": "divorce papers",
   "de": "die Scheidungsunterlagen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "papeles del divorcio",
+  "fr": "papiers du divorce",
+  "ar": "أوراق الطلاق"
  },
  {
   "tr": "velayet duruşması",
   "en": "custody hearing",
   "de": "der Sorgerechtstermin",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "vista por la custodia",
+  "fr": "audience pour la garde",
+  "ar": "جلسة الحضانة"
  },
  {
   "tr": "duruşma tarihi",
   "en": "court date",
   "de": "der Gerichtstermin",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "fecha del juicio",
+  "fr": "date d'audience",
+  "ar": "موعد المحكمة"
  },
  {
   "tr": "avukat ücreti",
   "en": "lawyer fee",
   "de": "das Anwaltshonorar",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "honorarios del abogado",
+  "fr": "honoraires d'avocat",
+  "ar": "أتعاب المحامي"
  },
  {
   "tr": "adli yardım",
   "en": "legal aid",
   "de": "die Prozesskostenhilfe",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "asistencia jurídica gratuita",
+  "fr": "aide juridictionnelle",
+  "ar": "المساعدة القانونية"
  },
  {
   "tr": "noter randevusu",
   "en": "notary appointment",
   "de": "der Notartermin",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cita con el notario",
+  "fr": "rendez-vous chez le notaire",
+  "ar": "موعد كاتب العدل"
  },
  {
   "tr": "vekaletname",
   "en": "power of attorney",
   "de": "die Vollmacht",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "poder notarial",
+  "fr": "procuration",
+  "ar": "توكيل رسمي"
  },
  {
   "tr": "onaylı suret",
   "en": "certified copy",
   "de": "die beglaubigte Kopie",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "copia compulsada",
+  "fr": "copie certifiée conforme",
+  "ar": "نسخة مصدقة"
  },
  {
   "tr": "apostil",
   "en": "apostille",
   "de": "die Apostille",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "apostilla",
+  "fr": "apostille",
+  "ar": "تصديق أبوستيل"
  },
  {
   "tr": "tercüme onayı",
   "en": "translation certificate",
   "de": "die beglaubigte Übersetzung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificación de traducción",
+  "fr": "certification de traduction",
+  "ar": "تصديق الترجمة"
  },
  {
   "tr": "ikamet kaydı",
   "en": "residence registration",
   "de": "die Wohnsitzanmeldung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "registro de domicilio",
+  "fr": "déclaration de domicile",
+  "ar": "تسجيل الإقامة"
  },
  {
   "tr": "kayıt silme",
   "en": "deregistration",
   "de": "die Abmeldung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "baja del padrón",
+  "fr": "radiation du registre",
+  "ar": "إلغاء التسجيل"
  },
  {
   "tr": "vergi kimlik numarası",
   "en": "tax identification",
   "de": "die Steuer-Identifikationsnummer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "identificación fiscal",
+  "fr": "identification fiscale",
+  "ar": "التعريف الضريبي"
  },
  {
   "tr": "vergi dairesi",
   "en": "tax office",
   "de": "das Finanzamt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oficina de Hacienda",
+  "fr": "centre des impôts",
+  "ar": "مصلحة الضرائب"
  },
  {
   "tr": "vergi danışmanı",
   "en": "tax advisor",
   "de": "der Steuerberater",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "asesor fiscal",
+  "fr": "conseiller fiscal",
+  "ar": "مستشار ضريبي"
  },
  {
   "tr": "gelir vergisi beyannamesi",
   "en": "income tax return",
   "de": "die Einkommensteuererklärung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "declaración de la renta",
+  "fr": "déclaration de revenus",
+  "ar": "إقرار ضريبة الدخل"
  },
  {
   "tr": "kilise vergisi",
   "en": "church tax",
   "de": "die Kirchensteuer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "impuesto eclesiástico",
+  "fr": "impôt religieux",
+  "ar": "ضريبة الكنيسة"
  },
  {
   "tr": "yayın ücreti",
   "en": "broadcasting fee",
   "de": "der Rundfunkbeitrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "canon audiovisual",
+  "fr": "redevance audiovisuelle",
+  "ar": "رسوم البث"
  },
  {
   "tr": "radyo ruhsatı",
   "en": "radio license",
   "de": "die Rundfunkgebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "licencia de radio",
+  "fr": "licence radio",
+  "ar": "رخصة الراديو"
  },
  {
   "tr": "çöp ücreti",
   "en": "waste fee",
   "de": "die Müllgebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tasa de basuras",
+  "fr": "taxe sur les ordures",
+  "ar": "رسوم النفايات"
  },
  {
   "tr": "köpek vergisi",
   "en": "dog tax",
   "de": "die Hundesteuer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "impuesto por tener perro",
+  "fr": "taxe sur les chiens",
+  "ar": "ضريبة الكلاب"
  },
  {
   "tr": "tapu kaydı",
   "en": "property registration",
   "de": "die Grundbucheintragung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "inscripción de la propiedad",
+  "fr": "enregistrement immobilier",
+  "ar": "تسجيل العقار"
  },
  {
   "tr": "tapu sicili",
   "en": "land registry",
   "de": "das Grundbuchamt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "registro de la propiedad",
+  "fr": "cadastre",
+  "ar": "السجل العقاري"
  },
  {
   "tr": "yapı denetim dairesi",
   "en": "building authority",
   "de": "das Bauamt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oficina de urbanismo",
+  "fr": "service de l'urbanisme",
+  "ar": "دائرة رقابة البناء"
  },
  {
   "tr": "imar izni",
   "en": "planning permission",
   "de": "die Baugenehmigung (Planung)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "permiso urbanístico",
+  "fr": "autorisation d'urbanisme",
+  "ar": "إذن التخطيط العمراني"
  },
  {
   "tr": "mahalle meclisi",
   "en": "neighborhood council",
   "de": "der Ortsbeirat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "consejo de barrio",
+  "fr": "conseil de quartier",
+  "ar": "مجلس الحي"
  },
  {
   "tr": "seçmen kartı",
   "en": "voting card",
   "de": "die Wahlbenachrichtigung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tarjeta censal",
+  "fr": "carte d'électeur",
+  "ar": "بطاقة الناخب"
  },
  {
   "tr": "oy verme yeri",
   "en": "polling station",
   "de": "das Wahllokal",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "colegio electoral",
+  "fr": "bureau de vote",
+  "ar": "مركز الاقتراع"
  },
  {
   "tr": "posta ile oy",
   "en": "postal vote",
   "de": "die Briefwahl",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "voto por correo",
+  "fr": "vote par correspondance",
+  "ar": "التصويت بالبريد"
  },
  {
   "tr": "vatandaşlık başvurusu",
   "en": "citizenship application",
   "de": "der Einbürgerungsantrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "solicitud de nacionalidad",
+  "fr": "demande de nationalité",
+  "ar": "طلب الجنسية"
  },
  {
   "tr": "vatandaşlığa geçme",
   "en": "naturalization",
   "de": "die Einbürgerung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "naturalización",
+  "fr": "naturalisation",
+  "ar": "التجنيس"
  },
  {
   "tr": "çifte vatandaşlık",
   "en": "dual citizenship",
   "de": "die doppelte Staatsbürgerschaft",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "doble nacionalidad",
+  "fr": "double nationalité",
+  "ar": "ازدواج الجنسية"
  },
  {
   "tr": "pasaport yenileme",
   "en": "passport renewal",
   "de": "die Passverlängerung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "renovación del pasaporte",
+  "fr": "renouvellement de passeport",
+  "ar": "تجديد جواز السفر"
  },
  {
   "tr": "kimlik kartı",
   "en": "identity card",
   "de": "der Personalausweis",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "documento de identidad",
+  "fr": "carte d'identité",
+  "ar": "بطاقة الهوية"
  },
  {
   "tr": "vesikalık fotoğraf",
   "en": "ID photo",
   "de": "das Passfoto",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "foto de carné",
+  "fr": "photo d'identité",
+  "ar": "صورة شخصية رسمية"
  },
  {
   "tr": "randevu alma",
   "en": "appointment booking",
   "de": "die Terminvereinbarung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "reserva de cita",
+  "fr": "prise de rendez-vous",
+  "ar": "حجز موعد"
  },
  {
   "tr": "sıra numarası",
   "en": "queue number",
   "de": "die Wartenummer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "número de turno",
+  "fr": "numéro d'attente",
+  "ar": "رقم الدور"
  },
  {
   "tr": "gişe numarası",
   "en": "counter number",
   "de": "die Schalternummer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "número de ventanilla",
+  "fr": "numéro de guichet",
+  "ar": "رقم الشباك"
  },
  {
   "tr": "doldurulacak form",
   "en": "form to fill in",
   "de": "das auszufüllende Formular",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "formulario para rellenar",
+  "fr": "formulaire à remplir",
+  "ar": "استمارة للتعبئة"
  },
  {
   "tr": "imza",
   "en": "signature",
   "de": "die Unterschrift",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "firma",
+  "fr": "signature",
+  "ar": "التوقيع"
  },
  {
   "tr": "resmi mühür",
   "en": "official seal",
   "de": "das Dienstsiegel",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "sello oficial",
+  "fr": "sceau officiel",
+  "ar": "الختم الرسمي"
  },
  {
   "tr": "işlem süresi",
   "en": "processing time",
   "de": "die Bearbeitungszeit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "plazo de tramitación",
+  "fr": "délai de traitement",
+  "ar": "مدة المعالجة"
  },
  {
   "tr": "başvuru ücreti",
   "en": "application fee",
   "de": "die Antragsgebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tasa de solicitud",
+  "fr": "frais de dossier",
+  "ar": "رسوم الطلب"
  },
  {
   "tr": "ret mektubu",
   "en": "rejection letter",
   "de": "der Ablehnungsbescheid",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "carta de rechazo",
+  "fr": "lettre de refus",
+  "ar": "خطاب الرفض"
  },
  {
   "tr": "itiraz süresi",
   "en": "appeal period",
   "de": "die Widerspruchsfrist",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "plazo de recurso",
+  "fr": "délai de recours",
+  "ar": "مهلة الاعتراض"
  },
  {
   "tr": "süre hatırlatması",
   "en": "deadline reminder",
   "de": "die Fristerinnerung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "recordatorio de plazo",
+  "fr": "rappel d'échéance",
+  "ar": "تذكير بالمهلة"
  },
  {
   "tr": "hatırlatma ücreti",
   "en": "reminder fee",
   "de": "die Mahngebühr (Erinnerung)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "recargo por reclamación",
+  "fr": "frais de rappel",
+  "ar": "رسوم التذكير"
  },
  {
   "tr": "ödeme hatırlatması",
   "en": "payment reminder",
   "de": "die Zahlungserinnerung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "recordatorio de pago",
+  "fr": "rappel de paiement",
+  "ar": "تذكير بالدفع"
  },
  {
   "tr": "son ihtar",
   "en": "final notice",
   "de": "die letzte Mahnung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "último aviso",
+  "fr": "dernier avertissement",
+  "ar": "إنذار أخير"
  },
  {
   "tr": "borç tahsili",
   "en": "debt collection",
   "de": "das Inkasso",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cobro de deudas",
+  "fr": "recouvrement de créances",
+  "ar": "تحصيل الديون"
  },
  {
   "tr": "kredi sorgulaması",
   "en": "credit check",
   "de": "die Bonitätsprüfung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "consulta de solvencia",
+  "fr": "vérification de solvabilité",
+  "ar": "الاستعلام الائتماني"
  },
  {
   "tr": "kredi kayıt bürosu",
   "en": "credit agency",
   "de": "die Auskunftei",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "agencia de información crediticia",
+  "fr": "agence d'évaluation du crédit",
+  "ar": "مكتب الاستعلام الائتماني"
  },
  {
   "tr": "havale",
   "en": "bank transfer",
   "de": "die Überweisung (Bank)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "transferencia bancaria",
+  "fr": "virement bancaire",
+  "ar": "حوالة مصرفية"
  },
  {
   "tr": "otomatik ödeme talimatı",
   "en": "direct debit mandate",
   "de": "das SEPA-Lastschriftmandat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "orden de domiciliación",
+  "fr": "mandat de prélèvement",
+  "ar": "تفويض الخصم المباشر"
  },
  {
   "tr": "hesap açığı ücreti",
   "en": "overdraft fee",
   "de": "die Überziehungsgebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "comisión por descubierto",
+  "fr": "frais de découvert",
+  "ar": "رسوم السحب على المكشوف"
  },
  {
   "tr": "vadeli mevduat",
   "en": "fixed deposit",
   "de": "das Festgeld",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "depósito a plazo fijo",
+  "fr": "dépôt à terme",
+  "ar": "وديعة لأجل"
  },
  {
   "tr": "konut tasarruf bankası",
   "en": "building society",
   "de": "die Bausparkasse",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "caja de ahorro para la vivienda",
+  "fr": "société d'épargne-logement",
+  "ar": "بنك الادخار السكني"
  },
  {
   "tr": "konut kredisi",
   "en": "home loan",
   "de": "der Immobilienkredit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "préstamo para vivienda",
+  "fr": "prêt immobilier",
+  "ar": "قرض السكن"
  },
  {
   "tr": "geri ödeme planı",
   "en": "repayment plan",
   "de": "der Tilgungsplan",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "plan de amortización",
+  "fr": "plan de remboursement",
+  "ar": "خطة السداد"
  },
  {
   "tr": "sorumluluk sigortası",
   "en": "liability insurance",
   "de": "die Haftpflichtversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de responsabilidad civil",
+  "fr": "assurance responsabilité civile",
+  "ar": "تأمين المسؤولية"
  },
  {
   "tr": "ev eşyası sigortası",
   "en": "household insurance",
   "de": "die Hausratversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro del hogar",
+  "fr": "assurance habitation",
+  "ar": "تأمين المنزل"
  },
  {
   "tr": "araç sigortası",
   "en": "car insurance",
   "de": "die Kfz-Versicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro del coche",
+  "fr": "assurance auto",
+  "ar": "تأمين السيارة"
  },
  {
   "tr": "hukuki koruma sigortası",
   "en": "legal protection insurance",
   "de": "die Rechtsschutzversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de defensa jurídica",
+  "fr": "protection juridique",
+  "ar": "تأمين الحماية القانونية"
  },
  {
   "tr": "kaza sigortası",
   "en": "accident insurance",
   "de": "die Unfallversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de accidentes",
+  "fr": "assurance accidents",
+  "ar": "تأمين الحوادث"
  },
  {
   "tr": "iş göremezlik sigortası",
   "en": "disability insurance",
   "de": "die Berufsunfähigkeitsversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de invalidez",
+  "fr": "assurance invalidité",
+  "ar": "تأمين العجز"
  },
  {
   "tr": "hayat sigortası",
   "en": "life insurance",
   "de": "die Lebensversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de vida",
+  "fr": "assurance vie",
+  "ar": "تأمين على الحياة"
  },
  {
   "tr": "emeklilik sigortası",
   "en": "pension insurance",
   "de": "die Rentenversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de pensiones",
+  "fr": "assurance retraite",
+  "ar": "تأمين التقاعد"
  },
  {
   "tr": "hasar raporu",
   "en": "damage report",
   "de": "die Schadensmeldung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "parte de daños",
+  "fr": "constat de dommages",
+  "ar": "تقرير الأضرار"
  },
  {
   "tr": "sigorta tazminat talebi",
   "en": "insurance claim",
   "de": "der Versicherungsanspruch",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "reclamación al seguro",
+  "fr": "déclaration de sinistre",
+  "ar": "مطالبة التأمين"
  },
  {
   "tr": "muafiyet tutarı",
   "en": "deductible amount",
   "de": "der Selbstbehalt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "franquicia del seguro",
+  "fr": "montant de la franchise",
+  "ar": "مبلغ التحمل"
  },
  {
   "tr": "hastalık ödeneği",
   "en": "sick pay",
   "de": "das Krankengeld",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "subsidio por enfermedad",
+  "fr": "indemnités journalières de maladie",
+  "ar": "بدل المرض"
  },
  {
   "tr": "işsizlik sigortası",
   "en": "unemployment insurance",
   "de": "die Arbeitslosenversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro de desempleo",
+  "fr": "assurance chômage",
+  "ar": "تأمين البطالة"
  },
  {
   "tr": "iş arayan",
   "en": "job seeker",
   "de": "der Arbeitssuchende",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "demandante de empleo",
+  "fr": "demandeur d'emploi",
+  "ar": "باحث عن عمل"
  },
  {
   "tr": "yeniden entegrasyon",
   "en": "reintegration",
   "de": "die Wiedereingliederung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "reinserción",
+  "fr": "réinsertion",
+  "ar": "إعادة الإدماج"
  },
  {
   "tr": "yeniden eğitim",
   "en": "retraining",
   "de": "die Umschulung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "reciclaje profesional",
+  "fr": "reconversion",
+  "ar": "إعادة التأهيل المهني"
  },
  {
   "tr": "B1 dil sertifikası",
   "en": "language certificate B1",
   "de": "das Sprachzertifikat B1",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificado de idioma B1",
+  "fr": "certificat de langue B1",
+  "ar": "شهادة لغة B1"
  },
  {
   "tr": "B2 dil sertifikası",
   "en": "language certificate B2",
   "de": "das Sprachzertifikat B2",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificado de idioma B2",
+  "fr": "certificat de langue B2",
+  "ar": "شهادة لغة B2"
  },
  {
   "tr": "üniversite kabulü",
   "en": "university admission",
   "de": "die Zulassung zur Universität",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "admisión universitaria",
+  "fr": "admission à l'université",
+  "ar": "القبول الجامعي"
  },
  {
   "tr": "başvuru son tarihi",
   "en": "application deadline",
   "de": "die Bewerbungsfrist",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "plazo de solicitud",
+  "fr": "date limite de candidature",
+  "ar": "آخر موعد للتقديم"
  },
  {
   "tr": "kayıt ücreti",
   "en": "enrollment fee",
   "de": "die Einschreibegebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tasa de matrícula",
+  "fr": "frais d'inscription",
+  "ar": "رسوم القيد"
  },
  {
   "tr": "dönem katkı payı",
   "en": "semester contribution",
   "de": "der Semesterbeitrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cuota semestral",
+  "fr": "cotisation semestrielle",
+  "ar": "رسوم الفصل الدراسي"
  },
  {
   "tr": "dönemlik ulaşım bileti",
   "en": "semester ticket",
   "de": "das Semesterticket",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "abono semestral de transporte",
+  "fr": "titre de transport semestriel",
+  "ar": "تذكرة الفصل للمواصلات"
  },
  {
   "tr": "öğrenci kimliği",
   "en": "student ID",
   "de": "der Studentenausweis",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "carné de estudiante",
+  "fr": "carte d'étudiant",
+  "ar": "البطاقة الطلابية"
  },
  {
   "tr": "ders programı",
   "en": "lecture schedule",
   "de": "der Vorlesungsplan",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "horario de clases",
+  "fr": "emploi du temps des cours",
+  "ar": "جدول المحاضرات"
  },
  {
   "tr": "seminer odası",
   "en": "seminar room",
   "de": "der Seminarraum",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "aula de seminarios",
+  "fr": "salle de séminaire",
+  "ar": "قاعة الندوات"
  },
  {
   "tr": "tez danışmanı",
   "en": "thesis supervisor",
   "de": "der Betreuer (Abschlussarbeit)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "director de tesis",
+  "fr": "directeur de thèse",
+  "ar": "المشرف على الأطروحة"
  },
  {
   "tr": "beyin göçü",
   "en": "brain drain",
   "de": "Brain-Drain",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "fuga de cerebros",
+  "fr": "fuite des cerveaux",
+  "ar": "هجرة العقول"
  },
  {
   "tr": "yaşlanan toplum",
   "en": "aging society",
   "de": "alternde Gesellschaft",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sociedad envejecida",
+  "fr": "société vieillissante",
+  "ar": "مجتمع آخذ في الشيخوخة"
  },
  {
   "tr": "yaşam süresi farkı",
   "en": "life expectancy gap",
   "de": "Lebenserwartungslücke",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "diferencia en la esperanza de vida",
+  "fr": "écart d'espérance de vie",
+  "ar": "الفارق في متوسط العمر"
  },
  {
   "tr": "toplu taşıma sistemi",
   "en": "public transport system",
   "de": "öffentliches Verkehrssystem",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "red de transporte público",
+  "fr": "réseau de transports en commun",
+  "ar": "منظومة النقل العام"
  },
  {
   "tr": "trafik sıkışıklığı",
   "en": "traffic congestion",
   "de": "Verkehrsstau",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "atasco de tráfico",
+  "fr": "embouteillage",
+  "ar": "الازدحام المروري"
  },
  {
   "tr": "araç paylaşımı",
   "en": "carpooling",
   "de": "Fahrgemeinschaft",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "coche compartido",
+  "fr": "covoiturage",
+  "ar": "تشارك السيارات"
  },
  {
   "tr": "trafik sıkışıklığı ücreti",
   "en": "congestion charge",
   "de": "Citymaut",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "peaje urbano",
+  "fr": "péage urbain",
+  "ar": "رسوم الازدحام"
  },
  {
   "tr": "şarj istasyonu",
   "en": "charging station",
   "de": "Ladestation",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "punto de recarga",
+  "fr": "borne de recharge",
+  "ar": "محطة شحن"
  },
  {
   "tr": "hibrit araba",
   "en": "hybrid car",
   "de": "Hybridauto",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "coche híbrido",
+  "fr": "voiture hybride",
+  "ar": "سيارة هجينة"
  },
  {
   "tr": "yakıt verimliliği",
   "en": "fuel efficiency",
   "de": "Kraftstoffeffizienz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "eficiencia del combustible",
+  "fr": "économie de carburant",
+  "ar": "كفاءة استهلاك الوقود"
  },
  {
   "tr": "emisyon standardı",
   "en": "emission standard",
   "de": "Abgasnorm",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "norma de emisiones",
+  "fr": "norme d'émissions",
+  "ar": "معيار الانبعاثات"
  },
  {
   "tr": "hava kalitesi",
   "en": "air quality",
   "de": "Luftqualität",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "calidad del aire",
+  "fr": "qualité de l'air",
+  "ar": "جودة الهواء"
  },
  {
   "tr": "gürültü kirliliği",
   "en": "noise pollution",
   "de": "Lärmbelastung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "contaminación acústica",
+  "fr": "pollution sonore",
+  "ar": "التلوث الضوضائي"
  },
  {
   "tr": "ışık kirliliği",
   "en": "light pollution",
   "de": "Lichtverschmutzung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "contaminación lumínica",
+  "fr": "pollution lumineuse",
+  "ar": "التلوث الضوئي"
  },
  {
   "tr": "su kıtlığı",
   "en": "water scarcity",
   "de": "Wasserknappheit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "escasez de agua",
+  "fr": "pénurie d'eau",
+  "ar": "شح المياه"
  },
  {
   "tr": "su arıtma",
   "en": "water treatment",
   "de": "Wasseraufbereitung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "tratamiento del agua",
+  "fr": "traitement de l'eau",
+  "ar": "معالجة المياه"
  },
  {
   "tr": "kanalizasyon sistemi",
   "en": "sewage system",
   "de": "Abwassersystem",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "red de alcantarillado",
+  "fr": "réseau d'égouts",
+  "ar": "شبكة الصرف الصحي"
  },
  {
   "tr": "yakma (atık)",
   "en": "incineration",
   "de": "Verbrennung (Müll)",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "incineración",
+  "fr": "incinération",
+  "ar": "حرق النفايات"
  },
  {
   "tr": "kompost yapma",
   "en": "composting",
   "de": "Kompostierung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "compostaje",
+  "fr": "compostage",
+  "ar": "صنع السماد العضوي"
  },
  {
   "tr": "plastik yasağı",
   "en": "plastic ban",
   "de": "Plastikverbot",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "prohibición del plástico",
+  "fr": "interdiction du plastique",
+  "ar": "حظر البلاستيك"
  },
  {
   "tr": "tek kullanımlık plastik",
   "en": "single-use plastic",
   "de": "Einwegplastik",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "plástico de un solo uso",
+  "fr": "plastique à usage unique",
+  "ar": "بلاستيك أحادي الاستخدام"
  },
  {
   "tr": "mikroplastik",
   "en": "microplastic",
   "de": "Mikroplastik",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "microplástico",
+  "fr": "microplastique",
+  "ar": "جزيئات البلاستيك الدقيقة"
  },
  {
   "tr": "okyanus asitlenmesi",
   "en": "ocean acidification",
   "de": "Ozeanversauerung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "acidificación de los océanos",
+  "fr": "acidification des océans",
+  "ar": "تحمض المحيطات"
  },
  {
   "tr": "deniz seviyesi yükselmesi",
   "en": "sea level rise",
   "de": "Meeresspiegelanstieg",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "subida del nivel del mar",
+  "fr": "montée du niveau de la mer",
+  "ar": "ارتفاع مستوى البحر"
  },
  {
   "tr": "sel bariyeri",
   "en": "flood barrier",
   "de": "Flutschutzwand",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "barrera contra inundaciones",
+  "fr": "barrière anti-inondation",
+  "ar": "حاجز الفيضانات"
  },
  {
   "tr": "fırtına dalgası",
   "en": "storm surge",
   "de": "Sturmflut",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "marejada ciclónica",
+  "fr": "onde de tempête",
+  "ar": "مد العاصفة"
  },
  {
   "tr": "ısı adası",
   "en": "heat island",
   "de": "Wärmeinsel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "isla de calor",
+  "fr": "îlot de chaleur",
+  "ar": "جزيرة حرارية"
  },
  {
   "tr": "yeşil çatı",
   "en": "green roof",
   "de": "Gründach",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cubierta verde",
+  "fr": "toit végétalisé",
+  "ar": "سطح أخضر"
  },
  {
   "tr": "kentsel tarım",
   "en": "urban farming",
   "de": "urbane Landwirtschaft",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "agricultura urbana",
+  "fr": "agriculture urbaine",
+  "ar": "الزراعة الحضرية"
  },
  {
   "tr": "dikey çiftlik",
   "en": "vertical farm",
   "de": "vertikale Farm",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "granja vertical",
+  "fr": "ferme verticale",
+  "ar": "مزرعة رأسية"
  },
  {
   "tr": "gıda israfı",
   "en": "food waste",
   "de": "Lebensmittelverschwendung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "desperdicio de alimentos",
+  "fr": "gaspillage alimentaire",
+  "ar": "هدر الطعام"
  },
  {
   "tr": "kıtlık yardımı",
   "en": "famine relief",
   "de": "Hungerhilfe",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ayuda contra la hambruna",
+  "fr": "secours contre la famine",
+  "ar": "إغاثة المجاعة"
  },
  {
   "tr": "geçimlik tarım",
   "en": "subsistence farming",
   "de": "Subsistenzwirtschaft",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "agricultura de subsistencia",
+  "fr": "agriculture de subsistance",
+  "ar": "زراعة الكفاف"
  },
  {
   "tr": "nakit ürün",
   "en": "cash crop",
   "de": "Verkaufsfrucht",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cultivo comercial",
+  "fr": "culture de rente",
+  "ar": "محصول نقدي"
  },
  {
   "tr": "tek tip tarım",
   "en": "monoculture",
   "de": "Monokultur",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "monocultivo",
+  "fr": "monoculture",
+  "ar": "الزراعة الأحادية"
  },
  {
   "tr": "tarım sübvansiyonu",
   "en": "agricultural subsidy",
   "de": "Agrarsubvention",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "subvención agrícola",
+  "fr": "subvention agricole",
+  "ar": "الدعم الزراعي"
  },
  {
   "tr": "toprak reformu",
   "en": "land reform",
   "de": "Bodenreform",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "reforma agraria",
+  "fr": "réforme agraire",
+  "ar": "الإصلاح الزراعي"
  },
  {
   "tr": "kırdan kente göç",
   "en": "rural exodus",
   "de": "Landflucht",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "éxodo rural",
+  "fr": "exode rural",
+  "ar": "النزوح الريفي"
  },
  {
   "tr": "dev şehir",
   "en": "megacity",
   "de": "Megastadt",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "megaciudad",
+  "fr": "mégapole",
+  "ar": "مدينة عملاقة"
  },
  {
   "tr": "gecekondu bölgesi",
   "en": "informal settlement",
   "de": "informelle Siedlung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "asentamiento informal",
+  "fr": "bidonville",
+  "ar": "حي عشوائي"
  },
  {
   "tr": "uygun fiyatlı konut",
   "en": "affordable housing",
   "de": "bezahlbarer Wohnraum",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "vivienda asequible",
+  "fr": "logement abordable",
+  "ar": "سكن ميسور التكلفة"
  },
  {
   "tr": "evsizlik",
   "en": "homelessness",
   "de": "Obdachlosigkeit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sinhogarismo",
+  "fr": "sans-abrisme",
+  "ar": "التشرد"
  },
  {
   "tr": "sosyal konut",
   "en": "social housing",
   "de": "Sozialwohnung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "vivienda social",
+  "fr": "logement social",
+  "ar": "الإسكان الاجتماعي"
  },
  {
   "tr": "kira kontrolü",
   "en": "rent control",
   "de": "Mietpreisbremse",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "control de alquileres",
+  "fr": "encadrement des loyers",
+  "ar": "ضبط الإيجارات"
  },
  {
   "tr": "banliyö kuşağı",
   "en": "commuter belt",
   "de": "Pendlergürtel",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cinturón metropolitano",
+  "fr": "grande couronne",
+  "ar": "حزام الضواحي"
  },
  {
   "tr": "kamusal alan",
   "en": "public space",
   "de": "öffentlicher Raum",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "espacio público",
+  "fr": "espace public",
+  "ar": "الفضاء العام"
  },
  {
   "tr": "yayalaştırma",
   "en": "pedestrianization",
   "de": "Fußgängerzonenbildung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "peatonalización",
+  "fr": "piétonnisation",
+  "ar": "تحويل الشوارع للمشاة"
  },
  {
   "tr": "bisiklet altyapısı",
   "en": "cycling infrastructure",
   "de": "Radinfrastruktur",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "infraestructura ciclista",
+  "fr": "aménagements cyclables",
+  "ar": "البنية التحتية للدراجات"
  },
  {
   "tr": "akıllı şehir",
   "en": "smart city",
   "de": "Smart City",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ciudad inteligente",
+  "fr": "ville intelligente",
+  "ar": "مدينة ذكية"
  },
  {
   "tr": "büyük veri",
   "en": "big data",
   "de": "Big Data",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "datos masivos",
+  "fr": "mégadonnées",
+  "ar": "البيانات الضخمة"
  },
  {
   "tr": "nesnelerin interneti",
   "en": "internet of things",
   "de": "Internet der Dinge",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "internet de las cosas",
+  "fr": "Internet des objets",
+  "ar": "إنترنت الأشياء"
  },
  {
   "tr": "5G ağı",
   "en": "5G network",
   "de": "5G-Netz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "red 5G",
+  "fr": "réseau 5G",
+  "ar": "شبكة الجيل الخامس"
  },
  {
   "tr": "veri merkezi",
   "en": "data center",
   "de": "Rechenzentrum",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "centro de datos",
+  "fr": "centre de données",
+  "ar": "مركز البيانات"
  },
  {
   "tr": "sunucu çiftliği",
   "en": "server farm",
   "de": "Serverfarm",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "granja de servidores",
+  "fr": "ferme de serveurs",
+  "ar": "مزرعة خوادم"
  },
  {
   "tr": "yazılım lisansı",
   "en": "software license",
   "de": "Softwarelizenz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "licencia de software",
+  "fr": "licence logicielle",
+  "ar": "ترخيص البرمجيات"
  },
  {
   "tr": "telif hakkı ihlali",
   "en": "copyright infringement",
   "de": "Urheberrechtsverletzung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "infracción de derechos de autor",
+  "fr": "violation du droit d'auteur",
+  "ar": "انتهاك حقوق النشر"
  },
  {
   "tr": "fikri mülkiyet",
   "en": "intellectual property",
   "de": "geistiges Eigentum",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "propiedad intelectual",
+  "fr": "propriété intellectuelle",
+  "ar": "الملكية الفكرية"
  },
  {
   "tr": "telif ücreti",
   "en": "royalty",
   "de": "Tantieme",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "regalías",
+  "fr": "redevances",
+  "ar": "عوائد الملكية"
  },
  {
   "tr": "korsanlık",
   "en": "piracy",
   "de": "Piraterie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "piratería",
+  "fr": "piratage",
+  "ar": "القرصنة"
  },
  {
   "tr": "dijital haklar",
   "en": "digital rights",
   "de": "digitale Rechte",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "derechos digitales",
+  "fr": "droits numériques",
+  "ar": "الحقوق الرقمية"
  },
  {
   "tr": "ağ tarafsızlığı",
   "en": "net neutrality",
   "de": "Netzneutralität",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "neutralidad de la red",
+  "fr": "neutralité du net",
+  "ar": "حياد الشبكة"
  },
  {
   "tr": "çevrimiçi gizlilik",
   "en": "online privacy",
   "de": "Online-Privatsphäre",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "privacidad en línea",
+  "fr": "vie privée en ligne",
+  "ar": "الخصوصية على الإنترنت"
  },
  {
   "tr": "yüz tanıma",
   "en": "facial recognition",
   "de": "Gesichtserkennung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "reconocimiento facial",
+  "fr": "reconnaissance faciale",
+  "ar": "التعرف على الوجوه"
  },
  {
   "tr": "biyometri",
   "en": "biometrics",
   "de": "Biometrie",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "biometría",
+  "fr": "biométrie",
+  "ar": "القياسات الحيوية"
  },
  {
   "tr": "derin sahte (video)",
   "en": "deepfake",
   "de": "Deepfake",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "ultrafalso",
+  "fr": "hypertrucage",
+  "ar": "التزييف العميق"
  },
  {
   "tr": "doğrulama",
   "en": "fact-checking",
   "de": "Faktencheck",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "verificación de datos",
+  "fr": "vérification des faits",
+  "ar": "تدقيق الحقائق"
  },
  {
   "tr": "medya okuryazarlığı",
   "en": "media literacy",
   "de": "Medienkompetenz",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "alfabetización mediática",
+  "fr": "éducation aux médias",
+  "ar": "التربية الإعلامية"
  },
  {
   "tr": "yankı odası",
   "en": "echo chamber",
   "de": "Echokammer",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cámara de eco",
+  "fr": "chambre d'écho",
+  "ar": "غرفة الصدى"
  },
  {
   "tr": "filtre balonu",
   "en": "filter bubble",
   "de": "Filterblase",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "burbuja de filtros",
+  "fr": "bulle de filtres",
+  "ar": "فقاعة الترشيح"
  },
  {
   "tr": "viral içerik",
   "en": "viral content",
   "de": "virale Inhalte",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "contenido viral",
+  "fr": "contenu viral",
+  "ar": "محتوى واسع الانتشار"
  },
  {
   "tr": "kullanıcı içeriği",
   "en": "user-generated content",
   "de": "nutzergenerierte Inhalte",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "contenido generado por usuarios",
+  "fr": "contenu généré par les utilisateurs",
+  "ar": "محتوى المستخدمين"
  },
  {
   "tr": "vatandaş gazeteciliği",
   "en": "citizen journalism",
   "de": "Bürgerjournalismus",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "periodismo ciudadano",
+  "fr": "journalisme citoyen",
+  "ar": "صحافة المواطن"
  },
  {
   "tr": "ihbarcı",
   "en": "whistleblower",
   "de": "Whistleblower",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "denunciante",
+  "fr": "lanceur d'alerte",
+  "ar": "المبلغ عن المخالفات"
  },
  {
   "tr": "araştırmacı gazetecilik",
   "en": "investigative reporting",
   "de": "investigativer Journalismus",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "periodismo de investigación",
+  "fr": "journalisme d'investigation",
+  "ar": "الصحافة الاستقصائية"
  },
  {
   "tr": "kamuoyu anketi",
   "en": "public opinion poll",
   "de": "Meinungsumfrage",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "sondeo de opinión",
+  "fr": "sondage d'opinion",
+  "ar": "استطلاع الرأي العام"
  },
  {
   "tr": "kanaat önderi",
   "en": "opinion leader",
   "de": "Meinungsführer",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "líder de opinión",
+  "fr": "leader d'opinion",
+  "ar": "قائد الرأي"
  },
  {
   "tr": "toplumsal hareket",
   "en": "social movement",
   "de": "soziale Bewegung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "movimiento social",
+  "fr": "mouvement social",
+  "ar": "حركة اجتماعية"
  },
  {
   "tr": "taban hareketi",
   "en": "grassroots",
   "de": "Basisbewegung",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "movimiento de base",
+  "fr": "mouvement de terrain",
+  "ar": "حراك شعبي قاعدي"
  },
  {
   "tr": "aktivizm",
   "en": "activism",
   "de": "Aktivismus",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "activismo",
+  "fr": "militantisme",
+  "ar": "النشاط الحقوقي"
  },
  {
   "tr": "lobi faaliyeti",
   "en": "lobbying",
   "de": "Lobbyarbeit",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "cabildeo",
+  "fr": "lobbying",
+  "ar": "الضغط السياسي"
  },
  {
   "tr": "düşünce kuruluşu",
   "en": "think tank",
   "de": "Denkfabrik",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "laboratorio de ideas",
+  "fr": "groupe de réflexion",
+  "ar": "مركز أبحاث"
  },
  {
   "tr": "sivil toplum kuruluşu",
   "en": "nongovernmental organization",
   "de": "Nichtregierungsorganisation",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "organización no gubernamental",
+  "fr": "organisation non gouvernementale",
+  "ar": "منظمة غير حكومية"
  },
  {
   "tr": "gönüllülük",
   "en": "volunteerism",
   "de": "Ehrenamt",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "voluntariado",
+  "fr": "bénévolat",
+  "ar": "العمل التطوعي"
  },
  {
   "tr": "toplumsal katılım",
   "en": "civic engagement",
   "de": "bürgerschaftliches Engagement",
-  "level": "TOEFL"
+  "level": "TOEFL",
+  "es": "participación ciudadana",
+  "fr": "engagement citoyen",
+  "ar": "المشاركة المدنية"
  },
  {
   "tr": "gündem belirleme",
   "en": "agenda setting",
   "de": "Festlegung der Tagesordnung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "fijación de la agenda",
+  "fr": "mise à l'agenda",
+  "ar": "ترتيب الأولويات"
  },
  {
   "tr": "eylem planı",
   "en": "action plan",
   "de": "Aktionsplan",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "plan de acción",
+  "fr": "plan d'action",
+  "ar": "خطة عمل"
  },
  {
   "tr": "takip toplantısı",
   "en": "follow-up meeting",
   "de": "Folgetermin",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "reunión de seguimiento",
+  "fr": "réunion de suivi",
+  "ar": "اجتماع متابعة"
  },
  {
   "tr": "beyin fırtınası oturumu",
   "en": "brainstorming session",
   "de": "Brainstorming-Sitzung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sesión de lluvia de ideas",
+  "fr": "séance de remue-méninges",
+  "ar": "جلسة عصف ذهني"
  },
  {
   "tr": "durum güncellemesi",
   "en": "status update",
   "de": "Statusupdate",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "actualización de estado",
+  "fr": "point d'avancement",
+  "ar": "تحديث الوضع"
  },
  {
   "tr": "ilerleme raporu",
   "en": "progress report",
   "de": "Fortschrittsbericht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "informe de avance",
+  "fr": "rapport d'avancement",
+  "ar": "تقرير سير العمل"
  },
  {
   "tr": "performans göstergesi",
   "en": "performance indicator",
   "de": "Leistungskennzahl",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "indicador de rendimiento",
+  "fr": "indicateur de performance",
+  "ar": "مؤشر الأداء"
  },
  {
   "tr": "temel rakam",
   "en": "key figure",
   "de": "Kennzahl",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cifra clave",
+  "fr": "chiffre clé",
+  "ar": "رقم رئيسي"
  },
  {
   "tr": "pazar bölümü",
   "en": "market segment",
   "de": "Marktsegment",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "segmento de mercado",
+  "fr": "segment de marché",
+  "ar": "شريحة سوقية"
  },
  {
   "tr": "niş pazar",
   "en": "niche market",
   "de": "Nischenmarkt",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "nicho de mercado",
+  "fr": "marché de niche",
+  "ar": "سوق متخصصة"
  },
  {
   "tr": "müşteri tabanı",
   "en": "customer base",
   "de": "Kundenstamm",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "base de clientes",
+  "fr": "clientèle",
+  "ar": "قاعدة العملاء"
  },
  {
   "tr": "müşteri elde tutma",
   "en": "customer retention",
   "de": "Kundenbindung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "retención de clientes",
+  "fr": "fidélisation de la clientèle",
+  "ar": "الاحتفاظ بالعملاء"
  },
  {
   "tr": "müşteri kazanımı",
   "en": "customer acquisition",
   "de": "Kundengewinnung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "captación de clientes",
+  "fr": "acquisition de clients",
+  "ar": "اكتساب العملاء"
  },
  {
   "tr": "potansiyel müşteri bulma",
   "en": "lead generation",
   "de": "Lead-Generierung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "generación de contactos comerciales",
+  "fr": "génération de prospects",
+  "ar": "توليد العملاء المحتملين"
  },
  {
   "tr": "satış hunisi",
   "en": "sales funnel",
   "de": "Verkaufstrichter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "embudo de ventas",
+  "fr": "entonnoir de vente",
+  "ar": "قمع المبيعات"
  },
  {
   "tr": "tıklama oranı",
   "en": "click-through rate",
   "de": "Klickrate",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "porcentaje de clics",
+  "fr": "taux de clics",
+  "ar": "نسبة النقر"
  },
  {
   "tr": "yatırım getirisi",
   "en": "return on investment",
   "de": "Kapitalrendite",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "retorno de la inversión",
+  "fr": "retour sur investissement",
+  "ar": "العائد على الاستثمار"
  },
  {
   "tr": "maliyet-fayda analizi",
   "en": "cost-benefit analysis",
   "de": "Kosten-Nutzen-Analyse",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "análisis de coste-beneficio",
+  "fr": "analyse coûts-avantages",
+  "ar": "تحليل التكلفة والعائد"
  },
  {
   "tr": "risk değerlendirmesi",
   "en": "risk assessment",
   "de": "Risikobewertung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "evaluación de riesgos",
+  "fr": "évaluation des risques",
+  "ar": "تقييم المخاطر"
  },
  {
   "tr": "acil durum planı",
   "en": "contingency plan",
   "de": "Notfallplan",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "plan de contingencia",
+  "fr": "plan de secours",
+  "ar": "خطة الطوارئ"
  },
  {
   "tr": "iş sürekliliği",
   "en": "business continuity",
   "de": "Geschäftskontinuität",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "continuidad del negocio",
+  "fr": "continuité des activités",
+  "ar": "استمرارية الأعمال"
  },
  {
   "tr": "detaylı inceleme",
   "en": "due diligence",
   "de": "Sorgfaltsprüfung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "diligencia debida",
+  "fr": "audit préalable",
+  "ar": "العناية الواجبة"
  },
  {
   "tr": "yasal onay",
   "en": "regulatory approval",
   "de": "behördliche Genehmigung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "aprobación reglamentaria",
+  "fr": "homologation réglementaire",
+  "ar": "الموافقة التنظيمية"
  },
  {
   "tr": "lisans ücreti",
   "en": "license fee",
   "de": "Lizenzgebühr",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "tasa de licencia",
+  "fr": "frais de licence",
+  "ar": "رسوم الترخيص"
  },
  {
   "tr": "patent başvurusu",
   "en": "patent application",
   "de": "Patentanmeldung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "solicitud de patente",
+  "fr": "demande de brevet",
+  "ar": "طلب براءة اختراع"
  },
  {
   "tr": "ürün geri çağırma",
   "en": "product recall",
   "de": "Rückruf",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "retirada de productos",
+  "fr": "rappel de produit",
+  "ar": "سحب المنتج"
  },
  {
   "tr": "kalite kontrol",
   "en": "quality control",
   "de": "Qualitätskontrolle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "control de calidad",
+  "fr": "contrôle de qualité",
+  "ar": "مراقبة الجودة"
  },
  {
   "tr": "kalite güvencesi",
   "en": "quality assurance",
   "de": "Qualitätssicherung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "garantía de calidad",
+  "fr": "assurance qualité",
+  "ar": "ضمان الجودة"
  },
  {
   "tr": "kusur",
   "en": "defect",
   "de": "Defekt",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "defecto",
+  "fr": "défaut",
+  "ar": "عيب"
  },
  {
   "tr": "üretim hattı",
   "en": "production line",
   "de": "Produktionslinie",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "línea de producción",
+  "fr": "ligne de production",
+  "ar": "خط الإنتاج"
  },
  {
   "tr": "vardiya amiri",
   "en": "shift supervisor",
   "de": "Schichtleiter",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "jefe de turno",
+  "fr": "chef d'équipe de poste",
+  "ar": "مشرف الوردية"
  },
  {
   "tr": "fabrika zemini",
   "en": "factory floor",
   "de": "Produktionshalle",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "planta de fábrica",
+  "fr": "atelier de l'usine",
+  "ar": "أرضية المصنع"
  },
  {
   "tr": "bakım programı",
   "en": "maintenance schedule",
   "de": "Wartungsplan",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "programa de mantenimiento",
+  "fr": "calendrier d'entretien",
+  "ar": "جدول الصيانة"
  },
  {
   "tr": "yedek parça",
   "en": "spare parts",
   "de": "Ersatzteile",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "piezas de repuesto",
+  "fr": "pièces de rechange",
+  "ar": "قطع الغيار"
  },
  {
   "tr": "makine parkı",
   "en": "machinery",
   "de": "Maschinen",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "maquinaria",
+  "fr": "machines",
+  "ar": "الآلات"
  },
  {
   "tr": "ekipman kiralama",
   "en": "equipment lease",
   "de": "Gerätemiete",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "arrendamiento de equipos",
+  "fr": "location de matériel",
+  "ar": "استئجار المعدات"
  },
  {
   "tr": "stok devir hızı",
   "en": "inventory turnover",
   "de": "Lagerumschlag",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "rotación de existencias",
+  "fr": "rotation des stocks",
+  "ar": "معدل دوران المخزون"
  },
  {
   "tr": "tam zamanında (üretim)",
   "en": "just-in-time",
   "de": "Just-in-time",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "justo a tiempo",
+  "fr": "juste-à-temps",
+  "ar": "الإنتاج في الوقت المحدد"
  },
  {
   "tr": "tedarik süresi",
   "en": "lead time",
   "de": "Vorlaufzeit",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "plazo de entrega",
+  "fr": "délai d'approvisionnement",
+  "ar": "مهلة التوريد"
  },
  {
   "tr": "sipariş onayı",
   "en": "order confirmation",
   "de": "Auftragsbestätigung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "confirmación de pedido",
+  "fr": "confirmation de commande",
+  "ar": "تأكيد الطلب"
  },
  {
   "tr": "çeki listesi",
   "en": "packing list",
   "de": "Packliste",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "lista de embalaje",
+  "fr": "liste de colisage",
+  "ar": "قائمة التعبئة"
  },
  {
   "tr": "konşimento",
   "en": "bill of lading",
   "de": "Frachtbrief",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "conocimiento de embarque",
+  "fr": "connaissement",
+  "ar": "بوليصة الشحن"
  },
  {
   "tr": "nakliye konteyneri",
   "en": "shipping container",
   "de": "Schiffscontainer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "contenedor marítimo",
+  "fr": "conteneur maritime",
+  "ar": "حاوية شحن"
  },
  {
   "tr": "liman idaresi",
   "en": "port authority",
   "de": "Hafenbehörde",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "autoridad portuaria",
+  "fr": "autorité portuaire",
+  "ar": "هيئة الميناء"
  },
  {
   "tr": "gümrük müşaviri",
   "en": "customs broker",
   "de": "Zollagent",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "agente de aduanas",
+  "fr": "courtier en douane",
+  "ar": "مخلص جمركي"
  },
  {
   "tr": "ticaret engeli",
   "en": "trade barrier",
   "de": "Handelshemmnis",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "barrera comercial",
+  "fr": "obstacle au commerce",
+  "ar": "عائق تجاري"
  },
  {
   "tr": "ithalat kotası",
   "en": "import quota",
   "de": "Einfuhrquote",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cupo de importación",
+  "fr": "quota d'importation",
+  "ar": "حصة الاستيراد"
  },
  {
   "tr": "serbest ticaret bölgesi",
   "en": "free trade zone",
   "de": "Freihandelszone",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "zona de libre comercio",
+  "fr": "zone de libre-échange",
+  "ar": "منطقة التجارة الحرة"
  },
  {
   "tr": "kur riski",
   "en": "exchange rate risk",
   "de": "Wechselkursrisiko",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "riesgo cambiario",
+  "fr": "risque de change",
+  "ar": "مخاطر سعر الصرف"
  },
  {
   "tr": "riskten korunma",
   "en": "hedging",
   "de": "Absicherung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cobertura de riesgos",
+  "fr": "couverture de risque",
+  "ar": "التحوط"
  },
  {
   "tr": "kredi notu",
   "en": "credit rating",
   "de": "Bonität",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "calificación crediticia",
+  "fr": "notation de crédit",
+  "ar": "التصنيف الائتماني"
  },
  {
   "tr": "tahvil getirisi",
   "en": "bond yield",
   "de": "Anleiherendite",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "rendimiento de los bonos",
+  "fr": "rendement obligataire",
+  "ar": "عائد السندات"
  },
  {
   "tr": "sermaye kazancı",
   "en": "capital gains",
   "de": "Kapitalerträge",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "plusvalías",
+  "fr": "plus-values",
+  "ar": "الأرباح الرأسمالية"
  },
  {
   "tr": "hisse yatırımı",
   "en": "equity investment",
   "de": "Beteiligungsinvestition",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "inversión en acciones",
+  "fr": "investissement en actions",
+  "ar": "استثمار في الأسهم"
  },
  {
   "tr": "özel sermaye",
   "en": "private equity",
   "de": "Private Equity",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "capital privado",
+  "fr": "capital-investissement",
+  "ar": "الملكية الخاصة"
  },
  {
   "tr": "girişim finansmanı",
   "en": "start-up funding",
   "de": "Startup-Finanzierung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "financiación de empresas emergentes",
+  "fr": "financement de jeunes pousses",
+  "ar": "تمويل الشركات الناشئة"
  },
  {
   "tr": "tohum yatırımı",
   "en": "seed funding",
   "de": "Anschubfinanzierung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "capital semilla",
+  "fr": "capital d'amorçage",
+  "ar": "التمويل التأسيسي"
  },
  {
   "tr": "melek yatırımcı",
   "en": "business angel",
   "de": "Business Angel",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "inversor ángel",
+  "fr": "investisseur providentiel",
+  "ar": "مستثمر ملائكي"
  },
  {
   "tr": "halka arz",
   "en": "initial public offering",
   "de": "Börsengang",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "oferta pública inicial",
+  "fr": "introduction en bourse",
+  "ar": "الاكتتاب العام الأولي"
  },
  {
   "tr": "devralma teklifi",
   "en": "takeover bid",
   "de": "Übernahmeangebot",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "oferta de adquisición",
+  "fr": "offre publique d'achat",
+  "ar": "عرض استحواذ"
  },
  {
   "tr": "düşmanca devralma",
   "en": "hostile takeover",
   "de": "feindliche Übernahme",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "adquisición hostil",
+  "fr": "prise de contrôle hostile",
+  "ar": "استحواذ عدائي"
  },
  {
   "tr": "ortak girişim",
   "en": "joint venture",
   "de": "Joint Venture",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "empresa conjunta",
+  "fr": "coentreprise",
+  "ar": "مشروع مشترك"
  },
  {
   "tr": "stratejik ittifak",
   "en": "strategic alliance",
   "de": "strategische Allianz",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "alianza estratégica",
+  "fr": "alliance stratégique",
+  "ar": "تحالف استراتيجي"
  },
  {
   "tr": "iş ortağı",
   "en": "business partner",
   "de": "Geschäftspartner",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "socio comercial",
+  "fr": "partenaire d'affaires",
+  "ar": "شريك تجاري"
  },
  {
   "tr": "sessiz ortak",
   "en": "silent partner",
   "de": "stiller Teilhaber",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "socio capitalista",
+  "fr": "commanditaire",
+  "ar": "شريك صامت"
  },
  {
   "tr": "tek sahipli işletme",
   "en": "sole proprietor",
   "de": "Einzelunternehmer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "empresario individual",
+  "fr": "entrepreneur individuel",
+  "ar": "صاحب مؤسسة فردية"
  },
  {
   "tr": "limited şirket",
   "en": "limited company",
   "de": "Gesellschaft mit beschränkter Haftung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sociedad limitada",
+  "fr": "société à responsabilité limitée",
+  "ar": "شركة محدودة المسؤولية"
  },
  {
   "tr": "ortaklık sözleşmesi",
   "en": "partnership agreement",
   "de": "Gesellschaftsvertrag",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "contrato de sociedad",
+  "fr": "contrat d'association",
+  "ar": "عقد الشراكة"
  },
  {
   "tr": "esas sözleşme",
   "en": "articles of association",
   "de": "Satzung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "estatutos sociales",
+  "fr": "statuts de la société",
+  "ar": "النظام الأساسي"
  },
  {
   "tr": "yönetim kurulu kararı",
   "en": "board resolution",
   "de": "Vorstandsbeschluss",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "acuerdo del consejo",
+  "fr": "résolution du conseil",
+  "ar": "قرار مجلس الإدارة"
  },
  {
   "tr": "yıllık hesaplar",
   "en": "annual accounts",
   "de": "Jahresabschluss",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cuentas anuales",
+  "fr": "comptes annuels",
+  "ar": "الحسابات السنوية"
  },
  {
   "tr": "denetim raporu",
   "en": "audit report",
   "de": "Prüfbericht",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "informe de auditoría",
+  "fr": "rapport d'audit",
+  "ar": "تقرير التدقيق"
  },
  {
   "tr": "vergi beyanı",
   "en": "tax filing",
   "de": "Steuererklärung (Abgabe)",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "declaración de impuestos",
+  "fr": "déclaration fiscale",
+  "ar": "تقديم الإقرار الضريبي"
  },
  {
   "tr": "katma değer vergisi",
   "en": "value-added tax",
   "de": "Mehrwertsteuer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "impuesto sobre el valor añadido",
+  "fr": "taxe sur la valeur ajoutée",
+  "ar": "ضريبة القيمة المضافة"
  },
  {
   "tr": "satış vergisi",
   "en": "sales tax",
   "de": "Umsatzsteuer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "impuesto sobre las ventas",
+  "fr": "taxe sur les ventes",
+  "ar": "ضريبة المبيعات"
  },
  {
   "tr": "stopaj",
   "en": "withholding tax",
   "de": "Quellensteuer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "retención en origen",
+  "fr": "retenue à la source",
+  "ar": "ضريبة الاستقطاع"
  },
  {
   "tr": "vergi iadesi",
   "en": "tax refund",
   "de": "Steuerrückerstattung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "devolución de impuestos",
+  "fr": "remboursement d'impôt",
+  "ar": "استرداد الضريبة"
  },
  {
   "tr": "bordro vergisi",
   "en": "payroll tax",
   "de": "Lohnsteuer",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "impuesto sobre la nómina",
+  "fr": "taxe sur les salaires",
+  "ar": "ضريبة الرواتب"
  },
  {
   "tr": "sosyal güvenlik primleri",
   "en": "social contributions",
   "de": "Sozialabgaben",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "cotizaciones sociales",
+  "fr": "cotisations sociales",
+  "ar": "اشتراكات الضمان الاجتماعي"
  },
  {
   "tr": "çalışan hisse opsiyonu",
   "en": "employee stock option",
   "de": "Mitarbeiteraktienoption",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "opciones sobre acciones para empleados",
+  "fr": "stock-options des salariés",
+  "ar": "خيار أسهم الموظفين"
  },
  {
   "tr": "prim sistemi",
   "en": "bonus scheme",
   "de": "Prämiensystem",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "sistema de primas",
+  "fr": "système de primes",
+  "ar": "نظام المكافآت"
  },
  {
   "tr": "performans primi",
   "en": "performance bonus",
   "de": "Leistungsprämie",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "prima de rendimiento",
+  "fr": "prime de performance",
+  "ar": "مكافأة الأداء"
  },
  {
   "tr": "personel devir hızı",
   "en": "employee turnover",
   "de": "Mitarbeiterfluktuation",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "rotación de personal",
+  "fr": "rotation du personnel",
+  "ar": "معدل دوران الموظفين"
  },
  {
   "tr": "görev rotasyonu",
   "en": "job rotation",
   "de": "Jobrotation",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "rotación de puestos",
+  "fr": "rotation des postes",
+  "ar": "التدوير الوظيفي"
  },
  {
   "tr": "terfi ölçütleri",
   "en": "promotion criteria",
   "de": "Beförderungskriterien",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "criterios de ascenso",
+  "fr": "critères de promotion",
+  "ar": "معايير الترقية"
  },
  {
   "tr": "halef planlaması",
   "en": "succession planning",
   "de": "Nachfolgeplanung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "planificación de la sucesión",
+  "fr": "plan de succession",
+  "ar": "تخطيط التعاقب الوظيفي"
  },
  {
   "tr": "beceri açığı",
   "en": "skills gap",
   "de": "Qualifikationslücke",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "déficit de competencias",
+  "fr": "déficit de compétences",
+  "ar": "فجوة المهارات"
  },
  {
   "tr": "beceri geliştirme",
   "en": "upskilling",
   "de": "Weiterqualifizierung",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "mejora de competencias",
+  "fr": "montée en compétences",
+  "ar": "تطوير المهارات"
  },
  {
   "tr": "iş başında eğitim",
   "en": "on-the-job training",
   "de": "Training on the Job",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "formación en el puesto",
+  "fr": "formation sur le tas",
+  "ar": "التدريب أثناء العمل"
  },
  {
   "tr": "mentorluk programı",
   "en": "mentoring program",
   "de": "Mentoring-Programm",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "programa de mentoría",
+  "fr": "programme de mentorat",
+  "ar": "برنامج التوجيه"
  },
  {
   "tr": "ayrılış görüşmesi",
   "en": "exit interview",
   "de": "Austrittsgespräch",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "entrevista de salida",
+  "fr": "entretien de départ",
+  "ar": "مقابلة نهاية الخدمة"
  },
  {
   "tr": "istifa bildirimi",
   "en": "notice of resignation",
   "de": "Kündigungsschreiben",
-  "level": "TOEIC"
+  "level": "TOEIC",
+  "es": "carta de dimisión",
+  "fr": "avis de démission",
+  "ar": "إشعار الاستقالة"
  },
  {
   "tr": "arkeolog",
