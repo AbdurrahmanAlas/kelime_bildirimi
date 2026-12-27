@@ -1,0 +1,349 @@
+6386|escuchar a escondidas|écouter aux portes|يتنصت
+6387|éxtasis|extase|نشوة
+6388|remolino|tourbillon|دوامة
+6389|edificación imponente|édifice|صرح
+6390|eludir|échapper à|يفلت
+6391|emanar|émaner|ينبعث
+6392|emancipar|émanciper|يعتق
+6393|embargo comercial|embargo|حظر تجاري
+6394|emblema|emblème|شعار
+6395|emitir|émettre|يبعث
+6396|encantar|enchanter|يسحر
+6397|dotar|doter|يهب
+6398|alistarse|s'engager dans l'armée|يتطوع في الجيش
+6399|enredar|empêtrer|يورط
+6400|embelesar|envoûter|يخلب اللب
+6401|tentar|allécher|يغري
+6402|erradicar|éradiquer|يستأصل
+6403|exaltar el ánimo|griser|يبهج
+6404|éxodo|exode|نزوح جماعي
+6405|faceta|facette|جانب
+6406|fermentar|fermenter|يتخمر
+6407|enemistad heredada|querelle de clans|ثأر
+6408|fidelidad|fidélité|إخلاص
+6409|figurado|figuré|مجازي
+6410|fisura|fissure|صدع
+6411|forcejear en apuros|patauger|يتخبط
+6412|ráfaga breve|averse soudaine|زخة
+6413|folclore|folklore|تراث شعبي
+6414|forrajear|chercher de la nourriture|يبحث عن القوت
+6415|prever|prévoir|يتنبأ
+6416|perder el derecho|perdre un droit|يسقط حقه
+6417|fortificar|fortifier|يحصن
+6418|fugitivo|fugitif|هارب
+6419|gallardo|vaillant|شهم
+6420|a raudales|à profusion|بوفرة
+6421|guarnición militar|garnison|حامية
+6422|quid|l'essentiel|زبدة الكلام
+6423|luz trémula|lueur faible|بصيص
+6424|fallo técnico|bogue passager|خلل تقني
+6425|taciturno|morose|عابس
+6426|gentil|gracieux, courtois|لبق
+6427|grandeza|splendeur|أبهة
+6428|lidiar|se colleter avec|يتصارع
+6429|hacer una mueca|grimacer|يكشر
+6430|truculento|macabre|مروع
+6431|astucia|ruse|دهاء
+6432|regatear|marchander|يساوم
+6433|halo|halo|هالة
+6434|penuria|épreuve|مشقة
+6435|atormentar|hanter|يطارد
+6436|estragos|ravages|خراب
+6437|avance|progrès notable|تقدم ملحوظ
+6438|atroz|odieux, atroce|شنيع
+6439|espantoso|hideux|بشع
+6440|acaparar|thésauriser|يكتنز
+6441|homenaje|hommage|تكريم
+6442|afilar|affûter|يشحذ
+6443|humillar|humilier|يذل
+6444|himno|hymne|ترنيمة
+6445|impartir|transmettre|ينقل المعرفة
+6446|callejón sin salida|impasse|طريق مغلق
+6447|impulsar a|pousser à|يدفع قسرا
+6448|implorar|implorer|يستجدي
+6449|huella|empreinte|أثر مطبوع
+6450|necio|inepte, niais|تافه
+6451|inaugurar|inaugurer|يدشن
+6452|encarnado|incarné|متجسد
+6453|incienso|encens|بخور
+6454|incipiente|naissant|ناشئ
+6455|incisivo|incisif|ثاقب
+6456|inclusivo|inclusif|شامل للجميع
+6457|incompetente|incompétent|عديم الكفاءة
+6458|incurrir|encourir|يتكبد
+6459|en deuda|redevable, endetté|مدين بالفضل
+6460|indeleble|indélébile|لا يمحى
+6461|imputar|inculper|يوجه الاتهام
+6462|indiferente|indifférent|غير مبال
+6463|indignado|indigné|ساخط
+6464|inepto|inapte, maladroit|أخرق
+6465|inerte|inerte|خامل بلا حراك
+6466|de mala fama|tristement célèbre|سيئ الصيت
+6467|infestar|infester|يغزو بالآفات
+6468|infringir|enfreindre|يتعدى على
+6469|iniquidad|iniquité|جور
+6470|desmesurado|démesuré|مفرط
+6471|insaciable|insatiable|لا يشبع
+6472|inscribir grabando|graver|ينقش
+6473|insolente|insolent|وقح
+6474|estrecho de miras|insulaire|منغلق
+6475|interceptar|intercepter|يعترض
+6476|intermitente|intermittent|متقطع
+6477|intrigar|intriguer|يثير الفضول
+6478|intrínseco|intrinsèque|ذاتي
+6479|entrometerse|s'introduire|يقتحم خلسة
+6480|inestimable|inestimable|لا يقدر بثمن
+6481|iracundo|furibond|مستشيط غضبا
+6482|fastidiar|agacer|يضايق
+6483|irracional|irrationnel|غير عقلاني
+6484|irreversible|irréversible|لا رجعة فيه
+6485|hastiado|blasé|سئم
+6486|jovial|jovial|بشوش
+6487|jubiloso|jubilant|مبتهج
+6488|coyuntura|conjoncture|منعطف
+6489|juvenil|juvénile|يافع
+6490|laxo|laxiste|متراخ
+6491|letargo|léthargie|خمول
+6492|persistente|persistant|طويل الأمد
+6493|elevado, noble|noble, élevé|سام
+6494|ridículo|grotesque|مضحك
+6495|arrullar|bercer|يهدهد
+6496|acechar|rôder|يتربص
+6497|inconformista|franc-tireur|متمرد على المألوف
+6498|serpentear|serpenter|يتعرج
+6499|mediocre|médiocre|متوسط المستوى
+6500|meditar|méditer|يتأمل بعمق
+6501|melancolía|mélancolie|كآبة حزينة
+6502|suave, maduro|moelleux|لين
+6503|amenaza|menace|خطر متوعد
+6504|imitar|mimer, imiter|يقلد
+6505|minúsculo|minuscule|متناهي الصغر
+6506|espejismo|mirage|سراب
+6507|regocijo|hilarité|مرح
+6508|idea errónea|idée fausse|مفهوم خاطئ
+6509|avaro|avare|بخيل
+6510|percance|mésaventure|حادث مؤسف
+6511|burlarse|se moquer|يسخر
+6512|molde|moule|قالب
+6513|molécula|molécule|جزيء
+6514|monarca|monarque|ملك
+6515|monótono|monotone|رتيب
+6516|moral de grupo|moral|الروح المعنوية
+6517|morboso|morbide|سوداوي
+6518|mortal|mortel|فان
+6519|avergonzar profundamente|mortifier|يخزي
+6520|guardar luto|porter le deuil|ينعى
+6521|turbio|trouble|عكر
+6522|cavilar|rêvasser, méditer|يسرح متفكرا
+6523|mudo|muet|صامت
+6524|innumerable|innombrables|لا يحصى
+6525|ingenuo|naïf|ساذج
+6526|náusea|nausée|غثيان
+6527|ligero de movimientos|leste|خفيف الحركة
+6528|nocturno|nocturne|ليلي
+6529|tristemente famoso|notoire|مشهور بالسوء
+6530|nutrir|nourrir|يغذي
+6531|novato|novice|مستجد
+6532|nocivo|nocif|مؤذ
+6533|oasis|oasis|واحة
+6534|obediente|obéissant|مطيع
+6535|obeso|obèse|بدين
+6536|olvido|oubli total|النسيان
+6537|insoportable|odieux, imbuvable|بغيض
+6538|obsesionar|obséder|يستحوذ على التفكير
+6539|obstinado|obstiné|عنيد
+6540|odioso|exécrable|مقيت
+6541|ominoso|de mauvais augure|منذر بالسوء
+6542|inicio|début, apparition|بداية الأعراض
+6543|opaco|opaque|معتم
+6544|opulento|opulent|مترف
+6545|oráculo|oracle|عراف
+6546|calvario|calvaire|محنة قاسية
+6547|recargado|orné|مزخرف
+6548|derrocar del cargo|évincer|يطيح بـ
+6549|indignación|scandale, indignation|سخط
+6550|rotundo, por completo|carrément|صراحة وتماما
+6551|afueras|périphérie|ضواحي المدينة
+6552|franco|franc|صريح اللهجة
+6553|burlar con astucia|déjouer|يتغلب بالحيلة
+6554|dominante|autoritaire|متسلط
+6555|atrasado|en retard|فات موعده
+6556|derrocar|renverser|يقلب نظام الحكم
+6557|apaciguar|pacifier|يهدئ
+6558|mimar|dorloter|يغالي في التدليل
+6559|pandemonio|tohu-bohu|هرج ومرج
+6560|parodia|parodie|محاكاة ساخرة
+6561|parco, tacaño|parcimonieux|شحيح الإنفاق
+6562|patético|pathétique|مثير للشفقة
+6563|patriota|patriote|وطني غيور
+6564|tratar con condescendencia|prendre de haut|يتعالى على
+6565|escasez|pénurie|ندرة
+6566|pedante|pédant|متحذلق
+6567|par, igual|pair|ند
+6568|pendiente|en attente|معلق
+6569|penetrar|pénétrer|يخترق
+6570|perenne|vivace, pérenne|معمر
+6571|peligroso|périlleux|محفوف بالمخاطر
+6572|perecer|périr|يهلك
+6573|perjurio|parjure|شهادة الزور
+6574|dejar perplejo|rendre perplexe|يربك
+6575|perseguir|persécuter|يطارد ظلما
+6576|perseverar|persévérer|يثابر
+6577|impregnar|imprégner|يتغلغل
+6578|pesimista|pessimiste|متشائم
+6579|nimio|mesquin, insignifiant|تافه صغير
+6580|fantasma|fantôme|شبح
+6581|filantropía|philanthropie|العمل الخيري
+6582|cúspide|apogée|قمة
+6583|piadoso|pieux|تقي
+6584|escollo|écueil|مزلق
+6585|plaga|fléau|وباء
+6586|súplica|supplication|استرحام
+6587|saquear|piller|ينهب
+6588|conmovedor|poignant|مؤثر
+6589|polarizar|polariser|يستقطب
+6590|sopesar|méditer sur|يمعن التفكير
+6591|pomposo|pompeux|متعجرف
+6592|presagiar|présager|ينذر بـ
+6593|posteridad|postérité|الأجيال القادمة
+6594|precario|précaire|متقلقل
+6595|precipicio|précipice|هاوية
+6596|predecesor|prédécesseur|سلف
+6597|aprieto|situation difficile|مأزق
+6598|descabellado|absurde, saugrenu|غير معقول
+6599|requisito previo|condition préalable|شرط مسبق
+6600|prestigioso|prestigieux|مرموق المكانة
+6601|pretencioso|prétentieux|متكلف
+6602|procrastinar|procrastiner|يسوف
+6603|niño prodigio|prodige|طفل معجزة
+6604|profano, soez|profane, grossier|بذيء
+6605|competente|compétent, expert|متمكن
+6606|profuso|abondant|غزير
+6607|progenie|progéniture|ذرية
+6608|prolongar|prolonger|يطيل
+6609|propenso|enclin|ميال
+6610|propagar|propager|يروج للانتشار
+6611|propensión|propension|نزعة
+6612|profeta|prophète|نبي
+6613|procesar judicialmente|poursuivre en justice|يقاضي
+6614|protagonista|protagoniste|بطل الرواية
+6615|sobresalir|faire saillie|ينتأ
+6616|proeza, destreza|prouesse|براعة
+6617|fisgonear|fouiner|يتجسس على خصوصيات
+6618|seudónimo|pseudonyme|اسم مستعار
+6619|acre|âcre|نفاذ الرائحة
+6620|pintoresco|désuet et charmant|طريف عتيق
+6621|escrúpulo|scrupule|وخز الضمير
+6622|saciar|étancher|يروي العطش
+6623|consulta|requête|استعلام
+6624|rareza|manie|غرابة أطوار
+6625|desenfrenado|endémique, effréné|متفش بلا رادع
+6626|rancio|rance|زنخ
+6627|despotricar|pester|يهذر غاضبا
+6628|arrobamiento|ravissement|غبطة
+6629|ratificar|ratifier|يصادق
+6630|asolar|ravager|يعيث فسادا
+6631|arrasar|raser|يسوي بالأرض
+6632|reprender|rabrouer|يزجر
+6633|retroceder|reculer, se retirer|ينحسر
+6634|recíproco|réciproque|تبادلي
+6635|reclamar de vuelta|reconquérir|يستصلح
+6636|recluso solitario|reclus|منعزل
+6637|recurrir de nuevo|se reproduire|يتكرر
+6638|redimir|racheter|يفتدي
+6639|redundante|redondant|زائد عن الحاجة
+6640|refutar|réfuter|يدحض
+6641|retroceder a un estado anterior|régresser|ينتكس
+6642|ensayar|répéter (théâtre)|يتمرن على العرض
+6643|reembolsar|rembourser|يسدد النفقات
+6644|implacable|implacable|لا هوادة فيه
+6645|rememorar|évoquer des souvenirs|يستعيد الذكريات
+6646|vestigio|vestige|بقايا
+6647|remordimiento|remords|تأنيب الضمير
+6648|renunciar formalmente|renier|يتبرأ من
+6649|repeler|repousser|يرد على أعقابه
+6650|arrepentirse|se repentir|يتوب
+6651|reabastecer|réapprovisionner|يعيد الملء
+6652|reproche|reproche|عتاب
+6653|repudiar|répudier|ينبذ
+6654|repulsivo|répugnant|منفر
+6655|revocar una ley|abroger|يبطل
+6656|resentirse|en vouloir de|يمتعض
+6657|resuelto|résolu|مصمم
+6658|reanudar|reprendre|يستأنف
+6659|tomar represalias|exercer des représailles|ينتقم
+6660|réplica mordaz|riposte|رد لاذع
+6661|retractarse|se rétracter|يسحب كلامه
+6662|venerar|révérer|يبجل
+6663|revocar|révoquer|يلغي الترخيص
+6664|retórica|rhétorique|بلاغة
+6665|burla|ridicule, moquerie|استهزاء
+6666|despertar, incitar|réveiller|يستنهض
+6667|cascotes|gravats|ركام
+6668|rudimentario|rudimentaire|بدائي
+6669|sabotaje|sabotage|تخريب
+6670|santuario|sanctuaire|ملاذ
+6671|sarcasmo|sarcasme|تهكم
+6672|saturar|saturer|يشبع
+6673|salvaje|sauvage|متوحش
+6674|saborear|savourer|يتلذذ
+6675|escaso|maigre, insuffisant|زهيد
+6676|chivo expiatorio|bouc émissaire|كبش الفداء
+6677|desdén|dédain|احتقار
+6678|garabatear|griffonner|يخربش
+6679|hacer garabatos|gribouiller|يشخبط
+6680|apartado|isolé, retiré|منعزل المكان
+6681|hervir de rabia|bouillonner de colère|يغلي غضبا
+6682|sereno|serein|هادئ مطمئن
+6683|servil|servile|متذلل
+6684|severidad|gravité, sévérité|حدة
+6685|desaliñado|miteux|رث
+6686|grillete|entrave, chaîne|قيد حديدي
+6687|farsa|imposture|زيف
+6688|sagaz|astucieux|داهية
+6689|rehuir|fuir, éviter|يتحاشى
+6690|siniestro|sinistre|مشؤوم
+6691|escéptico|sceptique|مشكك
+6692|escaramuza|escarmouche|مناوشة
+6693|calumnia|calomnie|افتراء
+6694|chapucero|bâclé, négligé|مهمل
+6695|lento, apático|léthargique, lent|متثاقل
+6696|engreído|suffisant|مغرور
+6697|desairar|snober|يتجاهل بازدراء
+6698|consuelo|réconfort|سلوان
+6699|solemne|solennel|وقور
+6700|solitario|solitaire|انفرادي
+6701|sombrío|sombre, morne|كالح
+6702|calmar|apaiser|يسكن الألم
+6703|sórdido|sordide|دنيء
+6704|disperso, ralo|clairsemé|متناثر
+6705|engendrar, desovar|engendrer, frayer|يضع البيض
+6706|espurio|fallacieux|ملفق
+6707|desdeñar|dédaigner|يرفض بازدراء
+6708|mísero|sordide, misérable|بائس
+6709|despilfarrar|gaspiller|يبدد
+6710|tambalearse|tituber|يترنح
+6711|punto muerto|statu quo bloqué|جمود
+6712|alimento básico|denrée de base|غذاء أساسي
+6713|crudo, marcado|cru, saisissant|صارخ
+6714|sobresaltar|faire sursauter|يفزع
+6715|sofocar|étouffer|يخنق
+6716|estigma|stigmate|وصمة
+6717|tacaño|radin|مقتر
+6718|hebra|brin|خصلة
+6719|extraviado|errant|ضال
+6720|terco|têtu|متشبث برأيه
+6721|acrobacia|cascade (acrobatie)|حركة استعراضية
+6722|estupor|stupeur|ذهول
+6723|robusto|robuste|قوي البنية
+6724|someter|soumettre, maîtriser|يخضع
+6725|sucumbir|succomber|يرضخ
+6726|huraño|maussade|متبرم
+6727|suntuoso|somptueux|فاخر
+6728|reemplazar|supplanter|ينسخ ويحل محل
+6729|flexible|souple|لين مرن
+6730|conjeturar|conjecturer|يحدس
+6731|balancearse|se balancer|يتمايل
+6732|jurado|assermenté, juré|محلف
+6733|simetría|symétrie|تناظر
+6734|sintético|synthétique|اصطناعي
