@@ -23465,7 +23465,8 @@
   "de": "Guten Morgen!",
   "level": "DAILY",
   "es": "¡Buenos días!",
-  "fr": "Bonjour !"
+  "fr": "Bonjour !",
+  "ar": "صباح الخير!"
  },
  {
   "tr": "iyi akşamlar!",
@@ -23473,7 +23474,8 @@
   "de": "Guten Abend!",
   "level": "DAILY",
   "es": "¡Buenas tardes!",
-  "fr": "Bonsoir !"
+  "fr": "Bonsoir !",
+  "ar": "مساء الخير!"
  },
  {
   "tr": "iyi geceler!",
@@ -23481,7 +23483,8 @@
   "de": "Gute Nacht!",
   "level": "DAILY",
   "es": "¡Buenas noches!",
-  "fr": "Bonne nuit !"
+  "fr": "Bonne nuit !",
+  "ar": "تصبح على خير!"
  },
  {
   "tr": "nasılsın?",
@@ -23489,7 +23492,8 @@
   "de": "Wie geht es dir?",
   "level": "DAILY",
   "es": "¿Cómo estás?",
-  "fr": "Comment vas-tu ?"
+  "fr": "Comment vas-tu ?",
+  "ar": "كيف حالك؟"
  },
  {
   "tr": "iyiyim, teşekkür ederim.",
@@ -23497,7 +23501,8 @@
   "de": "Mir geht es gut, danke.",
   "level": "DAILY",
   "es": "Estoy bien, gracias.",
-  "fr": "Je vais bien, merci."
+  "fr": "Je vais bien, merci.",
+  "ar": "أنا بخير، شكرا لك."
  },
  {
   "tr": "tanıştığımıza memnun oldum.",
@@ -23505,7 +23510,8 @@
   "de": "Freut mich, dich kennenzulernen.",
   "level": "DAILY",
   "es": "Mucho gusto.",
-  "fr": "Enchanté."
+  "fr": "Enchanté.",
+  "ar": "سررت بلقائك."
  },
  {
   "tr": "adın ne?",
@@ -23513,7 +23519,8 @@
   "de": "Wie heißt du?",
   "level": "DAILY",
   "es": "¿Cómo te llamas?",
-  "fr": "Comment t'appelles-tu ?"
+  "fr": "Comment t'appelles-tu ?",
+  "ar": "ما اسمك؟"
  },
  {
   "tr": "nerelisin?",
@@ -23521,7 +23528,8 @@
   "de": "Woher kommst du?",
   "level": "DAILY",
   "es": "¿De dónde eres?",
-  "fr": "D'où viens-tu ?"
+  "fr": "D'où viens-tu ?",
+  "ar": "من أين أنت؟"
  },
  {
   "tr": "sonra görüşürüz!",
@@ -23529,7 +23537,8 @@
   "de": "Bis später!",
   "level": "DAILY",
   "es": "¡Hasta luego!",
-  "fr": "À tout à l'heure !"
+  "fr": "À tout à l'heure !",
+  "ar": "أراك لاحقا!"
  },
  {
   "tr": "yarın görüşürüz.",
@@ -23537,7 +23546,8 @@
   "de": "Bis morgen.",
   "level": "DAILY",
   "es": "Hasta mañana.",
-  "fr": "À demain."
+  "fr": "À demain.",
+  "ar": "أراك غدا."
  },
  {
   "tr": "iyi günler!",
@@ -23545,7 +23555,8 @@
   "de": "Einen schönen Tag noch!",
   "level": "DAILY",
   "es": "¡Que tengas un buen día!",
-  "fr": "Bonne journée !"
+  "fr": "Bonne journée !",
+  "ar": "أتمنى لك يوما سعيدا!"
  },
  {
   "tr": "kendine iyi bak!",
@@ -23553,7 +23564,8 @@
   "de": "Pass auf dich auf!",
   "level": "DAILY",
   "es": "¡Cuídate!",
-  "fr": "Prends soin de toi !"
+  "fr": "Prends soin de toi !",
+  "ar": "اعتن بنفسك!"
  },
  {
   "tr": "hoş geldin!",
@@ -23561,7 +23573,8 @@
   "de": "Willkommen!",
   "level": "DAILY",
   "es": "¡Bienvenido!",
-  "fr": "Bienvenue !"
+  "fr": "Bienvenue !",
+  "ar": "أهلا وسهلا!"
  },
  {
   "tr": "uzun zamandır görüşemedik!",
@@ -23569,7 +23582,8 @@
   "de": "Lange nicht gesehen!",
   "level": "DAILY",
   "es": "¡Cuánto tiempo sin verte!",
-  "fr": "Ça fait longtemps !"
+  "fr": "Ça fait longtemps !",
+  "ar": "لم نرك منذ زمن!"
  },
  {
   "tr": "günün nasıl geçti?",
@@ -23577,7 +23591,8 @@
   "de": "Wie war dein Tag?",
   "level": "DAILY",
   "es": "¿Cómo fue tu día?",
-  "fr": "Comment était ta journée ?"
+  "fr": "Comment était ta journée ?",
+  "ar": "كيف كان يومك؟"
  },
  {
   "tr": "ne haber?",
@@ -23585,7 +23600,8 @@
   "de": "Was gibt's?",
   "level": "DAILY",
   "es": "¿Qué tal?",
-  "fr": "Quoi de neuf ?"
+  "fr": "Quoi de neuf ?",
+  "ar": "ما الأخبار؟"
  },
  {
   "tr": "çok teşekkür ederim.",
@@ -23593,7 +23609,8 @@
   "de": "Vielen Dank.",
   "level": "DAILY",
   "es": "Muchas gracias.",
-  "fr": "Merci beaucoup."
+  "fr": "Merci beaucoup.",
+  "ar": "شكرا جزيلا."
  },
  {
   "tr": "rica ederim.",
@@ -23601,7 +23618,8 @@
   "de": "Gern geschehen.",
   "level": "DAILY",
   "es": "De nada.",
-  "fr": "De rien."
+  "fr": "De rien.",
+  "ar": "على الرحب والسعة."
  },
  {
   "tr": "çok sağ ol.",
@@ -23609,7 +23627,8 @@
   "de": "Danke schön.",
   "level": "DAILY",
   "es": "Muchísimas gracias.",
-  "fr": "Merci mille fois."
+  "fr": "Merci mille fois.",
+  "ar": "ألف شكر."
  },
  {
   "tr": "lütfen.",
@@ -23617,7 +23636,8 @@
   "de": "Bitte.",
   "level": "DAILY",
   "es": "Por favor.",
-  "fr": "S'il vous plaît."
+  "fr": "S'il vous plaît.",
+  "ar": "من فضلك."
  },
  {
   "tr": "affedersiniz.",
@@ -23625,7 +23645,8 @@
   "de": "Entschuldigung.",
   "level": "DAILY",
   "es": "Disculpe.",
-  "fr": "Excusez-moi."
+  "fr": "Excusez-moi.",
+  "ar": "عفوا."
  },
  {
   "tr": "özür dilerim.",
@@ -23633,7 +23654,8 @@
   "de": "Es tut mir leid.",
   "level": "DAILY",
   "es": "Lo siento.",
-  "fr": "Je suis désolé."
+  "fr": "Je suis désolé.",
+  "ar": "أنا آسف."
  },
  {
   "tr": "sorun değil.",
@@ -23641,7 +23663,8 @@
   "de": "Das ist in Ordnung.",
   "level": "DAILY",
   "es": "No pasa nada.",
-  "fr": "Ce n'est pas grave."
+  "fr": "Ce n'est pas grave.",
+  "ar": "لا بأس."
  },
  {
   "tr": "sorun değil.",
@@ -23649,7 +23672,8 @@
   "de": "Kein Problem.",
   "level": "DAILY",
   "es": "No hay problema.",
-  "fr": "Pas de problème."
+  "fr": "Pas de problème.",
+  "ar": "لا مشكلة."
  },
  {
   "tr": "anlamıyorum.",
@@ -23657,7 +23681,8 @@
   "de": "Ich verstehe nicht.",
   "level": "DAILY",
   "es": "No entiendo.",
-  "fr": "Je ne comprends pas."
+  "fr": "Je ne comprends pas.",
+  "ar": "لا أفهم."
  },
  {
   "tr": "tekrar eder misiniz lütfen?",
@@ -23665,7 +23690,8 @@
   "de": "Könnten Sie das bitte wiederholen?",
   "level": "DAILY",
   "es": "¿Podría repetirlo, por favor?",
-  "fr": "Pourriez-vous répéter, s'il vous plaît ?"
+  "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+  "ar": "هل يمكنك إعادة ذلك من فضلك؟"
  },
  {
   "tr": "daha yavaş konuşabilir misiniz?",
@@ -23673,7 +23699,8 @@
   "de": "Können Sie langsamer sprechen?",
   "level": "DAILY",
   "es": "¿Puede hablar más despacio?",
-  "fr": "Pouvez-vous parler plus lentement ?"
+  "fr": "Pouvez-vous parler plus lentement ?",
+  "ar": "هل يمكنك التحدث ببطء أكثر؟"
  },
  {
   "tr": "ingilizce konuşuyor musun?",
@@ -23681,7 +23708,8 @@
   "de": "Sprichst du Englisch?",
   "level": "DAILY",
   "es": "¿Hablas inglés?",
-  "fr": "Parles-tu anglais ?"
+  "fr": "Parles-tu anglais ?",
+  "ar": "هل تتحدث الإنجليزية؟"
  },
  {
   "tr": "biraz Almanca konuşuyorum.",
@@ -23689,7 +23717,8 @@
   "de": "Ich spreche ein bisschen Deutsch.",
   "level": "DAILY",
   "es": "Hablo un poco de alemán.",
-  "fr": "Je parle un peu allemand."
+  "fr": "Je parle un peu allemand.",
+  "ar": "أتحدث القليل من الألمانية."
  },
  {
   "tr": "bu ne demek?",
@@ -23697,7 +23726,8 @@
   "de": "Was bedeutet das?",
   "level": "DAILY",
   "es": "¿Qué significa esto?",
-  "fr": "Qu'est-ce que ça veut dire ?"
+  "fr": "Qu'est-ce que ça veut dire ?",
+  "ar": "ماذا يعني هذا؟"
  },
  {
   "tr": "bunu İngilizce nasıl dersin?",
@@ -23705,7 +23735,8 @@
   "de": "Wie sagt man das auf Englisch?",
   "level": "DAILY",
   "es": "¿Cómo se dice esto en inglés?",
-  "fr": "Comment dit-on ça en anglais ?"
+  "fr": "Comment dit-on ça en anglais ?",
+  "ar": "كيف تقول هذا بالإنجليزية؟"
  },
  {
   "tr": "bilmiyorum.",
@@ -23713,7 +23744,8 @@
   "de": "Ich weiß nicht.",
   "level": "DAILY",
   "es": "No lo sé.",
-  "fr": "Je ne sais pas."
+  "fr": "Je ne sais pas.",
+  "ar": "لا أعرف."
  },
  {
   "tr": "öyle sanıyorum.",
@@ -23721,7 +23753,8 @@
   "de": "Ich denke schon.",
   "level": "DAILY",
   "es": "Creo que sí.",
-  "fr": "Je crois que oui."
+  "fr": "Je crois que oui.",
+  "ar": "أظن ذلك."
  },
  {
   "tr": "katılıyorum.",
@@ -23729,7 +23762,8 @@
   "de": "Ich stimme zu.",
   "level": "DAILY",
   "es": "Estoy de acuerdo.",
-  "fr": "Je suis d'accord."
+  "fr": "Je suis d'accord.",
+  "ar": "أنا موافق."
  },
  {
   "tr": "sanmıyorum.",
@@ -23737,7 +23771,8 @@
   "de": "Das glaube ich nicht.",
   "level": "DAILY",
   "es": "No lo creo.",
-  "fr": "Je ne crois pas."
+  "fr": "Je ne crois pas.",
+  "ar": "لا أظن ذلك."
  },
  {
   "tr": "belki.",
@@ -23745,7 +23780,8 @@
   "de": "Vielleicht.",
   "level": "DAILY",
   "es": "Quizás.",
-  "fr": "Peut-être."
+  "fr": "Peut-être.",
+  "ar": "ربما."
  },
  {
   "tr": "tabii ki!",
@@ -23753,7 +23789,8 @@
   "de": "Natürlich!",
   "level": "DAILY",
   "es": "¡Por supuesto!",
-  "fr": "Bien sûr !"
+  "fr": "Bien sûr !",
+  "ar": "بالطبع!"
  },
  {
   "tr": "tabii.",
@@ -23761,7 +23798,8 @@
   "de": "Klar.",
   "level": "DAILY",
   "es": "Claro.",
-  "fr": "Bien sûr."
+  "fr": "Bien sûr.",
+  "ar": "أكيد."
  },
  {
   "tr": "gerçekten mi?",
@@ -23769,7 +23807,8 @@
   "de": "Wirklich?",
   "level": "DAILY",
   "es": "¿De verdad?",
-  "fr": "Vraiment ?"
+  "fr": "Vraiment ?",
+  "ar": "حقا؟"
  },
  {
   "tr": "bu harika!",
@@ -23777,7 +23816,8 @@
   "de": "Das ist toll!",
   "level": "DAILY",
   "es": "¡Qué bien!",
-  "fr": "C'est super !"
+  "fr": "C'est super !",
+  "ar": "هذا رائع!"
  },
  {
   "tr": "çok yazık.",
@@ -23785,7 +23825,8 @@
   "de": "Das ist schade.",
   "level": "DAILY",
   "es": "¡Qué lástima!",
-  "fr": "C'est dommage."
+  "fr": "C'est dommage.",
+  "ar": "يا للأسف."
  },
  {
   "tr": "tebrikler!",
@@ -23793,7 +23834,8 @@
   "de": "Herzlichen Glückwunsch!",
   "level": "DAILY",
   "es": "¡Felicidades!",
-  "fr": "Félicitations !"
+  "fr": "Félicitations !",
+  "ar": "تهانينا!"
  },
  {
   "tr": "bol şans!",
@@ -23801,7 +23843,8 @@
   "de": "Viel Glück!",
   "level": "DAILY",
   "es": "¡Buena suerte!",
-  "fr": "Bonne chance !"
+  "fr": "Bonne chance !",
+  "ar": "حظا سعيدا!"
  },
  {
   "tr": "doğum günün kutlu olsun!",
@@ -23809,7 +23852,8 @@
   "de": "Alles Gute zum Geburtstag!",
   "level": "DAILY",
   "es": "¡Feliz cumpleaños!",
-  "fr": "Joyeux anniversaire !"
+  "fr": "Joyeux anniversaire !",
+  "ar": "عيد ميلاد سعيد!"
  },
  {
   "tr": "çok yaşa!",
@@ -23817,7 +23861,8 @@
   "de": "Gesundheit!",
   "level": "DAILY",
   "es": "¡Salud!",
-  "fr": "À tes souhaits !"
+  "fr": "À tes souhaits !",
+  "ar": "يرحمك الله!"
  },
  {
   "tr": "şerefe!",
@@ -23825,7 +23870,8 @@
   "de": "Prost!",
   "level": "DAILY",
   "es": "¡Salud!",
-  "fr": "Santé !"
+  "fr": "Santé !",
+  "ar": "في صحتك!"
  },
  {
   "tr": "afiyet olsun!",
@@ -23833,7 +23879,8 @@
   "de": "Guten Appetit!",
   "level": "DAILY",
   "es": "¡Buen provecho!",
-  "fr": "Bon appétit !"
+  "fr": "Bon appétit !",
+  "ar": "بالهناء والشفاء!"
  },
  {
   "tr": "tuvalet nerede?",
@@ -23841,7 +23888,8 @@
   "de": "Wo ist die Toilette?",
   "level": "DAILY",
   "es": "¿Dónde está el baño?",
-  "fr": "Où sont les toilettes ?"
+  "fr": "Où sont les toilettes ?",
+  "ar": "أين الحمام؟"
  },
  {
   "tr": "size yardımcı olabilir miyim?",
@@ -23849,7 +23897,8 @@
   "de": "Kann ich Ihnen helfen?",
   "level": "DAILY",
   "es": "¿Puedo ayudarle?",
-  "fr": "Puis-je vous aider ?"
+  "fr": "Puis-je vous aider ?",
+  "ar": "هل يمكنني مساعدتك؟"
  },
  {
   "tr": "yardıma ihtiyacım var.",
@@ -23857,7 +23906,8 @@
   "de": "Ich brauche Hilfe.",
   "level": "DAILY",
   "es": "Necesito ayuda.",
-  "fr": "J'ai besoin d'aide."
+  "fr": "J'ai besoin d'aide.",
+  "ar": "أحتاج إلى مساعدة."
  },
  {
   "tr": "bir dakika lütfen.",
@@ -23865,7 +23915,8 @@
   "de": "Einen Moment, bitte.",
   "level": "DAILY",
   "es": "Un momento, por favor.",
-  "fr": "Un instant, s'il vous plaît."
+  "fr": "Un instant, s'il vous plaît.",
+  "ar": "لحظة من فضلك."
  },
  {
   "tr": "beni bekle.",
@@ -23873,7 +23924,8 @@
   "de": "Warte auf mich.",
   "level": "DAILY",
   "es": "Espérame.",
-  "fr": "Attends-moi."
+  "fr": "Attends-moi.",
+  "ar": "انتظرني."
  },
  {
   "tr": "acele et!",
@@ -23881,7 +23933,8 @@
   "de": "Beeil dich!",
   "level": "DAILY",
   "es": "¡Date prisa!",
-  "fr": "Dépêche-toi !"
+  "fr": "Dépêche-toi !",
+  "ar": "أسرع!"
  },
  {
   "tr": "benimle gel.",
@@ -23889,7 +23942,8 @@
   "de": "Komm mit mir.",
   "level": "DAILY",
   "es": "Ven conmigo.",
-  "fr": "Viens avec moi."
+  "fr": "Viens avec moi.",
+  "ar": "تعال معي."
  },
  {
   "tr": "haydi gidelim!",
@@ -23897,7 +23951,8 @@
   "de": "Los geht's!",
   "level": "DAILY",
   "es": "¡Vamos!",
-  "fr": "Allons-y !"
+  "fr": "Allons-y !",
+  "ar": "هيا بنا!"
  },
  {
   "tr": "beni takip et.",
@@ -23905,7 +23960,8 @@
   "de": "Folge mir.",
   "level": "DAILY",
   "es": "Sígueme.",
-  "fr": "Suis-moi."
+  "fr": "Suis-moi.",
+  "ar": "اتبعني."
  },
  {
   "tr": "şuna bak!",
@@ -23913,7 +23969,8 @@
   "de": "Sieh dir das an!",
   "level": "DAILY",
   "es": "¡Mira esto!",
-  "fr": "Regarde ça !"
+  "fr": "Regarde ça !",
+  "ar": "انظر إلى هذا!"
  },
  {
   "tr": "dikkat et!",
@@ -23921,7 +23978,8 @@
   "de": "Pass auf!",
   "level": "DAILY",
   "es": "¡Ten cuidado!",
-  "fr": "Fais attention !"
+  "fr": "Fais attention !",
+  "ar": "انتبه!"
  },
  {
   "tr": "merak etme.",
@@ -23929,7 +23987,8 @@
   "de": "Mach dir keine Sorgen.",
   "level": "DAILY",
   "es": "No te preocupes.",
-  "fr": "Ne t'inquiète pas."
+  "fr": "Ne t'inquiète pas.",
+  "ar": "لا تقلق."
  },
  {
   "tr": "sakin ol.",
@@ -23937,7 +23996,8 @@
   "de": "Beruhige dich.",
   "level": "DAILY",
   "es": "Cálmate.",
-  "fr": "Calme-toi."
+  "fr": "Calme-toi.",
+  "ar": "اهدأ."
  },
  {
   "tr": "yorgunum.",
@@ -23945,7 +24005,8 @@
   "de": "Ich bin müde.",
   "level": "DAILY",
   "es": "Estoy cansado.",
-  "fr": "Je suis fatigué."
+  "fr": "Je suis fatigué.",
+  "ar": "أنا متعب."
  },
  {
   "tr": "açım.",
@@ -23953,7 +24014,8 @@
   "de": "Ich habe Hunger.",
   "level": "DAILY",
   "es": "Tengo hambre.",
-  "fr": "J'ai faim."
+  "fr": "J'ai faim.",
+  "ar": "أنا جائع."
  },
  {
   "tr": "susadım.",
@@ -23961,7 +24023,8 @@
   "de": "Ich habe Durst.",
   "level": "DAILY",
   "es": "Tengo sed.",
-  "fr": "J'ai soif."
+  "fr": "J'ai soif.",
+  "ar": "أنا عطشان."
  },
  {
   "tr": "sıkıldım.",
@@ -23969,7 +24032,8 @@
   "de": "Mir ist langweilig.",
   "level": "DAILY",
   "es": "Me aburro.",
-  "fr": "Je m'ennuie."
+  "fr": "Je m'ennuie.",
+  "ar": "أشعر بالملل."
  },
  {
   "tr": "mutluyum.",
@@ -23977,7 +24041,8 @@
   "de": "Ich bin glücklich.",
   "level": "DAILY",
   "es": "Estoy feliz.",
-  "fr": "Je suis heureux."
+  "fr": "Je suis heureux.",
+  "ar": "أنا سعيد."
  },
  {
   "tr": "üzgünüm.",
@@ -23985,7 +24050,8 @@
   "de": "Ich bin traurig.",
   "level": "DAILY",
   "es": "Estoy triste.",
-  "fr": "Je suis triste."
+  "fr": "Je suis triste.",
+  "ar": "أنا حزين."
  },
  {
   "tr": "kızgınım.",
@@ -23993,7 +24059,8 @@
   "de": "Ich bin wütend.",
   "level": "DAILY",
   "es": "Estoy enfadado.",
-  "fr": "Je suis en colère."
+  "fr": "Je suis en colère.",
+  "ar": "أنا غاضب."
  },
  {
   "tr": "heyecanlıyım, geriliyorum.",
@@ -24001,7 +24068,8 @@
   "de": "Ich bin nervös.",
   "level": "DAILY",
   "es": "Estoy nervioso.",
-  "fr": "Je suis nerveux."
+  "fr": "Je suis nerveux.",
+  "ar": "أنا متوتر."
  },
  {
   "tr": "endişeliyim.",
@@ -24009,7 +24077,8 @@
   "de": "Ich mache mir Sorgen.",
   "level": "DAILY",
   "es": "Estoy preocupado.",
-  "fr": "Je suis inquiet."
+  "fr": "Je suis inquiet.",
+  "ar": "أنا قلق."
  },
  {
   "tr": "acelem var.",
@@ -24017,7 +24086,8 @@
   "de": "Ich habe es eilig.",
   "level": "DAILY",
   "es": "Tengo prisa.",
-  "fr": "Je suis pressé."
+  "fr": "Je suis pressé.",
+  "ar": "أنا مستعجل."
  },
  {
   "tr": "geç kaldım.",
@@ -24025,7 +24095,8 @@
   "de": "Ich bin spät dran.",
   "level": "DAILY",
   "es": "Llego tarde.",
-  "fr": "Je suis en retard."
+  "fr": "Je suis en retard.",
+  "ar": "لقد تأخرت."
  },
  {
   "tr": "kayboldum.",
@@ -24033,7 +24104,8 @@
   "de": "Ich habe mich verirrt.",
   "level": "DAILY",
   "es": "Estoy perdido.",
-  "fr": "Je suis perdu."
+  "fr": "Je suis perdu.",
+  "ar": "لقد ضللت الطريق."
  },
  {
   "tr": "hazırım.",
@@ -24041,7 +24113,8 @@
   "de": "Ich bin bereit.",
   "level": "DAILY",
   "es": "Estoy listo.",
-  "fr": "Je suis prêt."
+  "fr": "Je suis prêt.",
+  "ar": "أنا جاهز."
  },
  {
   "tr": "şu an meşgulüm.",
@@ -24049,7 +24122,8 @@
   "de": "Ich bin gerade beschäftigt.",
   "level": "DAILY",
   "es": "Ahora estoy ocupado.",
-  "fr": "Je suis occupé en ce moment."
+  "fr": "Je suis occupé en ce moment.",
+  "ar": "أنا مشغول الآن."
  },
  {
   "tr": "yarın boşum.",
@@ -24057,7 +24131,8 @@
   "de": "Morgen habe ich Zeit.",
   "level": "DAILY",
   "es": "Mañana estoy libre.",
-  "fr": "Je suis libre demain."
+  "fr": "Je suis libre demain.",
+  "ar": "أنا متفرغ غدا."
  },
  {
   "tr": "seni özledim.",
@@ -24065,7 +24140,8 @@
   "de": "Ich vermisse dich.",
   "level": "DAILY",
   "es": "Te echo de menos.",
-  "fr": "Tu me manques."
+  "fr": "Tu me manques.",
+  "ar": "اشتقت إليك."
  },
  {
   "tr": "seni seviyorum.",
@@ -24073,7 +24149,8 @@
   "de": "Ich liebe dich.",
   "level": "DAILY",
   "es": "Te quiero.",
-  "fr": "Je t'aime."
+  "fr": "Je t'aime.",
+  "ar": "أحبك."
  },
  {
   "tr": "hoşuma gitti.",
@@ -24081,7 +24158,8 @@
   "de": "Es gefällt mir.",
   "level": "DAILY",
   "es": "Me gusta.",
-  "fr": "Ça me plaît."
+  "fr": "Ça me plaît.",
+  "ar": "أعجبني."
  },
  {
   "tr": "hoşuma gitmedi.",
@@ -24089,7 +24167,8 @@
   "de": "Es gefällt mir nicht.",
   "level": "DAILY",
   "es": "No me gusta.",
-  "fr": "Ça ne me plaît pas."
+  "fr": "Ça ne me plaît pas.",
+  "ar": "لم يعجبني."
  },
  {
   "tr": "bunu istiyorum.",
@@ -24097,7 +24176,8 @@
   "de": "Ich möchte dieses hier.",
   "level": "DAILY",
   "es": "Quiero este.",
-  "fr": "Je veux celui-ci."
+  "fr": "Je veux celui-ci.",
+  "ar": "أريد هذا."
  },
  {
   "tr": "biraz zamana ihtiyacım var.",
@@ -24105,7 +24185,8 @@
   "de": "Ich brauche etwas Zeit.",
   "level": "DAILY",
   "es": "Necesito algo de tiempo.",
-  "fr": "J'ai besoin d'un peu de temps."
+  "fr": "J'ai besoin d'un peu de temps.",
+  "ar": "أحتاج إلى بعض الوقت."
  },
  {
   "tr": "unuttum.",
@@ -24113,7 +24194,8 @@
   "de": "Ich habe es vergessen.",
   "level": "DAILY",
   "es": "Lo olvidé.",
-  "fr": "J'ai oublié."
+  "fr": "J'ai oublié.",
+  "ar": "نسيت."
  },
  {
   "tr": "hatırlıyorum.",
@@ -24121,7 +24203,8 @@
   "de": "Ich erinnere mich.",
   "level": "DAILY",
   "es": "Lo recuerdo.",
-  "fr": "Je m'en souviens."
+  "fr": "Je m'en souviens.",
+  "ar": "أتذكر."
  },
  {
   "tr": "bir hata yaptım.",
@@ -24129,7 +24212,8 @@
   "de": "Ich habe einen Fehler gemacht.",
   "level": "DAILY",
   "es": "Cometí un error.",
-  "fr": "J'ai fait une erreur."
+  "fr": "J'ai fait une erreur.",
+  "ar": "ارتكبت خطأ."
  },
  {
   "tr": "benim hatam.",
@@ -24137,7 +24221,8 @@
   "de": "Das ist meine Schuld.",
   "level": "DAILY",
   "es": "Es culpa mía.",
-  "fr": "C'est de ma faute."
+  "fr": "C'est de ma faute.",
+  "ar": "إنه خطئي."
  },
  {
   "tr": "senin hatan değil.",
@@ -24145,7 +24230,8 @@
   "de": "Es ist nicht deine Schuld.",
   "level": "DAILY",
   "es": "No es culpa tuya.",
-  "fr": "Ce n'est pas de ta faute."
+  "fr": "Ce n'est pas de ta faute.",
+  "ar": "ليس خطأك."
  },
  {
   "tr": "sana kalmış.",
@@ -24153,7 +24239,8 @@
   "de": "Das liegt bei dir.",
   "level": "DAILY",
   "es": "Depende de ti.",
-  "fr": "C'est à toi de décider."
+  "fr": "C'est à toi de décider.",
+  "ar": "الأمر يرجع إليك."
  },
  {
   "tr": "fark etmez.",
@@ -24161,7 +24248,8 @@
   "de": "Das spielt keine Rolle.",
   "level": "DAILY",
   "es": "No importa.",
-  "fr": "Peu importe."
+  "fr": "Peu importe.",
+  "ar": "لا يهم."
  },
  {
   "tr": "bu çok önemli.",
@@ -24169,7 +24257,8 @@
   "de": "Es ist sehr wichtig.",
   "level": "DAILY",
   "es": "Es muy importante.",
-  "fr": "C'est très important."
+  "fr": "C'est très important.",
+  "ar": "هذا مهم جدا."
  },
  {
   "tr": "iyi bir fikir.",
@@ -24177,7 +24266,8 @@
   "de": "Das ist eine gute Idee.",
   "level": "DAILY",
   "es": "Es una buena idea.",
-  "fr": "C'est une bonne idée."
+  "fr": "C'est une bonne idée.",
+  "ar": "إنها فكرة جيدة."
  },
  {
   "tr": "bu bir sır.",
@@ -24185,7 +24275,8 @@
   "de": "Das ist ein Geheimnis.",
   "level": "DAILY",
   "es": "Es un secreto.",
-  "fr": "C'est un secret."
+  "fr": "C'est un secret.",
+  "ar": "هذا سر."
  },
  {
   "tr": "yağmur yağıyor.",
@@ -24193,7 +24284,8 @@
   "de": "Es regnet.",
   "level": "DAILY",
   "es": "Está lloviendo.",
-  "fr": "Il pleut."
+  "fr": "Il pleut.",
+  "ar": "إنها تمطر."
  },
  {
   "tr": "bugün hava soğuk.",
@@ -24201,7 +24293,8 @@
   "de": "Heute ist es kalt.",
   "level": "DAILY",
   "es": "Hoy hace frío.",
-  "fr": "Il fait froid aujourd'hui."
+  "fr": "Il fait froid aujourd'hui.",
+  "ar": "الجو بارد اليوم."
  },
  {
   "tr": "bugün hava sıcak.",
@@ -24209,7 +24302,8 @@
   "de": "Heute ist es heiß.",
   "level": "DAILY",
   "es": "Hoy hace calor.",
-  "fr": "Il fait chaud aujourd'hui."
+  "fr": "Il fait chaud aujourd'hui.",
+  "ar": "الجو حار اليوم."
  },
  {
   "tr": "güzel bir gün.",
@@ -24217,7 +24311,8 @@
   "de": "Es ist ein schöner Tag.",
   "level": "DAILY",
   "es": "Hace un día precioso.",
-  "fr": "C'est une belle journée."
+  "fr": "C'est une belle journée.",
+  "ar": "إنه يوم جميل."
  },
  {
   "tr": "saat kaç?",
@@ -24225,7 +24320,8 @@
   "de": "Wie spät ist es?",
   "level": "DAILY",
   "es": "¿Qué hora es?",
-  "fr": "Quelle heure est-il ?"
+  "fr": "Quelle heure est-il ?",
+  "ar": "كم الساعة؟"
  },
  {
   "tr": "bugün günlerden ne?",
@@ -24233,7 +24329,8 @@
   "de": "Welcher Tag ist heute?",
   "level": "DAILY",
   "es": "¿Qué día es hoy?",
-  "fr": "Quel jour sommes-nous ?"
+  "fr": "Quel jour sommes-nous ?",
+  "ar": "ما اليوم؟"
  },
  {
   "tr": "bugünün tarihi ne?",
@@ -24241,7 +24338,8 @@
   "de": "Welches Datum haben wir heute?",
   "level": "DAILY",
   "es": "¿Qué fecha es hoy?",
-  "fr": "Quelle est la date aujourd'hui ?"
+  "fr": "Quelle est la date aujourd'hui ?",
+  "ar": "ما تاريخ اليوم؟"
  },
  {
   "tr": "kaç yaşındasın?",
@@ -24249,7 +24347,8 @@
   "de": "Wie alt bist du?",
   "level": "DAILY",
   "es": "¿Cuántos años tienes?",
-  "fr": "Quel âge as-tu ?"
+  "fr": "Quel âge as-tu ?",
+  "ar": "كم عمرك؟"
  },
  {
   "tr": "kardeşin var mı?",
@@ -24257,7 +24356,8 @@
   "de": "Hast du Geschwister?",
   "level": "DAILY",
   "es": "¿Tienes hermanos?",
-  "fr": "As-tu des frères et sœurs ?"
+  "fr": "As-tu des frères et sœurs ?",
+  "ar": "هل لديك إخوة أو أخوات؟"
  },
  {
   "tr": "nerede yaşıyorsun?",
@@ -24265,7 +24365,8 @@
   "de": "Wo wohnst du?",
   "level": "DAILY",
   "es": "¿Dónde vives?",
-  "fr": "Où habites-tu ?"
+  "fr": "Où habites-tu ?",
+  "ar": "أين تعيش؟"
  },
  {
   "tr": "ne iş yapıyorsun?",
@@ -24273,7 +24374,8 @@
   "de": "Was machst du beruflich?",
   "level": "DAILY",
   "es": "¿A qué te dedicas?",
-  "fr": "Que fais-tu dans la vie ?"
+  "fr": "Que fais-tu dans la vie ?",
+  "ar": "ماذا تعمل؟"
  },
  {
   "tr": "işini seviyor musun?",
@@ -24281,7 +24383,8 @@
   "de": "Gefällt dir dein Job?",
   "level": "DAILY",
   "es": "¿Te gusta tu trabajo?",
-  "fr": "Aimes-tu ton travail ?"
+  "fr": "Aimes-tu ton travail ?",
+  "ar": "هل تحب عملك؟"
  },
  {
   "tr": "ne yapmaktan hoşlanırsın?",
@@ -24289,7 +24392,8 @@
   "de": "Was machst du gern?",
   "level": "DAILY",
   "es": "¿Qué te gusta hacer?",
-  "fr": "Qu'aimes-tu faire ?"
+  "fr": "Qu'aimes-tu faire ?",
+  "ar": "ماذا تحب أن تفعل؟"
  },
  {
   "tr": "hafta sonu için planın var mı?",
@@ -24297,7 +24401,8 @@
   "de": "Hast du Pläne fürs Wochenende?",
   "level": "DAILY",
   "es": "¿Tienes planes para el fin de semana?",
-  "fr": "As-tu des projets pour le week-end ?"
+  "fr": "As-tu des projets pour le week-end ?",
+  "ar": "هل لديك خطط لعطلة نهاية الأسبوع؟"
  },
  {
   "tr": "biraz çay ister misin?",
@@ -24305,7 +24410,8 @@
   "de": "Möchtest du einen Tee?",
   "level": "DAILY",
   "es": "¿Quieres un poco de té?",
-  "fr": "Veux-tu du thé ?"
+  "fr": "Veux-tu du thé ?",
+  "ar": "هل تريد بعض الشاي؟"
  },
  {
   "tr": "bizimle gelmek ister misin?",
@@ -24313,7 +24419,8 @@
   "de": "Möchtest du mit uns kommen?",
   "level": "DAILY",
   "es": "¿Quieres venir con nosotros?",
-  "fr": "Veux-tu venir avec nous ?"
+  "fr": "Veux-tu venir avec nous ?",
+  "ar": "هل تريد أن تأتي معنا؟"
  },
  {
   "tr": "buraya oturabilir miyim?",
@@ -24321,7 +24428,8 @@
   "de": "Kann ich mich hierher setzen?",
   "level": "DAILY",
   "es": "¿Puedo sentarme aquí?",
-  "fr": "Puis-je m'asseoir ici ?"
+  "fr": "Puis-je m'asseoir ici ?",
+  "ar": "هل يمكنني الجلوس هنا؟"
  },
  {
   "tr": "kaleminizi ödünç alabilir miyim?",
@@ -24329,7 +24437,8 @@
   "de": "Kann ich deinen Stift ausleihen?",
   "level": "DAILY",
   "es": "¿Me prestas tu bolígrafo?",
-  "fr": "Puis-je t'emprunter ton stylo ?"
+  "fr": "Puis-je t'emprunter ton stylo ?",
+  "ar": "هل يمكنني استعارة قلمك؟"
  },
  {
   "tr": "sana bir şey sorabilir miyim?",
@@ -24337,7 +24446,8 @@
   "de": "Kann ich dich etwas fragen?",
   "level": "DAILY",
   "es": "¿Puedo preguntarte algo?",
-  "fr": "Puis-je te demander quelque chose ?"
+  "fr": "Puis-je te demander quelque chose ?",
+  "ar": "هل يمكنني أن أسألك شيئا؟"
  },
  {
   "tr": "bana yardım edebilir misin?",
@@ -24345,7 +24455,8 @@
   "de": "Kannst du mir helfen?",
   "level": "DAILY",
   "es": "¿Puedes ayudarme?",
-  "fr": "Peux-tu m'aider ?"
+  "fr": "Peux-tu m'aider ?",
+  "ar": "هل يمكنك مساعدتي؟"
  },
  {
   "tr": "bana bir iyilik yapar mısın?",
@@ -24353,7 +24464,8 @@
   "de": "Kannst du mir einen Gefallen tun?",
   "level": "DAILY",
   "es": "¿Me haces un favor?",
-  "fr": "Peux-tu me rendre un service ?"
+  "fr": "Peux-tu me rendre un service ?",
+  "ar": "هل تسدي لي معروفا؟"
  },
  {
   "tr": "bu ne kadar?",
@@ -24361,7 +24473,8 @@
   "de": "Wie viel kostet das?",
   "level": "DAILY",
   "es": "¿Cuánto cuesta esto?",
-  "fr": "Combien ça coûte ?"
+  "fr": "Combien ça coûte ?",
+  "ar": "بكم هذا؟"
  },
  {
   "tr": "bu çok pahalı.",
@@ -24369,7 +24482,8 @@
   "de": "Das ist zu teuer.",
   "level": "DAILY",
   "es": "Es demasiado caro.",
-  "fr": "C'est trop cher."
+  "fr": "C'est trop cher.",
+  "ar": "هذا غال جدا."
  },
  {
   "tr": "daha küçük bir bedeniniz var mı?",
@@ -24377,7 +24491,8 @@
   "de": "Haben Sie eine kleinere Größe?",
   "level": "DAILY",
   "es": "¿Tiene una talla más pequeña?",
-  "fr": "Avez-vous une taille plus petite ?"
+  "fr": "Avez-vous une taille plus petite ?",
+  "ar": "هل لديكم مقاس أصغر؟"
  },
  {
   "tr": "deneyebilir miyim?",
@@ -24385,7 +24500,8 @@
   "de": "Kann ich es anprobieren?",
   "level": "DAILY",
   "es": "¿Puedo probármelo?",
-  "fr": "Puis-je l'essayer ?"
+  "fr": "Puis-je l'essayer ?",
+  "ar": "هل يمكنني تجربته؟"
  },
  {
   "tr": "sadece bakıyorum, teşekkürler.",
@@ -24393,7 +24509,8 @@
   "de": "Ich schaue nur, danke.",
   "level": "DAILY",
   "es": "Solo estoy mirando, gracias.",
-  "fr": "Je regarde seulement, merci."
+  "fr": "Je regarde seulement, merci.",
+  "ar": "أنا أتفرج فقط، شكرا."
  },
  {
   "tr": "bunu alıyorum.",
@@ -24401,7 +24518,8 @@
   "de": "Ich nehme es.",
   "level": "DAILY",
   "es": "Me lo llevo.",
-  "fr": "Je le prends."
+  "fr": "Je le prends.",
+  "ar": "سآخذه."
  },
  {
   "tr": "kartla ödeyebilir miyim?",
@@ -24409,7 +24527,8 @@
   "de": "Kann ich mit Karte zahlen?",
   "level": "DAILY",
   "es": "¿Puedo pagar con tarjeta?",
-  "fr": "Puis-je payer par carte ?"
+  "fr": "Puis-je payer par carte ?",
+  "ar": "هل يمكنني الدفع بالبطاقة؟"
  },
  {
   "tr": "nakit kabul ediyor musunuz?",
@@ -24417,7 +24536,8 @@
   "de": "Nehmen Sie Bargeld an?",
   "level": "DAILY",
   "es": "¿Aceptan efectivo?",
-  "fr": "Acceptez-vous les espèces ?"
+  "fr": "Acceptez-vous les espèces ?",
+  "ar": "هل تقبلون الدفع نقدا؟"
  },
  {
   "tr": "fiş alabilir miyim lütfen?",
@@ -24425,7 +24545,8 @@
   "de": "Kann ich bitte eine Quittung haben?",
   "level": "DAILY",
   "es": "¿Me da el recibo, por favor?",
-  "fr": "Puis-je avoir un reçu, s'il vous plaît ?"
+  "fr": "Puis-je avoir un reçu, s'il vous plaît ?",
+  "ar": "هل يمكنني الحصول على إيصال من فضلك؟"
  },
  {
   "tr": "nereden bilet alabilirim?",
@@ -24433,7 +24554,8 @@
   "de": "Wo kann ich eine Fahrkarte kaufen?",
   "level": "DAILY",
   "es": "¿Dónde puedo comprar un billete?",
-  "fr": "Où puis-je acheter un billet ?"
+  "fr": "Où puis-je acheter un billet ?",
+  "ar": "من أين يمكنني شراء تذكرة؟"
  },
  {
   "tr": "öğrenciler için indirim var mı?",
@@ -24441,7 +24563,8 @@
   "de": "Gibt es eine Ermäßigung für Studenten?",
   "level": "DAILY",
   "es": "¿Hay descuento para estudiantes?",
-  "fr": "Y a-t-il une réduction pour les étudiants ?"
+  "fr": "Y a-t-il une réduction pour les étudiants ?",
+  "ar": "هل هناك خصم للطلاب؟"
  },
  {
   "tr": "iki kişilik bir masa istiyorum.",
@@ -24449,7 +24572,8 @@
   "de": "Ich hätte gern einen Tisch für zwei.",
   "level": "DAILY",
   "es": "Quisiera una mesa para dos.",
-  "fr": "Je voudrais une table pour deux."
+  "fr": "Je voudrais une table pour deux.",
+  "ar": "أريد طاولة لشخصين."
  },
  {
   "tr": "menüyü görebilir miyim lütfen?",
@@ -24457,7 +24581,8 @@
   "de": "Kann ich bitte die Speisekarte sehen?",
   "level": "DAILY",
   "es": "¿Puedo ver la carta, por favor?",
-  "fr": "Puis-je voir la carte, s'il vous plaît ?"
+  "fr": "Puis-je voir la carte, s'il vous plaît ?",
+  "ar": "هل يمكنني رؤية قائمة الطعام من فضلك؟"
  },
  {
   "tr": "ne tavsiye edersiniz?",
@@ -24465,7 +24590,8 @@
   "de": "Was empfehlen Sie?",
   "level": "DAILY",
   "es": "¿Qué me recomienda?",
-  "fr": "Que me recommandez-vous ?"
+  "fr": "Que me recommandez-vous ?",
+  "ar": "بماذا تنصحني؟"
  },
  {
   "tr": "sipariş vermek istiyorum.",
@@ -24473,7 +24599,8 @@
   "de": "Ich möchte bestellen.",
   "level": "DAILY",
   "es": "Quisiera pedir.",
-  "fr": "Je voudrais commander."
+  "fr": "Je voudrais commander.",
+  "ar": "أريد أن أطلب."
  },
  {
   "tr": "çorba alayım lütfen.",
@@ -24481,7 +24608,8 @@
   "de": "Ich nehme die Suppe, bitte.",
   "level": "DAILY",
   "es": "Tomaré la sopa, por favor.",
-  "fr": "Je prends la soupe, s'il vous plaît."
+  "fr": "Je prends la soupe, s'il vous plaît.",
+  "ar": "سآخذ الحساء من فضلك."
  },
  {
   "tr": "su lütfen.",
@@ -24489,7 +24617,8 @@
   "de": "Wasser, bitte.",
   "level": "DAILY",
   "es": "Agua, por favor.",
-  "fr": "De l'eau, s'il vous plaît."
+  "fr": "De l'eau, s'il vous plaît.",
+  "ar": "ماء من فضلك."
  },
  {
   "tr": "hesabı alabilir miyiz lütfen?",
@@ -24497,7 +24626,8 @@
   "de": "Könnten wir bitte die Rechnung haben?",
   "level": "DAILY",
   "es": "¿Nos trae la cuenta, por favor?",
-  "fr": "Pourrions-nous avoir l'addition, s'il vous plaît ?"
+  "fr": "Pourrions-nous avoir l'addition, s'il vous plaît ?",
+  "ar": "هل يمكننا الحصول على الحساب من فضلك؟"
  },
  {
   "tr": "üstü kalsın.",
@@ -24505,7 +24635,8 @@
   "de": "Stimmt so.",
   "level": "DAILY",
   "es": "Quédese con el cambio.",
-  "fr": "Gardez la monnaie."
+  "fr": "Gardez la monnaie.",
+  "ar": "احتفظ بالباقي."
  },
  {
   "tr": "yemek çok lezzetli.",
@@ -24513,7 +24644,8 @@
   "de": "Das Essen ist köstlich.",
   "level": "DAILY",
   "es": "La comida está deliciosa.",
-  "fr": "La nourriture est délicieuse."
+  "fr": "La nourriture est délicieuse.",
+  "ar": "الطعام لذيذ جدا."
  },
  {
   "tr": "fındığa alerjim var.",
@@ -24521,7 +24653,8 @@
   "de": "Ich bin gegen Nüsse allergisch.",
   "level": "DAILY",
   "es": "Soy alérgico a los frutos secos.",
-  "fr": "Je suis allergique aux noix."
+  "fr": "Je suis allergique aux noix.",
+  "ar": "لدي حساسية من المكسرات."
  },
  {
   "tr": "vejetaryenim.",
@@ -24529,7 +24662,8 @@
   "de": "Ich bin Vegetarier.",
   "level": "DAILY",
   "es": "Soy vegetariano.",
-  "fr": "Je suis végétarien."
+  "fr": "Je suis végétarien.",
+  "ar": "أنا نباتي."
  },
  {
   "tr": "bir kahve daha lütfen.",
@@ -24537,7 +24671,8 @@
   "de": "Noch einen Kaffee, bitte.",
   "level": "DAILY",
   "es": "Otro café, por favor.",
-  "fr": "Un autre café, s'il vous plaît."
+  "fr": "Un autre café, s'il vous plaît.",
+  "ar": "قهوة أخرى من فضلك."
  },
  {
   "tr": "tren istasyonu nerede?",
@@ -24545,7 +24680,8 @@
   "de": "Wo ist der Bahnhof?",
   "level": "DAILY",
   "es": "¿Dónde está la estación de tren?",
-  "fr": "Où est la gare ?"
+  "fr": "Où est la gare ?",
+  "ar": "أين محطة القطار؟"
  },
  {
   "tr": "havalimanına nasıl giderim?",
@@ -24553,7 +24689,8 @@
   "de": "Wie komme ich zum Flughafen?",
   "level": "DAILY",
   "es": "¿Cómo llego al aeropuerto?",
-  "fr": "Comment aller à l'aéroport ?"
+  "fr": "Comment aller à l'aéroport ?",
+  "ar": "كيف أصل إلى المطار؟"
  },
  {
   "tr": "buradan uzak mı?",
@@ -24561,7 +24698,8 @@
   "de": "Ist es weit von hier?",
   "level": "DAILY",
   "es": "¿Está lejos de aquí?",
-  "fr": "Est-ce loin d'ici ?"
+  "fr": "Est-ce loin d'ici ?",
+  "ar": "هل هو بعيد من هنا؟"
  },
  {
   "tr": "trafik ışığında sağa dönün.",
@@ -24569,7 +24707,8 @@
   "de": "Biegen Sie an der Ampel rechts ab.",
   "level": "DAILY",
   "es": "Gire a la derecha en el semáforo.",
-  "fr": "Tournez à droite au feu."
+  "fr": "Tournez à droite au feu.",
+  "ar": "انعطف يمينا عند إشارة المرور."
  },
  {
   "tr": "düz ilerleyin.",
@@ -24577,7 +24716,8 @@
   "de": "Gehen Sie geradeaus.",
   "level": "DAILY",
   "es": "Siga recto.",
-  "fr": "Allez tout droit."
+  "fr": "Allez tout droit.",
+  "ar": "امش إلى الأمام مباشرة."
  },
  {
   "tr": "bankanın yanında.",
@@ -24585,7 +24725,8 @@
   "de": "Es ist neben der Bank.",
   "level": "DAILY",
   "es": "Está al lado del banco.",
-  "fr": "C'est à côté de la banque."
+  "fr": "C'est à côté de la banque.",
+  "ar": "إنه بجانب البنك."
  },
  {
   "tr": "köşede.",
@@ -24593,7 +24734,8 @@
   "de": "Es ist an der Ecke.",
   "level": "DAILY",
   "es": "Está en la esquina.",
-  "fr": "C'est au coin de la rue."
+  "fr": "C'est au coin de la rue.",
+  "ar": "إنه عند الزاوية."
  },
  {
   "tr": "nereden taksi bulabilirim?",
@@ -24601,7 +24743,8 @@
   "de": "Wo finde ich ein Taxi?",
   "level": "DAILY",
   "es": "¿Dónde puedo encontrar un taxi?",
-  "fr": "Où puis-je trouver un taxi ?"
+  "fr": "Où puis-je trouver un taxi ?",
+  "ar": "أين أجد سيارة أجرة؟"
  },
  {
   "tr": "havalimanına lütfen.",
@@ -24609,7 +24752,8 @@
   "de": "Zum Flughafen, bitte.",
   "level": "DAILY",
   "es": "Al aeropuerto, por favor.",
-  "fr": "À l'aéroport, s'il vous plaît."
+  "fr": "À l'aéroport, s'il vous plaît.",
+  "ar": "إلى المطار من فضلك."
  },
  {
   "tr": "burada durun lütfen.",
@@ -24617,7 +24761,8 @@
   "de": "Halten Sie hier bitte an.",
   "level": "DAILY",
   "es": "Pare aquí, por favor.",
-  "fr": "Arrêtez-vous ici, s'il vous plaît."
+  "fr": "Arrêtez-vous ici, s'il vous plaît.",
+  "ar": "توقف هنا من فضلك."
  },
  {
   "tr": "bir sonraki tren ne zaman kalkıyor?",
@@ -24625,7 +24770,8 @@
   "de": "Wann fährt der nächste Zug?",
   "level": "DAILY",
   "es": "¿Cuándo sale el próximo tren?",
-  "fr": "Quand part le prochain train ?"
+  "fr": "Quand part le prochain train ?",
+  "ar": "متى ينطلق القطار التالي؟"
  },
  {
   "tr": "hangi peron?",
@@ -24633,7 +24779,8 @@
   "de": "Welches Gleis?",
   "level": "DAILY",
   "es": "¿Qué andén?",
-  "fr": "Quel quai ?"
+  "fr": "Quel quai ?",
+  "ar": "أي رصيف؟"
  },
  {
   "tr": "tek yön bilet lütfen.",
@@ -24641,7 +24788,8 @@
   "de": "Eine einfache Fahrt, bitte.",
   "level": "DAILY",
   "es": "Un billete de ida, por favor.",
-  "fr": "Un aller simple, s'il vous plaît."
+  "fr": "Un aller simple, s'il vous plaît.",
+  "ar": "تذكرة ذهاب فقط من فضلك."
  },
  {
   "tr": "gidiş dönüş bilet lütfen.",
@@ -24649,7 +24797,8 @@
   "de": "Eine Hin- und Rückfahrt, bitte.",
   "level": "DAILY",
   "es": "Un billete de ida y vuelta, por favor.",
-  "fr": "Un aller-retour, s'il vous plaît."
+  "fr": "Un aller-retour, s'il vous plaît.",
+  "ar": "تذكرة ذهاب وعودة من فضلك."
  },
  {
   "tr": "bu koltuk dolu mu?",
@@ -24657,7 +24806,8 @@
   "de": "Ist dieser Platz besetzt?",
   "level": "DAILY",
   "es": "¿Está ocupado este asiento?",
-  "fr": "Cette place est-elle prise ?"
+  "fr": "Cette place est-elle prise ?",
+  "ar": "هل هذا المقعد محجوز؟"
  },
  {
   "tr": "tren rötarlı.",
@@ -24665,7 +24815,8 @@
   "de": "Der Zug hat Verspätung.",
   "level": "DAILY",
   "es": "El tren lleva retraso.",
-  "fr": "Le train est en retard."
+  "fr": "Le train est en retard.",
+  "ar": "القطار متأخر."
  },
  {
   "tr": "uçağımı kaçırdım.",
@@ -24673,7 +24824,8 @@
   "de": "Ich habe meinen Flug verpasst.",
   "level": "DAILY",
   "es": "Perdí mi vuelo.",
-  "fr": "J'ai raté mon vol."
+  "fr": "J'ai raté mon vol.",
+  "ar": "فاتتني رحلتي."
  },
  {
   "tr": "kapı nerede?",
@@ -24681,7 +24833,8 @@
   "de": "Wo ist das Gate?",
   "level": "DAILY",
   "es": "¿Dónde está la puerta de embarque?",
-  "fr": "Où est la porte d'embarquement ?"
+  "fr": "Où est la porte d'embarquement ?",
+  "ar": "أين بوابة الصعود؟"
  },
  {
   "tr": "işte pasaportum.",
@@ -24689,7 +24842,8 @@
   "de": "Hier ist mein Reisepass.",
   "level": "DAILY",
   "es": "Aquí está mi pasaporte.",
-  "fr": "Voici mon passeport."
+  "fr": "Voici mon passeport.",
+  "ar": "هذا جواز سفري."
  },
  {
   "tr": "rezervasyonum var.",
@@ -24697,7 +24851,8 @@
   "de": "Ich habe eine Reservierung.",
   "level": "DAILY",
   "es": "Tengo una reserva.",
-  "fr": "J'ai une réservation."
+  "fr": "J'ai une réservation.",
+  "ar": "لدي حجز."
  },
  {
   "tr": "bir oda ayırtmak istiyorum.",
@@ -24705,7 +24860,8 @@
   "de": "Ich möchte ein Zimmer buchen.",
   "level": "DAILY",
   "es": "Quisiera reservar una habitación.",
-  "fr": "Je voudrais réserver une chambre."
+  "fr": "Je voudrais réserver une chambre.",
+  "ar": "أريد أن أحجز غرفة."
  },
  {
   "tr": "çıkış saati kaçta?",
@@ -24713,7 +24869,8 @@
   "de": "Wann ist der Check-out?",
   "level": "DAILY",
   "es": "¿A qué hora es la salida?",
-  "fr": "À quelle heure est le départ ?"
+  "fr": "À quelle heure est le départ ?",
+  "ar": "متى موعد مغادرة الغرفة؟"
  },
  {
   "tr": "kahvaltı dahil mi?",
@@ -24721,7 +24878,8 @@
   "de": "Ist das Frühstück inbegriffen?",
   "level": "DAILY",
   "es": "¿Está incluido el desayuno?",
-  "fr": "Le petit-déjeuner est-il compris ?"
+  "fr": "Le petit-déjeuner est-il compris ?",
+  "ar": "هل الإفطار مشمول؟"
  },
  {
   "tr": "oda çok gürültülü.",
@@ -24729,7 +24887,8 @@
   "de": "Das Zimmer ist sehr laut.",
   "level": "DAILY",
   "es": "La habitación es muy ruidosa.",
-  "fr": "La chambre est très bruyante."
+  "fr": "La chambre est très bruyante.",
+  "ar": "الغرفة مزعجة جدا."
  },
  {
   "tr": "klima çalışmıyor.",
@@ -24737,7 +24896,8 @@
   "de": "Die Klimaanlage funktioniert nicht.",
   "level": "DAILY",
   "es": "El aire acondicionado no funciona.",
-  "fr": "La climatisation ne marche pas."
+  "fr": "La climatisation ne marche pas.",
+  "ar": "المكيف لا يعمل."
  },
  {
   "tr": "wi-Fi şifresini alabilir miyim?",
@@ -24745,7 +24905,8 @@
   "de": "Kann ich das WLAN-Passwort haben?",
   "level": "DAILY",
   "es": "¿Me da la contraseña del wifi?",
-  "fr": "Puis-je avoir le mot de passe du wifi ?"
+  "fr": "Puis-je avoir le mot de passe du wifi ?",
+  "ar": "هل يمكنني الحصول على كلمة مرور الواي فاي؟"
  },
  {
   "tr": "iyi bir restoran önerir misiniz?",
@@ -24753,7 +24914,8 @@
   "de": "Können Sie ein gutes Restaurant empfehlen?",
   "level": "DAILY",
   "es": "¿Puede recomendarme un buen restaurante?",
-  "fr": "Pouvez-vous me recommander un bon restaurant ?"
+  "fr": "Pouvez-vous me recommander un bon restaurant ?",
+  "ar": "هل يمكنك أن توصيني بمطعم جيد؟"
  },
  {
   "tr": "en yakın eczane nerede?",
@@ -24761,7 +24923,8 @@
   "de": "Wo ist die nächste Apotheke?",
   "level": "DAILY",
   "es": "¿Dónde está la farmacia más cercana?",
-  "fr": "Où est la pharmacie la plus proche ?"
+  "fr": "Où est la pharmacie la plus proche ?",
+  "ar": "أين أقرب صيدلية؟"
  },
  {
   "tr": "kendimi iyi hissetmiyorum.",
@@ -24769,7 +24932,8 @@
   "de": "Mir geht es nicht gut.",
   "level": "DAILY",
   "es": "No me siento bien.",
-  "fr": "Je ne me sens pas bien."
+  "fr": "Je ne me sens pas bien.",
+  "ar": "لا أشعر أنني بخير."
  },
  {
   "tr": "başım ağrıyor.",
@@ -24777,7 +24941,8 @@
   "de": "Ich habe Kopfschmerzen.",
   "level": "DAILY",
   "es": "Me duele la cabeza.",
-  "fr": "J'ai mal à la tête."
+  "fr": "J'ai mal à la tête.",
+  "ar": "عندي صداع."
  },
  {
   "tr": "karnım ağrıyor.",
@@ -24785,7 +24950,8 @@
   "de": "Ich habe Bauchschmerzen.",
   "level": "DAILY",
   "es": "Me duele el estómago.",
-  "fr": "J'ai mal au ventre."
+  "fr": "J'ai mal au ventre.",
+  "ar": "معدتي تؤلمني."
  },
  {
   "tr": "ateşim var.",
@@ -24793,7 +24959,8 @@
   "de": "Ich habe Fieber.",
   "level": "DAILY",
   "es": "Tengo fiebre.",
-  "fr": "J'ai de la fièvre."
+  "fr": "J'ai de la fièvre.",
+  "ar": "عندي حمى."
  },
  {
   "tr": "soğuk algınlığım var.",
@@ -24801,7 +24968,8 @@
   "de": "Ich bin erkältet.",
   "level": "DAILY",
   "es": "Estoy resfriado.",
-  "fr": "Je suis enrhumé."
+  "fr": "Je suis enrhumé.",
+  "ar": "أنا مصاب بالزكام."
  },
  {
   "tr": "boğazım ağrıyor.",
@@ -24809,7 +24977,8 @@
   "de": "Ich habe Halsschmerzen.",
   "level": "DAILY",
   "es": "Me duele la garganta.",
-  "fr": "J'ai mal à la gorge."
+  "fr": "J'ai mal à la gorge.",
+  "ar": "حلقي يؤلمني."
  },
  {
   "tr": "bir doktora görünmem gerek.",
@@ -24817,7 +24986,8 @@
   "de": "Ich muss zum Arzt.",
   "level": "DAILY",
   "es": "Necesito ver a un médico.",
-  "fr": "J'ai besoin de voir un médecin."
+  "fr": "J'ai besoin de voir un médecin.",
+  "ar": "أحتاج إلى رؤية طبيب."
  },
  {
   "tr": "ambulans çağırın!",
@@ -24825,7 +24995,8 @@
   "de": "Rufen Sie einen Krankenwagen!",
   "level": "DAILY",
   "es": "¡Llamen a una ambulancia!",
-  "fr": "Appelez une ambulance !"
+  "fr": "Appelez une ambulance !",
+  "ar": "اتصلوا بالإسعاف!"
  },
  {
   "tr": "polisi arayın!",
@@ -24833,7 +25004,8 @@
   "de": "Rufen Sie die Polizei!",
   "level": "DAILY",
   "es": "¡Llamen a la policía!",
-  "fr": "Appelez la police !"
+  "fr": "Appelez la police !",
+  "ar": "اتصلوا بالشرطة!"
  },
  {
   "tr": "acil bir durum.",
@@ -24841,7 +25013,8 @@
   "de": "Es ist ein Notfall.",
   "level": "DAILY",
   "es": "Es una emergencia.",
-  "fr": "C'est une urgence."
+  "fr": "C'est une urgence.",
+  "ar": "إنها حالة طارئة."
  },
  {
   "tr": "cüzdanımı kaybettim.",
@@ -24849,7 +25022,8 @@
   "de": "Ich habe meine Brieftasche verloren.",
   "level": "DAILY",
   "es": "Perdí mi cartera.",
-  "fr": "J'ai perdu mon portefeuille."
+  "fr": "J'ai perdu mon portefeuille.",
+  "ar": "أضعت محفظتي."
  },
  {
   "tr": "telefonum çalındı.",
@@ -24857,7 +25031,8 @@
   "de": "Mein Handy wurde gestohlen.",
   "level": "DAILY",
   "es": "Me robaron el móvil.",
-  "fr": "On m'a volé mon téléphone."
+  "fr": "On m'a volé mon téléphone.",
+  "ar": "سرق هاتفي."
  },
  {
   "tr": "şarj aletine ihtiyacım var.",
@@ -24865,7 +25040,8 @@
   "de": "Ich brauche ein Ladegerät.",
   "level": "DAILY",
   "es": "Necesito un cargador.",
-  "fr": "J'ai besoin d'un chargeur."
+  "fr": "J'ai besoin d'un chargeur.",
+  "ar": "أحتاج إلى شاحن."
  },
  {
   "tr": "pilim bitti.",
@@ -24873,7 +25049,8 @@
   "de": "Mein Akku ist leer.",
   "level": "DAILY",
   "es": "Me quedé sin batería.",
-  "fr": "Ma batterie est à plat."
+  "fr": "Ma batterie est à plat.",
+  "ar": "نفدت بطاريتي."
  },
  {
   "tr": "merhaba, ben Ali konuşuyorum.",
@@ -24881,7 +25058,8 @@
   "de": "Hallo, hier spricht Ali.",
   "level": "DAILY",
   "es": "Hola, soy Ali.",
-  "fr": "Bonjour, c'est Ali à l'appareil."
+  "fr": "Bonjour, c'est Ali à l'appareil.",
+  "ar": "مرحبا، معك علي."
  },
  {
   "tr": "bay Smith ile görüşebilir miyim?",
@@ -24889,7 +25067,8 @@
   "de": "Kann ich mit Herrn Smith sprechen?",
   "level": "DAILY",
   "es": "¿Puedo hablar con el señor Smith?",
-  "fr": "Puis-je parler à M. Smith ?"
+  "fr": "Puis-je parler à M. Smith ?",
+  "ar": "هل يمكنني التحدث إلى السيد سميث؟"
  },
  {
   "tr": "şu an müsait değil.",
@@ -24897,7 +25076,8 @@
   "de": "Er ist gerade nicht erreichbar.",
   "level": "DAILY",
   "es": "Ahora no está disponible.",
-  "fr": "Il n'est pas disponible pour le moment."
+  "fr": "Il n'est pas disponible pour le moment.",
+  "ar": "إنه غير متاح الآن."
  },
  {
   "tr": "seni geri arayacağım.",
@@ -24905,7 +25085,8 @@
   "de": "Ich rufe dich zurück.",
   "level": "DAILY",
   "es": "Te vuelvo a llamar.",
-  "fr": "Je te rappellerai."
+  "fr": "Je te rappellerai.",
+  "ar": "سأعاود الاتصال بك."
  },
  {
   "tr": "pardon, yanlış numara.",
@@ -24913,7 +25094,8 @@
   "de": "Entschuldigung, falsche Nummer.",
   "level": "DAILY",
   "es": "Perdón, número equivocado.",
-  "fr": "Désolé, mauvais numéro."
+  "fr": "Désolé, mauvais numéro.",
+  "ar": "عفوا، الرقم خطأ."
  },
  {
   "tr": "hat meşgul.",
@@ -24921,7 +25103,8 @@
   "de": "Die Leitung ist besetzt.",
   "level": "DAILY",
   "es": "La línea está ocupada.",
-  "fr": "La ligne est occupée."
+  "fr": "La ligne est occupée.",
+  "ar": "الخط مشغول."
  },
  {
   "tr": "lütfen bana e-posta gönder.",
@@ -24929,7 +25112,8 @@
   "de": "Bitte schick mir eine E-Mail.",
   "level": "DAILY",
   "es": "Por favor, envíame un correo.",
-  "fr": "Envoie-moi un e-mail, s'il te plaît."
+  "fr": "Envoie-moi un e-mail, s'il te plaît.",
+  "ar": "أرسل لي بريدا إلكترونيا من فضلك."
  },
  {
   "tr": "sana mesaj atarım.",
@@ -24937,7 +25121,8 @@
   "de": "Ich schreibe dir eine Nachricht.",
   "level": "DAILY",
   "es": "Te mando un mensaje.",
-  "fr": "Je t'enverrai un message."
+  "fr": "Je t'enverrai un message.",
+  "ar": "سأرسل لك رسالة."
  },
  {
   "tr": "saat altıda buluşalım.",
@@ -24945,7 +25130,8 @@
   "de": "Lass uns um sechs treffen.",
   "level": "DAILY",
   "es": "Quedemos a las seis.",
-  "fr": "Retrouvons-nous à six heures."
+  "fr": "Retrouvons-nous à six heures.",
+  "ar": "لنلتق في السادسة."
  },
  {
   "tr": "nerede buluşalım?",
@@ -24953,7 +25139,8 @@
   "de": "Wo wollen wir uns treffen?",
   "level": "DAILY",
   "es": "¿Dónde quedamos?",
-  "fr": "Où se retrouve-t-on ?"
+  "fr": "Où se retrouve-t-on ?",
+  "ar": "أين نلتقي؟"
  },
  {
   "tr": "on dakikaya orada olurum.",
@@ -24961,7 +25148,8 @@
   "de": "Ich bin in zehn Minuten da.",
   "level": "DAILY",
   "es": "Llego en diez minutos.",
-  "fr": "Je serai là dans dix minutes."
+  "fr": "Je serai là dans dix minutes.",
+  "ar": "سأكون هناك بعد عشر دقائق."
  },
  {
   "tr": "geç kaldığım için özür dilerim.",
@@ -24969,7 +25157,8 @@
   "de": "Entschuldige die Verspätung.",
   "level": "DAILY",
   "es": "Perdona el retraso.",
-  "fr": "Désolé d'être en retard."
+  "fr": "Désolé d'être en retard.",
+  "ar": "آسف على التأخير."
  },
  {
   "tr": "ertelesek olur mu?",
@@ -24977,7 +25166,8 @@
   "de": "Können wir den Termin verschieben?",
   "level": "DAILY",
   "es": "¿Podemos cambiar la cita?",
-  "fr": "Pouvons-nous reporter ?"
+  "fr": "Pouvons-nous reporter ?",
+  "ar": "هل يمكننا تغيير الموعد؟"
  },
  {
   "tr": "saat üçte randevum var.",
@@ -24985,7 +25175,8 @@
   "de": "Ich habe um drei Uhr einen Termin.",
   "level": "DAILY",
   "es": "Tengo una cita a las tres.",
-  "fr": "J'ai un rendez-vous à trois heures."
+  "fr": "J'ai un rendez-vous à trois heures.",
+  "ar": "لدي موعد في الثالثة."
  },
  {
   "tr": "bugün evden çalışıyorum.",
@@ -24993,7 +25184,8 @@
   "de": "Ich arbeite heute von zu Hause.",
   "level": "DAILY",
   "es": "Hoy trabajo desde casa.",
-  "fr": "Je travaille de chez moi aujourd'hui."
+  "fr": "Je travaille de chez moi aujourd'hui.",
+  "ar": "أعمل من المنزل اليوم."
  },
  {
   "tr": "saat onda toplantım var.",
@@ -25001,7 +25193,8 @@
   "de": "Ich habe um zehn Uhr eine Besprechung.",
   "level": "DAILY",
   "es": "Tengo una reunión a las diez.",
-  "fr": "J'ai une réunion à dix heures."
+  "fr": "J'ai une réunion à dix heures.",
+  "ar": "لدي اجتماع في العاشرة."
  },
  {
   "tr": "bir düşüneyim.",
@@ -25009,7 +25202,8 @@
   "de": "Lass mich darüber nachdenken.",
   "level": "DAILY",
   "es": "Déjame pensarlo.",
-  "fr": "Laisse-moi y réfléchir."
+  "fr": "Laisse-moi y réfléchir.",
+  "ar": "دعني أفكر في الأمر."
  },
  {
   "tr": "size dönüş yapacağım.",
@@ -25017,7 +25211,8 @@
   "de": "Ich melde mich bei Ihnen.",
   "level": "DAILY",
   "es": "Ya le contestaré.",
-  "fr": "Je reviens vers vous."
+  "fr": "Je reviens vers vous.",
+  "ar": "سأرد عليك لاحقا."
  },
  {
   "tr": "bana haber ver.",
@@ -25025,7 +25220,8 @@
   "de": "Gib mir Bescheid.",
   "level": "DAILY",
   "es": "Avísame.",
-  "fr": "Tiens-moi au courant."
+  "fr": "Tiens-moi au courant.",
+  "ar": "أخبرني."
  },
  {
   "tr": "görüşmeye devam edelim.",
@@ -25033,7 +25229,8 @@
   "de": "Bleib in Kontakt.",
   "level": "DAILY",
   "es": "Mantengamos el contacto.",
-  "fr": "Reste en contact."
+  "fr": "Reste en contact.",
+  "ar": "لنبق على تواصل."
  },
  {
   "tr": "kendi evin gibi davran.",
@@ -25041,7 +25238,8 @@
   "de": "Fühl dich wie zu Hause.",
   "level": "DAILY",
   "es": "Estás en tu casa.",
-  "fr": "Fais comme chez toi."
+  "fr": "Fais comme chez toi.",
+  "ar": "البيت بيتك."
  },
  {
   "tr": "beni ağırladığın için teşekkürler.",
@@ -25049,7 +25247,8 @@
   "de": "Danke für die Einladung.",
   "level": "DAILY",
   "es": "Gracias por invitarme.",
-  "fr": "Merci de m'avoir invité."
+  "fr": "Merci de m'avoir invité.",
+  "ar": "شكرا على استضافتي."
  },
  {
   "tr": "lütfen buyurun, kendiniz alın.",
@@ -25057,7 +25256,8 @@
   "de": "Bedien dich bitte.",
   "level": "DAILY",
   "es": "Sírvete, por favor.",
-  "fr": "Sers-toi, je t'en prie."
+  "fr": "Sers-toi, je t'en prie.",
+  "ar": "تفضل، خذ ما تشاء."
  },
  {
   "tr": "biraz daha alabilir miyim?",
@@ -25065,7 +25265,8 @@
   "de": "Ich hätte gern noch etwas.",
   "level": "DAILY",
   "es": "Quisiera un poco más, por favor.",
-  "fr": "J'en voudrais encore, s'il vous plaît."
+  "fr": "J'en voudrais encore, s'il vous plaît.",
+  "ar": "أريد المزيد من فضلك."
  },
  {
   "tr": "doydum.",
@@ -25073,7 +25274,8 @@
   "de": "Ich bin satt.",
   "level": "DAILY",
   "es": "Estoy lleno.",
-  "fr": "Je n'ai plus faim."
+  "fr": "Je n'ai plus faim.",
+  "ar": "لقد شبعت."
  },
  {
   "tr": "bu benim arkadaşım.",
@@ -25081,7 +25283,8 @@
   "de": "Das ist mein Freund.",
   "level": "DAILY",
   "es": "Este es mi amigo.",
-  "fr": "Voici mon ami."
+  "fr": "Voici mon ami.",
+  "ar": "هذا صديقي."
  },
  {
   "tr": "bu benim ailem.",
@@ -25089,7 +25292,8 @@
   "de": "Das ist meine Familie.",
   "level": "DAILY",
   "es": "Esta es mi familia.",
-  "fr": "Voici ma famille."
+  "fr": "Voici ma famille.",
+  "ar": "هذه عائلتي."
  },
  {
   "tr": "kendimi tanıtayım.",
@@ -25097,7 +25301,8 @@
   "de": "Darf ich mich vorstellen?",
   "level": "DAILY",
   "es": "Permítame presentarme.",
-  "fr": "Permettez-moi de me présenter."
+  "fr": "Permettez-moi de me présenter.",
+  "ar": "اسمح لي أن أعرف بنفسي."
  },
  {
   "tr": "ingilizce öğreniyorum.",
@@ -25105,7 +25310,8 @@
   "de": "Ich lerne Englisch.",
   "level": "DAILY",
   "es": "Estoy aprendiendo inglés.",
-  "fr": "J'apprends l'anglais."
+  "fr": "J'apprends l'anglais.",
+  "ar": "أنا أتعلم الإنجليزية."
  },
  {
   "tr": "ingilizcen çok iyi.",
@@ -25113,7 +25319,8 @@
   "de": "Dein Englisch ist sehr gut.",
   "level": "DAILY",
   "es": "Tu inglés es muy bueno.",
-  "fr": "Ton anglais est très bon."
+  "fr": "Ton anglais est très bon.",
+  "ar": "لغتك الإنجليزية جيدة جدا."
  },
  {
   "tr": "hâlâ öğreniyorum.",
@@ -25121,7 +25328,8 @@
   "de": "Ich lerne noch.",
   "level": "DAILY",
   "es": "Todavía estoy aprendiendo.",
-  "fr": "J'apprends encore."
+  "fr": "J'apprends encore.",
+  "ar": "ما زلت أتعلم."
  },
  {
   "tr": "pratik mükemmelleştirir.",
@@ -25129,7 +25337,8 @@
   "de": "Übung macht den Meister.",
   "level": "DAILY",
   "es": "La práctica hace al maestro.",
-  "fr": "C'est en forgeant qu'on devient forgeron."
+  "fr": "C'est en forgeant qu'on devient forgeron.",
+  "ar": "مع الممارسة يأتي الإتقان."
  },
  {
   "tr": "geç olsun güç olmasın.",
@@ -25137,7 +25346,8 @@
   "de": "Besser spät als nie.",
   "level": "DAILY",
   "es": "Más vale tarde que nunca.",
-  "fr": "Mieux vaut tard que jamais."
+  "fr": "Mieux vaut tard que jamais.",
+  "ar": "أن تأتي متأخرا خير من ألا تأتي."
  },
  {
   "tr": "çocuk oyuncağı.",
@@ -25145,7 +25355,8 @@
   "de": "Das ist ein Kinderspiel.",
   "level": "DAILY",
   "es": "Es pan comido.",
-  "fr": "C'est un jeu d'enfant."
+  "fr": "C'est un jeu d'enfant.",
+  "ar": "إنه سهل جدا."
  },
  {
   "tr": "boş ver.",
@@ -25153,7 +25364,8 @@
   "de": "Schon gut.",
   "level": "DAILY",
   "es": "No importa.",
-  "fr": "Laisse tomber."
+  "fr": "Laisse tomber.",
+  "ar": "لا عليك."
  },
  {
   "tr": "aferin sana!",
@@ -25161,7 +25373,8 @@
   "de": "Gut für dich!",
   "level": "DAILY",
   "es": "¡Bien por ti!",
-  "fr": "Bravo à toi !"
+  "fr": "Bravo à toi !",
+  "ar": "أحسنت!"
  },
  {
   "tr": "şaka yapıyorum!",
@@ -25169,7 +25382,8 @@
   "de": "Ich mache nur Spaß!",
   "level": "DAILY",
   "es": "¡Es broma!",
-  "fr": "Je plaisante !"
+  "fr": "Je plaisante !",
+  "ar": "أنا أمزح!"
  },
  {
   "tr": "ben de.",
@@ -25177,7 +25391,8 @@
   "de": "Ich auch.",
   "level": "DAILY",
   "es": "Yo también.",
-  "fr": "Moi aussi."
+  "fr": "Moi aussi.",
+  "ar": "وأنا أيضا."
  },
  {
   "tr": "ben de değil.",
@@ -25185,7 +25400,8 @@
   "de": "Ich auch nicht.",
   "level": "DAILY",
   "es": "Yo tampoco.",
-  "fr": "Moi non plus."
+  "fr": "Moi non plus.",
+  "ar": "ولا أنا."
  },
  {
   "tr": "kendi işine bak.",
@@ -25193,7 +25409,8 @@
   "de": "Kümmere dich um deine Angelegenheiten.",
   "level": "DAILY",
   "es": "Métete en tus asuntos.",
-  "fr": "Occupe-toi de tes affaires."
+  "fr": "Occupe-toi de tes affaires.",
+  "ar": "لا تتدخل فيما لا يعنيك."
  },
  {
   "tr": "ne yazık!",
@@ -25201,7 +25418,8 @@
   "de": "Wie schade!",
   "level": "DAILY",
   "es": "¡Qué pena!",
-  "fr": "Quel dommage !"
+  "fr": "Quel dommage !",
+  "ar": "يا للخسارة!"
  },
  {
   "tr": "asla pes etme.",
@@ -25209,7 +25427,8 @@
   "de": "Gib niemals auf.",
   "level": "DAILY",
   "es": "Nunca te rindas.",
-  "fr": "N'abandonne jamais."
+  "fr": "N'abandonne jamais.",
+  "ar": "لا تستسلم أبدا."
  },
  {
   "tr": "sen ne düşünüyorsun?",
@@ -25217,7 +25436,8 @@
   "de": "Was denkst du?",
   "level": "DAILY",
   "es": "¿Qué piensas?",
-  "fr": "Qu'en penses-tu ?"
+  "fr": "Qu'en penses-tu ?",
+  "ar": "ما رأيك؟"
  },
  {
   "tr": "bence çok erken.",
@@ -25225,7 +25445,8 @@
   "de": "Meiner Meinung nach ist es zu früh.",
   "level": "DAILY",
   "es": "En mi opinión, es demasiado pronto.",
-  "fr": "À mon avis, c'est trop tôt."
+  "fr": "À mon avis, c'est trop tôt.",
+  "ar": "في رأيي، الوقت مبكر جدا."
  },
  {
   "tr": "emin değilim.",
@@ -25233,7 +25454,8 @@
   "de": "Ich bin mir nicht sicher.",
   "level": "DAILY",
   "es": "No estoy seguro.",
-  "fr": "Je ne suis pas sûr."
+  "fr": "Je ne suis pas sûr.",
+  "ar": "لست متأكدا."
  },
  {
   "tr": "mantıklı.",
@@ -25241,7 +25463,8 @@
   "de": "Das ergibt Sinn.",
   "level": "DAILY",
   "es": "Tiene sentido.",
-  "fr": "Ça a du sens."
+  "fr": "Ça a du sens.",
+  "ar": "هذا منطقي."
  },
  {
   "tr": "haklısın.",
@@ -25249,7 +25472,8 @@
   "de": "Du hast recht.",
   "level": "DAILY",
   "es": "Tienes razón.",
-  "fr": "Tu as raison."
+  "fr": "Tu as raison.",
+  "ar": "أنت على حق."
  },
  {
   "tr": "yanılıyorsun.",
@@ -25257,7 +25481,8 @@
   "de": "Du irrst dich.",
   "level": "DAILY",
   "es": "Te equivocas.",
-  "fr": "Tu te trompes."
+  "fr": "Tu te trompes.",
+  "ar": "أنت مخطئ."
  },
  {
   "tr": "tekrar deneyelim.",
@@ -25265,7 +25490,8 @@
   "de": "Lass es uns noch einmal versuchen.",
   "level": "DAILY",
   "es": "Intentémoslo de nuevo.",
-  "fr": "Essayons encore."
+  "fr": "Essayons encore.",
+  "ar": "لنحاول مرة أخرى."
  },
  {
   "tr": "ne oldu?",
@@ -25273,7 +25499,8 @@
   "de": "Was ist passiert?",
   "level": "DAILY",
   "es": "¿Qué pasó?",
-  "fr": "Que s'est-il passé ?"
+  "fr": "Que s'est-il passé ?",
+  "ar": "ماذا حدث؟"
  },
  {
   "tr": "sorun ne?",
@@ -25281,7 +25508,8 @@
   "de": "Was ist los?",
   "level": "DAILY",
   "es": "¿Qué pasa?",
-  "fr": "Qu'est-ce qu'il y a ?"
+  "fr": "Qu'est-ce qu'il y a ?",
+  "ar": "ما المشكلة؟"
  },
  {
   "tr": "ne yapıyorsun?",
@@ -25289,7 +25517,8 @@
   "de": "Was machst du gerade?",
   "level": "DAILY",
   "es": "¿Qué haces?",
-  "fr": "Que fais-tu ?"
+  "fr": "Que fais-tu ?",
+  "ar": "ماذا تفعل؟"
  },
  {
   "tr": "nereye gidiyorsun?",
@@ -25297,7 +25526,8 @@
   "de": "Wohin gehst du?",
   "level": "DAILY",
   "es": "¿Adónde vas?",
-  "fr": "Où vas-tu ?"
+  "fr": "Où vas-tu ?",
+  "ar": "إلى أين أنت ذاهب؟"
  },
  {
   "tr": "kim o?",
@@ -25305,7 +25535,8 @@
   "de": "Wer ist da?",
   "level": "DAILY",
   "es": "¿Quién es?",
-  "fr": "Qui est-ce ?"
+  "fr": "Qui est-ce ?",
+  "ar": "من هناك؟"
  },
  {
   "tr": "neden olmasın?",
@@ -25313,7 +25544,8 @@
   "de": "Warum nicht?",
   "level": "DAILY",
   "es": "¿Por qué no?",
-  "fr": "Pourquoi pas ?"
+  "fr": "Pourquoi pas ?",
+  "ar": "ولم لا؟"
  },
  {
   "tr": "ne kadar sürer?",
@@ -25321,7 +25553,8 @@
   "de": "Wie lange dauert das?",
   "level": "DAILY",
   "es": "¿Cuánto tarda?",
-  "fr": "Combien de temps ça prend ?"
+  "fr": "Combien de temps ça prend ?",
+  "ar": "كم من الوقت يستغرق؟"
  },
  {
   "tr": "ne kadar uzak?",
@@ -25329,7 +25562,8 @@
   "de": "Wie weit ist es?",
   "level": "DAILY",
   "es": "¿A qué distancia está?",
-  "fr": "C'est à quelle distance ?"
+  "fr": "C'est à quelle distance ?",
+  "ar": "كم المسافة؟"
  },
  {
   "tr": "kaç kişi geliyor?",
@@ -25337,7 +25571,8 @@
   "de": "Wie viele Leute kommen?",
   "level": "DAILY",
   "es": "¿Cuánta gente viene?",
-  "fr": "Combien de personnes viennent ?"
+  "fr": "Combien de personnes viennent ?",
+  "ar": "كم شخصا سيأتي؟"
  },
  {
   "tr": "ne sıklıkla spor salonuna gidiyorsun?",
@@ -25345,7 +25580,8 @@
   "de": "Wie oft gehst du ins Fitnessstudio?",
   "level": "DAILY",
   "es": "¿Con qué frecuencia vas al gimnasio?",
-  "fr": "À quelle fréquence vas-tu à la salle de sport ?"
+  "fr": "À quelle fréquence vas-tu à la salle de sport ?",
+  "ar": "كم مرة تذهب إلى النادي الرياضي؟"
  },
  {
   "tr": "saat kaçta başlıyor?",
@@ -25353,7 +25589,8 @@
   "de": "Um wie viel Uhr fängt es an?",
   "level": "DAILY",
   "es": "¿A qué hora empieza?",
-  "fr": "À quelle heure ça commence ?"
+  "fr": "À quelle heure ça commence ?",
+  "ar": "في أي ساعة يبدأ؟"
  },
  {
   "tr": "dükkân saat kaçta açılıyor?",
@@ -25361,7 +25598,8 @@
   "de": "Wann öffnet der Laden?",
   "level": "DAILY",
   "es": "¿A qué hora abre la tienda?",
-  "fr": "À quelle heure ouvre le magasin ?"
+  "fr": "À quelle heure ouvre le magasin ?",
+  "ar": "متى يفتح المتجر؟"
  },
  {
   "tr": "pazar günleri açık mı?",
@@ -25369,7 +25607,8 @@
   "de": "Ist es sonntags geöffnet?",
   "level": "DAILY",
   "es": "¿Abre los domingos?",
-  "fr": "Est-ce ouvert le dimanche ?"
+  "fr": "Est-ce ouvert le dimanche ?",
+  "ar": "هل هو مفتوح أيام الأحد؟"
  },
  {
   "tr": "yakında süpermarket var mı?",
@@ -25377,7 +25616,8 @@
   "de": "Gibt es hier einen Supermarkt in der Nähe?",
   "level": "DAILY",
   "es": "¿Hay un supermercado cerca?",
-  "fr": "Y a-t-il un supermarché près d'ici ?"
+  "fr": "Y a-t-il un supermarché près d'ici ?",
+  "ar": "هل يوجد متجر قريب؟"
  },
  {
   "tr": "telefonumu nerede şarj edebilirim?",
@@ -25385,7 +25625,8 @@
   "de": "Wo kann ich mein Handy aufladen?",
   "level": "DAILY",
   "es": "¿Dónde puedo cargar el móvil?",
-  "fr": "Où puis-je recharger mon téléphone ?"
+  "fr": "Où puis-je recharger mon téléphone ?",
+  "ar": "أين يمكنني شحن هاتفي؟"
  },
  {
   "tr": "ücretsiz Wi-Fi var mı?",
@@ -25393,7 +25634,8 @@
   "de": "Haben Sie kostenloses WLAN?",
   "level": "DAILY",
   "es": "¿Tienen wifi gratis?",
-  "fr": "Avez-vous du wifi gratuit ?"
+  "fr": "Avez-vous du wifi gratuit ?",
+  "ar": "هل لديكم واي فاي مجاني؟"
  },
  {
   "tr": "bizim fotoğrafımızı çeker misiniz?",
@@ -25401,7 +25643,8 @@
   "de": "Könnten Sie ein Foto von uns machen?",
   "level": "DAILY",
   "es": "¿Podría hacernos una foto?",
-  "fr": "Pourriez-vous nous prendre en photo ?"
+  "fr": "Pourriez-vous nous prendre en photo ?",
+  "ar": "هل يمكنك التقاط صورة لنا؟"
  },
  {
   "tr": "sesi kısar mısın?",
@@ -25409,7 +25652,8 @@
   "de": "Kannst du die Lautstärke leiser stellen?",
   "level": "DAILY",
   "es": "¿Puedes bajar el volumen?",
-  "fr": "Peux-tu baisser le volume ?"
+  "fr": "Peux-tu baisser le volume ?",
+  "ar": "هل يمكنك خفض الصوت؟"
  },
  {
   "tr": "lütfen ışığı kapat.",
@@ -25417,7 +25661,8 @@
   "de": "Bitte mach das Licht aus.",
   "level": "DAILY",
   "es": "Por favor, apaga la luz.",
-  "fr": "Éteins la lumière, s'il te plaît."
+  "fr": "Éteins la lumière, s'il te plaît.",
+  "ar": "أطفئ النور من فضلك."
  },
  {
   "tr": "lütfen pencereyi kapat.",
@@ -25425,7 +25670,8 @@
   "de": "Bitte schließ das Fenster.",
   "level": "DAILY",
   "es": "Por favor, cierra la ventana.",
-  "fr": "Ferme la fenêtre, s'il te plaît."
+  "fr": "Ferme la fenêtre, s'il te plaît.",
+  "ar": "أغلق النافذة من فضلك."
  },
  {
   "tr": "kapıyı açar mısın?",
@@ -25433,7 +25679,8 @@
   "de": "Könntest du die Tür öffnen?",
   "level": "DAILY",
   "es": "¿Podrías abrir la puerta?",
-  "fr": "Pourrais-tu ouvrir la porte ?"
+  "fr": "Pourrais-tu ouvrir la porte ?",
+  "ar": "هل يمكنك فتح الباب؟"
  },
  {
   "tr": "telefonunu kullanabilir miyim?",
@@ -25441,7 +25688,8 @@
   "de": "Kann ich dein Handy benutzen?",
   "level": "DAILY",
   "es": "¿Puedo usar tu teléfono?",
-  "fr": "Puis-je utiliser ton téléphone ?"
+  "fr": "Puis-je utiliser ton téléphone ?",
+  "ar": "هل يمكنني استعمال هاتفك؟"
  },
  {
   "tr": "hemen dönerim.",
@@ -25449,7 +25697,8 @@
   "de": "Ich bin gleich zurück.",
   "level": "DAILY",
   "es": "Vuelvo enseguida.",
-  "fr": "Je reviens tout de suite."
+  "fr": "Je reviens tout de suite.",
+  "ar": "سأعود حالا."
  },
  {
   "tr": "gitmem lazım.",
@@ -25457,7 +25706,8 @@
   "de": "Ich muss los.",
   "level": "DAILY",
   "es": "Tengo que irme.",
-  "fr": "Je dois y aller."
+  "fr": "Je dois y aller.",
+  "ar": "علي أن أذهب."
  },
  {
   "tr": "yoldayım.",
@@ -25465,7 +25715,8 @@
   "de": "Ich bin unterwegs.",
   "level": "DAILY",
   "es": "Estoy de camino.",
-  "fr": "Je suis en route."
+  "fr": "Je suis en route.",
+  "ar": "أنا في الطريق."
  },
  {
   "tr": "evdeyim.",
@@ -25473,7 +25724,8 @@
   "de": "Ich bin zu Hause.",
   "level": "DAILY",
   "es": "Estoy en casa.",
-  "fr": "Je suis à la maison."
+  "fr": "Je suis à la maison.",
+  "ar": "أنا في البيت."
  },
  {
   "tr": "işteyim.",
@@ -25481,7 +25733,8 @@
   "de": "Ich bin auf der Arbeit.",
   "level": "DAILY",
   "es": "Estoy en el trabajo.",
-  "fr": "Je suis au travail."
+  "fr": "Je suis au travail.",
+  "ar": "أنا في العمل."
  },
  {
   "tr": "yatmaya gidiyorum.",
@@ -25489,7 +25742,8 @@
   "de": "Ich gehe ins Bett.",
   "level": "DAILY",
   "es": "Me voy a la cama.",
-  "fr": "Je vais me coucher."
+  "fr": "Je vais me coucher.",
+  "ar": "سأذهب إلى النوم."
  },
  {
   "tr": "geç uyandım.",
@@ -25497,7 +25751,8 @@
   "de": "Ich bin spät aufgewacht.",
   "level": "DAILY",
   "es": "Me levanté tarde.",
-  "fr": "Je me suis réveillé tard."
+  "fr": "Je me suis réveillé tard.",
+  "ar": "استيقظت متأخرا."
  },
  {
   "tr": "işe otobüsle gidiyorum.",
@@ -25505,7 +25760,8 @@
   "de": "Ich fahre mit dem Bus zur Arbeit.",
   "level": "DAILY",
   "es": "Voy al trabajo en autobús.",
-  "fr": "Je vais au travail en bus."
+  "fr": "Je vais au travail en bus.",
+  "ar": "أذهب إلى العمل بالحافلة."
  },
  {
   "tr": "okula yürüyerek gidiyorum.",
@@ -25513,7 +25769,8 @@
   "de": "Ich gehe zu Fuß zur Schule.",
   "level": "DAILY",
   "es": "Voy a la escuela andando.",
-  "fr": "Je vais à l'école à pied."
+  "fr": "Je vais à l'école à pied.",
+  "ar": "أذهب إلى المدرسة مشيا."
  },
  {
   "tr": "genelde yedide kalkarım.",
@@ -25521,7 +25778,8 @@
   "de": "Normalerweise stehe ich um sieben auf.",
   "level": "DAILY",
   "es": "Normalmente me levanto a las siete.",
-  "fr": "Je me lève généralement à sept heures."
+  "fr": "Je me lève généralement à sept heures.",
+  "ar": "أستيقظ عادة في السابعة."
  },
  {
   "tr": "öğle yemeğini öğlen yerim.",
@@ -25529,7 +25787,8 @@
   "de": "Ich esse mittags zu Mittag.",
   "level": "DAILY",
   "es": "Almuerzo a mediodía.",
-  "fr": "Je déjeune à midi."
+  "fr": "Je déjeune à midi.",
+  "ar": "أتناول الغداء ظهرا."
  },
  {
   "tr": "yemek yapmayı öğreniyorum.",
@@ -25537,7 +25796,8 @@
   "de": "Ich lerne kochen.",
   "level": "DAILY",
   "es": "Estoy aprendiendo a cocinar.",
-  "fr": "J'apprends à cuisiner."
+  "fr": "J'apprends à cuisiner.",
+  "ar": "أنا أتعلم الطبخ."
  },
  {
   "tr": "müzik dinlemekten hoşlanırım.",
@@ -25545,7 +25805,8 @@
   "de": "Ich höre gern Musik.",
   "level": "DAILY",
   "es": "Me gusta escuchar música.",
-  "fr": "J'aime écouter de la musique."
+  "fr": "J'aime écouter de la musique.",
+  "ar": "أستمتع بسماع الموسيقى."
  },
  {
   "tr": "hafta sonları futbol oynarım.",
@@ -25553,7 +25814,8 @@
   "de": "Am Wochenende spiele ich Fußball.",
   "level": "DAILY",
   "es": "Juego al fútbol los fines de semana.",
-  "fr": "Je joue au football le week-end."
+  "fr": "Je joue au football le week-end.",
+  "ar": "ألعب كرة القدم في نهاية الأسبوع."
  },
  {
   "tr": "uyumadan önce kitap okurum.",
@@ -25561,7 +25823,8 @@
   "de": "Ich lese vor dem Einschlafen.",
   "level": "DAILY",
   "es": "Leo antes de dormir.",
-  "fr": "Je lis avant de dormir."
+  "fr": "Je lis avant de dormir.",
+  "ar": "أقرأ قبل النوم."
  },
  {
   "tr": "bir gezi için para biriktiriyorum.",
@@ -25569,7 +25832,8 @@
   "de": "Ich spare Geld für eine Reise.",
   "level": "DAILY",
   "es": "Estoy ahorrando para un viaje.",
-  "fr": "J'économise pour un voyage."
+  "fr": "J'économise pour un voyage.",
+  "ar": "أدخر المال من أجل رحلة."
  },
  {
   "tr": "iş arıyorum.",
@@ -25577,7 +25841,8 @@
   "de": "Ich suche eine Arbeit.",
   "level": "DAILY",
   "es": "Estoy buscando trabajo.",
-  "fr": "Je cherche du travail."
+  "fr": "Je cherche du travail.",
+  "ar": "أنا أبحث عن عمل."
  },
  {
   "tr": "yeni bir iş buldum.",
@@ -25585,7 +25850,8 @@
   "de": "Ich habe eine neue Arbeit bekommen.",
   "level": "DAILY",
   "es": "Conseguí un trabajo nuevo.",
-  "fr": "J'ai trouvé un nouveau travail."
+  "fr": "J'ai trouvé un nouveau travail.",
+  "ar": "حصلت على عمل جديد."
  },
  {
   "tr": "bir sınava çalışıyorum.",
@@ -25593,7 +25859,8 @@
   "de": "Ich lerne für eine Prüfung.",
   "level": "DAILY",
   "es": "Estoy estudiando para un examen.",
-  "fr": "Je révise pour un examen."
+  "fr": "Je révise pour un examen.",
+  "ar": "أنا أذاكر للامتحان."
  },
  {
   "tr": "sınavı geçtim.",
@@ -25601,7 +25868,8 @@
   "de": "Ich habe die Prüfung bestanden.",
   "level": "DAILY",
   "es": "Aprobé el examen.",
-  "fr": "J'ai réussi l'examen."
+  "fr": "J'ai réussi l'examen.",
+  "ar": "نجحت في الامتحان."
  },
  {
   "tr": "bir molaya ihtiyacım var.",
@@ -25609,7 +25877,8 @@
   "de": "Ich brauche eine Pause.",
   "level": "DAILY",
   "es": "Necesito un descanso.",
-  "fr": "J'ai besoin d'une pause."
+  "fr": "J'ai besoin d'une pause.",
+  "ar": "أحتاج إلى استراحة."
  },
  {
   "tr": "bu gece geç saate kadar çalışmam lazım.",
@@ -25617,7 +25886,8 @@
   "de": "Ich muss heute Abend länger arbeiten.",
   "level": "DAILY",
   "es": "Esta noche tengo que trabajar hasta tarde.",
-  "fr": "Je dois travailler tard ce soir."
+  "fr": "Je dois travailler tard ce soir.",
+  "ar": "علي أن أعمل حتى وقت متأخر الليلة."
  },
  {
   "tr": "bugün iznim.",
@@ -25625,7 +25895,8 @@
   "de": "Ich habe heute frei.",
   "level": "DAILY",
   "es": "Hoy tengo el día libre.",
-  "fr": "Je suis en congé aujourd'hui."
+  "fr": "Je suis en congé aujourd'hui.",
+  "ar": "اليوم إجازتي."
  },
  {
   "tr": "tatildeyim.",
@@ -25633,7 +25904,8 @@
   "de": "Ich bin im Urlaub.",
   "level": "DAILY",
   "es": "Estoy de vacaciones.",
-  "fr": "Je suis en vacances."
+  "fr": "Je suis en vacances.",
+  "ar": "أنا في إجازة."
  },
  {
   "tr": "gelecek ay taşınıyorum.",
@@ -25641,7 +25913,8 @@
   "de": "Ich ziehe nächsten Monat um.",
   "level": "DAILY",
   "es": "Me mudo el mes que viene.",
-  "fr": "Je déménage le mois prochain."
+  "fr": "Je déménage le mois prochain.",
+  "ar": "سأنتقل الشهر القادم."
  },
  {
   "tr": "evleniyorum.",
@@ -25649,7 +25922,8 @@
   "de": "Ich heirate.",
   "level": "DAILY",
   "es": "Me voy a casar.",
-  "fr": "Je me marie."
+  "fr": "Je me marie.",
+  "ar": "سأتزوج."
  },
  {
   "tr": "bir bebek bekliyoruz.",
@@ -25657,7 +25931,8 @@
   "de": "Wir erwarten ein Baby.",
   "level": "DAILY",
   "es": "Esperamos un bebé.",
-  "fr": "Nous attendons un bébé."
+  "fr": "Nous attendons un bébé.",
+  "ar": "ننتظر مولودا."
  },
  {
   "tr": "hiçbir fikrim yok.",
@@ -25665,7 +25940,8 @@
   "de": "Ich habe keine Ahnung.",
   "level": "DAILY",
   "es": "No tengo ni idea.",
-  "fr": "Je n'en ai aucune idée."
+  "fr": "Je n'en ai aucune idée.",
+  "ar": "ليست لدي أي فكرة."
  },
  {
   "tr": "anahtarlarımı bulamıyorum.",
@@ -25673,7 +25949,8 @@
   "de": "Ich finde meine Schlüssel nicht.",
   "level": "DAILY",
   "es": "No encuentro mis llaves.",
-  "fr": "Je ne trouve pas mes clés."
+  "fr": "Je ne trouve pas mes clés.",
+  "ar": "لا أجد مفاتيحي."
  },
  {
   "tr": "seni duyamıyorum.",
@@ -25681,7 +25958,8 @@
   "de": "Ich kann dich nicht hören.",
   "level": "DAILY",
   "es": "No te oigo.",
-  "fr": "Je ne t'entends pas."
+  "fr": "Je ne t'entends pas.",
+  "ar": "لا أسمعك."
  },
  {
   "tr": "hiçbir şey göremiyorum.",
@@ -25689,7 +25967,8 @@
   "de": "Ich kann nichts sehen.",
   "level": "DAILY",
   "es": "No veo nada.",
-  "fr": "Je ne vois rien."
+  "fr": "Je ne vois rien.",
+  "ar": "لا أرى شيئا."
  },
  {
   "tr": "inanamıyorum!",
@@ -25697,7 +25976,8 @@
   "de": "Ich kann es nicht glauben!",
   "level": "DAILY",
   "es": "¡No me lo puedo creer!",
-  "fr": "Je n'arrive pas à y croire !"
+  "fr": "Je n'arrive pas à y croire !",
+  "ar": "لا أصدق!"
  },
  {
   "tr": "bir bardak su istiyorum.",
@@ -25705,7 +25985,8 @@
   "de": "Ich hätte gern ein Glas Wasser.",
   "level": "DAILY",
   "es": "Quisiera un vaso de agua.",
-  "fr": "Je voudrais un verre d'eau."
+  "fr": "Je voudrais un verre d'eau.",
+  "ar": "أريد كوب ماء."
  },
  {
   "tr": "rezervasyon yaptırmak istiyorum.",
@@ -25713,7 +25994,8 @@
   "de": "Ich möchte eine Reservierung machen.",
   "level": "DAILY",
   "es": "Quisiera hacer una reserva.",
-  "fr": "Je voudrais faire une réservation."
+  "fr": "Je voudrais faire une réservation.",
+  "ar": "أريد أن أقوم بحجز."
  },
  {
   "tr": "ödeme yapmak istiyorum.",
@@ -25721,7 +26003,8 @@
   "de": "Ich möchte bezahlen.",
   "level": "DAILY",
   "es": "Quisiera pagar.",
-  "fr": "Je voudrais payer."
+  "fr": "Je voudrais payer.",
+  "ar": "أريد أن أدفع."
  },
  {
   "tr": "bunu iade etmek istiyorum.",
@@ -25729,7 +26012,8 @@
   "de": "Ich möchte das zurückgeben.",
   "level": "DAILY",
   "es": "Quisiera devolver esto.",
-  "fr": "Je voudrais rendre ceci."
+  "fr": "Je voudrais rendre ceci.",
+  "ar": "أريد إرجاع هذا."
  },
  {
   "tr": "koltuğumu değiştirmek istiyorum.",
@@ -25737,7 +26021,8 @@
   "de": "Ich möchte meinen Platz wechseln.",
   "level": "DAILY",
   "es": "Quisiera cambiar de asiento.",
-  "fr": "Je voudrais changer de place."
+  "fr": "Je voudrais changer de place.",
+  "ar": "أريد تغيير مقعدي."
  },
  {
   "tr": "cam kenarı bir koltuk istiyorum.",
@@ -25745,7 +26030,8 @@
   "de": "Ich hätte gern einen Fensterplatz.",
   "level": "DAILY",
   "es": "Quisiera un asiento junto a la ventanilla.",
-  "fr": "Je voudrais une place côté fenêtre."
+  "fr": "Je voudrais une place côté fenêtre.",
+  "ar": "أريد مقعدا بجانب النافذة."
  },
  {
   "tr": "wi-Fi şifresi nedir?",
@@ -25753,7 +26039,8 @@
   "de": "Wie lautet das WLAN-Passwort?",
   "level": "DAILY",
   "es": "¿Cuál es la contraseña del wifi?",
-  "fr": "Quel est le mot de passe du wifi ?"
+  "fr": "Quel est le mot de passe du wifi ?",
+  "ar": "ما كلمة مرور الواي فاي؟"
  },
  {
   "tr": "bugün hava nasıl?",
@@ -25761,7 +26048,8 @@
   "de": "Wie ist das Wetter heute?",
   "level": "DAILY",
   "es": "¿Qué tiempo hace hoy?",
-  "fr": "Quel temps fait-il aujourd'hui ?"
+  "fr": "Quel temps fait-il aujourd'hui ?",
+  "ar": "كيف الطقس اليوم؟"
  },
  {
   "tr": "yarın hava nasıl olacak?",
@@ -25769,7 +26057,8 @@
   "de": "Wie ist die Wettervorhersage für morgen?",
   "level": "DAILY",
   "es": "¿Cuál es el pronóstico para mañana?",
-  "fr": "Quelle est la météo pour demain ?"
+  "fr": "Quelle est la météo pour demain ?",
+  "ar": "ما توقعات الطقس ليوم غد؟"
  },
  {
   "tr": "telefon numaran nedir?",
@@ -25777,7 +26066,8 @@
   "de": "Wie ist deine Telefonnummer?",
   "level": "DAILY",
   "es": "¿Cuál es tu número de teléfono?",
-  "fr": "Quel est ton numéro de téléphone ?"
+  "fr": "Quel est ton numéro de téléphone ?",
+  "ar": "ما رقم هاتفك؟"
  },
  {
   "tr": "adresin nedir?",
@@ -25785,7 +26075,8 @@
   "de": "Wie ist deine Adresse?",
   "level": "DAILY",
   "es": "¿Cuál es tu dirección?",
-  "fr": "Quelle est ton adresse ?"
+  "fr": "Quelle est ton adresse ?",
+  "ar": "ما عنوانك؟"
  },
  {
   "tr": "en sevdiğin yemek nedir?",
@@ -25793,7 +26084,8 @@
   "de": "Was ist dein Lieblingsessen?",
   "level": "DAILY",
   "es": "¿Cuál es tu comida favorita?",
-  "fr": "Quel est ton plat préféré ?"
+  "fr": "Quel est ton plat préféré ?",
+  "ar": "ما طعامك المفضل؟"
  },
  {
   "tr": "en sevdiğin renk nedir?",
@@ -25801,7 +26093,8 @@
   "de": "Was ist deine Lieblingsfarbe?",
   "level": "DAILY",
   "es": "¿Cuál es tu color favorito?",
-  "fr": "Quelle est ta couleur préférée ?"
+  "fr": "Quelle est ta couleur préférée ?",
+  "ar": "ما لونك المفضل؟"
  },
  {
   "tr": "ne içmek istersin?",
@@ -25809,7 +26102,8 @@
   "de": "Was möchtest du trinken?",
   "level": "DAILY",
   "es": "¿Qué quieres beber?",
-  "fr": "Que veux-tu boire ?"
+  "fr": "Que veux-tu boire ?",
+  "ar": "ماذا تحب أن تشرب؟"
  },
  {
   "tr": "ne yemek istersin?",
@@ -25817,7 +26111,8 @@
   "de": "Was möchtest du essen?",
   "level": "DAILY",
   "es": "¿Qué quieres comer?",
-  "fr": "Que veux-tu manger ?"
+  "fr": "Que veux-tu manger ?",
+  "ar": "ماذا تحب أن تأكل؟"
  },
  {
   "tr": "ne demek istiyorsun?",
@@ -25825,7 +26120,8 @@
   "de": "Was meinst du damit?",
   "level": "DAILY",
   "es": "¿Qué quieres decir?",
-  "fr": "Que veux-tu dire ?"
+  "fr": "Que veux-tu dire ?",
+  "ar": "ماذا تقصد؟"
  },
  {
   "tr": "ne sürpriz!",
@@ -25833,7 +26129,8 @@
   "de": "Was für eine Überraschung!",
   "level": "DAILY",
   "es": "¡Qué sorpresa!",
-  "fr": "Quelle surprise !"
+  "fr": "Quelle surprise !",
+  "ar": "يا لها من مفاجأة!"
  },
  {
   "tr": "ne güzel bir ev!",
@@ -25841,7 +26138,8 @@
   "de": "Was für ein schönes Haus!",
   "level": "DAILY",
   "es": "¡Qué casa tan bonita!",
-  "fr": "Quelle belle maison !"
+  "fr": "Quelle belle maison !",
+  "ar": "يا له من منزل جميل!"
  },
  {
   "tr": "tekrar hoş geldin!",
@@ -25849,7 +26147,8 @@
   "de": "Willkommen zurück!",
   "level": "DAILY",
   "es": "¡Bienvenido de nuevo!",
-  "fr": "Bon retour !"
+  "fr": "Bon retour !",
+  "ar": "مرحبا بعودتك!"
  },
  {
   "tr": "iyi yolculuklar!",
@@ -25857,7 +26156,8 @@
   "de": "Gute Reise!",
   "level": "DAILY",
   "es": "¡Buen viaje!",
-  "fr": "Bon voyage !"
+  "fr": "Bon voyage !",
+  "ar": "رحلة آمنة!"
  },
  {
   "tr": "geçmiş olsun!",
@@ -25865,7 +26165,8 @@
   "de": "Gute Besserung!",
   "level": "DAILY",
   "es": "¡Que te mejores pronto!",
-  "fr": "Bon rétablissement !"
+  "fr": "Bon rétablissement !",
+  "ar": "سلامتك!"
  },
  {
   "tr": "tatlı rüyalar!",
@@ -25873,7 +26174,8 @@
   "de": "Süße Träume!",
   "level": "DAILY",
   "es": "¡Felices sueños!",
-  "fr": "Fais de beaux rêves !"
+  "fr": "Fais de beaux rêves !",
+  "ar": "أحلاما سعيدة!"
  },
  {
   "tr": "yeni yılın kutlu olsun!",
@@ -25881,7 +26183,8 @@
   "de": "Frohes neues Jahr!",
   "level": "DAILY",
   "es": "¡Feliz Año Nuevo!",
-  "fr": "Bonne année !"
+  "fr": "Bonne année !",
+  "ar": "سنة جديدة سعيدة!"
  },
  {
   "tr": "mutlu Noeller!",
@@ -25889,7 +26192,8 @@
   "de": "Frohe Weihnachten!",
   "level": "DAILY",
   "es": "¡Feliz Navidad!",
-  "fr": "Joyeux Noël !"
+  "fr": "Joyeux Noël !",
+  "ar": "عيد ميلاد مجيد!"
  },
  {
   "tr": "iyi yolculuklar.",
@@ -25897,7 +26201,8 @@
   "de": "Gute Fahrt.",
   "level": "DAILY",
   "es": "Que tengas un buen viaje.",
-  "fr": "Fais bon voyage."
+  "fr": "Fais bon voyage.",
+  "ar": "أتمنى لك سفرا آمنا."
  },
  {
   "tr": "iyi eğlenceler!",
@@ -25905,7 +26210,8 @@
   "de": "Viel Spaß!",
   "level": "DAILY",
   "es": "¡Que te diviertas!",
-  "fr": "Amuse-toi bien !"
+  "fr": "Amuse-toi bien !",
+  "ar": "استمتع بوقتك!"
  },
  {
   "tr": "zaman ayırdığınız için teşekkürler.",
@@ -25913,7 +26219,8 @@
   "de": "Danke für Ihre Zeit.",
   "level": "DAILY",
   "es": "Gracias por su tiempo.",
-  "fr": "Merci pour votre temps."
+  "fr": "Merci pour votre temps.",
+  "ar": "شكرا على وقتك."
  },
  {
   "tr": "her şey için teşekkürler.",
@@ -25921,7 +26228,8 @@
   "de": "Danke für alles.",
   "level": "DAILY",
   "es": "Gracias por todo.",
-  "fr": "Merci pour tout."
+  "fr": "Merci pour tout.",
+  "ar": "شكرا على كل شيء."
  },
  {
   "tr": "yardımını takdir ediyorum.",
@@ -25929,7 +26237,8 @@
   "de": "Ich schätze deine Hilfe.",
   "level": "DAILY",
   "es": "Agradezco tu ayuda.",
-  "fr": "J'apprécie ton aide."
+  "fr": "J'apprécie ton aide.",
+  "ar": "أقدر مساعدتك."
  },
  {
   "tr": "seninle konuşmak güzeldi.",
@@ -25937,7 +26246,8 @@
   "de": "Es war schön, mit dir zu sprechen.",
   "level": "DAILY",
   "es": "Fue agradable hablar contigo.",
-  "fr": "C'était sympa de parler avec toi."
+  "fr": "C'était sympa de parler avec toi.",
+  "ar": "سعدت بالحديث معك."
  },
  {
   "tr": "haberleşelim.",
@@ -25945,7 +26255,8 @@
   "de": "Lass uns in Kontakt bleiben.",
   "level": "DAILY",
   "es": "Mantengámonos en contacto.",
-  "fr": "Restons en contact."
+  "fr": "Restons en contact.",
+  "ar": "فلنبق على اتصال."
  },
  {
   "tr": "inek",
@@ -42273,7 +42584,8 @@
   "de": "Du siehst heute toll aus.",
   "level": "DAILY",
   "es": "Hoy te ves genial.",
-  "fr": "Tu es superbe aujourd'hui."
+  "fr": "Tu es superbe aujourd'hui.",
+  "ar": "تبدو رائعا اليوم."
  },
  {
   "tr": "Ayakkabılarına bayıldım.",
@@ -42281,7 +42593,8 @@
   "de": "Ich liebe deine Schuhe.",
   "level": "DAILY",
   "es": "Me encantan tus zapatos.",
-  "fr": "J'adore tes chaussures."
+  "fr": "J'adore tes chaussures.",
+  "ar": "أعجبني حذاؤك كثيرا."
  },
  {
   "tr": "Kulağa ilginç geliyor.",
@@ -42289,7 +42602,8 @@
   "de": "Das klingt interessant.",
   "level": "DAILY",
   "es": "Suena interesante.",
-  "fr": "Ça a l'air intéressant."
+  "fr": "Ça a l'air intéressant.",
+  "ar": "يبدو ذلك مثيرا للاهتمام."
  },
  {
   "tr": "Hafta sonun nasıldı?",
@@ -42297,7 +42611,8 @@
   "de": "Wie war dein Wochenende?",
   "level": "DAILY",
   "es": "¿Qué tal tu fin de semana?",
-  "fr": "Comment était ton week-end ?"
+  "fr": "Comment était ton week-end ?",
+  "ar": "كيف كانت عطلة نهاية أسبوعك؟"
  },
  {
   "tr": "İyi uyudun mu?",
@@ -42305,7 +42620,8 @@
   "de": "Hast du gut geschlafen?",
   "level": "DAILY",
   "es": "¿Dormiste bien?",
-  "fr": "As-tu bien dormi ?"
+  "fr": "As-tu bien dormi ?",
+  "ar": "هل نمت جيدا؟"
  },
  {
   "tr": "Sipariş vermeye hazır mısınız?",
@@ -42313,7 +42629,8 @@
   "de": "Sind Sie bereit zu bestellen?",
   "level": "DAILY",
   "es": "¿Están listos para pedir?",
-  "fr": "Êtes-vous prêt à commander ?"
+  "fr": "Êtes-vous prêt à commander ?",
+  "ar": "هل أنتم جاهزون للطلب؟"
  },
  {
   "tr": "Bu masa boş mu?",
@@ -42321,7 +42638,8 @@
   "de": "Ist dieser Tisch frei?",
   "level": "DAILY",
   "es": "¿Está libre esta mesa?",
-  "fr": "Cette table est-elle libre ?"
+  "fr": "Cette table est-elle libre ?",
+  "ar": "هل هذه الطاولة شاغرة؟"
  },
  {
   "tr": "Biraz daha ekmek alabilir miyim?",
@@ -42329,7 +42647,8 @@
   "de": "Könnte ich noch etwas Brot haben?",
   "level": "DAILY",
   "es": "¿Podría tomar un poco más de pan?",
-  "fr": "Pourrais-je avoir encore du pain ?"
+  "fr": "Pourrais-je avoir encore du pain ?",
+  "ar": "هل يمكنني الحصول على المزيد من الخبز؟"
  },
  {
   "tr": "Bifteğimi iyi pişmiş istiyorum.",
@@ -42337,7 +42656,8 @@
   "de": "Ich hätte mein Steak gern durchgebraten.",
   "level": "DAILY",
   "es": "Quisiera mi filete bien hecho.",
-  "fr": "Je voudrais mon steak bien cuit."
+  "fr": "Je voudrais mon steak bien cuit.",
+  "ar": "أريد شريحة اللحم مطهوة جيدا."
  },
  {
   "tr": "Vejetaryen bir şey var mı?",
@@ -42345,7 +42665,8 @@
   "de": "Gibt es etwas Vegetarisches?",
   "level": "DAILY",
   "es": "¿Hay algo vegetariano?",
-  "fr": "Y a-t-il quelque chose de végétarien ?"
+  "fr": "Y a-t-il quelque chose de végétarien ?",
+  "ar": "هل يوجد طبق نباتي؟"
  },
  {
   "tr": "Bunu paket yapar mısınız lütfen?",
@@ -42353,7 +42674,8 @@
   "de": "Könnten Sie das bitte einpacken?",
   "level": "DAILY",
   "es": "¿Podría envolver esto, por favor?",
-  "fr": "Pourriez-vous emballer ceci, s'il vous plaît ?"
+  "fr": "Pourriez-vous emballer ceci, s'il vous plaît ?",
+  "ar": "هل يمكنك تغليف هذا من فضلك؟"
  },
  {
   "tr": "Ayrı hesap istiyoruz.",
@@ -42361,7 +42683,8 @@
   "de": "Wir möchten getrennt bezahlen.",
   "level": "DAILY",
   "es": "Queremos cuentas separadas.",
-  "fr": "Nous voudrions des additions séparées."
+  "fr": "Nous voudrions des additions séparées.",
+  "ar": "نريد حسابات منفصلة."
  },
  {
   "tr": "Çorba soğuk.",
@@ -42369,7 +42692,8 @@
   "de": "Die Suppe ist kalt.",
   "level": "DAILY",
   "es": "La sopa está fría.",
-  "fr": "La soupe est froide."
+  "fr": "La soupe est froide.",
+  "ar": "الحساء بارد."
  },
  {
   "tr": "Kahveyi yanıma alabilir miyim?",
@@ -42377,7 +42701,8 @@
   "de": "Kann ich einen Kaffee zum Mitnehmen haben?",
   "level": "DAILY",
   "es": "¿Me pone un café para llevar?",
-  "fr": "Puis-je avoir un café à emporter ?"
+  "fr": "Puis-je avoir un café à emporter ?",
+  "ar": "هل يمكنني أخذ القهوة معي؟"
  },
  {
   "tr": "Büyük bir latte lütfen.",
@@ -42385,7 +42710,8 @@
   "de": "Einen großen Latte, bitte.",
   "level": "DAILY",
   "es": "Un latte grande, por favor.",
-  "fr": "Un grand latte, s'il vous plaît."
+  "fr": "Un grand latte, s'il vous plaît.",
+  "ar": "لاتيه كبير من فضلك."
  },
  {
   "tr": "Şekersiz, teşekkürler.",
@@ -42393,7 +42719,8 @@
   "de": "Ohne Zucker, danke.",
   "level": "DAILY",
   "es": "Sin azúcar, gracias.",
-  "fr": "Sans sucre, merci."
+  "fr": "Sans sucre, merci.",
+  "ar": "بدون سكر، شكرا."
  },
  {
   "tr": "Pul satıyor musunuz?",
@@ -42401,7 +42728,8 @@
   "de": "Verkaufen Sie Briefmarken?",
   "level": "DAILY",
   "es": "¿Venden sellos?",
-  "fr": "Vendez-vous des timbres ?"
+  "fr": "Vendez-vous des timbres ?",
+  "ar": "هل تبيعون طوابع؟"
  },
  {
   "tr": "Bu paketi göndermek istiyorum.",
@@ -42409,7 +42737,8 @@
   "de": "Ich möchte dieses Paket verschicken.",
   "level": "DAILY",
   "es": "Quisiera enviar este paquete.",
-  "fr": "Je voudrais envoyer ce colis."
+  "fr": "Je voudrais envoyer ce colis.",
+  "ar": "أريد إرسال هذا الطرد."
  },
  {
   "tr": "Ulaşması ne kadar sürer?",
@@ -42417,7 +42746,8 @@
   "de": "Wie lange dauert es, bis es ankommt?",
   "level": "DAILY",
   "es": "¿Cuánto tardará en llegar?",
-  "fr": "Combien de temps mettra-t-il à arriver ?"
+  "fr": "Combien de temps mettra-t-il à arriver ?",
+  "ar": "كم يستغرق وصوله؟"
  },
  {
   "tr": "Bir hesap açmak istiyorum.",
@@ -42425,7 +42755,8 @@
   "de": "Ich möchte ein Konto eröffnen.",
   "level": "DAILY",
   "es": "Quisiera abrir una cuenta.",
-  "fr": "Je voudrais ouvrir un compte."
+  "fr": "Je voudrais ouvrir un compte.",
+  "ar": "أريد فتح حساب."
  },
  {
   "tr": "En yakın ATM nerede?",
@@ -42433,7 +42764,8 @@
   "de": "Wo ist der nächste Geldautomat?",
   "level": "DAILY",
   "es": "¿Dónde está el cajero más cercano?",
-  "fr": "Où est le distributeur le plus proche ?"
+  "fr": "Où est le distributeur le plus proche ?",
+  "ar": "أين أقرب صراف آلي؟"
  },
  {
   "tr": "Biraz para bozdurmak istiyorum.",
@@ -42441,7 +42773,8 @@
   "de": "Ich möchte etwas Geld wechseln.",
   "level": "DAILY",
   "es": "Quisiera cambiar algo de dinero.",
-  "fr": "Je voudrais changer de l'argent."
+  "fr": "Je voudrais changer de l'argent.",
+  "ar": "أريد صرف بعض المال."
  },
  {
   "tr": "Kartım çalışmıyor.",
@@ -42449,7 +42782,8 @@
   "de": "Meine Karte funktioniert nicht.",
   "level": "DAILY",
   "es": "Mi tarjeta no funciona.",
-  "fr": "Ma carte ne marche pas."
+  "fr": "Ma carte ne marche pas.",
+  "ar": "بطاقتي لا تعمل."
  },
  {
   "tr": "PIN kodumu unuttum.",
@@ -42457,7 +42791,8 @@
   "de": "Ich habe meine PIN vergessen.",
   "level": "DAILY",
   "es": "Olvidé mi PIN.",
-  "fr": "J'ai oublié mon code PIN."
+  "fr": "J'ai oublié mon code PIN.",
+  "ar": "نسيت رقمي السري."
  },
  {
   "tr": "İndirim alabilir miyim?",
@@ -42465,7 +42800,8 @@
   "de": "Kann ich einen Rabatt bekommen?",
   "level": "DAILY",
   "es": "¿Puede hacerme un descuento?",
-  "fr": "Puis-je avoir une réduction ?"
+  "fr": "Puis-je avoir une réduction ?",
+  "ar": "هل يمكنني الحصول على خصم؟"
  },
  {
   "tr": "Bu indirimde mi?",
@@ -42473,7 +42809,8 @@
   "de": "Ist das im Angebot?",
   "level": "DAILY",
   "es": "¿Está esto en oferta?",
-  "fr": "Est-ce en solde ?"
+  "fr": "Est-ce en solde ?",
+  "ar": "هل هذا ضمن التخفيضات؟"
  },
  {
   "tr": "Bunun mavisi var mı?",
@@ -42481,7 +42818,8 @@
   "de": "Haben Sie das in Blau?",
   "level": "DAILY",
   "es": "¿Lo tiene en azul?",
-  "fr": "Avez-vous ceci en bleu ?"
+  "fr": "Avez-vous ceci en bleu ?",
+  "ar": "هل لديكم هذا باللون الأزرق؟"
  },
  {
   "tr": "Bana olmuyor.",
@@ -42489,7 +42827,8 @@
   "de": "Es passt mir nicht.",
   "level": "DAILY",
   "es": "No me queda bien.",
-  "fr": "Ça ne me va pas."
+  "fr": "Ça ne me va pas.",
+  "ar": "ليس على مقاسي."
  },
  {
   "tr": "Bunu değiştirebilir miyim?",
@@ -42497,7 +42836,8 @@
   "de": "Kann ich das umtauschen?",
   "level": "DAILY",
   "es": "¿Puedo cambiar esto?",
-  "fr": "Puis-je échanger ceci ?"
+  "fr": "Puis-je échanger ceci ?",
+  "ar": "هل يمكنني استبدال هذا؟"
  },
  {
   "tr": "Kasa nerede?",
@@ -42505,7 +42845,8 @@
   "de": "Wo ist die Kasse?",
   "level": "DAILY",
   "es": "¿Dónde está la caja?",
-  "fr": "Où est la caisse ?"
+  "fr": "Où est la caisse ?",
+  "ar": "أين صندوق الدفع؟"
  },
  {
   "tr": "Reçeteye ihtiyacım var.",
@@ -42513,7 +42854,8 @@
   "de": "Ich brauche ein Rezept.",
   "level": "DAILY",
   "es": "Necesito una receta.",
-  "fr": "J'ai besoin d'une ordonnance."
+  "fr": "J'ai besoin d'une ordonnance.",
+  "ar": "أحتاج إلى وصفة طبية."
  },
  {
   "tr": "Günde kaç kez almalıyım?",
@@ -42521,7 +42863,8 @@
   "de": "Wie oft am Tag soll ich es nehmen?",
   "level": "DAILY",
   "es": "¿Cuántas veces al día debo tomarlo?",
-  "fr": "Combien de fois par jour dois-je le prendre ?"
+  "fr": "Combien de fois par jour dois-je le prendre ?",
+  "ar": "كم مرة في اليوم يجب أن أتناوله؟"
  },
  {
   "tr": "Öksürük için bir şeyiniz var mı?",
@@ -42529,7 +42872,8 @@
   "de": "Haben Sie etwas gegen Husten?",
   "level": "DAILY",
   "es": "¿Tiene algo para la tos?",
-  "fr": "Avez-vous quelque chose contre la toux ?"
+  "fr": "Avez-vous quelque chose contre la toux ?",
+  "ar": "هل لديك شيء للسعال؟"
  },
  {
   "tr": "Alerjim var.",
@@ -42537,7 +42881,8 @@
   "de": "Ich habe eine Allergie.",
   "level": "DAILY",
   "es": "Tengo una alergia.",
-  "fr": "J'ai une allergie."
+  "fr": "J'ai une allergie.",
+  "ar": "لدي حساسية."
  },
  {
   "tr": "Başım dönüyor.",
@@ -42545,7 +42890,8 @@
   "de": "Mir ist schwindelig.",
   "level": "DAILY",
   "es": "Me siento mareado.",
-  "fr": "J'ai le vertige."
+  "fr": "J'ai le vertige.",
+  "ar": "أشعر بالدوار."
  },
  {
   "tr": "Dişim ağrıyor.",
@@ -42553,7 +42899,8 @@
   "de": "Ich habe Zahnschmerzen.",
   "level": "DAILY",
   "es": "Me duele una muela.",
-  "fr": "J'ai mal aux dents."
+  "fr": "J'ai mal aux dents.",
+  "ar": "سني يؤلمني."
  },
  {
   "tr": "Sırtım ağrıyor.",
@@ -42561,7 +42908,8 @@
   "de": "Mein Rücken tut weh.",
   "level": "DAILY",
   "es": "Me duele la espalda.",
-  "fr": "J'ai mal au dos."
+  "fr": "J'ai mal au dos.",
+  "ar": "ظهري يؤلمني."
  },
  {
   "tr": "Ayak bileğimi burktum.",
@@ -42569,7 +42917,8 @@
   "de": "Ich habe mir den Knöchel verstaucht.",
   "level": "DAILY",
   "es": "Me torcí el tobillo.",
-  "fr": "Je me suis foulé la cheville."
+  "fr": "Je me suis foulé la cheville.",
+  "ar": "لويت كاحلي."
  },
  {
   "tr": "Uzanmam lazım.",
@@ -42577,7 +42926,8 @@
   "de": "Ich muss mich hinlegen.",
   "level": "DAILY",
   "es": "Necesito acostarme.",
-  "fr": "J'ai besoin de m'allonger."
+  "fr": "J'ai besoin de m'allonger.",
+  "ar": "أحتاج إلى الاستلقاء."
  },
  {
   "tr": "Penisiline alerjim var.",
@@ -42585,7 +42935,8 @@
   "de": "Ich bin allergisch gegen Penicillin.",
   "level": "DAILY",
   "es": "Soy alérgico a la penicilina.",
-  "fr": "Je suis allergique à la pénicilline."
+  "fr": "Je suis allergique à la pénicilline.",
+  "ar": "لدي حساسية من البنسلين."
  },
  {
   "tr": "Günde iki tablet al.",
@@ -42593,7 +42944,8 @@
   "de": "Nimm zwei Tabletten pro Tag.",
   "level": "DAILY",
   "es": "Toma dos pastillas al día.",
-  "fr": "Prends deux comprimés par jour."
+  "fr": "Prends deux comprimés par jour.",
+  "ar": "تناول قرصين في اليوم."
  },
  {
   "tr": "Ali adına rezervasyonum var.",
@@ -42601,7 +42953,8 @@
   "de": "Ich habe eine Reservierung auf den Namen Ali.",
   "level": "DAILY",
   "es": "Tengo una reserva a nombre de Ali.",
-  "fr": "J'ai une réservation au nom d'Ali."
+  "fr": "J'ai une réservation au nom d'Ali.",
+  "ar": "لدي حجز باسم علي."
  },
  {
   "tr": "Yedide uyandırma servisi alabilir miyim?",
@@ -42609,7 +42962,8 @@
   "de": "Könnte ich um sieben einen Weckruf bekommen?",
   "level": "DAILY",
   "es": "¿Podrían despertarme a las siete?",
-  "fr": "Pourrais-je avoir un réveil à sept heures ?"
+  "fr": "Pourrais-je avoir un réveil à sept heures ?",
+  "ar": "هل يمكنكم إيقاظي في السابعة؟"
  },
  {
   "tr": "Duş çalışmıyor.",
@@ -42617,7 +42971,8 @@
   "de": "Die Dusche funktioniert nicht.",
   "level": "DAILY",
   "es": "La ducha no funciona.",
-  "fr": "La douche ne marche pas."
+  "fr": "La douche ne marche pas.",
+  "ar": "الدش لا يعمل."
  },
  {
   "tr": "Bagajımı burada bırakabilir miyim?",
@@ -42625,7 +42980,8 @@
   "de": "Kann ich mein Gepäck hier lassen?",
   "level": "DAILY",
   "es": "¿Puedo dejar mi equipaje aquí?",
-  "fr": "Puis-je laisser mes bagages ici ?"
+  "fr": "Puis-je laisser mes bagages ici ?",
+  "ar": "هل يمكنني ترك أمتعتي هنا؟"
  },
  {
   "tr": "Asansör var mı?",
@@ -42633,7 +42989,8 @@
   "de": "Gibt es einen Aufzug?",
   "level": "DAILY",
   "es": "¿Hay ascensor?",
-  "fr": "Y a-t-il un ascenseur ?"
+  "fr": "Y a-t-il un ascenseur ?",
+  "ar": "هل يوجد مصعد؟"
  },
  {
   "tr": "Kahvaltı saat kaçta servis ediliyor?",
@@ -42641,7 +42998,8 @@
   "de": "Wann wird das Frühstück serviert?",
   "level": "DAILY",
   "es": "¿A qué hora se sirve el desayuno?",
-  "fr": "À quelle heure sert-on le petit-déjeuner ?"
+  "fr": "À quelle heure sert-on le petit-déjeuner ?",
+  "ar": "متى يقدم الإفطار؟"
  },
  {
   "tr": "Konaklamamı uzatmak istiyorum.",
@@ -42649,7 +43007,8 @@
   "de": "Ich möchte meinen Aufenthalt verlängern.",
   "level": "DAILY",
   "es": "Quisiera prolongar mi estancia.",
-  "fr": "Je voudrais prolonger mon séjour."
+  "fr": "Je voudrais prolonger mon séjour.",
+  "ar": "أريد تمديد إقامتي."
  },
  {
   "tr": "Bana bir taksi çağırır mısınız?",
@@ -42657,7 +43016,8 @@
   "de": "Könnten Sie mir ein Taxi rufen?",
   "level": "DAILY",
   "es": "¿Podría llamarme un taxi?",
-  "fr": "Pourriez-vous m'appeler un taxi ?"
+  "fr": "Pourriez-vous m'appeler un taxi ?",
+  "ar": "هل يمكنك أن تطلب لي سيارة أجرة؟"
  },
  {
   "tr": "Müze bugün açık mı?",
@@ -42665,7 +43025,8 @@
   "de": "Ist das Museum heute geöffnet?",
   "level": "DAILY",
   "es": "¿Está abierto el museo hoy?",
-  "fr": "Le musée est-il ouvert aujourd'hui ?"
+  "fr": "Le musée est-il ouvert aujourd'hui ?",
+  "ar": "هل المتحف مفتوح اليوم؟"
  },
  {
   "tr": "Giriş ücreti ne kadar?",
@@ -42673,7 +43034,8 @@
   "de": "Wie hoch ist der Eintrittspreis?",
   "level": "DAILY",
   "es": "¿Cuánto cuesta la entrada?",
-  "fr": "Combien coûte l'entrée ?"
+  "fr": "Combien coûte l'entrée ?",
+  "ar": "كم رسم الدخول؟"
  },
  {
   "tr": "Burada fotoğraf çekebilir miyim?",
@@ -42681,7 +43043,8 @@
   "de": "Darf ich hier fotografieren?",
   "level": "DAILY",
   "es": "¿Puedo hacer fotos aquí?",
-  "fr": "Puis-je prendre des photos ici ?"
+  "fr": "Puis-je prendre des photos ici ?",
+  "ar": "هل يمكنني التصوير هنا؟"
  },
  {
   "tr": "Nereden araba kiralayabilirim?",
@@ -42689,7 +43052,8 @@
   "de": "Wo kann ich ein Auto mieten?",
   "level": "DAILY",
   "es": "¿Dónde puedo alquilar un coche?",
-  "fr": "Où puis-je louer une voiture ?"
+  "fr": "Où puis-je louer une voiture ?",
+  "ar": "من أين يمكنني استئجار سيارة؟"
  },
  {
   "tr": "Depoyu doldurmam lazım.",
@@ -42697,7 +43061,8 @@
   "de": "Ich muss den Tank füllen.",
   "level": "DAILY",
   "es": "Necesito llenar el depósito.",
-  "fr": "Je dois faire le plein."
+  "fr": "Je dois faire le plein.",
+  "ar": "علي أن أملأ خزان الوقود."
  },
  {
   "tr": "Arabam bozuldu.",
@@ -42705,7 +43070,8 @@
   "de": "Mein Auto ist liegen geblieben.",
   "level": "DAILY",
   "es": "Mi coche se ha averiado.",
-  "fr": "Ma voiture est en panne."
+  "fr": "Ma voiture est en panne.",
+  "ar": "تعطلت سيارتي."
  },
  {
   "tr": "Lastiğim patladı.",
@@ -42713,7 +43079,8 @@
   "de": "Ich habe einen Platten.",
   "level": "DAILY",
   "es": "Tengo una rueda pinchada.",
-  "fr": "J'ai un pneu crevé."
+  "fr": "J'ai un pneu crevé.",
+  "ar": "انثقب إطار سيارتي."
  },
  {
   "tr": "Nereye park edebilirim?",
@@ -42721,7 +43088,8 @@
   "de": "Wo kann ich parken?",
   "level": "DAILY",
   "es": "¿Dónde puedo aparcar?",
-  "fr": "Où puis-je me garer ?"
+  "fr": "Où puis-je me garer ?",
+  "ar": "أين يمكنني ركن السيارة؟"
  },
  {
   "tr": "Merkeze giden otobüs bu mu?",
@@ -42729,7 +43097,8 @@
   "de": "Ist das der richtige Bus ins Zentrum?",
   "level": "DAILY",
   "es": "¿Es este el autobús correcto para el centro?",
-  "fr": "Est-ce le bon bus pour le centre ?"
+  "fr": "Est-ce le bon bus pour le centre ?",
+  "ar": "هل هذه الحافلة المتجهة إلى المركز؟"
  },
  {
   "tr": "Vardığımızda lütfen söyle.",
@@ -42737,7 +43106,8 @@
   "de": "Sag mir bitte Bescheid, wenn wir ankommen.",
   "level": "DAILY",
   "es": "Avíseme cuando lleguemos, por favor.",
-  "fr": "Dites-moi quand nous arrivons, s'il vous plaît."
+  "fr": "Dites-moi quand nous arrivons, s'il vous plaît.",
+  "ar": "من فضلك أخبرني عندما نصل."
  },
  {
   "tr": "Kaç durak var?",
@@ -42745,7 +43115,8 @@
   "de": "Wie viele Haltestellen sind es?",
   "level": "DAILY",
   "es": "¿Cuántas paradas son?",
-  "fr": "Combien d'arrêts y a-t-il ?"
+  "fr": "Combien d'arrêts y a-t-il ?",
+  "ar": "كم عدد المحطات؟"
  },
  {
   "tr": "Durağımı kaçırdım.",
@@ -42753,7 +43124,8 @@
   "de": "Ich habe meine Haltestelle verpasst.",
   "level": "DAILY",
   "es": "Me pasé de parada.",
-  "fr": "J'ai raté mon arrêt."
+  "fr": "J'ai raté mon arrêt.",
+  "ar": "فاتتني محطتي."
  },
  {
   "tr": "Bir hediye arıyorum.",
@@ -42761,7 +43133,8 @@
   "de": "Ich suche ein Geschenk.",
   "level": "DAILY",
   "es": "Busco un regalo.",
-  "fr": "Je cherche un cadeau."
+  "fr": "Je cherche un cadeau.",
+  "ar": "أنا أبحث عن هدية."
  },
  {
   "tr": "Bu bir sürpriz.",
@@ -42769,7 +43142,8 @@
   "de": "Es ist eine Überraschung.",
   "level": "DAILY",
   "es": "Es una sorpresa.",
-  "fr": "C'est une surprise."
+  "fr": "C'est une surprise.",
+  "ar": "إنها مفاجأة."
  },
  {
   "tr": "Hediye paketi yapar mısınız?",
@@ -42777,7 +43151,8 @@
   "de": "Können Sie es als Geschenk einpacken?",
   "level": "DAILY",
   "es": "¿Puede envolverlo para regalo?",
-  "fr": "Pouvez-vous en faire un paquet-cadeau ?"
+  "fr": "Pouvez-vous en faire un paquet-cadeau ?",
+  "ar": "هل يمكنك تغليفه كهدية؟"
  },
  {
   "tr": "Araba kullanmayı öğreniyorum.",
@@ -42785,7 +43160,8 @@
   "de": "Ich lerne Auto fahren.",
   "level": "DAILY",
   "es": "Estoy aprendiendo a conducir.",
-  "fr": "J'apprends à conduire."
+  "fr": "J'apprends à conduire.",
+  "ar": "أنا أتعلم قيادة السيارة."
  },
  {
   "tr": "Dokuzdan beşe kadar çalışıyorum.",
@@ -42793,7 +43169,8 @@
   "de": "Ich arbeite von neun bis fünf.",
   "level": "DAILY",
   "es": "Trabajo de nueve a cinco.",
-  "fr": "Je travaille de neuf heures à dix-sept heures."
+  "fr": "Je travaille de neuf heures à dix-sept heures.",
+  "ar": "أعمل من التاسعة إلى الخامسة."
  },
  {
   "tr": "Burada mı çalışıyorsun?",
@@ -42801,7 +43178,8 @@
   "de": "Arbeitest du hier?",
   "level": "DAILY",
   "es": "¿Trabajas aquí?",
-  "fr": "Travailles-tu ici ?"
+  "fr": "Travailles-tu ici ?",
+  "ar": "هل تعمل هنا؟"
  },
  {
   "tr": "Ben öğrenciyim.",
@@ -42809,7 +43187,8 @@
   "de": "Ich bin Student.",
   "level": "DAILY",
   "es": "Soy estudiante.",
-  "fr": "Je suis étudiant."
+  "fr": "Je suis étudiant.",
+  "ar": "أنا طالب."
  },
  {
   "tr": "Tıp okuyorum.",
@@ -42817,7 +43196,8 @@
   "de": "Ich studiere Medizin.",
   "level": "DAILY",
   "es": "Estudio medicina.",
-  "fr": "J'étudie la médecine."
+  "fr": "J'étudie la médecine.",
+  "ar": "أنا أدرس الطب."
  },
  {
   "tr": "İşten saat kaçta çıkıyorsun?",
@@ -42825,7 +43205,8 @@
   "de": "Wann hast du Feierabend?",
   "level": "DAILY",
   "es": "¿A qué hora sales del trabajo?",
-  "fr": "À quelle heure finis-tu le travail ?"
+  "fr": "À quelle heure finis-tu le travail ?",
+  "ar": "متى تنهي عملك؟"
  },
  {
   "tr": "Bir gün izin alabilir miyim?",
@@ -42833,7 +43214,8 @@
   "de": "Kann ich einen Tag freinehmen?",
   "level": "DAILY",
   "es": "¿Puedo tomarme un día libre?",
-  "fr": "Puis-je prendre un jour de congé ?"
+  "fr": "Puis-je prendre un jour de congé ?",
+  "ar": "هل يمكنني أخذ يوم إجازة؟"
  },
  {
   "tr": "Bugün yapacak çok işim var.",
@@ -42841,7 +43223,8 @@
   "de": "Ich habe heute viel zu tun.",
   "level": "DAILY",
   "es": "Tengo mucho que hacer hoy.",
-  "fr": "J'ai beaucoup à faire aujourd'hui."
+  "fr": "J'ai beaucoup à faire aujourd'hui.",
+  "ar": "لدي الكثير لأفعله اليوم."
  },
  {
   "tr": "Raporu bana gönderir misin?",
@@ -42849,7 +43232,8 @@
   "de": "Könntest du mir den Bericht schicken?",
   "level": "DAILY",
   "es": "¿Podrías enviarme el informe?",
-  "fr": "Pourrais-tu m'envoyer le rapport ?"
+  "fr": "Pourrais-tu m'envoyer le rapport ?",
+  "ar": "هل يمكنك إرسال التقرير إلي؟"
  },
  {
   "tr": "Toplantı onda başlıyor.",
@@ -42857,7 +43241,8 @@
   "de": "Die Besprechung beginnt um zehn.",
   "level": "DAILY",
   "es": "La reunión empieza a las diez.",
-  "fr": "La réunion commence à dix heures."
+  "fr": "La réunion commence à dix heures.",
+  "ar": "يبدأ الاجتماع في العاشرة."
  },
  {
   "tr": "Beş dakika geç kalacağım.",
@@ -42865,7 +43250,8 @@
   "de": "Ich komme fünf Minuten zu spät.",
   "level": "DAILY",
   "es": "Llegaré cinco minutos tarde.",
-  "fr": "J'aurai cinq minutes de retard."
+  "fr": "J'aurai cinq minutes de retard.",
+  "ar": "سأتأخر خمس دقائق."
  },
  {
   "tr": "Meslektaşımı tanıştırayım.",
@@ -42873,7 +43259,8 @@
   "de": "Lass mich meinen Kollegen vorstellen.",
   "level": "DAILY",
   "es": "Permítame presentarle a mi compañero.",
-  "fr": "Permettez-moi de vous présenter mon collègue."
+  "fr": "Permettez-moi de vous présenter mon collègue.",
+  "ar": "دعني أعرفك على زميلي."
  },
  {
   "tr": "Konuşmamız gerek.",
@@ -42881,7 +43268,8 @@
   "de": "Wir müssen reden.",
   "level": "DAILY",
   "es": "Tenemos que hablar.",
-  "fr": "Nous devons parler."
+  "fr": "Nous devons parler.",
+  "ar": "يجب أن نتحدث."
  },
  {
   "tr": "Bir dakikan var mı?",
@@ -42889,7 +43277,8 @@
   "de": "Hast du eine Minute?",
   "level": "DAILY",
   "es": "¿Tienes un minuto?",
-  "fr": "As-tu une minute ?"
+  "fr": "As-tu une minute ?",
+  "ar": "هل لديك دقيقة؟"
  },
  {
   "tr": "Hemen yaparım.",
@@ -42897,7 +43286,8 @@
   "de": "Ich mache es sofort.",
   "level": "DAILY",
   "es": "Lo hago enseguida.",
-  "fr": "Je le fais tout de suite."
+  "fr": "Je le fais tout de suite.",
+  "ar": "سأفعل ذلك فورا."
  },
  {
   "tr": "Hata için özür dilerim.",
@@ -42905,7 +43295,8 @@
   "de": "Entschuldige den Fehler.",
   "level": "DAILY",
   "es": "Perdona por el error.",
-  "fr": "Désolé pour l'erreur."
+  "fr": "Désolé pour l'erreur.",
+  "ar": "آسف على الخطأ."
  },
  {
   "tr": "Biraz daha yüksek sesle konuşur musunuz?",
@@ -42913,7 +43304,8 @@
   "de": "Könnten Sie bitte lauter sprechen?",
   "level": "DAILY",
   "es": "¿Podría hablar más alto, por favor?",
-  "fr": "Pourriez-vous parler plus fort, s'il vous plaît ?"
+  "fr": "Pourriez-vous parler plus fort, s'il vous plaît ?",
+  "ar": "هل يمكنك رفع صوتك قليلا من فضلك؟"
  },
  {
   "tr": "Adını anlayamadım.",
@@ -42921,7 +43313,8 @@
   "de": "Ich habe deinen Namen nicht verstanden.",
   "level": "DAILY",
   "es": "No he entendido tu nombre.",
-  "fr": "Je n'ai pas compris ton nom."
+  "fr": "Je n'ai pas compris ton nom.",
+  "ar": "لم ألتقط اسمك."
  },
  {
   "tr": "Bunu nasıl yazıyorsun?",
@@ -42929,7 +43322,8 @@
   "de": "Wie schreibt man das?",
   "level": "DAILY",
   "es": "¿Cómo se escribe eso?",
-  "fr": "Comment ça s'écrit ?"
+  "fr": "Comment ça s'écrit ?",
+  "ar": "كيف تتهجى هذا؟"
  },
  {
   "tr": "Bu neyin kısaltması?",
@@ -42937,7 +43331,8 @@
   "de": "Wofür steht das?",
   "level": "DAILY",
   "es": "¿Qué significan las siglas?",
-  "fr": "Que signifie cette abréviation ?"
+  "fr": "Que signifie cette abréviation ?",
+  "ar": "ماذا يعني هذا الاختصار؟"
  },
  {
   "tr": "Bana bir örnek verebilir misin?",
@@ -42945,7 +43340,8 @@
   "de": "Kannst du mir ein Beispiel geben?",
   "level": "DAILY",
   "es": "¿Puedes darme un ejemplo?",
-  "fr": "Peux-tu me donner un exemple ?"
+  "fr": "Peux-tu me donner un exemple ?",
+  "ar": "هل يمكنك إعطائي مثالا؟"
  },
  {
   "tr": "Bunda iyi değilim.",
@@ -42953,7 +43349,8 @@
   "de": "Ich bin nicht gut darin.",
   "level": "DAILY",
   "es": "No se me da bien.",
-  "fr": "Je ne suis pas doué pour ça."
+  "fr": "Je ne suis pas doué pour ça.",
+  "ar": "لست بارعا في ذلك."
  },
  {
   "tr": "Evde kalmayı tercih ederim.",
@@ -42961,7 +43358,8 @@
   "de": "Ich bleibe lieber zu Hause.",
   "level": "DAILY",
   "es": "Prefiero quedarme en casa.",
-  "fr": "Je préfère rester à la maison."
+  "fr": "Je préfère rester à la maison.",
+  "ar": "أفضل البقاء في البيت."
  },
  {
   "tr": "Çok isterdim ama gelemem.",
@@ -42969,7 +43367,8 @@
   "de": "Ich würde gern, aber ich kann nicht.",
   "level": "DAILY",
   "es": "Me encantaría, pero no puedo.",
-  "fr": "Je voudrais bien, mais je ne peux pas."
+  "fr": "Je voudrais bien, mais je ne peux pas.",
+  "ar": "كنت أود ذلك، لكني لا أستطيع."
  },
  {
   "tr": "Bu iyi bir nokta.",
@@ -42977,7 +43376,8 @@
   "de": "Das ist ein guter Punkt.",
   "level": "DAILY",
   "es": "Es un buen argumento.",
-  "fr": "C'est un bon point."
+  "fr": "C'est un bon point.",
+  "ar": "هذه نقطة وجيهة."
  },
  {
   "tr": "Ne demek istediğini anlıyorum.",
@@ -42985,7 +43385,8 @@
   "de": "Ich verstehe deinen Standpunkt.",
   "level": "DAILY",
   "es": "Entiendo tu punto de vista.",
-  "fr": "Je comprends ton point de vue."
+  "fr": "Je comprends ton point de vue.",
+  "ar": "أفهم ما تقصد."
  },
  {
   "tr": "Farklı düşündüğümüzü kabul edelim.",
@@ -42993,7 +43394,8 @@
   "de": "Lass uns uns darauf einigen, uneinig zu sein.",
   "level": "DAILY",
   "es": "Aceptemos que pensamos diferente.",
-  "fr": "Convenons que nous ne sommes pas d'accord."
+  "fr": "Convenons que nous ne sommes pas d'accord.",
+  "ar": "لنتفق على أننا مختلفان."
  },
  {
   "tr": "Başka seçeneğim yok.",
@@ -43001,7 +43403,8 @@
   "de": "Ich habe keine Wahl.",
   "level": "DAILY",
   "es": "No tengo otra opción.",
-  "fr": "Je n'ai pas le choix."
+  "fr": "Je n'ai pas le choix.",
+  "ar": "ليس لدي خيار آخر."
  },
  {
   "tr": "Denemeye değer.",
@@ -43009,7 +43412,8 @@
   "de": "Es ist einen Versuch wert.",
   "level": "DAILY",
   "es": "Vale la pena intentarlo.",
-  "fr": "Ça vaut le coup d'essayer."
+  "fr": "Ça vaut le coup d'essayer.",
+  "ar": "يستحق المحاولة."
  },
  {
   "tr": "Uzun bir hikâye.",
@@ -43017,7 +43421,8 @@
   "de": "Das ist eine lange Geschichte.",
   "level": "DAILY",
   "es": "Es una larga historia.",
-  "fr": "C'est une longue histoire."
+  "fr": "C'est une longue histoire.",
+  "ar": "إنها قصة طويلة."
  },
  {
   "tr": "Dürüst olmak gerekirse yorgunum.",
@@ -43025,7 +43430,8 @@
   "de": "Ehrlich gesagt bin ich müde.",
   "level": "DAILY",
   "es": "Para ser sincero, estoy cansado.",
-  "fr": "Pour être honnête, je suis fatigué."
+  "fr": "Pour être honnête, je suis fatigué.",
+  "ar": "بصراحة، أنا متعب."
  },
  {
   "tr": "Bu arada Ali nerede?",
@@ -43033,7 +43439,8 @@
   "de": "Übrigens, wo ist Ali?",
   "level": "DAILY",
   "es": "Por cierto, ¿dónde está Ali?",
-  "fr": "Au fait, où est Ali ?"
+  "fr": "Au fait, où est Ali ?",
+  "ar": "بالمناسبة، أين علي؟"
  },
  {
   "tr": "Bildiğim kadarıyla kapalı.",
@@ -43041,7 +43448,8 @@
   "de": "Soweit ich weiß, ist es geschlossen.",
   "level": "DAILY",
   "es": "Que yo sepa, está cerrado.",
-  "fr": "À ma connaissance, c'est fermé."
+  "fr": "À ma connaissance, c'est fermé.",
+  "ar": "على حد علمي، إنه مغلق."
  },
  {
   "tr": "Hava durumuna bağlı.",
@@ -43049,7 +43457,8 @@
   "de": "Es hängt vom Wetter ab.",
   "level": "DAILY",
   "es": "Depende del tiempo.",
-  "fr": "Ça dépend de la météo."
+  "fr": "Ça dépend de la météo.",
+  "ar": "يتوقف ذلك على الطقس."
  },
  {
   "tr": "Er ya da geç olacak.",
@@ -43057,7 +43466,8 @@
   "de": "Früher oder später wird es passieren.",
   "level": "DAILY",
   "es": "Tarde o temprano ocurrirá.",
-  "fr": "Tôt ou tard, cela arrivera."
+  "fr": "Tôt ou tard, cela arrivera.",
+  "ar": "سيحدث ذلك عاجلا أم آجلا."
  },
  {
   "tr": "Basit tut.",
@@ -43065,7 +43475,8 @@
   "de": "Halte es einfach.",
   "level": "DAILY",
   "es": "Hazlo sencillo.",
-  "fr": "Reste simple."
+  "fr": "Reste simple.",
+  "ar": "اجعل الأمر بسيطا."
  },
  {
   "tr": "Acele etme.",
@@ -43073,7 +43484,8 @@
   "de": "Lass dir Zeit.",
   "level": "DAILY",
   "es": "Tómate tu tiempo.",
-  "fr": "Prends ton temps."
+  "fr": "Prends ton temps.",
+  "ar": "خذ وقتك."
  },
  {
   "tr": "Rahatına bak.",
@@ -43081,7 +43493,8 @@
   "de": "Mach es dir bequem.",
   "level": "DAILY",
   "es": "Ponte cómodo.",
-  "fr": "Mets-toi à l'aise."
+  "fr": "Mets-toi à l'aise.",
+  "ar": "خذ راحتك."
  },
  {
   "tr": "İstediğin şeyi al.",
@@ -43089,7 +43502,8 @@
   "de": "Bedien dich ruhig.",
   "level": "DAILY",
   "es": "Sírvete lo que quieras.",
-  "fr": "Sers-toi comme tu veux."
+  "fr": "Sers-toi comme tu veux.",
+  "ar": "خذ ما تشاء."
  },
  {
   "tr": "Lafı bile olmaz.",
@@ -43097,7 +43511,8 @@
   "de": "Keine Ursache.",
   "level": "DAILY",
   "es": "No hay de qué.",
-  "fr": "Ne m'en parle pas."
+  "fr": "Ne m'en parle pas.",
+  "ar": "لا شكر على واجب."
  },
  {
   "tr": "Benim için zevkti.",
@@ -43105,7 +43520,8 @@
   "de": "Mit Vergnügen.",
   "level": "DAILY",
   "es": "Un placer.",
-  "fr": "Avec plaisir."
+  "fr": "Avec plaisir.",
+  "ar": "بكل سرور."
  },
  {
   "tr": "Rahatsız ettiğim için özür dilerim.",
@@ -43113,7 +43529,8 @@
   "de": "Entschuldige die Störung.",
   "level": "DAILY",
   "es": "Perdona la molestia.",
-  "fr": "Désolé de vous déranger."
+  "fr": "Désolé de vous déranger.",
+  "ar": "آسف على الإزعاج."
  },
  {
   "tr": "Affedersiniz, burası dolu mu?",
@@ -43121,7 +43538,8 @@
   "de": "Entschuldigung, ist hier besetzt?",
   "level": "DAILY",
   "es": "Disculpe, ¿está ocupado este asiento?",
-  "fr": "Excusez-moi, cette place est-elle prise ?"
+  "fr": "Excusez-moi, cette place est-elle prise ?",
+  "ar": "عفوا، هل يجلس أحد هنا؟"
  },
  {
   "tr": "Pardon, sizi görmedim.",
@@ -43129,7 +43547,8 @@
   "de": "Verzeihung, ich habe Sie nicht gesehen.",
   "level": "DAILY",
   "es": "Perdone, no la vi.",
-  "fr": "Pardon, je ne vous ai pas vu."
+  "fr": "Pardon, je ne vous ai pas vu.",
+  "ar": "معذرة، لم أرك."
  },
  {
   "tr": "Pardon, burada yeniyim.",
@@ -43137,7 +43556,8 @@
   "de": "Entschuldigung, ich bin neu hier.",
   "level": "DAILY",
   "es": "Perdón, soy nuevo aquí.",
-  "fr": "Désolé, je suis nouveau ici."
+  "fr": "Désolé, je suis nouveau ici.",
+  "ar": "عذرا، أنا جديد هنا."
  },
  {
   "tr": "Bir toplantı için buradayım.",
@@ -43145,7 +43565,8 @@
   "de": "Ich bin wegen einer Besprechung hier.",
   "level": "DAILY",
   "es": "Estoy aquí por una reunión.",
-  "fr": "Je suis ici pour une réunion."
+  "fr": "Je suis ici pour une réunion.",
+  "ar": "أنا هنا من أجل اجتماع."
  },
  {
   "tr": "Lütfen burada bekleyin.",
@@ -43153,7 +43574,8 @@
   "de": "Bitte warten Sie hier.",
   "level": "DAILY",
   "es": "Espere aquí, por favor.",
-  "fr": "Veuillez attendre ici."
+  "fr": "Veuillez attendre ici.",
+  "ar": "انتظر هنا من فضلك."
  },
  {
   "tr": "Uzun sürmez.",
@@ -43161,7 +43583,8 @@
   "de": "Es dauert nicht lange.",
   "level": "DAILY",
   "es": "No tardará mucho.",
-  "fr": "Ça ne sera pas long."
+  "fr": "Ça ne sera pas long.",
+  "ar": "لن يستغرق الأمر طويلا."
  },
  {
   "tr": "Bugün hava güzel.",
@@ -43169,7 +43592,8 @@
   "de": "Das Wetter ist heute schön.",
   "level": "DAILY",
   "es": "Hoy hace buen tiempo.",
-  "fr": "Il fait beau aujourd'hui."
+  "fr": "Il fait beau aujourd'hui.",
+  "ar": "الطقس جميل اليوم."
  },
  {
   "tr": "Yağmur yağacak gibi.",
@@ -43177,7 +43601,8 @@
   "de": "Es sieht nach Regen aus.",
   "level": "DAILY",
   "es": "Parece que va a llover.",
-  "fr": "On dirait qu'il va pleuvoir."
+  "fr": "On dirait qu'il va pleuvoir.",
+  "ar": "يبدو أنها ستمطر."
  },
  {
   "tr": "Dışarısı buz gibi.",
@@ -43185,7 +43610,8 @@
   "de": "Draußen ist es eiskalt.",
   "level": "DAILY",
   "es": "Fuera hace un frío helador.",
-  "fr": "Il gèle dehors."
+  "fr": "Il gèle dehors.",
+  "ar": "الجو قارس في الخارج."
  },
  {
   "tr": "Ne güzel bir gün batımı!",
@@ -43193,7 +43619,8 @@
   "de": "Was für ein schöner Sonnenuntergang!",
   "level": "DAILY",
   "es": "¡Qué atardecer tan bonito!",
-  "fr": "Quel beau coucher de soleil !"
+  "fr": "Quel beau coucher de soleil !",
+  "ar": "يا له من غروب جميل!"
  },
  {
   "tr": "Hobilerin var mı?",
@@ -43201,7 +43628,8 @@
   "de": "Hast du Hobbys?",
   "level": "DAILY",
   "es": "¿Tienes algún pasatiempo?",
-  "fr": "As-tu des loisirs ?"
+  "fr": "As-tu des loisirs ?",
+  "ar": "هل لديك هوايات؟"
  },
  {
   "tr": "Spor yapıyor musun?",
@@ -43209,7 +43637,8 @@
   "de": "Treibst du Sport?",
   "level": "DAILY",
   "es": "¿Practicas algún deporte?",
-  "fr": "Fais-tu du sport ?"
+  "fr": "Fais-tu du sport ?",
+  "ar": "هل تمارس الرياضة؟"
  },
  {
   "tr": "Ne tür filmleri seversin?",
@@ -43217,7 +43646,8 @@
   "de": "Welche Art von Filmen magst du?",
   "level": "DAILY",
   "es": "¿Qué tipo de películas te gustan?",
-  "fr": "Quel genre de films aimes-tu ?"
+  "fr": "Quel genre de films aimes-tu ?",
+  "ar": "أي نوع من الأفلام تحب؟"
  },
  {
   "tr": "Son zamanlarda iyi bir film izledin mi?",
@@ -43225,7 +43655,8 @@
   "de": "Hast du in letzter Zeit gute Filme gesehen?",
   "level": "DAILY",
   "es": "¿Has visto alguna buena película últimamente?",
-  "fr": "As-tu vu de bons films dernièrement ?"
+  "fr": "As-tu vu de bons films dernièrement ?",
+  "ar": "هل شاهدت فيلما جيدا مؤخرا؟"
  },
  {
   "tr": "Bu günlerde ne okuyorsun?",
@@ -43233,7 +43664,8 @@
   "de": "Was liest du dieser Tage?",
   "level": "DAILY",
   "es": "¿Qué estás leyendo estos días?",
-  "fr": "Que lis-tu ces jours-ci ?"
+  "fr": "Que lis-tu ces jours-ci ?",
+  "ar": "ماذا تقرأ هذه الأيام؟"
  },
  {
   "tr": "Hadi yürüyüşe çıkalım.",
@@ -43241,7 +43673,8 @@
   "de": "Lass uns spazieren gehen.",
   "level": "DAILY",
   "es": "Vamos a dar un paseo.",
-  "fr": "Allons nous promener."
+  "fr": "Allons nous promener.",
+  "ar": "هيا نتمشى."
  },
  {
   "tr": "Kahve içmek ister misin?",
@@ -43249,7 +43682,8 @@
   "de": "Hast du Lust auf einen Kaffee?",
   "level": "DAILY",
   "es": "¿Quieres tomar un café?",
-  "fr": "Tu veux prendre un café ?"
+  "fr": "Tu veux prendre un café ?",
+  "ar": "هل تود شرب القهوة؟"
  },
  {
   "tr": "İstasyonda buluşalım mı?",
@@ -43257,7 +43691,8 @@
   "de": "Treffen wir uns am Bahnhof?",
   "level": "DAILY",
   "es": "¿Quedamos en la estación?",
-  "fr": "On se retrouve à la gare ?"
+  "fr": "On se retrouve à la gare ?",
+  "ar": "هل نلتقي في المحطة؟"
  },
  {
   "tr": "Beni alabilir misin?",
@@ -43265,7 +43700,8 @@
   "de": "Kannst du mich abholen?",
   "level": "DAILY",
   "es": "¿Puedes venir a recogerme?",
-  "fr": "Peux-tu venir me chercher ?"
+  "fr": "Peux-tu venir me chercher ?",
+  "ar": "هل يمكنك أن تقلني؟"
  },
  {
   "tr": "Beni bıraktığın için teşekkürler.",
@@ -43273,7 +43709,8 @@
   "de": "Danke fürs Mitnehmen.",
   "level": "DAILY",
   "es": "Gracias por llevarme.",
-  "fr": "Merci de m'avoir déposé."
+  "fr": "Merci de m'avoir déposé.",
+  "ar": "شكرا على التوصيلة."
  },
  {
   "tr": "Bunu nereden aldın?",
@@ -43281,7 +43718,8 @@
   "de": "Wo hast du das gekauft?",
   "level": "DAILY",
   "es": "¿Dónde lo compraste?",
-  "fr": "Où l'as-tu acheté ?"
+  "fr": "Où l'as-tu acheté ?",
+  "ar": "من أين اشتريته؟"
  },
  {
   "tr": "Ne zamandır burada yaşıyorsun?",
@@ -43289,7 +43727,8 @@
   "de": "Wie lange wohnst du schon hier?",
   "level": "DAILY",
   "es": "¿Cuánto tiempo llevas viviendo aquí?",
-  "fr": "Depuis combien de temps habites-tu ici ?"
+  "fr": "Depuis combien de temps habites-tu ici ?",
+  "ar": "منذ متى وأنت تعيش هنا؟"
  },
  {
   "tr": "Burada yaşamayı seviyor musun?",
@@ -43297,7 +43736,8 @@
   "de": "Wohnst du gern hier?",
   "level": "DAILY",
   "es": "¿Te gusta vivir aquí?",
-  "fr": "Aimes-tu habiter ici ?"
+  "fr": "Aimes-tu habiter ici ?",
+  "ar": "هل تحب العيش هنا؟"
  },
  {
   "tr": "Oraya gitmenin en iyi yolu nedir?",
@@ -43305,7 +43745,8 @@
   "de": "Was ist der beste Weg dorthin?",
   "level": "DAILY",
   "es": "¿Cuál es la mejor forma de llegar allí?",
-  "fr": "Quelle est la meilleure façon d'y aller ?"
+  "fr": "Quelle est la meilleure façon d'y aller ?",
+  "ar": "ما أفضل طريقة للوصول إلى هناك؟"
  },
  {
   "tr": "Bana haritada gösterebilir misin?",
@@ -43313,7 +43754,8 @@
   "de": "Kannst du es mir auf der Karte zeigen?",
   "level": "DAILY",
   "es": "¿Puedes mostrármelo en el mapa?",
-  "fr": "Peux-tu me le montrer sur la carte ?"
+  "fr": "Peux-tu me le montrer sur la carte ?",
+  "ar": "هل يمكنك أن تريني على الخريطة؟"
  },
  {
   "tr": "Sanırım kayboldum.",
@@ -43321,7 +43763,8 @@
   "de": "Ich glaube, ich habe mich verlaufen.",
   "level": "DAILY",
   "es": "Creo que me he perdido.",
-  "fr": "Je crois que je suis perdu."
+  "fr": "Je crois que je suis perdu.",
+  "ar": "أظن أنني تهت."
  },
  {
   "tr": "Burası geceleri güvenli mi?",
@@ -43329,7 +43772,8 @@
   "de": "Ist es hier nachts sicher?",
   "level": "DAILY",
   "es": "¿Es seguro aquí de noche?",
-  "fr": "Est-ce sûr ici la nuit ?"
+  "fr": "Est-ce sûr ici la nuit ?",
+  "ar": "هل المكان آمن هنا ليلا؟"
  },
  {
   "tr": "Kredi kartı kabul ediyor musunuz?",
@@ -43337,7 +43781,8 @@
   "de": "Akzeptieren Sie Kreditkarten?",
   "level": "DAILY",
   "es": "¿Aceptan tarjetas de crédito?",
-  "fr": "Acceptez-vous les cartes de crédit ?"
+  "fr": "Acceptez-vous les cartes de crédit ?",
+  "ar": "هل تقبلون بطاقات الائتمان؟"
  },
  {
   "tr": "Fiş alabilir miyim?",
@@ -43345,7 +43790,8 @@
   "de": "Könnte ich eine Quittung bekommen?",
   "level": "DAILY",
   "es": "¿Podría darme un recibo?",
-  "fr": "Pourrais-je avoir un reçu ?"
+  "fr": "Pourrais-je avoir un reçu ?",
+  "ar": "هل يمكنني أخذ إيصال؟"
  },
  {
   "tr": "Lütfen üstü kalsın.",
@@ -43353,7 +43799,8 @@
   "de": "Bitte behalten Sie das Restgeld.",
   "level": "DAILY",
   "es": "Quédese con el cambio, por favor.",
-  "fr": "Gardez la monnaie, s'il vous plaît."
+  "fr": "Gardez la monnaie, s'il vous plaît.",
+  "ar": "تفضل، احتفظ بالباقي."
  },
  {
   "tr": "Bunu ben ödeyeceğim.",
@@ -43361,7 +43808,8 @@
   "de": "Ich bezahle das.",
   "level": "DAILY",
   "es": "Pagaré esto yo.",
-  "fr": "Je paie ça."
+  "fr": "Je paie ça.",
+  "ar": "سأدفع ثمن هذا."
  },
  {
   "tr": "Benden olsun.",
@@ -43369,7 +43817,8 @@
   "de": "Das geht auf mich.",
   "level": "DAILY",
   "es": "Invito yo.",
-  "fr": "C'est pour moi."
+  "fr": "C'est pour moi.",
+  "ar": "هذا على حسابي."
  },
  {
   "tr": "Hesabı bölüşelim.",
@@ -43377,7 +43826,8 @@
   "de": "Lass uns die Rechnung teilen.",
   "level": "DAILY",
   "es": "Dividamos la cuenta.",
-  "fr": "Partageons l'addition."
+  "fr": "Partageons l'addition.",
+  "ar": "لنقتسم الحساب."
  },
  {
   "tr": "Bu çok fazla.",
@@ -43385,7 +43835,8 @@
   "de": "Das ist zu viel.",
   "level": "DAILY",
   "es": "Es demasiado.",
-  "fr": "C'est trop."
+  "fr": "C'est trop.",
+  "ar": "هذا كثير جدا."
  },
  {
   "tr": "Fiyat pazarlığa açık mı?",
@@ -43393,7 +43844,8 @@
   "de": "Ist der Preis verhandelbar?",
   "level": "DAILY",
   "es": "¿Es negociable el precio?",
-  "fr": "Le prix est-il négociable ?"
+  "fr": "Le prix est-il négociable ?",
+  "ar": "هل السعر قابل للتفاوض؟"
  },
  {
   "tr": "Düşüneceğim.",
@@ -43401,7 +43853,8 @@
   "de": "Ich überlege es mir.",
   "level": "DAILY",
   "es": "Lo pensaré.",
-  "fr": "Je vais y réfléchir."
+  "fr": "Je vais y réfléchir.",
+  "ar": "سأفكر في الأمر."
  },
  {
   "tr": "İkisini alacağım.",
@@ -43409,7 +43862,8 @@
   "de": "Ich nehme zwei davon.",
   "level": "DAILY",
   "es": "Me llevo dos.",
-  "fr": "J'en prends deux."
+  "fr": "J'en prends deux.",
+  "ar": "سآخذ اثنين منه."
  },
  {
   "tr": "Hepsi bu, teşekkürler.",
@@ -43417,7 +43871,8 @@
   "de": "Das ist alles, danke.",
   "level": "DAILY",
   "es": "Eso es todo, gracias.",
-  "fr": "C'est tout, merci."
+  "fr": "C'est tout, merci.",
+  "ar": "هذا كل شيء، شكرا."
  },
  {
   "tr": "Bunu benim için tutar mısın?",
