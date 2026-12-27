@@ -81,7 +81,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         {st.langs.slice(1).map((l) => (
           <Text key={l} style={[h.heroLine, { color: langColor(st, l) }]}>{w ? tx(w, l) : ''}</Text>
         ))}
-        {w ? <View style={{ marginTop: 12, alignSelf: 'flex-start' }}><SpeakButton size={40} onPress={() => speakAll(st.langs.map((l) => ({ text: tx(w, l), lang: l })))} /></View> : null}
+        {w ? <View style={h.heroSpeak}><SpeakButton size={38} onPress={() => speakAll(st.langs.map((l) => ({ text: tx(w, l), lang: l })))} /></View> : null}
         {st.showExamples && w && exampleFor(w) ? (
           <View style={h.heroExamples}>
             {exampleLangs(st.langs, exampleFor(w)!).map((l) => (
@@ -198,7 +198,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
 }
 
 const h = StyleSheet.create({
-  heroEmoji: { position: 'absolute', right: 18, bottom: 8, fontSize: 64, opacity: 0.9 },
+  heroEmoji: { position: 'absolute', right: 18, bottom: 8, fontSize: 44, opacity: 0.9 },
   warn: { backgroundColor: 'rgba(255,170,0,0.16)', borderWidth: 1, borderColor: 'rgba(255,190,60,0.5)', borderRadius: 20, padding: 14, marginBottom: 14 },
   warnTitle: { color: '#fff', fontSize: 15, fontWeight: '800' },
   warnText: { color: 'rgba(255,255,255,0.88)', fontSize: 13, marginTop: 4, lineHeight: 19 },
@@ -219,16 +219,17 @@ const h = StyleSheet.create({
   proCard: { borderRadius: 22, padding: 18, marginBottom: 14 },
   proTitle: { color: '#fff', fontSize: 17, fontWeight: '800' },
   proText: { color: 'rgba(255,255,255,0.92)', fontSize: 13, marginTop: 4, lineHeight: 19 },
-  hero: { borderRadius: 32, padding: 26, marginBottom: 16, minHeight: 190, overflow: 'hidden', elevation: 10, shadowColor: '#000', shadowOpacity: 0.3, shadowRadius: 20, shadowOffset: { width: 0, height: 10 } },
+  heroSpeak: { position: 'absolute', top: 10, right: 12 },
+  hero: { borderRadius: 24, padding: 16, marginBottom: 12, overflow: 'hidden', elevation: 10, shadowColor: '#000', shadowOpacity: 0.3, shadowRadius: 20, shadowOffset: { width: 0, height: 10 } },
   heroOrb: { position: 'absolute', width: 220, height: 220, borderRadius: 110, backgroundColor: 'rgba(255,255,255,0.14)', top: -70, right: -60 },
   heroOrb2: { position: 'absolute', width: 140, height: 140, borderRadius: 70, backgroundColor: 'rgba(255,255,255,0.08)', bottom: -50, left: -30 },
   heroChip: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', backgroundColor: 'rgba(0,0,0,0.22)', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, gap: 6 },
   heroDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: '#fff' },
   heroLabel: { color: 'rgba(255,255,255,0.95)', fontSize: 11, letterSpacing: 1.5, fontWeight: '800' },
-  heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 46, fontWeight: '900', marginTop: 14, letterSpacing: -0.5 },
-  heroLine: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 24, fontWeight: '700', marginTop: 4 },
-  heroExamples: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.3)', marginTop: 12, paddingTop: 10, gap: 4 },
-  heroExample: { fontStyle: 'italic', fontWeight: '600', fontSize: 15, lineHeight: 21, textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 4 },
+  heroMain: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 30, fontWeight: '900', marginTop: 8, letterSpacing: -0.5 },
+  heroLine: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 6, textShadowOffset: { width: 0, height: 2 }, fontSize: 18, fontWeight: '700', marginTop: 2 },
+  heroExamples: { borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.3)', marginTop: 8, paddingTop: 6, gap: 2 },
+  heroExample: { fontStyle: 'italic', fontWeight: '600', fontSize: 13, lineHeight: 18, textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 4 },
   rowBetween: { flexDirection: 'row', alignItems: 'center' },
   rowTitle: { color: C.text, fontSize: 16, fontWeight: '700' },
   rowHint: { color: C.muted, fontSize: 13, marginTop: 3, lineHeight: 18 },
