@@ -1,0 +1,130 @@
+9514|pedir una cita|inviter à sortir|يدعو لموعد غرامي
+9515|apagar de un soplo|souffler pour éteindre|يطفئ بالنفخ
+9516|pasarse|passer voir|يمر على
+9517|desprenderse|se détacher|ينفك
+9518|venga, vamos|allez|هيا
+9519|trocear|découper en morceaux|يقطع
+9520|llenar hasta arriba|remplir jusqu'au bord|يملأ تماما
+9521|progresar|prendre de l'avance|يتقدم في حياته
+9522|agacharse, bajar|se baisser|ينخفض
+9523|rondar|traîner dans le coin|يتسكع
+9524|dirigirse a|se diriger vers|يتوجه نحو
+9525|sumarse|se joindre à|ينضم إلى
+9526|echar|mettre à la porte|يطرد
+9527|llamar a la puerta|frapper à la porte|يقرع الباب
+9528|depositar|déposer au sol|يطرح
+9529|omitir|laisser de côté|يستثني
+9530|iluminarse|s'illuminer|يضيء
+9531|vivir de|vivre de|يعيش على
+9532|estar a la altura|être à la hauteur|يكون عند حسن الظن
+9533|cuidar de|prendre soin de|يرعى
+9534|mirar atrás|regarder en arrière|ينظر إلى الوراء
+9535|echar un repaso|jeter un œil sur|يتفقد
+9536|revisar|examiner en détail|يطالع
+9537|abrirse|s'ouvrir, se confier|يفضفض
+9538|meterse con|s'en prendre à|يتحرش بـ
+9539|recoger|ramasser, aller prendre|يلتقط، يقل
+9540|seguir el juego|jouer le jeu|يساير
+9541|detenerse (vehículo)|s'arrêter (véhicule)|تتوقف السيارة
+9542|devolver a su sitio|remettre à sa place|يعيد إلى مكانه
+9543|montar|assembler|يركب الأجزاء
+9544|correr tras|courir après|يجري وراء
+9545|calar a alguien|voir clair dans le jeu|يكشف خداعه
+9546|devolver (por correo)|renvoyer|يرجع الشيء
+9547|apartar|mettre de côté|يدخر جانبا
+9548|dormir hasta tarde|faire la grasse matinée|ينام حتى وقت متأخر
+9549|escabullirse|s'éclipser|ينسل
+9550|intervenir|intervenir|يتدخل
+9551|redoblar|intensifier|يكثف
+9552|pasar un momento|passer en vitesse|يمر سريعا
+9553|anotar|prendre en note|يسجل كتابة
+9554|hablarlo|discuter à fond|يتشاور
+9555|tirar|jeter à la poubelle|يرمي في القمامة
+9556|amarrar|ficeler|يقيد
+9557|rechazar en la puerta|refouler|يصرف
+9558|dar media vuelta|rebrousser chemin|يعود أدراجه
+9559|velar por|veiller sur|يسهر على
+9560|acabar (siendo)|finir par|ينتهي به الأمر
+9641|yunque|enclume|سندان
+9642|andamiaje|échafaudage|منصة البناء
+9643|pomo|bouton de porte|مقبض الباب
+9644|mantel|nappe|مفرش المائدة
+9645|abrebotellas|décapsuleur|فتاحة زجاجات
+9646|abrelatas|ouvre-boîte|فتاحة علب
+9647|sacacorchos|tire-bouchon|بريمة الفلين
+9648|fiambrera escolar|boîte à goûter|حافظة الطعام
+9649|manopla|moufle|قفاز بلا أصابع
+9650|zapatilla de casa|pantoufle|خف
+9651|zapatilla deportiva|basket|حذاء رياضي
+9652|cordón del zapato|lacet|رباط الحذاء
+9653|pintalabios|rouge à lèvres|أحمر الشفاه
+9654|pañuelo de papel|mouchoir en papier|منديل ورقي
+9655|muleta|béquille|عكاز
+9656|silla de ruedas|fauteuil roulant|كرسي متحرك
+9657|jeringuilla|seringue|حقنة
+9658|camilla|brancard|نقالة
+9659|socorrista|maître-nageur|منقذ السباحة
+9836|arteria|artère|شريان
+9837|capilar|capillaire|شعيرة
+9838|columna vertebral|colonne vertébrale|العمود الفقري
+9839|vesícula biliar|vésicule biliaire|المرارة
+9840|pulmón|poumon|رئة
+9841|amígdala|amygdale|لوزة
+9842|tiroides|thyroïde|درقية
+9843|hormona|hormone|هرمون
+9844|insulina|insuline|إنسولين
+9845|virus|virus|فيروس
+9846|infección|infection|عدوى
+9847|inflamación|inflammation|التهاب
+9848|tumor|tumeur|ورم
+9849|biopsia|biopsie|خزعة
+9850|anestesia|anesthésie|تخدير
+9851|bisturí|scalpel|مبضع
+9852|puntos de sutura|points de suture|غرز
+9853|úlcera|ulcère|قرحة
+9854|asma|asthme|ربو
+9855|migraña|migraine|صداع نصفي
+9856|artritis|arthrite|التهاب المفاصل
+9857|anemia|anémie|فقر الدم
+9858|ictericia|jaunisse|يرقان
+9859|neumonía|pneumonie|التهاب رئوي
+9860|bronquitis|bronchite|التهاب القصبات
+9861|sarampión|rougeole|حصبة
+9862|paperas|oreillons|نكاف
+9863|rabia|rage|سعار
+9864|tétanos|tétanos|كزاز
+9865|malaria|paludisme|ملاريا
+9866|cólera|choléra|كوليرا
+9867|pronóstico|pronostic|مآل المرض
+9868|pomada|pommade|مرهم
+9869|sedante|sédatif|مهدئ
+9870|picor|démangeaison|حكة
+9871|calambre|crampe|تشنج
+9872|respiración sibilante|respiration sifflante|أزيز الصدر
+9873|vomitar|vomir|يستفرغ
+9874|insomnio|insomnie|أرق
+9875|empaste|plombage|حشوة سن
+9876|aparato dental|appareil dentaire|تقويم الأسنان
+9877|dentadura postiza|dentier|طقم أسنان
+9878|córnea|cornée|قرنية
+9879|retina|rétine|شبكية
+9880|tímpano|tympan|طبلة الأذن
+9881|pómulo|pommette|عظم الوجنة
+9882|espinilla|tibia|قصبة الساق
+9883|ombligo|nombril|سرة
+9884|isótopo|isotope|نظير
+9885|ion|ion|أيون
+9886|oxidación|oxydation|أكسدة
+9887|aislante|isolant|عازل
+9888|generador|générateur|مولد
+9889|turbina|turbine|عنفة
+9890|láser|laser|ليزر
+9891|sonar|sonar|سونار
+9892|nebulosa|nébuleuse|سديم
+9893|solsticio|solstice|انقلاب شمسي
+9894|equinoccio|équinoxe|اعتدال ربيعي أو خريفي
+9895|duna|dune|كثيب
+9896|ciénaga|marais|سبخة
+9897|ladera de colina|flanc de colline|سفح التل
+9898|estribaciones|contrefort|أقدام الجبل
+9899|litoral|littoral|خط الساحل
