@@ -50,13 +50,7 @@ class KeepAliveService : Service() {
   }
 
   private fun buildNotification(): Notification {
-    val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-    if (Build.VERSION.SDK_INT >= 26 && nm.getNotificationChannel(CHANNEL) == null) {
-      val ch = NotificationChannel(CHANNEL, "Kesintisiz mod", NotificationManager.IMPORTANCE_MIN)
-      ch.setShowBadge(false)
-      ch.setSound(null, null)
-      nm.createNotificationChannel(ch)
-    }
+    ensureChannel(this)
     val launch = packageManager.getLaunchIntentForPackage(packageName)
     val pi = PendingIntent.getActivity(this, 0, launch, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
     var icon = resources.getIdentifier("notification_icon", "drawable", packageName)
@@ -76,6 +70,19 @@ class KeepAliveService : Service() {
     private const val CHANNEL = "keepalive"
     private const val NOTIF_ID = 4711
     private const val TICK_MS = 5 * 60 * 1000L
+
+    const val CHANNEL_ID = CHANNEL
+
+    /** Bildirim kanalını oluşturur (varsa dokunmaz). Kanal ayar ekranı açılmadan önce de gerekir. */
+    fun ensureChannel(ctx: Context) {
+      if (Build.VERSION.SDK_INT < 26) return
+      val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+      if (nm.getNotificationChannel(CHANNEL) != null) return
+      val ch = NotificationChannel(CHANNEL, "Kesintisiz mod", NotificationManager.IMPORTANCE_MIN)
+      ch.setShowBadge(false)
+      ch.setSound(null, null)
+      nm.createNotificationChannel(ch)
+    }
 
     fun isEnabled(ctx: Context): Boolean =
       ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY, false)
