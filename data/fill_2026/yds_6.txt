@@ -1,0 +1,180 @@
+8224|desertificación|désertification|التصحر
+8225|capa de ozono|couche d'ozone|طبقة الأوزون
+8226|contenedor de reciclaje|bac de recyclage|حاوية إعادة التدوير
+8227|escasez de agua|pénurie d'eau|شح المياه
+8228|energía nuclear|énergie nucléaire|الطاقة النووية
+8229|geotérmico|géothermique|حراري أرضي
+8230|biocombustible|biocarburant|وقود حيوي
+8231|marea negra|marée noire|تسرب نفطي
+8232|lluvia ácida|pluie acide|المطر الحمضي
+8233|esmog|smog|ضباب دخاني
+8234|sobrepesca|surpêche|الصيد الجائر
+8235|caza furtiva|braconnage|الصيد غير المشروع
+8236|reforestación|reboisement|إعادة التشجير
+8237|defensa contra inundaciones|protection contre les crues|الحماية من الفيضانات
+8238|erupción volcánica|éruption volcanique|ثوران بركاني
+8239|ola de calor|canicule|موجة حر
+8240|ola de frío repentina|coup de froid|موجة برد
+8241|barómetro|baromètre|مقياس الضغط الجوي
+8242|contagioso|contagieux|معد
+8243|fisioterapia|kinésithérapie|العلاج الطبيعي
+8244|salud mental|santé mentale|الصحة النفسية
+8245|trastorno de ansiedad|trouble anxieux|اضطراب القلق
+8246|síndrome de abstinencia|sevrage|أعراض الانسحاب
+8247|efecto secundario|effet secondaire|أثر جانبي
+8248|dosis|posologie|جرعة
+8249|sobredosis|surdose|جرعة زائدة
+8250|placebo|placebo|دواء وهمي
+8251|ensayo clínico|essai clinique|تجربة سريرية
+8252|tasa de mortalidad|taux de décès|نسبة الوفيات
+8253|seguro médico|assurance maladie|التأمين الصحي
+8254|lista de espera|liste d'attente|قائمة الانتظار
+8255|médico de cabecera|médecin généraliste|طبيب الأسرة
+8256|médico especialista|médecin spécialiste|طبيب أخصائي
+8257|sala de hospital|salle d'hôpital|جناح المستشفى
+8258|cuidados intensivos|soins intensifs|العناية المركزة
+8259|donante de sangre|donneur de sang|متبرع بالدم
+8260|trasplante de órganos|greffe d'organe|زراعة الأعضاء
+8261|célula madre|cellule souche|خلية جذعية
+8262|ADN|ADN|الحمض النووي
+8263|mutación|mutation|طفرة وراثية
+8264|anticuerpo|anticorps|جسم مضاد
+8265|cepa del virus|souche virale|سلالة الفيروس
+8266|desinfectante|désinfectant|مطهر
+8267|estéril|stérile|معقم
+8268|aprendizaje automático|apprentissage automatique|تعلم الآلة
+8269|robótica|robotique|علم الروبوتات
+8270|realidad virtual|réalité virtuelle|الواقع الافتراضي
+8271|realidad aumentada|réalité augmentée|الواقع المعزز
+8272|cadena de bloques|chaîne de blocs|سلسلة الكتل
+8273|criptomoneda|cryptomonnaie|عملة مشفرة
+8274|minería de datos|exploration de données|التنقيب في البيانات
+8275|huella digital|empreinte numérique|البصمة الرقمية
+8276|banca en línea|banque en ligne|الخدمات المصرفية الإلكترونية
+8277|emisión en continuo|diffusion en continu|البث المتدفق
+8278|pódcast|podcast|بودكاست
+8279|dispositivo ponible|objet connecté portable|جهاز يرتدى
+8280|impresión 3D|impression 3D|الطباعة ثلاثية الأبعاد
+8281|nanotecnología|nanotechnologie|تقنية النانو
+8282|biotecnología|biotechnologie|التقنية الحيوية
+8283|GPS|GPS|نظام تحديد المواقع
+8284|microchip|puce électronique|رقاقة دقيقة
+8285|semiconductor|semi-conducteur|شبه موصل
+8286|fibra óptica|fibre optique|ألياف ضوئية
+8287|computación en la nube|informatique en nuage|الحوسبة السحابية
+8288|código abierto|logiciel libre|مفتوح المصدر
+8289|tienda de aplicaciones|boutique d'applications|متجر التطبيقات
+8290|actualización de software|mise à jour logicielle|تحديث البرنامج
+8291|copia de seguridad|sauvegarde|نسخة احتياطية
+8292|subir archivo|téléverser|يرفع ملفا
+8293|suplantación de identidad|hameçonnage|التصيد الاحتيالي
+8294|correo no deseado|pourriel|البريد المزعج
+8295|robo de identidad|usurpation d'identité|سرقة الهوية
+8296|ciberacoso|cyberharcèlement|التنمر الإلكتروني
+8297|tiempo de pantalla|temps d'écran|وقت الشاشة
+8298|currículum|curriculum vitae|السيرة الذاتية
+8299|entrevista de trabajo|entretien d'embauche|مقابلة العمل
+8300|experiencia laboral|expérience professionnelle|الخبرة العملية
+8301|escalafón profesional|échelle de carrière|السلم الوظيفي
+8302|estabilidad laboral|sécurité de l'emploi|الأمان الوظيفي
+8303|horario laboral|heures de travail|ساعات الدوام
+8304|trabajador autónomo|pigiste|مستقل بعمله
+8305|empresa emergente|jeune pousse|شركة ناشئة
+8306|plan de negocio|plan d'affaires|خطة عمل
+8307|capital de riesgo|capital-risque|رأس المال المخاطر
+8308|cuota de mercado|part de marché|الحصة السوقية
+8309|fusión|fusion|اندماج
+8310|absorción de empresa|rachat|استحواذ
+8311|despido por reducción|licenciement économique|تسريح العمالة الفائضة
+8312|indemnización por despido|indemnité de départ|مكافأة نهاية الخدمة
+8313|piquete|piquet de grève|اعتصام المضربين
+8314|negociación colectiva|négociation collective|المفاوضة الجماعية
+8315|mercado de trabajo|marché de l'emploi|سوق التوظيف
+8316|trabajador cualificado|ouvrier qualifié|عامل ماهر
+8317|mano de obra no cualificada|main-d'œuvre non qualifiée|عمالة غير ماهرة
+8318|agotamiento profesional|épuisement professionnel|الاحتراق الوظيفي
+8319|gestión del estrés|gestion du stress|إدارة التوتر
+8320|satisfacción laboral|satisfaction au travail|الرضا الوظيفي
+8321|posibilidades de ascenso|perspectives de promotion|فرص الترقية
+8322|aumento de sueldo|augmentation de salaire|زيادة الراتب
+8323|baja por enfermedad|congé maladie|إجازة مرضية
+8324|baja por maternidad|congé de maternité|إجازة الأمومة
+8325|edad de jubilación|âge de la retraite|سن التقاعد
+8326|escuela primaria|école primaire|المدرسة الابتدائية
+8327|escuela secundaria|enseignement secondaire|المدرسة الثانوية
+8328|cuotas universitaria|frais universitaires|المصاريف الدراسية
+8329|préstamo estudiantil|prêt étudiant|قرض طلابي
+8330|estudiante de posgrado|étudiant de troisième cycle|طالب دراسات عليا
+8331|doctorado|doctorat|دكتوراه
+8332|director de tesis|directeur de thèse|المشرف على الرسالة
+8333|artículo de investigación|article de recherche|ورقة بحثية
+8334|revisión por pares|évaluation par les pairs|تحكيم الأقران
+8335|revisión bibliográfica|revue de la littérature|مراجعة الأدبيات
+8336|bibliografía|bibliographie|قائمة المراجع
+8337|cita bibliográfica|citation|استشهاد مرجعي
+8338|nota al pie|note de bas de page|حاشية
+8339|metodología|méthodologie|منهجية البحث
+8340|tamaño de la muestra|taille de l'échantillon|حجم العينة
+8341|entrevistado|personne interrogée|من تجرى معه المقابلة
+8342|encuestado|répondant|المستجيب للاستبيان
+8343|gráfico de barras|diagramme en barres|مخطط أعمدة
+8344|gráfico circular|diagramme circulaire|مخطط دائري
+8345|gráfico de líneas|graphique linéaire|مخطط خطي
+8346|línea de tendencia|courbe de tendance|خط الاتجاه
+8347|correlación|corrélation|ارتباط
+8348|causalidad|causalité|السببية
+8349|grupo de control|groupe témoin|المجموعة الضابطة
+8350|margen de error|marge d'erreur|هامش الخطأ
+8351|delincuencia juvenil|délinquance juvénile|جنوح الأحداث
+8352|hurto en tiendas|vol à l'étalage|السرقة من المتاجر
+8353|vandalismo|vandalisme|التخريب المتعمد
+8354|carterista|pickpocket|نشال
+8355|atraco callejero|agression avec vol|السلب في الشارع
+8356|robo en domicilio|cambriolage|السطو على المنازل
+8357|atraco|braquage|سطو
+8358|secuestro|enlèvement|اختطاف
+8359|incendio provocado|incendie criminel|الحرق العمد
+8360|contrabando|contrebande|التهريب
+8361|blanqueo de dinero|blanchiment d'argent|غسل الأموال
+8362|rehén|otage|رهينة
+8363|protección de testigos|protection des témoins|حماية الشهود
+8364|comisaría|commissariat|مركز الشرطة
+8365|coche patrulla|voiture de patrouille|سيارة الدورية
+8366|esposas|menottes|أصفاد
+8367|huella dactilar|empreinte digitale|بصمة الإصبع
+8368|prueba de ADN|preuve génétique|دليل الحمض النووي
+8369|cámara de vigilancia|caméra de surveillance|كاميرا مراقبة
+8370|guardia de seguridad|agent de sécurité|حارس أمن
+8371|sistema de alarma|système d'alarme|نظام الإنذار
+8372|vigilancia vecinal|voisins vigilants|حراسة الحي
+8373|libertad vigilada|mise à l'épreuve|المراقبة القضائية
+8374|cadena perpetua|réclusion à perpétuité|السجن المؤبد
+8375|pena de muerte|peine de mort|عقوبة الإعدام
+8376|celda|cellule de prison|زنزانة
+8377|preso|détenu|نزيل السجن
+8378|director de la prisión|directeur de prison|مدير السجن
+8379|programa de reinserción|programme de réinsertion|برنامج إعادة الإدماج
+8380|reincidir|récidiver|يعاود الإجرام
+8381|editorial (artículo)|éditorial|الافتتاحية
+8382|columnista|chroniqueur|كاتب عمود
+8383|periódico sensacionalista|presse à scandale|صحيفة الإثارة
+8384|presentador de noticias|présentateur du journal|مذيع الأخبار
+8385|programa de telerrealidad|émission de téléréalité|تلفزيون الواقع
+8386|comedia de situación|sitcom|كوميديا الموقف
+8387|telenovela|feuilleton|مسلسل طويل
+8388|anuncio en valla|affiche publicitaire|إعلان على لوحة طرق
+8389|censura|censure|الرقابة
+8390|libertad de prensa|liberté de la presse|حرية الصحافة
+8391|noticias falsas|fausses nouvelles|أخبار زائفة
+8392|desinformación|désinformation|معلومات مضللة
+8393|cebo de clics|piège à clics|طعم النقرات
+8394|influyente en redes|influenceur|مؤثر على الإنترنت
+8395|seguidor|abonné (réseaux)|متابع
+8396|viral|viral|واسع التداول
+8397|etiqueta (hashtag)|mot-dièse|وسم
+8398|en tendencia|tendance du moment|الأكثر تداولا
+8399|suscriptor|abonné|مشترك
+8400|índice de audiencia|audimat|نسبة المشاهدة
+8401|horario de máxima audiencia|heure de grande écoute|وقت الذروة التلفزيوني
+8402|retransmisión en directo|diffusion en direct|بث مباشر
+8403|rueda de prensa|conférence de presse|مؤتمر صحفي

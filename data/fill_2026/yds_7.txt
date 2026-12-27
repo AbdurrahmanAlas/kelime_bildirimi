@@ -1,0 +1,96 @@
+9427|margen de beneficio|marge bénéficiaire|هامش الربح
+9428|flujo de caja|flux de trésorerie|التدفق النقدي
+9429|balance general|bilan comptable|الميزانية العمومية
+9430|cuenta de resultados|compte de résultat|قائمة الدخل
+9431|número de factura|numéro de facture|رقم الفاتورة
+9432|orden de compra|bon de commande|أمر الشراء
+9433|albarán|bon de livraison|إشعار التسليم
+9434|garantía|garantie|ضمان
+9435|declaración de impuestos|déclaration d'impôts|الإقرار الضريبي
+9436|IVA|TVA|ضريبة القيمة المضافة
+9437|derechos de aduana|droits de douane|الرسوم الجمركية
+9438|extracto bancario|relevé bancaire|كشف الحساب
+9439|descubierto|découvert bancaire|السحب على المكشوف
+9440|límite de crédito|plafond de crédit|حد الائتمان
+9441|tarjeta de débito|carte de débit|بطاقة الخصم
+9442|número PIN|code PIN|الرقم السري
+9443|transferencia bancaria|virement|حوالة مصرفية
+9444|orden permanente|ordre de virement permanent|أمر دفع دوري
+9445|domiciliación|prélèvement automatique|الخصم المباشر
+9446|cuenta de ahorro|compte épargne|حساب توفير
+9447|cuenta corriente|compte courant|حساب جار
+9448|amortización del préstamo|remboursement de prêt|سداد القرض
+9449|entrada (pago inicial)|acompte|دفعة أولى
+9450|cuota mensual|mensualité|قسط شهري
+9451|puntuación crediticia|cote de crédit|التصنيف الائتماني
+9452|póliza de seguro|police d'assurance|وثيقة التأمين
+9453|formulario de siniestro|déclaration de sinistre|استمارة المطالبة
+9454|franquicia del seguro|franchise d'assurance|مبلغ التحمل
+9455|beneficiario|bénéficiaire|المستفيد
+9456|fondo de pensiones|fonds de pension|صندوق التقاعد
+9457|bolsa de valores|bourse des valeurs|سوق الأوراق المالية
+9458|precio de la acción|cours de l'action|سعر السهم
+9459|cartera de valores|portefeuille|المحفظة الاستثمارية
+9460|corredor|courtier|وسيط
+9461|pago de dividendos|versement de dividendes|توزيع الأرباح
+9462|desplome del mercado|krach boursier|انهيار السوق
+9463|mercado alcista|marché haussier|سوق صاعدة
+9464|mercado bajista|marché baissier|سوق هابطة
+9778|cómplice|complice|شريك في الجريمة
+9779|declaración jurada|déclaration sous serment|إفادة خطية بقسم
+9780|pensión alimenticia|pension alimentaire|نفقة
+9781|hacer comparecer|traduire devant le juge|يمثله أمام المحكمة
+9782|fianza|caution (liberté)|كفالة
+9783|bigamia|bigamie|الزواج المزدوج
+9784|chantaje|chantage|ابتزاز
+9785|cohecho|corruption (pots-de-vin)|الإرشاء
+9786|culpable|coupable|الجاني
+9787|custodia|garde, détention provisoire|حضانة
+9788|acusado|accusé|المدعى عليه
+9789|declaración testimonial|déposition|شهادة تحت القسم
+9790|detenido|détenu provisoire|موقوف
+9791|desahucio|expulsion (logement)|إخلاء قسري
+9792|extraditar|extrader|يسلم المطلوبين
+9793|delito grave|crime|جناية
+9794|falsificación|faux, contrefaçon|تزوير
+9795|tutor legal|tuteur légal|الوصي
+9796|testimonio de oídas|ouï-dire|شهادة سماعية
+9797|homicidio|homicide|قتل
+9798|interdicto|injonction|أمر قضائي بالمنع
+9799|miembro del jurado|juré|محلف في القضية
+9800|hurto|larcin|اختلاس المنقولات
+9801|demanda judicial|procès|دعوى قضائية
+9802|litigio|contentieux|التقاضي
+9803|vacío legal|faille juridique|ثغرة قانونية
+9804|homicidio imprudente|homicide involontaire|القتل غير العمد
+9805|delito menor|délit mineur|جنحة
+9806|notario|notaire|كاتب العدل
+9807|infractor|contrevenant|مرتكب المخالفة
+9808|libertad condicional|libération conditionnelle|الإفراج المشروط
+9809|demandante|plaignant|المدعي
+9810|fiscal|procureur|المدعي العام
+9811|rescate (pago)|rançon|فدية
+9812|pasar de contrabando|passer en contrebande|يهرب البضائع
+9813|citación judicial|assignation à comparaître|أمر حضور
+9814|emplazamiento|convocation|استدعاء
+9815|allanar|s'introduire sans droit|يتعدى على ملك الغير
+9816|tribunal especial|tribunal|هيئة قضائية
+9817|testamento|testament|وصية
+9818|herencia|héritage|إرث
+9819|heredero|héritier|وريث
+9820|fideicomisario|fiduciaire|أمين الوقف
+9821|contrato de arrendamiento|bail|عقد الإيجار
+9822|escritura de propiedad|acte de propriété|صك الملكية
+9823|aval|nantissement|ضمانة عينية
+9824|acreedor|créancier|دائن
+9825|deudor|débiteur|مديون
+9826|dividendo|dividende|ربح السهم
+9827|patrimonio neto|capitaux propres|حقوق الملكية
+9828|auditoría|audit|تدقيق الحسابات
+9829|libro mayor|grand livre|دفتر الأستاذ
+9830|factura|facture|فاتورة
+9831|franquicia|franchise commerciale|امتياز تجاري
+9832|accionista|actionnaire|مساهم
+9833|corredor de bolsa|agent de change|سمسار البورصة
+9834|liquidación|liquidation|تصفية
+9835|tributación|imposition|فرض الضرائب

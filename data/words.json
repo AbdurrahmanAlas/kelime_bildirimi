@@ -71270,1081 +71270,1621 @@
   "tr": "çölleşme",
   "en": "desertification",
   "de": "Wüstenbildung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desertificación",
+  "fr": "désertification",
+  "ar": "التصحر"
  },
  {
   "tr": "ozon tabakası",
   "en": "ozone layer",
   "de": "Ozonschicht",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "capa de ozono",
+  "fr": "couche d'ozone",
+  "ar": "طبقة الأوزون"
  },
  {
   "tr": "geri dönüşüm kutusu",
   "en": "recycling bin",
   "de": "Recyclingtonne",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contenedor de reciclaje",
+  "fr": "bac de recyclage",
+  "ar": "حاوية إعادة التدوير"
  },
  {
   "tr": "su sıkıntısı",
   "en": "water shortage",
   "de": "Wasserknappheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "escasez de agua",
+  "fr": "pénurie d'eau",
+  "ar": "شح المياه"
  },
  {
   "tr": "nükleer enerji",
   "en": "nuclear power",
   "de": "Atomkraft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "energía nuclear",
+  "fr": "énergie nucléaire",
+  "ar": "الطاقة النووية"
  },
  {
   "tr": "jeotermal",
   "en": "geothermal",
   "de": "geothermisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "geotérmico",
+  "fr": "géothermique",
+  "ar": "حراري أرضي"
  },
  {
   "tr": "biyoyakıt",
   "en": "biofuel",
   "de": "Biokraftstoff",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "biocombustible",
+  "fr": "biocarburant",
+  "ar": "وقود حيوي"
  },
  {
   "tr": "petrol sızıntısı",
   "en": "oil spill",
   "de": "Ölpest",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "marea negra",
+  "fr": "marée noire",
+  "ar": "تسرب نفطي"
  },
  {
   "tr": "asit yağmuru",
   "en": "acid rain",
   "de": "saurer Regen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lluvia ácida",
+  "fr": "pluie acide",
+  "ar": "المطر الحمضي"
  },
  {
   "tr": "duman sis",
   "en": "smog",
   "de": "Smog",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "esmog",
+  "fr": "smog",
+  "ar": "ضباب دخاني"
  },
  {
   "tr": "aşırı avlanma",
   "en": "overfishing",
   "de": "Überfischung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sobrepesca",
+  "fr": "surpêche",
+  "ar": "الصيد الجائر"
  },
  {
   "tr": "kaçak avcılık",
   "en": "poaching",
   "de": "Wilderei",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "caza furtiva",
+  "fr": "braconnage",
+  "ar": "الصيد غير المشروع"
  },
  {
   "tr": "yeniden ağaçlandırma",
   "en": "reforestation",
   "de": "Wiederaufforstung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "reforestación",
+  "fr": "reboisement",
+  "ar": "إعادة التشجير"
  },
  {
   "tr": "taşkın koruması",
   "en": "flood defense",
   "de": "Hochwasserschutz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "defensa contra inundaciones",
+  "fr": "protection contre les crues",
+  "ar": "الحماية من الفيضانات"
  },
  {
   "tr": "yanardağ patlaması",
   "en": "volcanic eruption",
   "de": "Vulkanausbruch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "erupción volcánica",
+  "fr": "éruption volcanique",
+  "ar": "ثوران بركاني"
  },
  {
   "tr": "sıcak hava dalgası",
   "en": "heatwave",
   "de": "Hitzewelle",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ola de calor",
+  "fr": "canicule",
+  "ar": "موجة حر"
  },
  {
   "tr": "ani soğuma",
   "en": "cold snap",
   "de": "Kälteeinbruch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ola de frío repentina",
+  "fr": "coup de froid",
+  "ar": "موجة برد"
  },
  {
   "tr": "barometre",
   "en": "barometer",
   "de": "Barometer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "barómetro",
+  "fr": "baromètre",
+  "ar": "مقياس الضغط الجوي"
  },
  {
   "tr": "bulaşıcı",
   "en": "contagious",
   "de": "ansteckend",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contagioso",
+  "fr": "contagieux",
+  "ar": "معد"
  },
  {
   "tr": "fizik tedavi",
   "en": "physiotherapy",
   "de": "Physiotherapie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fisioterapia",
+  "fr": "kinésithérapie",
+  "ar": "العلاج الطبيعي"
  },
  {
   "tr": "ruh sağlığı",
   "en": "mental health",
   "de": "psychische Gesundheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "salud mental",
+  "fr": "santé mentale",
+  "ar": "الصحة النفسية"
  },
  {
   "tr": "anksiyete bozukluğu",
   "en": "anxiety disorder",
   "de": "Angststörung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trastorno de ansiedad",
+  "fr": "trouble anxieux",
+  "ar": "اضطراب القلق"
  },
  {
   "tr": "yoksunluk",
   "en": "withdrawal",
   "de": "Entzug",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "síndrome de abstinencia",
+  "fr": "sevrage",
+  "ar": "أعراض الانسحاب"
  },
  {
   "tr": "yan etki",
   "en": "side effect",
   "de": "Nebenwirkung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "efecto secundario",
+  "fr": "effet secondaire",
+  "ar": "أثر جانبي"
  },
  {
   "tr": "doz",
   "en": "dosage",
   "de": "Dosierung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dosis",
+  "fr": "posologie",
+  "ar": "جرعة"
  },
  {
   "tr": "aşırı doz",
   "en": "overdose",
   "de": "Überdosis",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sobredosis",
+  "fr": "surdose",
+  "ar": "جرعة زائدة"
  },
  {
   "tr": "plasebo",
   "en": "placebo",
   "de": "Placebo",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "placebo",
+  "fr": "placebo",
+  "ar": "دواء وهمي"
  },
  {
   "tr": "klinik deney",
   "en": "clinical trial",
   "de": "klinische Studie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ensayo clínico",
+  "fr": "essai clinique",
+  "ar": "تجربة سريرية"
  },
  {
   "tr": "ölüm oranı",
   "en": "death rate",
   "de": "Sterblichkeitsrate",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tasa de mortalidad",
+  "fr": "taux de décès",
+  "ar": "نسبة الوفيات"
  },
  {
   "tr": "sağlık sigortası",
   "en": "health insurance",
   "de": "Krankenversicherung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "seguro médico",
+  "fr": "assurance maladie",
+  "ar": "التأمين الصحي"
  },
  {
   "tr": "bekleme listesi",
   "en": "waiting list",
   "de": "Warteliste",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lista de espera",
+  "fr": "liste d'attente",
+  "ar": "قائمة الانتظار"
  },
  {
   "tr": "aile hekimi",
   "en": "general practitioner",
   "de": "Hausarzt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "médico de cabecera",
+  "fr": "médecin généraliste",
+  "ar": "طبيب الأسرة"
  },
  {
   "tr": "uzman doktor",
   "en": "specialist",
   "de": "Facharzt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "médico especialista",
+  "fr": "médecin spécialiste",
+  "ar": "طبيب أخصائي"
  },
  {
   "tr": "hastane koğuşu",
   "en": "ward",
   "de": "Station",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sala de hospital",
+  "fr": "salle d'hôpital",
+  "ar": "جناح المستشفى"
  },
  {
   "tr": "yoğun bakım",
   "en": "intensive care",
   "de": "Intensivstation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cuidados intensivos",
+  "fr": "soins intensifs",
+  "ar": "العناية المركزة"
  },
  {
   "tr": "kan bağışçısı",
   "en": "blood donor",
   "de": "Blutspender",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "donante de sangre",
+  "fr": "donneur de sang",
+  "ar": "متبرع بالدم"
  },
  {
   "tr": "organ nakli",
   "en": "organ transplant",
   "de": "Organtransplantation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trasplante de órganos",
+  "fr": "greffe d'organe",
+  "ar": "زراعة الأعضاء"
  },
  {
   "tr": "kök hücre",
   "en": "stem cell",
   "de": "Stammzelle",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "célula madre",
+  "fr": "cellule souche",
+  "ar": "خلية جذعية"
  },
  {
   "tr": "DNA",
   "en": "DNA",
   "de": "DNA",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ADN",
+  "fr": "ADN",
+  "ar": "الحمض النووي"
  },
  {
   "tr": "mutasyon",
   "en": "mutation",
   "de": "Mutation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mutación",
+  "fr": "mutation",
+  "ar": "طفرة وراثية"
  },
  {
   "tr": "antikor",
   "en": "antibody",
   "de": "Antikörper",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "anticuerpo",
+  "fr": "anticorps",
+  "ar": "جسم مضاد"
  },
  {
   "tr": "virüs türü",
   "en": "virus strain",
   "de": "Virusstamm",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cepa del virus",
+  "fr": "souche virale",
+  "ar": "سلالة الفيروس"
  },
  {
   "tr": "dezenfektan",
   "en": "disinfectant",
   "de": "Desinfektionsmittel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desinfectante",
+  "fr": "désinfectant",
+  "ar": "مطهر"
  },
  {
   "tr": "steril",
   "en": "sterile",
   "de": "steril",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "estéril",
+  "fr": "stérile",
+  "ar": "معقم"
  },
  {
   "tr": "makine öğrenmesi",
   "en": "machine learning",
   "de": "maschinelles Lernen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aprendizaje automático",
+  "fr": "apprentissage automatique",
+  "ar": "تعلم الآلة"
  },
  {
   "tr": "robotik",
   "en": "robotics",
   "de": "Robotik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "robótica",
+  "fr": "robotique",
+  "ar": "علم الروبوتات"
  },
  {
   "tr": "sanal gerçeklik",
   "en": "virtual reality",
   "de": "virtuelle Realität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "realidad virtual",
+  "fr": "réalité virtuelle",
+  "ar": "الواقع الافتراضي"
  },
  {
   "tr": "artırılmış gerçeklik",
   "en": "augmented reality",
   "de": "erweiterte Realität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "realidad aumentada",
+  "fr": "réalité augmentée",
+  "ar": "الواقع المعزز"
  },
  {
   "tr": "blok zinciri",
   "en": "blockchain",
   "de": "Blockchain",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cadena de bloques",
+  "fr": "chaîne de blocs",
+  "ar": "سلسلة الكتل"
  },
  {
   "tr": "kripto para",
   "en": "cryptocurrency",
   "de": "Kryptowährung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "criptomoneda",
+  "fr": "cryptomonnaie",
+  "ar": "عملة مشفرة"
  },
  {
   "tr": "veri madenciliği",
   "en": "data mining",
   "de": "Data-Mining",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "minería de datos",
+  "fr": "exploration de données",
+  "ar": "التنقيب في البيانات"
  },
  {
   "tr": "dijital ayak izi",
   "en": "digital footprint",
   "de": "digitaler Fußabdruck",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "huella digital",
+  "fr": "empreinte numérique",
+  "ar": "البصمة الرقمية"
  },
  {
   "tr": "internet bankacılığı",
   "en": "online banking",
   "de": "Online-Banking",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "banca en línea",
+  "fr": "banque en ligne",
+  "ar": "الخدمات المصرفية الإلكترونية"
  },
  {
   "tr": "akış (yayın)",
   "en": "streaming",
   "de": "Streaming",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "emisión en continuo",
+  "fr": "diffusion en continu",
+  "ar": "البث المتدفق"
  },
  {
   "tr": "podcast",
   "en": "podcast",
   "de": "Podcast",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pódcast",
+  "fr": "podcast",
+  "ar": "بودكاست"
  },
  {
   "tr": "giyilebilir cihaz",
   "en": "wearable",
   "de": "Wearable",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dispositivo ponible",
+  "fr": "objet connecté portable",
+  "ar": "جهاز يرتدى"
  },
  {
   "tr": "3D baskı",
   "en": "3D printing",
   "de": "3D-Druck",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "impresión 3D",
+  "fr": "impression 3D",
+  "ar": "الطباعة ثلاثية الأبعاد"
  },
  {
   "tr": "nanoteknoloji",
   "en": "nanotechnology",
   "de": "Nanotechnologie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "nanotecnología",
+  "fr": "nanotechnologie",
+  "ar": "تقنية النانو"
  },
  {
   "tr": "biyoteknoloji",
   "en": "biotechnology",
   "de": "Biotechnologie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "biotecnología",
+  "fr": "biotechnologie",
+  "ar": "التقنية الحيوية"
  },
  {
   "tr": "GPS",
   "en": "GPS",
   "de": "GPS",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "GPS",
+  "fr": "GPS",
+  "ar": "نظام تحديد المواقع"
  },
  {
   "tr": "mikroçip",
   "en": "microchip",
   "de": "Mikrochip",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "microchip",
+  "fr": "puce électronique",
+  "ar": "رقاقة دقيقة"
  },
  {
   "tr": "yarı iletken",
   "en": "semiconductor",
   "de": "Halbleiter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "semiconductor",
+  "fr": "semi-conducteur",
+  "ar": "شبه موصل"
  },
  {
   "tr": "fiber optik",
   "en": "fiber optic",
   "de": "Glasfaser",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fibra óptica",
+  "fr": "fibre optique",
+  "ar": "ألياف ضوئية"
  },
  {
   "tr": "bulut bilişim",
   "en": "cloud computing",
   "de": "Cloud-Computing",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "computación en la nube",
+  "fr": "informatique en nuage",
+  "ar": "الحوسبة السحابية"
  },
  {
   "tr": "açık kaynak",
   "en": "open source",
   "de": "Open Source",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "código abierto",
+  "fr": "logiciel libre",
+  "ar": "مفتوح المصدر"
  },
  {
   "tr": "uygulama mağazası",
   "en": "app store",
   "de": "App-Store",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tienda de aplicaciones",
+  "fr": "boutique d'applications",
+  "ar": "متجر التطبيقات"
  },
  {
   "tr": "yazılım güncellemesi",
   "en": "software update",
   "de": "Software-Update",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "actualización de software",
+  "fr": "mise à jour logicielle",
+  "ar": "تحديث البرنامج"
  },
  {
   "tr": "yedek",
   "en": "backup",
   "de": "Sicherung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "copia de seguridad",
+  "fr": "sauvegarde",
+  "ar": "نسخة احتياطية"
  },
  {
   "tr": "yüklemek (dosya)",
   "en": "upload",
   "de": "hochladen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "subir archivo",
+  "fr": "téléverser",
+  "ar": "يرفع ملفا"
  },
  {
   "tr": "oltalama",
   "en": "phishing",
   "de": "Phishing",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "suplantación de identidad",
+  "fr": "hameçonnage",
+  "ar": "التصيد الاحتيالي"
  },
  {
   "tr": "istenmeyen posta",
   "en": "spam",
   "de": "Spam",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "correo no deseado",
+  "fr": "pourriel",
+  "ar": "البريد المزعج"
  },
  {
   "tr": "kimlik hırsızlığı",
   "en": "identity theft",
   "de": "Identitätsdiebstahl",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "robo de identidad",
+  "fr": "usurpation d'identité",
+  "ar": "سرقة الهوية"
  },
  {
   "tr": "siber zorbalık",
   "en": "cyberbullying",
   "de": "Cybermobbing",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ciberacoso",
+  "fr": "cyberharcèlement",
+  "ar": "التنمر الإلكتروني"
  },
  {
   "tr": "ekran süresi",
   "en": "screen time",
   "de": "Bildschirmzeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tiempo de pantalla",
+  "fr": "temps d'écran",
+  "ar": "وقت الشاشة"
  },
  {
   "tr": "özgeçmiş (CV)",
   "en": "curriculum vitae",
   "de": "Lebenslauf",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "currículum",
+  "fr": "curriculum vitae",
+  "ar": "السيرة الذاتية"
  },
  {
   "tr": "iş görüşmesi",
   "en": "job interview",
   "de": "Vorstellungsgespräch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "entrevista de trabajo",
+  "fr": "entretien d'embauche",
+  "ar": "مقابلة العمل"
  },
  {
   "tr": "iş deneyimi",
   "en": "work experience",
   "de": "Berufserfahrung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "experiencia laboral",
+  "fr": "expérience professionnelle",
+  "ar": "الخبرة العملية"
  },
  {
   "tr": "kariyer merdiveni",
   "en": "career ladder",
   "de": "Karriereleiter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "escalafón profesional",
+  "fr": "échelle de carrière",
+  "ar": "السلم الوظيفي"
  },
  {
   "tr": "iş güvencesi",
   "en": "job security",
   "de": "Arbeitsplatzsicherheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "estabilidad laboral",
+  "fr": "sécurité de l'emploi",
+  "ar": "الأمان الوظيفي"
  },
  {
   "tr": "çalışma saatleri",
   "en": "working hours",
   "de": "Arbeitszeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "horario laboral",
+  "fr": "heures de travail",
+  "ar": "ساعات الدوام"
  },
  {
   "tr": "serbest çalışan",
   "en": "freelancer",
   "de": "Freiberufler",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trabajador autónomo",
+  "fr": "pigiste",
+  "ar": "مستقل بعمله"
  },
  {
   "tr": "girişim (yeni şirket)",
   "en": "startup",
   "de": "Start-up",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "empresa emergente",
+  "fr": "jeune pousse",
+  "ar": "شركة ناشئة"
  },
  {
   "tr": "iş planı",
   "en": "business plan",
   "de": "Geschäftsplan",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "plan de negocio",
+  "fr": "plan d'affaires",
+  "ar": "خطة عمل"
  },
  {
   "tr": "risk sermayesi",
   "en": "venture capital",
   "de": "Risikokapital",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "capital de riesgo",
+  "fr": "capital-risque",
+  "ar": "رأس المال المخاطر"
  },
  {
   "tr": "pazar payı",
   "en": "market share",
   "de": "Marktanteil",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cuota de mercado",
+  "fr": "part de marché",
+  "ar": "الحصة السوقية"
  },
  {
   "tr": "birleşme",
   "en": "merger",
   "de": "Fusion",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fusión",
+  "fr": "fusion",
+  "ar": "اندماج"
  },
  {
   "tr": "devralma",
   "en": "takeover",
   "de": "Übernahme",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "absorción de empresa",
+  "fr": "rachat",
+  "ar": "استحواذ"
  },
  {
   "tr": "işten çıkarma (fazlalık)",
   "en": "redundancy",
   "de": "Entlassung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "despido por reducción",
+  "fr": "licenciement économique",
+  "ar": "تسريح العمالة الفائضة"
  },
  {
   "tr": "kıdem tazminatı",
   "en": "severance pay",
   "de": "Abfindung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "indemnización por despido",
+  "fr": "indemnité de départ",
+  "ar": "مكافأة نهاية الخدمة"
  },
  {
   "tr": "grev nöbeti",
   "en": "picket line",
   "de": "Streikposten",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "piquete",
+  "fr": "piquet de grève",
+  "ar": "اعتصام المضربين"
  },
  {
   "tr": "toplu pazarlık",
   "en": "collective bargaining",
   "de": "Tarifverhandlung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "negociación colectiva",
+  "fr": "négociation collective",
+  "ar": "المفاوضة الجماعية"
  },
  {
   "tr": "işgücü piyasası",
   "en": "labor market",
   "de": "Arbeitsmarkt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mercado de trabajo",
+  "fr": "marché de l'emploi",
+  "ar": "سوق التوظيف"
  },
  {
   "tr": "nitelikli işçi",
   "en": "skilled worker",
   "de": "Fachkraft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trabajador cualificado",
+  "fr": "ouvrier qualifié",
+  "ar": "عامل ماهر"
  },
  {
   "tr": "niteliksiz işgücü",
   "en": "unskilled labor",
   "de": "ungelernte Arbeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mano de obra no cualificada",
+  "fr": "main-d'œuvre non qualifiée",
+  "ar": "عمالة غير ماهرة"
  },
  {
   "tr": "tükenmişlik",
   "en": "burnout",
   "de": "Burnout",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "agotamiento profesional",
+  "fr": "épuisement professionnel",
+  "ar": "الاحتراق الوظيفي"
  },
  {
   "tr": "stres yönetimi",
   "en": "stress management",
   "de": "Stressbewältigung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gestión del estrés",
+  "fr": "gestion du stress",
+  "ar": "إدارة التوتر"
  },
  {
   "tr": "iş tatmini",
   "en": "job satisfaction",
   "de": "Arbeitszufriedenheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "satisfacción laboral",
+  "fr": "satisfaction au travail",
+  "ar": "الرضا الوظيفي"
  },
  {
   "tr": "terfi olanakları",
   "en": "promotion prospects",
   "de": "Aufstiegschancen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "posibilidades de ascenso",
+  "fr": "perspectives de promotion",
+  "ar": "فرص الترقية"
  },
  {
   "tr": "zam (maaş)",
   "en": "pay rise",
   "de": "Gehaltserhöhung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aumento de sueldo",
+  "fr": "augmentation de salaire",
+  "ar": "زيادة الراتب"
  },
  {
   "tr": "hastalık izni",
   "en": "sick leave",
   "de": "Krankschreibung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "baja por enfermedad",
+  "fr": "congé maladie",
+  "ar": "إجازة مرضية"
  },
  {
   "tr": "doğum izni",
   "en": "maternity leave",
   "de": "Mutterschaftsurlaub",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "baja por maternidad",
+  "fr": "congé de maternité",
+  "ar": "إجازة الأمومة"
  },
  {
   "tr": "emeklilik yaşı",
   "en": "retirement age",
   "de": "Rentenalter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "edad de jubilación",
+  "fr": "âge de la retraite",
+  "ar": "سن التقاعد"
  },
  {
   "tr": "ilkokul",
   "en": "primary school",
   "de": "Grundschule",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "escuela primaria",
+  "fr": "école primaire",
+  "ar": "المدرسة الابتدائية"
  },
  {
   "tr": "ortaokul/lise",
   "en": "secondary school",
   "de": "weiterführende Schule",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "escuela secundaria",
+  "fr": "enseignement secondaire",
+  "ar": "المدرسة الثانوية"
  },
  {
   "tr": "öğrenim ücreti",
   "en": "tuition fees",
   "de": "Studiengebühren",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cuotas universitaria",
+  "fr": "frais universitaires",
+  "ar": "المصاريف الدراسية"
  },
  {
   "tr": "öğrenci kredisi",
   "en": "student loan",
   "de": "Studienkredit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "préstamo estudiantil",
+  "fr": "prêt étudiant",
+  "ar": "قرض طلابي"
  },
  {
   "tr": "yüksek lisans öğrencisi",
   "en": "postgraduate",
   "de": "Postgraduierter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "estudiante de posgrado",
+  "fr": "étudiant de troisième cycle",
+  "ar": "طالب دراسات عليا"
  },
  {
   "tr": "doktora",
   "en": "doctorate",
   "de": "Doktortitel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "doctorado",
+  "fr": "doctorat",
+  "ar": "دكتوراه"
  },
  {
   "tr": "tez danışmanı",
   "en": "supervisor",
   "de": "Betreuer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "director de tesis",
+  "fr": "directeur de thèse",
+  "ar": "المشرف على الرسالة"
  },
  {
   "tr": "araştırma makalesi",
   "en": "research paper",
   "de": "Forschungsarbeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "artículo de investigación",
+  "fr": "article de recherche",
+  "ar": "ورقة بحثية"
  },
  {
   "tr": "hakem değerlendirmesi",
   "en": "peer review",
   "de": "Begutachtung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "revisión por pares",
+  "fr": "évaluation par les pairs",
+  "ar": "تحكيم الأقران"
  },
  {
   "tr": "literatür taraması",
   "en": "literature review",
   "de": "Literaturübersicht",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "revisión bibliográfica",
+  "fr": "revue de la littérature",
+  "ar": "مراجعة الأدبيات"
  },
  {
   "tr": "kaynakça",
   "en": "bibliography",
   "de": "Literaturverzeichnis",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "bibliografía",
+  "fr": "bibliographie",
+  "ar": "قائمة المراجع"
  },
  {
   "tr": "alıntı gösterimi",
   "en": "citation",
   "de": "Zitat (Beleg)",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cita bibliográfica",
+  "fr": "citation",
+  "ar": "استشهاد مرجعي"
  },
  {
   "tr": "dipnot",
   "en": "footnote",
   "de": "Fußnote",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "nota al pie",
+  "fr": "note de bas de page",
+  "ar": "حاشية"
  },
  {
   "tr": "yöntem bilimi",
   "en": "methodology",
   "de": "Methodik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "metodología",
+  "fr": "méthodologie",
+  "ar": "منهجية البحث"
  },
  {
   "tr": "örneklem büyüklüğü",
   "en": "sample size",
   "de": "Stichprobengröße",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tamaño de la muestra",
+  "fr": "taille de l'échantillon",
+  "ar": "حجم العينة"
  },
  {
   "tr": "görüşülen kişi",
   "en": "interviewee",
   "de": "Befragter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "entrevistado",
+  "fr": "personne interrogée",
+  "ar": "من تجرى معه المقابلة"
  },
  {
   "tr": "ankete katılan",
   "en": "respondent",
   "de": "Teilnehmer (Umfrage)",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "encuestado",
+  "fr": "répondant",
+  "ar": "المستجيب للاستبيان"
  },
  {
   "tr": "çubuk grafik",
   "en": "bar chart",
   "de": "Balkendiagramm",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gráfico de barras",
+  "fr": "diagramme en barres",
+  "ar": "مخطط أعمدة"
  },
  {
   "tr": "pasta grafik",
   "en": "pie chart",
   "de": "Kreisdiagramm",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gráfico circular",
+  "fr": "diagramme circulaire",
+  "ar": "مخطط دائري"
  },
  {
   "tr": "çizgi grafik",
   "en": "line graph",
   "de": "Liniendiagramm",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gráfico de líneas",
+  "fr": "graphique linéaire",
+  "ar": "مخطط خطي"
  },
  {
   "tr": "eğilim çizgisi",
   "en": "trend line",
   "de": "Trendlinie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "línea de tendencia",
+  "fr": "courbe de tendance",
+  "ar": "خط الاتجاه"
  },
  {
   "tr": "ilinti",
   "en": "correlation",
   "de": "Korrelation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "correlación",
+  "fr": "corrélation",
+  "ar": "ارتباط"
  },
  {
   "tr": "nedensellik",
   "en": "causation",
   "de": "Kausalität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "causalidad",
+  "fr": "causalité",
+  "ar": "السببية"
  },
  {
   "tr": "kontrol grubu",
   "en": "control group",
   "de": "Kontrollgruppe",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "grupo de control",
+  "fr": "groupe témoin",
+  "ar": "المجموعة الضابطة"
  },
  {
   "tr": "hata payı",
   "en": "margin of error",
   "de": "Fehlerspanne",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "margen de error",
+  "fr": "marge d'erreur",
+  "ar": "هامش الخطأ"
  },
  {
   "tr": "suça yönelen gençlik",
   "en": "juvenile delinquency",
   "de": "Jugendkriminalität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "delincuencia juvenil",
+  "fr": "délinquance juvénile",
+  "ar": "جنوح الأحداث"
  },
  {
   "tr": "mağaza hırsızlığı",
   "en": "shoplifting",
   "de": "Ladendiebstahl",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "hurto en tiendas",
+  "fr": "vol à l'étalage",
+  "ar": "السرقة من المتاجر"
  },
  {
   "tr": "vandalizm",
   "en": "vandalism",
   "de": "Vandalismus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "vandalismo",
+  "fr": "vandalisme",
+  "ar": "التخريب المتعمد"
  },
  {
   "tr": "yankesici",
   "en": "pickpocket",
   "de": "Taschendieb",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "carterista",
+  "fr": "pickpocket",
+  "ar": "نشال"
  },
  {
   "tr": "gasp (sokakta)",
   "en": "mugging",
   "de": "Raubüberfall",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atraco callejero",
+  "fr": "agression avec vol",
+  "ar": "السلب في الشارع"
  },
  {
   "tr": "ev soygunu",
   "en": "burglary",
   "de": "Einbruch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "robo en domicilio",
+  "fr": "cambriolage",
+  "ar": "السطو على المنازل"
  },
  {
   "tr": "soygun",
   "en": "robbery",
   "de": "Raub",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atraco",
+  "fr": "braquage",
+  "ar": "سطو"
  },
  {
   "tr": "adam kaçırma",
   "en": "kidnapping",
   "de": "Entführung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "secuestro",
+  "fr": "enlèvement",
+  "ar": "اختطاف"
  },
  {
   "tr": "kundakçılık",
   "en": "arson",
   "de": "Brandstiftung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "incendio provocado",
+  "fr": "incendie criminel",
+  "ar": "الحرق العمد"
  },
  {
   "tr": "kaçakçılık",
   "en": "smuggling",
   "de": "Schmuggel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contrabando",
+  "fr": "contrebande",
+  "ar": "التهريب"
  },
  {
   "tr": "kara para aklama",
   "en": "money laundering",
   "de": "Geldwäsche",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "blanqueo de dinero",
+  "fr": "blanchiment d'argent",
+  "ar": "غسل الأموال"
  },
  {
   "tr": "rehine",
   "en": "hostage",
   "de": "Geisel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "rehén",
+  "fr": "otage",
+  "ar": "رهينة"
  },
  {
   "tr": "tanık koruma",
   "en": "witness protection",
   "de": "Zeugenschutz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "protección de testigos",
+  "fr": "protection des témoins",
+  "ar": "حماية الشهود"
  },
  {
   "tr": "polis karakolu",
   "en": "police station",
   "de": "Polizeiwache",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "comisaría",
+  "fr": "commissariat",
+  "ar": "مركز الشرطة"
  },
  {
   "tr": "devriye aracı",
   "en": "patrol car",
   "de": "Streifenwagen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "coche patrulla",
+  "fr": "voiture de patrouille",
+  "ar": "سيارة الدورية"
  },
  {
   "tr": "kelepçe",
   "en": "handcuffs",
   "de": "Handschellen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "esposas",
+  "fr": "menottes",
+  "ar": "أصفاد"
  },
  {
   "tr": "parmak izi",
   "en": "fingerprint",
   "de": "Fingerabdruck",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "huella dactilar",
+  "fr": "empreinte digitale",
+  "ar": "بصمة الإصبع"
  },
  {
   "tr": "DNA kanıtı",
   "en": "DNA evidence",
   "de": "DNA-Beweis",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prueba de ADN",
+  "fr": "preuve génétique",
+  "ar": "دليل الحمض النووي"
  },
  {
   "tr": "güvenlik kamerası",
   "en": "surveillance camera",
   "de": "Überwachungskamera",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cámara de vigilancia",
+  "fr": "caméra de surveillance",
+  "ar": "كاميرا مراقبة"
  },
  {
   "tr": "güvenlik görevlisi",
   "en": "security guard",
   "de": "Wachmann",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "guardia de seguridad",
+  "fr": "agent de sécurité",
+  "ar": "حارس أمن"
  },
  {
   "tr": "alarm sistemi",
   "en": "alarm system",
   "de": "Alarmanlage",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sistema de alarma",
+  "fr": "système d'alarme",
+  "ar": "نظام الإنذار"
  },
  {
   "tr": "mahalle nöbeti",
   "en": "neighborhood watch",
   "de": "Nachbarschaftswache",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "vigilancia vecinal",
+  "fr": "voisins vigilants",
+  "ar": "حراسة الحي"
  },
  {
   "tr": "denetimli serbestlik",
   "en": "probation",
   "de": "Bewährung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "libertad vigilada",
+  "fr": "mise à l'épreuve",
+  "ar": "المراقبة القضائية"
  },
  {
   "tr": "müebbet",
   "en": "life sentence",
   "de": "lebenslange Haft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cadena perpetua",
+  "fr": "réclusion à perpétuité",
+  "ar": "السجن المؤبد"
  },
  {
   "tr": "idam cezası",
   "en": "death penalty",
   "de": "Todesstrafe",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pena de muerte",
+  "fr": "peine de mort",
+  "ar": "عقوبة الإعدام"
  },
  {
   "tr": "hapishane hücresi",
   "en": "prison cell",
   "de": "Gefängniszelle",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "celda",
+  "fr": "cellule de prison",
+  "ar": "زنزانة"
  },
  {
   "tr": "mahkum",
   "en": "inmate",
   "de": "Häftling",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "preso",
+  "fr": "détenu",
+  "ar": "نزيل السجن"
  },
  {
   "tr": "gardiyan başı",
   "en": "warden",
   "de": "Gefängnisdirektor",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "director de la prisión",
+  "fr": "directeur de prison",
+  "ar": "مدير السجن"
  },
  {
   "tr": "rehabilitasyon programı",
   "en": "rehabilitation program",
   "de": "Resozialisierungsprogramm",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "programa de reinserción",
+  "fr": "programme de réinsertion",
+  "ar": "برنامج إعادة الإدماج"
  },
  {
   "tr": "yeniden suç işlemek",
   "en": "reoffend",
   "de": "rückfällig werden",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "reincidir",
+  "fr": "récidiver",
+  "ar": "يعاود الإجرام"
  },
  {
   "tr": "başyazı",
   "en": "editorial",
   "de": "Leitartikel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "editorial (artículo)",
+  "fr": "éditorial",
+  "ar": "الافتتاحية"
  },
  {
   "tr": "köşe yazarı",
   "en": "columnist",
   "de": "Kolumnist",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "columnista",
+  "fr": "chroniqueur",
+  "ar": "كاتب عمود"
  },
  {
   "tr": "magazin gazetesi",
   "en": "tabloid",
   "de": "Boulevardzeitung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "periódico sensacionalista",
+  "fr": "presse à scandale",
+  "ar": "صحيفة الإثارة"
  },
  {
   "tr": "haber spikeri",
   "en": "anchor",
   "de": "Moderator",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "presentador de noticias",
+  "fr": "présentateur du journal",
+  "ar": "مذيع الأخبار"
  },
  {
   "tr": "yarışma programı",
   "en": "reality show",
   "de": "Reality-Show",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "programa de telerrealidad",
+  "fr": "émission de téléréalité",
+  "ar": "تلفزيون الواقع"
  },
  {
   "tr": "durum komedisi",
   "en": "sitcom",
   "de": "Sitcom",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "comedia de situación",
+  "fr": "sitcom",
+  "ar": "كوميديا الموقف"
  },
  {
   "tr": "pembe dizi",
   "en": "soap opera",
   "de": "Seifenoper",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "telenovela",
+  "fr": "feuilleton",
+  "ar": "مسلسل طويل"
  },
  {
   "tr": "reklam panosu ilanı",
   "en": "billboard ad",
   "de": "Plakatwerbung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "anuncio en valla",
+  "fr": "affiche publicitaire",
+  "ar": "إعلان على لوحة طرق"
  },
  {
   "tr": "sansür",
   "en": "censorship",
   "de": "Zensur",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "censura",
+  "fr": "censure",
+  "ar": "الرقابة"
  },
  {
   "tr": "basın özgürlüğü",
   "en": "press freedom",
   "de": "Pressefreiheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "libertad de prensa",
+  "fr": "liberté de la presse",
+  "ar": "حرية الصحافة"
  },
  {
   "tr": "sahte haber",
   "en": "fake news",
   "de": "Fake News",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "noticias falsas",
+  "fr": "fausses nouvelles",
+  "ar": "أخبار زائفة"
  },
  {
   "tr": "yanlış bilgilendirme",
   "en": "misinformation",
   "de": "Falschinformation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desinformación",
+  "fr": "désinformation",
+  "ar": "معلومات مضللة"
  },
  {
   "tr": "tık tuzağı",
   "en": "clickbait",
   "de": "Clickbait",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cebo de clics",
+  "fr": "piège à clics",
+  "ar": "طعم النقرات"
  },
  {
   "tr": "fenomen",
   "en": "influencer",
   "de": "Influencer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "influyente en redes",
+  "fr": "influenceur",
+  "ar": "مؤثر على الإنترنت"
  },
  {
   "tr": "takipçi",
   "en": "follower",
   "de": "Follower",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "seguidor",
+  "fr": "abonné (réseaux)",
+  "ar": "متابع"
  },
  {
   "tr": "viral",
   "en": "viral",
   "de": "viral",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "viral",
+  "fr": "viral",
+  "ar": "واسع التداول"
  },
  {
   "tr": "etiket (#)",
   "en": "hashtag",
   "de": "Hashtag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "etiqueta (hashtag)",
+  "fr": "mot-dièse",
+  "ar": "وسم"
  },
  {
   "tr": "gündemde",
   "en": "trending",
   "de": "im Trend",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "en tendencia",
+  "fr": "tendance du moment",
+  "ar": "الأكثر تداولا"
  },
  {
   "tr": "abone",
   "en": "subscriber",
   "de": "Abonnent",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "suscriptor",
+  "fr": "abonné",
+  "ar": "مشترك"
  },
  {
   "tr": "izlenme oranı",
   "en": "audience rating",
   "de": "Einschaltquote",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "índice de audiencia",
+  "fr": "audimat",
+  "ar": "نسبة المشاهدة"
  },
  {
   "tr": "en çok izlenen saat",
   "en": "prime time",
   "de": "Hauptsendezeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "horario de máxima audiencia",
+  "fr": "heure de grande écoute",
+  "ar": "وقت الذروة التلفزيوني"
  },
  {
   "tr": "canlı yayın",
   "en": "live broadcast",
   "de": "Live-Übertragung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "retransmisión en directo",
+  "fr": "diffusion en direct",
+  "ar": "بث مباشر"
  },
  {
   "tr": "basın toplantısı",
   "en": "press conference",
   "de": "Pressekonferenz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "rueda de prensa",
+  "fr": "conférence de presse",
+  "ar": "مؤتمر صحفي"
  },
  {
   "tr": "kızılgerdan",
@@ -81260,229 +81800,343 @@
   "tr": "kâr marjı",
   "en": "profit margin",
   "de": "Gewinnspanne",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "margen de beneficio",
+  "fr": "marge bénéficiaire",
+  "ar": "هامش الربح"
  },
  {
   "tr": "nakit akışı",
   "en": "cash flow",
   "de": "Cashflow",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "flujo de caja",
+  "fr": "flux de trésorerie",
+  "ar": "التدفق النقدي"
  },
  {
   "tr": "bilanço",
   "en": "balance sheet",
   "de": "Bilanz",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "balance general",
+  "fr": "bilan comptable",
+  "ar": "الميزانية العمومية"
  },
  {
   "tr": "gelir tablosu",
   "en": "income statement",
   "de": "Gewinn- und Verlustrechnung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cuenta de resultados",
+  "fr": "compte de résultat",
+  "ar": "قائمة الدخل"
  },
  {
   "tr": "fatura numarası",
   "en": "invoice number",
   "de": "Rechnungsnummer",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "número de factura",
+  "fr": "numéro de facture",
+  "ar": "رقم الفاتورة"
  },
  {
   "tr": "satın alma siparişi",
   "en": "purchase order",
   "de": "Bestellung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "orden de compra",
+  "fr": "bon de commande",
+  "ar": "أمر الشراء"
  },
  {
   "tr": "irsaliye",
   "en": "delivery note",
   "de": "Lieferschein",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "albarán",
+  "fr": "bon de livraison",
+  "ar": "إشعار التسليم"
  },
  {
   "tr": "garanti",
   "en": "warranty",
   "de": "Garantie",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "garantía",
+  "fr": "garantie",
+  "ar": "ضمان"
  },
  {
   "tr": "vergi beyannamesi",
   "en": "tax return",
   "de": "Steuererklärung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "declaración de impuestos",
+  "fr": "déclaration d'impôts",
+  "ar": "الإقرار الضريبي"
  },
  {
   "tr": "KDV",
   "en": "VAT",
   "de": "Mehrwertsteuer",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "IVA",
+  "fr": "TVA",
+  "ar": "ضريبة القيمة المضافة"
  },
  {
   "tr": "gümrük vergisi",
   "en": "customs duty",
   "de": "Zollgebühr",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "derechos de aduana",
+  "fr": "droits de douane",
+  "ar": "الرسوم الجمركية"
  },
  {
   "tr": "hesap özeti",
   "en": "bank statement",
   "de": "Kontoauszug",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "extracto bancario",
+  "fr": "relevé bancaire",
+  "ar": "كشف الحساب"
  },
  {
   "tr": "hesap açığı",
   "en": "overdraft",
   "de": "Überziehung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "descubierto",
+  "fr": "découvert bancaire",
+  "ar": "السحب على المكشوف"
  },
  {
   "tr": "kredi limiti",
   "en": "credit limit",
   "de": "Kreditlimit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "límite de crédito",
+  "fr": "plafond de crédit",
+  "ar": "حد الائتمان"
  },
  {
   "tr": "banka kartı",
   "en": "debit card",
   "de": "Debitkarte",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tarjeta de débito",
+  "fr": "carte de débit",
+  "ar": "بطاقة الخصم"
  },
  {
   "tr": "PIN numarası",
   "en": "PIN number",
   "de": "PIN-Nummer",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "número PIN",
+  "fr": "code PIN",
+  "ar": "الرقم السري"
  },
  {
   "tr": "havale",
   "en": "wire transfer",
   "de": "Überweisung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "transferencia bancaria",
+  "fr": "virement",
+  "ar": "حوالة مصرفية"
  },
  {
   "tr": "düzenli ödeme talimatı",
   "en": "standing order",
   "de": "Dauerauftrag",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "orden permanente",
+  "fr": "ordre de virement permanent",
+  "ar": "أمر دفع دوري"
  },
  {
   "tr": "otomatik ödeme",
   "en": "direct debit",
   "de": "Lastschrift",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "domiciliación",
+  "fr": "prélèvement automatique",
+  "ar": "الخصم المباشر"
  },
  {
   "tr": "tasarruf hesabı",
   "en": "savings account",
   "de": "Sparkonto",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cuenta de ahorro",
+  "fr": "compte épargne",
+  "ar": "حساب توفير"
  },
  {
   "tr": "vadesiz hesap",
   "en": "current account",
   "de": "Girokonto",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cuenta corriente",
+  "fr": "compte courant",
+  "ar": "حساب جار"
  },
  {
   "tr": "kredi geri ödemesi",
   "en": "loan repayment",
   "de": "Kredittilgung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "amortización del préstamo",
+  "fr": "remboursement de prêt",
+  "ar": "سداد القرض"
  },
  {
   "tr": "peşinat",
   "en": "down payment",
   "de": "Anzahlung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "entrada (pago inicial)",
+  "fr": "acompte",
+  "ar": "دفعة أولى"
  },
  {
   "tr": "aylık taksit",
   "en": "monthly installment",
   "de": "Monatsrate",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cuota mensual",
+  "fr": "mensualité",
+  "ar": "قسط شهري"
  },
  {
   "tr": "kredi notu",
   "en": "credit score",
   "de": "Kreditwürdigkeit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "puntuación crediticia",
+  "fr": "cote de crédit",
+  "ar": "التصنيف الائتماني"
  },
  {
   "tr": "sigorta poliçesi",
   "en": "insurance policy",
   "de": "Versicherungspolice",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "póliza de seguro",
+  "fr": "police d'assurance",
+  "ar": "وثيقة التأمين"
  },
  {
   "tr": "hasar dilekçesi",
   "en": "claim form",
   "de": "Schadenformular",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "formulario de siniestro",
+  "fr": "déclaration de sinistre",
+  "ar": "استمارة المطالبة"
  },
  {
   "tr": "muafiyet",
   "en": "deductible",
   "de": "Selbstbehalt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "franquicia del seguro",
+  "fr": "franchise d'assurance",
+  "ar": "مبلغ التحمل"
  },
  {
   "tr": "hak sahibi",
   "en": "beneficiary",
   "de": "Begünstigter",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "beneficiario",
+  "fr": "bénéficiaire",
+  "ar": "المستفيد"
  },
  {
   "tr": "emeklilik fonu",
   "en": "pension fund",
   "de": "Pensionsfonds",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fondo de pensiones",
+  "fr": "fonds de pension",
+  "ar": "صندوق التقاعد"
  },
  {
   "tr": "menkul kıymetler borsası",
   "en": "stock exchange",
   "de": "Börse (Wertpapier)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "bolsa de valores",
+  "fr": "bourse des valeurs",
+  "ar": "سوق الأوراق المالية"
  },
  {
   "tr": "hisse fiyatı",
   "en": "share price",
   "de": "Aktienkurs",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "precio de la acción",
+  "fr": "cours de l'action",
+  "ar": "سعر السهم"
  },
  {
   "tr": "portföy",
   "en": "portfolio",
   "de": "Portfolio",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cartera de valores",
+  "fr": "portefeuille",
+  "ar": "المحفظة الاستثمارية"
  },
  {
   "tr": "komisyoncu",
   "en": "broker",
   "de": "Makler (Börse)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "corredor",
+  "fr": "courtier",
+  "ar": "وسيط"
  },
  {
   "tr": "temettü ödemesi",
   "en": "dividend payment",
   "de": "Dividendenzahlung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pago de dividendos",
+  "fr": "versement de dividendes",
+  "ar": "توزيع الأرباح"
  },
  {
   "tr": "piyasa çöküşü",
   "en": "market crash",
   "de": "Börsencrash",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "desplome del mercado",
+  "fr": "krach boursier",
+  "ar": "انهيار السوق"
  },
  {
   "tr": "boğa piyasası",
   "en": "bull market",
   "de": "Bullenmarkt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mercado alcista",
+  "fr": "marché haussier",
+  "ar": "سوق صاعدة"
  },
  {
   "tr": "ayı piyasası",
   "en": "bear market",
   "de": "Bärenmarkt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mercado bajista",
+  "fr": "marché baissier",
+  "ar": "سوق هابطة"
  },
  {
   "tr": "öğüt vermek",
@@ -83852,349 +84506,523 @@
   "tr": "suç ortağı",
   "en": "accomplice",
   "de": "Komplize",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cómplice",
+  "fr": "complice",
+  "ar": "شريك في الجريمة"
  },
  {
   "tr": "yeminli beyan",
   "en": "affidavit",
   "de": "eidesstattliche Erklärung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "declaración jurada",
+  "fr": "déclaration sous serment",
+  "ar": "إفادة خطية بقسم"
  },
  {
   "tr": "nafaka",
   "en": "alimony",
   "de": "Unterhalt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pensión alimenticia",
+  "fr": "pension alimentaire",
+  "ar": "نفقة"
  },
  {
   "tr": "mahkemeye çıkarmak",
   "en": "arraign",
   "de": "vor Gericht stellen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "hacer comparecer",
+  "fr": "traduire devant le juge",
+  "ar": "يمثله أمام المحكمة"
  },
  {
   "tr": "kefalet",
   "en": "bail",
   "de": "Kaution",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fianza",
+  "fr": "caution (liberté)",
+  "ar": "كفالة"
  },
  {
   "tr": "çok eşlilik",
   "en": "bigamy",
   "de": "Bigamie",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "bigamia",
+  "fr": "bigamie",
+  "ar": "الزواج المزدوج"
  },
  {
   "tr": "şantaj",
   "en": "blackmail",
   "de": "Erpressung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "chantaje",
+  "fr": "chantage",
+  "ar": "ابتزاز"
  },
  {
   "tr": "rüşvet",
   "en": "bribery",
   "de": "Bestechung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cohecho",
+  "fr": "corruption (pots-de-vin)",
+  "ar": "الإرشاء"
  },
  {
   "tr": "suçlu",
   "en": "culprit",
   "de": "Täter",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "culpable",
+  "fr": "coupable",
+  "ar": "الجاني"
  },
  {
   "tr": "velayet, gözaltı",
   "en": "custody",
   "de": "Sorgerecht",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "custodia",
+  "fr": "garde, détention provisoire",
+  "ar": "حضانة"
  },
  {
   "tr": "sanık",
   "en": "defendant",
   "de": "Angeklagter",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "acusado",
+  "fr": "accusé",
+  "ar": "المدعى عليه"
  },
  {
   "tr": "ifade (yeminli)",
   "en": "deposition",
   "de": "Zeugenaussage",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "declaración testimonial",
+  "fr": "déposition",
+  "ar": "شهادة تحت القسم"
  },
  {
   "tr": "tutuklu",
   "en": "detainee",
   "de": "Häftling",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "detenido",
+  "fr": "détenu provisoire",
+  "ar": "موقوف"
  },
  {
   "tr": "tahliye",
   "en": "eviction",
   "de": "Zwangsräumung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "desahucio",
+  "fr": "expulsion (logement)",
+  "ar": "إخلاء قسري"
  },
  {
   "tr": "iade etmek (suçlu)",
   "en": "extradite",
   "de": "ausliefern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "extraditar",
+  "fr": "extrader",
+  "ar": "يسلم المطلوبين"
  },
  {
   "tr": "ağır suç",
   "en": "felony",
   "de": "Verbrechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "delito grave",
+  "fr": "crime",
+  "ar": "جناية"
  },
  {
   "tr": "sahtecilik",
   "en": "forgery",
   "de": "Fälschung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "falsificación",
+  "fr": "faux, contrefaçon",
+  "ar": "تزوير"
  },
  {
   "tr": "vasi",
   "en": "guardian",
   "de": "Vormund",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tutor legal",
+  "fr": "tuteur légal",
+  "ar": "الوصي"
  },
  {
   "tr": "kulaktan dolma",
   "en": "hearsay",
   "de": "Hörensagen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "testimonio de oídas",
+  "fr": "ouï-dire",
+  "ar": "شهادة سماعية"
  },
  {
   "tr": "adam öldürme",
   "en": "homicide",
   "de": "Tötungsdelikt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "homicidio",
+  "fr": "homicide",
+  "ar": "قتل"
  },
  {
   "tr": "ihtiyati tedbir",
   "en": "injunction",
   "de": "einstweilige Verfügung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "interdicto",
+  "fr": "injonction",
+  "ar": "أمر قضائي بالمنع"
  },
  {
   "tr": "jüri üyesi",
   "en": "juror",
   "de": "Geschworener",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "miembro del jurado",
+  "fr": "juré",
+  "ar": "محلف في القضية"
  },
  {
   "tr": "hırsızlık",
   "en": "larceny",
   "de": "Diebstahl",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "hurto",
+  "fr": "larcin",
+  "ar": "اختلاس المنقولات"
  },
  {
   "tr": "dava",
   "en": "lawsuit",
   "de": "Klage",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "demanda judicial",
+  "fr": "procès",
+  "ar": "دعوى قضائية"
  },
  {
   "tr": "dava süreci",
   "en": "litigation",
   "de": "Rechtsstreit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "litigio",
+  "fr": "contentieux",
+  "ar": "التقاضي"
  },
  {
   "tr": "yasal boşluk",
   "en": "loophole",
   "de": "Gesetzeslücke",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "vacío legal",
+  "fr": "faille juridique",
+  "ar": "ثغرة قانونية"
  },
  {
   "tr": "taksirle öldürme",
   "en": "manslaughter",
   "de": "Totschlag",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "homicidio imprudente",
+  "fr": "homicide involontaire",
+  "ar": "القتل غير العمد"
  },
  {
   "tr": "hafif suç",
   "en": "misdemeanor",
   "de": "Vergehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "delito menor",
+  "fr": "délit mineur",
+  "ar": "جنحة"
  },
  {
   "tr": "noter",
   "en": "notary",
   "de": "Notar",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "notario",
+  "fr": "notaire",
+  "ar": "كاتب العدل"
  },
  {
   "tr": "suçlu",
   "en": "offender",
   "de": "Straftäter",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "infractor",
+  "fr": "contrevenant",
+  "ar": "مرتكب المخالفة"
  },
  {
   "tr": "şartlı tahliye",
   "en": "parole",
   "de": "Bewährung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "libertad condicional",
+  "fr": "libération conditionnelle",
+  "ar": "الإفراج المشروط"
  },
  {
   "tr": "davacı",
   "en": "plaintiff",
   "de": "Kläger",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "demandante",
+  "fr": "plaignant",
+  "ar": "المدعي"
  },
  {
   "tr": "savcı",
   "en": "prosecutor",
   "de": "Staatsanwalt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fiscal",
+  "fr": "procureur",
+  "ar": "المدعي العام"
  },
  {
   "tr": "fidye",
   "en": "ransom",
   "de": "Lösegeld",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "rescate (pago)",
+  "fr": "rançon",
+  "ar": "فدية"
  },
  {
   "tr": "kaçırmak (kaçakçılık)",
   "en": "smuggle",
   "de": "schmuggeln",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pasar de contrabando",
+  "fr": "passer en contrebande",
+  "ar": "يهرب البضائع"
  },
  {
   "tr": "mahkeme celbi",
   "en": "subpoena",
   "de": "Vorladung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "citación judicial",
+  "fr": "assignation à comparaître",
+  "ar": "أمر حضور"
  },
  {
   "tr": "çağrı kağıdı",
   "en": "summons",
   "de": "Vorladung (Gericht)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "emplazamiento",
+  "fr": "convocation",
+  "ar": "استدعاء"
  },
  {
   "tr": "izinsiz girmek",
   "en": "trespass",
   "de": "Hausfriedensbruch begehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "allanar",
+  "fr": "s'introduire sans droit",
+  "ar": "يتعدى على ملك الغير"
  },
  {
   "tr": "mahkeme heyeti",
   "en": "tribunal",
   "de": "Gericht (Schiedsgericht)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tribunal especial",
+  "fr": "tribunal",
+  "ar": "هيئة قضائية"
  },
  {
   "tr": "vasiyetname",
   "en": "will",
   "de": "Testament",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "testamento",
+  "fr": "testament",
+  "ar": "وصية"
  },
  {
   "tr": "miras",
   "en": "inheritance",
   "de": "Erbe",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "herencia",
+  "fr": "héritage",
+  "ar": "إرث"
  },
  {
   "tr": "varis",
   "en": "heir",
   "de": "Erbe (Person)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "heredero",
+  "fr": "héritier",
+  "ar": "وريث"
  },
  {
   "tr": "mütevelli",
   "en": "trustee",
   "de": "Treuhänder",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fideicomisario",
+  "fr": "fiduciaire",
+  "ar": "أمين الوقف"
  },
  {
   "tr": "kira sözleşmesi",
   "en": "lease",
   "de": "Mietvertrag",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contrato de arrendamiento",
+  "fr": "bail",
+  "ar": "عقد الإيجار"
  },
  {
   "tr": "tapu",
   "en": "deed",
   "de": "Urkunde",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "escritura de propiedad",
+  "fr": "acte de propriété",
+  "ar": "صك الملكية"
  },
  {
   "tr": "teminat",
   "en": "collateral",
   "de": "Sicherheit (Kredit)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aval",
+  "fr": "nantissement",
+  "ar": "ضمانة عينية"
  },
  {
   "tr": "alacaklı",
   "en": "creditor",
   "de": "Gläubiger",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "acreedor",
+  "fr": "créancier",
+  "ar": "دائن"
  },
  {
   "tr": "borçlu",
   "en": "debtor",
   "de": "Schuldner",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "deudor",
+  "fr": "débiteur",
+  "ar": "مديون"
  },
  {
   "tr": "temettü",
   "en": "dividend",
   "de": "Dividende",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dividendo",
+  "fr": "dividende",
+  "ar": "ربح السهم"
  },
  {
   "tr": "özsermaye",
   "en": "equity",
   "de": "Eigenkapital",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "patrimonio neto",
+  "fr": "capitaux propres",
+  "ar": "حقوق الملكية"
  },
  {
   "tr": "denetim",
   "en": "audit",
   "de": "Prüfung (Wirtschaftsprüfung)",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "auditoría",
+  "fr": "audit",
+  "ar": "تدقيق الحسابات"
  },
  {
   "tr": "defter-i kebir",
   "en": "ledger",
   "de": "Hauptbuch",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "libro mayor",
+  "fr": "grand livre",
+  "ar": "دفتر الأستاذ"
  },
  {
   "tr": "fatura",
   "en": "invoice",
   "de": "Rechnung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "factura",
+  "fr": "facture",
+  "ar": "فاتورة"
  },
  {
   "tr": "bayilik",
   "en": "franchise",
   "de": "Franchise",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "franquicia",
+  "fr": "franchise commerciale",
+  "ar": "امتياز تجاري"
  },
  {
   "tr": "hissedar",
   "en": "shareholder",
   "de": "Aktionär",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "accionista",
+  "fr": "actionnaire",
+  "ar": "مساهم"
  },
  {
   "tr": "borsa komisyoncusu",
   "en": "stockbroker",
   "de": "Börsenmakler",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "corredor de bolsa",
+  "fr": "agent de change",
+  "ar": "سمسار البورصة"
  },
  {
   "tr": "tasfiye",
   "en": "liquidation",
   "de": "Liquidation",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "liquidación",
+  "fr": "liquidation",
+  "ar": "تصفية"
  },
  {
   "tr": "vergilendirme",
   "en": "taxation",
   "de": "Besteuerung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tributación",
+  "fr": "imposition",
+  "ar": "فرض الضرائب"
  },
  {
   "tr": "atardamar",
