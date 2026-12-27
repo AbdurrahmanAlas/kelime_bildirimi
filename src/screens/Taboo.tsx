@@ -1,0 +1,262 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { Pressable, StyleSheet, Text, TextInput, Vibration, View } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { C } from '../theme';
+import { Card, Chip, Row, ScreenHeader } from '../ui';
+import { ScreenProps } from './types';
+import { GameHero } from '../gameUi';
+import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
+import { playSfx } from '../sfx';
+import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
+
+type Phase = 'menu' | 'ready' | 'play' | 'turn' | 'end';
+const TEAM_COLORS: [string, string][] = [['#2563eb', '#06b6d4'], ['#db2777', '#f97316']];
+const FLAG: Record<TLang, string> = { tr: '🇹🇷 Türkçe', en: '🇬🇧 İngilizce' };
+
+export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?: (playing: boolean) => void }) {
+  const [stats, setStats] = useState<TabooStats | null>(null);
+  const [phase, setPhase] = useState<Phase>('menu');
+  const [wordLang, setWordLang] = useState<TLang>('en');
+  const [banLang, setBanLang] = useState<TLang>('tr');
+  const [secs, setSecs] = useState(60);
+  const [turns, setTurns] = useState(3);
+  const [names, setNames] = useState(['Takım 1', 'Takım 2']);
+  const [turn, setTurn] = useState(0);            // 0 .. turns*2-1
+  const [scores, setScores] = useState([0, 0]);
+  const [marks, setMarks] = useState<{ i: number; m: Mark }[]>([]);
+  const [pos, setPos] = useState(0);
+  const [remain, setRemain] = useState(secs);
+  const [paused, setPaused] = useState(false);
+  const deck = useRef<number[]>([]);
+  const deadline = useRef(0);
+  const lastTick = useRef(0);
+  const lastTap = useRef(0);
+  const markRef = useRef<{ i: number; m: Mark }[]>([]);
+
+  useEffect(() => { loadTaboo().then(setStats); }, []);
+  useEffect(() => { onPlay?.(phase !== 'menu'); return () => onPlay?.(false); }, [phase]);
+
+  const team = turn % 2;
+  const name = (i: number) => names[i].trim() || `Takım ${i + 1}`;
+  const left = stats ? tabooLeft(stats, pro) : 0;
+  const passLeft = PASS_LIMIT - marks.filter((x) => x.m === 'pass').length;
+  const card = () => cardOf(CARDS[deck.current[pos % deck.current.length]], wordLang, banLang);
+
+  const startMatch = async () => {
+    if (!stats || left <= 0) return;
+    if (!pro) setStats(await startTabooMatch());
+    deck.current = shuffledDeck(); setPos(0); setScores([0, 0]); setTurn(0); setPhase('ready');
+  };
+  const startTurn = () => {
+    markRef.current = []; setMarks([]); setPaused(false); setRemain(secs);
+    deadline.current = Date.now() + secs * 1000; lastTick.current = 0; setPhase('play');
+  };
+  const endTurn = () => {
+    setPos((p) => p + 1); // süre bittiğinde ekrandaki kart bir daha gelmesin
+    void playSfx('buzz', st.sfx); Vibration.vibrate(300);
+    setPhase('turn');
+  };
+  useEffect(() => {
+    if (phase !== 'play' || paused) return;
+    const h = setInterval(() => {
+      const r = Math.max(0, Math.ceil((deadline.current - Date.now()) / 1000));
+      setRemain(r);
+      if (r <= 0) { clearInterval(h); endTurn(); }
+      else if (r <= 5 && r !== lastTick.current) { lastTick.current = r; void playSfx('tick', st.sfx); }
+    }, 150);
+    return () => clearInterval(h);
+  }, [phase, paused]);
+
+  const mark = (m: Mark) => {
+    const now = Date.now();
+    if (now - lastTap.current < 350 || (m === 'pass' && passLeft <= 0)) return; // yanlışlıkla çift dokunma
+    lastTap.current = now;
+    markRef.current = [...markRef.current, { i: deck.current[pos % deck.current.length], m }];
+    setMarks(markRef.current);
+    if (m === 'ok') void playSfx('ding', st.sfx);
+    if (m === 'ban') { void playSfx('buzz', st.sfx); Vibration.vibrate(80); }
+    setPos(pos + 1);
+  };
+  const pause = () => {
+    if (paused) deadline.current = Date.now() + remain * 1000;
+    setPaused(!paused);
+  };
+  // Yanlış basıldıysa tur sonunda dokunarak düzeltilir
+  const cycle = (k: number) => setMarks(marks.map((x, j) => (j !== k ? x : { ...x, m: x.m === 'ok' ? 'ban' : x.m === 'ban' ? 'pass' : 'ok' })));
+  const confirmTurn = () => {
+    const next = scores.slice(); next[team] += turnScore(marks.map((x) => x.m)); setScores(next);
+    if (turn + 1 >= turns * 2) { void noteGameDone(pro); void playSfx('win', st.sfx); setPhase('end'); }
+    else { setTurn(turn + 1); setPhase('ready'); }
+  };
+  const toMenu = () => setPhase('menu');
+  const gated = (fn: () => void) => () => { void afterGame(pro).then(fn); };
+
+  const scoreBoard = (
+    <View style={s.board}>
+      {[0, 1].map((i) => (
+        <LinearGradient key={i} colors={TEAM_COLORS[i]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.score}>
+          <Text style={s.scoreName} numberOfLines={1}>{name(i)}</Text>
+          <Text style={s.scoreNum}>{scores[i]}</Text>
+        </LinearGradient>
+      ))}
+    </View>
+  );
+
+  if (phase === 'menu') {
+    return (
+      <>
+        <GameHero colors={['#7c3aed', '#db2777']} emoji="🤫" title="Yasak Kelime" subtitle="Yasak sözleri söylemeden anlat, takımın bilsin!"
+          cta={left > 0 || !stats ? 'Oyunu başlat  ▶' : 'Bugünlük bitti'} ctaDisabled={!stats || left <= 0} onCta={() => void startMatch()}
+          note={!pro && stats ? `Bugün ${left} maç hakkın var` : `${CARDS.length} kart`} />
+        {!pro && stats && left <= 0 ? (
+          <View style={{ marginBottom: 14, gap: 10 }}>
+            <ExtraPlayButton accent={t.accent} onGrant={async () => setStats(await grantTabooExtra())} />
+            <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Sınırsız oynamak için Pro</Text></Pressable>
+          </View>
+        ) : null}
+        <Card title="Dil" hint="İstediğin gibi karıştır.">
+          <Text style={s.label}>Kelime hangi dilde olsun?</Text>
+          <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={wordLang === l} onPress={() => setWordLang(l)} label={FLAG[l]} />)}</Row>
+          <Text style={s.label}>Yasak sözler hangi dilde olsun?</Text>
+          <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={banLang === l} onPress={() => setBanLang(l)} label={FLAG[l]} />)}</Row>
+        </Card>
+        <Card title="Takımlar">
+          {[0, 1].map((i) => (
+            <TextInput key={i} value={names[i]} maxLength={16} onChangeText={(v) => setNames(names.map((n, j) => (j === i ? v : n)))}
+              placeholder={`Takım ${i + 1}`} placeholderTextColor={C.muted} style={[s.input, { borderColor: TEAM_COLORS[i][0] }]} />
+          ))}
+        </Card>
+        <Card title="Süre ve tur">
+          <Text style={s.label}>Her tur kaç saniye?</Text>
+          <Row cols={3}>{[30, 60, 90].map((n) => <Chip key={n} accent={t.accent} on={secs === n} onPress={() => setSecs(n)} label={`${n} sn`} />)}</Row>
+          <Text style={s.label}>Her takım kaç tur oynasın?</Text>
+          <Row cols={3}>{[2, 3, 5].map((n) => <Chip key={n} accent={t.accent} on={turns === n} onPress={() => setTurns(n)} label={`${n} tur`} />)}</Row>
+        </Card>
+        <Card title="Nasıl oynanır?" icon="help-circle">
+          <Text style={s.tip}>• Telefonu anlatan kişi tutar. Takım arkadaşları ekranı görmez.</Text>
+          <Text style={s.tip}>• Rakip takımdan biri yasak sözleri takip eder.</Text>
+          <Text style={s.tip}>• Bildi: +1 puan · Yasak söz: −1 puan · Pas: en fazla {PASS_LIMIT}.</Text>
+        </Card>
+        <AdBanner pro={pro} />
+      </>
+    );
+  }
+
+  if (phase === 'ready') {
+    return (
+      <>
+        {scoreBoard}
+        <LinearGradient colors={TEAM_COLORS[team]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.ready}>
+          <Text style={s.readyEmoji}>📱</Text>
+          <Text style={s.readyTitle}>Sıra: {name(team)}</Text>
+          <Text style={s.readySub}>Anlatacak kişi telefonu alsın.{'\n'}Tur {Math.floor(turn / 2) + 1}/{turns} · {secs} saniye</Text>
+          <Pressable onPress={startTurn} style={s.white}><Text style={[s.whiteText, { color: TEAM_COLORS[team][0] }]}>Hazırım  ▶</Text></Pressable>
+        </LinearGradient>
+        <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>Oyundan çık</Text></Pressable>
+      </>
+    );
+  }
+
+  if (phase === 'play') {
+    const c = card();
+    return (
+      <>
+        <View style={s.top}>
+          <Text style={s.teamName} numberOfLines={1}>{name(team)} · {turnScore(marks.map((x) => x.m))} puan</Text>
+          <Text style={[s.time, remain <= 5 && { color: C.danger }]}>⏱ {remain}</Text>
+        </View>
+        <View style={s.barBg}><View style={[s.barFill, { width: `${(remain / secs) * 100}%`, backgroundColor: remain <= 5 ? C.danger : TEAM_COLORS[team][0] }]} /></View>
+        {paused ? (
+          <View style={[s.taboo, s.pausedBox]}><Text style={s.readyEmoji}>⏸</Text><Text style={s.readyTitle}>Duraklatıldı</Text></View>
+        ) : (
+          <View style={s.taboo}>
+            <LinearGradient colors={TEAM_COLORS[team]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.wordBox}>
+              <Text style={s.word} numberOfLines={2} adjustsFontSizeToFit>{c.word}</Text>
+            </LinearGradient>
+            {c.banned.map((b) => <Text key={b} style={s.banned}>{b}</Text>)}
+          </View>
+        )}
+        <View style={s.actions}>
+          <Pressable disabled={paused} onPress={() => mark('ban')} style={[s.act, { backgroundColor: '#dc2626' }, paused && s.off]}><Text style={s.actIcon}>✗</Text><Text style={s.actText}>Yasak</Text></Pressable>
+          <Pressable disabled={paused || passLeft <= 0} onPress={() => mark('pass')} style={[s.act, { backgroundColor: '#d97706' }, (paused || passLeft <= 0) && s.off]}><Text style={s.actIcon}>↷</Text><Text style={s.actText}>Pas ({passLeft})</Text></Pressable>
+          <Pressable disabled={paused} onPress={() => mark('ok')} style={[s.act, { backgroundColor: '#16a34a' }, paused && s.off]}><Text style={s.actIcon}>✓</Text><Text style={s.actText}>Bildi</Text></Pressable>
+        </View>
+        <Pressable onPress={pause} style={s.link}><Text style={s.linkText}>{paused ? '▶ Devam et' : '⏸ Duraklat'}</Text></Pressable>
+        {paused ? <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>Oyundan çık</Text></Pressable> : null}
+      </>
+    );
+  }
+
+  if (phase === 'turn') {
+    const n = turnScore(marks.map((x) => x.m));
+    return (
+      <>
+        <ScreenHeader emoji="⏰" title="Süre bitti!" subtitle={`${name(team)}: ${n > 0 ? '+' : ''}${n} puan`} />
+        <Card title="Bu turun kartları" hint="Yanlış bastıysan üstüne dokunup düzelt.">
+          {marks.length === 0 ? <Text style={s.tip}>Bu turda kart işaretlenmedi.</Text> : null}
+          {marks.map((x, k) => (
+            <Pressable key={k} onPress={() => cycle(k)} style={s.row}>
+              <Text style={s.rowWord}>{cardOf(CARDS[x.i], wordLang, banLang).word}</Text>
+              <Text style={[s.rowMark, { color: x.m === 'ok' ? C.success : x.m === 'ban' ? C.danger : C.warn }]}>{x.m === 'ok' ? '✓ Bildi' : x.m === 'ban' ? '✗ Yasak' : '↷ Pas'}</Text>
+            </Pressable>
+          ))}
+        </Card>
+        <Pressable onPress={confirmTurn} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Tamam, devam  →</Text></Pressable>
+      </>
+    );
+  }
+
+  const winner = scores[0] === scores[1] ? -1 : scores[0] > scores[1] ? 0 : 1;
+  return (
+    <>
+      <LinearGradient colors={winner < 0 ? ['#7c3aed', '#db2777'] : TEAM_COLORS[winner]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.ready}>
+        <Text style={s.readyEmoji}>{winner < 0 ? '🤝' : '🏆'}</Text>
+        <Text style={s.readyTitle}>{winner < 0 ? 'Berabere!' : `${name(winner)} kazandı!`}</Text>
+      </LinearGradient>
+      {scoreBoard}
+      <View style={{ gap: 10 }}>
+        <Pressable onPress={gated(() => { setPhase('menu'); })} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni oyun</Text></Pressable>
+        <ProNudge pro={pro} onBuy={onBuy} />
+      </View>
+      <AdBanner pro={pro} />
+    </>
+  );
+}
+
+const s = StyleSheet.create({
+  label: { color: C.muted, fontSize: 12, fontWeight: '800', marginTop: 10, marginBottom: 8 },
+  input: { color: '#fff', fontSize: 16, fontWeight: '800', borderWidth: 2, borderRadius: 14, paddingHorizontal: 14, paddingVertical: 10, marginTop: 8, backgroundColor: 'rgba(255,255,255,0.06)' },
+  tip: { color: C.muted, fontSize: 13.5, lineHeight: 21 },
+  btn: { borderRadius: 18, paddingVertical: 15, alignItems: 'center' },
+  btnText: { color: '#fff', fontSize: 16, fontWeight: '800' },
+  link: { alignItems: 'center', paddingVertical: 10 },
+  linkText: { color: C.muted, fontSize: 14, fontWeight: '700' },
+  board: { flexDirection: 'row', gap: 10, marginTop: 8, marginBottom: 12 },
+  score: { flex: 1, borderRadius: 20, paddingVertical: 12, alignItems: 'center' },
+  scoreName: { color: '#fff', fontSize: 13, fontWeight: '800', paddingHorizontal: 8 },
+  scoreNum: { color: '#fff', fontSize: 32, fontWeight: '900' },
+  ready: { borderRadius: 30, padding: 28, alignItems: 'center', marginTop: 8, marginBottom: 10 },
+  readyEmoji: { fontSize: 56 },
+  readyTitle: { color: '#fff', fontSize: 26, fontWeight: '900', marginTop: 8, textAlign: 'center' },
+  readySub: { color: 'rgba(255,255,255,0.92)', fontSize: 15, marginTop: 8, textAlign: 'center', lineHeight: 22 },
+  white: { backgroundColor: '#fff', borderRadius: 22, paddingHorizontal: 44, paddingVertical: 16, marginTop: 20 },
+  whiteText: { fontSize: 19, fontWeight: '900' },
+  top: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 8, marginBottom: 8, gap: 10 },
+  teamName: { color: '#fff', fontSize: 16, fontWeight: '800', flex: 1 },
+  time: { color: '#fff', fontSize: 24, fontWeight: '900' },
+  barBg: { height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden', marginBottom: 14 },
+  barFill: { height: 10, borderRadius: 5 },
+  taboo: { backgroundColor: C.card, borderRadius: 28, borderWidth: 1, borderColor: C.cardBorder, overflow: 'hidden', paddingBottom: 12, minHeight: 300 },
+  pausedBox: { alignItems: 'center', justifyContent: 'center' },
+  wordBox: { paddingVertical: 24, paddingHorizontal: 16, alignItems: 'center', marginBottom: 8 },
+  word: { color: '#fff', fontSize: 38, fontWeight: '900', textAlign: 'center' },
+  banned: { color: '#fecaca', fontSize: 22, fontWeight: '700', textAlign: 'center', paddingVertical: 7 },
+  actions: { flexDirection: 'row', gap: 10, marginTop: 14 },
+  act: { flex: 1, borderRadius: 20, paddingVertical: 14, alignItems: 'center' },
+  off: { opacity: 0.4 },
+  actIcon: { color: '#fff', fontSize: 26, fontWeight: '900' },
+  actText: { color: '#fff', fontSize: 15, fontWeight: '800' },
+  row: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 11, borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.08)' },
+  rowWord: { color: '#fff', fontSize: 16, fontWeight: '800' },
+  rowMark: { fontSize: 14, fontWeight: '800' },
+});

@@ -460,6 +460,16 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ls.listenTasteUsed(tt, 'B1') && ls.listenLeft(tt, false) === 2, 'dinle: tadımlık haktan düşmez');
   }
 
+  {
+    const tb = load(ROOT + '/src/taboo.ts');
+    ok(tb.CARDS.length > 250 && new Set(tb.CARDS.map((c) => c[0])).size === tb.CARDS.length, `yasak kelime: ${tb.CARDS.length} tekrarsız kart`);
+    const all = tb.CARDS.flatMap((c) => ['tr', 'en'].flatMap((w) => ['tr', 'en'].map((b) => tb.cardOf(c, w, b))));
+    ok(all.every((k) => k.word && k.banned.length >= 3 && new Set(k.banned).size === k.banned.length), 'yasak kelime: her kartta en az 3 farklı yasak söz');
+    ok(tb.turnScore(['ok', 'ok', 'ban', 'pass']) === 1, 'yasak kelime: puan');
+    let s = await tb.startTabooMatch(); s = await tb.startTabooMatch(); s = await tb.startTabooMatch();
+    ok(tb.tabooLeft(s, false) === 0 && tb.tabooLeft(await tb.grantTabooExtra(), false) === 2, 'yasak kelime: günde 3 maç, reklam +2');
+  }
+
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);
 })();

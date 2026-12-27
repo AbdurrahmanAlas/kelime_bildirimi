@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level, Word, emojiPrefix, exampleFor, exampleLangs, tx } from '../words';
 import { isFreeLevel } from '../entitlement';
-import { Card, Chip, Row, ScreenHeader, Segmented, SpeakButton } from '../ui';
+import { Card, Chip, Row, ScreenHeader, SpeakButton } from '../ui';
 import { speak } from '../speech';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
@@ -13,15 +13,18 @@ import { PuzzleGame } from './Puzzle';
 import { WheelGame } from './Wheel';
 import { MatchGame } from './Match';
 import { ListenGame } from './Listen';
+import { TabooGame } from './Taboo';
 import { ChallengeScreen } from './Challenge';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
 
-export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle' | 'listen';
+export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle' | 'listen' | 'taboo';
 let nextMode: GameMode = 'wheel';
 /** Başka bir sekmeden belli bir oyunu açmak için: önce bunu çağır, sonra Öğren sekmesine geç. */
 export const openGame = (m: GameMode) => { nextMode = m; };
+
+const MODES: [GameMode, string, string][] = [['wheel', '🎡', 'Çark'], ['match', '🔗', 'Eşleştir'], ['listen', '🎧', 'Dinle'], ['quiz', '🎯', 'Quiz'], ['puzzle', '🧩', 'Bulmaca'], ['taboo', '🤫', 'Yasak']];
 
 /** "Öğren" sekmesi: Kartlar (çevir ve tekrar et) ve Quiz (sınav). */
 export function Learn(props: ScreenProps) {
@@ -33,10 +36,16 @@ export function Learn(props: ScreenProps) {
   return (
     <>
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
-      {!playing && <View style={{ marginBottom: 10 }}>
-        <Segmented accent={props.t.accent} value={mode} onChange={(m) => { setPlaying(false); setMode(m); }} options={[{ id: 'wheel', label: '🎡\nÇark' }, { id: 'match', label: '🔗\nEşleştir' }, { id: 'listen', label: '🎧\nDinle' }, { id: 'quiz', label: '🎯\nQuiz' }, { id: 'puzzle', label: '🧩\nBulmaca' }]} />
-      </View>}
-      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
+      {!playing && (
+        <View style={ds.modes}>
+          {MODES.map(([id, emoji, label]) => (
+            <Pressable key={id} onPress={() => { setPlaying(false); setMode(id); }} style={[ds.mode, mode === id && { backgroundColor: props.t.accent }]}>
+              <Text style={[ds.modeText, mode === id && { color: '#fff' }]} numberOfLines={1}>{emoji} {label}</Text>
+            </Pressable>
+          ))}
+        </View>
+      )}
+      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'taboo' ? <TabooGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
     </>
   );
 }
@@ -75,6 +84,9 @@ function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }
   );
 }
 const ds = StyleSheet.create({
+  modes: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 6, marginBottom: 10, backgroundColor: C.chip, borderRadius: 16, padding: 5, borderWidth: 1, borderColor: C.cardBorder },
+  mode: { width: '32.5%', paddingVertical: 11, borderRadius: 12, alignItems: 'center' },
+  modeText: { color: 'rgba(255,255,255,0.75)', fontWeight: '800', fontSize: 14 },
   glow: { position: 'absolute', left: -4, right: -4, top: -4, bottom: -4, borderRadius: 26 },
   band: { borderRadius: 20, paddingVertical: 9, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 12 },
   sword: { fontSize: 24 },
