@@ -1,0 +1,281 @@
+8745|omóplato|omoplate|لوح الكتف
+8746|antebrazo|avant-bras|ساعد
+8747|puño|poing|قبضة
+8748|yema del dedo|bout du doigt|طرف الإصبع
+8749|nudillo|jointure du doigt|مفصل الإصبع
+8750|uña de la mano|ongle de la main|ظفر اليد
+8751|uña del pie|ongle du pied|ظفر القدم
+8752|ceja|sourcil|حاجب
+8753|pestaña|cil|رمش
+8754|párpado|paupière|جفن
+8755|mejilla|joue|خد
+8756|frente|front|جبهة
+8757|cuero cabelludo|cuir chevelu|فروة الرأس
+8758|fosa nasal|narine|فتحة الأنف
+8759|lóbulo de la oreja|lobe de l'oreille|شحمة الأذن
+8760|tráquea|trachée|القصبة الهوائية
+8761|esófago|œsophage|المريء
+8762|hígado|foie|كبد
+8763|vejiga|vessie|مثانة
+8764|intestino|intestin|أمعاء
+8765|páncreas|pancréas|بنكرياس
+8766|bazo|rate|طحال
+8767|tendón|tendon|وتر
+8768|ligamento|ligament|رباط
+8769|cartílago|cartilage|غضروف
+8770|cráneo|crâne|جمجمة
+8771|caja torácica|cage thoracique|القفص الصدري
+8772|pelvis|bassin (corps)|حوض العظام
+8773|saliva|salive|لعاب
+8844|motor del coche|moteur de voiture|محرك السيارة
+8845|volante|volant|عجلة القيادة
+8846|caja de cambios|boîte de vitesses|علبة التروس
+8847|pedal de freno|pédale de frein|دواسة الفرامل
+8848|acelerador|accélérateur|دواسة الوقود
+8849|limpiaparabrisas|essuie-glace|ماسحة الزجاج
+8850|parachoques|pare-chocs|صدام السيارة
+8851|capó|capot|غطاء المحرك
+8852|maletero|coffre|صندوق السيارة
+8853|rueda de repuesto|roue de secours|إطار احتياطي
+8854|matrícula|plaque d'immatriculation|لوحة السيارة
+8855|cuentakilómetros|compteur kilométrique|عداد المسافة
+8856|indicador de combustible|jauge à carburant|مؤشر الوقود
+8857|tubo de escape|pot d'échappement|أنبوب العادم
+8858|grúa de remolque|dépanneuse|شاحنة السحب
+8859|hora punta|heure de pointe|ساعة الزحام
+8860|adelantar|doubler|يتجاوز بالسيارة
+8861|luces de emergencia|feux de détresse|أضواء التحذير
+8862|espejo retrovisor|rétroviseur|مرآة الرؤية الخلفية
+8863|cinturón de seguridad|ceinture de sécurité|حزام الأمان
+8864|airbag|airbag|وسادة هوائية
+8865|descapotable|décapotable|سيارة مكشوفة
+8866|sedán|berline|سيارة سيدان
+8867|monovolumen|monospace|سيارة عائلية صغيرة
+8868|camioneta|pick-up|شاحنة صغيرة
+8869|todoterreno|jeep|سيارة جيب
+8870|carretilla elevadora|chariot élévateur|رافعة شوكية
+8871|locomotora|locomotive|قاطرة
+8872|carruaje|voiture à cheval|عربة
+8873|tren de mercancías|train de marchandises|قطار بضائع
+8874|tren de alta velocidad|train à grande vitesse|قطار فائق السرعة
+8875|monorraíl|monorail|قطار أحادي السكة
+8876|escalera mecánica|escalator|سلم متحرك
+8877|puerta giratoria|porte à tambour|باب دوار
+8878|aguacero|averse violente|وابل
+8879|encapotado|couvert|غائم كليا
+8880|bochornoso|lourd et humide|خانق رطب
+8881|fresquito|frisquet|بارد قليلا
+8882|ventoso|venteux|كثير النسمات
+8883|vendaval|grand vent|ريح عاتية
+8884|trueno|coup de tonnerre|دوي الرعد
+8885|aguanieve|neige fondue|مطر ثلجي
+8886|nieve derretida|gadoue|ثلج موحل
+8887|deshelarse|dégeler|يذوب الثلج
+8888|neblina|brume|ضباب خفيف
+8889|calima|brume de chaleur|غشاوة
+8890|rayo de sol|rayon de soleil|شعاع الشمس
+8891|luz del día|lumière du jour|ضوء النهار
+8892|crepúsculo|crépuscule|شفق
+8893|anochecer|tombée de la nuit|غسق
+8894|alba|aube|فجر
+8895|luz de la luna|clair de lune|ضوء القمر
+8896|luz de las estrellas|lumière des étoiles|ضوء النجوم
+8897|cometa|comète|مذنب
+8898|constelación|constellation|كوكبة
+8899|Marte|Mars|المريخ
+8900|Júpiter|Jupiter|المشتري
+8901|Saturno|Saturne|زحل
+8902|Venus|Vénus|الزهرة
+8903|Neptuno|Neptune|نبتون
+8904|Plutón|Pluton|بلوتو
+8905|asteroide|astéroïde|كويكب
+8906|estación espacial|station spatiale|محطة فضائية
+8907|milímetro|millimètre|مليمتر
+8908|centímetro|centimètre|سنتيمتر
+8909|metro|mètre|متر
+8910|milla|mille (distance)|ميل
+8911|gramo|gramme|غرام
+8912|kilogramo|kilogramme|كيلوغرام
+8913|tonelada|tonne|طن
+8914|onza|once|أونصة
+8915|litro|litre|لتر
+8916|mililitro|millilitre|مليلتر
+8917|galón|gallon|غالون
+8918|pinta|pinte|باينت
+8919|doble|double|ضعف
+8920|triple|triple|ثلاثة أضعاف
+8921|puñado|poignée|حفنة
+8922|paquetito|petit paquet|علبة صغيرة
+9254|ardor de estómago|brûlures d'estomac|حرقة المعدة
+9255|indigestión|indigestion|عسر الهضم
+9256|estreñimiento|constipation|إمساك
+9257|diarrea|diarrhée|إسهال
+9258|dolor de garganta|mal de gorge|ألم الحلق
+9259|moqueo|nez qui coule|سيلان الأنف
+9260|nariz tapada|nez bouché|انسداد الأنف
+9261|dolor en el pecho|douleur à la poitrine|ألم الصدر
+9262|dolor de espalda|mal de dos|ألم الظهر
+9263|dolor de cuello|douleur au cou|ألم الرقبة
+9264|agujetas|courbatures|ألم العضلات
+9265|dolor articular|douleur articulaire|ألم المفاصل
+9266|dolor de oído|mal d'oreille|ألم الأذن
+9267|vista cansada|fatigue oculaire|إجهاد العين
+9268|quemadura solar|coup de soleil|حرق الشمس
+9269|congelación|engelure|قضمة الصقيع
+9270|ampolla|ampoule (peau)|بثرة مائية
+9271|astilla|écharde|شظية
+9272|esguince|entorse|التواء
+9273|distensión muscular|claquage|شد عضلي
+9274|luxación|luxation|خلع
+9275|conmoción cerebral|commotion cérébrale|ارتجاج دماغي
+9276|hemorragia nasal|saignement de nez|نزيف الأنف
+9277|hipo|hoquet|زغطة
+9278|bostezos|bâillements|تثاؤب
+9279|estornudos|éternuements|عطاس
+9280|ronquidos|ronflements|شخير
+9281|sonambulismo|somnambulisme|المشي أثناء النوم
+9282|pesadilla|cauchemar|كابوس
+9283|mala costumbre|mauvaise habitude|عادة سيئة
+9284|dejar de fumar|arrêter de fumer|الإقلاع عن التدخين
+9285|nicotina|nicotine|نيكوتين
+9286|resaca|gueule de bois|صداع ما بعد السكر
+9287|cafeína|caféine|كافيين
+9288|bebida energética|boisson énergisante|مشروب الطاقة
+9289|infusión|tisane|شاي الأعشاب
+9290|analgésico|antidouleur|مسكن
+9291|aspirina|aspirine|أسبرين
+9292|antihistamínico|antihistaminique|مضاد الهستامين
+9293|pastilla para la tos|pastille contre la toux|أقراص السعال
+9294|colirio|collyre|قطرة للعين
+9295|espray nasal|spray nasal|بخاخ الأنف
+9296|loción solar|lotion solaire|غسول الوقاية من الشمس
+9297|crema hidratante|crème hydratante|مرطب
+9298|bálsamo labial|baume à lèvres|مرطب الشفاه
+9299|desodorante|déodorant|مزيل العرق
+9300|cuchilla de afeitar|lame de rasoir|شفرة الحلاقة
+9301|cortaúñas|coupe-ongles|قصاصة الأظافر
+9302|pinzas|pince à épiler|ملقط
+9303|bastoncillo|coton-tige|عود القطن
+9304|velocidad de descarga|vitesse de téléchargement|سرعة التنزيل
+9305|punto de acceso móvil|point d'accès mobile|نقطة اتصال
+9306|cable de carga|câble de charge|كابل الشحن
+9307|batería portátil|batterie externe|شاحن متنقل
+9308|auriculares inalámbricos|écouteurs sans fil|سماعات لاسلكية
+9309|reloj inteligente|montre connectée|ساعة ذكية
+9310|funda para portátil|sacoche d'ordinateur|حقيبة الحاسوب المحمول
+9311|alfombrilla del ratón|tapis de souris|لوحة الفأرة
+9312|atajo de teclado|raccourci clavier|اختصار لوحة المفاتيح
+9313|escritorio (pantalla)|bureau (écran)|سطح المكتب
+9314|bandeja de entrada|boîte de réception|البريد الوارد
+9315|responder a todos|répondre à tous|الرد على الجميع
+9316|darse de baja|se désabonner|يلغي الاشتراك
+9317|notificación|notification|إشعار
+9318|ajustes|paramètres|الإعدادات
+9319|foto de perfil|photo de profil|صورة الملف الشخصي
+9320|iniciar sesión|se connecter|يسجل الدخول
+9321|cerrar sesión|se déconnecter|يسجل الخروج
+9322|botón de me gusta|bouton j'aime|زر الإعجاب
+9323|sección de comentarios|espace commentaires|قسم التعليقات
+9324|mensaje directo|message privé|رسالة خاصة
+9325|chat de grupo|discussion de groupe|دردشة جماعية
+9326|mensaje de voz|message vocal|رسالة صوتية
+9327|emoji|émoji|إيموجي
+9328|pegatina|autocollant|ملصق
+9329|videollamada|appel vidéo|مكالمة فيديو
+9330|compartir pantalla|partage d'écran|مشاركة الشاشة
+9331|activar el micrófono|réactiver le micro|يفعل الميكروفون
+9332|almacenamiento en búfer|mise en mémoire tampon|التخزين المؤقت
+9333|pantalla de carga|écran de chargement|شاشة التحميل
+9334|mensaje de error|message d'erreur|رسالة خطأ
+9335|reiniciar el equipo|redémarrer l'appareil|يعيد تشغيل الجهاز
+9336|apagado|arrêt (système)|إيقاف التشغيل
+9337|reinicio|redémarrage|إعادة التشغيل
+9338|desinstalar|désinstaller|يلغي التثبيت
+9339|antivirus|antivirus|مضاد الفيروسات
+9340|cookies|cookies|ملفات تعريف الارتباط
+9341|pestaña del navegador|onglet du navigateur|علامة تبويب المتصفح
+9342|buscador|moteur de recherche|محرك البحث
+9343|página de inicio|page d'accueil|الصفحة الرئيسية
+9344|código QR|code QR|رمز كيو آر
+9345|tinta de impresora|encre d'imprimante|حبر الطابعة
+9346|escáner|scanner|ماسح ضوئي
+9347|campaña de marketing|campagne marketing|حملة تسويقية
+9348|notoriedad de marca|notoriété de la marque|الوعي بالعلامة
+9349|público objetivo|public cible|الفئة المستهدفة
+9350|grupo focal|groupe de discussion|مجموعة التركيز
+9351|estudio de mercado|étude de marché|أبحاث السوق
+9352|fidelidad del cliente|fidélité des clients|ولاء العملاء
+9353|atención al cliente|service client|خدمة العملاء
+9354|objetivo de ventas|objectif de vente|هدف المبيعات
+9355|argumento de venta|argumentaire de vente|عرض المبيعات
+9356|llamada en frío|appel à froid|اتصال تسويقي مفاجئ
+9357|seguimiento|suivi|متابعة
+9358|tasa de conversión|taux de conversion|معدل التحويل
+9359|página de destino|page de destination|صفحة الهبوط
+9360|llamada a la acción|appel à l'action|دعوة لاتخاذ إجراء
+9361|publicación en redes sociales|publication sur les réseaux|منشور على وسائل التواصل
+9362|creador de contenido|créateur de contenu|صانع محتوى
+9363|redactor publicitario|concepteur-rédacteur|كاتب إعلانات
+9364|diseñador gráfico|graphiste|مصمم جرافيك
+9365|desarrollador web|développeur web|مطور ويب
+9366|ingeniero de software|ingénieur logiciel|مهندس برمجيات
+9367|analista de datos|analyste de données|محلل بيانات
+9368|jefe de proyecto|chef de projet|مدير المشروع
+9369|jefe de producto|chef de produit|مدير المنتج
+9370|jefe de equipo|chef d'équipe|قائد الفريق
+9371|recursos humanos|ressources humaines|الموارد البشرية
+9372|nómina|paie|مسير الرواتب
+9373|incorporación de personal|intégration des nouveaux|تهيئة الموظف الجديد
+9374|evaluación del desempeño|évaluation des performances|تقييم الأداء
+9375|descripción del puesto|fiche de poste|الوصف الوظيفي
+9376|oferta de empleo|offre d'emploi|عرض وظيفي
+9377|plazo de preaviso|préavis|فترة الإشعار
+9378|carta de dimisión|lettre de démission|خطاب الاستقالة
+9379|carta de recomendación|lettre de recommandation|رسالة توصية
+9380|carta de presentación|lettre de motivation|رسالة التغطية
+9381|pintura al óleo|peinture à l'huile|لوحة زيتية
+9382|pintura acrílica|peinture acrylique|طلاء أكريليك
+9383|cuaderno de bocetos|carnet de croquis|دفتر الرسم
+9384|dibujo a lápiz|dessin au crayon|رسم بالقلم الرصاص
+9385|caligrafía|calligraphie|فن الخط
+9386|origami|origami|أوريغامي
+9387|tejido de punto|tricot|حياكة
+9388|ganchillo|crochet|كروشيه
+9389|máquina de coser|machine à coudre|ماكينة الخياطة
+9390|álbum de recortes|album souvenir|دفتر الذكريات
+9391|torno de alfarero|tour de potier|دولاب الفخار
+9392|trabajo en madera|travail du bois|أشغال الخشب
+9393|carpintería|menuiserie|نجارة
+9394|metalistería|travail du métal|أشغال المعادن
+9395|jardinería|jardinage|البستنة
+9396|observación de estrellas|observation des étoiles|رصد النجوم
+9397|caña de pescar|canne à pêche|صنارة الصيد
+9398|caza|chasse|صيد
+9399|acampada|séjour en camping|رحلة تخييم
+9400|escalada en roca|escalade|تسلق الصخور
+9401|buceo con botella|plongée sous-marine|الغوص بالأسطوانة
+9402|esnórquel|plongée avec tuba|الغطس بالأنبوب
+9403|tabla de surf|planche de surf|لوح ركوب الأمواج
+9404|velero|bateau à voile|مركب شراعي
+9405|esquí acuático|ski nautique|التزلج على الماء
+9406|pista de patinaje|patinoire|حلبة التزلج
+9407|pista de esquí|piste de ski|منحدر التزلج
+9408|raqueta de nieve|raquette à neige|حذاء الثلج
+9409|perro de trineo|chien de traîneau|كلب الزلاجة
+9410|bicicleta de montaña|vélo tout terrain|دراجة جبلية
+9411|bicicleta de carretera|vélo de route|دراجة طرق
+9412|monopatinaje|skate|رياضة لوح التزلج
+9413|patines de ruedas|patins à roulettes|أحذية التزلج بعجلات
+9414|bolera|salle de bowling|صالة البولينغ
+9415|billar|billard|بلياردو
+9416|dardos|fléchettes|رمي السهام
+9417|juego de cartas|jeu de cartes|لعبة الورق
+9418|póquer|poker|بوكر
+9419|solitario|solitaire|سوليتير
+9420|crucigrama|mots croisés|الكلمات المتقاطعة
+9421|sudoku|sudoku|سودوكو
+9422|rompecabezas|puzzle|لعبة تركيب القطع
+9423|videojuego|jeu vidéo|لعبة فيديو
+9424|consola|console de jeux|جهاز الألعاب
+9425|mando|manette|ذراع التحكم
+9426|salón recreativo|salle d'arcade|صالة الألعاب

@@ -1,0 +1,97 @@
+9465|asesorar|conseiller|يسدي النصح
+9466|asombroso|étonnant|مذهل
+9467|divertir|amuser|يسلي
+9468|divertido|amusant|مسل
+9469|anuncio|annonce|إعلان
+9470|molesto|agaçant|مزعج
+9471|pedir disculpas|s'excuser|يقدم اعتذارا
+9472|disculpa|excuses|اعتذار
+9473|atractivo|attirant|جذاب
+9474|belleza|beauté|جمال
+9475|aburrir|ennuyer|يضجر
+9476|recoger|ramasser|يجمع
+9477|completamente|complètement|تماما
+9478|confundir|embrouiller|يربك
+9479|confusión|confusion|التباس
+9480|creación|création|ابتكار
+9481|decepcionar|décevoir|يخيب الأمل
+9482|educar|instruire|يثقف
+9483|emplear|embaucher|يوظف
+9484|agradable|plaisant|ماتع
+9485|disfrute|plaisir|استمتاع
+9486|entusiasmar|enthousiasmer|يثير الحماس
+9487|servicial|serviable|متعاون
+9488|imaginación|imagination|خيال
+9489|informar|renseigner|يخبر
+9490|inventor|inventeur|مخترع
+9491|liderazgo|leadership|قيادة
+9492|participación|participation|مشاركة
+9493|político|homme politique|سياسي
+9494|contaminar|polluer|يلوث
+9495|poblar|peupler|يعمر بالسكان
+9496|preparación|préparation|تحضير
+9497|protección|protection|حماية
+9498|recomendar|recommander|يوصي
+9499|recomendación|recommandation|توصية
+9500|reducción|réduction|تخفيض
+9501|relación|relation|علاقة
+9502|repetición|répétition|تكرار
+9503|representante|représentant|ممثل
+9504|complacer|contenter|يشبع الرغبة
+9505|científico|scientifique|علمي
+9506|selección|sélection|انتقاء
+9507|fortaleza|force|قوة
+9508|sugerencia|suggestion|اقتراح
+9509|sorprendente|surprenant|مفاجئ
+9510|traducir|traduire|يترجم
+9511|traductor|traducteur|مترجم
+9512|transporte|transport|نقل
+9513|visitante|visiteur|زائر
+9954|herrero|forgeron|حداد
+9955|cerrajero|serrurier|صانع الأقفال
+9956|conserje|concierge|حارس المبنى
+9957|recepcionista|réceptionniste|موظف الاستقبال
+9958|contable|comptable|محاسب
+9959|minero|mineur|عامل منجم
+9960|pastor|berger|راع
+9961|escultor|sculpteur|نحات
+9962|reportero|reporter|مراسل
+9963|bibliotecario|bibliothécaire|أمين المكتبة
+9964|profesor universitario|maître de conférences|محاضر
+9965|niñera|baby-sitter|جليسة الأطفال
+9966|camarera|serveuse|نادلة
+9967|barman|barman|ساقي المشروبات
+9968|mensajero|coursier|ساع
+9969|detective|détective|محقق
+9970|cirujano|chirurgien|جراح
+9971|veterinario|vétérinaire|طبيب بيطري
+9972|terapeuta|thérapeute|معالج
+9973|psicólogo|psychologue|طبيب نفسي
+9974|actriz|actrice|ممثلة
+9975|compositor|compositeur|ملحن
+9976|mago|magicien|ساحر
+9977|payaso|clown|مهرج
+9978|humorista|humoriste|كوميدي
+9979|ciclista|cycliste|راكب دراجة
+9980|senderista|randonneur|متنزه جبلي
+9981|escalador|grimpeur|متسلق
+9982|nadador|nageur|سباح
+9983|buceador|plongeur|غواص
+9984|esquiador|skieur|متزلج
+9985|surfista|surfeur|راكب الأمواج
+9986|corredor aficionado|joggeur|عداء هاو
+9987|anfitrión|hôte|مضيف
+9988|principiante|débutant|مبتدئ
+9989|aliado|allié|حليف
+9990|niño pequeño|bambin|طفل دارج
+9991|chisporrotear|grésiller|يئز على النار
+9992|crujir al masticar|croquer|يقرمش
+9993|fruncir el ceño|froncer les sourcils|يقطب جبينه
+9994|cabecear|acquiescer|يومئ موافقا
+9995|encogerse de hombros|hausser les épaules|يهز كتفيه
+9996|besar|embrasser|يقبل
+9997|arrodillarse|s'agenouiller|يركع
+9998|esquivar|esquiver|يراوغ
+9999|voltear|retourner|يقلب
+10000|aletear|voleter|يرفرف
+10001|batir|battre des ailes|يصفق بجناحيه

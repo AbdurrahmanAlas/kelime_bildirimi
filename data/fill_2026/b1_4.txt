@@ -1,0 +1,180 @@
+8083|África|Afrique|أفريقيا
+8084|Asia|Asie|آسيا
+8085|Europa|Europe|أوروبا
+8086|América del Norte|Amérique du Nord|أمريكا الشمالية
+8087|América del Sur|Amérique du Sud|أمريكا الجنوبية
+8088|Antártida|Antarctique|القارة القطبية الجنوبية
+8089|Oceanía|Océanie|أوقيانوسيا
+8090|Mediterráneo|Méditerranée|البحر المتوسط
+8091|mar Negro|mer Noire|البحر الأسود
+8092|mar Egeo|mer Égée|بحر إيجة
+8093|océano Atlántico|océan Atlantique|المحيط الأطلسي
+8094|océano Pacífico|océan Pacifique|المحيط الهادئ
+8095|océano Índico|océan Indien|المحيط الهندي
+8096|Ártico|Arctique|القطب الشمالي
+8097|Sáhara|Sahara|الصحراء الكبرى
+8098|Alpes|Alpes|جبال الألب
+8099|Himalaya|Himalaya|جبال الهيمالايا
+8100|Andes|Andes|جبال الأنديز
+8101|Amazonas|Amazone|الأمازون
+8102|Nilo|Nil|النيل
+8103|Danubio|Danube|الدانوب
+8104|Éufrates|Euphrate|الفرات
+8105|Tigris|Tigre|دجلة
+8106|Bósforo|Bosphore|البوسفور
+8107|Anatolia|Anatolie|الأناضول
+8108|Estambul|Istanbul|إسطنبول
+8109|Ankara|Ankara|أنقرة
+8110|Esmirna|Izmir|إزمير
+8111|Londres|Londres|لندن
+8112|París|Paris|باريس
+8113|Berlín|Berlin|برلين
+8114|Madrid|Madrid|مدريد
+8115|Roma|Rome|روما
+8116|Moscú|Moscou|موسكو
+8117|Tokio|Tokyo|طوكيو
+8118|Pekín|Pékin|بكين
+8119|El Cairo|Le Caire|القاهرة
+8120|Nueva York|New York|نيويورك
+8121|Washington|Washington|واشنطن
+8122|Viena|Vienne|فيينا
+8123|Atenas|Athènes|أثينا
+8124|Ámsterdam|Amsterdam|أمستردام
+8125|Bruselas|Bruxelles|بروكسل
+8126|Praga|Prague|براغ
+8127|Varsovia|Varsovie|وارسو
+8128|Lisboa|Lisbonne|لشبونة
+8129|Dubái|Dubaï|دبي
+8130|noreste|nord-est|الشمال الشرقي
+8131|suroeste|sud-ouest|الجنوب الغربي
+8132|latitud|latitude|خط العرض
+8133|hemisferio|hémisphère|نصف الكرة الأرضية
+8134|trópico|tropique|المدار
+8135|polar|polaire|قطبي
+8136|archipiélago|archipel|أرخبيل
+8137|golfo|golfe|خليج
+8138|estrecho|détroit|مضيق
+8139|delta|delta|دلتا
+8140|cañón|canyon|أخدود
+8141|estepa|steppe|سهوب
+8142|tundra|toundra|تندرا
+8143|sabana|savane|سافانا
+8144|géiser|geyser|ينبوع حار متدفق
+8145|atolón|atoll|جزيرة مرجانية
+8146|fiordo|fjord|خليج جليدي
+8147|istmo|isthme|برزخ
+8148|cuenca|bassin|حوض
+8149|cresta|crête|حيد جبلي
+8632|pasear|flâner|يتنزه
+8633|cojear|boiter|يعرج
+8634|andar de puntillas|marcher sur la pointe des pieds|يمشي على أطراف أصابعه
+8635|arrastrarse sigilosamente|se glisser furtivement|يزحف خلسة
+8636|andar a zancadas|marcher à grands pas|يمشي بخطوات واسعة
+8637|dar saltitos|sautiller|يحجل
+8638|deslizarse suavemente|planer|ينساب
+8639|caer rodando|dégringoler|يتدحرج ساقطا
+8640|tambalearse|trébucher|يتعثر
+8641|tropezar con|buter sur|يتعثر ويسقط
+8642|saltar|bondir|يثب
+8643|bambolearse|vaciller|يتمايل
+8644|arrastrar los pies|traîner les pieds|يجر قدميه
+8645|salir disparado|filer|يندفع مسرعا
+8646|caminar penosamente|marcher péniblement|يمشي بتثاقل
+8647|vagar|rôder|يطوف
+8648|refunfuñar|marmonner|يتمتم متذمرا
+8649|farfullar|bredouiller|يغمغم
+8650|murmurar|murmurer|يهمهم
+8651|bramar|beugler|يجأر
+8652|soltar un alarido|pousser un cri aigu|يصرخ صرخة حادة
+8653|reírse tontamente|glousser|يقهقه بخفة
+8654|reírse entre dientes|rire doucement|يضحك ضحكة خافتة
+8655|gemir|gémir|يئن
+8656|quejarse gimiendo|geindre|يتأوه
+8657|jadear|haleter|يشهق
+8658|sisear|siffler (serpent)|يفح
+8659|gruñir|grogner|يزمجر
+8660|rugir|rugir|يزأر
+8661|aullar|hurler à la mort|يعوي
+8662|ronronear|ronronner|يخرخر
+8663|piar|pépier|يغرد
+8664|tararear|fredonner|يدندن
+8665|susurrar (hojas)|bruire|يحف
+8666|crujir|grincer|يصر
+8667|chirriar|couiner|يزقزق بحدة
+8668|golpe sordo|bruit sourd|صوت ارتطام مكتوم
+8669|golpear con estruendo|claquer|يدق بقوة
+8670|hacer estrépito|cliqueter bruyamment|يقعقع
+8671|tintinear|tinter|يصلصل
+8672|hacer tictac|faire tic-tac|يتكتك
+8673|retumbar|gronder|يدوي
+8674|echar una ojeada|jeter un coup d'œil furtif|يسترق النظر
+8675|entrecerrar los ojos|plisser les yeux|يضيق عينيه
+8676|hojear|feuilleter|يتصفح
+8677|desplazarse por la pantalla|faire défiler|يمرر الشاشة
+8678|arrebatar|arracher|ينتزع
+8679|aferrar|serrer fort|يقبض بشدة
+8680|pellizcar|pincer|يقرص
+8681|acariciar|caresser|يمسد
+8682|dar un toque con el dedo|enfoncer le doigt|ينخز
+8683|dar patadas|donner des coups de pied|يرفس
+8684|empujar bruscamente|bousculer|يدفع بعنف
+8685|dar un codazo suave|donner un coup de coude|يلكز
+8686|acurrucarse|câliner|يعانق بحنان
+8687|fregar|frotter à la brosse|يدعك
+8688|enjuagar|rincer|يشطف
+8689|desatar|dénouer|يفك الرباط
+8690|desenvolver|déballer|يفك الغلاف
+8691|apilar|empiler|يكدس
+8692|rasgar|déchirer|يمزق
+8693|partirse con un chasquido|se casser net|ينكسر بطقطقة
+8694|echar|lancer doucement|يقذف بخفة
+8695|arrojar con fuerza|lancer violemment|يرمي بعنف
+8696|tirar con violencia|balancer|يطوح
+8697|ataque de ira|accès de rage|نوبة غضب
+8698|furia|fureur|سخط
+8699|envidia|envie|حسد
+8700|culpa|culpabilité|شعور بالذنب
+8701|asco|dégoût|اشمئزاز
+8702|terror|terreur|ذعر
+8703|nerviosismo|nervosité|توتر أعصاب
+8704|afecto|affection|مودة
+8705|añoranza|nostalgie|اشتياق
+8706|nostalgia del hogar|mal du pays|الحنين إلى الوطن
+8707|optimismo|optimisme|تفاؤل
+8708|pesimismo|pessimisme|تشاؤم
+8709|sospecha|soupçon|ريبة
+8710|asombro|stupéfaction|دهشة
+8711|estupefacción|ébahissement|ذهول
+8712|bochorno|embarras|إحراج
+8713|frustración|frustration|إحباط
+8714|irritación|irritation|انزعاج
+8715|decepción|déception|خيبة أمل
+8716|satisfacción|satisfaction|رضا
+8717|contento, dicha|contentement|قناعة
+8718|serenidad|sérénité|سكينة
+8719|egoísta|égoïste|أناني
+8720|codicioso|avide|طماع
+8721|sombrío|lugubre|كئيب
+8722|voluble|d'humeur changeante|متقلب المزاج
+8723|gruñón|grincheux|سيئ المزاج
+8724|extrovertido|extraverti|منفتح
+8725|hablador|bavard|ثرثار
+8726|fiel|fidèle|مخلص
+8727|decidido|déterminé|مصمم
+8728|trabajador|travailleur|مجتهد
+8729|descuidado|négligent|مهمل
+8730|impaciente|impatient|قليل الصبر
+8731|cobarde|lâche|جبان
+8732|deshonesto|malhonnête|غير أمين
+8733|despreocupado|facile à vivre|سهل المعشر
+8734|sociable|sociable|اجتماعي
+8735|encantador|séduisant|جذاب
+8736|ingenioso|spirituel|ظريف البديهة
+8737|sarcástico|sarcastique|ساخر
+8738|infantil|puéril|صبياني
+8739|romántico|romantique|رومانسي
+8740|aventurero|aventureux|محب للمغامرة
+8741|cauteloso|prudent|متحفظ
+8742|tobillo|cheville|كاحل
+8743|muslo|cuisse|فخذ
+8744|cadera|hanche|ورك
