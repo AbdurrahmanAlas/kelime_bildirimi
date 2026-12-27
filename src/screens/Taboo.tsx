@@ -1,15 +1,15 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, TextInput, Vibration, View } from 'react-native';
+import { Animated, Pressable, StyleSheet, Text, TextInput, Vibration, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { GameHero } from '../gameUi';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
-import { playSfx } from '../sfx';
-import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
+import { playSfx, startMusic, stopMusic } from '../sfx';
+import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, loadTabooMusic, saveTabooMusic, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
 
-type Phase = 'menu' | 'ready' | 'play' | 'turn' | 'end';
+type Phase = 'menu' | 'ready' | 'count' | 'play' | 'turn' | 'end';
 const TEAM_COLORS: [string, string][] = [['#2563eb', '#06b6d4'], ['#db2777', '#f97316']];
 const FLAG: Record<TLang, string> = { tr: '🇹🇷 Türkçe', en: '🇬🇧 İngilizce' };
 
@@ -33,7 +33,27 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
   const lastTap = useRef(0);
   const markRef = useRef<{ i: number; m: Mark }[]>([]);
 
-  useEffect(() => { loadTaboo().then(setStats); }, []);
+  const [music, setMusic] = useState(true);
+  const [count, setCount] = useState(3);
+  const pop = useRef(new Animated.Value(1)).current;
+
+  useEffect(() => { loadTaboo().then(setStats); loadTabooMusic().then(setMusic); }, []);
+  // Hafif arka fon müziği: geri sayım ve tur boyunca çalar, duraklatınca susar
+  const playing = (phase === 'count' || phase === 'play') && !paused;
+  useEffect(() => {
+    if (playing && music) void startMusic(); else stopMusic();
+    return () => { stopMusic(); };
+  }, [playing, music]);
+  const toggleMusic = () => { void saveTabooMusic(!music); setMusic(!music); };
+  // 3 · 2 · 1 · Başla!
+  useEffect(() => {
+    if (phase !== 'count') return;
+    pop.setValue(0);
+    Animated.spring(pop, { toValue: 1, friction: 4, tension: 80, useNativeDriver: true }).start();
+    void playSfx(count > 0 ? 'tick' : 'ding', st.sfx);
+    const h = setTimeout(() => { if (count > 0) setCount(count - 1); else startTurn(); }, count > 0 ? 900 : 600);
+    return () => clearTimeout(h);
+  }, [phase, count]);
   useEffect(() => { onPlay?.(phase !== 'menu'); return () => onPlay?.(false); }, [phase]);
 
   const team = turn % 2;
@@ -47,6 +67,7 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
     if (!pro) setStats(await startTabooMatch());
     deck.current = shuffledDeck(); setPos(0); setScores([0, 0]); setTurn(0); setPhase('ready');
   };
+  const countDown = () => { markRef.current = []; setMarks([]); setPaused(false); setCount(3); setPhase('count'); };
   const startTurn = () => {
     markRef.current = []; setMarks([]); setPaused(false); setRemain(secs);
     deadline.current = Date.now() + secs * 1000; lastTick.current = 0; setPhase('play');
@@ -150,10 +171,21 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
           <Text style={s.readyEmoji}>📱</Text>
           <Text style={s.readyTitle}>Sıra: {name(team)}</Text>
           <Text style={s.readySub}>Anlatacak kişi telefonu alsın.{'\n'}Tur {Math.floor(turn / 2) + 1}/{turns} · {secs} saniye</Text>
-          <Pressable onPress={startTurn} style={s.white}><Text style={[s.whiteText, { color: TEAM_COLORS[team][0] }]}>Hazırım  ▶</Text></Pressable>
+          <Pressable onPress={countDown} style={s.white}><Text style={[s.whiteText, { color: TEAM_COLORS[team][0] }]}>Hazırım  ▶</Text></Pressable>
         </LinearGradient>
+        <Pressable onPress={toggleMusic} style={s.link}><Text style={s.linkText}>{music ? '🎵 Müzik açık' : '🔇 Müzik kapalı'}</Text></Pressable>
         <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>Oyundan çık</Text></Pressable>
       </>
+    );
+  }
+
+  if (phase === 'count') {
+    return (
+      <LinearGradient colors={TEAM_COLORS[team]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={[s.ready, s.countBox]}>
+        <Text style={s.readyTitle}>{name(team)}</Text>
+        <Animated.Text style={[count > 0 ? s.countNum : s.countGo, { opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.3, 1] }) }] }]}>{count > 0 ? count : 'Başla!'}</Animated.Text>
+        <Text style={s.readySub}>Hazır ol…</Text>
+      </LinearGradient>
     );
   }
 
@@ -241,6 +273,9 @@ const s = StyleSheet.create({
   readySub: { color: 'rgba(255,255,255,0.92)', fontSize: 15, marginTop: 8, textAlign: 'center', lineHeight: 22 },
   white: { backgroundColor: '#fff', borderRadius: 22, paddingHorizontal: 44, paddingVertical: 16, marginTop: 20 },
   whiteText: { fontSize: 19, fontWeight: '900' },
+  countBox: { minHeight: 420, justifyContent: 'center' },
+  countNum: { color: '#fff', fontSize: 150, fontWeight: '900', marginVertical: 10 },
+  countGo: { color: '#fff', fontSize: 68, fontWeight: '900', marginVertical: 50 },
   top: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 8, marginBottom: 8, gap: 10 },
   teamName: { color: '#fff', fontSize: 16, fontWeight: '800', flex: 1 },
   time: { color: '#fff', fontSize: 24, fontWeight: '900' },

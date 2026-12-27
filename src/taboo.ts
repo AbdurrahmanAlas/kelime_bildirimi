@@ -40,3 +40,8 @@ export async function startTabooMatch(now = new Date()) { const s = await loadTa
 /** Ödüllü reklam izlenince +2 maç. */
 export async function grantTabooExtra() { const s = await loadTaboo(); return store({ ...s, today: Math.max(0, s.today - 2) }); }
 export const tabooLeft = (s: TabooStats, pro: boolean) => (pro ? 99 : Math.max(0, TABOO_FREE_PER_DAY - s.today));
+
+// Yasak Kelime'nin kendi müzik tercihi (ilk açılışta açık)
+const MUSIC_KEY = 'taboo.music';
+export async function loadTabooMusic(): Promise<boolean> { try { return (await AsyncStorage.getItem(MUSIC_KEY)) !== '0'; } catch { return true; } }
+export async function saveTabooMusic(on: boolean) { try { await AsyncStorage.setItem(MUSIC_KEY, on ? '1' : '0'); } catch {} }

@@ -291,3 +291,268 @@ eat|yemek,ağız,aç,karın|food,mouth,hungry,meal
 drink|içmek,su,susamak,bardak|water,thirsty,glass,juice
 drive|sürmek,araba,ehliyet,şoför|car,license,road,wheel
 buy|satın almak,para,dükkan,satmak|money,shop,sell,pay
+plum|meyve,mor,çekirdek,erik ağacı|fruit,purple,stone,tree
+apricot|meyve,turuncu,Malatya,kuru|fruit,orange,dried,stone
+fig|meyve,ağaç,mor,tatlı|fruit,sweet,tree,seeds
+melon|meyve,yaz,sarı,karpuz|fruit,summer,watermelon,sweet
+kiwi|meyve,yeşil,tüylü,vitamin|fruit,green,brown,bird
+coconut|meyve,tropik,süt,ağaç|palm,milk,tropical,shell
+eggplant|sebze,mor,musakka,kızartma|vegetable,purple,long,fry
+spinach|yeşil,sebze,Temel Reis,demir|green,vegetable,Popeye,iron
+lettuce|salata,yeşil,yaprak,marul|salad,green,leaf,vegetable
+cabbage|lahana sarması,sebze,yeşil,turşu|vegetable,green,leaves,round
+pumpkin|turuncu,tatlı,Cadılar Bayramı,sebze|orange,Halloween,pie,vegetable
+corn|sarı,patlamış,tane,tarla|yellow,popcorn,field,maize
+bean|kuru,yemek,sebze,taze|vegetable,green,coffee,seed
+olive|zeytinyağı,siyah,yeşil,kahvaltı|oil,black,green,tree
+walnut|kabuk,kuruyemiş,beyin,kırmak|nut,shell,brain,crack
+yogurt|süt,beyaz,ayran,kaşık|milk,white,dairy,spoon
+jam|reçel,tatlı,kahvaltı,meyve|sweet,fruit,bread,jar
+flour|un,ekmek,beyaz,hamur|bread,white,bake,wheat
+oil|yağ,kızartmak,zeytin,sıvı|olive,fry,cook,liquid
+vinegar|ekşi,salata,turşu,sirke|sour,salad,pickle,wine
+pasta|makarna,İtalyan,haşlamak,sos|Italy,spaghetti,boil,sauce
+hamburger|köfte,ekmek,fast food,patates|burger,bun,fast food,beef
+sausage|sosis,et,sandviç,kahvaltı|meat,hot dog,pork,grill
+dessert|tatlı,yemek sonrası,pasta,şeker|sweet,after,cake,meal
+candy|şeker,tatlı,çocuk,çikolata|sweet,sugar,kids,chocolate
+biscuit|bisküvi,çay,tatlı,un|cookie,tea,sweet,crunchy
+lemonade|limon,içmek,yaz,soğuk|lemon,drink,summer,cold
+menu|restoran,yemek listesi,seçmek,garson|restaurant,list,order,food
+recipe|tarif,yemek,malzeme,yapmak|cook,food,ingredients,instructions
+pot|tencere,yemek,kapak,pişirmek|cook,lid,soup,kitchen
+pan|tava,kızartmak,yumurta,ocak|fry,egg,cook,stove
+kettle|su,kaynatmak,çay,ısıtıcı|water,boil,tea,hot
+cup|içmek,çay,kahve,bardak|drink,coffee,tea,mug
+bottle|şişe,su,cam,kapak|water,glass,cap,drink
+bowl|kase,çorba,yuvarlak,yemek|soup,round,dish,cereal
+tray|tepsi,taşımak,garson,servis|carry,waiter,serve,flat
+napkin|peçete,ağız,silmek,sofra|wipe,mouth,table,paper
+toaster|ekmek,kızartmak,tost,kahvaltı|bread,toast,heat,breakfast
+microwave|ısıtmak,fırın,yemek,dakika|heat,oven,food,wave
+dishwasher|bulaşık,yıkamak,makine,tabak|wash,dishes,plates,machine
+iron|ütü,kırışık,sıcak,demir|clothes,metal,hot,smooth
+broom|süpürmek,cadı,temizlik,süpürge|sweep,witch,clean,floor
+bucket|kova,su,temizlik,taşımak|water,carry,pail,sand
+sponge|sünger,yıkamak,bulaşık,yumuşak|wash,soft,clean,water
+scissors|makas,kesmek,kağıt,terzi|cut,paper,sharp,blades
+needle|iğne,dikmek,iplik,batmak|sew,thread,sharp,injection
+hammer|çekiç,çivi,vurmak,tamir|nail,hit,tool,wood
+nail|çivi,tırnak,çekiç,parmak|finger,hammer,toe,metal
+saw|testere,kesmek,odun,marangoz|cut,wood,tool,teeth
+ladder|merdiven,çıkmak,yüksek,basamak|climb,steps,high,up
+rope|ip,bağlamak,halat,atlamak|tie,string,pull,knot
+shovel|kürek,kazmak,toprak,kar|dig,snow,tool,spade
+glue|yapıştırıcı,yapışmak,kağıt,tüp|stick,paste,paper,tube
+wardrobe|dolap,kıyafet,asmak,yatak odası|clothes,closet,hang,bedroom
+drawer|çekmece,dolap,açmak,koymak|desk,open,pull,keep
+shelf|raf,kitap,duvar,koymak|book,wall,put,board
+armchair|koltuk,oturmak,rahat,salon|sit,chair,comfortable,living
+desk|masa,çalışmak,okul,sıra|table,work,office,school
+sink|lavabo,musluk,yıkamak,mutfak|wash,tap,water,kitchen
+bathtub|küvet,banyo,yıkanmak,köpük|bath,water,wash,bathroom
+balcony|balkon,dışarı,çiçek,apartman|outside,flat,flowers,view
+garage|garaj,araba,park etmek,kapı|car,park,house,repair
+chimney|baca,duman,çatı,Noel Baba|smoke,roof,Santa,fire
+fence|çit,bahçe,tahta,engel|garden,wood,border,jump
+elevator|asansör,kat,binmek,yukarı|lift,floor,up,building
+apartment|daire,bina,kat,oturmak|flat,building,live,rent
+tent|çadır,kamp,uyumak,orman|camp,sleep,outdoor,nature
+cave|mağara,karanlık,dağ,yarasa|dark,mountain,bat,rock
+tie|kravat,boyun,gömlek,takım elbise|neck,shirt,suit,knot
+suit|takım elbise,ceket,kravat,resmi|jacket,tie,formal,business
+belt|kemer,pantolon,bel,toka|trousers,waist,buckle,wear
+pocket|cep,pantolon,koymak,para|trousers,money,jeans,keep
+button|düğme,gömlek,basmak,iliklemek|shirt,press,coat,sew
+uniform|üniforma,okul,asker,giymek|school,soldier,wear,same
+swimsuit|mayo,yüzmek,deniz,havuz|swim,beach,pool,wear
+slippers|terlik,ayak,ev,giymek|feet,home,shoes,soft
+helmet|kask,baş,motosiklet,güvenlik|head,motorcycle,safety,wear
+mask|maske,yüz,takmak,gizlemek|face,wear,hide,party
+necklace|kolye,boyun,takı,altın|neck,jewel,gold,wear
+earring|küpe,kulak,takı,delmek|ear,jewel,wear,pierce
+perfume|parfüm,koku,güzel,şişe|smell,scent,bottle,spray
+lipstick|ruj,dudak,kırmızı,makyaj|lips,red,makeup,woman
+comb|tarak,saç,taramak,fırça|hair,brush,teeth,style
+shampoo|şampuan,saç,banyo,köpük|hair,wash,bath,bottle
+deer|geyik,boynuz,orman,Bambi|horns,antlers,forest,Bambi
+squirrel|sincap,fındık,ağaç,kuyruk|nut,tree,tail,cute
+hedgehog|kirpi,diken,küçük,yuvarlanmak|spikes,small,sharp,ball
+owl|baykuş,gece,bilge,göz|night,wise,bird,eyes
+eagle|kartal,uçmak,yırtıcı,Beşiktaş|bird,fly,hunter,high
+parrot|papağan,konuşmak,renkli,kuş|talk,colorful,bird,repeat
+peacock|tavus kuşu,renkli,tüy,güzel|feathers,colorful,tail,proud
+crow|karga,siyah,kuş,gak|black,bird,caw,scare
+pigeon|güvercin,kuş,posta,barış|bird,city,mail,peace
+seagull|martı,deniz,kuş,vapur|sea,bird,beach,white
+flamingo|flamingo,pembe,tek bacak,kuş|pink,leg,bird,long
+kangaroo|kanguru,Avustralya,zıplamak,kese|Australia,jump,pouch,hop
+panda|panda,Çin,siyah beyaz,bambu|China,black,white,bamboo
+gorilla|goril,maymun,büyük,güçlü|ape,monkey,big,strong
+lizard|kertenkele,sürüngen,kuyruk,yeşil|reptile,tail,green,wall
+octopus|ahtapot,sekiz,kol,deniz|eight,arms,sea,ink
+crab|yengeç,kıskaç,deniz,yan yan|claws,sea,beach,sideways
+jellyfish|denizanası,deniz,yakmak,şeffaf|sea,sting,transparent,swim
+seal|fok,deniz,buz,hayvan|sea,ice,animal,swim
+hippo|su aygırı,büyük,ağız,Afrika|big,water,mouth,africa
+leopard|leopar,benek,yırtıcı,hızlı|spots,cat,fast,wild
+bat|yarasa,gece,mağara,Batman|night,cave,Batman,fly
+mosquito|sivrisinek,sokmak,yaz,kan|bite,blood,summer,insect
+snail|salyangoz,yavaş,kabuk,sümüklü|slow,shell,slime,garden
+dinosaur|dinozor,eski,büyük,soyu tükenmiş|old,extinct,big,Jurassic
+dragon|ejderha,ateş,masal,uçmak|fire,fly,tale,monster
+volcano|yanardağ,lav,patlamak,dağ|lava,erupt,mountain,fire
+earthquake|deprem,sallanmak,yıkılmak,fay|shake,ground,building,disaster
+flood|sel,su,yağmur,taşmak|water,rain,river,disaster
+storm|fırtına,rüzgar,yağmur,şimşek|wind,rain,thunder,weather
+thunder|gök gürültüsü,şimşek,ses,yağmur|lightning,noise,storm,sky
+lightning|şimşek,gök,çakmak,fırtına|thunder,flash,storm,electric
+rainbow|gökkuşağı,renk,yağmur,yedi|colors,rain,sky,seven
+fog|sis,görmek,hava,puslu|cloud,see,weather,grey
+waterfall|şelale,su,düşmek,yüksek|water,fall,river,high
+valley|vadi,dağ,arası,nehir|mountain,river,between,low
+hill|tepe,dağ,küçük,tırmanmak|mountain,small,climb,up
+jungle|orman,Tarzan,vahşi,ağaç|forest,Tarzan,tropical,animals
+planet|gezegen,uzay,dünya,güneş|space,earth,sun,Mars
+space|uzay,yıldız,roket,astronot|stars,rocket,astronaut,universe
+rocket|roket,uzay,fırlatmak,hızlı|space,launch,moon,fly
+satellite|uydu,uzay,dönmek,anten|space,orbit,signal,moon
+astronaut|astronot,uzay,roket,ay|space,rocket,moon,NASA
+ocean|okyanus,deniz,büyük,su|sea,water,big,Atlantic
+wave|dalga,deniz,sörf,el sallamak|sea,surf,hand,water
+sand|kum,plaj,deniz,çöl|beach,desert,castle,grain
+stone|taş,sert,kaya,atmak|rock,hard,throw,wall
+gold|altın,sarı,takı,pahalı|yellow,jewel,expensive,metal
+silver|gümüş,gri,takı,metal|grey,metal,jewel,second
+diamond|elmas,parlak,pahalı,yüzük|shine,ring,expensive,stone
+wood|odun,ağaç,tahta,yakmak|tree,timber,burn,furniture
+plastic|plastik,şişe,poşet,çevre|bottle,bag,recycle,material
+architect|mimar,bina,çizmek,proje|building,design,draw,house
+mechanic|tamirci,araba,motor,bozuk|car,repair,engine,garage
+plumber|tesisatçı,su,boru,musluk|pipe,water,tap,repair
+carpenter|marangoz,tahta,mobilya,testere|wood,furniture,saw,table
+tailor|terzi,dikmek,kıyafet,iğne|sew,clothes,needle,suit
+butcher|kasap,et,bıçak,satmak|meat,knife,shop,beef
+journalist|gazeteci,haber,gazete,röportaj|news,paper,interview,report
+photographer|fotoğrafçı,resim,çekmek,kamera|photo,camera,picture,take
+scientist|bilim insanı,deney,laboratuvar,araştırma|science,experiment,lab,research
+magician|sihirbaz,şapka,tavşan,numara|magic,hat,rabbit,trick
+clown|palyaço,sirk,komik,burun|circus,funny,nose,laugh
+chef|şef,aşçı,mutfak,yemek|cook,kitchen,food,restaurant
+captain|kaptan,gemi,takım,lider|ship,team,leader,boat
+sailor|denizci,gemi,deniz,tayfa|ship,sea,boat,navy
+postman|postacı,mektup,paket,getirmek|letter,mail,deliver,package
+secretary|sekreter,ofis,telefon,randevu|office,phone,appointment,assistant
+accountant|muhasebeci,para,hesap,vergi|money,tax,numbers,finance
+pharmacist|eczacı,ilaç,eczane,reçete|medicine,drug,pharmacy,prescription
+librarian|kütüphaneci,kitap,kütüphane,sessiz|book,library,quiet,borrow
+guard|güvenlik,bekçi,korumak,kapı|protect,security,watch,door
+thief|hırsız,çalmak,polis,soymak|steal,police,rob,crime
+knight|şövalye,zırh,at,kale|armour,horse,sword,castle
+prince|prens,kral,prenses,saray|king,princess,royal,frog
+princess|prenses,kral,masal,taç|king,prince,royal,crown
+witch|cadı,süpürge,büyü,masal|broom,magic,spell,Halloween
+ghost|hayalet,korku,ruh,beyaz|scary,dead,spirit,white
+giant|dev,büyük,masal,uzun|big,huge,tall,tale
+motorcycle|motor,iki tekerlek,kask,hızlı|bike,two,helmet,engine
+truck|kamyon,yük,büyük,şoför|load,big,driver,cargo
+ambulance|ambulans,hastane,siren,acil|hospital,siren,emergency,doctor
+helicopter|helikopter,uçmak,pervane,hava|fly,air,propeller,pilot
+submarine|denizaltı,su altı,deniz,gemi|underwater,sea,ship,dive
+boat|tekne,deniz,kayık,yüzmek|sea,ship,water,sail
+subway|metro,yer altı,tren,istasyon|underground,train,station,metro
+tram|tramvay,ray,şehir,durak|rail,city,stop,street
+scooter|scooter,tekerlek,sürmek,elektrikli|wheels,ride,electric,kick
+sledge|kızak,kar,kaymak,kış|snow,slide,winter,ride
+wheel|tekerlek,araba,yuvarlak,dönmek|car,round,turn,tyre
+engine|motor,araba,çalışmak,güç|car,motor,power,machine
+tunnel|tünel,dağ,karanlık,yol|mountain,dark,road,under
+highway|otoyol,araba,hızlı,yol|road,car,fast,motorway
+harbour|liman,gemi,deniz,iskele|ship,port,sea,boat
+petrol|benzin,araba,yakıt,istasyon|fuel,car,gas,station
+stadium|stadyum,maç,futbol,taraftar|match,football,fans,sport
+theatre|tiyatro,sahne,oyuncu,perde|stage,play,actor,show
+zoo|hayvanat bahçesi,aslan,kafes,maymun|animals,lion,cage,visit
+farm|çiftlik,inek,köy,tarla|cow,animals,village,field
+factory|fabrika,işçi,üretmek,makine|worker,produce,machine,industry
+office|ofis,iş,masa,bilgisayar|work,desk,computer,boss
+bakery|fırın,ekmek,pasta,un|bread,cake,flour,shop
+pharmacy|eczane,ilaç,reçete,hasta|medicine,drug,prescription,chemist
+supermarket|süpermarket,alışveriş,kasa,sepet|shopping,cashier,cart,food
+mosque|cami,namaz,minare,ezan|pray,Muslim,minaret,Friday
+palace|saray,kral,büyük,padişah|king,queen,royal,big
+tower|kule,yüksek,Galata,Eyfel|high,tall,Eiffel,building
+skyscraper|gökdelen,yüksek,bina,kat|tall,building,high,city
+fountain|çeşme,su,havuz,fıskiye|water,square,coin,spray
+statue|heykel,taş,müze,anıt|stone,museum,sculpture,liberty
+playground|oyun parkı,çocuk,salıncak,kaydırak|children,swing,slide,play
+gym|spor salonu,ağırlık,kas,antrenman|sport,weights,muscle,exercise
+pool|havuz,yüzmek,su,yaz|swim,water,summer,dive
+prison|hapishane,suç,mahkum,parmaklık|jail,crime,prisoner,police
+lighthouse|deniz feneri,ışık,gemi,kıyı|light,ship,sea,tower
+chess|satranç,taş,şah,mat|king,queen,board,checkmate
+card|kart,iskambil,oyun,kağıt|play,credit,deck,paper
+dice|zar,atmak,tavla,altı|roll,six,game,cube
+tennis|tenis,raket,top,file|racket,ball,net,court
+volleyball|voleybol,file,top,el|net,ball,hands,team
+golf|golf,delik,sopa,çim|hole,club,ball,grass
+boxing|boks,yumruk,eldiven,ring|punch,fight,gloves,ring
+skiing|kayak,kar,dağ,kış|snow,mountain,winter,slide
+fishing|balık,olta,deniz,tutmak|fish,rod,sea,catch
+camping|kamp,çadır,ateş,doğa|tent,fire,nature,sleep
+cycling|bisiklet,pedal,sürmek,spor|bicycle,pedal,ride,sport
+marathon|maraton,koşmak,uzun,yarış|run,long,race,distance
+medal|madalya,altın,yarış,ödül|gold,win,prize,race
+trophy|kupa,ödül,kazanmak,şampiyon|cup,prize,win,champion
+referee|hakem,düdük,maç,kart|whistle,match,card,judge
+goal|gol,futbol,kale,atmak|football,score,net,aim
+violin|keman,yay,tel,müzik|bow,strings,music,play
+drum|davul,vurmak,ritim,müzik|beat,stick,rhythm,music
+flute|flüt,üflemek,nefesli,müzik|blow,pipe,music,play
+microphone|mikrofon,ses,şarkı,konuşmak|voice,sing,speak,loud
+headphones|kulaklık,kulak,dinlemek,müzik|ears,listen,music,sound
+radio|radyo,dinlemek,frekans,haber|listen,news,station,music
+concert|konser,şarkıcı,sahne,bilet|singer,music,stage,ticket
+cartoon|çizgi film,çocuk,izlemek,animasyon|animation,children,watch,Disney
+novel|roman,kitap,yazar,okumak|book,story,author,read
+dictionary|sözlük,kelime,anlam,aramak|words,meaning,book,translate
+calendar|takvim,gün,ay,tarih|date,month,day,year
+envelope|zarf,mektup,pul,göndermek|letter,stamp,mail,send
+stamp|pul,mektup,yapıştırmak,posta|letter,post,envelope,mail
+notebook|defter,yazmak,okul,sayfa|write,pages,school,paper
+ruler|cetvel,çizmek,ölçmek,düz|measure,line,straight,draw
+eraser|silgi,silmek,kalem,hata|rubber,pencil,mistake,remove
+backpack|sırt çantası,okul,taşımak,omuz|bag,school,carry,shoulder
+exam|sınav,soru,okul,not|test,question,school,mark
+homework|ödev,okul,ev,öğretmen|school,home,teacher,study
+battery|pil,şarj,enerji,bitmek|charge,power,energy,phone
+charger|şarj aleti,telefon,pil,priz|phone,battery,plug,cable
+keyboard|klavye,tuş,yazmak,bilgisayar|keys,type,computer,letters
+printer|yazıcı,kağıt,çıktı,mürekkep|paper,print,ink,machine
+robot|robot,makine,yapay,metal|machine,metal,artificial,automatic
+password|şifre,gizli,giriş,hesap|secret,login,account,code
+telescope|teleskop,yıldız,bakmak,uzay|stars,space,look,far
+microscope|mikroskop,küçük,bakmak,laboratuvar|small,lab,look,germs
+magnet|mıknatıs,çekmek,metal,buzdolabı|attract,metal,fridge,pull
+compass|pusula,yön,kuzey,harita|north,direction,map,needle
+thermometer|termometre,ateş,ölçmek,derece|temperature,measure,fever,degree
+medicine|ilaç,hasta,doktor,hap|drug,sick,doctor,pill
+injection|iğne,hemşire,aşı,acımak|needle,nurse,vaccine,hurt
+wheelchair|tekerlekli sandalye,engelli,oturmak,yürümek|disabled,chair,wheels,walk
+fever|ateş,hasta,sıcak,derece|temperature,sick,hot,flu
+headache|baş ağrısı,ilaç,ağrımak,migren|head,pain,pill,migraine
+love|aşk,kalp,sevmek,sevgili|heart,like,romance,kiss
+fear|korku,karanlık,titremek,cesaret|afraid,scared,dark,horror
+secret|gizli,söylememek,fısıldamak,saklamak|hide,tell,private,whisper
+lie|yalan,doğru,Pinokyo,kandırmak|truth,false,Pinocchio,untrue
+kiss|öpücük,dudak,sevmek,yanak|lips,love,cheek,mouth
+whisper|fısıldamak,sessiz,kulak,konuşmak|quiet,voice,ear,speak
+sneeze|hapşırmak,burun,nezle,çok yaşa|nose,cold,bless,allergy
+yawn|esnemek,uyku,ağız,yorgun|sleep,mouth,tired,bored
+whistle|ıslık,düdük,üflemek,ses|blow,sound,referee,lips
+paint|boyamak,renk,fırça,duvar|color,brush,wall,art
+draw|çizmek,kalem,resim,kağıt|picture,pencil,art,paint
+climb|tırmanmak,dağ,ağaç,yukarı|mountain,tree,up,ladder
+catch|yakalamak,top,tutmak,atmak|ball,throw,hold,grab
+push|itmek,çekmek,kapı,güç|pull,door,press,force
+forget|unutmak,hatırlamak,hafıza,akıl|remember,memory,mind,lose
