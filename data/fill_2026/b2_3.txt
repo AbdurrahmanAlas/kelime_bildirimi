@@ -1,0 +1,450 @@
+3647|alcance|étendue|مدى
+3648|fe|foi|إيمان
+3649|fama|renommée|شهرة
+3650|culpa, fallo|faute|خلل
+3651|favor|faveur|معروف
+3652|ficción|fiction|خيال أدبي
+3653|fortuna|fortune|ثروة
+3654|fracción|fraction|كسر
+3655|frecuencia|fréquence|تكرار
+3656|fricción|friction|احتكاك
+3657|muebles|meubles|أثاث
+3658|ganancia|gain|مكسب
+3659|galería|galerie|معرض
+3660|reunión|rassemblement|تجمع
+3661|gesto|geste|إيماءة
+3662|gloria|gloire|مجد
+3663|gobernador|gouverneur|محافظ
+3664|nota, grado|note, niveau|درجة
+3665|grano|grain|حبوب
+3666|guardia|garde|حارس
+3667|orientación|orientation|إرشاد
+3668|asa|poignée|مقبض
+3669|puerto|port|ميناء
+3670|daño|tort|أذى
+3671|cosecha|moisson|حصاد
+3672|héroe|héros|بطل
+3673|autopista|autoroute|طريق سريع
+3674|indirecta|allusion|تلميحة
+3675|honor|honneur|شرف
+3676|horizonte|horizon|أفق
+3677|hospitalidad|hospitalité|كرم الضيافة
+3678|humor|humour|دعابة
+3679|identidad|identité|هوية
+3680|enfermedad|maladie|مرض
+3681|ilustración|illustration|رسم توضيحي
+3682|impresión|impression|انطباع
+3683|influencia|influence|تأثير
+3684|ingrediente|ingrédient|مكون
+3685|consulta|demande de renseignements|استفسار
+3686|inspección|inspection|تفتيش
+3687|caso, ejemplo|cas|حالة
+3688|instrucción|instruction|تعليمات
+3689|instrumento|instrument|أداة
+3690|intención|intention|نية
+3691|interacción|interaction|تفاعل
+3692|interior|intérieur|داخلي
+3693|interpretación|interprétation|تفسير
+3694|intervalo|intervalle|فاصل
+3695|investigación|enquête|تحقيق
+3696|invitación|invitation|دعوة
+3697|justicia|justice|عدالة
+3698|reino|royaume|مملكة
+3699|leyenda|légende|أسطورة
+3700|libertad|liberté|حرية
+3701|límite|limite|حد
+3702|literatura|littérature|أدب
+3703|préstamo|prêt|قرض
+3704|ubicación|emplacement|موقع
+5997|renunciar|renoncer|يقلع
+5998|devolver|rendre|يرد الشيء
+5999|sacar|sortir (quelque chose)|يخرج الشيء
+6000|dejar en el suelo|poser|يضع أرضا
+6001|proponer|avancer une idée|يطرح
+6002|bajar|redescendre|ينزل
+6003|pasarse por casa|passer chez quelqu'un|يزور
+6004|surgir|surgir|يطرأ
+6005|salir|sortir|يخرج
+6006|marcharse|s'en aller|يبتعد
+6007|bajar, descender|baisser|يهبط
+6008|subir|monter|يرتفع
+6009|llevarse bien|bien s'entendre|ينسجم
+6010|superar|s'en sortir|يجتاز
+6011|deshacerse de|se débarrasser de|يتخلص من
+6012|subirse|monter à bord|يركب
+6013|bajarse|descendre d'un véhicule|يترجل
+6014|meterse dentro|entrer dedans|يدخل
+6015|salirse|sortir de|يغادر المكان
+6016|juntarse|se réunir|يجتمع
+6017|moverse por ahí|circuler|يتنقل
+6018|agotarse|s'épuiser|ينفد
+6019|deteriorado|délabré|متهالك
+6020|entrar a la fuerza|entrer par effraction|يقتحم
+6021|derribar|faire tomber|يسقط
+6022|introducir|faire entrer|يجلب
+6023|sacar al mercado|sortir un produit|يطرح في السوق
+6024|devolver la llamada|rappeler|يعاود الاتصال
+6025|llamar en voz alta|appeler à haute voix|ينادي
+6026|telefonear|téléphoner|يهاتف
+6027|ponerse al día|rattraper|يلحق بالركب
+6028|limpiar a fondo|nettoyer|ينظف
+6029|cerrar definitivamente|fermer définitivement|يغلق نهائيا
+6030|recortar|découper|يقص
+6031|pasar de visita|passer en coup de vent|يمر للزيارة
+6032|dejar en un sitio|déposer|يوصل وينزل
+6033|enemistarse|se brouiller|يتخاصم
+6034|centrarse en|se concentrer sur|يركز على
+6035|colgar el teléfono|raccrocher|ينهي المكالمة
+6036|contener|retenir|يكبح
+6037|mantener el ritmo|maintenir|يحافظ على الوتيرة
+6038|mantenerse alejado|rester à l'écart|يبقى بعيدا
+6039|no dejar entrar|empêcher d'entrer|يمنع من الدخول
+6040|soltar|lâcher|يترك
+6041|dejar entrar|laisser entrer|يسمح بالدخول
+6042|tumbarse|s'allonger|يستلقي
+6043|iniciar sesión|ouvrir une session|يسجل دخوله
+6044|cerrar sesión|fermer la session|يسجل خروجه
+6045|confundir, mezclar|mélanger, confondre|يخلط
+6046|mudarse (irse)|quitter son logement|ينتقل من السكن
+6047|saldar|rembourser entièrement|يسدد بالكامل
+6048|orillarse|se ranger sur le côté|يتوقف على جانب الطريق
+6049|extraer|extraire|يسحب للخارج
+6050|repasar|passer en revue|يراجع
+6051|callarse|se taire|يصمت
+6052|reducir la velocidad|ralentir|يبطئ
+6053|atenerse a|s'en tenir à|يلتزم بـ
+6054|sobresalir|dépasser|يبرز
+6055|apagar|éteindre|يطفئ
+6056|encender|allumer|يشغل
+6057|tener lugar|avoir lieu|يقام
+6058|hacer pedazos|déchirer en morceaux|يمزق إربا
+6059|vomitar|vomir|يتقيأ
+6060|ordenar|ranger|يرتب المكان
+6061|dar la vuelta a|retourner|يقلب على الوجه الآخر
+6062|aniquilar|anéantir|يمحو
+6063|trabajar en|travailler sur|يعمل على
+6064|concluir|conclure|يختتم
+6065|acercar la imagen|zoomer en avant|يقرب الصورة
+6066|echarse atrás|reculer|يتراجع
+6067|contar con|compter sur|يعول على
+6068|dar una paliza|tabasser|يضرب ضربا مبرحا
+6069|desmayarse|perdre connaissance|يغمى عليه
+6070|volar por los aires|faire exploser|يفجر
+6071|reducirse a|se résumer à|يتلخص في
+6072|reprimir|refouler|يكبت
+6073|diversificarse|se diversifier|يتوسع في مجالات جديدة
+6074|refrescar conocimientos|rafraîchir ses connaissances|ينعش معلوماته
+6075|quemarse (agotamiento)|s'épuiser au travail|يحترق وظيفيا
+6076|entrometerse|s'immiscer|يتطفل على الحديث
+6077|comprar la totalidad|racheter|يشتري الحصص
+6078|convertir en dinero|encaisser|يحول إلى نقد
+6079|rajarse|se dégonfler|يجبن
+6080|poner su parte|participer aux frais|يسهم بنصيبه
+6081|fichar a la entrada|pointer à l'arrivée|يسجل حضوره
+6082|refrescarse|se rafraîchir|يبرد
+6083|tomar medidas enérgicas|sévir|يشدد الحملة على
+6084|aparecer de improviso|survenir|يظهر فجأة
+6085|tachar|rayer|يشطب
+6086|empezar a comer|attaquer le repas|يبدأ الأكل
+6087|desenterrar|déterrer|ينبش
+6088|dar cabezadas|somnoler|ينعس
+6089|alargarse|traîner en longueur|يطول بلا نهاية
+6090|idear|imaginer de toutes pièces|يبتكر من خياله
+6091|distanciarse|s'éloigner l'un de l'autre|يتباعدان
+6092|recabar apoyo|mobiliser des soutiens|يحشد التأييد
+6093|darle vueltas a|ressasser|يطيل التفكير في
+6094|comer fuera|manger au restaurant|يأكل خارج البيت
+6095|amainar|se calmer|يخف
+6096|comérselo todo|finir son assiette|يأكل كل شيء
+6097|desvanecerse|s'évanouir peu à peu|يتلاشى
+6098|repeler|repousser|يصد
+6099|contraatacar|riposter|يرد الهجوم
+6100|estallar de nuevo|s'embraser|يندلع
+6101|hacer el tonto|faire l'imbécile|يعبث
+6102|flipar|paniquer|يفقد أعصابه
+6103|prepararse|se préparer|يستعد
+6104|desprender|dégager|يصدر
+6105|mirar por encima|parcourir des yeux|يلقي نظرة سريعة
+6106|pasar de puntillas sobre|passer sous silence|يمر مرور الكرام
+6107|dejar con la edad|perdre en grandissant|يتخلى عنه بالكبر
+6108|piratear|pirater|يخترق
+6109|consensuar|négocier un accord|يتوصل بالتفاوض
+6110|hacer entrega|remettre|يسلم للغير
+6111|resistir|tenir bon|يصمد
+6112|enchufar, conectar|raccorder|يشبك
+6113|limar asperezas|aplanir les difficultés|يذلل
+6114|apuntar|noter rapidement|يدون
+6115|dar comienzo|démarrer|ينطلق
+6116|noquear|assommer|يطرح أرضا
+6117|despedir|licencier|يسرح من العمل
+6118|disponer|disposer|يعرض بترتيب
+6119|relajar el ánimo|se dérider|يهون على نفسه
+6120|hacer cola|faire la queue|يصطف
+6121|encerrar con llave|enfermer à clé|يقفل على
+6122|soltarse|se décontracter|ينطلق على سجيته
+6123|apañarse|se débrouiller|يتدبر أمره
+6124|cambiar de imagen|relooker|يجدد المظهر
+6125|estropear del todo|tout gâcher|يخرب
+6126|perderse algo|rater une occasion|يفوت الفرصة
+6127|fregar lo derramado|éponger|يمسح المسكوب
+6128|quedarse dormido|piquer du nez|يغفو
+6129|darse de baja voluntaria|choisir de ne pas participer|ينسحب اختياريا
+6130|resultar|tourner (bien ou mal)|تؤول الأمور
+6131|transmitir|faire passer|ينقل
+6132|reconciliarse|se rabibocher|يتصالح
+6133|eliminar gradualmente|supprimer progressivement|يلغي تدريجيا
+6134|amontonarse|s'accumuler|يتراكم
+6135|precisar|préciser|يحدد بدقة
+6136|restar importancia|minimiser|يهون من شأن
+6137|enchufar|brancher|يوصل بالكهرباء
+6138|liquidar rápido|expédier|يجهز على
+6139|aparecer de golpe|surgir à l'improviste|يبرز فجأة
+6140|salir a raudales|se déverser|يتدفق
+6141|lograr con éxito|réussir un exploit|ينجح في الأمر الصعب
+6142|inflar|gonfler|ينفخ
+6143|acumular|accumuler|يجمع رصيدا
+6144|tender la mano|tendre la main|يمد يده
+6145|timar|arnaquer|يبتز بسعر فاحش
+6146|lanzar|déployer|يطرح تدريجيا
+6147|pasar sin problemas|réussir haut la main|يعبر بسهولة
+6148|reducir la escala|réduire l'ampleur|يقلص
+6149|meter la pata|foirer|يفسد الأمر
+6150|acordonar|boucler une zone|يطوق
+6151|expedir|expédier|يرسل
+6152|quitarse de encima|se défaire de|ينفض عنه
+6153|soltar dinero|débourser|يدفع مبلغا كبيرا
+6154|rechazar de plano|descendre en flammes|يسقط الفكرة
+6155|no dar importancia|balayer d'un haussement d'épaules|يستخف
+6156|cribar|passer au crible|يغربل
+6157|asistir como oyente|assister en auditeur|يحضر مستمعا
+6158|equivocarse|faire un faux pas|يزل
+6159|hacerse con|s'arracher|يقتنص
+6160|quedarse en las nubes|être dans la lune|يسرح
+6161|acelerar|accélérer|يسرع
+6162|explicar con claridad|expliquer clairement|يوضح صراحة
+6163|separarse|se séparer|ينفصل
+6164|amontonar|entasser|يكوم
+6165|empezar de nuevo|recommencer|يبدأ من جديد
+6166|trasnochar|veiller tard|يسهر
+6167|provocar|attiser|يثير
+6168|abastecerse|faire des provisions|يخزن
+6169|irse enfadado|sortir en claquant la porte|يغادر غاضبا
+6170|resumir|résumer|يلخص
+6171|dejarse caer por|faire un saut chez|يعرج على
+6172|aprovechar|exploiter un potentiel|يستثمر
+6173|formar equipo|faire équipe|يتعاون كفريق
+6174|reñir|passer un savon|يوبخ
+6175|suavizar|adoucir le ton|يخفف النبرة
+6176|rellenar|compléter le niveau|يعبئ الباقي
+6177|tocar un tema|effleurer un sujet|يتطرق إلى
+6178|localizar|retrouver la trace|يعثر على
+6179|entregar como parte de pago|donner en reprise|يستبدل بدفع الفرق
+6180|hacer tropezar|piéger|يوقعه في الخطأ
+6181|sintonizar|se brancher sur une chaîne|يتابع البث
+6182|responder por|se porter garant de|يزكي
+6183|tener cuidado|faire attention|يحترس
+6184|aguar|édulcorer|يميع
+6185|sopesar|peser le pour et le contre|يوازن
+6186|preparar en un momento|préparer en vitesse|يحضر على عجل
+6187|ganarse a|gagner à sa cause|يستميل إلى صفه
+6188|desconectar|décompresser|يهدأ تدريجيا
+6189|quemar energía|se dépenser|يفرغ طاقته
+6190|dar por perdido|passer en pertes|يشطب كخسارة
+6191|apuntar a|cibler précisément|يصوب تركيزه
+6192|familiarizar|familiariser|يعرف على
+6193|filial afiliada|organisme affilié|جهة منتسبة
+6194|agonía|agonie|عذاب شديد
+6195|alarmante|alarmant|مقلق
+6196|aludir|faire allusion|يلمح إلى
+6197|altitud|altitude|ارتفاع
+6198|altruismo|altruisme|إيثار
+6199|aprendiz|apprenti|صبي متدرب
+6200|aristócrata|aristocrate|أرستقراطي
+6201|avergonzado|honteux|خجلان
+6202|asimilar|assimiler|يستوعب
+6203|variado|assorti|متنوع
+6204|auxiliar|auxiliaire|مساعد
+6205|aviación|aviation|الطيران
+6206|torpe, incómodo|gauche, gênant|محرج، أخرق
+6207|eje|axe|محور
+6208|trabajo atrasado|retard accumulé|أعمال متراكمة
+6209|insignia|insigne|شارة
+6210|cebo|appât|طعم
+6211|prohibición|interdiction|حظر
+6212|en bancarrota|en faillite|مفلس
+6213|banquete|banquet|مأدبة
+6214|bárbaro|barbare|همجي
+6215|barcaza|péniche|صندل نهري
+6216|barril|tonneau|برميل
+6217|viga|poutre|عارضة
+6218|lecho de roca|substrat rocheux|صخر الأساس
+6219|hacerse amigo de|se lier d'amitié avec|يصادق
+6220|suplicar|supplier|يتوسل
+6221|en nombre de|au nom de|نيابة عن
+6222|amado|bien-aimé|محبوب
+6223|traicionar|trahir|يخون
+6224|estrambótico|bizarre|غريب جدا
+6225|blasfemia|blasphème|تجديف
+6226|bendición|bénédiction|بركة
+6227|metedura de pata|bévue|زلة كبيرة
+6228|farol|bluff|خدعة
+6229|bullicioso|turbulent|صاخب
+6230|bombardear|bombarder|يمطر بالقصف
+6231|cabina|cabine|كشك
+6232|recompensa|prime de capture|مكافأة مالية
+6233|bravuconería|bravade|تبجح
+6234|raza|race|سلالة
+6235|soborno|pot-de-vin|رشوة
+6236|rumiar|broyer du noir|يطيل الهم
+6237|brutal|brutal|وحشي
+6238|hebilla|boucle|إبزيم
+6239|boletín|bulletin|نشرة
+6240|ajetreo|agitation|صخب الحركة
+6241|zumbido|bourdonnement|طنين
+6242|cadencia|cadence|إيقاع
+6243|calibre|calibre|عيار
+6244|camuflaje|camouflage|تمويه
+6245|dosel|canopée|مظلة أشجار
+6246|cápsula|capsule|كبسولة
+6247|carroña|carcasse|جيفة
+6248|carga|cargaison|شحنة
+6249|carnaval|carnaval|كرنفال
+6250|tallar|sculpter|ينحت
+6251|cascada|cascade|شلال
+6252|abastecer comidas|assurer la restauration|يزود بالطعام
+6253|cavidad|cavité|تجويف
+6254|caótico|chaotique|فوضوي
+6255|caritativo|charitable|خيري
+6256|crónica|chronique|أخبار مؤرخة
+6257|circuito|circuit|دائرة كهربائية
+6258|clamor|clameur|ضجة احتجاج
+6259|apretar|étreindre|يطبق على
+6260|clero|clergé|رجال الدين
+6261|engatusar|amadouer|يستدرج بلطف
+6262|chocar|entrer en collision|يصطدم
+6263|conmoción|remue-ménage|جلبة
+6264|compacto|compact|مدمج
+6265|confiar un secreto|se confier|يأتمن على سر
+6266|confiscar|confisquer|يصادر
+6267|hacer aparecer|faire apparaître par magie|يستحضر
+6268|conquistar|conquérir|يغزو
+6269|considerado|prévenant|مراع
+6270|conspirar|conspirer|يتآمر
+6271|artilugio|engin bizarre|جهاز غريب
+6272|convoy|convoi|قافلة
+6273|arreglárselas|se débrouiller face à|يتدبر
+6274|pasillo|couloir|ممر
+6275|corroer|corroder|يؤكل بالصدأ
+6276|falsificado|contrefait|مزور
+6277|golpe de estado|coup d'État|انقلاب
+6278|pacto|pacte|ميثاق
+6279|ansiar|avoir très envie de|يشتهي
+6280|credo|credo|عقيدة
+6281|hendidura|crevasse (roche)|شق صخري
+6282|encogerse de vergüenza|grimacer de gêne|ينكمش
+6283|agacharse|s'accroupir|يقرفص
+6284|tosco|brut|خام
+6285|hacer pinitos|toucher à|يمارس كهواية
+6286|delicado, fino|délicat|رقيق الصنع
+6287|deslumbrar|éblouir|يبهر البصر
+6288|decente|décent|لائق
+6289|engañar|tromper|يخدع
+6290|descifrar|déchiffrer|يفك الرموز
+6291|considerar|juger|يعده
+6292|aplazar|différer|يرجئ
+6293|desafío|défi|تحد
+6294|deformar|déformer|يشوه
+6295|deidad|divinité|إله
+6296|engañarse|leurrer|يوهم
+6297|diluvio|déluge|طوفان
+6298|demoler|démolir|يهدم
+6299|denso|dense|كثيف
+6300|deportar|expulser|يرحل
+6301|deponer|destituer|يخلع
+6302|despectivo|péjoratif|ازدرائي
+6303|desesperación|désespoir|يأس
+6304|despegar|détacher|يفصل
+6305|detestar|exécrer|يمقت
+6306|desvío|détour|طريق التفافي
+6307|desprovisto|dépourvu|خال من
+6308|devoto|dévot|ورع
+6309|destreza|dextérité|مهارة يدوية
+6310|diagnosticar|diagnostiquer|يشخص
+6311|dictar|dicter|يملي
+6312|difundir|diffuser|ينشر
+6313|digerir|digérer|يهضم
+6314|diluir|diluer|يخفف
+6315|grave, funesto|désastreux|خطير جدا
+6316|lúgubre|morne|موحش
+6317|consternación|désarroi|جزع
+6318|hacer caso omiso|ne pas tenir compte de|يتغاضى عن
+6319|angustia|détresse|ضيق
+6320|divino|divin|إلهي
+6321|duplicado|duplicata|نسخة مطابقة
+6322|eclipse|éclipse|كسوف
+6323|espeluznante|inquiétant|مخيف
+6324|etiqueta|étiquette|آداب السلوك
+6325|evacuar|évacuer|يخلي
+6326|evadir|éluder|يتهرب
+6327|excavar|fouiller (archéologie)|ينقب
+6328|exquisito|exquis|رائع المذاق
+6329|fachada|façade|واجهة
+6330|fatiga|fatigue|إعياء
+6331|endeble|frêle|واهن
+6332|mugriento|crasseux|قذر
+6333|fiscal|budgétaire|ضريبي ومالي
+6334|fugaz|fugace|عابر
+6335|frágil|fragile|هش
+6336|estremecerse|tressaillir|يجفل
+6337|rebaño|troupeau|قطيع
+6338|fracaso estrepitoso|bide|إخفاق ذريع
+6339|fluido|fluide|مائع
+6340|papel de aluminio|papier aluminium|رقائق الألمنيوم
+6341|falsificar|falsifier|يزيف
+6342|fractura|fracture|كسر
+6343|amueblar|meubler|يؤثث
+6344|contemplar|contempler|يحدق مليا
+6345|mirada furiosa|regard noir|نظرة حادة
+6346|destello|lueur|وميض
+6347|penumbra|morosité|كآبة
+6348|desfiladero|gorge|وادي ضيق
+6349|moler|moudre|يطحن
+6350|ráfaga|rafale|هبة ريح
+6351|granizo|grêle|برد
+6352|armonía|harmonie|انسجام
+6353|prisa|hâte|استعجال
+6354|brumoso|brumeux|ضبابي
+6355|abundante|copieux|مشبع
+6356|timón|barre|دفة
+6357|heraldo|héraut|بشير
+6358|manada|troupeau de bovins|قطيع أبقار
+6359|ermitaño|ermite|ناسك
+6360|izar|hisser|يرفع بالحبال
+6361|cernerse|planer sur place|يحوم
+6362|centro neurálgico|plaque tournante|مركز محوري
+6363|tonalidad|teinte|درجة اللون
+6364|obstáculo|obstacle|عقبة
+6365|trajinar|se démener|يسعى بنشاط
+6366|híbrido|hybride|هجين
+6367|icono|icône|أيقونة
+6368|ocioso|oisif|خامل
+6369|modismo|expression idiomatique|تعبير اصطلاحي
+6370|encender|enflammer|يشعل
+6371|iluminar|illuminer|ينير
+6372|sumergir|immerger|يغمر
+6373|inmune|immunisé|محصن
+6374|impulso|impulsion|نزوة
+6375|infinito|infini|لانهائي
+6376|inhalar|inhaler|يستنشق
+6377|innato|inné|فطري
+6378|innovar|innover|يبتكر
+6379|broma|plaisanterie|مزحة
+6380|sacudida|secousse|هزة
+6381|avivar|éveiller un intérêt|يوقد الاهتمام
+6382|maña|tour de main|موهبة فطرية
+6383|lamentar|se lamenter|يرثي
+6384|espléndido|somptueux|سخي
+6385|exuberante|luxuriant|وارف
+6735|erguido|droit, dressé|منتصب
+6736|fatigado|las|منهك القوى
+6737|arruga|ride|تجعيدة

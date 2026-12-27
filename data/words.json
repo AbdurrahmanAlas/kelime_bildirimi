@@ -29488,370 +29488,544 @@
   "tr": "boyut, ölçü",
   "en": "extent",
   "de": "Ausmaß",
-  "level": "B2"
+  "level": "B2",
+  "es": "alcance",
+  "fr": "étendue",
+  "ar": "مدى"
  },
  {
   "tr": "inanç, güven",
   "en": "faith",
   "de": "Glaube",
-  "level": "B2"
+  "level": "B2",
+  "es": "fe",
+  "fr": "foi",
+  "ar": "إيمان"
  },
  {
   "tr": "şöhret",
   "en": "fame",
   "de": "Ruhm",
-  "level": "B2"
+  "level": "B2",
+  "es": "fama",
+  "fr": "renommée",
+  "ar": "شهرة"
  },
  {
   "tr": "hata, kusur",
   "en": "fault",
   "de": "Schuld",
-  "level": "B2"
+  "level": "B2",
+  "es": "culpa, fallo",
+  "fr": "faute",
+  "ar": "خلل"
  },
  {
   "tr": "iyilik",
   "en": "favor",
   "de": "Gefallen",
-  "level": "B2"
+  "level": "B2",
+  "es": "favor",
+  "fr": "faveur",
+  "ar": "معروف"
  },
  {
   "tr": "kurgu",
   "en": "fiction",
   "de": "Fiktion",
   "level": "B2",
-  "emoji": "📚"
+  "emoji": "📚",
+  "es": "ficción",
+  "fr": "fiction",
+  "ar": "خيال أدبي"
  },
  {
   "tr": "servet, talih",
   "en": "fortune",
   "de": "Vermögen",
   "level": "B2",
-  "emoji": "💰"
+  "emoji": "💰",
+  "es": "fortuna",
+  "fr": "fortune",
+  "ar": "ثروة"
  },
  {
   "tr": "kesir, kısım",
   "en": "fraction",
   "de": "Bruchteil",
-  "level": "B2"
+  "level": "B2",
+  "es": "fracción",
+  "fr": "fraction",
+  "ar": "كسر"
  },
  {
   "tr": "sıklık",
   "en": "frequency",
   "de": "Häufigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "frecuencia",
+  "fr": "fréquence",
+  "ar": "تكرار"
  },
  {
   "tr": "sürtünme, anlaşmazlık",
   "en": "friction",
   "de": "Reibung",
-  "level": "B2"
+  "level": "B2",
+  "es": "fricción",
+  "fr": "friction",
+  "ar": "احتكاك"
  },
  {
   "tr": "mobilya",
   "en": "furniture",
   "de": "Möbel",
   "level": "B2",
-  "emoji": "🛋️"
+  "emoji": "🛋️",
+  "es": "muebles",
+  "fr": "meubles",
+  "ar": "أثاث"
  },
  {
   "tr": "kazanç, artış",
   "en": "gain",
   "de": "Gewinn",
-  "level": "B2"
+  "level": "B2",
+  "es": "ganancia",
+  "fr": "gain",
+  "ar": "مكسب"
  },
  {
   "tr": "galeri",
   "en": "gallery",
   "de": "Galerie",
   "level": "B2",
-  "emoji": "🖼️"
+  "emoji": "🖼️",
+  "es": "galería",
+  "fr": "galerie",
+  "ar": "معرض"
  },
  {
   "tr": "toplantı, toplanma",
   "en": "gathering",
   "de": "Versammlung",
-  "level": "B2"
+  "level": "B2",
+  "es": "reunión",
+  "fr": "rassemblement",
+  "ar": "تجمع"
  },
  {
   "tr": "jest, hareket",
   "en": "gesture",
   "de": "Geste",
   "level": "B2",
-  "emoji": "👋"
+  "emoji": "👋",
+  "es": "gesto",
+  "fr": "geste",
+  "ar": "إيماءة"
  },
  {
   "tr": "şan, zafer",
   "en": "glory",
   "de": "Ruhm",
-  "level": "B2"
+  "level": "B2",
+  "es": "gloria",
+  "fr": "gloire",
+  "ar": "مجد"
  },
  {
   "tr": "vali",
   "en": "governor",
   "de": "Gouverneur",
-  "level": "B2"
+  "level": "B2",
+  "es": "gobernador",
+  "fr": "gouverneur",
+  "ar": "محافظ"
  },
  {
   "tr": "not, sınıf",
   "en": "grade",
   "de": "Note",
-  "level": "B2"
+  "level": "B2",
+  "es": "nota, grado",
+  "fr": "note, niveau",
+  "ar": "درجة"
  },
  {
   "tr": "tahıl, tane",
   "en": "grain",
   "de": "Getreide",
   "level": "B2",
-  "emoji": "🌾"
+  "emoji": "🌾",
+  "es": "grano",
+  "fr": "grain",
+  "ar": "حبوب"
  },
  {
   "tr": "nöbetçi, koruma",
   "en": "guard",
   "de": "Wachmann",
   "level": "B2",
-  "emoji": "💂"
+  "emoji": "💂",
+  "es": "guardia",
+  "fr": "garde",
+  "ar": "حارس"
  },
  {
   "tr": "rehberlik",
   "en": "guidance",
   "de": "Anleitung",
-  "level": "B2"
+  "level": "B2",
+  "es": "orientación",
+  "fr": "orientation",
+  "ar": "إرشاد"
  },
  {
   "tr": "sap, kulp",
   "en": "handle",
   "de": "Griff",
-  "level": "B2"
+  "level": "B2",
+  "es": "asa",
+  "fr": "poignée",
+  "ar": "مقبض"
  },
  {
   "tr": "liman",
   "en": "harbor",
   "de": "Hafen",
   "level": "B2",
-  "emoji": "⚓"
+  "emoji": "⚓",
+  "es": "puerto",
+  "fr": "port",
+  "ar": "ميناء"
  },
  {
   "tr": "zarar",
   "en": "harm",
   "de": "Schaden",
   "level": "B2",
-  "emoji": "🩹"
+  "emoji": "🩹",
+  "es": "daño",
+  "fr": "tort",
+  "ar": "أذى"
  },
  {
   "tr": "hasat",
   "en": "harvest",
   "de": "Ernte",
   "level": "B2",
-  "emoji": "🌾"
+  "emoji": "🌾",
+  "es": "cosecha",
+  "fr": "moisson",
+  "ar": "حصاد"
  },
  {
   "tr": "kahraman",
   "en": "hero",
   "de": "Held",
   "level": "B2",
-  "emoji": "🦸"
+  "emoji": "🦸",
+  "es": "héroe",
+  "fr": "héros",
+  "ar": "بطل"
  },
  {
   "tr": "otoyol",
   "en": "highway",
   "de": "Autobahn",
   "level": "B2",
-  "emoji": "🛣️"
+  "emoji": "🛣️",
+  "es": "autopista",
+  "fr": "autoroute",
+  "ar": "طريق سريع"
  },
  {
   "tr": "ipucu",
   "en": "hint",
   "de": "Hinweis",
   "level": "B2",
-  "emoji": "💡"
+  "emoji": "💡",
+  "es": "indirecta",
+  "fr": "allusion",
+  "ar": "تلميحة"
  },
  {
   "tr": "onur",
   "en": "honor",
   "de": "Ehre",
-  "level": "B2"
+  "level": "B2",
+  "es": "honor",
+  "fr": "honneur",
+  "ar": "شرف"
  },
  {
   "tr": "ufuk",
   "en": "horizon",
   "de": "Horizont",
   "level": "B2",
-  "emoji": "🌅"
+  "emoji": "🌅",
+  "es": "horizonte",
+  "fr": "horizon",
+  "ar": "أفق"
  },
  {
   "tr": "misafirperverlik",
   "en": "hospitality",
   "de": "Gastfreundschaft",
-  "level": "B2"
+  "level": "B2",
+  "es": "hospitalidad",
+  "fr": "hospitalité",
+  "ar": "كرم الضيافة"
  },
  {
   "tr": "mizah",
   "en": "humor",
   "de": "Humor",
-  "level": "B2"
+  "level": "B2",
+  "es": "humor",
+  "fr": "humour",
+  "ar": "دعابة"
  },
  {
   "tr": "kimlik",
   "en": "identity",
   "de": "Identität",
-  "level": "B2"
+  "level": "B2",
+  "es": "identidad",
+  "fr": "identité",
+  "ar": "هوية"
  },
  {
   "tr": "hastalık",
   "en": "illness",
   "de": "Krankheit",
   "level": "B2",
-  "emoji": "🤒"
+  "emoji": "🤒",
+  "es": "enfermedad",
+  "fr": "maladie",
+  "ar": "مرض"
  },
  {
   "tr": "resim, örnek",
   "en": "illustration",
   "de": "Illustration",
-  "level": "B2"
+  "level": "B2",
+  "es": "ilustración",
+  "fr": "illustration",
+  "ar": "رسم توضيحي"
  },
  {
   "tr": "izlenim",
   "en": "impression",
   "de": "Eindruck",
-  "level": "B2"
+  "level": "B2",
+  "es": "impresión",
+  "fr": "impression",
+  "ar": "انطباع"
  },
  {
   "tr": "etki",
   "en": "influence",
   "de": "Einfluss",
-  "level": "B2"
+  "level": "B2",
+  "es": "influencia",
+  "fr": "influence",
+  "ar": "تأثير"
  },
  {
   "tr": "malzeme",
   "en": "ingredient",
   "de": "Zutat",
-  "level": "B2"
+  "level": "B2",
+  "es": "ingrediente",
+  "fr": "ingrédient",
+  "ar": "مكون"
  },
  {
   "tr": "soru, araştırma",
   "en": "inquiry",
   "de": "Anfrage",
-  "level": "B2"
+  "level": "B2",
+  "es": "consulta",
+  "fr": "demande de renseignements",
+  "ar": "استفسار"
  },
  {
   "tr": "denetim",
   "en": "inspection",
   "de": "Kontrolle",
-  "level": "B2"
+  "level": "B2",
+  "es": "inspección",
+  "fr": "inspection",
+  "ar": "تفتيش"
  },
  {
   "tr": "örnek, durum",
   "en": "instance",
   "de": "Beispiel",
-  "level": "B2"
+  "level": "B2",
+  "es": "caso, ejemplo",
+  "fr": "cas",
+  "ar": "حالة"
  },
  {
   "tr": "talimat",
   "en": "instruction",
   "de": "Anweisung",
-  "level": "B2"
+  "level": "B2",
+  "es": "instrucción",
+  "fr": "instruction",
+  "ar": "تعليمات"
  },
  {
   "tr": "enstrüman, alet",
   "en": "instrument",
   "de": "Instrument",
   "level": "B2",
-  "emoji": "🎻"
+  "emoji": "🎻",
+  "es": "instrumento",
+  "fr": "instrument",
+  "ar": "أداة"
  },
  {
   "tr": "niyet",
   "en": "intention",
   "de": "Absicht",
-  "level": "B2"
+  "level": "B2",
+  "es": "intención",
+  "fr": "intention",
+  "ar": "نية"
  },
  {
   "tr": "etkileşim",
   "en": "interaction",
   "de": "Interaktion",
-  "level": "B2"
+  "level": "B2",
+  "es": "interacción",
+  "fr": "interaction",
+  "ar": "تفاعل"
  },
  {
   "tr": "iç, iç mekân",
   "en": "interior",
   "de": "Innenraum",
-  "level": "B2"
+  "level": "B2",
+  "es": "interior",
+  "fr": "intérieur",
+  "ar": "داخلي"
  },
  {
   "tr": "yorum",
   "en": "interpretation",
   "de": "Auslegung",
-  "level": "B2"
+  "level": "B2",
+  "es": "interpretación",
+  "fr": "interprétation",
+  "ar": "تفسير"
  },
  {
   "tr": "ara, aralık",
   "en": "interval",
   "de": "Pause",
-  "level": "B2"
+  "level": "B2",
+  "es": "intervalo",
+  "fr": "intervalle",
+  "ar": "فاصل"
  },
  {
   "tr": "soruşturma",
   "en": "investigation",
   "de": "Untersuchung",
-  "level": "B2"
+  "level": "B2",
+  "es": "investigación",
+  "fr": "enquête",
+  "ar": "تحقيق"
  },
  {
   "tr": "davetiye",
   "en": "invitation",
   "de": "Einladung",
   "level": "B2",
-  "emoji": "💌"
+  "emoji": "💌",
+  "es": "invitación",
+  "fr": "invitation",
+  "ar": "دعوة"
  },
  {
   "tr": "adalet",
   "en": "justice",
   "de": "Gerechtigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "justicia",
+  "fr": "justice",
+  "ar": "عدالة"
  },
  {
   "tr": "krallık",
   "en": "kingdom",
   "de": "Königreich",
   "level": "B2",
-  "emoji": "👑"
+  "emoji": "👑",
+  "es": "reino",
+  "fr": "royaume",
+  "ar": "مملكة"
  },
  {
   "tr": "efsane",
   "en": "legend",
   "de": "Legende",
   "level": "B2",
-  "emoji": "📜"
+  "emoji": "📜",
+  "es": "leyenda",
+  "fr": "légende",
+  "ar": "أسطورة"
  },
  {
   "tr": "özgürlük",
   "en": "liberty",
   "de": "Freiheit",
-  "level": "B2"
+  "level": "B2",
+  "es": "libertad",
+  "fr": "liberté",
+  "ar": "حرية"
  },
  {
   "tr": "sınır",
   "en": "limit",
   "de": "Grenze",
-  "level": "B2"
+  "level": "B2",
+  "es": "límite",
+  "fr": "limite",
+  "ar": "حد"
  },
  {
   "tr": "edebiyat",
   "en": "literature",
   "de": "Literatur",
   "level": "B2",
-  "emoji": "📚"
+  "emoji": "📚",
+  "es": "literatura",
+  "fr": "littérature",
+  "ar": "أدب"
  },
  {
   "tr": "kredi, borç",
   "en": "loan",
   "de": "Darlehen",
   "level": "B2",
-  "emoji": "💳"
+  "emoji": "💳",
+  "es": "préstamo",
+  "fr": "prêt",
+  "ar": "قرض"
  },
  {
   "tr": "konum",
   "en": "location",
   "de": "Standort",
-  "level": "B2"
+  "level": "B2",
+  "es": "ubicación",
+  "fr": "emplacement",
+  "ar": "موقع"
  },
  {
   "tr": "ani, sert",
@@ -47871,2346 +48045,3513 @@
   "tr": "vazgeçmek",
   "en": "give up",
   "de": "aufgeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "renunciar",
+  "fr": "renoncer",
+  "ar": "يقلع"
  },
  {
   "tr": "geri vermek",
   "en": "give back",
   "de": "zurückgeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "devolver",
+  "fr": "rendre",
+  "ar": "يرد الشيء"
  },
  {
   "tr": "çıkarmak",
   "en": "take out",
   "de": "herausnehmen",
-  "level": "B2"
+  "level": "B2",
+  "es": "sacar",
+  "fr": "sortir (quelque chose)",
+  "ar": "يخرج الشيء"
  },
  {
   "tr": "yere koymak",
   "en": "put down",
   "de": "hinlegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dejar en el suelo",
+  "fr": "poser",
+  "ar": "يضع أرضا"
  },
  {
   "tr": "öne sürmek",
   "en": "put forward",
   "de": "vorschlagen",
-  "level": "B2"
+  "level": "B2",
+  "es": "proponer",
+  "fr": "avancer une idée",
+  "ar": "يطرح"
  },
  {
   "tr": "inmek",
   "en": "come down",
   "de": "herunterkommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "bajar",
+  "fr": "redescendre",
+  "ar": "ينزل"
  },
  {
   "tr": "uğramak",
   "en": "come over",
   "de": "vorbeikommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "pasarse por casa",
+  "fr": "passer chez quelqu'un",
+  "ar": "يزور"
  },
  {
   "tr": "ortaya çıkmak",
   "en": "come up",
   "de": "aufkommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "surgir",
+  "fr": "surgir",
+  "ar": "يطرأ"
  },
  {
   "tr": "dışarı çıkmak",
   "en": "go out",
   "de": "ausgehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "salir",
+  "fr": "sortir",
+  "ar": "يخرج"
  },
  {
   "tr": "gitmek",
   "en": "go away",
   "de": "weggehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "marcharse",
+  "fr": "s'en aller",
+  "ar": "يبتعد"
  },
  {
   "tr": "azalmak",
   "en": "go down",
   "de": "sinken",
-  "level": "B2"
+  "level": "B2",
+  "es": "bajar, descender",
+  "fr": "baisser",
+  "ar": "يهبط"
  },
  {
   "tr": "artmak",
   "en": "go up",
   "de": "steigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "subir",
+  "fr": "monter",
+  "ar": "يرتفع"
  },
  {
   "tr": "anlaşmak",
   "en": "get along",
   "de": "auskommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "llevarse bien",
+  "fr": "bien s'entendre",
+  "ar": "ينسجم"
  },
  {
   "tr": "başarıyla atlatmak",
   "en": "get through",
   "de": "durchkommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "superar",
+  "fr": "s'en sortir",
+  "ar": "يجتاز"
  },
  {
   "tr": "kurtulmak",
   "en": "get rid of",
   "de": "loswerden",
-  "level": "B2"
+  "level": "B2",
+  "es": "deshacerse de",
+  "fr": "se débarrasser de",
+  "ar": "يتخلص من"
  },
  {
   "tr": "binmek",
   "en": "get on",
   "de": "einsteigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "subirse",
+  "fr": "monter à bord",
+  "ar": "يركب"
  },
  {
   "tr": "inmek (araçtan)",
   "en": "get off",
   "de": "aussteigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "bajarse",
+  "fr": "descendre d'un véhicule",
+  "ar": "يترجل"
  },
  {
   "tr": "girmek",
   "en": "get in",
   "de": "einsteigen (Auto)",
-  "level": "B2"
+  "level": "B2",
+  "es": "meterse dentro",
+  "fr": "entrer dedans",
+  "ar": "يدخل"
  },
  {
   "tr": "çıkmak",
   "en": "get out",
   "de": "aussteigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "salirse",
+  "fr": "sortir de",
+  "ar": "يغادر المكان"
  },
  {
   "tr": "bir araya gelmek",
   "en": "get together",
   "de": "sich treffen",
-  "level": "B2"
+  "level": "B2",
+  "es": "juntarse",
+  "fr": "se réunir",
+  "ar": "يجتمع"
  },
  {
   "tr": "dolaşmak",
   "en": "get around",
   "de": "herumkommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "moverse por ahí",
+  "fr": "circuler",
+  "ar": "يتنقل"
  },
  {
   "tr": "bitmek",
   "en": "run out",
   "de": "ausgehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "agotarse",
+  "fr": "s'épuiser",
+  "ar": "ينفد"
  },
  {
   "tr": "yıpranmış",
   "en": "run down",
   "de": "heruntergekommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "deteriorado",
+  "fr": "délabré",
+  "ar": "متهالك"
  },
  {
   "tr": "zorla girmek",
   "en": "break into",
   "de": "einbrechen",
-  "level": "B2"
+  "level": "B2",
+  "es": "entrar a la fuerza",
+  "fr": "entrer par effraction",
+  "ar": "يقتحم"
  },
  {
   "tr": "düşürmek",
   "en": "bring down",
   "de": "senken",
-  "level": "B2"
+  "level": "B2",
+  "es": "derribar",
+  "fr": "faire tomber",
+  "ar": "يسقط"
  },
  {
   "tr": "getirmek",
   "en": "bring in",
   "de": "einführen",
-  "level": "B2"
+  "level": "B2",
+  "es": "introducir",
+  "fr": "faire entrer",
+  "ar": "يجلب"
  },
  {
   "tr": "piyasaya sürmek",
   "en": "bring out",
   "de": "herausbringen",
-  "level": "B2"
+  "level": "B2",
+  "es": "sacar al mercado",
+  "fr": "sortir un produit",
+  "ar": "يطرح في السوق"
  },
  {
   "tr": "geri aramak",
   "en": "call back",
   "de": "zurückrufen",
-  "level": "B2"
+  "level": "B2",
+  "es": "devolver la llamada",
+  "fr": "rappeler",
+  "ar": "يعاود الاتصال"
  },
  {
   "tr": "seslenmek",
   "en": "call out",
   "de": "ausrufen",
-  "level": "B2"
+  "level": "B2",
+  "es": "llamar en voz alta",
+  "fr": "appeler à haute voix",
+  "ar": "ينادي"
  },
  {
   "tr": "telefon etmek",
   "en": "call up",
   "de": "anrufen",
-  "level": "B2"
+  "level": "B2",
+  "es": "telefonear",
+  "fr": "téléphoner",
+  "ar": "يهاتف"
  },
  {
   "tr": "yetişmek",
   "en": "catch up",
   "de": "aufholen",
-  "level": "B2"
+  "level": "B2",
+  "es": "ponerse al día",
+  "fr": "rattraper",
+  "ar": "يلحق بالركب"
  },
  {
   "tr": "temizlemek",
   "en": "clean up",
   "de": "aufräumen",
-  "level": "B2"
+  "level": "B2",
+  "es": "limpiar a fondo",
+  "fr": "nettoyer",
+  "ar": "ينظف"
  },
  {
   "tr": "kapanmak",
   "en": "close down",
   "de": "schließen (dauerhaft)",
-  "level": "B2"
+  "level": "B2",
+  "es": "cerrar definitivamente",
+  "fr": "fermer définitivement",
+  "ar": "يغلق نهائيا"
  },
  {
   "tr": "kesip çıkarmak",
   "en": "cut out",
   "de": "ausschneiden",
-  "level": "B2"
+  "level": "B2",
+  "es": "recortar",
+  "fr": "découper",
+  "ar": "يقص"
  },
  {
   "tr": "uğramak",
   "en": "drop by",
   "de": "vorbeischauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "pasar de visita",
+  "fr": "passer en coup de vent",
+  "ar": "يمر للزيارة"
  },
  {
   "tr": "bırakmak (araçla)",
   "en": "drop off",
   "de": "absetzen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dejar en un sitio",
+  "fr": "déposer",
+  "ar": "يوصل وينزل"
  },
  {
   "tr": "küsmek",
   "en": "fall out",
   "de": "sich zerstreiten",
-  "level": "B2"
+  "level": "B2",
+  "es": "enemistarse",
+  "fr": "se brouiller",
+  "ar": "يتخاصم"
  },
  {
   "tr": "odaklanmak",
   "en": "focus on",
   "de": "sich konzentrieren auf",
-  "level": "B2"
+  "level": "B2",
+  "es": "centrarse en",
+  "fr": "se concentrer sur",
+  "ar": "يركز على"
  },
  {
   "tr": "telefonu kapatmak",
   "en": "hang up",
   "de": "auflegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "colgar el teléfono",
+  "fr": "raccrocher",
+  "ar": "ينهي المكالمة"
  },
  {
   "tr": "geri tutmak",
   "en": "hold back",
   "de": "zurückhalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "contener",
+  "fr": "retenir",
+  "ar": "يكبح"
  },
  {
   "tr": "sürdürmek",
   "en": "keep up",
   "de": "mithalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "mantener el ritmo",
+  "fr": "maintenir",
+  "ar": "يحافظ على الوتيرة"
  },
  {
   "tr": "uzak durmak",
   "en": "keep away",
   "de": "fernhalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "mantenerse alejado",
+  "fr": "rester à l'écart",
+  "ar": "يبقى بعيدا"
  },
  {
   "tr": "dışarıda tutmak",
   "en": "keep out",
   "de": "draußen bleiben",
-  "level": "B2"
+  "level": "B2",
+  "es": "no dejar entrar",
+  "fr": "empêcher d'entrer",
+  "ar": "يمنع من الدخول"
  },
  {
   "tr": "bırakmak",
   "en": "let go",
   "de": "loslassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "soltar",
+  "fr": "lâcher",
+  "ar": "يترك"
  },
  {
   "tr": "içeri almak",
   "en": "let in",
   "de": "hereinlassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dejar entrar",
+  "fr": "laisser entrer",
+  "ar": "يسمح بالدخول"
  },
  {
   "tr": "uzanmak",
   "en": "lie down",
   "de": "sich hinlegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tumbarse",
+  "fr": "s'allonger",
+  "ar": "يستلقي"
  },
  {
   "tr": "giriş yapmak",
   "en": "log in",
   "de": "einloggen",
-  "level": "B2"
+  "level": "B2",
+  "es": "iniciar sesión",
+  "fr": "ouvrir une session",
+  "ar": "يسجل دخوله"
  },
  {
   "tr": "çıkış yapmak",
   "en": "log out",
   "de": "ausloggen",
-  "level": "B2"
+  "level": "B2",
+  "es": "cerrar sesión",
+  "fr": "fermer la session",
+  "ar": "يسجل خروجه"
  },
  {
   "tr": "karıştırmak",
   "en": "mix up",
   "de": "verwechseln",
-  "level": "B2"
+  "level": "B2",
+  "es": "confundir, mezclar",
+  "fr": "mélanger, confondre",
+  "ar": "يخلط"
  },
  {
   "tr": "taşınmak (çıkmak)",
   "en": "move out",
   "de": "ausziehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "mudarse (irse)",
+  "fr": "quitter son logement",
+  "ar": "ينتقل من السكن"
  },
  {
   "tr": "borcu bitirmek",
   "en": "pay off",
   "de": "abbezahlen",
-  "level": "B2"
+  "level": "B2",
+  "es": "saldar",
+  "fr": "rembourser entièrement",
+  "ar": "يسدد بالكامل"
  },
  {
   "tr": "kenara çekmek",
   "en": "pull over",
   "de": "rechts ranfahren",
-  "level": "B2"
+  "level": "B2",
+  "es": "orillarse",
+  "fr": "se ranger sur le côté",
+  "ar": "يتوقف على جانب الطريق"
  },
  {
   "tr": "çıkarmak",
   "en": "pull out",
   "de": "herausziehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "extraer",
+  "fr": "extraire",
+  "ar": "يسحب للخارج"
  },
  {
   "tr": "gözden geçirmek",
   "en": "run through",
   "de": "durchgehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "repasar",
+  "fr": "passer en revue",
+  "ar": "يراجع"
  },
  {
   "tr": "susmak",
   "en": "shut up",
   "de": "den Mund halten",
-  "level": "B2"
+  "level": "B2",
+  "es": "callarse",
+  "fr": "se taire",
+  "ar": "يصمت"
  },
  {
   "tr": "yavaşlamak",
   "en": "slow down",
   "de": "langsamer werden",
-  "level": "B2"
+  "level": "B2",
+  "es": "reducir la velocidad",
+  "fr": "ralentir",
+  "ar": "يبطئ"
  },
  {
   "tr": "bağlı kalmak",
   "en": "stick to",
   "de": "bleiben bei",
-  "level": "B2"
+  "level": "B2",
+  "es": "atenerse a",
+  "fr": "s'en tenir à",
+  "ar": "يلتزم بـ"
  },
  {
   "tr": "dışarı çıkmak",
   "en": "stick out",
   "de": "herausragen",
-  "level": "B2"
+  "level": "B2",
+  "es": "sobresalir",
+  "fr": "dépasser",
+  "ar": "يبرز"
  },
  {
   "tr": "kapatmak",
   "en": "switch off",
   "de": "ausschalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "apagar",
+  "fr": "éteindre",
+  "ar": "يطفئ"
  },
  {
   "tr": "açmak",
   "en": "switch on",
   "de": "einschalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "encender",
+  "fr": "allumer",
+  "ar": "يشغل"
  },
  {
   "tr": "gerçekleşmek",
   "en": "take place",
   "de": "stattfinden",
-  "level": "B2"
+  "level": "B2",
+  "es": "tener lugar",
+  "fr": "avoir lieu",
+  "ar": "يقام"
  },
  {
   "tr": "yırtmak",
   "en": "tear up",
   "de": "zerreißen",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer pedazos",
+  "fr": "déchirer en morceaux",
+  "ar": "يمزق إربا"
  },
  {
   "tr": "kusmak",
   "en": "throw up",
   "de": "sich übergeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "vomitar",
+  "fr": "vomir",
+  "ar": "يتقيأ"
  },
  {
   "tr": "toplamak",
   "en": "tidy up",
   "de": "aufräumen",
-  "level": "B2"
+  "level": "B2",
+  "es": "ordenar",
+  "fr": "ranger",
+  "ar": "يرتب المكان"
  },
  {
   "tr": "çevirmek",
   "en": "turn over",
   "de": "umdrehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dar la vuelta a",
+  "fr": "retourner",
+  "ar": "يقلب على الوجه الآخر"
  },
  {
   "tr": "yok etmek",
   "en": "wipe out",
   "de": "auslöschen",
-  "level": "B2"
+  "level": "B2",
+  "es": "aniquilar",
+  "fr": "anéantir",
+  "ar": "يمحو"
  },
  {
   "tr": "üzerinde çalışmak",
   "en": "work on",
   "de": "arbeiten an",
-  "level": "B2"
+  "level": "B2",
+  "es": "trabajar en",
+  "fr": "travailler sur",
+  "ar": "يعمل على"
  },
  {
   "tr": "bitirmek",
   "en": "wrap up",
   "de": "abschließen",
-  "level": "B2"
+  "level": "B2",
+  "es": "concluir",
+  "fr": "conclure",
+  "ar": "يختتم"
  },
  {
   "tr": "yakınlaştırmak",
   "en": "zoom in",
   "de": "heranzoomen",
-  "level": "B2"
+  "level": "B2",
+  "es": "acercar la imagen",
+  "fr": "zoomer en avant",
+  "ar": "يقرب الصورة"
  },
  {
   "tr": "geri adım atmak",
   "en": "back down",
   "de": "nachgeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "echarse atrás",
+  "fr": "reculer",
+  "ar": "يتراجع"
  },
  {
   "tr": "güvenmek",
   "en": "bank on",
   "de": "sich verlassen auf",
-  "level": "B2"
+  "level": "B2",
+  "es": "contar con",
+  "fr": "compter sur",
+  "ar": "يعول على"
  },
  {
   "tr": "dövmek",
   "en": "beat up",
   "de": "verprügeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "dar una paliza",
+  "fr": "tabasser",
+  "ar": "يضرب ضربا مبرحا"
  },
  {
   "tr": "bayılmak",
   "en": "black out",
   "de": "ohnmächtig werden",
-  "level": "B2"
+  "level": "B2",
+  "es": "desmayarse",
+  "fr": "perdre connaissance",
+  "ar": "يغمى عليه"
  },
  {
   "tr": "patlatmak",
   "en": "blow up",
   "de": "sprengen",
-  "level": "B2"
+  "level": "B2",
+  "es": "volar por los aires",
+  "fr": "faire exploser",
+  "ar": "يفجر"
  },
  {
   "tr": "özetlemek",
   "en": "boil down",
   "de": "zusammenfassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "reducirse a",
+  "fr": "se résumer à",
+  "ar": "يتلخص في"
  },
  {
   "tr": "bastırmak",
   "en": "bottle up",
   "de": "in sich hineinfressen",
-  "level": "B2"
+  "level": "B2",
+  "es": "reprimir",
+  "fr": "refouler",
+  "ar": "يكبت"
  },
  {
   "tr": "çeşitlendirmek",
   "en": "branch out",
   "de": "sich erweitern",
-  "level": "B2"
+  "level": "B2",
+  "es": "diversificarse",
+  "fr": "se diversifier",
+  "ar": "يتوسع في مجالات جديدة"
  },
  {
   "tr": "tazelemek",
   "en": "brush up",
   "de": "auffrischen",
-  "level": "B2"
+  "level": "B2",
+  "es": "refrescar conocimientos",
+  "fr": "rafraîchir ses connaissances",
+  "ar": "ينعش معلوماته"
  },
  {
   "tr": "tükenmek",
   "en": "burn out",
   "de": "ausbrennen",
-  "level": "B2"
+  "level": "B2",
+  "es": "quemarse (agotamiento)",
+  "fr": "s'épuiser au travail",
+  "ar": "يحترق وظيفيا"
  },
  {
   "tr": "lafa karışmak",
   "en": "butt in",
   "de": "dazwischenreden",
-  "level": "B2"
+  "level": "B2",
+  "es": "entrometerse",
+  "fr": "s'immiscer",
+  "ar": "يتطفل على الحديث"
  },
  {
   "tr": "satın almak (şirket)",
   "en": "buy out",
   "de": "aufkaufen",
-  "level": "B2"
+  "level": "B2",
+  "es": "comprar la totalidad",
+  "fr": "racheter",
+  "ar": "يشتري الحصص"
  },
  {
   "tr": "nakde çevirmek",
   "en": "cash in",
   "de": "einlösen",
-  "level": "B2"
+  "level": "B2",
+  "es": "convertir en dinero",
+  "fr": "encaisser",
+  "ar": "يحول إلى نقد"
  },
  {
   "tr": "korkup vazgeçmek",
   "en": "chicken out",
   "de": "kneifen",
-  "level": "B2"
+  "level": "B2",
+  "es": "rajarse",
+  "fr": "se dégonfler",
+  "ar": "يجبن"
  },
  {
   "tr": "katkıda bulunmak",
   "en": "chip in",
   "de": "beisteuern",
-  "level": "B2"
+  "level": "B2",
+  "es": "poner su parte",
+  "fr": "participer aux frais",
+  "ar": "يسهم بنصيبه"
  },
  {
   "tr": "işe giriş yapmak",
   "en": "clock in",
   "de": "einstempeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "fichar a la entrada",
+  "fr": "pointer à l'arrivée",
+  "ar": "يسجل حضوره"
  },
  {
   "tr": "serinlemek",
   "en": "cool down",
   "de": "abkühlen",
-  "level": "B2"
+  "level": "B2",
+  "es": "refrescarse",
+  "fr": "se rafraîchir",
+  "ar": "يبرد"
  },
  {
   "tr": "sıkı önlem almak",
   "en": "crack down",
   "de": "hart durchgreifen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tomar medidas enérgicas",
+  "fr": "sévir",
+  "ar": "يشدد الحملة على"
  },
  {
   "tr": "ortaya çıkmak",
   "en": "crop up",
   "de": "auftauchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "aparecer de improviso",
+  "fr": "survenir",
+  "ar": "يظهر فجأة"
  },
  {
   "tr": "çizmek (silmek)",
   "en": "cross out",
   "de": "durchstreichen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tachar",
+  "fr": "rayer",
+  "ar": "يشطب"
  },
  {
   "tr": "yemeğe başlamak",
   "en": "dig in",
   "de": "reinhauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "empezar a comer",
+  "fr": "attaquer le repas",
+  "ar": "يبدأ الأكل"
  },
  {
   "tr": "kazıp çıkarmak",
   "en": "dig up",
   "de": "ausgraben",
-  "level": "B2"
+  "level": "B2",
+  "es": "desenterrar",
+  "fr": "déterrer",
+  "ar": "ينبش"
  },
  {
   "tr": "uyuklamak",
   "en": "doze off",
   "de": "eindösen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dar cabezadas",
+  "fr": "somnoler",
+  "ar": "ينعس"
  },
  {
   "tr": "uzayıp gitmek",
   "en": "drag on",
   "de": "sich hinziehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "alargarse",
+  "fr": "traîner en longueur",
+  "ar": "يطول بلا نهاية"
  },
  {
   "tr": "uydurmak",
   "en": "dream up",
   "de": "sich ausdenken",
-  "level": "B2"
+  "level": "B2",
+  "es": "idear",
+  "fr": "imaginer de toutes pièces",
+  "ar": "يبتكر من خياله"
  },
  {
   "tr": "birbirinden uzaklaşmak",
   "en": "drift apart",
   "de": "sich auseinanderleben",
-  "level": "B2"
+  "level": "B2",
+  "es": "distanciarse",
+  "fr": "s'éloigner l'un de l'autre",
+  "ar": "يتباعدان"
  },
  {
   "tr": "toplamak (destek)",
   "en": "drum up",
   "de": "zusammentrommeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "recabar apoyo",
+  "fr": "mobiliser des soutiens",
+  "ar": "يحشد التأييد"
  },
  {
   "tr": "üzerinde durmak",
   "en": "dwell on",
   "de": "nachgrübeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "darle vueltas a",
+  "fr": "ressasser",
+  "ar": "يطيل التفكير في"
  },
  {
   "tr": "dışarıda yemek",
   "en": "eat out",
   "de": "auswärts essen",
-  "level": "B2"
+  "level": "B2",
+  "es": "comer fuera",
+  "fr": "manger au restaurant",
+  "ar": "يأكل خارج البيت"
  },
  {
   "tr": "hafiflemek",
   "en": "ease off",
   "de": "nachlassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "amainar",
+  "fr": "se calmer",
+  "ar": "يخف"
  },
  {
   "tr": "bitirmek (yemek)",
   "en": "eat up",
   "de": "aufessen",
-  "level": "B2"
+  "level": "B2",
+  "es": "comérselo todo",
+  "fr": "finir son assiette",
+  "ar": "يأكل كل شيء"
  },
  {
   "tr": "yavaşça kaybolmak",
   "en": "fade away",
   "de": "verblassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "desvanecerse",
+  "fr": "s'évanouir peu à peu",
+  "ar": "يتلاشى"
  },
  {
   "tr": "savuşturmak",
   "en": "fend off",
   "de": "abwehren",
-  "level": "B2"
+  "level": "B2",
+  "es": "repeler",
+  "fr": "repousser",
+  "ar": "يصد"
  },
  {
   "tr": "karşılık vermek",
   "en": "fight back",
   "de": "zurückschlagen",
-  "level": "B2"
+  "level": "B2",
+  "es": "contraatacar",
+  "fr": "riposter",
+  "ar": "يرد الهجوم"
  },
  {
   "tr": "alevlenmek",
   "en": "flare up",
   "de": "aufflammen",
-  "level": "B2"
+  "level": "B2",
+  "es": "estallar de nuevo",
+  "fr": "s'embraser",
+  "ar": "يندلع"
  },
  {
   "tr": "oyalanmak",
   "en": "fool around",
   "de": "herumalbern",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer el tonto",
+  "fr": "faire l'imbécile",
+  "ar": "يعبث"
  },
  {
   "tr": "çıldırmak",
   "en": "freak out",
   "de": "ausflippen",
-  "level": "B2"
+  "level": "B2",
+  "es": "flipar",
+  "fr": "paniquer",
+  "ar": "يفقد أعصابه"
  },
  {
   "tr": "hazırlanmak",
   "en": "gear up",
   "de": "sich vorbereiten",
-  "level": "B2"
+  "level": "B2",
+  "es": "prepararse",
+  "fr": "se préparer",
+  "ar": "يستعد"
  },
  {
   "tr": "yaymak",
   "en": "give off",
   "de": "abgeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "desprender",
+  "fr": "dégager",
+  "ar": "يصدر"
  },
  {
   "tr": "göz gezdirmek",
   "en": "glance over",
   "de": "überfliegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "mirar por encima",
+  "fr": "parcourir des yeux",
+  "ar": "يلقي نظرة سريعة"
  },
  {
   "tr": "geçiştirmek",
   "en": "gloss over",
   "de": "beschönigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "pasar de puntillas sobre",
+  "fr": "passer sous silence",
+  "ar": "يمر مرور الكرام"
  },
  {
   "tr": "büyüyüp bırakmak",
   "en": "grow out of",
   "de": "herauswachsen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dejar con la edad",
+  "fr": "perdre en grandissant",
+  "ar": "يتخلى عنه بالكبر"
  },
  {
   "tr": "sızmak",
   "en": "hack into",
   "de": "hacken",
-  "level": "B2"
+  "level": "B2",
+  "es": "piratear",
+  "fr": "pirater",
+  "ar": "يخترق"
  },
  {
   "tr": "müzakere ederek çözmek",
   "en": "hammer out",
   "de": "aushandeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "consensuar",
+  "fr": "négocier un accord",
+  "ar": "يتوصل بالتفاوض"
  },
  {
   "tr": "teslim etmek",
   "en": "hand over",
   "de": "übergeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer entrega",
+  "fr": "remettre",
+  "ar": "يسلم للغير"
  },
  {
   "tr": "dayanmak",
   "en": "hold out",
   "de": "durchhalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "resistir",
+  "fr": "tenir bon",
+  "ar": "يصمد"
  },
  {
   "tr": "bağlamak",
   "en": "hook up",
   "de": "anschließen",
-  "level": "B2"
+  "level": "B2",
+  "es": "enchufar, conectar",
+  "fr": "raccorder",
+  "ar": "يشبك"
  },
  {
   "tr": "çözmek (sorun)",
   "en": "iron out",
   "de": "ausbügeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "limar asperezas",
+  "fr": "aplanir les difficultés",
+  "ar": "يذلل"
  },
  {
   "tr": "not almak",
   "en": "jot down",
   "de": "notieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "apuntar",
+  "fr": "noter rapidement",
+  "ar": "يدون"
  },
  {
   "tr": "başlamak",
   "en": "kick off",
   "de": "anstoßen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dar comienzo",
+  "fr": "démarrer",
+  "ar": "ينطلق"
  },
  {
   "tr": "bayıltmak",
   "en": "knock out",
   "de": "ausschalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "noquear",
+  "fr": "assommer",
+  "ar": "يطرح أرضا"
  },
  {
   "tr": "işten çıkarmak",
   "en": "lay off",
   "de": "entlassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "despedir",
+  "fr": "licencier",
+  "ar": "يسرح من العمل"
  },
  {
   "tr": "düzenlemek",
   "en": "lay out",
   "de": "auslegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "disponer",
+  "fr": "disposer",
+  "ar": "يعرض بترتيب"
  },
  {
   "tr": "sakinleşmek",
   "en": "lighten up",
   "de": "sich entspannen",
-  "level": "B2"
+  "level": "B2",
+  "es": "relajar el ánimo",
+  "fr": "se dérider",
+  "ar": "يهون على نفسه"
  },
  {
   "tr": "sıraya girmek",
   "en": "line up",
   "de": "sich anstellen",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer cola",
+  "fr": "faire la queue",
+  "ar": "يصطف"
  },
  {
   "tr": "kilitlemek",
   "en": "lock up",
   "de": "einschließen",
-  "level": "B2"
+  "level": "B2",
+  "es": "encerrar con llave",
+  "fr": "enfermer à clé",
+  "ar": "يقفل على"
  },
  {
   "tr": "rahatlamak",
   "en": "loosen up",
   "de": "sich lockern",
-  "level": "B2"
+  "level": "B2",
+  "es": "soltarse",
+  "fr": "se décontracter",
+  "ar": "ينطلق على سجيته"
  },
  {
   "tr": "idare etmek",
   "en": "make do",
   "de": "auskommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "apañarse",
+  "fr": "se débrouiller",
+  "ar": "يتدبر أمره"
  },
  {
   "tr": "baştan düzenlemek",
   "en": "make over",
   "de": "umgestalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "cambiar de imagen",
+  "fr": "relooker",
+  "ar": "يجدد المظهر"
  },
  {
   "tr": "berbat etmek",
   "en": "mess up",
   "de": "vermasseln",
-  "level": "B2"
+  "level": "B2",
+  "es": "estropear del todo",
+  "fr": "tout gâcher",
+  "ar": "يخرب"
  },
  {
   "tr": "kaçırmak",
   "en": "miss out",
   "de": "verpassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "perderse algo",
+  "fr": "rater une occasion",
+  "ar": "يفوت الفرصة"
  },
  {
   "tr": "silip temizlemek",
   "en": "mop up",
   "de": "aufwischen",
-  "level": "B2"
+  "level": "B2",
+  "es": "fregar lo derramado",
+  "fr": "éponger",
+  "ar": "يمسح المسكوب"
  },
  {
   "tr": "uyuklamak",
   "en": "nod off",
   "de": "einnicken",
-  "level": "B2"
+  "level": "B2",
+  "es": "quedarse dormido",
+  "fr": "piquer du nez",
+  "ar": "يغفو"
  },
  {
   "tr": "vazgeçmek",
   "en": "opt out",
   "de": "aussteigen (sich abmelden)",
-  "level": "B2"
+  "level": "B2",
+  "es": "darse de baja voluntaria",
+  "fr": "choisir de ne pas participer",
+  "ar": "ينسحب اختياريا"
  },
  {
   "tr": "sonuçlanmak",
   "en": "pan out",
   "de": "sich entwickeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "resultar",
+  "fr": "tourner (bien ou mal)",
+  "ar": "تؤول الأمور"
  },
  {
   "tr": "iletmek",
   "en": "pass on",
   "de": "weitergeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "transmitir",
+  "fr": "faire passer",
+  "ar": "ينقل"
  },
  {
   "tr": "barışmak",
   "en": "patch up",
   "de": "sich versöhnen",
-  "level": "B2"
+  "level": "B2",
+  "es": "reconciliarse",
+  "fr": "se rabibocher",
+  "ar": "يتصالح"
  },
  {
   "tr": "kademeli kaldırmak",
   "en": "phase out",
   "de": "auslaufen lassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "eliminar gradualmente",
+  "fr": "supprimer progressivement",
+  "ar": "يلغي تدريجيا"
  },
  {
   "tr": "birikmek",
   "en": "pile up",
   "de": "sich anhäufen",
-  "level": "B2"
+  "level": "B2",
+  "es": "amontonarse",
+  "fr": "s'accumuler",
+  "ar": "يتراكم"
  },
  {
   "tr": "belirlemek",
   "en": "pin down",
   "de": "festlegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "precisar",
+  "fr": "préciser",
+  "ar": "يحدد بدقة"
  },
  {
   "tr": "küçümsemek",
   "en": "play down",
   "de": "herunterspielen",
-  "level": "B2"
+  "level": "B2",
+  "es": "restar importancia",
+  "fr": "minimiser",
+  "ar": "يهون من شأن"
  },
  {
   "tr": "prize takmak",
   "en": "plug in",
   "de": "einstecken",
-  "level": "B2"
+  "level": "B2",
+  "es": "enchufar",
+  "fr": "brancher",
+  "ar": "يوصل بالكهرباء"
  },
  {
   "tr": "çabucak bitirmek",
   "en": "polish off",
   "de": "vertilgen",
-  "level": "B2"
+  "level": "B2",
+  "es": "liquidar rápido",
+  "fr": "expédier",
+  "ar": "يجهز على"
  },
  {
   "tr": "aniden belirmek",
   "en": "pop up",
   "de": "auftauchen (plötzlich)",
-  "level": "B2"
+  "level": "B2",
+  "es": "aparecer de golpe",
+  "fr": "surgir à l'improviste",
+  "ar": "يبرز فجأة"
  },
  {
   "tr": "dökülmek",
   "en": "pour out",
   "de": "ausschütten",
-  "level": "B2"
+  "level": "B2",
+  "es": "salir a raudales",
+  "fr": "se déverser",
+  "ar": "يتدفق"
  },
  {
   "tr": "başarmak",
   "en": "pull off",
   "de": "schaffen",
-  "level": "B2"
+  "level": "B2",
+  "es": "lograr con éxito",
+  "fr": "réussir un exploit",
+  "ar": "ينجح في الأمر الصعب"
  },
  {
   "tr": "şişirmek",
   "en": "pump up",
   "de": "aufpumpen",
-  "level": "B2"
+  "level": "B2",
+  "es": "inflar",
+  "fr": "gonfler",
+  "ar": "ينفخ"
  },
  {
   "tr": "biriktirmek",
   "en": "rack up",
   "de": "ansammeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "acumular",
+  "fr": "accumuler",
+  "ar": "يجمع رصيدا"
  },
  {
   "tr": "el uzatmak",
   "en": "reach out",
   "de": "sich melden",
-  "level": "B2"
+  "level": "B2",
+  "es": "tender la mano",
+  "fr": "tendre la main",
+  "ar": "يمد يده"
  },
  {
   "tr": "kazıklamak",
   "en": "rip off",
   "de": "übers Ohr hauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "timar",
+  "fr": "arnaquer",
+  "ar": "يبتز بسعر فاحش"
  },
  {
   "tr": "kullanıma sunmak",
   "en": "roll out",
   "de": "einführen (Produkt)",
-  "level": "B2"
+  "level": "B2",
+  "es": "lanzar",
+  "fr": "déployer",
+  "ar": "يطرح تدريجيا"
  },
  {
   "tr": "kolayca geçmek",
   "en": "sail through",
   "de": "mühelos bestehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "pasar sin problemas",
+  "fr": "réussir haut la main",
+  "ar": "يعبر بسهولة"
  },
  {
   "tr": "küçültmek",
   "en": "scale down",
   "de": "verkleinern",
-  "level": "B2"
+  "level": "B2",
+  "es": "reducir la escala",
+  "fr": "réduire l'ampleur",
+  "ar": "يقلص"
  },
  {
   "tr": "berbat etmek",
   "en": "screw up",
   "de": "versauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "meter la pata",
+  "fr": "foirer",
+  "ar": "يفسد الأمر"
  },
  {
   "tr": "kapatmak (alanı)",
   "en": "seal off",
   "de": "abriegeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "acordonar",
+  "fr": "boucler une zone",
+  "ar": "يطوق"
  },
  {
   "tr": "göndermek",
   "en": "send off",
   "de": "abschicken",
-  "level": "B2"
+  "level": "B2",
+  "es": "expedir",
+  "fr": "expédier",
+  "ar": "يرسل"
  },
  {
   "tr": "üzerinden atmak",
   "en": "shake off",
   "de": "abschütteln",
-  "level": "B2"
+  "level": "B2",
+  "es": "quitarse de encima",
+  "fr": "se défaire de",
+  "ar": "ينفض عنه"
  },
  {
   "tr": "para dökmek",
   "en": "shell out",
   "de": "blechen",
-  "level": "B2"
+  "level": "B2",
+  "es": "soltar dinero",
+  "fr": "débourser",
+  "ar": "يدفع مبلغا كبيرا"
  },
  {
   "tr": "reddetmek",
   "en": "shoot down",
   "de": "abschmettern",
-  "level": "B2"
+  "level": "B2",
+  "es": "rechazar de plano",
+  "fr": "descendre en flammes",
+  "ar": "يسقط الفكرة"
  },
  {
   "tr": "önemsememek",
   "en": "shrug off",
   "de": "abtun",
-  "level": "B2"
+  "level": "B2",
+  "es": "no dar importancia",
+  "fr": "balayer d'un haussement d'épaules",
+  "ar": "يستخف"
  },
  {
   "tr": "elemek",
   "en": "sift through",
   "de": "durchsehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "cribar",
+  "fr": "passer au crible",
+  "ar": "يغربل"
  },
  {
   "tr": "izlemek (ders)",
   "en": "sit in",
   "de": "hospitieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "asistir como oyente",
+  "fr": "assister en auditeur",
+  "ar": "يحضر مستمعا"
  },
  {
   "tr": "hata yapmak",
   "en": "slip up",
   "de": "einen Fehler machen",
-  "level": "B2"
+  "level": "B2",
+  "es": "equivocarse",
+  "fr": "faire un faux pas",
+  "ar": "يزل"
  },
  {
   "tr": "kapmak",
   "en": "snap up",
   "de": "wegschnappen",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacerse con",
+  "fr": "s'arracher",
+  "ar": "يقتنص"
  },
  {
   "tr": "dalmak",
   "en": "space out",
   "de": "abschweifen",
-  "level": "B2"
+  "level": "B2",
+  "es": "quedarse en las nubes",
+  "fr": "être dans la lune",
+  "ar": "يسرح"
  },
  {
   "tr": "hızlanmak",
   "en": "speed up",
   "de": "beschleunigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "acelerar",
+  "fr": "accélérer",
+  "ar": "يسرع"
  },
  {
   "tr": "açıkça belirtmek",
   "en": "spell out",
   "de": "ausbuchstabieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "explicar con claridad",
+  "fr": "expliquer clairement",
+  "ar": "يوضح صراحة"
  },
  {
   "tr": "ayrılmak",
   "en": "split up",
   "de": "sich trennen",
-  "level": "B2"
+  "level": "B2",
+  "es": "separarse",
+  "fr": "se séparer",
+  "ar": "ينفصل"
  },
  {
   "tr": "üst üste yığmak",
   "en": "stack up",
   "de": "stapeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "amontonar",
+  "fr": "entasser",
+  "ar": "يكوم"
  },
  {
   "tr": "baştan başlamak",
   "en": "start over",
   "de": "neu anfangen",
-  "level": "B2"
+  "level": "B2",
+  "es": "empezar de nuevo",
+  "fr": "recommencer",
+  "ar": "يبدأ من جديد"
  },
  {
   "tr": "geç yatmak",
   "en": "stay up",
   "de": "aufbleiben",
-  "level": "B2"
+  "level": "B2",
+  "es": "trasnochar",
+  "fr": "veiller tard",
+  "ar": "يسهر"
  },
  {
   "tr": "kışkırtmak",
   "en": "stir up",
   "de": "aufrühren",
-  "level": "B2"
+  "level": "B2",
+  "es": "provocar",
+  "fr": "attiser",
+  "ar": "يثير"
  },
  {
   "tr": "stok yapmak",
   "en": "stock up",
   "de": "sich eindecken",
-  "level": "B2"
+  "level": "B2",
+  "es": "abastecerse",
+  "fr": "faire des provisions",
+  "ar": "يخزن"
  },
  {
   "tr": "öfkeyle çıkmak",
   "en": "storm out",
   "de": "hinausstürmen",
-  "level": "B2"
+  "level": "B2",
+  "es": "irse enfadado",
+  "fr": "sortir en claquant la porte",
+  "ar": "يغادر غاضبا"
  },
  {
   "tr": "özetlemek",
   "en": "sum up",
   "de": "zusammenfassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "resumir",
+  "fr": "résumer",
+  "ar": "يلخص"
  },
  {
   "tr": "uğramak",
   "en": "swing by",
   "de": "vorbeischauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "dejarse caer por",
+  "fr": "faire un saut chez",
+  "ar": "يعرج على"
  },
  {
   "tr": "yararlanmak",
   "en": "tap into",
   "de": "erschließen",
-  "level": "B2"
+  "level": "B2",
+  "es": "aprovechar",
+  "fr": "exploiter un potentiel",
+  "ar": "يستثمر"
  },
  {
   "tr": "ekip olmak",
   "en": "team up",
   "de": "sich zusammentun",
-  "level": "B2"
+  "level": "B2",
+  "es": "formar equipo",
+  "fr": "faire équipe",
+  "ar": "يتعاون كفريق"
  },
  {
   "tr": "azarlamak",
   "en": "tell off",
   "de": "ausschimpfen",
-  "level": "B2"
+  "level": "B2",
+  "es": "reñir",
+  "fr": "passer un savon",
+  "ar": "يوبخ"
  },
  {
   "tr": "yumuşatmak",
   "en": "tone down",
   "de": "abschwächen",
-  "level": "B2"
+  "level": "B2",
+  "es": "suavizar",
+  "fr": "adoucir le ton",
+  "ar": "يخفف النبرة"
  },
  {
   "tr": "doldurmak",
   "en": "top up",
   "de": "auffüllen",
-  "level": "B2"
+  "level": "B2",
+  "es": "rellenar",
+  "fr": "compléter le niveau",
+  "ar": "يعبئ الباقي"
  },
  {
   "tr": "değinmek",
   "en": "touch on",
   "de": "ansprechen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tocar un tema",
+  "fr": "effleurer un sujet",
+  "ar": "يتطرق إلى"
  },
  {
   "tr": "izini bulmak",
   "en": "track down",
   "de": "aufspüren",
-  "level": "B2"
+  "level": "B2",
+  "es": "localizar",
+  "fr": "retrouver la trace",
+  "ar": "يعثر على"
  },
  {
   "tr": "takas etmek",
   "en": "trade in",
   "de": "in Zahlung geben",
-  "level": "B2"
+  "level": "B2",
+  "es": "entregar como parte de pago",
+  "fr": "donner en reprise",
+  "ar": "يستبدل بدفع الفرق"
  },
  {
   "tr": "hata yaptırmak",
   "en": "trip up",
   "de": "ins Stolpern bringen",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer tropezar",
+  "fr": "piéger",
+  "ar": "يوقعه في الخطأ"
  },
  {
   "tr": "dinlemeye ayarlamak",
   "en": "tune in",
   "de": "einschalten (Radio)",
-  "level": "B2"
+  "level": "B2",
+  "es": "sintonizar",
+  "fr": "se brancher sur une chaîne",
+  "ar": "يتابع البث"
  },
  {
   "tr": "kefil olmak",
   "en": "vouch for",
   "de": "bürgen für",
-  "level": "B2"
+  "level": "B2",
+  "es": "responder por",
+  "fr": "se porter garant de",
+  "ar": "يزكي"
  },
  {
   "tr": "dikkat etmek",
   "en": "watch out",
   "de": "aufpassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tener cuidado",
+  "fr": "faire attention",
+  "ar": "يحترس"
  },
  {
   "tr": "sulandırmak",
   "en": "water down",
   "de": "verwässern",
-  "level": "B2"
+  "level": "B2",
+  "es": "aguar",
+  "fr": "édulcorer",
+  "ar": "يميع"
  },
  {
   "tr": "tartmak (düşünmek)",
   "en": "weigh up",
   "de": "abwägen",
-  "level": "B2"
+  "level": "B2",
+  "es": "sopesar",
+  "fr": "peser le pour et le contre",
+  "ar": "يوازن"
  },
  {
   "tr": "çabucak hazırlamak",
   "en": "whip up",
   "de": "zaubern",
-  "level": "B2"
+  "level": "B2",
+  "es": "preparar en un momento",
+  "fr": "préparer en vitesse",
+  "ar": "يحضر على عجل"
  },
  {
   "tr": "ikna etmek",
   "en": "win over",
   "de": "überzeugen",
-  "level": "B2"
+  "level": "B2",
+  "es": "ganarse a",
+  "fr": "gagner à sa cause",
+  "ar": "يستميل إلى صفه"
  },
  {
   "tr": "gevşemek",
   "en": "wind down",
   "de": "abschalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "desconectar",
+  "fr": "décompresser",
+  "ar": "يهدأ تدريجيا"
  },
  {
   "tr": "atmak (enerji)",
   "en": "work off",
   "de": "abarbeiten",
-  "level": "B2"
+  "level": "B2",
+  "es": "quemar energía",
+  "fr": "se dépenser",
+  "ar": "يفرغ طاقته"
  },
  {
   "tr": "silmek (zarar)",
   "en": "write off",
   "de": "abschreiben",
-  "level": "B2"
+  "level": "B2",
+  "es": "dar por perdido",
+  "fr": "passer en pertes",
+  "ar": "يشطب كخسارة"
  },
  {
   "tr": "odaklanmak",
   "en": "zero in",
   "de": "sich konzentrieren (genau)",
-  "level": "B2"
+  "level": "B2",
+  "es": "apuntar a",
+  "fr": "cibler précisément",
+  "ar": "يصوب تركيزه"
  },
  {
   "tr": "tanıştırmak",
   "en": "acquaint",
   "de": "vertraut machen",
-  "level": "B2"
+  "level": "B2",
+  "es": "familiarizar",
+  "fr": "familiariser",
+  "ar": "يعرف على"
  },
  {
   "tr": "bağlı kuruluş",
   "en": "affiliate",
   "de": "Tochtergesellschaft",
-  "level": "B2"
+  "level": "B2",
+  "es": "filial afiliada",
+  "fr": "organisme affilié",
+  "ar": "جهة منتسبة"
  },
  {
   "tr": "büyük acı",
   "en": "agony",
   "de": "Qual",
-  "level": "B2"
+  "level": "B2",
+  "es": "agonía",
+  "fr": "agonie",
+  "ar": "عذاب شديد"
  },
  {
   "tr": "endişe verici",
   "en": "alarming",
   "de": "alarmierend",
-  "level": "B2"
+  "level": "B2",
+  "es": "alarmante",
+  "fr": "alarmant",
+  "ar": "مقلق"
  },
  {
   "tr": "ima etmek",
   "en": "allude",
   "de": "andeuten",
-  "level": "B2"
+  "level": "B2",
+  "es": "aludir",
+  "fr": "faire allusion",
+  "ar": "يلمح إلى"
  },
  {
   "tr": "yükseklik",
   "en": "altitude",
   "de": "Höhe",
-  "level": "B2"
+  "level": "B2",
+  "es": "altitud",
+  "fr": "altitude",
+  "ar": "ارتفاع"
  },
  {
   "tr": "özgecilik",
   "en": "altruism",
   "de": "Altruismus",
-  "level": "B2"
+  "level": "B2",
+  "es": "altruismo",
+  "fr": "altruisme",
+  "ar": "إيثار"
  },
  {
   "tr": "çırak",
   "en": "apprentice",
   "de": "Lehrling",
-  "level": "B2"
+  "level": "B2",
+  "es": "aprendiz",
+  "fr": "apprenti",
+  "ar": "صبي متدرب"
  },
  {
   "tr": "soylu",
   "en": "aristocrat",
   "de": "Aristokrat",
-  "level": "B2"
+  "level": "B2",
+  "es": "aristócrata",
+  "fr": "aristocrate",
+  "ar": "أرستقراطي"
  },
  {
   "tr": "utanmış",
   "en": "ashamed",
   "de": "beschämt",
-  "level": "B2"
+  "level": "B2",
+  "es": "avergonzado",
+  "fr": "honteux",
+  "ar": "خجلان"
  },
  {
   "tr": "özümsemek",
   "en": "assimilate",
   "de": "assimilieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "asimilar",
+  "fr": "assimiler",
+  "ar": "يستوعب"
  },
  {
   "tr": "karışık",
   "en": "assorted",
   "de": "gemischt",
-  "level": "B2"
+  "level": "B2",
+  "es": "variado",
+  "fr": "assorti",
+  "ar": "متنوع"
  },
  {
   "tr": "yardımcı",
   "en": "auxiliary",
   "de": "Hilfs-",
-  "level": "B2"
+  "level": "B2",
+  "es": "auxiliar",
+  "fr": "auxiliaire",
+  "ar": "مساعد"
  },
  {
   "tr": "havacılık",
   "en": "aviation",
   "de": "Luftfahrt",
-  "level": "B2"
+  "level": "B2",
+  "es": "aviación",
+  "fr": "aviation",
+  "ar": "الطيران"
  },
  {
   "tr": "beceriksiz",
   "en": "awkward",
   "de": "unbeholfen",
-  "level": "B2"
+  "level": "B2",
+  "es": "torpe, incómodo",
+  "fr": "gauche, gênant",
+  "ar": "محرج، أخرق"
  },
  {
   "tr": "eksen",
   "en": "axis",
   "de": "Achse",
-  "level": "B2"
+  "level": "B2",
+  "es": "eje",
+  "fr": "axe",
+  "ar": "محور"
  },
  {
   "tr": "birikmiş iş",
   "en": "backlog",
   "de": "Rückstand",
-  "level": "B2"
+  "level": "B2",
+  "es": "trabajo atrasado",
+  "fr": "retard accumulé",
+  "ar": "أعمال متراكمة"
  },
  {
   "tr": "rozet",
   "en": "badge",
   "de": "Abzeichen",
   "level": "B2",
-  "emoji": "🎖️"
+  "emoji": "🎖️",
+  "es": "insignia",
+  "fr": "insigne",
+  "ar": "شارة"
  },
  {
   "tr": "yem",
   "en": "bait",
   "de": "Köder",
-  "level": "B2"
+  "level": "B2",
+  "es": "cebo",
+  "fr": "appât",
+  "ar": "طعم"
  },
  {
   "tr": "yasak",
   "en": "ban",
   "de": "Verbot",
-  "level": "B2"
+  "level": "B2",
+  "es": "prohibición",
+  "fr": "interdiction",
+  "ar": "حظر"
  },
  {
   "tr": "iflas etmiş",
   "en": "bankrupt",
   "de": "bankrott",
-  "level": "B2"
+  "level": "B2",
+  "es": "en bancarrota",
+  "fr": "en faillite",
+  "ar": "مفلس"
  },
  {
   "tr": "ziyafet (resmi)",
   "en": "banquet",
   "de": "Bankett",
-  "level": "B2"
+  "level": "B2",
+  "es": "banquete",
+  "fr": "banquet",
+  "ar": "مأدبة"
  },
  {
   "tr": "barbarca",
   "en": "barbaric",
   "de": "barbarisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "bárbaro",
+  "fr": "barbare",
+  "ar": "همجي"
  },
  {
   "tr": "mavna",
   "en": "barge",
   "de": "Lastkahn",
-  "level": "B2"
+  "level": "B2",
+  "es": "barcaza",
+  "fr": "péniche",
+  "ar": "صندل نهري"
  },
  {
   "tr": "varil",
   "en": "barrel",
   "de": "Fass",
   "level": "B2",
-  "emoji": "🛢️"
+  "emoji": "🛢️",
+  "es": "barril",
+  "fr": "tonneau",
+  "ar": "برميل"
  },
  {
   "tr": "kiriş",
   "en": "beam",
   "de": "Balken",
-  "level": "B2"
+  "level": "B2",
+  "es": "viga",
+  "fr": "poutre",
+  "ar": "عارضة"
  },
  {
   "tr": "ana kaya",
   "en": "bedrock",
   "de": "Grundgestein",
-  "level": "B2"
+  "level": "B2",
+  "es": "lecho de roca",
+  "fr": "substrat rocheux",
+  "ar": "صخر الأساس"
  },
  {
   "tr": "arkadaş olmak",
   "en": "befriend",
   "de": "sich anfreunden",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacerse amigo de",
+  "fr": "se lier d'amitié avec",
+  "ar": "يصادق"
  },
  {
   "tr": "yalvarmak",
   "en": "beg",
   "de": "betteln",
-  "level": "B2"
+  "level": "B2",
+  "es": "suplicar",
+  "fr": "supplier",
+  "ar": "يتوسل"
  },
  {
   "tr": "adına",
   "en": "behalf",
   "de": "Namen",
-  "level": "B2"
+  "level": "B2",
+  "es": "en nombre de",
+  "fr": "au nom de",
+  "ar": "نيابة عن"
  },
  {
   "tr": "sevilen",
   "en": "beloved",
   "de": "geliebt",
-  "level": "B2"
+  "level": "B2",
+  "es": "amado",
+  "fr": "bien-aimé",
+  "ar": "محبوب"
  },
  {
   "tr": "ihanet etmek",
   "en": "betray",
   "de": "verraten",
-  "level": "B2"
+  "level": "B2",
+  "es": "traicionar",
+  "fr": "trahir",
+  "ar": "يخون"
  },
  {
   "tr": "tuhaf",
   "en": "bizarre",
   "de": "bizarr",
-  "level": "B2"
+  "level": "B2",
+  "es": "estrambótico",
+  "fr": "bizarre",
+  "ar": "غريب جدا"
  },
  {
   "tr": "küfür (dini)",
   "en": "blasphemy",
   "de": "Blasphemie",
-  "level": "B2"
+  "level": "B2",
+  "es": "blasfemia",
+  "fr": "blasphème",
+  "ar": "تجديف"
  },
  {
   "tr": "nimet",
   "en": "blessing",
   "de": "Segen",
-  "level": "B2"
+  "level": "B2",
+  "es": "bendición",
+  "fr": "bénédiction",
+  "ar": "بركة"
  },
  {
   "tr": "gaf",
   "en": "blunder",
   "de": "Fehler (grober)",
-  "level": "B2"
+  "level": "B2",
+  "es": "metedura de pata",
+  "fr": "bévue",
+  "ar": "زلة كبيرة"
  },
  {
   "tr": "blöf",
   "en": "bluff",
   "de": "Bluff",
-  "level": "B2"
+  "level": "B2",
+  "es": "farol",
+  "fr": "bluff",
+  "ar": "خدعة"
  },
  {
   "tr": "gürültücü",
   "en": "boisterous",
   "de": "ausgelassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "bullicioso",
+  "fr": "turbulent",
+  "ar": "صاخب"
  },
  {
   "tr": "bombardımana tutmak",
   "en": "bombard",
   "de": "bombardieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "bombardear",
+  "fr": "bombarder",
+  "ar": "يمطر بالقصف"
  },
  {
   "tr": "kabin",
   "en": "booth",
   "de": "Kabine",
-  "level": "B2"
+  "level": "B2",
+  "es": "cabina",
+  "fr": "cabine",
+  "ar": "كشك"
  },
  {
   "tr": "ödül (başa konan)",
   "en": "bounty",
   "de": "Kopfgeld",
-  "level": "B2"
+  "level": "B2",
+  "es": "recompensa",
+  "fr": "prime de capture",
+  "ar": "مكافأة مالية"
  },
  {
   "tr": "gösteriş (cesaret)",
   "en": "bravado",
   "de": "Bravour",
-  "level": "B2"
+  "level": "B2",
+  "es": "bravuconería",
+  "fr": "bravade",
+  "ar": "تبجح"
  },
  {
   "tr": "ırk",
   "en": "breed",
   "de": "Rasse",
-  "level": "B2"
+  "level": "B2",
+  "es": "raza",
+  "fr": "race",
+  "ar": "سلالة"
  },
  {
   "tr": "rüşvet",
   "en": "bribe",
   "de": "Bestechung",
-  "level": "B2"
+  "level": "B2",
+  "es": "soborno",
+  "fr": "pot-de-vin",
+  "ar": "رشوة"
  },
  {
   "tr": "düşünüp durmak",
   "en": "brood",
   "de": "grübeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "rumiar",
+  "fr": "broyer du noir",
+  "ar": "يطيل الهم"
  },
  {
   "tr": "acımasız",
   "en": "brutal",
   "de": "brutal",
-  "level": "B2"
+  "level": "B2",
+  "es": "brutal",
+  "fr": "brutal",
+  "ar": "وحشي"
  },
  {
   "tr": "toka",
   "en": "buckle",
   "de": "Schnalle",
-  "level": "B2"
+  "level": "B2",
+  "es": "hebilla",
+  "fr": "boucle",
+  "ar": "إبزيم"
  },
  {
   "tr": "bülten",
   "en": "bulletin",
   "de": "Bulletin",
-  "level": "B2"
+  "level": "B2",
+  "es": "boletín",
+  "fr": "bulletin",
+  "ar": "نشرة"
  },
  {
   "tr": "telaş",
   "en": "bustle",
   "de": "Trubel",
-  "level": "B2"
+  "level": "B2",
+  "es": "ajetreo",
+  "fr": "agitation",
+  "ar": "صخب الحركة"
  },
  {
   "tr": "vızıltı",
   "en": "buzz",
   "de": "Summen",
-  "level": "B2"
+  "level": "B2",
+  "es": "zumbido",
+  "fr": "bourdonnement",
+  "ar": "طنين"
  },
  {
   "tr": "ritim",
   "en": "cadence",
   "de": "Kadenz",
-  "level": "B2"
+  "level": "B2",
+  "es": "cadencia",
+  "fr": "cadence",
+  "ar": "إيقاع"
  },
  {
   "tr": "kalibre",
   "en": "caliber",
   "de": "Kaliber",
-  "level": "B2"
+  "level": "B2",
+  "es": "calibre",
+  "fr": "calibre",
+  "ar": "عيار"
  },
  {
   "tr": "kamuflaj",
   "en": "camouflage",
   "de": "Tarnung",
-  "level": "B2"
+  "level": "B2",
+  "es": "camuflaje",
+  "fr": "camouflage",
+  "ar": "تمويه"
  },
  {
   "tr": "gölgelik",
   "en": "canopy",
   "de": "Baldachin",
   "level": "B2",
-  "emoji": "🌳"
+  "emoji": "🌳",
+  "es": "dosel",
+  "fr": "canopée",
+  "ar": "مظلة أشجار"
  },
  {
   "tr": "kapsül",
   "en": "capsule",
   "de": "Kapsel",
   "level": "B2",
-  "emoji": "💊"
+  "emoji": "💊",
+  "es": "cápsula",
+  "fr": "capsule",
+  "ar": "كبسولة"
  },
  {
   "tr": "leş",
   "en": "carcass",
   "de": "Kadaver",
-  "level": "B2"
+  "level": "B2",
+  "es": "carroña",
+  "fr": "carcasse",
+  "ar": "جيفة"
  },
  {
   "tr": "kargo",
   "en": "cargo",
   "de": "Fracht",
   "level": "B2",
-  "emoji": "📦"
+  "emoji": "📦",
+  "es": "carga",
+  "fr": "cargaison",
+  "ar": "شحنة"
  },
  {
   "tr": "karnaval",
   "en": "carnival",
   "de": "Karneval",
   "level": "B2",
-  "emoji": "🎪"
+  "emoji": "🎪",
+  "es": "carnaval",
+  "fr": "carnaval",
+  "ar": "كرنفال"
  },
  {
   "tr": "oymak",
   "en": "carve",
   "de": "schnitzen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tallar",
+  "fr": "sculpter",
+  "ar": "ينحت"
  },
  {
   "tr": "çağlayan",
   "en": "cascade",
   "de": "Kaskade",
-  "level": "B2"
+  "level": "B2",
+  "es": "cascada",
+  "fr": "cascade",
+  "ar": "شلال"
  },
  {
   "tr": "yemek hizmeti vermek",
   "en": "cater",
   "de": "verpflegen",
-  "level": "B2"
+  "level": "B2",
+  "es": "abastecer comidas",
+  "fr": "assurer la restauration",
+  "ar": "يزود بالطعام"
  },
  {
   "tr": "boşluk",
   "en": "cavity",
   "de": "Hohlraum",
-  "level": "B2"
+  "level": "B2",
+  "es": "cavidad",
+  "fr": "cavité",
+  "ar": "تجويف"
  },
  {
   "tr": "kaotik",
   "en": "chaotic",
   "de": "chaotisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "caótico",
+  "fr": "chaotique",
+  "ar": "فوضوي"
  },
  {
   "tr": "hayırsever",
   "en": "charitable",
   "de": "wohltätig",
-  "level": "B2"
+  "level": "B2",
+  "es": "caritativo",
+  "fr": "charitable",
+  "ar": "خيري"
  },
  {
   "tr": "vakayiname",
   "en": "chronicle",
   "de": "Chronik",
-  "level": "B2"
+  "level": "B2",
+  "es": "crónica",
+  "fr": "chronique",
+  "ar": "أخبار مؤرخة"
  },
  {
   "tr": "devre",
   "en": "circuit",
   "de": "Stromkreis",
-  "level": "B2"
+  "level": "B2",
+  "es": "circuito",
+  "fr": "circuit",
+  "ar": "دائرة كهربائية"
  },
  {
   "tr": "gürültü (protesto)",
   "en": "clamor",
   "de": "Lärm (Protest)",
-  "level": "B2"
+  "level": "B2",
+  "es": "clamor",
+  "fr": "clameur",
+  "ar": "ضجة احتجاج"
  },
  {
   "tr": "kavramak",
   "en": "clasp",
   "de": "umklammern",
-  "level": "B2"
+  "level": "B2",
+  "es": "apretar",
+  "fr": "étreindre",
+  "ar": "يطبق على"
  },
  {
   "tr": "din adamları",
   "en": "clergy",
   "de": "Klerus",
-  "level": "B2"
+  "level": "B2",
+  "es": "clero",
+  "fr": "clergé",
+  "ar": "رجال الدين"
  },
  {
   "tr": "ikna etmek (nazikçe)",
   "en": "coax",
   "de": "überreden",
-  "level": "B2"
+  "level": "B2",
+  "es": "engatusar",
+  "fr": "amadouer",
+  "ar": "يستدرج بلطف"
  },
  {
   "tr": "çarpışmak",
   "en": "collide",
   "de": "kollidieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "chocar",
+  "fr": "entrer en collision",
+  "ar": "يصطدم"
  },
  {
   "tr": "kargaşa",
   "en": "commotion",
   "de": "Aufruhr",
-  "level": "B2"
+  "level": "B2",
+  "es": "conmoción",
+  "fr": "remue-ménage",
+  "ar": "جلبة"
  },
  {
   "tr": "kompakt",
   "en": "compact",
   "de": "kompakt",
-  "level": "B2"
+  "level": "B2",
+  "es": "compacto",
+  "fr": "compact",
+  "ar": "مدمج"
  },
  {
   "tr": "sır vermek",
   "en": "confide",
   "de": "anvertrauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "confiar un secreto",
+  "fr": "se confier",
+  "ar": "يأتمن على سر"
  },
  {
   "tr": "el koymak",
   "en": "confiscate",
   "de": "beschlagnahmen",
-  "level": "B2"
+  "level": "B2",
+  "es": "confiscar",
+  "fr": "confisquer",
+  "ar": "يصادر"
  },
  {
   "tr": "hortlatmak",
   "en": "conjure",
   "de": "heraufbeschwören",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer aparecer",
+  "fr": "faire apparaître par magie",
+  "ar": "يستحضر"
  },
  {
   "tr": "fethetmek",
   "en": "conquer",
   "de": "erobern",
-  "level": "B2"
+  "level": "B2",
+  "es": "conquistar",
+  "fr": "conquérir",
+  "ar": "يغزو"
  },
  {
   "tr": "düşünceli",
   "en": "considerate",
   "de": "rücksichtsvoll",
-  "level": "B2"
+  "level": "B2",
+  "es": "considerado",
+  "fr": "prévenant",
+  "ar": "مراع"
  },
  {
   "tr": "komplo kurmak",
   "en": "conspire",
   "de": "sich verschwören",
-  "level": "B2"
+  "level": "B2",
+  "es": "conspirar",
+  "fr": "conspirer",
+  "ar": "يتآمر"
  },
  {
   "tr": "acayip alet",
   "en": "contraption",
   "de": "Apparat (seltsam)",
-  "level": "B2"
+  "level": "B2",
+  "es": "artilugio",
+  "fr": "engin bizarre",
+  "ar": "جهاز غريب"
  },
  {
   "tr": "konvoy",
   "en": "convoy",
   "de": "Konvoi",
-  "level": "B2"
+  "level": "B2",
+  "es": "convoy",
+  "fr": "convoi",
+  "ar": "قافلة"
  },
  {
   "tr": "başa çıkmak",
   "en": "cope",
   "de": "zurechtkommen",
-  "level": "B2"
+  "level": "B2",
+  "es": "arreglárselas",
+  "fr": "se débrouiller face à",
+  "ar": "يتدبر"
  },
  {
   "tr": "koridor",
   "en": "corridor",
   "de": "Korridor",
   "level": "B2",
-  "emoji": "🚪"
+  "emoji": "🚪",
+  "es": "pasillo",
+  "fr": "couloir",
+  "ar": "ممر"
  },
  {
   "tr": "paslandırmak",
   "en": "corrode",
   "de": "korrodieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "corroer",
+  "fr": "corroder",
+  "ar": "يؤكل بالصدأ"
  },
  {
   "tr": "sahte (para)",
   "en": "counterfeit",
   "de": "gefälscht (Geld)",
-  "level": "B2"
+  "level": "B2",
+  "es": "falsificado",
+  "fr": "contrefait",
+  "ar": "مزور"
  },
  {
   "tr": "darbe",
   "en": "coup",
   "de": "Staatsstreich",
-  "level": "B2"
+  "level": "B2",
+  "es": "golpe de estado",
+  "fr": "coup d'État",
+  "ar": "انقلاب"
  },
  {
   "tr": "ahit",
   "en": "covenant",
   "de": "Bund",
-  "level": "B2"
+  "level": "B2",
+  "es": "pacto",
+  "fr": "pacte",
+  "ar": "ميثاق"
  },
  {
   "tr": "çok istemek",
   "en": "crave",
   "de": "sich sehnen",
-  "level": "B2"
+  "level": "B2",
+  "es": "ansiar",
+  "fr": "avoir très envie de",
+  "ar": "يشتهي"
  },
  {
   "tr": "inanç",
   "en": "creed",
   "de": "Glaubensbekenntnis",
-  "level": "B2"
+  "level": "B2",
+  "es": "credo",
+  "fr": "credo",
+  "ar": "عقيدة"
  },
  {
   "tr": "çatlak (kaya)",
   "en": "crevice",
   "de": "Spalte",
-  "level": "B2"
+  "level": "B2",
+  "es": "hendidura",
+  "fr": "crevasse (roche)",
+  "ar": "شق صخري"
  },
  {
   "tr": "büzülmek",
   "en": "cringe",
   "de": "zusammenzucken",
-  "level": "B2"
+  "level": "B2",
+  "es": "encogerse de vergüenza",
+  "fr": "grimacer de gêne",
+  "ar": "ينكمش"
  },
  {
   "tr": "çömelmek",
   "en": "crouch",
   "de": "sich ducken",
-  "level": "B2"
+  "level": "B2",
+  "es": "agacharse",
+  "fr": "s'accroupir",
+  "ar": "يقرفص"
  },
  {
   "tr": "ham",
   "en": "crude",
   "de": "roh",
-  "level": "B2"
+  "level": "B2",
+  "es": "tosco",
+  "fr": "brut",
+  "ar": "خام"
  },
  {
   "tr": "amatörce uğraşmak",
   "en": "dabble",
   "de": "sich versuchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer pinitos",
+  "fr": "toucher à",
+  "ar": "يمارس كهواية"
  },
  {
   "tr": "zarif (küçük)",
   "en": "dainty",
   "de": "zierlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "delicado, fino",
+  "fr": "délicat",
+  "ar": "رقيق الصنع"
  },
  {
   "tr": "gözünü kamaştırmak",
   "en": "dazzle",
   "de": "blenden",
-  "level": "B2"
+  "level": "B2",
+  "es": "deslumbrar",
+  "fr": "éblouir",
+  "ar": "يبهر البصر"
  },
  {
   "tr": "düzgün",
   "en": "decent",
   "de": "anständig",
-  "level": "B2"
+  "level": "B2",
+  "es": "decente",
+  "fr": "décent",
+  "ar": "لائق"
  },
  {
   "tr": "aldatmak",
   "en": "deceive",
   "de": "täuschen",
-  "level": "B2"
+  "level": "B2",
+  "es": "engañar",
+  "fr": "tromper",
+  "ar": "يخدع"
  },
  {
   "tr": "çözmek (yazı)",
   "en": "decipher",
   "de": "entziffern",
-  "level": "B2"
+  "level": "B2",
+  "es": "descifrar",
+  "fr": "déchiffrer",
+  "ar": "يفك الرموز"
  },
  {
   "tr": "saymak",
   "en": "deem",
   "de": "erachten",
-  "level": "B2"
+  "level": "B2",
+  "es": "considerar",
+  "fr": "juger",
+  "ar": "يعده"
  },
  {
   "tr": "ertelemek",
   "en": "defer",
   "de": "aufschieben",
-  "level": "B2"
+  "level": "B2",
+  "es": "aplazar",
+  "fr": "différer",
+  "ar": "يرجئ"
  },
  {
   "tr": "meydan okuma",
   "en": "defiance",
   "de": "Trotz",
-  "level": "B2"
+  "level": "B2",
+  "es": "desafío",
+  "fr": "défi",
+  "ar": "تحد"
  },
  {
   "tr": "şeklini bozmak",
   "en": "deform",
   "de": "verformen",
-  "level": "B2"
+  "level": "B2",
+  "es": "deformar",
+  "fr": "déformer",
+  "ar": "يشوه"
  },
  {
   "tr": "tanrı",
   "en": "deity",
   "de": "Gottheit",
-  "level": "B2"
+  "level": "B2",
+  "es": "deidad",
+  "fr": "divinité",
+  "ar": "إله"
  },
  {
   "tr": "kandırmak",
   "en": "delude",
   "de": "täuschen (sich)",
-  "level": "B2"
+  "level": "B2",
+  "es": "engañarse",
+  "fr": "leurrer",
+  "ar": "يوهم"
  },
  {
   "tr": "sel (şiddetli)",
   "en": "deluge",
   "de": "Flut",
-  "level": "B2"
+  "level": "B2",
+  "es": "diluvio",
+  "fr": "déluge",
+  "ar": "طوفان"
  },
  {
   "tr": "yıkmak",
   "en": "demolish",
   "de": "abreißen",
-  "level": "B2"
+  "level": "B2",
+  "es": "demoler",
+  "fr": "démolir",
+  "ar": "يهدم"
  },
  {
   "tr": "yoğun",
   "en": "dense",
   "de": "dicht",
-  "level": "B2"
+  "level": "B2",
+  "es": "denso",
+  "fr": "dense",
+  "ar": "كثيف"
  },
  {
   "tr": "sınır dışı etmek",
   "en": "deport",
   "de": "abschieben",
-  "level": "B2"
+  "level": "B2",
+  "es": "deportar",
+  "fr": "expulser",
+  "ar": "يرحل"
  },
  {
   "tr": "tahttan indirmek",
   "en": "depose",
   "de": "absetzen",
-  "level": "B2"
+  "level": "B2",
+  "es": "deponer",
+  "fr": "destituer",
+  "ar": "يخلع"
  },
  {
   "tr": "aşağılayıcı",
   "en": "derogatory",
   "de": "abfällig",
-  "level": "B2"
+  "level": "B2",
+  "es": "despectivo",
+  "fr": "péjoratif",
+  "ar": "ازدرائي"
  },
  {
   "tr": "umutsuzluk",
   "en": "despair",
   "de": "Verzweiflung",
-  "level": "B2"
+  "level": "B2",
+  "es": "desesperación",
+  "fr": "désespoir",
+  "ar": "يأس"
  },
  {
   "tr": "ayırmak",
   "en": "detach",
   "de": "ablösen",
-  "level": "B2"
+  "level": "B2",
+  "es": "despegar",
+  "fr": "détacher",
+  "ar": "يفصل"
  },
  {
   "tr": "nefret etmek",
   "en": "detest",
   "de": "verabscheuen",
-  "level": "B2"
+  "level": "B2",
+  "es": "detestar",
+  "fr": "exécrer",
+  "ar": "يمقت"
  },
  {
   "tr": "dolambaçlı yol",
   "en": "detour",
   "de": "Umweg",
-  "level": "B2"
+  "level": "B2",
+  "es": "desvío",
+  "fr": "détour",
+  "ar": "طريق التفافي"
  },
  {
   "tr": "yoksun",
   "en": "devoid",
   "de": "frei von",
-  "level": "B2"
+  "level": "B2",
+  "es": "desprovisto",
+  "fr": "dépourvu",
+  "ar": "خال من"
  },
  {
   "tr": "dindar",
   "en": "devout",
   "de": "fromm",
-  "level": "B2"
+  "level": "B2",
+  "es": "devoto",
+  "fr": "dévot",
+  "ar": "ورع"
  },
  {
   "tr": "el becerisi",
   "en": "dexterity",
   "de": "Geschick",
-  "level": "B2"
+  "level": "B2",
+  "es": "destreza",
+  "fr": "dextérité",
+  "ar": "مهارة يدوية"
  },
  {
   "tr": "teşhis etmek",
   "en": "diagnose",
   "de": "diagnostizieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "diagnosticar",
+  "fr": "diagnostiquer",
+  "ar": "يشخص"
  },
  {
   "tr": "dikte etmek",
   "en": "dictate",
   "de": "diktieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "dictar",
+  "fr": "dicter",
+  "ar": "يملي"
  },
  {
   "tr": "yaymak",
   "en": "diffuse",
   "de": "verbreiten",
-  "level": "B2"
+  "level": "B2",
+  "es": "difundir",
+  "fr": "diffuser",
+  "ar": "ينشر"
  },
  {
   "tr": "sindirmek",
   "en": "digest",
   "de": "verdauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "digerir",
+  "fr": "digérer",
+  "ar": "يهضم"
  },
  {
   "tr": "seyreltmek",
   "en": "dilute",
   "de": "verdünnen",
-  "level": "B2"
+  "level": "B2",
+  "es": "diluir",
+  "fr": "diluer",
+  "ar": "يخفف"
  },
  {
   "tr": "vahim",
   "en": "dire",
   "de": "schlimm",
-  "level": "B2"
+  "level": "B2",
+  "es": "grave, funesto",
+  "fr": "désastreux",
+  "ar": "خطير جدا"
  },
  {
   "tr": "kasvetli",
   "en": "dismal",
   "de": "trostlos",
-  "level": "B2"
+  "level": "B2",
+  "es": "lúgubre",
+  "fr": "morne",
+  "ar": "موحش"
  },
  {
   "tr": "şaşkınlık ve üzüntü",
   "en": "dismay",
   "de": "Bestürzung",
-  "level": "B2"
+  "level": "B2",
+  "es": "consternación",
+  "fr": "désarroi",
+  "ar": "جزع"
  },
  {
   "tr": "aldırmamak",
   "en": "disregard",
   "de": "missachten",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer caso omiso",
+  "fr": "ne pas tenir compte de",
+  "ar": "يتغاضى عن"
  },
  {
   "tr": "sıkıntı",
   "en": "distress",
   "de": "Not",
-  "level": "B2"
+  "level": "B2",
+  "es": "angustia",
+  "fr": "détresse",
+  "ar": "ضيق"
  },
  {
   "tr": "ilahi",
   "en": "divine",
   "de": "göttlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "divino",
+  "fr": "divin",
+  "ar": "إلهي"
  },
  {
   "tr": "kopya",
   "en": "duplicate",
   "de": "Duplikat",
-  "level": "B2"
+  "level": "B2",
+  "es": "duplicado",
+  "fr": "duplicata",
+  "ar": "نسخة مطابقة"
  },
  {
   "tr": "tutulma",
   "en": "eclipse",
   "de": "Finsternis",
   "level": "B2",
-  "emoji": "🌘"
+  "emoji": "🌘",
+  "es": "eclipse",
+  "fr": "éclipse",
+  "ar": "كسوف"
  },
  {
   "tr": "ürpertici",
   "en": "eerie",
   "de": "unheimlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "espeluznante",
+  "fr": "inquiétant",
+  "ar": "مخيف"
  },
  {
   "tr": "görgü kuralları",
   "en": "etiquette",
   "de": "Etikette",
-  "level": "B2"
+  "level": "B2",
+  "es": "etiqueta",
+  "fr": "étiquette",
+  "ar": "آداب السلوك"
  },
  {
   "tr": "tahliye etmek",
   "en": "evacuate",
   "de": "evakuieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "evacuar",
+  "fr": "évacuer",
+  "ar": "يخلي"
  },
  {
   "tr": "kaçınmak",
   "en": "evade",
   "de": "ausweichen",
-  "level": "B2"
+  "level": "B2",
+  "es": "evadir",
+  "fr": "éluder",
+  "ar": "يتهرب"
  },
  {
   "tr": "kazmak (arkeoloji)",
   "en": "excavate",
   "de": "ausgraben (Archäologie)",
-  "level": "B2"
+  "level": "B2",
+  "es": "excavar",
+  "fr": "fouiller (archéologie)",
+  "ar": "ينقب"
  },
  {
   "tr": "enfes",
   "en": "exquisite",
   "de": "exquisit",
-  "level": "B2"
+  "level": "B2",
+  "es": "exquisito",
+  "fr": "exquis",
+  "ar": "رائع المذاق"
  },
  {
   "tr": "ön yüz",
   "en": "facade",
   "de": "Fassade",
-  "level": "B2"
+  "level": "B2",
+  "es": "fachada",
+  "fr": "façade",
+  "ar": "واجهة"
  },
  {
   "tr": "yorgunluk",
   "en": "fatigue",
   "de": "Müdigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "fatiga",
+  "fr": "fatigue",
+  "ar": "إعياء"
  },
  {
   "tr": "güçsüz",
   "en": "feeble",
   "de": "schwach (kraftlos)",
-  "level": "B2"
+  "level": "B2",
+  "es": "endeble",
+  "fr": "frêle",
+  "ar": "واهن"
  },
  {
   "tr": "pis",
   "en": "filthy",
   "de": "dreckig",
-  "level": "B2"
+  "level": "B2",
+  "es": "mugriento",
+  "fr": "crasseux",
+  "ar": "قذر"
  },
  {
   "tr": "mali",
   "en": "fiscal",
   "de": "fiskalisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "fiscal",
+  "fr": "budgétaire",
+  "ar": "ضريبي ومالي"
  },
  {
   "tr": "geçici",
   "en": "fleeting",
   "de": "flüchtig",
-  "level": "B2"
+  "level": "B2",
+  "es": "fugaz",
+  "fr": "fugace",
+  "ar": "عابر"
  },
  {
   "tr": "çürük",
   "en": "flimsy",
   "de": "dünn (zerbrechlich)",
-  "level": "B2"
+  "level": "B2",
+  "es": "frágil",
+  "fr": "fragile",
+  "ar": "هش"
  },
  {
   "tr": "ürkmek",
   "en": "flinch",
   "de": "zusammenzucken",
-  "level": "B2"
+  "level": "B2",
+  "es": "estremecerse",
+  "fr": "tressaillir",
+  "ar": "يجفل"
  },
  {
   "tr": "sürü",
   "en": "flock",
   "de": "Herde",
   "level": "B2",
-  "emoji": "🐑"
+  "emoji": "🐑",
+  "es": "rebaño",
+  "fr": "troupeau",
+  "ar": "قطيع"
  },
  {
   "tr": "fiyasko",
   "en": "flop",
   "de": "Flop",
-  "level": "B2"
+  "level": "B2",
+  "es": "fracaso estrepitoso",
+  "fr": "bide",
+  "ar": "إخفاق ذريع"
  },
  {
   "tr": "akışkan",
   "en": "fluid",
   "de": "Flüssigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "fluido",
+  "fr": "fluide",
+  "ar": "مائع"
  },
  {
   "tr": "alüminyum folyo",
   "en": "foil",
   "de": "Folie",
-  "level": "B2"
+  "level": "B2",
+  "es": "papel de aluminio",
+  "fr": "papier aluminium",
+  "ar": "رقائق الألمنيوم"
  },
  {
   "tr": "taklit etmek",
   "en": "forge",
   "de": "fälschen",
-  "level": "B2"
+  "level": "B2",
+  "es": "falsificar",
+  "fr": "falsifier",
+  "ar": "يزيف"
  },
  {
   "tr": "kırık",
   "en": "fracture",
   "de": "Bruch",
-  "level": "B2"
+  "level": "B2",
+  "es": "fractura",
+  "fr": "fracture",
+  "ar": "كسر"
  },
  {
   "tr": "döşemek",
   "en": "furnish",
   "de": "einrichten",
-  "level": "B2"
+  "level": "B2",
+  "es": "amueblar",
+  "fr": "meubler",
+  "ar": "يؤثث"
  },
  {
   "tr": "dik dik bakmak",
   "en": "gaze",
   "de": "starren",
-  "level": "B2"
+  "level": "B2",
+  "es": "contemplar",
+  "fr": "contempler",
+  "ar": "يحدق مليا"
  },
  {
   "tr": "sert bakış",
   "en": "glare",
   "de": "böser Blick",
-  "level": "B2"
+  "level": "B2",
+  "es": "mirada furiosa",
+  "fr": "regard noir",
+  "ar": "نظرة حادة"
  },
  {
   "tr": "parıltı",
   "en": "gleam",
   "de": "Schimmer",
-  "level": "B2"
+  "level": "B2",
+  "es": "destello",
+  "fr": "lueur",
+  "ar": "وميض"
  },
  {
   "tr": "kasvet",
   "en": "gloom",
   "de": "Düsternis",
-  "level": "B2"
+  "level": "B2",
+  "es": "penumbra",
+  "fr": "morosité",
+  "ar": "كآبة"
  },
  {
   "tr": "boğaz (vadi)",
   "en": "gorge",
   "de": "Schlucht",
-  "level": "B2"
+  "level": "B2",
+  "es": "desfiladero",
+  "fr": "gorge",
+  "ar": "وادي ضيق"
  },
  {
   "tr": "öğütmek",
   "en": "grind",
   "de": "mahlen",
-  "level": "B2"
+  "level": "B2",
+  "es": "moler",
+  "fr": "moudre",
+  "ar": "يطحن"
  },
  {
   "tr": "sert esinti",
   "en": "gust",
   "de": "Windstoß",
-  "level": "B2"
+  "level": "B2",
+  "es": "ráfaga",
+  "fr": "rafale",
+  "ar": "هبة ريح"
  },
  {
   "tr": "dolu",
   "en": "hail",
   "de": "Hagel",
-  "level": "B2"
+  "level": "B2",
+  "es": "granizo",
+  "fr": "grêle",
+  "ar": "برد"
  },
  {
   "tr": "uyum",
   "en": "harmony",
   "de": "Harmonie",
-  "level": "B2"
+  "level": "B2",
+  "es": "armonía",
+  "fr": "harmonie",
+  "ar": "انسجام"
  },
  {
   "tr": "acele",
   "en": "haste",
   "de": "Eile",
-  "level": "B2"
+  "level": "B2",
+  "es": "prisa",
+  "fr": "hâte",
+  "ar": "استعجال"
  },
  {
   "tr": "puslu",
   "en": "hazy",
   "de": "diesig",
-  "level": "B2"
+  "level": "B2",
+  "es": "brumoso",
+  "fr": "brumeux",
+  "ar": "ضبابي"
  },
  {
   "tr": "doyurucu",
   "en": "hearty",
   "de": "herzhaft",
-  "level": "B2"
+  "level": "B2",
+  "es": "abundante",
+  "fr": "copieux",
+  "ar": "مشبع"
  },
  {
   "tr": "dümen",
   "en": "helm",
   "de": "Steuer",
-  "level": "B2"
+  "level": "B2",
+  "es": "timón",
+  "fr": "barre",
+  "ar": "دفة"
  },
  {
   "tr": "müjdeci",
   "en": "herald",
   "de": "Vorbote",
-  "level": "B2"
+  "level": "B2",
+  "es": "heraldo",
+  "fr": "héraut",
+  "ar": "بشير"
  },
  {
   "tr": "sürü (büyükbaş)",
   "en": "herd",
   "de": "Herde (Rinder)",
   "level": "B2",
-  "emoji": "🐄"
+  "emoji": "🐄",
+  "es": "manada",
+  "fr": "troupeau de bovins",
+  "ar": "قطيع أبقار"
  },
  {
   "tr": "münzevi",
   "en": "hermit",
   "de": "Einsiedler",
-  "level": "B2"
+  "level": "B2",
+  "es": "ermitaño",
+  "fr": "ermite",
+  "ar": "ناسك"
  },
  {
   "tr": "yukarı çekmek",
   "en": "hoist",
   "de": "hissen",
-  "level": "B2"
+  "level": "B2",
+  "es": "izar",
+  "fr": "hisser",
+  "ar": "يرفع بالحبال"
  },
  {
   "tr": "havada asılı durmak",
   "en": "hover",
   "de": "schweben",
-  "level": "B2"
+  "level": "B2",
+  "es": "cernerse",
+  "fr": "planer sur place",
+  "ar": "يحوم"
  },
  {
   "tr": "merkez",
   "en": "hub",
   "de": "Drehkreuz",
-  "level": "B2"
+  "level": "B2",
+  "es": "centro neurálgico",
+  "fr": "plaque tournante",
+  "ar": "مركز محوري"
  },
  {
   "tr": "renk tonu",
   "en": "hue",
   "de": "Farbton",
-  "level": "B2"
+  "level": "B2",
+  "es": "tonalidad",
+  "fr": "teinte",
+  "ar": "درجة اللون"
  },
  {
   "tr": "engel",
   "en": "hurdle",
   "de": "Hürde",
-  "level": "B2"
+  "level": "B2",
+  "es": "obstáculo",
+  "fr": "obstacle",
+  "ar": "عقبة"
  },
  {
   "tr": "koşuşturmak",
   "en": "hustle",
   "de": "hetzen",
-  "level": "B2"
+  "level": "B2",
+  "es": "trajinar",
+  "fr": "se démener",
+  "ar": "يسعى بنشاط"
  },
  {
   "tr": "melez",
   "en": "hybrid",
   "de": "Hybrid",
-  "level": "B2"
+  "level": "B2",
+  "es": "híbrido",
+  "fr": "hybride",
+  "ar": "هجين"
  },
  {
   "tr": "simge",
   "en": "icon",
   "de": "Symbol (Ikone)",
   "level": "B2",
-  "emoji": "🖼️"
+  "emoji": "🖼️",
+  "es": "icono",
+  "fr": "icône",
+  "ar": "أيقونة"
  },
  {
   "tr": "tembel (boş)",
   "en": "idle",
   "de": "untätig",
-  "level": "B2"
+  "level": "B2",
+  "es": "ocioso",
+  "fr": "oisif",
+  "ar": "خامل"
  },
  {
   "tr": "deyim",
   "en": "idiom",
   "de": "Redewendung",
-  "level": "B2"
+  "level": "B2",
+  "es": "modismo",
+  "fr": "expression idiomatique",
+  "ar": "تعبير اصطلاحي"
  },
  {
   "tr": "tutuşturmak",
   "en": "ignite",
   "de": "entzünden",
-  "level": "B2"
+  "level": "B2",
+  "es": "encender",
+  "fr": "enflammer",
+  "ar": "يشعل"
  },
  {
   "tr": "aydınlatmak",
   "en": "illuminate",
   "de": "beleuchten",
-  "level": "B2"
+  "level": "B2",
+  "es": "iluminar",
+  "fr": "illuminer",
+  "ar": "ينير"
  },
  {
   "tr": "daldırmak",
   "en": "immerse",
   "de": "eintauchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "sumergir",
+  "fr": "immerger",
+  "ar": "يغمر"
  },
  {
   "tr": "bağışık",
   "en": "immune",
   "de": "immun",
-  "level": "B2"
+  "level": "B2",
+  "es": "inmune",
+  "fr": "immunisé",
+  "ar": "محصن"
  },
  {
   "tr": "dürtü",
   "en": "impulse",
   "de": "Impuls",
-  "level": "B2"
+  "level": "B2",
+  "es": "impulso",
+  "fr": "impulsion",
+  "ar": "نزوة"
  },
  {
   "tr": "sonsuz",
   "en": "infinite",
   "de": "unendlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "infinito",
+  "fr": "infini",
+  "ar": "لانهائي"
  },
  {
   "tr": "nefes almak",
   "en": "inhale",
   "de": "einatmen",
-  "level": "B2"
+  "level": "B2",
+  "es": "inhalar",
+  "fr": "inhaler",
+  "ar": "يستنشق"
  },
  {
   "tr": "doğuştan",
   "en": "innate",
   "de": "angeboren",
-  "level": "B2"
+  "level": "B2",
+  "es": "innato",
+  "fr": "inné",
+  "ar": "فطري"
  },
  {
   "tr": "yenilik yapmak",
   "en": "innovate",
   "de": "innovieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "innovar",
+  "fr": "innover",
+  "ar": "يبتكر"
  },
  {
   "tr": "şaka",
   "en": "jest",
   "de": "Scherz",
-  "level": "B2"
+  "level": "B2",
+  "es": "broma",
+  "fr": "plaisanterie",
+  "ar": "مزحة"
  },
  {
   "tr": "sarsıntı",
   "en": "jolt",
   "de": "Ruck",
-  "level": "B2"
+  "level": "B2",
+  "es": "sacudida",
+  "fr": "secousse",
+  "ar": "هزة"
  },
  {
   "tr": "tutuşturmak (ilgi)",
   "en": "kindle",
   "de": "entfachen",
-  "level": "B2"
+  "level": "B2",
+  "es": "avivar",
+  "fr": "éveiller un intérêt",
+  "ar": "يوقد الاهتمام"
  },
  {
   "tr": "beceri (doğal)",
   "en": "knack",
   "de": "Geschick",
-  "level": "B2"
+  "level": "B2",
+  "es": "maña",
+  "fr": "tour de main",
+  "ar": "موهبة فطرية"
  },
  {
   "tr": "yas tutmak",
   "en": "lament",
   "de": "beklagen",
-  "level": "B2"
+  "level": "B2",
+  "es": "lamentar",
+  "fr": "se lamenter",
+  "ar": "يرثي"
  },
  {
   "tr": "cömert",
   "en": "lavish",
   "de": "verschwenderisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "espléndido",
+  "fr": "somptueux",
+  "ar": "سخي"
  },
  {
   "tr": "gür",
   "en": "lush",
   "de": "üppig",
-  "level": "B2"
+  "level": "B2",
+  "es": "exuberante",
+  "fr": "luxuriant",
+  "ar": "وارف"
  },
  {
   "tr": "gizlice dinlemek",
@@ -52310,19 +53651,28 @@
   "tr": "dik",
   "en": "upright",
   "de": "aufrecht",
-  "level": "B2"
+  "level": "B2",
+  "es": "erguido",
+  "fr": "droit, dressé",
+  "ar": "منتصب"
  },
  {
   "tr": "bitkin",
   "en": "weary",
   "de": "müde (erschöpft)",
-  "level": "B2"
+  "level": "B2",
+  "es": "fatigado",
+  "fr": "las",
+  "ar": "منهك القوى"
  },
  {
   "tr": "kırışıklık",
   "en": "wrinkle",
   "de": "Falte",
-  "level": "B2"
+  "level": "B2",
+  "es": "arruga",
+  "fr": "ride",
+  "ar": "تجعيدة"
  },
  {
   "tr": "zımni",
@@ -56300,691 +57650,1036 @@
   "tr": "kardiyoloji",
   "en": "cardiology",
   "de": "Kardiologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "cardiología",
+  "fr": "cardiologie",
+  "ar": "طب القلب"
  },
  {
   "tr": "seramik",
   "en": "ceramics",
   "de": "Keramik",
-  "level": "B2"
+  "level": "B2",
+  "es": "cerámica",
+  "fr": "céramique",
+  "ar": "خزف"
  },
  {
   "tr": "dermatoloji",
   "en": "dermatology",
   "de": "Dermatologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "dermatología",
+  "fr": "dermatologie",
+  "ar": "طب الجلد"
  },
  {
   "tr": "embriyo",
   "en": "embryo",
   "de": "Embryo",
-  "level": "B2"
+  "level": "B2",
+  "es": "embrión",
+  "fr": "embryon",
+  "ar": "جنين"
  },
  {
   "tr": "böcek bilimi",
   "en": "entomology",
   "de": "Entomologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "entomología",
+  "fr": "entomologie",
+  "ar": "علم الحشرات"
  },
  {
   "tr": "adli bilim",
   "en": "forensics",
   "de": "Kriminaltechnik",
-  "level": "B2"
+  "level": "B2",
+  "es": "ciencia forense",
+  "fr": "criminalistique",
+  "ar": "الطب الشرعي"
  },
  {
   "tr": "genetik",
   "en": "genetics",
   "de": "Genetik",
-  "level": "B2"
+  "level": "B2",
+  "es": "genética",
+  "fr": "génétique",
+  "ar": "علم الوراثة"
  },
  {
   "tr": "geometri",
   "en": "geometry",
   "de": "Geometrie",
-  "level": "B2"
+  "level": "B2",
+  "es": "geometría",
+  "fr": "géométrie",
+  "ar": "هندسة رياضية"
  },
  {
   "tr": "hidroloji",
   "en": "hydrology",
   "de": "Hydrologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "hidrología",
+  "fr": "hydrologie",
+  "ar": "علم المياه"
  },
  {
   "tr": "bağışıklık bilimi",
   "en": "immunology",
   "de": "Immunologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "inmunología",
+  "fr": "immunologie",
+  "ar": "علم المناعة"
  },
  {
   "tr": "dilbilim",
   "en": "linguistics",
   "de": "Linguistik",
-  "level": "B2"
+  "level": "B2",
+  "es": "lingüística",
+  "fr": "linguistique",
+  "ar": "اللسانيات"
  },
  {
   "tr": "matematik (bilim)",
   "en": "mathematics",
   "de": "Mathematik",
-  "level": "B2"
+  "level": "B2",
+  "es": "matemáticas",
+  "fr": "mathématiques",
+  "ar": "الرياضيات"
  },
  {
   "tr": "meteoroloji",
   "en": "meteorology",
   "de": "Meteorologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "meteorología",
+  "fr": "météorologie",
+  "ar": "علم الأرصاد"
  },
  {
   "tr": "mikrobiyoloji",
   "en": "microbiology",
   "de": "Mikrobiologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "microbiología",
+  "fr": "microbiologie",
+  "ar": "علم الأحياء الدقيقة"
  },
  {
   "tr": "mitoloji",
   "en": "mythology",
   "de": "Mythologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "mitología",
+  "fr": "mythologie",
+  "ar": "علم الأساطير"
  },
  {
   "tr": "nöroloji",
   "en": "neurology",
   "de": "Neurologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "neurología",
+  "fr": "neurologie",
+  "ar": "طب الأعصاب"
  },
  {
   "tr": "okyanus bilimi",
   "en": "oceanography",
   "de": "Ozeanographie",
-  "level": "B2"
+  "level": "B2",
+  "es": "oceanografía",
+  "fr": "océanographie",
+  "ar": "علم المحيطات"
  },
  {
   "tr": "onkoloji",
   "en": "oncology",
   "de": "Onkologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "oncología",
+  "fr": "oncologie",
+  "ar": "طب الأورام"
  },
  {
   "tr": "optik",
   "en": "optics",
   "de": "Optik",
-  "level": "B2"
+  "level": "B2",
+  "es": "óptica",
+  "fr": "optique",
+  "ar": "البصريات"
  },
  {
   "tr": "paleontoloji",
   "en": "paleontology",
   "de": "Paläontologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "paleontología",
+  "fr": "paléontologie",
+  "ar": "علم الأحافير"
  },
  {
   "tr": "patoloji",
   "en": "pathology",
   "de": "Pathologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "patología",
+  "fr": "pathologie",
+  "ar": "علم الأمراض"
  },
  {
   "tr": "çocuk sağlığı",
   "en": "pediatrics",
   "de": "Kinderheilkunde",
-  "level": "B2"
+  "level": "B2",
+  "es": "pediatría",
+  "fr": "pédiatrie",
+  "ar": "طب الأطفال"
  },
  {
   "tr": "fizyoloji",
   "en": "physiology",
   "de": "Physiologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "fisiología",
+  "fr": "physiologie",
+  "ar": "علم وظائف الأعضاء"
  },
  {
   "tr": "psikiyatri",
   "en": "psychiatry",
   "de": "Psychiatrie",
-  "level": "B2"
+  "level": "B2",
+  "es": "psiquiatría",
+  "fr": "psychiatrie",
+  "ar": "الطب النفسي"
  },
  {
   "tr": "sosyoloji",
   "en": "sociology",
   "de": "Soziologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "sociología",
+  "fr": "sociologie",
+  "ar": "علم الاجتماع"
  },
  {
   "tr": "sınıflandırma bilimi",
   "en": "taxonomy",
   "de": "Taxonomie",
-  "level": "B2"
+  "level": "B2",
+  "es": "taxonomía",
+  "fr": "taxonomie",
+  "ar": "علم التصنيف"
  },
  {
   "tr": "toksikoloji",
   "en": "toxicology",
   "de": "Toxikologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "toxicología",
+  "fr": "toxicologie",
+  "ar": "علم السموم"
  },
  {
   "tr": "üroloji",
   "en": "urology",
   "de": "Urologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "urología",
+  "fr": "urologie",
+  "ar": "طب المسالك البولية"
  },
  {
   "tr": "cebir",
   "en": "algebra",
   "de": "Algebra",
-  "level": "B2"
+  "level": "B2",
+  "es": "álgebra",
+  "fr": "algèbre",
+  "ar": "الجبر"
  },
  {
   "tr": "analiz (matematik)",
   "en": "calculus",
   "de": "Analysis",
-  "level": "B2"
+  "level": "B2",
+  "es": "cálculo infinitesimal",
+  "fr": "calcul infinitésimal",
+  "ar": "التفاضل والتكامل"
  },
  {
   "tr": "denklem",
   "en": "equation",
   "de": "Gleichung",
-  "level": "B2"
+  "level": "B2",
+  "es": "ecuación",
+  "fr": "équation",
+  "ar": "معادلة"
  },
  {
   "tr": "tam sayı",
   "en": "integer",
   "de": "ganze Zahl",
-  "level": "B2"
+  "level": "B2",
+  "es": "número entero",
+  "fr": "nombre entier",
+  "ar": "عدد صحيح"
  },
  {
   "tr": "olasılık",
   "en": "probability",
   "de": "Wahrscheinlichkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "probabilidad",
+  "fr": "probabilité",
+  "ar": "احتمال"
  },
  {
   "tr": "üçgen",
   "en": "triangle",
   "de": "Dreieck",
-  "level": "B2"
+  "level": "B2",
+  "es": "triángulo",
+  "fr": "triangle",
+  "ar": "مثلث"
  },
  {
   "tr": "dikdörtgen",
   "en": "rectangle",
   "de": "Rechteck",
-  "level": "B2"
+  "level": "B2",
+  "es": "rectángulo",
+  "fr": "rectangle",
+  "ar": "مستطيل"
  },
  {
   "tr": "altıgen",
   "en": "hexagon",
   "de": "Sechseck",
-  "level": "B2"
+  "level": "B2",
+  "es": "hexágono",
+  "fr": "hexagone",
+  "ar": "سداسي الأضلاع"
  },
  {
   "tr": "beşgen",
   "en": "pentagon",
   "de": "Fünfeck",
-  "level": "B2"
+  "level": "B2",
+  "es": "pentágono",
+  "fr": "pentagone",
+  "ar": "خماسي الأضلاع"
  },
  {
   "tr": "silindir",
   "en": "cylinder",
   "de": "Zylinder",
-  "level": "B2"
+  "level": "B2",
+  "es": "cilindro",
+  "fr": "cylindre",
+  "ar": "أسطوانة"
  },
  {
   "tr": "küp",
   "en": "cube",
   "de": "Würfel",
-  "level": "B2"
+  "level": "B2",
+  "es": "cubo",
+  "fr": "cube",
+  "ar": "مكعب"
  },
  {
   "tr": "yarıçap",
   "en": "radius",
   "de": "Radius",
-  "level": "B2"
+  "level": "B2",
+  "es": "radio",
+  "fr": "rayon",
+  "ar": "نصف القطر"
  },
  {
   "tr": "çevre (uzunluk)",
   "en": "perimeter",
   "de": "Umfang",
-  "level": "B2"
+  "level": "B2",
+  "es": "perímetro",
+  "fr": "périmètre",
+  "ar": "محيط الشكل"
  },
  {
   "tr": "daire çevresi",
   "en": "circumference",
   "de": "Kreisumfang",
-  "level": "B2"
+  "level": "B2",
+  "es": "circunferencia",
+  "fr": "circonférence",
+  "ar": "محيط الدائرة"
  },
  {
   "tr": "dikey",
   "en": "vertical",
   "de": "vertikal",
-  "level": "B2"
+  "level": "B2",
+  "es": "vertical",
+  "fr": "vertical",
+  "ar": "عمودي"
  },
  {
   "tr": "yatay",
   "en": "horizontal",
   "de": "horizontal",
-  "level": "B2"
+  "level": "B2",
+  "es": "horizontal",
+  "fr": "horizontal",
+  "ar": "أفقي"
  },
  {
   "tr": "çapraz",
   "en": "diagonal",
   "de": "diagonal",
-  "level": "B2"
+  "level": "B2",
+  "es": "diagonal",
+  "fr": "diagonal",
+  "ar": "قطري"
  },
  {
   "tr": "atom",
   "en": "atom",
   "de": "Atom",
-  "level": "B2"
+  "level": "B2",
+  "es": "átomo",
+  "fr": "atome",
+  "ar": "ذرة"
  },
  {
   "tr": "elektron",
   "en": "electron",
   "de": "Elektron",
-  "level": "B2"
+  "level": "B2",
+  "es": "electrón",
+  "fr": "électron",
+  "ar": "إلكترون"
  },
  {
   "tr": "proton",
   "en": "proton",
   "de": "Proton",
-  "level": "B2"
+  "level": "B2",
+  "es": "protón",
+  "fr": "proton",
+  "ar": "بروتون"
  },
  {
   "tr": "nötron",
   "en": "neutron",
   "de": "Neutron",
-  "level": "B2"
+  "level": "B2",
+  "es": "neutrón",
+  "fr": "neutron",
+  "ar": "نيوترون"
  },
  {
   "tr": "çekirdek",
   "en": "nucleus",
   "de": "Kern",
-  "level": "B2"
+  "level": "B2",
+  "es": "núcleo",
+  "fr": "noyau",
+  "ar": "نواة"
  },
  {
   "tr": "parçacık",
   "en": "particle",
   "de": "Teilchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "partícula",
+  "fr": "particule",
+  "ar": "جسيم"
  },
  {
   "tr": "voltaj",
   "en": "voltage",
   "de": "Spannung",
-  "level": "B2"
+  "level": "B2",
+  "es": "voltaje",
+  "fr": "voltage",
+  "ar": "فولطية"
  },
  {
   "tr": "direnç",
   "en": "resistance",
   "de": "Widerstand",
-  "level": "B2"
+  "level": "B2",
+  "es": "resistencia eléctrica",
+  "fr": "résistance",
+  "ar": "مقاومة"
  },
  {
   "tr": "hız (yönlü)",
   "en": "velocity",
   "de": "Geschwindigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "velocidad vectorial",
+  "fr": "vitesse vectorielle",
+  "ar": "سرعة متجهة"
  },
  {
   "tr": "ivme",
   "en": "acceleration",
   "de": "Beschleunigung",
-  "level": "B2"
+  "level": "B2",
+  "es": "aceleración",
+  "fr": "accélération",
+  "ar": "تسارع"
  },
  {
   "tr": "manyetizma",
   "en": "magnetism",
   "de": "Magnetismus",
-  "level": "B2"
+  "level": "B2",
+  "es": "magnetismo",
+  "fr": "magnétisme",
+  "ar": "مغناطيسية"
  },
  {
   "tr": "hidrojen",
   "en": "hydrogen",
   "de": "Wasserstoff",
-  "level": "B2"
+  "level": "B2",
+  "es": "hidrógeno",
+  "fr": "hydrogène",
+  "ar": "هيدروجين"
  },
  {
   "tr": "azot",
   "en": "nitrogen",
   "de": "Stickstoff",
-  "level": "B2"
+  "level": "B2",
+  "es": "nitrógeno",
+  "fr": "azote",
+  "ar": "نيتروجين"
  },
  {
   "tr": "helyum",
   "en": "helium",
   "de": "Helium",
-  "level": "B2"
+  "level": "B2",
+  "es": "helio",
+  "fr": "hélium",
+  "ar": "هيليوم"
  },
  {
   "tr": "cıva",
   "en": "mercury",
   "de": "Quecksilber",
-  "level": "B2"
+  "level": "B2",
+  "es": "mercurio",
+  "fr": "mercure",
+  "ar": "زئبق"
  },
  {
   "tr": "kükürt",
   "en": "sulfur",
   "de": "Schwefel",
-  "level": "B2"
+  "level": "B2",
+  "es": "azufre",
+  "fr": "soufre",
+  "ar": "كبريت"
  },
  {
   "tr": "kalsiyum",
   "en": "calcium",
   "de": "Kalzium",
-  "level": "B2"
+  "level": "B2",
+  "es": "calcio",
+  "fr": "calcium",
+  "ar": "كالسيوم"
  },
  {
   "tr": "sodyum",
   "en": "sodium",
   "de": "Natrium",
-  "level": "B2"
+  "level": "B2",
+  "es": "sodio",
+  "fr": "sodium",
+  "ar": "صوديوم"
  },
  {
   "tr": "klor",
   "en": "chlorine",
   "de": "Chlor",
-  "level": "B2"
+  "level": "B2",
+  "es": "cloro",
+  "fr": "chlore",
+  "ar": "كلور"
  },
  {
   "tr": "bakır",
   "en": "copper",
   "de": "Kupfer",
-  "level": "B2"
+  "level": "B2",
+  "es": "cobre",
+  "fr": "cuivre",
+  "ar": "نحاس"
  },
  {
   "tr": "çinko",
   "en": "zinc",
   "de": "Zink",
-  "level": "B2"
+  "level": "B2",
+  "es": "cinc",
+  "fr": "zinc",
+  "ar": "زنك"
  },
  {
   "tr": "alüminyum",
   "en": "aluminum",
   "de": "Aluminium",
-  "level": "B2"
+  "level": "B2",
+  "es": "aluminio",
+  "fr": "aluminium",
+  "ar": "ألمنيوم"
  },
  {
   "tr": "titanyum",
   "en": "titanium",
   "de": "Titan",
-  "level": "B2"
+  "level": "B2",
+  "es": "titanio",
+  "fr": "titane",
+  "ar": "تيتانيوم"
  },
  {
   "tr": "uranyum",
   "en": "uranium",
   "de": "Uran",
-  "level": "B2"
+  "level": "B2",
+  "es": "uranio",
+  "fr": "uranium",
+  "ar": "يورانيوم"
  },
  {
   "tr": "plütonyum",
   "en": "plutonium",
   "de": "Plutonium",
-  "level": "B2"
+  "level": "B2",
+  "es": "plutonio",
+  "fr": "plutonium",
+  "ar": "بلوتونيوم"
  },
  {
   "tr": "alaşım",
   "en": "alloy",
   "de": "Legierung",
-  "level": "B2"
+  "level": "B2",
+  "es": "aleación",
+  "fr": "alliage",
+  "ar": "سبيكة"
  },
  {
   "tr": "karışım",
   "en": "mixture",
   "de": "Gemisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "mezcla",
+  "fr": "mélange",
+  "ar": "خليط"
  },
  {
   "tr": "asit",
   "en": "acid",
   "de": "Säure",
-  "level": "B2"
+  "level": "B2",
+  "es": "ácido",
+  "fr": "acide",
+  "ar": "حمض"
  },
  {
   "tr": "baz",
   "en": "alkali",
   "de": "Lauge",
-  "level": "B2"
+  "level": "B2",
+  "es": "álcali",
+  "fr": "alcali",
+  "ar": "قلوي"
  },
  {
   "tr": "yanma",
   "en": "combustion",
   "de": "Verbrennung",
-  "level": "B2"
+  "level": "B2",
+  "es": "combustión",
+  "fr": "combustion",
+  "ar": "احتراق"
  },
  {
   "tr": "buharlaşma",
   "en": "evaporation",
   "de": "Verdunstung",
-  "level": "B2"
+  "level": "B2",
+  "es": "evaporación",
+  "fr": "évaporation",
+  "ar": "تبخر"
  },
  {
   "tr": "yoğuşma",
   "en": "condensation",
   "de": "Kondensation",
-  "level": "B2"
+  "level": "B2",
+  "es": "condensación",
+  "fr": "condensation",
+  "ar": "تكاثف"
  },
  {
   "tr": "klorofil",
   "en": "chlorophyll",
   "de": "Chlorophyll",
-  "level": "B2"
+  "level": "B2",
+  "es": "clorofila",
+  "fr": "chlorophylle",
+  "ar": "يخضور"
  },
  {
   "tr": "polen",
   "en": "pollen",
   "de": "Pollen",
-  "level": "B2"
+  "level": "B2",
+  "es": "polen",
+  "fr": "pollen",
+  "ar": "حبوب اللقاح"
  },
  {
   "tr": "mantar (küf)",
   "en": "fungus",
   "de": "Pilz (Schimmel)",
-  "level": "B2"
+  "level": "B2",
+  "es": "hongo",
+  "fr": "champignon (moisissure)",
+  "ar": "فطر"
  },
  {
   "tr": "yosun",
   "en": "algae",
   "de": "Algen",
-  "level": "B2"
+  "level": "B2",
+  "es": "algas",
+  "fr": "algues",
+  "ar": "طحالب"
  },
  {
   "tr": "yosun (kara)",
   "en": "moss",
   "de": "Moos",
-  "level": "B2"
+  "level": "B2",
+  "es": "musgo",
+  "fr": "mousse (plante)",
+  "ar": "حزاز"
  },
  {
   "tr": "eğrelti otu",
   "en": "fern",
   "de": "Farn",
-  "level": "B2"
+  "level": "B2",
+  "es": "helecho",
+  "fr": "fougère",
+  "ar": "سرخس"
  },
  {
   "tr": "bambu",
   "en": "bamboo",
   "de": "Bambus",
-  "level": "B2"
+  "level": "B2",
+  "es": "bambú",
+  "fr": "bambou",
+  "ar": "خيزران"
  },
  {
   "tr": "orkide",
   "en": "orchid",
   "de": "Orchidee",
-  "level": "B2"
+  "level": "B2",
+  "es": "orquídea",
+  "fr": "orchidée",
+  "ar": "أوركيد"
  },
  {
   "tr": "zambak",
   "en": "lily",
   "de": "Lilie",
-  "level": "B2"
+  "level": "B2",
+  "es": "lirio",
+  "fr": "lys",
+  "ar": "زنبق"
  },
  {
   "tr": "yasemin",
   "en": "jasmine",
   "de": "Jasmin",
-  "level": "B2"
+  "level": "B2",
+  "es": "jazmín",
+  "fr": "jasmin",
+  "ar": "ياسمين"
  },
  {
   "tr": "menekşe",
   "en": "violet",
   "de": "Veilchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "violeta",
+  "fr": "violette",
+  "ar": "بنفسج"
  },
  {
   "tr": "sarmaşık",
   "en": "ivy",
   "de": "Efeu",
-  "level": "B2"
+  "level": "B2",
+  "es": "hiedra",
+  "fr": "lierre",
+  "ar": "لبلاب"
  },
  {
   "tr": "akçaağaç",
   "en": "maple",
   "de": "Ahorn",
-  "level": "B2"
+  "level": "B2",
+  "es": "arce",
+  "fr": "érable",
+  "ar": "قيقب"
  },
  {
   "tr": "söğüt",
   "en": "willow",
   "de": "Weide",
-  "level": "B2"
+  "level": "B2",
+  "es": "sauce",
+  "fr": "saule",
+  "ar": "صفصاف"
  },
  {
   "tr": "huş ağacı",
   "en": "birch",
   "de": "Birke",
-  "level": "B2"
+  "level": "B2",
+  "es": "abedul",
+  "fr": "bouleau",
+  "ar": "بتولا"
  },
  {
   "tr": "sedir",
   "en": "cedar",
   "de": "Zeder",
-  "level": "B2"
+  "level": "B2",
+  "es": "cedro",
+  "fr": "cèdre",
+  "ar": "أرز"
  },
  {
   "tr": "servi",
   "en": "cypress",
   "de": "Zypresse",
-  "level": "B2"
+  "level": "B2",
+  "es": "ciprés",
+  "fr": "cyprès",
+  "ar": "سرو"
  },
  {
   "tr": "sekoya",
   "en": "redwood",
   "de": "Mammutbaum",
-  "level": "B2"
+  "level": "B2",
+  "es": "secuoya",
+  "fr": "séquoia",
+  "ar": "سكويا"
  },
  {
   "tr": "okaliptüs",
   "en": "eucalyptus",
   "de": "Eukalyptus",
-  "level": "B2"
+  "level": "B2",
+  "es": "eucalipto",
+  "fr": "eucalyptus",
+  "ar": "كافور"
  },
  {
   "tr": "memeli",
   "en": "mammal",
   "de": "Säugetier",
-  "level": "B2"
+  "level": "B2",
+  "es": "mamífero",
+  "fr": "mammifère",
+  "ar": "ثديي"
  },
  {
   "tr": "sürüngen",
   "en": "reptile",
   "de": "Reptil",
-  "level": "B2"
+  "level": "B2",
+  "es": "reptil",
+  "fr": "reptile",
+  "ar": "زاحف"
  },
  {
   "tr": "amfibi",
   "en": "amphibian",
   "de": "Amphibie",
-  "level": "B2"
+  "level": "B2",
+  "es": "anfibio",
+  "fr": "amphibien",
+  "ar": "برمائي"
  },
  {
   "tr": "avcı hayvan",
   "en": "predator",
   "de": "Raubtier",
-  "level": "B2"
+  "level": "B2",
+  "es": "depredador",
+  "fr": "prédateur",
+  "ar": "مفترس"
  },
  {
   "tr": "av hayvanı",
   "en": "prey",
   "de": "Beute",
-  "level": "B2"
+  "level": "B2",
+  "es": "presa",
+  "fr": "proie",
+  "ar": "فريسة"
  },
  {
   "tr": "otobur",
   "en": "herbivore",
   "de": "Pflanzenfresser",
-  "level": "B2"
+  "level": "B2",
+  "es": "herbívoro",
+  "fr": "herbivore",
+  "ar": "آكل العشب"
  },
  {
   "tr": "etobur",
   "en": "carnivore",
   "de": "Fleischfresser",
-  "level": "B2"
+  "level": "B2",
+  "es": "carnívoro",
+  "fr": "carnivore",
+  "ar": "آكل اللحوم"
  },
  {
   "tr": "hepçil",
   "en": "omnivore",
   "de": "Allesfresser",
-  "level": "B2"
+  "level": "B2",
+  "es": "omnívoro",
+  "fr": "omnivore",
+  "ar": "قارت"
  },
  {
   "tr": "kış uykusu",
   "en": "hibernation",
   "de": "Winterschlaf",
-  "level": "B2"
+  "level": "B2",
+  "es": "hibernación",
+  "fr": "hibernation",
+  "ar": "سبات شتوي"
  },
  {
   "tr": "geyik boynuzu",
   "en": "antler",
   "de": "Geweih",
-  "level": "B2"
+  "level": "B2",
+  "es": "asta",
+  "fr": "bois (de cerf)",
+  "ar": "قرن الأيل"
  },
  {
   "tr": "fildişi",
   "en": "tusk",
   "de": "Stoßzahn",
-  "level": "B2"
+  "level": "B2",
+  "es": "colmillo",
+  "fr": "défense (d'éléphant)",
+  "ar": "ناب العاج"
  },
  {
   "tr": "toynak",
   "en": "hoof",
   "de": "Huf",
-  "level": "B2"
+  "level": "B2",
+  "es": "pezuña",
+  "fr": "sabot",
+  "ar": "حافر"
  },
  {
   "tr": "yele",
   "en": "mane",
   "de": "Mähne",
-  "level": "B2"
+  "level": "B2",
+  "es": "crin",
+  "fr": "crinière",
+  "ar": "عرف"
  },
  {
   "tr": "kürk",
   "en": "fur",
   "de": "Fell",
-  "level": "B2"
+  "level": "B2",
+  "es": "pelaje",
+  "fr": "fourrure",
+  "ar": "فراء"
  },
  {
   "tr": "solungaç",
   "en": "gill",
   "de": "Kieme",
-  "level": "B2"
+  "level": "B2",
+  "es": "branquia",
+  "fr": "branchie",
+  "ar": "خيشوم"
  },
  {
   "tr": "pençe (kuş)",
   "en": "talon",
   "de": "Kralle",
-  "level": "B2"
+  "level": "B2",
+  "es": "garra",
+  "fr": "serre",
+  "ar": "مخلب"
  },
  {
   "tr": "larva",
   "en": "larva",
   "de": "Larve",
-  "level": "B2"
+  "level": "B2",
+  "es": "larva",
+  "fr": "larve",
+  "ar": "يرقة"
  },
  {
   "tr": "pupa",
   "en": "pupa",
   "de": "Puppe",
-  "level": "B2"
+  "level": "B2",
+  "es": "pupa",
+  "fr": "pupe",
+  "ar": "خادرة"
  },
  {
   "tr": "koza",
   "en": "cocoon",
   "de": "Kokon",
-  "level": "B2"
+  "level": "B2",
+  "es": "capullo",
+  "fr": "cocon",
+  "ar": "شرنقة"
  },
  {
   "tr": "badminton",
@@ -62531,445 +64226,667 @@
   "tr": "hizalamak",
   "en": "align",
   "de": "ausrichten",
-  "level": "B2"
+  "level": "B2",
+  "es": "alinear",
+  "fr": "aligner",
+  "ar": "يحاذي"
  },
  {
   "tr": "analiz etmek",
   "en": "analyze",
   "de": "analysieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "analizar",
+  "fr": "analyser",
+  "ar": "يحلل"
  },
  {
   "tr": "davranmak",
   "en": "behave",
   "de": "sich verhalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "comportarse",
+  "fr": "se comporter",
+  "ar": "يتصرف"
  },
  {
   "tr": "bahse girmek",
   "en": "bet",
   "de": "wetten",
-  "level": "B2"
+  "level": "B2",
+  "es": "apostar",
+  "fr": "parier",
+  "ar": "يراهن"
  },
  {
   "tr": "bağlamak",
   "en": "bind",
   "de": "binden",
-  "level": "B2"
+  "level": "B2",
+  "es": "atar",
+  "fr": "lier",
+  "ar": "يربط"
  },
  {
   "tr": "kanamak",
   "en": "bleed",
   "de": "bluten",
-  "level": "B2"
+  "level": "B2",
+  "es": "sangrar",
+  "fr": "saigner",
+  "ar": "ينزف"
  },
  {
   "tr": "göz kırpmak",
   "en": "blink",
   "de": "blinzeln",
-  "level": "B2"
+  "level": "B2",
+  "es": "parpadear",
+  "fr": "cligner des yeux",
+  "ar": "يرمش"
  },
  {
   "tr": "eğilmek (selam)",
   "en": "bow",
   "de": "sich verbeugen",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacer una reverencia",
+  "fr": "s'incliner",
+  "ar": "ينحني"
  },
  {
   "tr": "demlemek",
   "en": "brew",
   "de": "brauen",
-  "level": "B2"
+  "level": "B2",
+  "es": "preparar infusión",
+  "fr": "infuser",
+  "ar": "ينقع الشاي"
  },
  {
   "tr": "çarpmak",
   "en": "bump",
   "de": "stoßen",
-  "level": "B2"
+  "level": "B2",
+  "es": "chocar",
+  "fr": "se cogner",
+  "ar": "يرتطم"
  },
  {
   "tr": "onaylamak (belgelemek)",
   "en": "certify",
   "de": "bescheinigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "certificar",
+  "fr": "certifier",
+  "ar": "يصدق على"
  },
  {
   "tr": "nitelendirmek",
   "en": "characterize",
   "de": "charakterisieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "caracterizar",
+  "fr": "caractériser",
+  "ar": "يصف بسمات"
  },
  {
   "tr": "sınıflandırmak",
   "en": "classify",
   "de": "klassifizieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "clasificar",
+  "fr": "classifier",
+  "ar": "يصنف"
  },
  {
   "tr": "karmaşıklaştırmak",
   "en": "complicate",
   "de": "komplizieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "complicar",
+  "fr": "compliquer",
+  "ar": "يعقد"
  },
  {
   "tr": "kavramak",
   "en": "comprehend",
   "de": "begreifen",
-  "level": "B2"
+  "level": "B2",
+  "es": "comprender",
+  "fr": "saisir",
+  "ar": "يفقه"
  },
  {
   "tr": "eleştirmek",
   "en": "criticize",
   "de": "kritisieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "criticar",
+  "fr": "critiquer",
+  "ar": "ينتقد"
  },
  {
   "tr": "küfretmek",
   "en": "curse",
   "de": "fluchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "maldecir",
+  "fr": "jurer",
+  "ar": "يشتم"
  },
  {
   "tr": "ayrılmak (yolculuk)",
   "en": "depart",
   "de": "abfahren",
-  "level": "B2"
+  "level": "B2",
+  "es": "partir",
+  "fr": "partir",
+  "ar": "يرحل"
  },
  {
   "tr": "devre dışı bırakmak",
   "en": "disable",
   "de": "deaktivieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "desactivar",
+  "fr": "désactiver",
+  "ar": "يعطل"
  },
  {
   "tr": "hoşlanmamak",
   "en": "dislike",
   "de": "nicht mögen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tener aversión",
+  "fr": "ne pas aimer",
+  "ar": "ينفر من"
  },
  {
   "tr": "yankılanmak",
   "en": "echo",
   "de": "widerhallen",
-  "level": "B2"
+  "level": "B2",
+  "es": "resonar",
+  "fr": "résonner",
+  "ar": "يتردد صداه"
  },
  {
   "tr": "yükseltmek",
   "en": "elevate",
   "de": "erhöhen",
-  "level": "B2"
+  "level": "B2",
+  "es": "elevar",
+  "fr": "élever",
+  "ar": "يعلي"
  },
  {
   "tr": "güçlendirmek",
   "en": "empower",
   "de": "befähigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "empoderar",
+  "fr": "donner du pouvoir",
+  "ar": "يمكن"
  },
  {
   "tr": "içine almak",
   "en": "enclose",
   "de": "beifügen",
-  "level": "B2"
+  "level": "B2",
+  "es": "adjuntar",
+  "fr": "joindre",
+  "ar": "يرفق"
  },
  {
   "tr": "büyütmek",
   "en": "enlarge",
   "de": "vergrößern",
-  "level": "B2"
+  "level": "B2",
+  "es": "ampliar",
+  "fr": "agrandir",
+  "ar": "يكبر"
  },
  {
   "tr": "kaydolmak",
   "en": "enroll",
   "de": "sich einschreiben",
-  "level": "B2"
+  "level": "B2",
+  "es": "matricularse",
+  "fr": "s'enrôler",
+  "ar": "يلتحق"
  },
  {
   "tr": "donatmak",
   "en": "equip",
   "de": "ausstatten",
-  "level": "B2"
+  "level": "B2",
+  "es": "equipar",
+  "fr": "équiper",
+  "ar": "يجهز بالمعدات"
  },
  {
   "tr": "silmek",
   "en": "erase",
   "de": "löschen",
-  "level": "B2"
+  "level": "B2",
+  "es": "borrar",
+  "fr": "effacer",
+  "ar": "يمحو"
  },
  {
   "tr": "buharlaşmak",
   "en": "evaporate",
   "de": "verdunsten",
-  "level": "B2"
+  "level": "B2",
+  "es": "evaporarse",
+  "fr": "s'évaporer",
+  "ar": "يتبخر"
  },
  {
   "tr": "büyülemek",
   "en": "fascinate",
   "de": "faszinieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "fascinar",
+  "fr": "fasciner",
+  "ar": "يفتن"
  },
  {
   "tr": "sıkıca bağlamak",
   "en": "fasten",
   "de": "befestigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "abrochar",
+  "fr": "attacher",
+  "ar": "يثبت بإحكام"
  },
  {
   "tr": "kurcalamak",
   "en": "fiddle",
   "de": "herumspielen",
-  "level": "B2"
+  "level": "B2",
+  "es": "juguetear",
+  "fr": "tripoter",
+  "ar": "يعبث بـ"
  },
  {
   "tr": "kurmak (şirket)",
   "en": "found",
   "de": "gründen",
-  "level": "B2"
+  "level": "B2",
+  "es": "fundar",
+  "fr": "fonder",
+  "ar": "يؤسس"
  },
  {
   "tr": "yerleştirmek",
   "en": "insert",
   "de": "einfügen",
-  "level": "B2"
+  "level": "B2",
+  "es": "insertar",
+  "fr": "insérer",
+  "ar": "يدرج"
  },
  {
   "tr": "yasa çıkarmak",
   "en": "legislate",
   "de": "Gesetze erlassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "legislar",
+  "fr": "légiférer",
+  "ar": "يشرع"
  },
  {
   "tr": "büyütmek (mercek)",
   "en": "magnify",
   "de": "vergrößern",
-  "level": "B2"
+  "level": "B2",
+  "es": "aumentar con lupa",
+  "fr": "grossir (loupe)",
+  "ar": "يضخم"
  },
  {
   "tr": "aday göstermek",
   "en": "nominate",
   "de": "nominieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "nominar",
+  "fr": "désigner",
+  "ar": "يرشح"
  },
  {
   "tr": "özetlemek",
   "en": "outline",
   "de": "skizzieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "esbozar",
+  "fr": "esquisser",
+  "ar": "يعرض الخطوط العريضة"
  },
  {
   "tr": "izin vermek",
   "en": "permit",
   "de": "erlauben",
-  "level": "B2"
+  "level": "B2",
+  "es": "permitir",
+  "fr": "permettre",
+  "ar": "يجيز"
  },
  {
   "tr": "sahip olmak",
   "en": "possess",
   "de": "besitzen",
-  "level": "B2"
+  "level": "B2",
+  "es": "poseer",
+  "fr": "détenir",
+  "ar": "يحوز"
  },
  {
   "tr": "sıralamak",
   "en": "rank",
   "de": "einstufen",
-  "level": "B2"
+  "level": "B2",
+  "es": "clasificarse",
+  "fr": "classer",
+  "ar": "يحتل مرتبة"
  },
  {
   "tr": "geri kazanmak",
   "en": "regain",
   "de": "zurückgewinnen",
-  "level": "B2"
+  "level": "B2",
+  "es": "recuperar",
+  "fr": "regagner",
+  "ar": "يستعيد"
  },
  {
   "tr": "hafifletmek",
   "en": "relieve",
   "de": "lindern",
-  "level": "B2"
+  "level": "B2",
+  "es": "aliviar",
+  "fr": "soulager",
+  "ar": "يريح من"
  },
  {
   "tr": "çoğalmak",
   "en": "reproduce",
   "de": "sich fortpflanzen",
-  "level": "B2"
+  "level": "B2",
+  "es": "reproducirse",
+  "fr": "se reproduire",
+  "ar": "يتكاثر"
  },
  {
   "tr": "etrafında dönmek",
   "en": "revolve",
   "de": "sich drehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "girar en torno",
+  "fr": "tourner autour",
+  "ar": "يدور حول"
  },
  {
   "tr": "taramak",
   "en": "scan",
   "de": "scannen",
-  "level": "B2"
+  "level": "B2",
+  "es": "escanear",
+  "fr": "balayer",
+  "ar": "يمسح ضوئيا"
  },
  {
   "tr": "ayırmak",
   "en": "segregate",
   "de": "trennen",
-  "level": "B2"
+  "level": "B2",
+  "es": "segregar",
+  "fr": "séparer",
+  "ar": "يعزل"
  },
  {
   "tr": "dengelemek",
   "en": "stabilize",
   "de": "stabilisieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "estabilizar",
+  "fr": "stabiliser",
+  "ar": "يثبت الاستقرار"
  },
  {
   "tr": "çıkarmak (matematik)",
   "en": "subtract",
   "de": "subtrahieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "restar",
+  "fr": "soustraire",
+  "ar": "يطرح"
  },
  {
   "tr": "özetlemek",
   "en": "summarize",
   "de": "zusammenfassen",
-  "level": "B2"
+  "level": "B2",
+  "es": "resumir",
+  "fr": "récapituler",
+  "ar": "يوجز"
  },
  {
   "tr": "doğrulamak",
   "en": "validate",
   "de": "bestätigen",
-  "level": "B2"
+  "level": "B2",
+  "es": "validar",
+  "fr": "valider",
+  "ar": "يتحقق من صحة"
  },
  {
   "tr": "ileri düzey",
   "en": "advanced",
   "de": "fortgeschritten",
-  "level": "B2"
+  "level": "B2",
+  "es": "avanzado",
+  "fr": "avancé",
+  "ar": "متقدم"
  },
  {
   "tr": "karşılaştırılabilir",
   "en": "comparable",
   "de": "vergleichbar",
-  "level": "B2"
+  "level": "B2",
+  "es": "comparable",
+  "fr": "comparable",
+  "ar": "قابل للمقارنة"
  },
  {
   "tr": "temel",
   "en": "elementary",
   "de": "elementar",
-  "level": "B2"
+  "level": "B2",
+  "es": "elemental",
+  "fr": "élémentaire",
+  "ar": "ابتدائي"
  },
  {
   "tr": "özel (kapalı)",
   "en": "exclusive",
   "de": "exklusiv",
-  "level": "B2"
+  "level": "B2",
+  "es": "exclusivo",
+  "fr": "exclusif",
+  "ar": "حصري"
  },
  {
   "tr": "ideal",
   "en": "ideal",
   "de": "ideal",
-  "level": "B2"
+  "level": "B2",
+  "es": "ideal",
+  "fr": "idéal",
+  "ar": "مثالي"
  },
  {
   "tr": "yasadışı",
   "en": "illegal",
   "de": "illegal",
-  "level": "B2"
+  "level": "B2",
+  "es": "ilegal",
+  "fr": "illégal",
+  "ar": "غير قانوني"
  },
  {
   "tr": "inanılmaz",
   "en": "incredible",
   "de": "unglaublich",
-  "level": "B2"
+  "level": "B2",
+  "es": "increíble",
+  "fr": "incroyable",
+  "ar": "لا يصدق"
  },
  {
   "tr": "endüstriyel",
   "en": "industrial",
   "de": "industriell",
-  "level": "B2"
+  "level": "B2",
+  "es": "industrial",
+  "fr": "industriel",
+  "ar": "صناعي"
  },
  {
   "tr": "resmi olmayan",
   "en": "informal",
   "de": "informell",
-  "level": "B2"
+  "level": "B2",
+  "es": "informal",
+  "fr": "informel",
+  "ar": "غير رسمي"
  },
  {
   "tr": "mantıklı",
   "en": "logical",
   "de": "logisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "lógico",
+  "fr": "logique",
+  "ar": "منطقي"
  },
  {
   "tr": "çok sayıda",
   "en": "numerous",
   "de": "zahlreich",
-  "level": "B2"
+  "level": "B2",
+  "es": "numeroso",
+  "fr": "nombreux",
+  "ar": "عديد"
  },
  {
   "tr": "ara sıra olan",
   "en": "occasional",
   "de": "gelegentlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "ocasional",
+  "fr": "occasionnel",
+  "ar": "عرضي"
  },
  {
   "tr": "isteğe bağlı",
   "en": "optional",
   "de": "optional",
-  "level": "B2"
+  "level": "B2",
+  "es": "opcional",
+  "fr": "facultatif",
+  "ar": "اختياري"
  },
  {
   "tr": "olağanüstü",
   "en": "outstanding",
   "de": "hervorragend",
-  "level": "B2"
+  "level": "B2",
+  "es": "sobresaliente",
+  "fr": "remarquable",
+  "ar": "متميز"
  },
  {
   "tr": "kısmi",
   "en": "partial",
   "de": "teilweise",
-  "level": "B2"
+  "level": "B2",
+  "es": "parcial",
+  "fr": "partiel",
+  "ar": "جزئي"
  },
  {
   "tr": "tuhaf",
   "en": "peculiar",
   "de": "seltsam",
-  "level": "B2"
+  "level": "B2",
+  "es": "peculiar",
+  "fr": "particulier, étrange",
+  "ar": "غير مألوف"
  },
  {
   "tr": "makul",
   "en": "reasonable",
   "de": "vernünftig",
-  "level": "B2"
+  "level": "B2",
+  "es": "razonable",
+  "fr": "raisonnable",
+  "ar": "معقول"
  },
  {
   "tr": "dikkate değer",
   "en": "remarkable",
   "de": "bemerkenswert",
-  "level": "B2"
+  "level": "B2",
+  "es": "notable",
+  "fr": "notable",
+  "ar": "لافت"
  },
  {
   "tr": "ilgili (kendine ait)",
   "en": "respective",
   "de": "jeweilig",
-  "level": "B2"
+  "level": "B2",
+  "es": "respectivo",
+  "fr": "respectif",
+  "ar": "الخاص بكل منهم"
  },
  {
   "tr": "şüpheci",
   "en": "sceptical",
   "de": "skeptisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "escéptico",
+  "fr": "sceptique",
+  "ar": "متشكك"
  },
  {
   "tr": "seçici",
   "en": "selective",
   "de": "wählerisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "selectivo",
+  "fr": "sélectif",
+  "ar": "انتقائي"
  },
  {
   "tr": "hassas",
   "en": "sensitive",
   "de": "empfindlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "sensible",
+  "fr": "sensible",
+  "ar": "حساس"
  },
  {
   "tr": "kuramsal",
   "en": "theoretical",
   "de": "theoretisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "teórico",
+  "fr": "théorique",
+  "ar": "نظري"
  },
  {
   "tr": "çölleşme",
@@ -69320,667 +71237,1000 @@
   "tr": "yakut",
   "en": "ruby",
   "de": "Rubin",
-  "level": "B2"
+  "level": "B2",
+  "es": "rubí",
+  "fr": "rubis",
+  "ar": "ياقوت أحمر"
  },
  {
   "tr": "zümrüt",
   "en": "emerald",
   "de": "Smaragd",
-  "level": "B2"
+  "level": "B2",
+  "es": "esmeralda",
+  "fr": "émeraude",
+  "ar": "زمرد"
  },
  {
   "tr": "safir",
   "en": "sapphire",
   "de": "Saphir",
-  "level": "B2"
+  "level": "B2",
+  "es": "zafiro",
+  "fr": "saphir",
+  "ar": "ياقوت أزرق"
  },
  {
   "tr": "kehribar",
   "en": "amber",
   "de": "Bernstein",
-  "level": "B2"
+  "level": "B2",
+  "es": "ámbar",
+  "fr": "ambre",
+  "ar": "كهرمان"
  },
  {
   "tr": "yeşim",
   "en": "jade",
   "de": "Jade",
-  "level": "B2"
+  "level": "B2",
+  "es": "jade",
+  "fr": "jade",
+  "ar": "يشم"
  },
  {
   "tr": "opal",
   "en": "opal",
   "de": "Opal",
-  "level": "B2"
+  "level": "B2",
+  "es": "ópalo",
+  "fr": "opale",
+  "ar": "أوبال"
  },
  {
   "tr": "topaz",
   "en": "topaz",
   "de": "Topas",
-  "level": "B2"
+  "level": "B2",
+  "es": "topacio",
+  "fr": "topaze",
+  "ar": "توباز"
  },
  {
   "tr": "kuvars",
   "en": "quartz",
   "de": "Quarz",
-  "level": "B2"
+  "level": "B2",
+  "es": "cuarzo",
+  "fr": "quartz",
+  "ar": "مرو"
  },
  {
   "tr": "granit",
   "en": "granite",
   "de": "Granit",
-  "level": "B2"
+  "level": "B2",
+  "es": "granito",
+  "fr": "granit",
+  "ar": "غرانيت"
  },
  {
   "tr": "kireçtaşı",
   "en": "limestone",
   "de": "Kalkstein",
-  "level": "B2"
+  "level": "B2",
+  "es": "caliza",
+  "fr": "calcaire",
+  "ar": "حجر جيري"
  },
  {
   "tr": "kumtaşı",
   "en": "sandstone",
   "de": "Sandstein",
-  "level": "B2"
+  "level": "B2",
+  "es": "arenisca",
+  "fr": "grès",
+  "ar": "حجر رملي"
  },
  {
   "tr": "bazalt",
   "en": "basalt",
   "de": "Basalt",
-  "level": "B2"
+  "level": "B2",
+  "es": "basalto",
+  "fr": "basalte",
+  "ar": "بازلت"
  },
  {
   "tr": "kömür madeni",
   "en": "coal mine",
   "de": "Kohlebergwerk",
-  "level": "B2"
+  "level": "B2",
+  "es": "mina de carbón",
+  "fr": "mine de charbon",
+  "ar": "منجم فحم"
  },
  {
   "tr": "demir cevheri",
   "en": "iron ore",
   "de": "Eisenerz",
-  "level": "B2"
+  "level": "B2",
+  "es": "mineral de hierro",
+  "fr": "minerai de fer",
+  "ar": "خام الحديد"
  },
  {
   "tr": "altın madeni",
   "en": "gold mine",
   "de": "Goldmine",
-  "level": "B2"
+  "level": "B2",
+  "es": "mina de oro",
+  "fr": "mine d'or",
+  "ar": "منجم ذهب"
  },
  {
   "tr": "değerli taş",
   "en": "gemstone",
   "de": "Edelstein",
-  "level": "B2"
+  "level": "B2",
+  "es": "piedra preciosa",
+  "fr": "pierre précieuse",
+  "ar": "حجر كريم"
  },
  {
   "tr": "kristal",
   "en": "crystal",
   "de": "Kristall",
-  "level": "B2"
+  "level": "B2",
+  "es": "cristal",
+  "fr": "cristal",
+  "ar": "بلورة"
  },
  {
   "tr": "iri kaya",
   "en": "boulder",
   "de": "Felsbrocken",
-  "level": "B2"
+  "level": "B2",
+  "es": "peñasco",
+  "fr": "gros rocher",
+  "ar": "جلمود"
  },
  {
   "tr": "lav",
   "en": "lava",
   "de": "Lava",
-  "level": "B2"
+  "level": "B2",
+  "es": "lava",
+  "fr": "lave",
+  "ar": "حمم"
  },
  {
   "tr": "magma",
   "en": "magma",
   "de": "Magma",
-  "level": "B2"
+  "level": "B2",
+  "es": "magma",
+  "fr": "magma",
+  "ar": "صهارة"
  },
  {
   "tr": "yer kabuğu",
   "en": "crust",
   "de": "Erdkruste",
-  "level": "B2"
+  "level": "B2",
+  "es": "corteza terrestre",
+  "fr": "croûte terrestre",
+  "ar": "القشرة الأرضية"
  },
  {
   "tr": "tektonik levha",
   "en": "tectonic plate",
   "de": "tektonische Platte",
-  "level": "B2"
+  "level": "B2",
+  "es": "placa tectónica",
+  "fr": "plaque tectonique",
+  "ar": "صفيحة تكتونية"
  },
  {
   "tr": "fay hattı",
   "en": "fault line",
   "de": "Verwerfung",
-  "level": "B2"
+  "level": "B2",
+  "es": "línea de falla",
+  "fr": "ligne de faille",
+  "ar": "خط الصدع"
  },
  {
   "tr": "artçı sarsıntı",
   "en": "aftershock",
   "de": "Nachbeben",
-  "level": "B2"
+  "level": "B2",
+  "es": "réplica sísmica",
+  "fr": "réplique sismique",
+  "ar": "هزة ارتدادية"
  },
  {
   "tr": "merkez üssü",
   "en": "epicenter",
   "de": "Epizentrum",
-  "level": "B2"
+  "level": "B2",
+  "es": "epicentro",
+  "fr": "épicentre",
+  "ar": "مركز الزلزال"
  },
  {
   "tr": "sismograf",
   "en": "seismograph",
   "de": "Seismograph",
-  "level": "B2"
+  "level": "B2",
+  "es": "sismógrafo",
+  "fr": "sismographe",
+  "ar": "مرسمة الزلازل"
  },
  {
   "tr": "sone",
   "en": "sonnet",
   "de": "Sonett",
-  "level": "B2"
+  "level": "B2",
+  "es": "soneto",
+  "fr": "sonnet",
+  "ar": "سوناتة شعرية"
  },
  {
   "tr": "haiku",
   "en": "haiku",
   "de": "Haiku",
-  "level": "B2"
+  "level": "B2",
+  "es": "haiku",
+  "fr": "haïku",
+  "ar": "هايكو"
  },
  {
   "tr": "kıta",
   "en": "stanza",
   "de": "Strophe",
-  "level": "B2"
+  "level": "B2",
+  "es": "estrofa",
+  "fr": "strophe",
+  "ar": "مقطع شعري"
  },
  {
   "tr": "benzetme",
   "en": "simile",
   "de": "Vergleich",
-  "level": "B2"
+  "level": "B2",
+  "es": "símil",
+  "fr": "comparaison imagée",
+  "ar": "تشبيه"
  },
  {
   "tr": "hiciv",
   "en": "satire",
   "de": "Satire",
-  "level": "B2"
+  "level": "B2",
+  "es": "sátira",
+  "fr": "satire",
+  "ar": "هجاء"
  },
  {
   "tr": "simgecilik",
   "en": "symbolism",
   "de": "Symbolik",
-  "level": "B2"
+  "level": "B2",
+  "es": "simbolismo",
+  "fr": "symbolisme",
+  "ar": "رمزية"
  },
  {
   "tr": "olay örgüsü sürprizi",
   "en": "plot twist",
   "de": "Wendung (Handlung)",
-  "level": "B2"
+  "level": "B2",
+  "es": "giro argumental",
+  "fr": "rebondissement",
+  "ar": "انعطافة في الحبكة"
  },
  {
   "tr": "doruk noktası",
   "en": "climax",
   "de": "Höhepunkt",
-  "level": "B2"
+  "level": "B2",
+  "es": "clímax",
+  "fr": "point culminant",
+  "ar": "ذروة الأحداث"
  },
  {
   "tr": "son söz",
   "en": "epilogue",
   "de": "Epilog",
-  "level": "B2"
+  "level": "B2",
+  "es": "epílogo",
+  "fr": "épilogue",
+  "ar": "خاتمة"
  },
  {
   "tr": "önsöz (başlangıç)",
   "en": "prologue",
   "de": "Prolog",
-  "level": "B2"
+  "level": "B2",
+  "es": "prólogo",
+  "fr": "prologue",
+  "ar": "تمهيد"
  },
  {
   "tr": "anlatıcı",
   "en": "narrator",
   "de": "Erzähler",
-  "level": "B2"
+  "level": "B2",
+  "es": "narrador",
+  "fr": "narrateur",
+  "ar": "راوي"
  },
  {
   "tr": "anı kitabı",
   "en": "memoir",
   "de": "Memoiren",
-  "level": "B2"
+  "level": "B2",
+  "es": "memorias",
+  "fr": "mémoires",
+  "ar": "مذكرات"
  },
  {
   "tr": "otobiyografi",
   "en": "autobiography",
   "de": "Autobiografie",
-  "level": "B2"
+  "level": "B2",
+  "es": "autobiografía",
+  "fr": "autobiographie",
+  "ar": "سيرة ذاتية"
  },
  {
   "tr": "oyun yazarı",
   "en": "playwright",
   "de": "Dramatiker",
-  "level": "B2"
+  "level": "B2",
+  "es": "dramaturgo",
+  "fr": "dramaturge",
+  "ar": "كاتب مسرحي"
  },
  {
   "tr": "romancı",
   "en": "novelist",
   "de": "Romanautor",
-  "level": "B2"
+  "level": "B2",
+  "es": "novelista",
+  "fr": "romancier",
+  "ar": "روائي"
  },
  {
   "tr": "şair",
   "en": "poet",
   "de": "Dichter",
-  "level": "B2"
+  "level": "B2",
+  "es": "poeta",
+  "fr": "poète",
+  "ar": "شاعر"
  },
  {
   "tr": "çok satan kitap",
   "en": "bestseller",
   "de": "Bestseller",
-  "level": "B2"
+  "level": "B2",
+  "es": "superventas",
+  "fr": "best-seller",
+  "ar": "الأكثر مبيعا"
  },
  {
   "tr": "ciltsiz kitap",
   "en": "paperback",
   "de": "Taschenbuch",
-  "level": "B2"
+  "level": "B2",
+  "es": "libro de bolsillo",
+  "fr": "livre de poche",
+  "ar": "كتاب بغلاف ورقي"
  },
  {
   "tr": "ciltli kitap",
   "en": "hardcover",
   "de": "gebundenes Buch",
-  "level": "B2"
+  "level": "B2",
+  "es": "libro de tapa dura",
+  "fr": "livre relié",
+  "ar": "كتاب بغلاف مقوى"
  },
  {
   "tr": "sözlükçe",
   "en": "glossary",
   "de": "Glossar",
-  "level": "B2"
+  "level": "B2",
+  "es": "glosario",
+  "fr": "glossaire",
+  "ar": "مسرد"
  },
  {
   "tr": "içindekiler",
   "en": "table of contents",
   "de": "Inhaltsverzeichnis",
-  "level": "B2"
+  "level": "B2",
+  "es": "índice de contenidos",
+  "fr": "table des matières",
+  "ar": "فهرس المحتويات"
  },
  {
   "tr": "arka kapak yazısı",
   "en": "blurb",
   "de": "Klappentext",
-  "level": "B2"
+  "level": "B2",
+  "es": "texto de contraportada",
+  "fr": "quatrième de couverture",
+  "ar": "نبذة الغلاف"
  },
  {
   "tr": "düzeltmen",
   "en": "proofreader",
   "de": "Korrekturleser",
-  "level": "B2"
+  "level": "B2",
+  "es": "corrector de pruebas",
+  "fr": "correcteur",
+  "ar": "مدقق لغوي"
  },
  {
   "tr": "çizer",
   "en": "illustrator",
   "de": "Illustrator",
-  "level": "B2"
+  "level": "B2",
+  "es": "ilustrador",
+  "fr": "illustrateur",
+  "ar": "رسام كتب"
  },
  {
   "tr": "peri masalı",
   "en": "fairy tale",
   "de": "Märchen",
-  "level": "B2"
+  "level": "B2",
+  "es": "cuento de hadas",
+  "fr": "conte de fées",
+  "ar": "حكاية خرافية"
  },
  {
   "tr": "fabl",
   "en": "fable",
   "de": "Fabel",
-  "level": "B2"
+  "level": "B2",
+  "es": "fábula",
+  "fr": "fable",
+  "ar": "حكاية رمزية"
  },
  {
   "tr": "efsane",
   "en": "myth",
   "de": "Mythos",
-  "level": "B2"
+  "level": "B2",
+  "es": "mito",
+  "fr": "mythe",
+  "ar": "خرافة"
  },
  {
   "tr": "destan",
   "en": "epic",
   "de": "Epos",
-  "level": "B2"
+  "level": "B2",
+  "es": "epopeya",
+  "fr": "épopée",
+  "ar": "ملحمة"
  },
  {
   "tr": "trajedi",
   "en": "tragedy",
   "de": "Tragödie",
-  "level": "B2"
+  "level": "B2",
+  "es": "tragedia",
+  "fr": "tragédie",
+  "ar": "مأساة"
  },
  {
   "tr": "monolog",
   "en": "monologue",
   "de": "Monolog",
-  "level": "B2"
+  "level": "B2",
+  "es": "monólogo",
+  "fr": "monologue",
+  "ar": "مونولوج"
  },
  {
   "tr": "sahne korkusu",
   "en": "stage fright",
   "de": "Lampenfieber",
-  "level": "B2"
+  "level": "B2",
+  "es": "miedo escénico",
+  "fr": "trac",
+  "ar": "رهبة المسرح"
  },
  {
   "tr": "senaryo (metin)",
   "en": "script",
   "de": "Drehbuch (Text)",
-  "level": "B2"
+  "level": "B2",
+  "es": "guion",
+  "fr": "texte de scène",
+  "ar": "نص"
  },
  {
   "tr": "film senaryosu",
   "en": "screenplay",
   "de": "Drehbuch",
-  "level": "B2"
+  "level": "B2",
+  "es": "guion de cine",
+  "fr": "scénario",
+  "ar": "سيناريو"
  },
  {
   "tr": "yapımcı",
   "en": "producer",
   "de": "Produzent",
-  "level": "B2"
+  "level": "B2",
+  "es": "productor",
+  "fr": "producteur",
+  "ar": "منتج الفيلم"
  },
  {
   "tr": "özel efektler",
   "en": "special effects",
   "de": "Spezialeffekte",
-  "level": "B2"
+  "level": "B2",
+  "es": "efectos especiales",
+  "fr": "effets spéciaux",
+  "ar": "مؤثرات خاصة"
  },
  {
   "tr": "altyazı",
   "en": "subtitle",
   "de": "Untertitel",
-  "level": "B2"
+  "level": "B2",
+  "es": "subtítulo",
+  "fr": "sous-titre",
+  "ar": "ترجمة أسفل الشاشة"
  },
  {
   "tr": "dublaj",
   "en": "dubbing",
   "de": "Synchronisation",
-  "level": "B2"
+  "level": "B2",
+  "es": "doblaje",
+  "fr": "doublage",
+  "ar": "دبلجة"
  },
  {
   "tr": "fragman",
   "en": "trailer",
   "de": "Trailer",
-  "level": "B2"
+  "level": "B2",
+  "es": "tráiler",
+  "fr": "bande-annonce",
+  "ar": "إعلان ترويجي"
  },
  {
   "tr": "devam filmi",
   "en": "sequel",
   "de": "Fortsetzung",
-  "level": "B2"
+  "level": "B2",
+  "es": "secuela",
+  "fr": "suite",
+  "ar": "جزء تال"
  },
  {
   "tr": "öncül film",
   "en": "prequel",
   "de": "Vorgeschichte (Film)",
-  "level": "B2"
+  "level": "B2",
+  "es": "precuela",
+  "fr": "préquelle",
+  "ar": "جزء سابق"
  },
  {
   "tr": "gişe rekortmeni",
   "en": "blockbuster",
   "de": "Blockbuster",
-  "level": "B2"
+  "level": "B2",
+  "es": "éxito de taquilla",
+  "fr": "superproduction",
+  "ar": "فيلم ضخم ناجح"
  },
  {
   "tr": "gişe",
   "en": "box office",
   "de": "Kinokasse",
-  "level": "B2"
+  "level": "B2",
+  "es": "taquilla",
+  "fr": "recettes en salle",
+  "ar": "شباك التذاكر"
  },
  {
   "tr": "film festivali",
   "en": "film festival",
   "de": "Filmfestival",
-  "level": "B2"
+  "level": "B2",
+  "es": "festival de cine",
+  "fr": "festival du film",
+  "ar": "مهرجان سينمائي"
  },
  {
   "tr": "kırmızı halı",
   "en": "red carpet",
   "de": "roter Teppich",
-  "level": "B2"
+  "level": "B2",
+  "es": "alfombra roja",
+  "fr": "tapis rouge",
+  "ar": "السجادة الحمراء"
  },
  {
   "tr": "ayakta alkış",
   "en": "standing ovation",
   "de": "stehende Ovationen",
-  "level": "B2"
+  "level": "B2",
+  "es": "ovación de pie",
+  "fr": "ovation debout",
+  "ar": "تصفيق وقوفا"
  },
  {
   "tr": "ad öbeği",
   "en": "noun phrase",
   "de": "Nominalphrase",
-  "level": "B2"
+  "level": "B2",
+  "es": "sintagma nominal",
+  "fr": "groupe nominal",
+  "ar": "مركب اسمي"
  },
  {
   "tr": "fiil zamanı",
   "en": "verb tense",
   "de": "Zeitform",
-  "level": "B2"
+  "level": "B2",
+  "es": "tiempo verbal",
+  "fr": "temps verbal",
+  "ar": "زمن الفعل"
  },
  {
   "tr": "edat",
   "en": "preposition",
   "de": "Präposition",
-  "level": "B2"
+  "level": "B2",
+  "es": "preposición",
+  "fr": "préposition",
+  "ar": "حرف جر"
  },
  {
   "tr": "bağlaç",
   "en": "conjunction",
   "de": "Konjunktion",
-  "level": "B2"
+  "level": "B2",
+  "es": "conjunción",
+  "fr": "conjonction",
+  "ar": "حرف عطف"
  },
  {
   "tr": "zamir",
   "en": "pronoun",
   "de": "Pronomen",
-  "level": "B2"
+  "level": "B2",
+  "es": "pronombre",
+  "fr": "pronom",
+  "ar": "ضمير"
  },
  {
   "tr": "çoğul",
   "en": "plural",
   "de": "Plural",
-  "level": "B2"
+  "level": "B2",
+  "es": "plural",
+  "fr": "pluriel",
+  "ar": "جمع"
  },
  {
   "tr": "tekil",
   "en": "singular",
   "de": "Singular",
-  "level": "B2"
+  "level": "B2",
+  "es": "singular",
+  "fr": "singulier",
+  "ar": "مفرد"
  },
  {
   "tr": "geçmiş zaman ortacı",
   "en": "past participle",
   "de": "Partizip Perfekt",
-  "level": "B2"
+  "level": "B2",
+  "es": "participio pasado",
+  "fr": "participe passé",
+  "ar": "اسم المفعول"
  },
  {
   "tr": "fiilimsi (-ing)",
   "en": "gerund",
   "de": "Gerundium",
-  "level": "B2"
+  "level": "B2",
+  "es": "gerundio",
+  "fr": "gérondif",
+  "ar": "المصدر المنتهي بـ ing"
  },
  {
   "tr": "mastar",
   "en": "infinitive",
   "de": "Infinitiv",
-  "level": "B2"
+  "level": "B2",
+  "es": "infinitivo",
+  "fr": "infinitif",
+  "ar": "صيغة المصدر"
  },
  {
   "tr": "edilgen çatı",
   "en": "passive voice",
   "de": "Passiv",
-  "level": "B2"
+  "level": "B2",
+  "es": "voz pasiva",
+  "fr": "voix passive",
+  "ar": "المبني للمجهول"
  },
  {
   "tr": "etken çatı",
   "en": "active voice",
   "de": "Aktiv",
-  "level": "B2"
+  "level": "B2",
+  "es": "voz activa",
+  "fr": "voix active",
+  "ar": "المبني للمعلوم"
  },
  {
   "tr": "koşul kipi",
   "en": "conditional",
   "de": "Konditional",
-  "level": "B2"
+  "level": "B2",
+  "es": "condicional",
+  "fr": "mode conditionnel",
+  "ar": "صيغة الشرط"
  },
  {
   "tr": "dilek kipi",
   "en": "subjunctive",
   "de": "Konjunktiv",
-  "level": "B2"
+  "level": "B2",
+  "es": "subjuntivo",
+  "fr": "subjonctif",
+  "ar": "صيغة التمني"
  },
  {
   "tr": "kip fiili",
   "en": "modal verb",
   "de": "Modalverb",
-  "level": "B2"
+  "level": "B2",
+  "es": "verbo modal",
+  "fr": "verbe modal",
+  "ar": "فعل ناقص دلالي"
  },
  {
   "tr": "yardımcı fiil",
   "en": "auxiliary verb",
   "de": "Hilfsverb",
-  "level": "B2"
+  "level": "B2",
+  "es": "verbo auxiliar",
+  "fr": "verbe auxiliaire",
+  "ar": "فعل مساعد"
  },
  {
   "tr": "virgül",
   "en": "comma",
   "de": "Komma",
-  "level": "B2"
+  "level": "B2",
+  "es": "coma",
+  "fr": "virgule",
+  "ar": "فاصلة"
  },
  {
   "tr": "noktalı virgül",
   "en": "semicolon",
   "de": "Semikolon",
-  "level": "B2"
+  "level": "B2",
+  "es": "punto y coma",
+  "fr": "point-virgule",
+  "ar": "فاصلة منقوطة"
  },
  {
   "tr": "iki nokta üst üste",
   "en": "colon",
   "de": "Doppelpunkt",
-  "level": "B2"
+  "level": "B2",
+  "es": "dos puntos",
+  "fr": "deux-points",
+  "ar": "نقطتان رأسيتان"
  },
  {
   "tr": "kısa çizgi",
   "en": "hyphen",
   "de": "Bindestrich",
-  "level": "B2"
+  "level": "B2",
+  "es": "guion corto",
+  "fr": "trait d'union",
+  "ar": "واصلة"
  },
  {
   "tr": "kesme işareti",
   "en": "apostrophe",
   "de": "Apostrophe",
-  "level": "B2"
+  "level": "B2",
+  "es": "apóstrofo",
+  "fr": "apostrophe",
+  "ar": "فاصلة علوية"
  },
  {
   "tr": "tırnak işareti",
   "en": "quotation marks",
   "de": "Anführungszeichen",
-  "level": "B2"
+  "level": "B2",
+  "es": "comillas",
+  "fr": "guillemets",
+  "ar": "علامتا الاقتباس"
  },
  {
   "tr": "ünlem işareti",
   "en": "exclamation mark",
   "de": "Ausrufezeichen",
-  "level": "B2"
+  "level": "B2",
+  "es": "signo de exclamación",
+  "fr": "point d'exclamation",
+  "ar": "علامة التعجب"
  },
  {
   "tr": "soru işareti",
   "en": "question mark",
   "de": "Fragezeichen",
-  "level": "B2"
+  "level": "B2",
+  "es": "signo de interrogación",
+  "fr": "point d'interrogation",
+  "ar": "علامة الاستفهام"
  },
  {
   "tr": "parantez",
   "en": "parenthesis",
   "de": "Klammer",
-  "level": "B2"
+  "level": "B2",
+  "es": "paréntesis",
+  "fr": "parenthèse",
+  "ar": "قوسان"
  },
  {
   "tr": "üç nokta",
   "en": "ellipsis",
   "de": "Auslassungspunkte",
-  "level": "B2"
+  "level": "B2",
+  "es": "puntos suspensivos",
+  "fr": "points de suspension",
+  "ar": "نقاط الحذف"
  },
  {
   "tr": "büyük harf",
   "en": "capital letter",
   "de": "Großbuchstabe",
-  "level": "B2"
+  "level": "B2",
+  "es": "letra mayúscula",
+  "fr": "lettre majuscule",
+  "ar": "حرف كبير"
  },
  {
   "tr": "küçük harf",
   "en": "lowercase",
   "de": "Kleinbuchstabe",
-  "level": "B2"
+  "level": "B2",
+  "es": "minúscula",
+  "fr": "minuscule",
+  "ar": "حرف صغير"
  },
  {
   "tr": "hece",
   "en": "syllable",
   "de": "Silbe",
-  "level": "B2"
+  "level": "B2",
+  "es": "sílaba",
+  "fr": "syllabe",
+  "ar": "مقطع لفظي"
  },
  {
   "tr": "ünsüz",
   "en": "consonant",
   "de": "Konsonant",
-  "level": "B2"
+  "level": "B2",
+  "es": "consonante",
+  "fr": "consonne",
+  "ar": "حرف ساكن"
  },
  {
   "tr": "vurgu işareti",
   "en": "accent mark",
   "de": "Akzentzeichen",
-  "level": "B2"
+  "level": "B2",
+  "es": "tilde",
+  "fr": "accent graphique",
+  "ar": "علامة النبر"
  },
  {
   "tr": "eş anlamlı",
   "en": "synonym",
   "de": "Synonym",
-  "level": "B2"
+  "level": "B2",
+  "es": "sinónimo",
+  "fr": "synonyme",
+  "ar": "مرادف"
  },
  {
   "tr": "zıt anlamlı",
   "en": "antonym",
   "de": "Antonym",
-  "level": "B2"
+  "level": "B2",
+  "es": "antónimo",
+  "fr": "antonyme",
+  "ar": "ضد"
  },
  {
   "tr": "eş sesli",
   "en": "homonym",
   "de": "Homonym",
-  "level": "B2"
+  "level": "B2",
+  "es": "homónimo",
+  "fr": "homonyme",
+  "ar": "مشترك لفظي"
  },
  {
   "tr": "ön ek",
   "en": "prefix",
   "de": "Präfix",
-  "level": "B2"
+  "level": "B2",
+  "es": "prefijo",
+  "fr": "préfixe",
+  "ar": "بادئة"
  },
  {
   "tr": "son ek",
   "en": "suffix",
   "de": "Suffix",
-  "level": "B2"
+  "level": "B2",
+  "es": "sufijo",
+  "fr": "suffixe",
+  "ar": "لاحقة"
  },
  {
   "tr": "kök sözcük",
   "en": "root word",
   "de": "Wortstamm",
-  "level": "B2"
+  "level": "B2",
+  "es": "raíz de la palabra",
+  "fr": "radical",
+  "ar": "جذر الكلمة"
  },
  {
   "tr": "argo",
   "en": "slang",
   "de": "Slang",
-  "level": "B2"
+  "level": "B2",
+  "es": "jerga",
+  "fr": "argot",
+  "ar": "عامية"
  },
  {
   "tr": "ağız (lehçe)",
   "en": "dialect",
   "de": "Dialekt",
-  "level": "B2"
+  "level": "B2",
+  "es": "dialecto",
+  "fr": "dialecte",
+  "ar": "لهجة"
  },
  {
   "tr": "çeviri",
   "en": "translation",
   "de": "Übersetzung",
-  "level": "B2"
+  "level": "B2",
+  "es": "traducción",
+  "fr": "traduction",
+  "ar": "ترجمة"
  },
  {
   "tr": "imparatorluk",

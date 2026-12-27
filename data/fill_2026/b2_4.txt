@@ -1,0 +1,300 @@
+7334|cardiología|cardiologie|طب القلب
+7335|cerámica|céramique|خزف
+7336|dermatología|dermatologie|طب الجلد
+7337|embrión|embryon|جنين
+7338|entomología|entomologie|علم الحشرات
+7339|ciencia forense|criminalistique|الطب الشرعي
+7340|genética|génétique|علم الوراثة
+7341|geometría|géométrie|هندسة رياضية
+7342|hidrología|hydrologie|علم المياه
+7343|inmunología|immunologie|علم المناعة
+7344|lingüística|linguistique|اللسانيات
+7345|matemáticas|mathématiques|الرياضيات
+7346|meteorología|météorologie|علم الأرصاد
+7347|microbiología|microbiologie|علم الأحياء الدقيقة
+7348|mitología|mythologie|علم الأساطير
+7349|neurología|neurologie|طب الأعصاب
+7350|oceanografía|océanographie|علم المحيطات
+7351|oncología|oncologie|طب الأورام
+7352|óptica|optique|البصريات
+7353|paleontología|paléontologie|علم الأحافير
+7354|patología|pathologie|علم الأمراض
+7355|pediatría|pédiatrie|طب الأطفال
+7356|fisiología|physiologie|علم وظائف الأعضاء
+7357|psiquiatría|psychiatrie|الطب النفسي
+7358|sociología|sociologie|علم الاجتماع
+7359|taxonomía|taxonomie|علم التصنيف
+7360|toxicología|toxicologie|علم السموم
+7361|urología|urologie|طب المسالك البولية
+7362|álgebra|algèbre|الجبر
+7363|cálculo infinitesimal|calcul infinitésimal|التفاضل والتكامل
+7364|ecuación|équation|معادلة
+7365|número entero|nombre entier|عدد صحيح
+7366|probabilidad|probabilité|احتمال
+7367|triángulo|triangle|مثلث
+7368|rectángulo|rectangle|مستطيل
+7369|hexágono|hexagone|سداسي الأضلاع
+7370|pentágono|pentagone|خماسي الأضلاع
+7371|cilindro|cylindre|أسطوانة
+7372|cubo|cube|مكعب
+7373|radio|rayon|نصف القطر
+7374|perímetro|périmètre|محيط الشكل
+7375|circunferencia|circonférence|محيط الدائرة
+7376|vertical|vertical|عمودي
+7377|horizontal|horizontal|أفقي
+7378|diagonal|diagonal|قطري
+7379|átomo|atome|ذرة
+7380|electrón|électron|إلكترون
+7381|protón|proton|بروتون
+7382|neutrón|neutron|نيوترون
+7383|núcleo|noyau|نواة
+7384|partícula|particule|جسيم
+7385|voltaje|voltage|فولطية
+7386|resistencia eléctrica|résistance|مقاومة
+7387|velocidad vectorial|vitesse vectorielle|سرعة متجهة
+7388|aceleración|accélération|تسارع
+7389|magnetismo|magnétisme|مغناطيسية
+7390|hidrógeno|hydrogène|هيدروجين
+7391|nitrógeno|azote|نيتروجين
+7392|helio|hélium|هيليوم
+7393|mercurio|mercure|زئبق
+7394|azufre|soufre|كبريت
+7395|calcio|calcium|كالسيوم
+7396|sodio|sodium|صوديوم
+7397|cloro|chlore|كلور
+7398|cobre|cuivre|نحاس
+7399|cinc|zinc|زنك
+7400|aluminio|aluminium|ألمنيوم
+7401|titanio|titane|تيتانيوم
+7402|uranio|uranium|يورانيوم
+7403|plutonio|plutonium|بلوتونيوم
+7404|aleación|alliage|سبيكة
+7405|mezcla|mélange|خليط
+7406|ácido|acide|حمض
+7407|álcali|alcali|قلوي
+7408|combustión|combustion|احتراق
+7409|evaporación|évaporation|تبخر
+7410|condensación|condensation|تكاثف
+7411|clorofila|chlorophylle|يخضور
+7412|polen|pollen|حبوب اللقاح
+7413|hongo|champignon (moisissure)|فطر
+7414|algas|algues|طحالب
+7415|musgo|mousse (plante)|حزاز
+7416|helecho|fougère|سرخس
+7417|bambú|bambou|خيزران
+7418|orquídea|orchidée|أوركيد
+7419|lirio|lys|زنبق
+7420|jazmín|jasmin|ياسمين
+7421|violeta|violette|بنفسج
+7422|hiedra|lierre|لبلاب
+7423|arce|érable|قيقب
+7424|sauce|saule|صفصاف
+7425|abedul|bouleau|بتولا
+7426|cedro|cèdre|أرز
+7427|ciprés|cyprès|سرو
+7428|secuoya|séquoia|سكويا
+7429|eucalipto|eucalyptus|كافور
+7430|mamífero|mammifère|ثديي
+7431|reptil|reptile|زاحف
+7432|anfibio|amphibien|برمائي
+7433|depredador|prédateur|مفترس
+7434|presa|proie|فريسة
+7435|herbívoro|herbivore|آكل العشب
+7436|carnívoro|carnivore|آكل اللحوم
+7437|omnívoro|omnivore|قارت
+7438|hibernación|hibernation|سبات شتوي
+7439|asta|bois (de cerf)|قرن الأيل
+7440|colmillo|défense (d'éléphant)|ناب العاج
+7441|pezuña|sabot|حافر
+7442|crin|crinière|عرف
+7443|pelaje|fourrure|فراء
+7444|branquia|branchie|خيشوم
+7445|garra|serre|مخلب
+7446|larva|larve|يرقة
+7447|pupa|pupe|خادرة
+7448|capullo|cocon|شرنقة
+8150|alinear|aligner|يحاذي
+8151|analizar|analyser|يحلل
+8152|comportarse|se comporter|يتصرف
+8153|apostar|parier|يراهن
+8154|atar|lier|يربط
+8155|sangrar|saigner|ينزف
+8156|parpadear|cligner des yeux|يرمش
+8157|hacer una reverencia|s'incliner|ينحني
+8158|preparar infusión|infuser|ينقع الشاي
+8159|chocar|se cogner|يرتطم
+8160|certificar|certifier|يصدق على
+8161|caracterizar|caractériser|يصف بسمات
+8162|clasificar|classifier|يصنف
+8163|complicar|compliquer|يعقد
+8164|comprender|saisir|يفقه
+8165|criticar|critiquer|ينتقد
+8166|maldecir|jurer|يشتم
+8167|partir|partir|يرحل
+8168|desactivar|désactiver|يعطل
+8169|tener aversión|ne pas aimer|ينفر من
+8170|resonar|résonner|يتردد صداه
+8171|elevar|élever|يعلي
+8172|empoderar|donner du pouvoir|يمكن
+8173|adjuntar|joindre|يرفق
+8174|ampliar|agrandir|يكبر
+8175|matricularse|s'enrôler|يلتحق
+8176|equipar|équiper|يجهز بالمعدات
+8177|borrar|effacer|يمحو
+8178|evaporarse|s'évaporer|يتبخر
+8179|fascinar|fasciner|يفتن
+8180|abrochar|attacher|يثبت بإحكام
+8181|juguetear|tripoter|يعبث بـ
+8182|fundar|fonder|يؤسس
+8183|insertar|insérer|يدرج
+8184|legislar|légiférer|يشرع
+8185|aumentar con lupa|grossir (loupe)|يضخم
+8186|nominar|désigner|يرشح
+8187|esbozar|esquisser|يعرض الخطوط العريضة
+8188|permitir|permettre|يجيز
+8189|poseer|détenir|يحوز
+8190|clasificarse|classer|يحتل مرتبة
+8191|recuperar|regagner|يستعيد
+8192|aliviar|soulager|يريح من
+8193|reproducirse|se reproduire|يتكاثر
+8194|girar en torno|tourner autour|يدور حول
+8195|escanear|balayer|يمسح ضوئيا
+8196|segregar|séparer|يعزل
+8197|estabilizar|stabiliser|يثبت الاستقرار
+8198|restar|soustraire|يطرح
+8199|resumir|récapituler|يوجز
+8200|validar|valider|يتحقق من صحة
+8201|avanzado|avancé|متقدم
+8202|comparable|comparable|قابل للمقارنة
+8203|elemental|élémentaire|ابتدائي
+8204|exclusivo|exclusif|حصري
+8205|ideal|idéal|مثالي
+8206|ilegal|illégal|غير قانوني
+8207|increíble|incroyable|لا يصدق
+8208|industrial|industriel|صناعي
+8209|informal|informel|غير رسمي
+8210|lógico|logique|منطقي
+8211|numeroso|nombreux|عديد
+8212|ocasional|occasionnel|عرضي
+8213|opcional|facultatif|اختياري
+8214|sobresaliente|remarquable|متميز
+8215|parcial|partiel|جزئي
+8216|peculiar|particulier, étrange|غير مألوف
+8217|razonable|raisonnable|معقول
+8218|notable|notable|لافت
+8219|respectivo|respectif|الخاص بكل منهم
+8220|escéptico|sceptique|متشكك
+8221|selectivo|sélectif|انتقائي
+8222|sensible|sensible|حساس
+8223|teórico|théorique|نظري
+9022|rubí|rubis|ياقوت أحمر
+9023|esmeralda|émeraude|زمرد
+9024|zafiro|saphir|ياقوت أزرق
+9025|ámbar|ambre|كهرمان
+9026|jade|jade|يشم
+9027|ópalo|opale|أوبال
+9028|topacio|topaze|توباز
+9029|cuarzo|quartz|مرو
+9030|granito|granit|غرانيت
+9031|caliza|calcaire|حجر جيري
+9032|arenisca|grès|حجر رملي
+9033|basalto|basalte|بازلت
+9034|mina de carbón|mine de charbon|منجم فحم
+9035|mineral de hierro|minerai de fer|خام الحديد
+9036|mina de oro|mine d'or|منجم ذهب
+9037|piedra preciosa|pierre précieuse|حجر كريم
+9038|cristal|cristal|بلورة
+9039|peñasco|gros rocher|جلمود
+9040|lava|lave|حمم
+9041|magma|magma|صهارة
+9042|corteza terrestre|croûte terrestre|القشرة الأرضية
+9043|placa tectónica|plaque tectonique|صفيحة تكتونية
+9044|línea de falla|ligne de faille|خط الصدع
+9045|réplica sísmica|réplique sismique|هزة ارتدادية
+9046|epicentro|épicentre|مركز الزلزال
+9047|sismógrafo|sismographe|مرسمة الزلازل
+9048|soneto|sonnet|سوناتة شعرية
+9049|haiku|haïku|هايكو
+9050|estrofa|strophe|مقطع شعري
+9051|símil|comparaison imagée|تشبيه
+9052|sátira|satire|هجاء
+9053|simbolismo|symbolisme|رمزية
+9054|giro argumental|rebondissement|انعطافة في الحبكة
+9055|clímax|point culminant|ذروة الأحداث
+9056|epílogo|épilogue|خاتمة
+9057|prólogo|prologue|تمهيد
+9058|narrador|narrateur|راوي
+9059|memorias|mémoires|مذكرات
+9060|autobiografía|autobiographie|سيرة ذاتية
+9061|dramaturgo|dramaturge|كاتب مسرحي
+9062|novelista|romancier|روائي
+9063|poeta|poète|شاعر
+9064|superventas|best-seller|الأكثر مبيعا
+9065|libro de bolsillo|livre de poche|كتاب بغلاف ورقي
+9066|libro de tapa dura|livre relié|كتاب بغلاف مقوى
+9067|glosario|glossaire|مسرد
+9068|índice de contenidos|table des matières|فهرس المحتويات
+9069|texto de contraportada|quatrième de couverture|نبذة الغلاف
+9070|corrector de pruebas|correcteur|مدقق لغوي
+9071|ilustrador|illustrateur|رسام كتب
+9072|cuento de hadas|conte de fées|حكاية خرافية
+9073|fábula|fable|حكاية رمزية
+9074|mito|mythe|خرافة
+9075|epopeya|épopée|ملحمة
+9076|tragedia|tragédie|مأساة
+9077|monólogo|monologue|مونولوج
+9078|miedo escénico|trac|رهبة المسرح
+9079|guion|texte de scène|نص
+9080|guion de cine|scénario|سيناريو
+9081|productor|producteur|منتج الفيلم
+9082|efectos especiales|effets spéciaux|مؤثرات خاصة
+9083|subtítulo|sous-titre|ترجمة أسفل الشاشة
+9084|doblaje|doublage|دبلجة
+9085|tráiler|bande-annonce|إعلان ترويجي
+9086|secuela|suite|جزء تال
+9087|precuela|préquelle|جزء سابق
+9088|éxito de taquilla|superproduction|فيلم ضخم ناجح
+9089|taquilla|recettes en salle|شباك التذاكر
+9090|festival de cine|festival du film|مهرجان سينمائي
+9091|alfombra roja|tapis rouge|السجادة الحمراء
+9092|ovación de pie|ovation debout|تصفيق وقوفا
+9093|sintagma nominal|groupe nominal|مركب اسمي
+9094|tiempo verbal|temps verbal|زمن الفعل
+9095|preposición|préposition|حرف جر
+9096|conjunción|conjonction|حرف عطف
+9097|pronombre|pronom|ضمير
+9098|plural|pluriel|جمع
+9099|singular|singulier|مفرد
+9100|participio pasado|participe passé|اسم المفعول
+9101|gerundio|gérondif|المصدر المنتهي بـ ing
+9102|infinitivo|infinitif|صيغة المصدر
+9103|voz pasiva|voix passive|المبني للمجهول
+9104|voz activa|voix active|المبني للمعلوم
+9105|condicional|mode conditionnel|صيغة الشرط
+9106|subjuntivo|subjonctif|صيغة التمني
+9107|verbo modal|verbe modal|فعل ناقص دلالي
+9108|verbo auxiliar|verbe auxiliaire|فعل مساعد
+9109|coma|virgule|فاصلة
+9110|punto y coma|point-virgule|فاصلة منقوطة
+9111|dos puntos|deux-points|نقطتان رأسيتان
+9112|guion corto|trait d'union|واصلة
+9113|apóstrofo|apostrophe|فاصلة علوية
+9114|comillas|guillemets|علامتا الاقتباس
+9115|signo de exclamación|point d'exclamation|علامة التعجب
+9116|signo de interrogación|point d'interrogation|علامة الاستفهام
+9117|paréntesis|parenthèse|قوسان
+9118|puntos suspensivos|points de suspension|نقاط الحذف
+9119|letra mayúscula|lettre majuscule|حرف كبير
+9120|minúscula|minuscule|حرف صغير
+9121|sílaba|syllabe|مقطع لفظي
+9122|consonante|consonne|حرف ساكن
+9123|tilde|accent graphique|علامة النبر
+9124|sinónimo|synonyme|مرادف
+9125|antónimo|antonyme|ضد
+9126|homónimo|homonyme|مشترك لفظي
+9127|prefijo|préfixe|بادئة
+9128|sufijo|suffixe|لاحقة
+9129|raíz de la palabra|radical|جذر الكلمة
+9130|jerga|argot|عامية
+9131|dialecto|dialecte|لهجة
+9132|traducción|traduction|ترجمة
