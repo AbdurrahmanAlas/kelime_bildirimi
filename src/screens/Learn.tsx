@@ -26,7 +26,7 @@ export function Learn(props: ScreenProps) {
   return (
     <>
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
-      {!playing && <View style={{ marginBottom: 14 }}>
+      {!playing && <View style={{ marginBottom: 10 }}>
         <Segmented accent={props.t.accent} value={mode} onChange={(m) => { setPlaying(false); setMode(m); }} options={[{ id: 'wheel', label: '🎡 Çark' }, { id: 'match', label: '🔗 Eşleştir' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
       </View>}
       {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
@@ -51,14 +51,14 @@ function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }
     return () => { a.stop(); b.stop(); };
   }, []);
   return (
-    <Pressable onPress={onPress} style={{ marginBottom: 14 }}>
+    <Pressable onPress={onPress} style={{ marginBottom: 10 }}>
       <Animated.View style={{ transform: [{ scale: pulse.interpolate({ inputRange: [0, 1], outputRange: [1, 1.025] }) }] }}>
         <Animated.View pointerEvents="none" style={[ds.glow, { backgroundColor: t.g1, opacity: pulse.interpolate({ inputRange: [0, 1], outputRange: [0.15, 0.5] }) }]} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={ds.band}>
           <Text style={ds.sword}>⚔️</Text>
           <View style={{ flex: 1 }}>
             <Text style={ds.title}>Arkadaşlarınla yarış</Text>
-            <Text style={ds.sub}>Aynı soruları çöz, skoru karşılaştır</Text>
+            <Text style={ds.sub}>Oda kur, 4 haneli kodla yarış</Text>
           </View>
           <Animated.View style={[ds.badge, { opacity: blink }]}><Text style={ds.badgeText}>YENİ</Text></Animated.View>
           <Text style={ds.arrow}>›</Text>
@@ -69,8 +69,8 @@ function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }
 }
 const ds = StyleSheet.create({
   glow: { position: 'absolute', left: -4, right: -4, top: -4, bottom: -4, borderRadius: 26 },
-  band: { borderRadius: 22, paddingVertical: 14, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 12 },
-  sword: { fontSize: 28 },
+  band: { borderRadius: 20, paddingVertical: 9, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 12 },
+  sword: { fontSize: 24 },
   title: { color: '#fff', fontSize: 16, fontWeight: '900' },
   sub: { color: 'rgba(255,255,255,0.9)', fontSize: 12, marginTop: 2 },
   badge: { backgroundColor: '#ef4444', borderRadius: 10, paddingHorizontal: 9, paddingVertical: 4 },

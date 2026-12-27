@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
 import { isFreeLevel } from '../entitlement';
-import { Card, Chip, Row } from '../ui';
+import { Card, Chip, Pulse, Row } from '../ui';
 import { speak, speakAsync, stopSpeaking } from '../speech';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { ScreenProps } from './types';
@@ -12,7 +12,7 @@ import { clueFor } from '../storage';
 import { QUIZ_LEVELS, levelPool, updateWeak } from '../quiz';
 import { dayKey, recordWheel } from '../progress';
 import { wheelScore } from '../challenge';
-import { Collapsible, DailyRow, GAME_COLORS, GameHero, GameTile, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
+import { Collapsible, DailyRow, GAME_COLORS, LangPair, LevelPicker, levelLabel, pairLabel } from '../gameUi';
 import { PLevel } from '../grades';
 import { useDayUnlock } from '../dayUnlock';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
@@ -188,16 +188,47 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const dailyOk = stats ? !wheelDailyDone(stats) : true;
     return (
       <>
-        <GameHero
-          colors={GAME_COLORS.wheel} emoji="🎡" title="Harf Çarkı" subtitle="A'dan Z'ye her harf için bir kelime. 3 şık, kısa süre. Hızlı ol!"
-          cta={blocked ? 'Bugünlük bitti' : locked && !picOn ? 'Tadımlık çevir  ▶' : 'Çarkı çevir  ▶'} ctaDisabled={!!blocked} onCta={() => begin(false)}
-          note={!pro && (!locked || picOn) ? `Bugün ${left} hak kaldı` : locked && !picOn ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
-        />
-        <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
-          <GameTile emoji="🔤" label="Kelime çarkı" colors={GAME_COLORS.wheel} on={!picOn} onPress={() => update({ wheelPictures: false })} />
-          <GameTile emoji="🐧😊" label="Resimli çark" colors={GAME_COLORS.puzzle} on={picOn} onPress={() => update({ wheelPictures: true })} />
+        <LinearGradient colors={GAME_COLORS.wheel} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.head}>
+          <View style={s.headRow}>
+            <Text style={s.headEmoji}>🎡</Text>
+            <View style={{ flex: 1 }}>
+              <Text style={s.headTitle}>Harf Çarkı</Text>
+              <Text style={s.headSub}>{!pro && (!locked || picOn) ? `Bugün ${left} hak kaldı` : locked && !picOn ? '🔒 Bu seviyeden ücretsiz tadımlık' : 'Her harfe bir kelime, 3 şık. Hızlı ol!'}</Text>
+            </View>
+          </View>
+          <Pulse amount={blocked ? 0 : 0.03}>
+            <Pressable disabled={!!blocked} onPress={() => begin(false)} style={[s.cta, !!blocked && { opacity: 0.5 }]}>
+              <Text style={s.ctaText}>{blocked ? 'Bugünlük bitti' : locked && !picOn ? 'Tadımlık çevir  ▶' : 'Çarkı çevir  ▶'}</Text>
+            </Pressable>
+          </Pulse>
+        </LinearGradient>
+        <View style={s.modes}>
+          {([[false, '🔤 Kelime çarkı', GAME_COLORS.wheel], [true, '🐧😊 Resimli çark', GAME_COLORS.puzzle]] as const).map(([v, label, colors]) => (
+            <Pressable key={label} onPress={() => update({ wheelPictures: v })} style={{ flex: 1 }}>
+              {picOn === v
+                ? <LinearGradient colors={colors} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mode}><Text style={s.modeText} numberOfLines={1}>{label}</Text></LinearGradient>
+                : <View style={s.mode}><Text style={[s.modeText, { opacity: 0.55 }]} numberOfLines={1}>{label}</Text></View>}
+            </Pressable>
+          ))}
         </View>
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
+        {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
+        {blocked ? (
+          <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
+            <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${WHEEL_LEVELS_FREE_PER_DAY} çark bitti · Sınırsız için Pro`}</Text>
+          </Pressable>
+        ) : null}
+        <Collapsible title="⏱ Süre" value={`${sec} saniye`}>
+          <Row cols={4}>{WHEEL_SECS.map((x) => <Chip key={x} accent={t.accent} on={sec === x} onPress={() => update({ wheelSec: x })} label={`${x} sn`} />)}</Row>
+        </Collapsible>
+        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+          <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
+        </Collapsible>
+        {!picOn && <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+          <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
+        </Collapsible>}
+        <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
         {map && (
           <Pressable onPress={() => { setMsg(''); setPhase('map'); }} style={{ marginBottom: 14 }}>
             <LinearGradient colors={GAME_COLORS.quiz} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mapCard}>
@@ -210,26 +241,9 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
             </LinearGradient>
           </Pressable>
         )}
-        {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
-        {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
-        {blocked ? (
-          <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
-            <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${WHEEL_LEVELS_FREE_PER_DAY} çark bitti · Sınırsız için Pro`}</Text>
-          </Pressable>
-        ) : null}
         {Platform.OS === 'android' && !ch && (
           <AddWheelButton />
         )}
-        <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
-        <Collapsible title="⏱ Süre" value={`${sec} saniye`}>
-          <Row cols={4}>{WHEEL_SECS.map((x) => <Chip key={x} accent={t.accent} on={sec === x} onPress={() => update({ wheelSec: x })} label={`${x} sn`} />)}</Row>
-        </Collapsible>
-        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
-          <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
-        </Collapsible>
-        {!picOn && <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
-          <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
-        </Collapsible>}
         <AdBanner pro={pro} />
       </>
     );
@@ -365,6 +379,16 @@ const s = StyleSheet.create({
   stars: { fontSize: 38, marginBottom: 6 },
   go: { backgroundColor: 'rgba(0,0,0,0.28)', borderRadius: 18, paddingHorizontal: 34, paddingVertical: 14, marginTop: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
   goText: { color: '#fff', fontSize: 18, fontWeight: '800' },
+  head: { borderRadius: 24, padding: 14, marginBottom: 10, gap: 12 },
+  headRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  headEmoji: { fontSize: 42 },
+  headTitle: { color: '#fff', fontSize: 22, fontWeight: '900' },
+  headSub: { color: 'rgba(255,255,255,0.92)', fontSize: 12, fontWeight: '600', marginTop: 2 },
+  cta: { backgroundColor: '#fff', borderRadius: 18, paddingVertical: 12, alignItems: 'center', elevation: 4 },
+  ctaText: { color: GAME_COLORS.wheel[0], fontSize: 17, fontWeight: '900' },
+  modes: { flexDirection: 'row', gap: 6, padding: 4, borderRadius: 18, backgroundColor: 'rgba(255,255,255,0.07)', marginBottom: 10 },
+  mode: { borderRadius: 14, paddingVertical: 10, alignItems: 'center' },
+  modeText: { color: '#fff', fontSize: 14, fontWeight: '800' },
   mapCard: { flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 22, padding: 16 },
   mapTitle: { color: '#fff', fontSize: 18, fontWeight: '900' },
   mapSub: { color: 'rgba(255,255,255,0.9)', fontSize: 12, marginTop: 2 },
