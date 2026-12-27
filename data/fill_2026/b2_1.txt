@@ -1,0 +1,336 @@
+406|||ممتاز
+407|||استثنائي
+408|||لا مفر منه
+409|||كاف
+410|||غير كاف
+411|||غير مؤكد
+412|||أكيد
+413|||مستدام
+414|||فعال
+415|||مربح
+416|||مستقل
+417|||معاصر
+418|||تقليدي
+419|||متساو
+420|||عادل
+421|||مسؤول
+422|||معقد
+423|||بسيط
+424|||تفصيل
+425|||وجهة نظر
+426|||رأي
+427|||يدعي
+428|||يبرهن
+429|||يفترض
+430|||يستنتج
+431|||يؤثر
+432|||يوفر
+433|||يتطلب
+434|||يمنع
+435|||يساهم
+436|||يأخذ بعين الاعتبار
+437|||يستسلم
+438|||يؤجل
+439|||يلغي
+440|||يشتكي
+441|||ينتقد
+442|||يمدح
+443|||يحذر
+444|||يشجع
+445|||يلهم
+446|||يتخيل
+447|||يخمن
+448|||يلاحظ
+449|||يذكر بـ
+450|||يتبنى
+451|||يدير
+452|||استثمار
+453|||ميزانية
+454|||دين
+455|||ضريبة
+456|||ربح
+457|||ضرر
+458|||مخاطرة
+459|||تهديد
+460|||حل
+461|||استراتيجية
+462|||منافسة
+463|||فشل
+464|||نصر
+465|||سلام
+466|||حرب
+467|||قانون
+468|||محكمة
+469|||انتخاب
+470|||مواطن
+471|||هجرة
+472|||سكان
+473|||مناخ
+474|||تلوث
+475|||مورد
+476|||متجدد
+477|||بحث
+478|||اكتشاف
+479|||اختراع
+480|||تجربة
+481|||نظرية
+482|||دليل
+483|||محدود
+484|||سري
+485|||مشترك
+486|||خاص
+487|||وعي
+488|||سعادة
+489|||ثقة بالنفس
+490|||فضول
+491|||صبر
+492|||شجاعة
+493|||لطف
+494|||احترام
+495|||فخر
+496|||ندم
+497|||حلم
+498|||قدر
+499|||ذاكرة، ذكرى
+500|||وحدة
+501|||صداقة
+502|||عائلة
+503|||جيل
+504|||مسن
+505|||شاب
+509|candidato|candidat|مرشح
+516|estadounidense|américain|أمريكي
+518|||تحليل
+519|sin embargo|cependant|لكن
+520|acuerdo|accord|اتفاق
+527|aumentar|augmenter|يزيد
+529|en realidad|en fait|في الواقع
+533|apoderado legal|avoué|وكيل قانوني
+548|determinar|déterminer|يحدد
+551|información|information|معلومات
+552|conocimiento|connaissance|معرفة
+554|edificio|bâtiment|مبنى
+555|cualquier cosa|n'importe quoi|أي شيء
+565|medioambiental|environnemental|بيئي
+570|||أغلبية
+575|incluir|inclure|يدرج
+576|incluido|y compris|بما في ذلك
+578|comportamiento|comportement|سلوك
+580|demócrata|démocrate|ديمقراطي
+581|democrático|démocratique|ديمقراطي (صفة)
+583|revista|magazine|مجلة
+586|proseguir|poursuivre|يواصل
+588|atención|attention|انتباه
+589|considerar|considérer|يعتبر
+603|económico|économique|اقتصادي
+606|finalmente|finalement|أخيرا
+607|||صناعة
+611|||أثر
+615|matrimonio|mariage|زواج
+618|actividad|activité|نشاط
+619|interés|intérêt|فائدة
+621|||عامل
+622|diferente|différent|مختلف
+631|desarrollo|développement|تطوير
+634|general|général|عام
+642|según|selon|وفقا لـ
+651|imaginar|imaginer|يتصور
+657|todo|tout|كل شيء
+659|a cualquier parte|n'importe où|إلى أي مكان
+661|todo el mundo|tout le monde|الجميع
+662|cada uno|chacun|كل واحد
+669|hacia delante|en avant|إلى الأمام
+677|||قلق، شأن
+682|negocio|affaires|أعمال
+684|mejorar|améliorer|يحسن
+689|||حملة
+693|carácter, personaje|caractère, personnage|شخصية
+707|ella misma|elle-même|نفسها
+708|él mismo|lui-même|بنفسه
+710|sin duda|certainement|بالتأكيد
+713|descubrir|découvrir|يكتشف
+720|marido|mari|زوج
+725|conferencia|conférence|مؤتمر
+726|congreso|congrès|كونغرس
+730|establecer|établir|يؤسس
+731|institución|institution|مؤسسة
+739|máquina|machine|آلة
+740|financiero|financier|مالي
+742|material|matériau|مادة
+751|gerente|gérant|مدير
+753|||مناظرة
+766|después|ensuite|بعد ذلك
+771|tarde|après-midi|بعد الظهر
+785|especialmente|surtout|خصوصا
+787|está bien|d'accord|حسنا
+789|a pesar de que|quoique|رغم أن
+791|||مقابلة
+815|||مشكلة، مسألة
+821|condición|condition|شرط
+828|describir|décrire|يصف
+831|debate|discussion|نقاش
+838|comercial|commercial|تجاري
+840|colección|collection|مجموعة
+844|||مستهلك
+846|internacional|international|دولي
+866|||نهج
+873|||منفعة
+883|en su lugar|à la place|بدلا من ذلك
+886|autoridad|autorité|سلطة
+887|dirección|direction|اتجاه
+888|ejecutivo|cadre dirigeant|مسؤول تنفيذي
+889|gestión|gestion|إدارة
+892|director|réalisateur|مخرج
+896|cien|cent|مئة
+904|patrón|motif|نمط
+911|alguien|quelqu'un|شخص ما
+913|comprender|réaliser|يستوعب
+914|presente|présent|حاضر
+917|a lo largo de|tout au long de|طوال
+919|alguna persona|une personne|أحدهم
+931|requerir|nécessiter|يستلزم
+933|respuesta|réponse|استجابة
+939|tema|sujet|موضوع
+940|nacional|national|وطني
+941|a través de|à travers|من خلال
+945|proteger|protéger|يحمي
+948|reconocer|reconnaître|يعترف بـ
+950|últimamente|récemment|مؤخرا
+961|||طريقة
+962|política|la politique|السياسة
+964|misión|mission|مهمة
+974|catedrático|professeur|أستاذ
+975|programa|programme|برنامج
+976|superficie|surface|سطح
+978|sin|sans|بدون
+981|científico|scientifique|عالم
+991|operación|opération|عملية جراحية
+994|natural|naturel|طبيعي
+997|probablemente|probablement|على الأرجح
+998|médico|médical|طبي
+1000|medir|mesurer|يقيس
+1003|especial|spécial|خاص
+1004|republicano|républicain|جمهوري
+1007|proporcionar|fournir|يقدم
+1011|producir|produire|ينتج
+1014|popular|populaire|شعبي
+1015|práctica|pratique|ممارسة
+1026|lo que sea|peu importe|أيا كان
+1027|organización|organisation|منظمة
+1033|||قيمة
+1034|fuera|dehors|خارج
+1037|estructura|structure|بنية
+1041|cuadro|tableau|لوحة
+1047|de repente|soudain|فجأة
+1048|serio|sérieux|جاد
+1049|participante|participant|مشارك
+1051|posición|position|موضع
+1053|||عملية
+1057|zoología|zoologie|علم الحيوان
+1058|sureño|méridional|جنوبي
+1067|religioso|religieux|ديني
+1075|profesional|professionnel|محترف
+1077|calidad|qualité|جودة
+1080|presión|pression|ضغط
+1085|producción|production|إنتاج
+1088|servicio|service|خدمة
+1089|hombro|épaule|كتف
+1090|personal|personnel|شخصي
+1093|pensamiento|pensée|فكرة
+1096|tú mismo|toi-même|نفسك
+1100|violencia|violence|عنف
+1101|varios|plusieurs|عدة
+1115|gritos|cris|صياح
+1117|ellos mismos|eux-mêmes|أنفسهم
+1121|||مصدر
+1123|impedir|empêcher|يحول دون
+1124|presidente|président|رئيس الدولة
+1138|occidental|occidental|غربي
+1148|algo|quelque chose|شيء ما
+1151|rendimiento|performance|أداء
+1156|preparar|préparer|يجهز
+1161|oficial|officiel|رسمي
+1162|ejecutar|exécuter|ينفذ
+1163|sugerir|suggérer|يقترح
+1164|exitoso|réussi|ناجح
+1167|similar|similaire|مشابه
+1170|||سياسة
+1174|representar|représenter|يمثل
+1179|apoyo|soutien|دعم
+1183|situación|situation|وضع
+1184|producto|produit|منتج
+1185|movimiento|mouvement|حركة
+1189|nada|rien|لا شيء
+1191|soldado|soldat|جندي
+1192|normalmente|d'habitude|عادة
+1193|rápidamente|rapidement|بسرعة
+1194|zepelín|zeppelin|منطاد زبلين
+1201|||معيار
+1206|esta noche|ce soir|الليلة
+1207|aludir|évoquer|يشير إلى
+1209|problema|ennui|مشكلة
+1212|positivo|positif|إيجابي
+1218|reflejar|refléter|يعكس
+1221|declaración|déclaration|بيان
+1225|entrenamiento|entraînement|تدريب
+1226|tratamiento|traitement|علاج
+1236|político|politique|سياسي
+1238|entender|comprendre|يفهم
+1239|diversos|divers|متنوع
+1244|realidad|réalité|واقع
+1246|recibir|recevoir|يتلقى
+1247|agente|officier|ضابط
+1249|específico|spécifique|محدد
+1260|juntos|ensemble|معا
+1264|mil|mille|ألف
+1270|responder|répondre|يرد
+1273|recordar|se souvenir|يتذكر
+1278|particular|particulier|معين
+1279|millón|million|مليون
+1283|seguridad|sécurité|أمن
+1285|sección|section|قسم
+1294|particularmente|particulièrement|على وجه الخصوص
+1296|quizás|peut-être|ربما
+1668|||إنجاز
+1669|||طموح
+1670|||افتراض
+1671|||إدراك
+1672|||سعة
+1673|||تباين
+1674|||طلب
+1675|||تنوع
+1676|||كفاءة
+1677|||تأكيد
+1678|||تقييم
+1679|||نفقة
+1680|||ميزة
+1681|||إطار
+1682|||تحسن
+1683|||استقلال
+1684|||نقص
+1685|||أقلية
+1686|||دافع
+1687|||أولوية
+1688|||اقتراح
+1689|||سمعة
+1690|||متطلب
+1691|||ميل
+1692|||توتر
+1693|||توجه
+1694|||يحقق
+1695|||يوافق على
+1696|||يجذب
+1697|||يركز
+1698|||يثبت عمليا
+1699|||يعين بدقة
+1700|||يشدد على
+1701|||ينشئ
+1702|||يقدر
+1703|||يطلق
+1704|||يشارك
+1705|||ينظم
+1706|||يحل محل
+1707|||يفض
+1708|||يكشف النقاب
+1709|||ينجو
+1710|||يعالج مشكلة

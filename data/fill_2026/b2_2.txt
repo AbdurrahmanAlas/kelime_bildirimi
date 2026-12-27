@@ -1,0 +1,114 @@
+3533|precisión|exactitude|دقة
+3534|conocido|connaissance (personne)|أحد المعارف
+3535|ajuste|ajustement|تعديل
+3536|admiración|admiration|إعجاب
+3537|ventaja|avantage|أفضلية
+3538|aventura|aventure|مغامرة
+3539|alianza|alliance|تحالف
+3540|embajador|ambassadeur|سفير
+3541|ansiedad|anxiété|قلق
+3542|atractivo, apelación|attrait, appel|جاذبية، استئناف
+3543|apariencia|apparence|مظهر
+3544|apetito|appétit|شهية
+3545|solicitante|candidat|مقدم الطلب
+3546|arquitecto|architecte|مهندس معماري
+3547|argumento|argument|حجة
+3548|arreglo|arrangement|ترتيب
+3549|asamblea|assemblée|جمعية
+3550|tarea asignada|devoir|واجب مكلف
+3551|asistencia|assistance|مساعدة
+3552|adjunto, apego|pièce jointe, attachement|مرفق، تعلق
+3553|equilibrio|équilibre|توازن
+3554|barrera|barrière|حاجز
+3555|base|base|أساس
+3556|creencia|croyance|معتقد
+3557|bonificación|prime|مكافأة
+3558|marca|marque|علامة تجارية
+3559|avería, colapso|panne, effondrement|تعطل، انهيار
+3560|emisión|diffusion|بث
+3561|manojo|botte|حزمة
+3562|catálogo|catalogue|كتالوج
+3563|celebración|célébration|احتفال
+3564|presidente de junta|président de séance|رئيس المجلس
+3565|campeón|champion|بطل
+3566|canal|chaîne|قناة
+3567|capítulo|chapitre|فصل
+3568|característica|caractéristique|خاصية
+3569|organización benéfica|œuvre de charité|جمعية خيرية
+3570|químico|chimique|كيميائي
+3571|clásico|classique|كلاسيكي
+3572|pista|indice|تلميح
+3573|colisión|collision|اصطدام
+3574|combinación|combinaison|توليفة
+3575|comodidad|confort|راحة
+3576|orden, comando|commande|أمر
+3577|comentario|commentaire|تعليق
+3578|compromiso|engagement|التزام
+3579|comité|comité|لجنة
+3580|comunicación|communication|تواصل
+3581|acompañante|compagnon|رفيق
+3582|comparación|comparaison|مقارنة
+3583|concentración|concentration|تركيز
+3584|conclusión|conclusion|خلاصة
+3585|confesión|aveu|اعتراف
+3586|conciencia moral|conscience|ضمير
+3587|construcción|construction|بناء
+3588|consultor|consultant|مستشار
+3589|contenido|contenu|محتوى
+3590|contribución|contribution|إسهام
+3591|conveniencia|commodité|ملاءمة
+3592|conversación|conversation|محادثة
+3593|cooperación|coopération|تعاون
+3594|corporación|société|شركة كبرى
+3595|corrección|correction|تصحيح
+3596|corrupción|corruption|فساد
+3597|criatura|créature|مخلوق
+3598|crédito|crédit|ائتمان
+3599|crisis|crise|أزمة
+3600|crítica|critique|نقد
+3601|cultivo|culture (agricole)|محصول
+3602|declaración|déclaration|إعلان رسمي
+3603|decoración|décoration|زينة
+3604|disminución|diminution|انخفاض
+3605|definición|définition|تعريف
+3606|retraso|retard|تأخير
+3607|entrega|livraison|توصيل
+3608|democracia|démocratie|ديمقراطية
+3609|departamento|département|دائرة
+3610|salida|départ|مغادرة
+3611|descripción|description|وصف
+3612|deseo|désir|رغبة
+3613|destrucción|destruction|دمار
+3614|determinación|détermination|عزيمة
+3615|diálogo|dialogue|حوار
+3616|dignidad|dignité|كرامة
+3617|diploma|diplôme|دبلوم
+3618|descuento|remise|خصم
+3619|distancia|distance|مسافة
+3620|distribución|distribution|توزيع
+3621|distrito|district|حي إداري
+3622|documento|document|وثيقة
+3623|drama|drame|دراما
+3624|deber|devoir|واجب
+3625|editor|rédacteur|محرر
+3626|emoción|émotion|انفعال
+3627|empleo|emploi|توظيف
+3628|enemigo|ennemi|عدو
+3629|motor|moteur|محرك
+3630|entusiasmo|enthousiasme|حماس
+3631|entrada|entrée|دخول
+3632|error|erreur|خطأ
+3633|ensayo|dissertation|مقال
+3634|finca|domaine|ضيعة
+3635|examen|examen|فحص
+3636|excepción|exception|استثناء
+3637|intercambio|échange|تبادل
+3638|emoción intensa|excitation|إثارة
+3639|excusa|excuse|عذر
+3640|expansión|expansion|توسع
+3641|expectativa|attente|توقع
+3642|explicación|explication|شرح
+3643|explosión|explosion|انفجار
+3644|exposición (al riesgo)|exposition|تعرض
+3645|expresión|expression|تعبير
+3646|extensión|extension|تمديد

@@ -3853,7 +3853,8 @@
   "de": "ausgezeichnet",
   "es": "excelente",
   "fr": "excellent",
-  "level": "B2"
+  "level": "B2",
+  "ar": "ممتاز"
  },
  {
   "tr": "olağanüstü",
@@ -3861,7 +3862,8 @@
   "de": "außergewöhnlich",
   "es": "extraordinario",
   "fr": "extraordinaire",
-  "level": "B2"
+  "level": "B2",
+  "ar": "استثنائي"
  },
  {
   "tr": "kaçınılmaz",
@@ -3869,7 +3871,8 @@
   "de": "unvermeidlich",
   "es": "inevitable",
   "fr": "inévitable",
-  "level": "B2"
+  "level": "B2",
+  "ar": "لا مفر منه"
  },
  {
   "tr": "yeterli",
@@ -3877,7 +3880,8 @@
   "de": "ausreichend",
   "es": "suficiente",
   "fr": "suffisant",
-  "level": "B2"
+  "level": "B2",
+  "ar": "كاف"
  },
  {
   "tr": "yetersiz",
@@ -3885,7 +3889,8 @@
   "de": "unzureichend",
   "es": "insuficiente",
   "fr": "insuffisant",
-  "level": "B2"
+  "level": "B2",
+  "ar": "غير كاف"
  },
  {
   "tr": "belirsiz",
@@ -3893,7 +3898,8 @@
   "de": "ungewiss",
   "es": "incierto",
   "fr": "incertain",
-  "level": "B2"
+  "level": "B2",
+  "ar": "غير مؤكد"
  },
  {
   "tr": "kesin, emin",
@@ -3901,7 +3907,8 @@
   "de": "sicher",
   "es": "seguro",
   "fr": "certain",
-  "level": "B2"
+  "level": "B2",
+  "ar": "أكيد"
  },
  {
   "tr": "sürdürülebilir",
@@ -3909,7 +3916,8 @@
   "de": "nachhaltig",
   "es": "sostenible",
   "fr": "durable",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مستدام"
  },
  {
   "tr": "etkili",
@@ -3917,7 +3925,8 @@
   "de": "wirksam",
   "es": "eficaz",
   "fr": "efficace",
-  "level": "B2"
+  "level": "B2",
+  "ar": "فعال"
  },
  {
   "tr": "kârlı",
@@ -3925,7 +3934,8 @@
   "de": "rentabel",
   "es": "rentable",
   "fr": "rentable",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مربح"
  },
  {
   "tr": "bağımsız",
@@ -3933,7 +3943,8 @@
   "de": "unabhängig",
   "es": "independiente",
   "fr": "indépendant",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مستقل"
  },
  {
   "tr": "çağdaş",
@@ -3941,7 +3952,8 @@
   "de": "zeitgenössisch",
   "es": "contemporáneo",
   "fr": "contemporain",
-  "level": "B2"
+  "level": "B2",
+  "ar": "معاصر"
  },
  {
   "tr": "geleneksel",
@@ -3949,7 +3961,8 @@
   "de": "traditionell",
   "es": "tradicional",
   "fr": "traditionnel",
-  "level": "B2"
+  "level": "B2",
+  "ar": "تقليدي"
  },
  {
   "tr": "eşit",
@@ -3957,7 +3970,8 @@
   "de": "gleich",
   "es": "igual",
   "fr": "égal",
-  "level": "B2"
+  "level": "B2",
+  "ar": "متساو"
  },
  {
   "tr": "adil",
@@ -3965,7 +3979,8 @@
   "de": "gerecht",
   "es": "justo",
   "fr": "juste",
-  "level": "B2"
+  "level": "B2",
+  "ar": "عادل"
  },
  {
   "tr": "sorumlu",
@@ -3973,7 +3988,8 @@
   "de": "verantwortlich",
   "es": "responsable",
   "fr": "responsable",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مسؤول"
  },
  {
   "tr": "karmaşık",
@@ -3981,7 +3997,8 @@
   "de": "komplex",
   "es": "complejo",
   "fr": "complexe",
-  "level": "B2"
+  "level": "B2",
+  "ar": "معقد"
  },
  {
   "tr": "basit",
@@ -3989,7 +4006,8 @@
   "de": "schlicht",
   "es": "sencillo",
   "fr": "simple",
-  "level": "B2"
+  "level": "B2",
+  "ar": "بسيط"
  },
  {
   "tr": "ayrıntı",
@@ -3997,7 +4015,8 @@
   "de": "Einzelheit",
   "es": "detalle",
   "fr": "détail",
-  "level": "B2"
+  "level": "B2",
+  "ar": "تفصيل"
  },
  {
   "tr": "bakış açısı",
@@ -4005,7 +4024,8 @@
   "de": "Standpunkt",
   "es": "punto de vista",
   "fr": "point de vue",
-  "level": "B2"
+  "level": "B2",
+  "ar": "وجهة نظر"
  },
  {
   "tr": "görüş",
@@ -4013,7 +4033,8 @@
   "de": "Meinung",
   "es": "opinión",
   "fr": "opinion",
-  "level": "B2"
+  "level": "B2",
+  "ar": "رأي"
  },
  {
   "tr": "iddia etmek",
@@ -4021,7 +4042,8 @@
   "de": "behaupten",
   "es": "afirmar",
   "fr": "prétendre",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يدعي"
  },
  {
   "tr": "kanıtlamak",
@@ -4029,7 +4051,8 @@
   "de": "beweisen",
   "es": "demostrar",
   "fr": "prouver",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يبرهن"
  },
  {
   "tr": "varsaymak",
@@ -4037,7 +4060,8 @@
   "de": "annehmen",
   "es": "suponer",
   "fr": "supposer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يفترض"
  },
  {
   "tr": "sonuca varmak",
@@ -4045,7 +4069,8 @@
   "de": "schlussfolgern",
   "es": "concluir",
   "fr": "conclure",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يستنتج"
  },
  {
   "tr": "etkilemek",
@@ -4053,7 +4078,8 @@
   "de": "beeinflussen",
   "es": "influir",
   "fr": "influencer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يؤثر"
  },
  {
   "tr": "sağlamak",
@@ -4061,7 +4087,8 @@
   "de": "bereitstellen",
   "es": "proporcionar",
   "fr": "fournir",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يوفر"
  },
  {
   "tr": "gerektirmek",
@@ -4069,7 +4096,8 @@
   "de": "erfordern",
   "es": "requerir",
   "fr": "exiger",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يتطلب"
  },
  {
   "tr": "engellemek",
@@ -4077,7 +4105,8 @@
   "de": "verhindern",
   "es": "impedir",
   "fr": "empêcher",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يمنع"
  },
  {
   "tr": "katkıda bulunmak",
@@ -4085,7 +4114,8 @@
   "de": "beitragen",
   "es": "contribuir",
   "fr": "contribuer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يساهم"
  },
  {
   "tr": "dikkate almak",
@@ -4093,7 +4123,8 @@
   "de": "berücksichtigen",
   "es": "considerar",
   "fr": "considérer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يأخذ بعين الاعتبار"
  },
  {
   "tr": "vazgeçmek",
@@ -4101,7 +4132,8 @@
   "de": "aufgeben",
   "es": "rendirse",
   "fr": "abandonner",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يستسلم"
  },
  {
   "tr": "ertelemek",
@@ -4109,7 +4141,8 @@
   "de": "verschieben",
   "es": "aplazar",
   "fr": "reporter",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يؤجل"
  },
  {
   "tr": "iptal etmek",
@@ -4117,7 +4150,8 @@
   "de": "absagen",
   "es": "cancelar",
   "fr": "annuler",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يلغي"
  },
  {
   "tr": "şikayet etmek",
@@ -4125,7 +4159,8 @@
   "de": "sich beschweren",
   "es": "quejarse",
   "fr": "se plaindre",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يشتكي"
  },
  {
   "tr": "eleştirmek",
@@ -4133,7 +4168,8 @@
   "de": "kritisieren",
   "es": "criticar",
   "fr": "critiquer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "ينتقد"
  },
  {
   "tr": "övmek",
@@ -4141,7 +4177,8 @@
   "de": "loben",
   "es": "elogiar",
   "fr": "louer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يمدح"
  },
  {
   "tr": "uyarmak",
@@ -4149,7 +4186,8 @@
   "de": "warnen",
   "es": "advertir",
   "fr": "avertir",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يحذر"
  },
  {
   "tr": "cesaretlendirmek",
@@ -4157,7 +4195,8 @@
   "de": "ermutigen",
   "es": "animar",
   "fr": "encourager",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يشجع"
  },
  {
   "tr": "ilham vermek",
@@ -4165,7 +4204,8 @@
   "de": "inspirieren",
   "es": "inspirar",
   "fr": "inspirer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يلهم"
  },
  {
   "tr": "hayal etmek",
@@ -4173,7 +4213,8 @@
   "de": "sich vorstellen",
   "es": "imaginar",
   "fr": "imaginer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يتخيل"
  },
  {
   "tr": "tahmin etmek",
@@ -4181,7 +4222,8 @@
   "de": "raten",
   "es": "adivinar",
   "fr": "deviner",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يخمن"
  },
  {
   "tr": "fark etmek",
@@ -4189,7 +4231,8 @@
   "de": "bemerken",
   "es": "notar",
   "fr": "remarquer",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يلاحظ"
  },
  {
   "tr": "hatırlatmak",
@@ -4197,7 +4240,8 @@
   "de": "erinnern",
   "es": "recordar",
   "fr": "rappeler",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يذكر بـ"
  },
  {
   "tr": "benimsemek",
@@ -4205,7 +4249,8 @@
   "de": "übernehmen",
   "es": "adoptar",
   "fr": "adopter",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يتبنى"
  },
  {
   "tr": "yönetmek",
@@ -4213,7 +4258,8 @@
   "de": "leiten",
   "es": "dirigir",
   "fr": "diriger",
-  "level": "B2"
+  "level": "B2",
+  "ar": "يدير"
  },
  {
   "tr": "yatırım",
@@ -4221,7 +4267,8 @@
   "de": "Investition",
   "es": "inversión",
   "fr": "investissement",
-  "level": "B2"
+  "level": "B2",
+  "ar": "استثمار"
  },
  {
   "tr": "bütçe",
@@ -4230,7 +4277,8 @@
   "es": "presupuesto",
   "fr": "budget",
   "level": "B2",
-  "emoji": "💰"
+  "emoji": "💰",
+  "ar": "ميزانية"
  },
  {
   "tr": "borç",
@@ -4239,7 +4287,8 @@
   "es": "deuda",
   "fr": "dette",
   "level": "B2",
-  "emoji": "💳"
+  "emoji": "💳",
+  "ar": "دين"
  },
  {
   "tr": "vergi",
@@ -4248,7 +4297,8 @@
   "es": "impuesto",
   "fr": "impôt",
   "level": "B2",
-  "emoji": "🧾"
+  "emoji": "🧾",
+  "ar": "ضريبة"
  },
  {
   "tr": "kâr",
@@ -4257,7 +4307,8 @@
   "es": "beneficio",
   "fr": "bénéfice",
   "level": "B2",
-  "emoji": "📈"
+  "emoji": "📈",
+  "ar": "ربح"
  },
  {
   "tr": "zarar",
@@ -4265,7 +4316,8 @@
   "de": "Schaden",
   "es": "daño",
   "fr": "dommage",
-  "level": "B2"
+  "level": "B2",
+  "ar": "ضرر"
  },
  {
   "tr": "risk",
@@ -4274,7 +4326,8 @@
   "es": "riesgo",
   "fr": "risque",
   "level": "B2",
-  "emoji": "⚠️"
+  "emoji": "⚠️",
+  "ar": "مخاطرة"
  },
  {
   "tr": "tehdit",
@@ -4282,7 +4335,8 @@
   "de": "Bedrohung",
   "es": "amenaza",
   "fr": "menace",
-  "level": "B2"
+  "level": "B2",
+  "ar": "تهديد"
  },
  {
   "tr": "çözüm",
@@ -4290,7 +4344,8 @@
   "de": "Lösung",
   "es": "solución",
   "fr": "solution",
-  "level": "B2"
+  "level": "B2",
+  "ar": "حل"
  },
  {
   "tr": "strateji",
@@ -4298,7 +4353,8 @@
   "de": "Strategie",
   "es": "estrategia",
   "fr": "stratégie",
-  "level": "B2"
+  "level": "B2",
+  "ar": "استراتيجية"
  },
  {
   "tr": "rekabet",
@@ -4306,7 +4362,8 @@
   "de": "Wettbewerb",
   "es": "competencia",
   "fr": "concurrence",
-  "level": "B2"
+  "level": "B2",
+  "ar": "منافسة"
  },
  {
   "tr": "başarısızlık",
@@ -4314,7 +4371,8 @@
   "de": "Misserfolg",
   "es": "fracaso",
   "fr": "échec",
-  "level": "B2"
+  "level": "B2",
+  "ar": "فشل"
  },
  {
   "tr": "zafer",
@@ -4323,7 +4381,8 @@
   "es": "victoria",
   "fr": "victoire",
   "level": "B2",
-  "emoji": "🏆"
+  "emoji": "🏆",
+  "ar": "نصر"
  },
  {
   "tr": "barış",
@@ -4332,7 +4391,8 @@
   "es": "paz",
   "fr": "paix",
   "level": "B2",
-  "emoji": "☮️"
+  "emoji": "☮️",
+  "ar": "سلام"
  },
  {
   "tr": "savaş",
@@ -4341,7 +4401,8 @@
   "es": "guerra",
   "fr": "guerre",
   "level": "B2",
-  "emoji": "⚔️"
+  "emoji": "⚔️",
+  "ar": "حرب"
  },
  {
   "tr": "yasa",
@@ -4350,7 +4411,8 @@
   "es": "ley",
   "fr": "loi",
   "level": "B2",
-  "emoji": "⚖️"
+  "emoji": "⚖️",
+  "ar": "قانون"
  },
  {
   "tr": "mahkeme",
@@ -4359,7 +4421,8 @@
   "es": "tribunal",
   "fr": "tribunal",
   "level": "B2",
-  "emoji": "🏛️"
+  "emoji": "🏛️",
+  "ar": "محكمة"
  },
  {
   "tr": "seçim",
@@ -4368,7 +4431,8 @@
   "es": "elección",
   "fr": "élection",
   "level": "B2",
-  "emoji": "🗳️"
+  "emoji": "🗳️",
+  "ar": "انتخاب"
  },
  {
   "tr": "vatandaş",
@@ -4376,7 +4440,8 @@
   "de": "Bürger",
   "es": "ciudadano",
   "fr": "citoyen",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مواطن"
  },
  {
   "tr": "göç",
@@ -4384,7 +4449,8 @@
   "de": "Migration",
   "es": "migración",
   "fr": "migration",
-  "level": "B2"
+  "level": "B2",
+  "ar": "هجرة"
  },
  {
   "tr": "nüfus",
@@ -4392,7 +4458,8 @@
   "de": "Bevölkerung",
   "es": "población",
   "fr": "population",
-  "level": "B2"
+  "level": "B2",
+  "ar": "سكان"
  },
  {
   "tr": "iklim",
@@ -4401,7 +4468,8 @@
   "es": "clima",
   "fr": "climat",
   "level": "B2",
-  "emoji": "🌡️"
+  "emoji": "🌡️",
+  "ar": "مناخ"
  },
  {
   "tr": "kirlilik",
@@ -4410,7 +4478,8 @@
   "es": "contaminación",
   "fr": "pollution",
   "level": "B2",
-  "emoji": "🏭"
+  "emoji": "🏭",
+  "ar": "تلوث"
  },
  {
   "tr": "kaynak",
@@ -4418,7 +4487,8 @@
   "de": "Ressource",
   "es": "recurso",
   "fr": "ressource",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مورد"
  },
  {
   "tr": "yenilenebilir",
@@ -4426,7 +4496,8 @@
   "de": "erneuerbar",
   "es": "renovable",
   "fr": "renouvelable",
-  "level": "B2"
+  "level": "B2",
+  "ar": "متجدد"
  },
  {
   "tr": "araştırma",
@@ -4435,7 +4506,8 @@
   "es": "investigación",
   "fr": "recherche",
   "level": "B2",
-  "emoji": "🔬"
+  "emoji": "🔬",
+  "ar": "بحث"
  },
  {
   "tr": "keşif",
@@ -4444,7 +4516,8 @@
   "es": "descubrimiento",
   "fr": "découverte",
   "level": "B2",
-  "emoji": "🔭"
+  "emoji": "🔭",
+  "ar": "اكتشاف"
  },
  {
   "tr": "icat",
@@ -4453,7 +4526,8 @@
   "es": "invento",
   "fr": "invention",
   "level": "B2",
-  "emoji": "💡"
+  "emoji": "💡",
+  "ar": "اختراع"
  },
  {
   "tr": "deney",
@@ -4462,7 +4536,8 @@
   "es": "experimento",
   "fr": "expérience",
   "level": "B2",
-  "emoji": "🧪"
+  "emoji": "🧪",
+  "ar": "تجربة"
  },
  {
   "tr": "teori, kuram",
@@ -4470,7 +4545,8 @@
   "de": "Theorie",
   "es": "teoría",
   "fr": "théorie",
-  "level": "B2"
+  "level": "B2",
+  "ar": "نظرية"
  },
  {
   "tr": "kanıt",
@@ -4478,7 +4554,8 @@
   "de": "Beweis",
   "es": "prueba",
   "fr": "preuve",
-  "level": "B2"
+  "level": "B2",
+  "ar": "دليل"
  },
  {
   "tr": "sınırlı",
@@ -4486,7 +4563,8 @@
   "de": "begrenzt",
   "es": "limitado",
   "fr": "limité",
-  "level": "B2"
+  "level": "B2",
+  "ar": "محدود"
  },
  {
   "tr": "gizli",
@@ -4495,7 +4573,8 @@
   "es": "secreto",
   "fr": "secret",
   "level": "B2",
-  "emoji": "🤫"
+  "emoji": "🤫",
+  "ar": "سري"
  },
  {
   "tr": "ortak",
@@ -4503,7 +4582,8 @@
   "de": "gemeinsam",
   "es": "común",
   "fr": "commun",
-  "level": "B2"
+  "level": "B2",
+  "ar": "مشترك"
  },
  {
   "tr": "özel",
@@ -4511,7 +4591,8 @@
   "de": "privat",
   "es": "privado",
   "fr": "privé",
-  "level": "B2"
+  "level": "B2",
+  "ar": "خاص"
  },
  {
   "tr": "bilinç",
@@ -4519,7 +4600,8 @@
   "de": "Bewusstsein",
   "es": "conciencia",
   "fr": "conscience",
-  "level": "B2"
+  "level": "B2",
+  "ar": "وعي"
  },
  {
   "tr": "mutluluk",
@@ -4528,7 +4610,8 @@
   "es": "felicidad",
   "fr": "bonheur",
   "level": "B2",
-  "emoji": "😊"
+  "emoji": "😊",
+  "ar": "سعادة"
  },
  {
   "tr": "özgüven",
@@ -4536,7 +4619,8 @@
   "de": "Selbstvertrauen",
   "es": "autoconfianza",
   "fr": "confiance en soi",
-  "level": "B2"
+  "level": "B2",
+  "ar": "ثقة بالنفس"
  },
  {
   "tr": "merak",
@@ -4544,7 +4628,8 @@
   "de": "Neugier",
   "es": "curiosidad",
   "fr": "curiosité",
-  "level": "B2"
+  "level": "B2",
+  "ar": "فضول"
  },
  {
   "tr": "sabır",
@@ -4553,7 +4638,8 @@
   "es": "paciencia",
   "fr": "patience",
   "level": "B2",
-  "emoji": "⏳"
+  "emoji": "⏳",
+  "ar": "صبر"
  },
  {
   "tr": "cesaret",
@@ -4562,7 +4648,8 @@
   "es": "valentía",
   "fr": "courage",
   "level": "B2",
-  "emoji": "🦁"
+  "emoji": "🦁",
+  "ar": "شجاعة"
  },
  {
   "tr": "nezaket",
@@ -4571,7 +4658,8 @@
   "es": "amabilidad",
   "fr": "gentillesse",
   "level": "B2",
-  "emoji": "💛"
+  "emoji": "💛",
+  "ar": "لطف"
  },
  {
   "tr": "saygı",
@@ -4579,7 +4667,8 @@
   "de": "Respekt",
   "es": "respeto",
   "fr": "respect",
-  "level": "B2"
+  "level": "B2",
+  "ar": "احترام"
  },
  {
   "tr": "gurur",
@@ -4587,7 +4676,8 @@
   "de": "Stolz",
   "es": "orgullo",
   "fr": "fierté",
-  "level": "B2"
+  "level": "B2",
+  "ar": "فخر"
  },
  {
   "tr": "pişmanlık",
@@ -4595,7 +4685,8 @@
   "de": "Reue",
   "es": "arrepentimiento",
   "fr": "regret",
-  "level": "B2"
+  "level": "B2",
+  "ar": "ندم"
  },
  {
   "tr": "hayal",
@@ -4604,7 +4695,8 @@
   "es": "sueño",
   "fr": "rêve",
   "level": "B2",
-  "emoji": "💭"
+  "emoji": "💭",
+  "ar": "حلم"
  },
  {
   "tr": "kader",
@@ -4612,7 +4704,8 @@
   "de": "Schicksal",
   "es": "destino",
   "fr": "destin",
-  "level": "B2"
+  "level": "B2",
+  "ar": "قدر"
  },
  {
   "tr": "hafıza, anı",
@@ -4621,7 +4714,8 @@
   "es": "recuerdo",
   "fr": "souvenir",
   "level": "B2",
-  "emoji": "🧠"
+  "emoji": "🧠",
+  "ar": "ذاكرة، ذكرى"
  },
  {
   "tr": "yalnızlık",
@@ -4629,7 +4723,8 @@
   "de": "Einsamkeit",
   "es": "soledad",
   "fr": "solitude",
-  "level": "B2"
+  "level": "B2",
+  "ar": "وحدة"
  },
  {
   "tr": "dostluk",
@@ -4638,7 +4733,8 @@
   "es": "amistad",
   "fr": "amitié",
   "level": "B2",
-  "emoji": "🤝"
+  "emoji": "🤝",
+  "ar": "صداقة"
  },
  {
   "tr": "aile",
@@ -4647,7 +4743,8 @@
   "es": "familia",
   "fr": "famille",
   "level": "B2",
-  "emoji": "👨‍👩‍👧‍👦"
+  "emoji": "👨‍👩‍👧‍👦",
+  "ar": "عائلة"
  },
  {
   "tr": "nesil",
@@ -4655,7 +4752,8 @@
   "de": "Generation",
   "es": "generación",
   "fr": "génération",
-  "level": "B2"
+  "level": "B2",
+  "ar": "جيل"
  },
  {
   "tr": "yaşlı",
@@ -4664,7 +4762,8 @@
   "es": "anciano",
   "fr": "âgé",
   "level": "B2",
-  "emoji": "👴"
+  "emoji": "👴",
+  "ar": "مسن"
  },
  {
   "tr": "genç",
@@ -4673,7 +4772,8 @@
   "es": "joven",
   "fr": "jeune",
   "level": "B2",
-  "emoji": "🧒"
+  "emoji": "🧒",
+  "ar": "شاب"
  },
  {
   "tr": "açıkça",
@@ -4707,7 +4807,10 @@
   "en": "candidate",
   "de": "Kandidat",
   "level": "B2",
-  "emoji": "🙋"
+  "emoji": "🙋",
+  "es": "candidato",
+  "fr": "candidat",
+  "ar": "مرشح"
  },
  {
   "tr": "adres",
@@ -4769,7 +4872,10 @@
   "tr": "amerikan",
   "en": "american",
   "de": "amerikanisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "estadounidense",
+  "fr": "américain",
+  "ar": "أمريكي"
  },
  {
   "tr": "ana",
@@ -4786,19 +4892,26 @@
   "de": "Analyse",
   "level": "B2",
   "es": "análisis",
-  "fr": "analyse"
+  "fr": "analyse",
+  "ar": "تحليل"
  },
  {
   "tr": "ancak",
   "en": "however",
   "de": "jedoch",
-  "level": "B2"
+  "level": "B2",
+  "es": "sin embargo",
+  "fr": "cependant",
+  "ar": "لكن"
  },
  {
   "tr": "anlaşma, sözleşme",
   "en": "agreement",
   "de": "Vereinbarung",
-  "level": "B2"
+  "level": "B2",
+  "es": "acuerdo",
+  "fr": "accord",
+  "ar": "اتفاق"
  },
  {
   "tr": "anlaşma",
@@ -4858,7 +4971,10 @@
   "tr": "artırmak",
   "en": "increase",
   "de": "erhöhen",
-  "level": "B2"
+  "level": "B2",
+  "es": "aumentar",
+  "fr": "augmenter",
+  "ar": "يزيد"
  },
  {
   "tr": "aslında",
@@ -4873,7 +4989,10 @@
   "tr": "aslında, gerçekte",
   "en": "actually",
   "de": "eigentlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "en realidad",
+  "fr": "en fait",
+  "ar": "في الواقع"
  },
  {
   "tr": "asmak",
@@ -4908,7 +5027,10 @@
   "tr": "avukat, vekil",
   "en": "attorney",
   "de": "Anwalt",
-  "level": "B2"
+  "level": "B2",
+  "es": "apoderado legal",
+  "fr": "avoué",
+  "ar": "وكيل قانوني"
  },
  {
   "tr": "ayrıca, hem de",
@@ -5042,7 +5164,10 @@
   "tr": "belirlemek",
   "en": "determine",
   "de": "bestimmen",
-  "level": "B2"
+  "level": "B2",
+  "es": "determinar",
+  "fr": "déterminer",
+  "ar": "يحدد"
  },
  {
   "tr": "belirlemek, tanımak, tanımlamak",
@@ -5060,13 +5185,19 @@
   "tr": "bilgi",
   "en": "information",
   "de": "Information",
-  "level": "B2"
+  "level": "B2",
+  "es": "información",
+  "fr": "information",
+  "ar": "معلومات"
  },
  {
   "tr": "bilgi",
   "en": "knowledge",
   "de": "Wissen",
-  "level": "B2"
+  "level": "B2",
+  "es": "conocimiento",
+  "fr": "connaissance",
+  "ar": "معرفة"
  },
  {
   "tr": "bilmek",
@@ -5082,13 +5213,19 @@
   "en": "building",
   "de": "Gebäude",
   "level": "B2",
-  "emoji": "🏢"
+  "emoji": "🏢",
+  "es": "edificio",
+  "fr": "bâtiment",
+  "ar": "مبنى"
  },
  {
   "tr": "bir şeyi herhangi bir şey, hiçbir şey",
   "en": "anything",
   "de": "irgendetwas",
-  "level": "B2"
+  "level": "B2",
+  "es": "cualquier cosa",
+  "fr": "n'importe quoi",
+  "ar": "أي شيء"
  },
  {
   "tr": "bireysel",
@@ -5172,7 +5309,10 @@
   "tr": "çevreci",
   "en": "environmental",
   "de": "umweltbezogen",
-  "level": "B2"
+  "level": "B2",
+  "es": "medioambiental",
+  "fr": "environnemental",
+  "ar": "بيئي"
  },
  {
   "tr": "çift",
@@ -5217,7 +5357,8 @@
   "de": "Mehrheit",
   "level": "B2",
   "es": "mayoría",
-  "fr": "majorité"
+  "fr": "majorité",
+  "ar": "أغلبية"
  },
  {
   "tr": "çok",
@@ -5259,13 +5400,19 @@
   "tr": "dahil etmek",
   "en": "include",
   "de": "enthalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "incluir",
+  "fr": "inclure",
+  "ar": "يدرج"
  },
  {
   "tr": "dahil olmak üzere",
   "en": "including",
   "de": "einschließlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "incluido",
+  "fr": "y compris",
+  "ar": "بما في ذلك"
  },
  {
   "tr": "dava",
@@ -5280,7 +5427,10 @@
   "tr": "davranış, tutum, hareket",
   "en": "behavior",
   "de": "Verhalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "comportamiento",
+  "fr": "comportement",
+  "ar": "سلوك"
  },
  {
   "tr": "değişiklik",
@@ -5295,13 +5445,19 @@
   "tr": "demokrat",
   "en": "democrat",
   "de": "Demokrat",
-  "level": "B2"
+  "level": "B2",
+  "es": "demócrata",
+  "fr": "démocrate",
+  "ar": "ديمقراطي"
  },
  {
   "tr": "demokratik",
   "en": "democratic",
   "de": "demokratisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "democrático",
+  "fr": "démocratique",
+  "ar": "ديمقراطي (صفة)"
  },
  {
   "tr": "derece",
@@ -5314,7 +5470,10 @@
   "en": "magazine",
   "de": "Magazin",
   "level": "B2",
-  "emoji": "📖"
+  "emoji": "📖",
+  "es": "revista",
+  "fr": "magazine",
+  "ar": "مجلة"
  },
  {
   "tr": "derin",
@@ -5338,7 +5497,10 @@
   "tr": "devam etmek",
   "en": "continue",
   "de": "weitermachen",
-  "level": "B2"
+  "level": "B2",
+  "es": "proseguir",
+  "fr": "poursuivre",
+  "ar": "يواصل"
  },
  {
   "tr": "diğeri",
@@ -5353,13 +5515,19 @@
   "tr": "dikkat",
   "en": "attention",
   "de": "Aufmerksamkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "atención",
+  "fr": "attention",
+  "ar": "انتباه"
  },
  {
   "tr": "dikkate almak",
   "en": "consider",
   "de": "erwägen",
-  "level": "B2"
+  "level": "B2",
+  "es": "considerar",
+  "fr": "considérer",
+  "ar": "يعتبر"
  },
  {
   "tr": "dinlemek",
@@ -5482,7 +5650,10 @@
   "tr": "ekonomik",
   "en": "economic",
   "de": "wirtschaftliche",
-  "level": "B2"
+  "level": "B2",
+  "es": "económico",
+  "fr": "économique",
+  "ar": "اقتصادي"
  },
  {
   "tr": "en az",
@@ -5506,7 +5677,10 @@
   "tr": "en sonunda",
   "en": "finally",
   "de": "endlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "finalmente",
+  "fr": "finalement",
+  "ar": "أخيرا"
  },
  {
   "tr": "endüstri",
@@ -5514,7 +5688,8 @@
   "de": "Industrie",
   "level": "B2",
   "es": "industria",
-  "fr": "industrie"
+  "fr": "industrie",
+  "ar": "صناعة"
  },
  {
   "tr": "erkek çocuk",
@@ -5549,7 +5724,8 @@
   "de": "Auswirkung",
   "level": "B2",
   "es": "impacto",
-  "fr": "impact"
+  "fr": "impact",
+  "ar": "أثر"
  },
  {
   "tr": "etkilemek, etki etmek",
@@ -5579,7 +5755,10 @@
   "tr": "evlilik",
   "en": "marriage",
   "de": "Ehe",
-  "level": "B2"
+  "level": "B2",
+  "es": "matrimonio",
+  "fr": "mariage",
+  "ar": "زواج"
  },
  {
   "tr": "harekete geçmek",
@@ -5603,13 +5782,19 @@
   "tr": "faaliyet, etkinlik",
   "en": "activity",
   "de": "Aktivität",
-  "level": "B2"
+  "level": "B2",
+  "es": "actividad",
+  "fr": "activité",
+  "ar": "نشاط"
  },
  {
   "tr": "faiz",
   "en": "interest",
   "de": "Zinsen",
-  "level": "B2"
+  "level": "B2",
+  "es": "interés",
+  "fr": "intérêt",
+  "ar": "فائدة"
  },
  {
   "tr": "fakat, ama, lakin",
@@ -5626,13 +5811,17 @@
   "de": "Faktor",
   "level": "B2",
   "es": "factor",
-  "fr": "facteur"
+  "fr": "facteur",
+  "ar": "عامل"
  },
  {
   "tr": "farklı",
   "en": "different",
   "de": "anders",
-  "level": "B2"
+  "level": "B2",
+  "es": "diferente",
+  "fr": "différent",
+  "ar": "مختلف"
  },
  {
   "tr": "federal",
@@ -5705,7 +5894,10 @@
   "tr": "gelişim, kalkınma",
   "en": "development",
   "de": "Entwicklung",
-  "level": "B2"
+  "level": "B2",
+  "es": "desarrollo",
+  "fr": "développement",
+  "ar": "تطوير"
  },
  {
   "tr": "geliştirmek",
@@ -5729,7 +5921,10 @@
   "tr": "genel",
   "en": "general",
   "de": "allgemein",
-  "level": "B2"
+  "level": "B2",
+  "es": "general",
+  "fr": "général",
+  "ar": "عام"
  },
  {
   "tr": "geniş",
@@ -5798,7 +5993,10 @@
   "tr": "göre",
   "en": "according",
   "de": "nach",
-  "level": "B2"
+  "level": "B2",
+  "es": "según",
+  "fr": "selon",
+  "ar": "وفقا لـ"
  },
  {
   "tr": "görünmek, gözükmek",
@@ -5874,7 +6072,10 @@
   "tr": "hayal etmek",
   "en": "imagine",
   "de": "vorstellen",
-  "level": "B2"
+  "level": "B2",
+  "es": "imaginar",
+  "fr": "imaginer",
+  "ar": "يتصور"
  },
  {
   "tr": "hayvan",
@@ -5926,7 +6127,10 @@
   "tr": "her şey",
   "en": "everything",
   "de": "alles",
-  "level": "B2"
+  "level": "B2",
+  "es": "todo",
+  "fr": "tout",
+  "ar": "كل شيء"
  },
  {
   "tr": "her şey, tüm, bütün",
@@ -5941,7 +6145,10 @@
   "tr": "herhangi bir yere",
   "en": "anywhere",
   "de": "überall",
-  "level": "B2"
+  "level": "B2",
+  "es": "a cualquier parte",
+  "fr": "n'importe où",
+  "ar": "إلى أي مكان"
  },
  {
   "tr": "herhangi, hiç, her",
@@ -5956,13 +6163,19 @@
   "tr": "herkes",
   "en": "everybody",
   "de": "alle",
-  "level": "B2"
+  "level": "B2",
+  "es": "todo el mundo",
+  "fr": "tout le monde",
+  "ar": "الجميع"
  },
  {
   "tr": "herkes, her biri",
   "en": "everyone",
   "de": "alle",
-  "level": "B2"
+  "level": "B2",
+  "es": "cada uno",
+  "fr": "chacun",
+  "ar": "كل واحد"
  },
  {
   "tr": "hesap, açıklama",
@@ -6022,7 +6235,10 @@
   "tr": "ileri",
   "en": "forward",
   "de": "nach vorne",
-  "level": "B2"
+  "level": "B2",
+  "es": "hacia delante",
+  "fr": "en avant",
+  "ar": "إلى الأمام"
  },
  {
   "tr": "ışık",
@@ -6087,7 +6303,8 @@
   "de": "Anliegen",
   "level": "B2",
   "es": "preocupación",
-  "fr": "inquiétude"
+  "fr": "inquiétude",
+  "ar": "قلق، شأن"
  },
  {
   "tr": "ilk",
@@ -6129,7 +6346,10 @@
   "tr": "iş",
   "en": "business",
   "de": "Geschäft",
-  "level": "B2"
+  "level": "B2",
+  "es": "negocio",
+  "fr": "affaires",
+  "ar": "أعمال"
  },
  {
   "tr": "iyi, güzel",
@@ -6141,7 +6361,10 @@
   "tr": "iyileştirmek, iyi hale getirmek",
   "en": "improve",
   "de": "verbessern",
-  "level": "B2"
+  "level": "B2",
+  "es": "mejorar",
+  "fr": "améliorer",
+  "ar": "يحسن"
  },
  {
   "tr": "izin vermek",
@@ -6185,7 +6408,8 @@
   "de": "Kampagne",
   "level": "B2",
   "es": "campaña",
-  "fr": "campagne"
+  "fr": "campagne",
+  "ar": "حملة"
  },
  {
   "tr": "kan",
@@ -6220,7 +6444,10 @@
   "tr": "karakter",
   "en": "character",
   "de": "Charakter",
-  "level": "B2"
+  "level": "B2",
+  "es": "carácter, personaje",
+  "fr": "caractère, personnage",
+  "ar": "شخصية"
  },
  {
   "tr": "karanlık",
@@ -6341,13 +6568,19 @@
   "tr": "kendini",
   "en": "herself",
   "de": "sie selbst",
-  "level": "B2"
+  "level": "B2",
+  "es": "ella misma",
+  "fr": "elle-même",
+  "ar": "نفسها"
  },
  {
   "tr": "kendisi",
   "en": "himself",
   "de": "er selbst",
-  "level": "B2"
+  "level": "B2",
+  "es": "él mismo",
+  "fr": "lui-même",
+  "ar": "بنفسه"
  },
  {
   "tr": "kendisi",
@@ -6362,7 +6595,10 @@
   "tr": "kesinlikle",
   "en": "certainly",
   "de": "sicherlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "sin duda",
+  "fr": "certainement",
+  "ar": "بالتأكيد"
  },
  {
   "tr": "kesinlikle",
@@ -6386,7 +6622,10 @@
   "tr": "keşfetmek",
   "en": "discover",
   "de": "entdecken",
-  "level": "B2"
+  "level": "B2",
+  "es": "descubrir",
+  "fr": "découvrir",
+  "ar": "يكتشف"
  },
  {
   "tr": "keyif almak",
@@ -6448,7 +6687,10 @@
   "en": "husband",
   "de": "Ehemann",
   "level": "B2",
-  "emoji": "👨"
+  "emoji": "👨",
+  "es": "marido",
+  "fr": "mari",
+  "ar": "زوج"
  },
  {
   "tr": "kocaman",
@@ -6493,13 +6735,19 @@
   "en": "conference",
   "de": "Konferenz",
   "level": "B2",
-  "emoji": "🎤"
+  "emoji": "🎤",
+  "es": "conferencia",
+  "fr": "conférence",
+  "ar": "مؤتمر"
  },
  {
   "tr": "kongre",
   "en": "congress",
   "de": "Kongress",
-  "level": "B2"
+  "level": "B2",
+  "es": "congreso",
+  "fr": "congrès",
+  "ar": "كونغرس"
  },
  {
   "tr": "kontrol",
@@ -6532,13 +6780,19 @@
   "tr": "kurmak",
   "en": "establish",
   "de": "gründen",
-  "level": "B2"
+  "level": "B2",
+  "es": "establecer",
+  "fr": "établir",
+  "ar": "يؤسس"
  },
  {
   "tr": "kurum",
   "en": "institution",
   "de": "Institution",
-  "level": "B2"
+  "level": "B2",
+  "es": "institución",
+  "fr": "institution",
+  "ar": "مؤسسة"
  },
  {
   "tr": "kutu",
@@ -6605,13 +6859,19 @@
   "en": "machine",
   "de": "Maschine",
   "level": "B2",
-  "emoji": "⚙️"
+  "emoji": "⚙️",
+  "es": "máquina",
+  "fr": "machine",
+  "ar": "آلة"
  },
  {
   "tr": "mali",
   "en": "financial",
   "de": "finanzielle",
-  "level": "B2"
+  "level": "B2",
+  "es": "financiero",
+  "fr": "financier",
+  "ar": "مالي"
  },
  {
   "tr": "maliyet",
@@ -6626,7 +6886,10 @@
   "tr": "malzeme",
   "en": "material",
   "de": "Material",
-  "level": "B2"
+  "level": "B2",
+  "es": "material",
+  "fr": "matériau",
+  "ar": "مادة"
  },
  {
   "tr": "mayıs ayı",
@@ -6702,7 +6965,10 @@
   "tr": "müdür, yönetici",
   "en": "manager",
   "de": "Manager",
-  "level": "B2"
+  "level": "B2",
+  "es": "gerente",
+  "fr": "gérant",
+  "ar": "مدير"
  },
  {
   "tr": "müsait",
@@ -6716,7 +6982,8 @@
   "de": "Debatte",
   "level": "B2",
   "es": "debate",
-  "fr": "débat"
+  "fr": "débat",
+  "ar": "مناظرة"
  },
  {
   "tr": "nasıl",
@@ -6824,7 +7091,10 @@
   "tr": "ondan sonra",
   "en": "afterwards",
   "de": "danach",
-  "level": "B2"
+  "level": "B2",
+  "es": "después",
+  "fr": "ensuite",
+  "ar": "بعد ذلك"
  },
  {
   "tr": "onu (erkek)",
@@ -6864,7 +7134,10 @@
   "en": "afternoon",
   "de": "Nachmittag",
   "level": "B2",
-  "emoji": "🌤️"
+  "emoji": "🌤️",
+  "es": "tarde",
+  "fr": "après-midi",
+  "ar": "بعد الظهر"
  },
  {
   "tr": "öğrenmek",
@@ -6988,7 +7261,10 @@
   "tr": "özellikle",
   "en": "especially",
   "de": "besonders",
-  "level": "B2"
+  "level": "B2",
+  "es": "especialmente",
+  "fr": "surtout",
+  "ar": "خصوصا"
  },
  {
   "tr": "parmak",
@@ -7004,7 +7280,10 @@
   "tr": "peki",
   "en": "all right",
   "de": "in Ordnung",
-  "level": "B2"
+  "level": "B2",
+  "es": "está bien",
+  "fr": "d'accord",
+  "ar": "حسنا"
  },
  {
   "tr": "rağmen, aksine",
@@ -7016,7 +7295,10 @@
   "tr": "rağmen, karşın , gerçi",
   "en": "although",
   "de": "obwohl",
-  "level": "B2"
+  "level": "B2",
+  "es": "a pesar de que",
+  "fr": "quoique",
+  "ar": "رغم أن"
  },
  {
   "tr": "renk",
@@ -7035,7 +7317,8 @@
   "level": "B2",
   "es": "entrevista",
   "fr": "entretien",
-  "emoji": "🎤"
+  "emoji": "🎤",
+  "ar": "مقابلة"
  },
  {
   "tr": "saç",
@@ -7249,7 +7532,8 @@
   "de": "Anliegen",
   "level": "B2",
   "es": "asunto",
-  "fr": "problème"
+  "fr": "problème",
+  "ar": "مشكلة، مسألة"
  },
  {
   "tr": "suç",
@@ -7299,7 +7583,10 @@
   "tr": "durum, şart",
   "en": "condition",
   "de": "Zustand",
-  "level": "B2"
+  "level": "B2",
+  "es": "condición",
+  "fr": "condition",
+  "ar": "شرط"
  },
  {
   "tr": "şekil",
@@ -7359,7 +7646,10 @@
   "tr": "tanımlamak",
   "en": "describe",
   "de": "beschreiben",
-  "level": "B2"
+  "level": "B2",
+  "es": "describir",
+  "fr": "décrire",
+  "ar": "يصف"
  },
  {
   "tr": "tarafından, ile, göre, vasıtasıyla",
@@ -7383,7 +7673,10 @@
   "tr": "tartışma",
   "en": "discussion",
   "de": "Diskussion",
-  "level": "B2"
+  "level": "B2",
+  "es": "debate",
+  "fr": "discussion",
+  "ar": "نقاش"
  },
  {
   "tr": "tartışmak",
@@ -7440,7 +7733,10 @@
   "tr": "ticari",
   "en": "commercial",
   "de": "kommerziell",
-  "level": "B2"
+  "level": "B2",
+  "es": "comercial",
+  "fr": "commercial",
+  "ar": "تجاري"
  },
  {
   "tr": "top",
@@ -7456,7 +7752,10 @@
   "tr": "koleksiyon, toplama",
   "en": "collection",
   "de": "Sammlung",
-  "level": "B2"
+  "level": "B2",
+  "es": "colección",
+  "fr": "collection",
+  "ar": "مجموعة"
  },
  {
   "tr": "topluluk",
@@ -7488,7 +7787,8 @@
   "de": "Verbraucher",
   "level": "B2",
   "es": "consumidor",
-  "fr": "consommateur"
+  "fr": "consommateur",
+  "ar": "مستهلك"
  },
  {
   "tr": "uçmak",
@@ -7503,7 +7803,10 @@
   "tr": "uluslararası",
   "en": "international",
   "de": "international",
-  "level": "B2"
+  "level": "B2",
+  "es": "internacional",
+  "fr": "international",
+  "ar": "دولي"
  },
  {
   "tr": "ummak",
@@ -7670,7 +7973,8 @@
   "de": "Ansatz",
   "level": "B2",
   "es": "enfoque",
-  "fr": "approche"
+  "fr": "approche",
+  "ar": "نهج"
  },
  {
   "tr": "yalan",
@@ -7732,7 +8036,8 @@
   "de": "Nutzen",
   "level": "B2",
   "es": "beneficio",
-  "fr": "avantage"
+  "fr": "avantage",
+  "ar": "منفعة"
  },
  {
   "tr": "yaratmak",
@@ -7813,7 +8118,10 @@
   "tr": "yerine",
   "en": "instead",
   "de": "stattdessen",
-  "level": "B2"
+  "level": "B2",
+  "es": "en su lugar",
+  "fr": "à la place",
+  "ar": "بدلا من ذلك"
  },
  {
   "tr": "yeterli",
@@ -7837,25 +8145,37 @@
   "tr": "yetki, otorite",
   "en": "authority",
   "de": "Behörde",
-  "level": "B2"
+  "level": "B2",
+  "es": "autoridad",
+  "fr": "autorité",
+  "ar": "سلطة"
  },
  {
   "tr": "yön",
   "en": "direction",
   "de": "Richtung",
-  "level": "B2"
+  "level": "B2",
+  "es": "dirección",
+  "fr": "direction",
+  "ar": "اتجاه"
  },
  {
   "tr": "yönetici",
   "en": "executive",
   "de": "Führungskraft",
-  "level": "B2"
+  "level": "B2",
+  "es": "ejecutivo",
+  "fr": "cadre dirigeant",
+  "ar": "مسؤول تنفيذي"
  },
  {
   "tr": "yönetim",
   "en": "management",
   "de": "Management",
-  "level": "B2"
+  "level": "B2",
+  "es": "gestión",
+  "fr": "gestion",
+  "ar": "إدارة"
  },
  {
   "tr": "yönetim, idare",
@@ -7876,7 +8196,10 @@
   "tr": "yönetmen",
   "en": "director",
   "de": "Direktor",
-  "level": "B2"
+  "level": "B2",
+  "es": "director",
+  "fr": "réalisateur",
+  "ar": "مخرج"
  },
  {
   "tr": "yukarıda",
@@ -7909,7 +8232,10 @@
   "tr": "yüz",
   "en": "hundred",
   "de": "hundert",
-  "level": "B2"
+  "level": "B2",
+  "es": "cien",
+  "fr": "cent",
+  "ar": "مئة"
  },
  {
   "tr": "yüzyıl",
@@ -7979,7 +8305,10 @@
   "tr": "desen",
   "en": "pattern",
   "de": "Muster",
-  "level": "B2"
+  "level": "B2",
+  "es": "patrón",
+  "fr": "motif",
+  "ar": "نمط"
  },
  {
   "tr": "atış",
@@ -8040,7 +8369,10 @@
   "tr": "birileri",
   "en": "somebody",
   "de": "jemand",
-  "level": "B2"
+  "level": "B2",
+  "es": "alguien",
+  "fr": "quelqu'un",
+  "ar": "شخص ما"
  },
  {
   "tr": "skor",
@@ -8055,13 +8387,19 @@
   "tr": "fark etmek",
   "en": "realize",
   "de": "realisieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "comprender",
+  "fr": "réaliser",
+  "ar": "يستوعب"
  },
  {
   "tr": "mevcut",
   "en": "present",
   "de": "gegenwärtig",
-  "level": "B2"
+  "level": "B2",
+  "es": "presente",
+  "fr": "présent",
+  "ar": "حاضر"
  },
  {
   "tr": "alan",
@@ -8085,7 +8423,10 @@
   "tr": "boyunca",
   "en": "throughout",
   "de": "hindurch",
-  "level": "B2"
+  "level": "B2",
+  "es": "a lo largo de",
+  "fr": "tout au long de",
+  "ar": "طوال"
  },
  {
   "tr": "bunlar",
@@ -8100,7 +8441,10 @@
   "tr": "birisi",
   "en": "someone",
   "de": "jemand",
-  "level": "B2"
+  "level": "B2",
+  "es": "alguna persona",
+  "fr": "une personne",
+  "ar": "أحدهم"
  },
  {
   "tr": "kayıt",
@@ -8196,7 +8540,10 @@
   "tr": "gerekmek, gerektirmek",
   "en": "require",
   "de": "erfordern",
-  "level": "B2"
+  "level": "B2",
+  "es": "requerir",
+  "fr": "nécessiter",
+  "ar": "يستلزم"
  },
  {
   "tr": "işçi",
@@ -8211,7 +8558,10 @@
   "tr": "cevap vermek",
   "en": "response",
   "de": "Antwort",
-  "level": "B2"
+  "level": "B2",
+  "es": "respuesta",
+  "fr": "réponse",
+  "ar": "استجابة"
  },
  {
   "tr": "bizim",
@@ -8259,19 +8609,28 @@
   "tr": "konu",
   "en": "subject",
   "de": "Thema",
-  "level": "B2"
+  "level": "B2",
+  "es": "tema",
+  "fr": "sujet",
+  "ar": "موضوع"
  },
  {
   "tr": "ulusal",
   "en": "national",
   "de": "national",
-  "level": "B2"
+  "level": "B2",
+  "es": "nacional",
+  "fr": "national",
+  "ar": "وطني"
  },
  {
   "tr": "vasıtasıyla",
   "en": "through",
   "de": "durch",
-  "level": "B2"
+  "level": "B2",
+  "es": "a través de",
+  "fr": "à travers",
+  "ar": "من خلال"
  },
  {
   "tr": "emin",
@@ -8304,7 +8663,10 @@
   "tr": "korumak",
   "en": "protect",
   "de": "schützen",
-  "level": "B2"
+  "level": "B2",
+  "es": "proteger",
+  "fr": "protéger",
+  "ar": "يحمي"
  },
  {
   "tr": "teklif etmek",
@@ -8328,7 +8690,10 @@
   "tr": "tanımak",
   "en": "recognize",
   "de": "erkennen",
-  "level": "B2"
+  "level": "B2",
+  "es": "reconocer",
+  "fr": "reconnaître",
+  "ar": "يعترف بـ"
  },
  {
   "tr": "ziyaret etmek",
@@ -8343,7 +8708,10 @@
   "tr": "son günlerde",
   "en": "recently",
   "de": "kürzlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "últimamente",
+  "fr": "récemment",
+  "ar": "مؤخرا"
  },
  {
   "tr": "onlar",
@@ -8442,13 +8810,17 @@
   "de": "Methode",
   "level": "B2",
   "es": "método",
-  "fr": "méthode"
+  "fr": "méthode",
+  "ar": "طريقة"
  },
  {
   "tr": "siyaset",
   "en": "politics",
   "de": "Politik",
-  "level": "B2"
+  "level": "B2",
+  "es": "política",
+  "fr": "la politique",
+  "ar": "السياسة"
  },
  {
   "tr": "özlemek",
@@ -8463,7 +8835,10 @@
   "tr": "misyon",
   "en": "mission",
   "de": "Mission",
-  "level": "B2"
+  "level": "B2",
+  "es": "misión",
+  "fr": "mission",
+  "ar": "مهمة"
  },
  {
   "tr": "silah",
@@ -8554,20 +8929,29 @@
   "en": "professor",
   "de": "Professor",
   "level": "B2",
-  "emoji": "👨‍🏫"
+  "emoji": "👨‍🏫",
+  "es": "catedrático",
+  "fr": "professeur",
+  "ar": "أستاذ"
  },
  {
   "tr": "program",
   "en": "program",
   "de": "Programm",
   "level": "B2",
-  "emoji": "💻"
+  "emoji": "💻",
+  "es": "programa",
+  "fr": "programme",
+  "ar": "برنامج"
  },
  {
   "tr": "yüzey",
   "en": "surface",
   "de": "Oberfläche",
-  "level": "B2"
+  "level": "B2",
+  "es": "superficie",
+  "fr": "surface",
+  "ar": "سطح"
  },
  {
   "tr": "seyahat",
@@ -8583,7 +8967,9 @@
   "en": "without",
   "de": "ohne",
   "level": "B2",
-  "ar": "بدون"
+  "ar": "بدون",
+  "es": "sin",
+  "fr": "sans"
  },
  {
   "tr": "çok",
@@ -8608,7 +8994,10 @@
   "en": "scientist",
   "de": "Wissenschaftler",
   "level": "B2",
-  "emoji": "🧑‍🔬"
+  "emoji": "🧑‍🔬",
+  "es": "científico",
+  "fr": "scientifique",
+  "ar": "عالم"
  },
  {
   "tr": "dilek, dilemek",
@@ -8697,7 +9086,10 @@
   "tr": "ameliyat",
   "en": "operation",
   "de": "Operation",
-  "level": "B2"
+  "level": "B2",
+  "es": "operación",
+  "fr": "opération",
+  "ar": "عملية جراحية"
  },
  {
   "tr": "böyle",
@@ -8718,7 +9110,10 @@
   "tr": "doğal",
   "en": "natural",
   "de": "natürlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "natural",
+  "fr": "naturel",
+  "ar": "طبيعي"
  },
  {
   "tr": "burçlar kuşağı",
@@ -8742,14 +9137,20 @@
   "tr": "muhtemelen",
   "en": "probably",
   "de": "wahrscheinlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "probablemente",
+  "fr": "probablement",
+  "ar": "على الأرجح"
  },
  {
   "tr": "tıbbi",
   "en": "medical",
   "de": "medizinische",
   "level": "B2",
-  "emoji": "🩺"
+  "emoji": "🩺",
+  "es": "médico",
+  "fr": "médical",
+  "ar": "طبي"
  },
  {
   "tr": "kısa",
@@ -8764,7 +9165,10 @@
   "tr": "ölçmek",
   "en": "measure",
   "de": "messen",
-  "level": "B2"
+  "level": "B2",
+  "es": "medir",
+  "fr": "mesurer",
+  "ar": "يقيس"
  },
  {
   "tr": "anlamına gelmek",
@@ -8788,13 +9192,19 @@
   "tr": "özel",
   "en": "special",
   "de": "besonders",
-  "level": "B2"
+  "level": "B2",
+  "es": "especial",
+  "fr": "spécial",
+  "ar": "خاص"
  },
  {
   "tr": "cumhuriyetçi",
   "en": "republican",
   "de": "Republikaner",
-  "level": "B2"
+  "level": "B2",
+  "es": "republicano",
+  "fr": "républicain",
+  "ar": "جمهوري"
  },
  {
   "tr": "konuşmak",
@@ -8818,7 +9228,10 @@
   "tr": "sağlamak",
   "en": "provide",
   "de": "bieten",
-  "level": "B2"
+  "level": "B2",
+  "es": "proporcionar",
+  "fr": "fournir",
+  "ar": "يقدم"
  },
  {
   "tr": "belki",
@@ -8851,7 +9264,10 @@
   "tr": "üretmek",
   "en": "produce",
   "de": "produzieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "producir",
+  "fr": "produire",
+  "ar": "ينتج"
  },
  {
   "tr": "yan",
@@ -8875,13 +9291,19 @@
   "tr": "popüler",
   "en": "popular",
   "de": "beliebt",
-  "level": "B2"
+  "level": "B2",
+  "es": "popular",
+  "fr": "populaire",
+  "ar": "شعبي"
  },
  {
   "tr": "uygulama, pratik",
   "en": "practice",
   "de": "üben",
-  "level": "B2"
+  "level": "B2",
+  "es": "práctica",
+  "fr": "pratique",
+  "ar": "ممارسة"
  },
  {
   "tr": "satmak",
@@ -8975,13 +9397,19 @@
   "tr": "her neyse",
   "en": "whatever",
   "de": "was auch immer",
-  "level": "B2"
+  "level": "B2",
+  "es": "lo que sea",
+  "fr": "peu importe",
+  "ar": "أيا كان"
  },
  {
   "tr": "organizasyon",
   "en": "organization",
   "de": "Organisation",
-  "level": "B2"
+  "level": "B2",
+  "es": "organización",
+  "fr": "organisation",
+  "ar": "منظمة"
  },
  {
   "tr": "bir tek",
@@ -9034,13 +9462,17 @@
   "de": "Wert",
   "level": "B2",
   "es": "valor",
-  "fr": "valeur"
+  "fr": "valeur",
+  "ar": "قيمة"
  },
  {
   "tr": "dışında",
   "en": "outside",
   "de": "draußen",
-  "level": "B2"
+  "level": "B2",
+  "es": "fuera",
+  "fr": "dehors",
+  "ar": "خارج"
  },
  {
   "tr": "azaltmak, düşürmek",
@@ -9064,7 +9496,10 @@
   "tr": "yapı",
   "en": "structure",
   "de": "Struktur",
-  "level": "B2"
+  "level": "B2",
+  "es": "estructura",
+  "fr": "structure",
+  "ar": "بنية"
  },
  {
   "tr": "sonra",
@@ -9098,7 +9533,10 @@
   "en": "painting",
   "de": "Gemälde",
   "level": "B2",
-  "emoji": "🖼️"
+  "emoji": "🖼️",
+  "es": "cuadro",
+  "fr": "tableau",
+  "ar": "لوحة"
  },
  {
   "tr": "ayarlamak",
@@ -9146,19 +9584,28 @@
   "tr": "aniden",
   "en": "suddenly",
   "de": "plötzlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "de repente",
+  "fr": "soudain",
+  "ar": "فجأة"
  },
  {
   "tr": "ciddi",
   "en": "serious",
   "de": "ernst",
-  "level": "B2"
+  "level": "B2",
+  "es": "serio",
+  "fr": "sérieux",
+  "ar": "جاد"
  },
  {
   "tr": "katılımcı",
   "en": "participant",
   "de": "Teilnehmer",
-  "level": "B2"
+  "level": "B2",
+  "es": "participante",
+  "fr": "participant",
+  "ar": "مشارك"
  },
  {
   "tr": "henüz",
@@ -9173,7 +9620,10 @@
   "tr": "pozisyon",
   "en": "position",
   "de": "Position",
-  "level": "B2"
+  "level": "B2",
+  "es": "posición",
+  "fr": "position",
+  "ar": "موضع"
  },
  {
   "tr": "altı",
@@ -9190,7 +9640,8 @@
   "de": "Prozess",
   "level": "B2",
   "es": "proceso",
-  "fr": "processus"
+  "fr": "processus",
+  "ar": "عملية"
  },
  {
   "tr": "ortaya çıkartmak, açığa vurmak",
@@ -9224,13 +9675,19 @@
   "tr": "hayvan bilimi",
   "en": "zoology",
   "de": "Zoologie",
-  "level": "B2"
+  "level": "B2",
+  "es": "zoología",
+  "fr": "zoologie",
+  "ar": "علم الحيوان"
  },
  {
   "tr": "güneyli, güney",
   "en": "southern",
   "de": "südlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "sureño",
+  "fr": "méridional",
+  "ar": "جنوبي"
  },
  {
   "tr": "o",
@@ -9309,7 +9766,10 @@
   "tr": "dini",
   "en": "religious",
   "de": "religiös",
-  "level": "B2"
+  "level": "B2",
+  "es": "religioso",
+  "fr": "religieux",
+  "ar": "ديني"
  },
  {
   "tr": "çok, fazla",
@@ -9379,7 +9839,10 @@
   "tr": "profesyonel",
   "en": "professional",
   "de": "professionell",
-  "level": "B2"
+  "level": "B2",
+  "es": "profesional",
+  "fr": "professionnel",
+  "ar": "محترف"
  },
  {
   "tr": "tip, tür, model",
@@ -9394,7 +9857,10 @@
   "tr": "kalite",
   "en": "quality",
   "de": "Qualität",
-  "level": "B2"
+  "level": "B2",
+  "es": "calidad",
+  "fr": "qualité",
+  "ar": "جودة"
  },
  {
   "tr": "ses",
@@ -9416,7 +9882,10 @@
   "tr": "baskı, basınç",
   "en": "pressure",
   "de": "Druck",
-  "level": "B2"
+  "level": "B2",
+  "es": "presión",
+  "fr": "pression",
+  "ar": "ضغط"
  },
  {
   "tr": "bunlar",
@@ -9459,7 +9928,10 @@
   "tr": "üretim",
   "en": "production",
   "de": "Produktion",
-  "level": "B2"
+  "level": "B2",
+  "es": "producción",
+  "fr": "production",
+  "ar": "إنتاج"
  },
  {
   "tr": "cilt",
@@ -9485,20 +9957,29 @@
   "en": "service",
   "de": "Service",
   "level": "B2",
-  "emoji": "🛎️"
+  "emoji": "🛎️",
+  "es": "servicio",
+  "fr": "service",
+  "ar": "خدمة"
  },
  {
   "tr": "omuz",
   "en": "shoulder",
   "de": "Schulter",
   "level": "B2",
-  "emoji": "💪"
+  "emoji": "💪",
+  "es": "hombro",
+  "fr": "épaule",
+  "ar": "كتف"
  },
  {
   "tr": "kişisel",
   "en": "personal",
   "de": "persönlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "personal",
+  "fr": "personnel",
+  "ar": "شخصي"
  },
  {
   "tr": "seçmek",
@@ -9522,7 +10003,10 @@
   "tr": "düşündü",
   "en": "thought",
   "de": "Gedanke",
-  "level": "B2"
+  "level": "B2",
+  "es": "pensamiento",
+  "fr": "pensée",
+  "ar": "فكرة"
  },
  {
   "tr": "söylemek",
@@ -9546,7 +10030,10 @@
   "tr": "kendin",
   "en": "yourself",
   "de": "dich selbst",
-  "level": "B2"
+  "level": "B2",
+  "es": "tú mismo",
+  "fr": "toi-même",
+  "ar": "نفسك"
  },
  {
   "tr": "tedavi etmek",
@@ -9579,13 +10066,19 @@
   "tr": "şiddet",
   "en": "violence",
   "de": "Gewalt",
-  "level": "B2"
+  "level": "B2",
+  "es": "violencia",
+  "fr": "violence",
+  "ar": "عنف"
  },
  {
   "tr": "birkaç",
   "en": "several",
   "de": "mehrere",
-  "level": "B2"
+  "level": "B2",
+  "es": "varios",
+  "fr": "plusieurs",
+  "ar": "عدة"
  },
  {
   "tr": "atmak",
@@ -9707,7 +10200,10 @@
   "tr": "bağırma",
   "en": "yelling",
   "de": "anschreien",
-  "level": "B2"
+  "level": "B2",
+  "es": "gritos",
+  "fr": "cris",
+  "ar": "صياح"
  },
  {
   "tr": "askeri",
@@ -9719,7 +10215,10 @@
   "tr": "kendilerini",
   "en": "themselves",
   "de": "selbst",
-  "level": "B2"
+  "level": "B2",
+  "es": "ellos mismos",
+  "fr": "eux-mêmes",
+  "ar": "أنفسهم"
  },
  {
   "tr": "sahip",
@@ -9754,7 +10253,8 @@
   "de": "Quelle",
   "level": "B2",
   "es": "fuente",
-  "fr": "source"
+  "fr": "source",
+  "ar": "مصدر"
  },
  {
   "tr": "test",
@@ -9769,14 +10269,20 @@
   "tr": "engel olmak",
   "en": "prevent",
   "de": "verhindern",
-  "level": "B2"
+  "level": "B2",
+  "es": "impedir",
+  "fr": "empêcher",
+  "ar": "يحول دون"
  },
  {
   "tr": "devlet başkanı",
   "en": "president",
   "de": "Präsident",
   "level": "B2",
-  "emoji": "🏛️"
+  "emoji": "🏛️",
+  "es": "presidente",
+  "fr": "président",
+  "ar": "رئيس الدولة"
  },
  {
   "tr": "personel",
@@ -9899,7 +10405,10 @@
   "tr": "batıda",
   "en": "western",
   "de": "westlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "occidental",
+  "fr": "occidental",
+  "ar": "غربي"
  },
  {
   "tr": "rapor",
@@ -9988,7 +10497,10 @@
   "tr": "bir şey",
   "en": "something",
   "de": "etwas",
-  "level": "B2"
+  "level": "B2",
+  "es": "algo",
+  "fr": "quelque chose",
+  "ar": "شيء ما"
  },
  {
   "tr": "yükselmek",
@@ -10012,7 +10524,10 @@
   "tr": "performans",
   "en": "performance",
   "de": "Leistung",
-  "level": "B2"
+  "level": "B2",
+  "es": "rendimiento",
+  "fr": "performance",
+  "ar": "أداء"
  },
  {
   "tr": "görmek",
@@ -10055,7 +10570,10 @@
   "tr": "hazırlamak",
   "en": "prepare",
   "de": "vorbereiten",
-  "level": "B2"
+  "level": "B2",
+  "es": "preparar",
+  "fr": "préparer",
+  "ar": "يجهز"
  },
  {
   "tr": "bitti",
@@ -10097,25 +10615,37 @@
   "tr": "resmi",
   "en": "official",
   "de": "offiziell",
-  "level": "B2"
+  "level": "B2",
+  "es": "oficial",
+  "fr": "officiel",
+  "ar": "رسمي"
  },
  {
   "tr": "yapmak, uygulamak, yerine getirmek",
   "en": "perform",
   "de": "durchführen",
-  "level": "B2"
+  "level": "B2",
+  "es": "ejecutar",
+  "fr": "exécuter",
+  "ar": "ينفذ"
  },
  {
   "tr": "önermek",
   "en": "suggest",
   "de": "vorschlagen",
-  "level": "B2"
+  "level": "B2",
+  "es": "sugerir",
+  "fr": "suggérer",
+  "ar": "يقترح"
  },
  {
   "tr": "başarılı",
   "en": "successful",
   "de": "erfolgreich",
-  "level": "B2"
+  "level": "B2",
+  "es": "exitoso",
+  "fr": "réussi",
+  "ar": "ناجح"
  },
  {
   "tr": "kazanmak",
@@ -10139,7 +10669,10 @@
   "tr": "benzer",
   "en": "similar",
   "de": "ähnlich",
-  "level": "B2"
+  "level": "B2",
+  "es": "similar",
+  "fr": "similaire",
+  "ar": "مشابه"
  },
  {
   "tr": "nokta, puan",
@@ -10165,7 +10698,8 @@
   "de": "Richtlinie",
   "level": "B2",
   "es": "política",
-  "fr": "politique"
+  "fr": "politique",
+  "ar": "سياسة"
  },
  {
   "tr": "diğerleri",
@@ -10195,7 +10729,10 @@
   "tr": "temsil etmek",
   "en": "represent",
   "de": "darstellen",
-  "level": "B2"
+  "level": "B2",
+  "es": "representar",
+  "fr": "représenter",
+  "ar": "يمثل"
  },
  {
   "tr": "yazmak",
@@ -10237,7 +10774,10 @@
   "tr": "destek",
   "en": "support",
   "de": "Unterstützung",
-  "level": "B2"
+  "level": "B2",
+  "es": "apoyo",
+  "fr": "soutien",
+  "ar": "دعم"
  },
  {
   "tr": "kız kardeş",
@@ -10270,19 +10810,28 @@
   "tr": "durum",
   "en": "situation",
   "de": "Situation",
-  "level": "B2"
+  "level": "B2",
+  "es": "situación",
+  "fr": "situation",
+  "ar": "وضع"
  },
  {
   "tr": "ürün",
   "en": "product",
   "de": "Produkt",
-  "level": "B2"
+  "level": "B2",
+  "es": "producto",
+  "fr": "produit",
+  "ar": "منتج"
  },
  {
   "tr": "hareket",
   "en": "movement",
   "de": "Bewegung",
-  "level": "B2"
+  "level": "B2",
+  "es": "movimiento",
+  "fr": "mouvement",
+  "ar": "حركة"
  },
  {
   "tr": "ağırlık",
@@ -10316,7 +10865,10 @@
   "tr": "hiçbir şey",
   "en": "nothing",
   "de": "nichts",
-  "level": "B2"
+  "level": "B2",
+  "es": "nada",
+  "fr": "rien",
+  "ar": "لا شيء"
  },
  {
   "tr": "görünmek",
@@ -10332,25 +10884,37 @@
   "en": "soldier",
   "de": "Soldat",
   "level": "B2",
-  "emoji": "🪖"
+  "emoji": "🪖",
+  "es": "soldado",
+  "fr": "soldat",
+  "ar": "جندي"
  },
  {
   "tr": "genellikle",
   "en": "usually",
   "de": "normalerweise",
-  "level": "B2"
+  "level": "B2",
+  "es": "normalmente",
+  "fr": "d'habitude",
+  "ar": "عادة"
  },
  {
   "tr": "hızlı bir şekilde",
   "en": "quickly",
   "de": "schnell",
-  "level": "B2"
+  "level": "B2",
+  "es": "rápidamente",
+  "fr": "rapidement",
+  "ar": "بسرعة"
  },
  {
   "tr": "zeplin",
   "en": "zeppelin",
   "de": "Zeppelin",
-  "level": "B2"
+  "level": "B2",
+  "es": "zepelín",
+  "fr": "zeppelin",
+  "ar": "منطاد زبلين"
  },
  {
   "tr": "güç",
@@ -10414,7 +10978,8 @@
   "de": "Standard",
   "level": "B2",
   "es": "estándar",
-  "fr": "norme"
+  "fr": "norme",
+  "ar": "معيار"
  },
  {
   "tr": "başlama",
@@ -10453,13 +11018,19 @@
   "tr": "bu gece",
   "en": "tonight",
   "de": "heute Abend",
-  "level": "B2"
+  "level": "B2",
+  "es": "esta noche",
+  "fr": "ce soir",
+  "ar": "الليلة"
  },
  {
   "tr": "değinmek, söz etmek",
   "en": "mention",
   "de": "erwähnen",
-  "level": "B2"
+  "level": "B2",
+  "es": "aludir",
+  "fr": "évoquer",
+  "ar": "يشير إلى"
  },
  {
   "tr": "yolculuk",
@@ -10474,7 +11045,10 @@
   "tr": "sorun",
   "en": "trouble",
   "de": "Schwierigkeiten",
-  "level": "B2"
+  "level": "B2",
+  "es": "problema",
+  "fr": "ennui",
+  "ar": "مشكلة"
  },
  {
   "tr": "üye",
@@ -10498,7 +11072,10 @@
   "tr": "pozitif",
   "en": "positive",
   "de": "positiv",
-  "level": "B2"
+  "level": "B2",
+  "es": "positivo",
+  "fr": "positif",
+  "ar": "إيجابي"
  },
  {
   "tr": "altında",
@@ -10550,7 +11127,10 @@
   "tr": "yansıtmak",
   "en": "reflect",
   "de": "reflektieren",
-  "level": "B2"
+  "level": "B2",
+  "es": "reflejar",
+  "fr": "refléter",
+  "ar": "يعكس"
  },
  {
   "tr": "ilişki kurmak",
@@ -10574,7 +11154,10 @@
   "tr": "beyan, ifade",
   "en": "statement",
   "de": "Erklärung",
-  "level": "B2"
+  "level": "B2",
+  "es": "declaración",
+  "fr": "déclaration",
+  "ar": "بيان"
  },
  {
   "tr": "yükseltmek",
@@ -10607,13 +11190,19 @@
   "tr": "eğitim, antrenman",
   "en": "training",
   "de": "Training",
-  "level": "B2"
+  "level": "B2",
+  "es": "entrenamiento",
+  "fr": "entraînement",
+  "ar": "تدريب"
  },
  {
   "tr": "tedavi",
   "en": "treatment",
   "de": "Behandlung",
-  "level": "B2"
+  "level": "B2",
+  "es": "tratamiento",
+  "fr": "traitement",
+  "ar": "علاج"
  },
  {
   "tr": "oy",
@@ -10700,7 +11289,10 @@
   "tr": "siyasi",
   "en": "political",
   "de": "politisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "político",
+  "fr": "politique",
+  "ar": "سياسي"
  },
  {
   "tr": "-e, -a (yönelme)",
@@ -10715,13 +11307,19 @@
   "tr": "anlamak",
   "en": "understand",
   "de": "verstehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "entender",
+  "fr": "comprendre",
+  "ar": "يفهم"
  },
  {
   "tr": "çeşitli",
   "en": "various",
   "de": "verschieden",
-  "level": "B2"
+  "level": "B2",
+  "es": "diversos",
+  "fr": "divers",
+  "ar": "متنوع"
  },
  {
   "tr": "şey, madde",
@@ -10763,7 +11361,10 @@
   "tr": "gerçeklik",
   "en": "reality",
   "de": "Wirklichkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "realidad",
+  "fr": "réalité",
+  "ar": "واقع"
  },
  {
   "tr": "istemek",
@@ -10778,13 +11379,19 @@
   "tr": "teslim almak",
   "en": "receive",
   "de": "erhalten",
-  "level": "B2"
+  "level": "B2",
+  "es": "recibir",
+  "fr": "recevoir",
+  "ar": "يتلقى"
  },
  {
   "tr": "memur",
   "en": "officer",
   "de": "Beamter",
-  "level": "B2"
+  "level": "B2",
+  "es": "agente",
+  "fr": "officier",
+  "ar": "ضابط"
  },
  {
   "tr": "bayan",
@@ -10799,7 +11406,10 @@
   "tr": "özel",
   "en": "specific",
   "de": "spezifisch",
-  "level": "B2"
+  "level": "B2",
+  "es": "específico",
+  "fr": "spécifique",
+  "ar": "محدد"
  },
  {
   "tr": "zombi",
@@ -10895,7 +11505,10 @@
   "tr": "birlikte",
   "en": "together",
   "de": "zusammen",
-  "level": "B2"
+  "level": "B2",
+  "es": "juntos",
+  "fr": "ensemble",
+  "ar": "معا"
  },
  {
   "tr": "konuşma",
@@ -10929,7 +11542,10 @@
   "tr": "bin",
   "en": "thousand",
   "de": "tausend",
-  "level": "B2"
+  "level": "B2",
+  "es": "mil",
+  "fr": "mille",
+  "ar": "ألف"
  },
  {
   "tr": "dizi, seri",
@@ -10981,7 +11597,10 @@
   "tr": "yanıtlamak",
   "en": "respond",
   "de": "antworten",
-  "level": "B2"
+  "level": "B2",
+  "es": "responder",
+  "fr": "répondre",
+  "ar": "يرد"
  },
  {
   "tr": "dan beri",
@@ -11005,7 +11624,10 @@
   "tr": "hatırlamak",
   "en": "remember",
   "de": "erinnern",
-  "level": "B2"
+  "level": "B2",
+  "es": "recordar",
+  "fr": "se souvenir",
+  "ar": "يتذكر"
  },
  {
   "tr": "dur, durmak",
@@ -11048,13 +11670,19 @@
   "tr": "özel, belirli",
   "en": "particular",
   "de": "besondere",
-  "level": "B2"
+  "level": "B2",
+  "es": "particular",
+  "fr": "particulier",
+  "ar": "معين"
  },
  {
   "tr": "milyon",
   "en": "million",
   "de": "Million",
-  "level": "B2"
+  "level": "B2",
+  "es": "millón",
+  "fr": "million",
+  "ar": "مليون"
  },
  {
   "tr": "göstermek",
@@ -11088,7 +11716,10 @@
   "tr": "güvenlik",
   "en": "security",
   "de": "Sicherheit",
-  "level": "B2"
+  "level": "B2",
+  "es": "seguridad",
+  "fr": "sécurité",
+  "ar": "أمن"
  },
  {
   "tr": "meli, malı",
@@ -11103,7 +11734,10 @@
   "tr": "bölüm, kesit",
   "en": "section",
   "de": "Abschnitt",
-  "level": "B2"
+  "level": "B2",
+  "es": "sección",
+  "fr": "section",
+  "ar": "قسم"
  },
  {
   "tr": "yıllık",
@@ -11182,7 +11816,10 @@
   "tr": "özellikle",
   "en": "particularly",
   "de": "insbesondere",
-  "level": "B2"
+  "level": "B2",
+  "es": "particularmente",
+  "fr": "particulièrement",
+  "ar": "على وجه الخصوص"
  },
  {
   "tr": "avlu",
@@ -11197,7 +11834,10 @@
   "tr": "belki",
   "en": "perhaps",
   "de": "vielleicht",
-  "level": "B2"
+  "level": "B2",
+  "es": "quizás",
+  "fr": "peut-être",
+  "ar": "ربما"
  },
  {
   "tr": "belirsiz, çok anlamlı",
@@ -13605,7 +14245,8 @@
   "de": "Leistung",
   "level": "B2",
   "es": "logro",
-  "fr": "réussite"
+  "fr": "réussite",
+  "ar": "إنجاز"
  },
  {
   "tr": "hırs, hedef",
@@ -13613,7 +14254,8 @@
   "de": "Ehrgeiz",
   "level": "B2",
   "es": "ambición",
-  "fr": "ambition"
+  "fr": "ambition",
+  "ar": "طموح"
  },
  {
   "tr": "varsayım",
@@ -13621,7 +14263,8 @@
   "de": "Annahme",
   "level": "B2",
   "es": "suposición",
-  "fr": "hypothèse"
+  "fr": "hypothèse",
+  "ar": "افتراض"
  },
  {
   "tr": "farkındalık",
@@ -13629,7 +14272,8 @@
   "de": "Bewusstsein",
   "level": "B2",
   "es": "conciencia",
-  "fr": "prise de conscience"
+  "fr": "prise de conscience",
+  "ar": "إدراك"
  },
  {
   "tr": "kapasite",
@@ -13637,7 +14281,8 @@
   "de": "Kapazität",
   "level": "B2",
   "es": "capacidad",
-  "fr": "capacité"
+  "fr": "capacité",
+  "ar": "سعة"
  },
  {
   "tr": "zıtlık, karşıtlık",
@@ -13645,7 +14290,8 @@
   "de": "Kontrast",
   "level": "B2",
   "es": "contraste",
-  "fr": "contraste"
+  "fr": "contraste",
+  "ar": "تباين"
  },
  {
   "tr": "talep",
@@ -13653,7 +14299,8 @@
   "de": "Nachfrage",
   "level": "B2",
   "es": "demanda",
-  "fr": "demande"
+  "fr": "demande",
+  "ar": "طلب"
  },
  {
   "tr": "çeşitlilik",
@@ -13661,7 +14308,8 @@
   "de": "Vielfalt",
   "level": "B2",
   "es": "diversidad",
-  "fr": "diversité"
+  "fr": "diversité",
+  "ar": "تنوع"
  },
  {
   "tr": "verimlilik",
@@ -13669,7 +14317,8 @@
   "de": "Effizienz",
   "level": "B2",
   "es": "eficiencia",
-  "fr": "efficacité"
+  "fr": "efficacité",
+  "ar": "كفاءة"
  },
  {
   "tr": "vurgu",
@@ -13677,7 +14326,8 @@
   "de": "Betonung",
   "level": "B2",
   "es": "énfasis",
-  "fr": "accent"
+  "fr": "accent",
+  "ar": "تأكيد"
  },
  {
   "tr": "değerlendirme",
@@ -13685,7 +14335,8 @@
   "de": "Bewertung",
   "level": "B2",
   "es": "evaluación",
-  "fr": "évaluation"
+  "fr": "évaluation",
+  "ar": "تقييم"
  },
  {
   "tr": "gider, masraf",
@@ -13693,7 +14344,8 @@
   "de": "Ausgabe",
   "level": "B2",
   "es": "gasto",
-  "fr": "dépense"
+  "fr": "dépense",
+  "ar": "نفقة"
  },
  {
   "tr": "özellik",
@@ -13701,7 +14353,8 @@
   "de": "Merkmal",
   "level": "B2",
   "es": "característica",
-  "fr": "fonctionnalité"
+  "fr": "fonctionnalité",
+  "ar": "ميزة"
  },
  {
   "tr": "çerçeve",
@@ -13709,7 +14362,8 @@
   "de": "Rahmen",
   "level": "B2",
   "es": "marco",
-  "fr": "cadre"
+  "fr": "cadre",
+  "ar": "إطار"
  },
  {
   "tr": "gelişme, iyileşme",
@@ -13717,7 +14371,8 @@
   "de": "Verbesserung",
   "level": "B2",
   "es": "mejora",
-  "fr": "amélioration"
+  "fr": "amélioration",
+  "ar": "تحسن"
  },
  {
   "tr": "bağımsızlık",
@@ -13725,7 +14380,8 @@
   "de": "Unabhängigkeit",
   "level": "B2",
   "es": "independencia",
-  "fr": "indépendance"
+  "fr": "indépendance",
+  "ar": "استقلال"
  },
  {
   "tr": "eksiklik, yokluk",
@@ -13733,7 +14389,8 @@
   "de": "Mangel",
   "level": "B2",
   "es": "falta",
-  "fr": "manque"
+  "fr": "manque",
+  "ar": "نقص"
  },
  {
   "tr": "azınlık",
@@ -13741,7 +14398,8 @@
   "de": "Minderheit",
   "level": "B2",
   "es": "minoría",
-  "fr": "minorité"
+  "fr": "minorité",
+  "ar": "أقلية"
  },
  {
   "tr": "motivasyon",
@@ -13749,7 +14407,8 @@
   "de": "Motivation",
   "level": "B2",
   "es": "motivación",
-  "fr": "motivation"
+  "fr": "motivation",
+  "ar": "دافع"
  },
  {
   "tr": "öncelik",
@@ -13757,7 +14416,8 @@
   "de": "Priorität",
   "level": "B2",
   "es": "prioridad",
-  "fr": "priorité"
+  "fr": "priorité",
+  "ar": "أولوية"
  },
  {
   "tr": "öneri, teklif",
@@ -13765,7 +14425,8 @@
   "de": "Vorschlag",
   "level": "B2",
   "es": "propuesta",
-  "fr": "proposition"
+  "fr": "proposition",
+  "ar": "اقتراح"
  },
  {
   "tr": "itibar",
@@ -13773,7 +14434,8 @@
   "de": "Ruf",
   "level": "B2",
   "es": "reputación",
-  "fr": "réputation"
+  "fr": "réputation",
+  "ar": "سمعة"
  },
  {
   "tr": "gereklilik, şart",
@@ -13781,7 +14443,8 @@
   "de": "Anforderung",
   "level": "B2",
   "es": "requisito",
-  "fr": "exigence"
+  "fr": "exigence",
+  "ar": "متطلب"
  },
  {
   "tr": "eğilim",
@@ -13789,7 +14452,8 @@
   "de": "Tendenz",
   "level": "B2",
   "es": "tendencia",
-  "fr": "tendance"
+  "fr": "tendance",
+  "ar": "ميل"
  },
  {
   "tr": "gerilim",
@@ -13797,7 +14461,8 @@
   "de": "Spannung",
   "level": "B2",
   "es": "tensión",
-  "fr": "tension"
+  "fr": "tension",
+  "ar": "توتر"
  },
  {
   "tr": "eğilim, trend",
@@ -13805,7 +14470,8 @@
   "de": "Trend",
   "level": "B2",
   "es": "tendencia",
-  "fr": "tendance"
+  "fr": "tendance",
+  "ar": "توجه"
  },
  {
   "tr": "başarmak",
@@ -13813,7 +14479,8 @@
   "de": "erreichen",
   "level": "B2",
   "es": "lograr",
-  "fr": "accomplir"
+  "fr": "accomplir",
+  "ar": "يحقق"
  },
  {
   "tr": "onaylamak",
@@ -13821,7 +14488,8 @@
   "de": "genehmigen",
   "level": "B2",
   "es": "aprobar",
-  "fr": "approuver"
+  "fr": "approuver",
+  "ar": "يوافق على"
  },
  {
   "tr": "çekmek",
@@ -13829,7 +14497,8 @@
   "de": "anziehen",
   "level": "B2",
   "es": "atraer",
-  "fr": "attirer"
+  "fr": "attirer",
+  "ar": "يجذب"
  },
  {
   "tr": "odaklanmak",
@@ -13837,7 +14506,8 @@
   "de": "sich konzentrieren",
   "level": "B2",
   "es": "concentrarse",
-  "fr": "se concentrer"
+  "fr": "se concentrer",
+  "ar": "يركز"
  },
  {
   "tr": "göstermek, kanıtlamak",
@@ -13845,7 +14515,8 @@
   "de": "zeigen",
   "level": "B2",
   "es": "demostrar",
-  "fr": "démontrer"
+  "fr": "démontrer",
+  "ar": "يثبت عمليا"
  },
  {
   "tr": "belirlemek",
@@ -13853,7 +14524,8 @@
   "de": "bestimmen",
   "level": "B2",
   "es": "determinar",
-  "fr": "déterminer"
+  "fr": "déterminer",
+  "ar": "يعين بدقة"
  },
  {
   "tr": "vurgulamak",
@@ -13861,7 +14533,8 @@
   "de": "betonen",
   "level": "B2",
   "es": "destacar",
-  "fr": "souligner"
+  "fr": "souligner",
+  "ar": "يشدد على"
  },
  {
   "tr": "kurmak",
@@ -13869,7 +14542,8 @@
   "de": "gründen",
   "level": "B2",
   "es": "fundar",
-  "fr": "fonder"
+  "fr": "fonder",
+  "ar": "ينشئ"
  },
  {
   "tr": "tahmin etmek",
@@ -13877,7 +14551,8 @@
   "de": "schätzen",
   "level": "B2",
   "es": "estimar",
-  "fr": "estimer"
+  "fr": "estimer",
+  "ar": "يقدر"
  },
  {
   "tr": "başlatmak, piyasaya sürmek",
@@ -13885,7 +14560,8 @@
   "de": "einführen",
   "level": "B2",
   "es": "lanzar",
-  "fr": "lancer"
+  "fr": "lancer",
+  "ar": "يطلق"
  },
  {
   "tr": "katılmak",
@@ -13893,7 +14569,8 @@
   "de": "teilnehmen",
   "level": "B2",
   "es": "participar",
-  "fr": "participer"
+  "fr": "participer",
+  "ar": "يشارك"
  },
  {
   "tr": "düzenlemek, denetlemek",
@@ -13901,7 +14578,8 @@
   "de": "regeln",
   "level": "B2",
   "es": "regular",
-  "fr": "réglementer"
+  "fr": "réglementer",
+  "ar": "ينظم"
  },
  {
   "tr": "değiştirmek, yerine koymak",
@@ -13909,7 +14587,8 @@
   "de": "ersetzen",
   "level": "B2",
   "es": "reemplazar",
-  "fr": "remplacer"
+  "fr": "remplacer",
+  "ar": "يحل محل"
  },
  {
   "tr": "çözmek",
@@ -13917,7 +14596,8 @@
   "de": "beilegen",
   "level": "B2",
   "es": "resolver",
-  "fr": "résoudre"
+  "fr": "résoudre",
+  "ar": "يفض"
  },
  {
   "tr": "ortaya çıkarmak",
@@ -13925,7 +14605,8 @@
   "de": "enthüllen",
   "level": "B2",
   "es": "revelar",
-  "fr": "révéler"
+  "fr": "révéler",
+  "ar": "يكشف النقاب"
  },
  {
   "tr": "hayatta kalmak",
@@ -13933,7 +14614,8 @@
   "de": "überleben",
   "level": "B2",
   "es": "sobrevivir",
-  "fr": "survivre"
+  "fr": "survivre",
+  "ar": "ينجو"
  },
  {
   "tr": "ele almak, üstesinden gelmek",
@@ -13941,7 +14623,8 @@
   "de": "angehen",
   "level": "B2",
   "es": "abordar",
-  "fr": "s'attaquer à"
+  "fr": "s'attaquer à",
+  "ar": "يعالج مشكلة"
  },
  {
   "tr": "sorumlu, hesap verebilir",
@@ -27763,701 +28446,1043 @@
   "tr": "doğruluk",
   "en": "accuracy",
   "de": "Genauigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "precisión",
+  "fr": "exactitude",
+  "ar": "دقة"
  },
  {
   "tr": "tanıdık",
   "en": "acquaintance",
   "de": "Bekannter",
-  "level": "B2"
+  "level": "B2",
+  "es": "conocido",
+  "fr": "connaissance (personne)",
+  "ar": "أحد المعارف"
  },
  {
   "tr": "ayarlama, uyum",
   "en": "adjustment",
   "de": "Anpassung",
-  "level": "B2"
+  "level": "B2",
+  "es": "ajuste",
+  "fr": "ajustement",
+  "ar": "تعديل"
  },
  {
   "tr": "hayranlık",
   "en": "admiration",
   "de": "Bewunderung",
-  "level": "B2"
+  "level": "B2",
+  "es": "admiración",
+  "fr": "admiration",
+  "ar": "إعجاب"
  },
  {
   "tr": "avantaj",
   "en": "advantage",
   "de": "Vorteil",
-  "level": "B2"
+  "level": "B2",
+  "es": "ventaja",
+  "fr": "avantage",
+  "ar": "أفضلية"
  },
  {
   "tr": "macera",
   "en": "adventure",
   "de": "Abenteuer",
-  "level": "B2"
+  "level": "B2",
+  "es": "aventura",
+  "fr": "aventure",
+  "ar": "مغامرة"
  },
  {
   "tr": "ittifak",
   "en": "alliance",
   "de": "Bündnis",
-  "level": "B2"
+  "level": "B2",
+  "es": "alianza",
+  "fr": "alliance",
+  "ar": "تحالف"
  },
  {
   "tr": "büyükelçi",
   "en": "ambassador",
   "de": "Botschafter",
-  "level": "B2"
+  "level": "B2",
+  "es": "embajador",
+  "fr": "ambassadeur",
+  "ar": "سفير"
  },
  {
   "tr": "kaygı, endişe",
   "en": "anxiety",
   "de": "Angst",
-  "level": "B2"
+  "level": "B2",
+  "es": "ansiedad",
+  "fr": "anxiété",
+  "ar": "قلق"
  },
  {
   "tr": "çekicilik, itiraz",
   "en": "appeal",
   "de": "Reiz",
-  "level": "B2"
+  "level": "B2",
+  "es": "atractivo, apelación",
+  "fr": "attrait, appel",
+  "ar": "جاذبية، استئناف"
  },
  {
   "tr": "görünüm, görünüş",
   "en": "appearance",
   "de": "Aussehen",
-  "level": "B2"
+  "level": "B2",
+  "es": "apariencia",
+  "fr": "apparence",
+  "ar": "مظهر"
  },
  {
   "tr": "iştah",
   "en": "appetite",
   "de": "Appetit",
-  "level": "B2"
+  "level": "B2",
+  "es": "apetito",
+  "fr": "appétit",
+  "ar": "شهية"
  },
  {
   "tr": "başvuru sahibi",
   "en": "applicant",
   "de": "Bewerber",
-  "level": "B2"
+  "level": "B2",
+  "es": "solicitante",
+  "fr": "candidat",
+  "ar": "مقدم الطلب"
  },
  {
   "tr": "mimar",
   "en": "architect",
   "de": "Architekt",
-  "level": "B2"
+  "level": "B2",
+  "es": "arquitecto",
+  "fr": "architecte",
+  "ar": "مهندس معماري"
  },
  {
   "tr": "tartışma, argüman",
   "en": "argument",
   "de": "Streit",
-  "level": "B2"
+  "level": "B2",
+  "es": "argumento",
+  "fr": "argument",
+  "ar": "حجة"
  },
  {
   "tr": "düzenleme, hazırlık",
   "en": "arrangement",
   "de": "Vereinbarung",
-  "level": "B2"
+  "level": "B2",
+  "es": "arreglo",
+  "fr": "arrangement",
+  "ar": "ترتيب"
  },
  {
   "tr": "toplantı, meclis",
   "en": "assembly",
   "de": "Versammlung",
-  "level": "B2"
+  "level": "B2",
+  "es": "asamblea",
+  "fr": "assemblée",
+  "ar": "جمعية"
  },
  {
   "tr": "ödev, görev",
   "en": "assignment",
   "de": "Aufgabe",
-  "level": "B2"
+  "level": "B2",
+  "es": "tarea asignada",
+  "fr": "devoir",
+  "ar": "واجب مكلف"
  },
  {
   "tr": "yardım",
   "en": "assistance",
   "de": "Hilfe",
-  "level": "B2"
+  "level": "B2",
+  "es": "asistencia",
+  "fr": "assistance",
+  "ar": "مساعدة"
  },
  {
   "tr": "ek, bağlılık",
   "en": "attachment",
   "de": "Anhang",
-  "level": "B2"
+  "level": "B2",
+  "es": "adjunto, apego",
+  "fr": "pièce jointe, attachement",
+  "ar": "مرفق، تعلق"
  },
  {
   "tr": "denge",
   "en": "balance",
   "de": "Gleichgewicht",
-  "level": "B2"
+  "level": "B2",
+  "es": "equilibrio",
+  "fr": "équilibre",
+  "ar": "توازن"
  },
  {
   "tr": "engel, bariyer",
   "en": "barrier",
   "de": "Hindernis",
-  "level": "B2"
+  "level": "B2",
+  "es": "barrera",
+  "fr": "barrière",
+  "ar": "حاجز"
  },
  {
   "tr": "temel, esas",
   "en": "basis",
   "de": "Grundlage",
-  "level": "B2"
+  "level": "B2",
+  "es": "base",
+  "fr": "base",
+  "ar": "أساس"
  },
  {
   "tr": "inanç",
   "en": "belief",
   "de": "Glaube",
-  "level": "B2"
+  "level": "B2",
+  "es": "creencia",
+  "fr": "croyance",
+  "ar": "معتقد"
  },
  {
   "tr": "ikramiye, bonus",
   "en": "bonus",
   "de": "Bonus",
-  "level": "B2"
+  "level": "B2",
+  "es": "bonificación",
+  "fr": "prime",
+  "ar": "مكافأة"
  },
  {
   "tr": "marka",
   "en": "brand",
   "de": "Marke",
-  "level": "B2"
+  "level": "B2",
+  "es": "marca",
+  "fr": "marque",
+  "ar": "علامة تجارية"
  },
  {
   "tr": "bozulma, çöküş",
   "en": "breakdown",
   "de": "Panne",
-  "level": "B2"
+  "level": "B2",
+  "es": "avería, colapso",
+  "fr": "panne, effondrement",
+  "ar": "تعطل، انهيار"
  },
  {
   "tr": "yayın",
   "en": "broadcast",
   "de": "Sendung",
-  "level": "B2"
+  "level": "B2",
+  "es": "emisión",
+  "fr": "diffusion",
+  "ar": "بث"
  },
  {
   "tr": "demet, grup",
   "en": "bunch",
   "de": "Bund",
-  "level": "B2"
+  "level": "B2",
+  "es": "manojo",
+  "fr": "botte",
+  "ar": "حزمة"
  },
  {
   "tr": "katalog",
   "en": "catalog",
   "de": "Katalog",
-  "level": "B2"
+  "level": "B2",
+  "es": "catálogo",
+  "fr": "catalogue",
+  "ar": "كتالوج"
  },
  {
   "tr": "kutlama",
   "en": "celebration",
   "de": "Feier",
-  "level": "B2"
+  "level": "B2",
+  "es": "celebración",
+  "fr": "célébration",
+  "ar": "احتفال"
  },
  {
   "tr": "başkan",
   "en": "chairman",
   "de": "Vorsitzender",
-  "level": "B2"
+  "level": "B2",
+  "es": "presidente de junta",
+  "fr": "président de séance",
+  "ar": "رئيس المجلس"
  },
  {
   "tr": "şampiyon",
   "en": "champion",
   "de": "Meister",
   "level": "B2",
-  "emoji": "🏆"
+  "emoji": "🏆",
+  "es": "campeón",
+  "fr": "champion",
+  "ar": "بطل"
  },
  {
   "tr": "kanal",
   "en": "channel",
   "de": "Kanal",
   "level": "B2",
-  "emoji": "📺"
+  "emoji": "📺",
+  "es": "canal",
+  "fr": "chaîne",
+  "ar": "قناة"
  },
  {
   "tr": "bölüm",
   "en": "chapter",
   "de": "Kapitel",
   "level": "B2",
-  "emoji": "📖"
+  "emoji": "📖",
+  "es": "capítulo",
+  "fr": "chapitre",
+  "ar": "فصل"
  },
  {
   "tr": "özellik, belirgin nitelik",
   "en": "characteristic",
   "de": "Merkmal",
-  "level": "B2"
+  "level": "B2",
+  "es": "característica",
+  "fr": "caractéristique",
+  "ar": "خاصية"
  },
  {
   "tr": "hayır kurumu, yardım",
   "en": "charity",
   "de": "Wohltätigkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "organización benéfica",
+  "fr": "œuvre de charité",
+  "ar": "جمعية خيرية"
  },
  {
   "tr": "kimyasal",
   "en": "chemical",
   "de": "Chemikalie",
   "level": "B2",
-  "emoji": "🧪"
+  "emoji": "🧪",
+  "es": "químico",
+  "fr": "chimique",
+  "ar": "كيميائي"
  },
  {
   "tr": "klasik",
   "en": "classic",
   "de": "Klassiker",
-  "level": "B2"
+  "level": "B2",
+  "es": "clásico",
+  "fr": "classique",
+  "ar": "كلاسيكي"
  },
  {
   "tr": "ipucu",
   "en": "clue",
   "de": "Hinweis",
   "level": "B2",
-  "emoji": "🔎"
+  "emoji": "🔎",
+  "es": "pista",
+  "fr": "indice",
+  "ar": "تلميح"
  },
  {
   "tr": "çarpışma",
   "en": "collision",
   "de": "Kollision",
-  "level": "B2"
+  "level": "B2",
+  "es": "colisión",
+  "fr": "collision",
+  "ar": "اصطدام"
  },
  {
   "tr": "kombinasyon",
   "en": "combination",
   "de": "Kombination",
-  "level": "B2"
+  "level": "B2",
+  "es": "combinación",
+  "fr": "combinaison",
+  "ar": "توليفة"
  },
  {
   "tr": "rahatlık",
   "en": "comfort",
   "de": "Komfort",
-  "level": "B2"
+  "level": "B2",
+  "es": "comodidad",
+  "fr": "confort",
+  "ar": "راحة"
  },
  {
   "tr": "komut, emir",
   "en": "command",
   "de": "Befehl",
-  "level": "B2"
+  "level": "B2",
+  "es": "orden, comando",
+  "fr": "commande",
+  "ar": "أمر"
  },
  {
   "tr": "yorum",
   "en": "comment",
   "de": "Kommentar",
-  "level": "B2"
+  "level": "B2",
+  "es": "comentario",
+  "fr": "commentaire",
+  "ar": "تعليق"
  },
  {
   "tr": "taahhüt, bağlılık",
   "en": "commitment",
   "de": "Verpflichtung",
-  "level": "B2"
+  "level": "B2",
+  "es": "compromiso",
+  "fr": "engagement",
+  "ar": "التزام"
  },
  {
   "tr": "komite",
   "en": "committee",
   "de": "Ausschuss",
-  "level": "B2"
+  "level": "B2",
+  "es": "comité",
+  "fr": "comité",
+  "ar": "لجنة"
  },
  {
   "tr": "iletişim",
   "en": "communication",
   "de": "Kommunikation",
-  "level": "B2"
+  "level": "B2",
+  "es": "comunicación",
+  "fr": "communication",
+  "ar": "تواصل"
  },
  {
   "tr": "yoldaş, arkadaş",
   "en": "companion",
   "de": "Begleiter",
-  "level": "B2"
+  "level": "B2",
+  "es": "acompañante",
+  "fr": "compagnon",
+  "ar": "رفيق"
  },
  {
   "tr": "karşılaştırma",
   "en": "comparison",
   "de": "Vergleich",
-  "level": "B2"
+  "level": "B2",
+  "es": "comparación",
+  "fr": "comparaison",
+  "ar": "مقارنة"
  },
  {
   "tr": "konsantrasyon",
   "en": "concentration",
   "de": "Konzentration",
-  "level": "B2"
+  "level": "B2",
+  "es": "concentración",
+  "fr": "concentration",
+  "ar": "تركيز"
  },
  {
   "tr": "sonuç",
   "en": "conclusion",
   "de": "Schlussfolgerung",
-  "level": "B2"
+  "level": "B2",
+  "es": "conclusión",
+  "fr": "conclusion",
+  "ar": "خلاصة"
  },
  {
   "tr": "itiraf",
   "en": "confession",
   "de": "Geständnis",
-  "level": "B2"
+  "level": "B2",
+  "es": "confesión",
+  "fr": "aveu",
+  "ar": "اعتراف"
  },
  {
   "tr": "vicdan",
   "en": "conscience",
   "de": "Gewissen",
-  "level": "B2"
+  "level": "B2",
+  "es": "conciencia moral",
+  "fr": "conscience",
+  "ar": "ضمير"
  },
  {
   "tr": "inşaat",
   "en": "construction",
   "de": "Bau",
-  "level": "B2"
+  "level": "B2",
+  "es": "construcción",
+  "fr": "construction",
+  "ar": "بناء"
  },
  {
   "tr": "danışman",
   "en": "consultant",
   "de": "Berater",
-  "level": "B2"
+  "level": "B2",
+  "es": "consultor",
+  "fr": "consultant",
+  "ar": "مستشار"
  },
  {
   "tr": "içerik",
   "en": "content",
   "de": "Inhalt",
-  "level": "B2"
+  "level": "B2",
+  "es": "contenido",
+  "fr": "contenu",
+  "ar": "محتوى"
  },
  {
   "tr": "katkı",
   "en": "contribution",
   "de": "Beitrag",
-  "level": "B2"
+  "level": "B2",
+  "es": "contribución",
+  "fr": "contribution",
+  "ar": "إسهام"
  },
  {
   "tr": "kolaylık",
   "en": "convenience",
   "de": "Bequemlichkeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "conveniencia",
+  "fr": "commodité",
+  "ar": "ملاءمة"
  },
  {
   "tr": "konuşma, sohbet",
   "en": "conversation",
   "de": "Gespräch",
-  "level": "B2"
+  "level": "B2",
+  "es": "conversación",
+  "fr": "conversation",
+  "ar": "محادثة"
  },
  {
   "tr": "iş birliği",
   "en": "cooperation",
   "de": "Zusammenarbeit",
-  "level": "B2"
+  "level": "B2",
+  "es": "cooperación",
+  "fr": "coopération",
+  "ar": "تعاون"
  },
  {
   "tr": "şirket, kurum",
   "en": "corporation",
   "de": "Konzern",
-  "level": "B2"
+  "level": "B2",
+  "es": "corporación",
+  "fr": "société",
+  "ar": "شركة كبرى"
  },
  {
   "tr": "düzeltme",
   "en": "correction",
   "de": "Korrektur",
-  "level": "B2"
+  "level": "B2",
+  "es": "corrección",
+  "fr": "correction",
+  "ar": "تصحيح"
  },
  {
   "tr": "yolsuzluk",
   "en": "corruption",
   "de": "Korruption",
-  "level": "B2"
+  "level": "B2",
+  "es": "corrupción",
+  "fr": "corruption",
+  "ar": "فساد"
  },
  {
   "tr": "yaratık, canlı",
   "en": "creature",
   "de": "Geschöpf",
   "level": "B2",
-  "emoji": "👾"
+  "emoji": "👾",
+  "es": "criatura",
+  "fr": "créature",
+  "ar": "مخلوق"
  },
  {
   "tr": "kredi, itibar",
   "en": "credit",
   "de": "Kredit",
-  "level": "B2"
+  "level": "B2",
+  "es": "crédito",
+  "fr": "crédit",
+  "ar": "ائتمان"
  },
  {
   "tr": "kriz",
   "en": "crisis",
   "de": "Krise",
-  "level": "B2"
+  "level": "B2",
+  "es": "crisis",
+  "fr": "crise",
+  "ar": "أزمة"
  },
  {
   "tr": "eleştiri",
   "en": "criticism",
   "de": "Kritik",
-  "level": "B2"
+  "level": "B2",
+  "es": "crítica",
+  "fr": "critique",
+  "ar": "نقد"
  },
  {
   "tr": "ürün, mahsul",
   "en": "crop",
   "de": "Ernte",
   "level": "B2",
-  "emoji": "🌾"
+  "emoji": "🌾",
+  "es": "cultivo",
+  "fr": "culture (agricole)",
+  "ar": "محصول"
  },
  {
   "tr": "beyan, bildiri",
   "en": "declaration",
   "de": "Erklärung",
-  "level": "B2"
+  "level": "B2",
+  "es": "declaración",
+  "fr": "déclaration",
+  "ar": "إعلان رسمي"
  },
  {
   "tr": "dekorasyon, süs",
   "en": "decoration",
   "de": "Dekoration",
-  "level": "B2"
+  "level": "B2",
+  "es": "decoración",
+  "fr": "décoration",
+  "ar": "زينة"
  },
  {
   "tr": "azalma",
   "en": "decrease",
   "de": "Rückgang",
-  "level": "B2"
+  "level": "B2",
+  "es": "disminución",
+  "fr": "diminution",
+  "ar": "انخفاض"
  },
  {
   "tr": "tanım",
   "en": "definition",
   "de": "Definition",
-  "level": "B2"
+  "level": "B2",
+  "es": "definición",
+  "fr": "définition",
+  "ar": "تعريف"
  },
  {
   "tr": "gecikme",
   "en": "delay",
   "de": "Verspätung",
-  "level": "B2"
+  "level": "B2",
+  "es": "retraso",
+  "fr": "retard",
+  "ar": "تأخير"
  },
  {
   "tr": "teslimat",
   "en": "delivery",
   "de": "Lieferung",
   "level": "B2",
-  "emoji": "📦"
+  "emoji": "📦",
+  "es": "entrega",
+  "fr": "livraison",
+  "ar": "توصيل"
  },
  {
   "tr": "demokrasi",
   "en": "democracy",
   "de": "Demokratie",
-  "level": "B2"
+  "level": "B2",
+  "es": "democracia",
+  "fr": "démocratie",
+  "ar": "ديمقراطية"
  },
  {
   "tr": "bölüm, departman",
   "en": "department",
   "de": "Abteilung",
-  "level": "B2"
+  "level": "B2",
+  "es": "departamento",
+  "fr": "département",
+  "ar": "دائرة"
  },
  {
   "tr": "kalkış",
   "en": "departure",
   "de": "Abfahrt",
-  "level": "B2"
+  "level": "B2",
+  "es": "salida",
+  "fr": "départ",
+  "ar": "مغادرة"
  },
  {
   "tr": "tanım, betimleme",
   "en": "description",
   "de": "Beschreibung",
-  "level": "B2"
+  "level": "B2",
+  "es": "descripción",
+  "fr": "description",
+  "ar": "وصف"
  },
  {
   "tr": "arzu, istek",
   "en": "desire",
   "de": "Wunsch",
-  "level": "B2"
+  "level": "B2",
+  "es": "deseo",
+  "fr": "désir",
+  "ar": "رغبة"
  },
  {
   "tr": "yıkım",
   "en": "destruction",
   "de": "Zerstörung",
-  "level": "B2"
+  "level": "B2",
+  "es": "destrucción",
+  "fr": "destruction",
+  "ar": "دمار"
  },
  {
   "tr": "kararlılık",
   "en": "determination",
   "de": "Entschlossenheit",
-  "level": "B2"
+  "level": "B2",
+  "es": "determinación",
+  "fr": "détermination",
+  "ar": "عزيمة"
  },
  {
   "tr": "diyalog",
   "en": "dialogue",
   "de": "Dialog",
-  "level": "B2"
+  "level": "B2",
+  "es": "diálogo",
+  "fr": "dialogue",
+  "ar": "حوار"
  },
  {
   "tr": "onur, saygınlık",
   "en": "dignity",
   "de": "Würde",
-  "level": "B2"
+  "level": "B2",
+  "es": "dignidad",
+  "fr": "dignité",
+  "ar": "كرامة"
  },
  {
   "tr": "diploma",
   "en": "diploma",
   "de": "Diplom",
   "level": "B2",
-  "emoji": "🎓"
+  "emoji": "🎓",
+  "es": "diploma",
+  "fr": "diplôme",
+  "ar": "دبلوم"
  },
  {
   "tr": "indirim",
   "en": "discount",
   "de": "Rabatt",
   "level": "B2",
-  "emoji": "🏷️"
+  "emoji": "🏷️",
+  "es": "descuento",
+  "fr": "remise",
+  "ar": "خصم"
  },
  {
   "tr": "mesafe",
   "en": "distance",
   "de": "Entfernung",
-  "level": "B2"
+  "level": "B2",
+  "es": "distancia",
+  "fr": "distance",
+  "ar": "مسافة"
  },
  {
   "tr": "dağıtım",
   "en": "distribution",
   "de": "Verteilung",
-  "level": "B2"
+  "level": "B2",
+  "es": "distribución",
+  "fr": "distribution",
+  "ar": "توزيع"
  },
  {
   "tr": "bölge, semt",
   "en": "district",
   "de": "Bezirk",
-  "level": "B2"
+  "level": "B2",
+  "es": "distrito",
+  "fr": "district",
+  "ar": "حي إداري"
  },
  {
   "tr": "belge",
   "en": "document",
   "de": "Dokument",
   "level": "B2",
-  "emoji": "📄"
+  "emoji": "📄",
+  "es": "documento",
+  "fr": "document",
+  "ar": "وثيقة"
  },
  {
   "tr": "drama, dizi",
   "en": "drama",
   "de": "Drama",
   "level": "B2",
-  "emoji": "🎭"
+  "emoji": "🎭",
+  "es": "drama",
+  "fr": "drame",
+  "ar": "دراما"
  },
  {
   "tr": "görev",
   "en": "duty",
   "de": "Pflicht",
-  "level": "B2"
+  "level": "B2",
+  "es": "deber",
+  "fr": "devoir",
+  "ar": "واجب"
  },
  {
   "tr": "editör",
   "en": "editor",
   "de": "Redakteur",
   "level": "B2",
-  "emoji": "📝"
+  "emoji": "📝",
+  "es": "editor",
+  "fr": "rédacteur",
+  "ar": "محرر"
  },
  {
   "tr": "duygu",
   "en": "emotion",
   "de": "Emotion",
-  "level": "B2"
+  "level": "B2",
+  "es": "emoción",
+  "fr": "émotion",
+  "ar": "انفعال"
  },
  {
   "tr": "istihdam, iş",
   "en": "employment",
   "de": "Beschäftigung",
-  "level": "B2"
+  "level": "B2",
+  "es": "empleo",
+  "fr": "emploi",
+  "ar": "توظيف"
  },
  {
   "tr": "düşman",
   "en": "enemy",
   "de": "Feind",
   "level": "B2",
-  "emoji": "👿"
+  "emoji": "👿",
+  "es": "enemigo",
+  "fr": "ennemi",
+  "ar": "عدو"
  },
  {
   "tr": "motor",
   "en": "engine",
   "de": "Motor",
   "level": "B2",
-  "emoji": "🔧"
+  "emoji": "🔧",
+  "es": "motor",
+  "fr": "moteur",
+  "ar": "محرك"
  },
  {
   "tr": "coşku",
   "en": "enthusiasm",
   "de": "Begeisterung",
-  "level": "B2"
+  "level": "B2",
+  "es": "entusiasmo",
+  "fr": "enthousiasme",
+  "ar": "حماس"
  },
  {
   "tr": "giriş",
   "en": "entry",
   "de": "Eintritt",
-  "level": "B2"
+  "level": "B2",
+  "es": "entrada",
+  "fr": "entrée",
+  "ar": "دخول"
  },
  {
   "tr": "hata",
   "en": "error",
   "de": "Fehler",
-  "level": "B2"
+  "level": "B2",
+  "es": "error",
+  "fr": "erreur",
+  "ar": "خطأ"
  },
  {
   "tr": "kompozisyon, deneme",
   "en": "essay",
   "de": "Aufsatz",
   "level": "B2",
-  "emoji": "📝"
+  "emoji": "📝",
+  "es": "ensayo",
+  "fr": "dissertation",
+  "ar": "مقال"
  },
  {
   "tr": "mülk, emlak",
   "en": "estate",
   "de": "Anwesen",
-  "level": "B2"
+  "level": "B2",
+  "es": "finca",
+  "fr": "domaine",
+  "ar": "ضيعة"
  },
  {
   "tr": "sınav, inceleme",
   "en": "examination",
   "de": "Prüfung",
-  "level": "B2"
+  "level": "B2",
+  "es": "examen",
+  "fr": "examen",
+  "ar": "فحص"
  },
  {
   "tr": "istisna",
   "en": "exception",
   "de": "Ausnahme",
-  "level": "B2"
+  "level": "B2",
+  "es": "excepción",
+  "fr": "exception",
+  "ar": "استثناء"
  },
  {
   "tr": "değişim, takas",
   "en": "exchange",
   "de": "Austausch",
-  "level": "B2"
+  "level": "B2",
+  "es": "intercambio",
+  "fr": "échange",
+  "ar": "تبادل"
  },
  {
   "tr": "heyecan",
   "en": "excitement",
   "de": "Aufregung",
-  "level": "B2"
+  "level": "B2",
+  "es": "emoción intensa",
+  "fr": "excitation",
+  "ar": "إثارة"
  },
  {
   "tr": "bahane, mazeret",
   "en": "excuse",
   "de": "Ausrede",
-  "level": "B2"
+  "level": "B2",
+  "es": "excusa",
+  "fr": "excuse",
+  "ar": "عذر"
  },
  {
   "tr": "genişleme",
   "en": "expansion",
   "de": "Erweiterung",
-  "level": "B2"
+  "level": "B2",
+  "es": "expansión",
+  "fr": "expansion",
+  "ar": "توسع"
  },
  {
   "tr": "beklenti",
   "en": "expectation",
   "de": "Erwartung",
-  "level": "B2"
+  "level": "B2",
+  "es": "expectativa",
+  "fr": "attente",
+  "ar": "توقع"
  },
  {
   "tr": "açıklama",
   "en": "explanation",
   "de": "Erklärung",
-  "level": "B2"
+  "level": "B2",
+  "es": "explicación",
+  "fr": "explication",
+  "ar": "شرح"
  },
  {
   "tr": "patlama",
   "en": "explosion",
   "de": "Explosion",
-  "level": "B2"
+  "level": "B2",
+  "es": "explosión",
+  "fr": "explosion",
+  "ar": "انفجار"
  },
  {
   "tr": "maruz kalma",
   "en": "exposure",
   "de": "Belastung",
-  "level": "B2"
+  "level": "B2",
+  "es": "exposición (al riesgo)",
+  "fr": "exposition",
+  "ar": "تعرض"
  },
  {
   "tr": "ifade",
   "en": "expression",
   "de": "Ausdruck",
-  "level": "B2"
+  "level": "B2",
+  "es": "expresión",
+  "fr": "expression",
+  "ar": "تعبير"
  },
  {
   "tr": "uzatma, ek",
   "en": "extension",
   "de": "Verlängerung",
-  "level": "B2"
+  "level": "B2",
+  "es": "extensión",
+  "fr": "extension",
+  "ar": "تمديد"
  },
  {
   "tr": "boyut, ölçü",
