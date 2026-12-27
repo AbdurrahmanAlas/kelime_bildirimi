@@ -13,6 +13,7 @@ import { wordAt } from '../wordPicker';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { langColor } from '../appearance';
 import { ScreenProps } from './types';
+import { openGame } from './Learn';
 import { levelFor, useProgress } from '../progress';
 import { speakAll } from '../speech';
 import { SpeakButton } from '../ui';
@@ -172,15 +173,13 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
           <View style={h.jBar}><View style={[h.jFill, { width: `${goalPct * 100}%` }]} /></View>
         </LinearGradient>
       </Pressable>
-      <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
-        <Pressable onPress={() => goTo('learn')} style={[h.quizCard, { flex: 1, marginBottom: 0 }]}>
-          <Text style={h.quizEmoji}>🔗</Text>
-          <View style={{ flex: 1 }}><Text style={h.quizTitle}>Eşleştir</Text><Text style={h.quizText}>Hızlı oyun</Text></View>
-        </Pressable>
-        <Pressable onPress={() => goTo('quiz')} style={[h.quizCard, { flex: 1, marginBottom: 0 }]}>
-          <Text style={h.quizEmoji}>🎯</Text>
-          <View style={{ flex: 1 }}><Text style={h.quizTitle}>Quiz</Text><Text style={h.quizText}>Kendini dene</Text></View>
-        </Pressable>
+      <View style={h.games}>
+        {([['wheel', '🎡', 'Harf çarkı', 'A\'dan Z\'ye'], ['puzzle', '🧩', 'Bulmaca', 'Kelimeyi bul'], ['match', '🔗', 'Eşleştir', 'Hızlı oyun'], ['quiz', '🎯', 'Quiz', 'Kendini dene']] as const).map(([id, emoji, title, text]) => (
+          <Pressable key={id} onPress={() => { openGame(id); goTo('learn'); }} style={h.gameCard}>
+            <Text style={h.quizEmoji}>{emoji}</Text>
+            <View style={{ flex: 1 }}><Text style={h.quizTitle} numberOfLines={1}>{title}</Text><Text style={h.quizText} numberOfLines={1}>{text}</Text></View>
+          </Pressable>
+        ))}
       </View>
 
       {!realPro && (
@@ -211,6 +210,8 @@ const h = StyleSheet.create({
   jBar: { height: 10, borderRadius: 5, backgroundColor: 'rgba(0,0,0,0.25)', overflow: 'hidden', marginTop: 14 },
   jFill: { height: 10, borderRadius: 5, backgroundColor: '#fff' },
   quizCard: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: 'rgba(255,255,255,0.1)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.22)', borderRadius: 22, padding: 16, marginBottom: 14 },
+  games: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 10, marginBottom: 14 },
+  gameCard: { width: '48.5%', flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: 'rgba(255,255,255,0.1)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.22)', borderRadius: 22, paddingVertical: 14, paddingHorizontal: 12 },
   quizEmoji: { fontSize: 30 },
   quizTitle: { color: '#fff', fontSize: 16, fontWeight: '800' },
   quizText: { color: 'rgba(255,255,255,0.7)', fontSize: 13, marginTop: 2 },

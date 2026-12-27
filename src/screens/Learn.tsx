@@ -17,9 +17,15 @@ import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, up
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
 
+export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle';
+let nextMode: GameMode = 'wheel';
+/** Başka bir sekmeden belli bir oyunu açmak için: önce bunu çağır, sonra Öğren sekmesine geç. */
+export const openGame = (m: GameMode) => { nextMode = m; };
+
 /** "Öğren" sekmesi: Kartlar (çevir ve tekrar et) ve Quiz (sınav). */
 export function Learn(props: ScreenProps) {
-  const [mode, setMode] = useState<'wheel' | 'match' | 'quiz' | 'puzzle'>('wheel');
+  const [mode, setMode] = useState<GameMode>(nextMode);
+  useEffect(() => { nextMode = 'wheel'; }, []);
   const [duel, setDuel] = useState(false);
   const [playing, setPlaying] = useState(false);
   if (duel) return <ChallengeScreen {...props} onBack={() => setDuel(false)} />;
