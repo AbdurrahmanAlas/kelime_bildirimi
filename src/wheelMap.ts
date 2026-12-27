@@ -5,7 +5,7 @@ import { WQ } from './wheel';
 // Bölüm haritası: her bölüm 10 soruluk kısa bir çark. Geçince sonraki açılır, süre gittikçe kısalır.
 export const CHAPTERS = 60;
 export const CHAPTER_SIZE = 10;
-export const CHAPTERS_FREE_PER_DAY = 5; // ücretsiz günlük bölüm hakkı (reklamla +1)
+export const CHAPTERS_FREE_PER_DAY = 5; // ücretsiz günlük bölüm hakkı (reklamla +2)
 
 export const chapterSec = (n: number): number => (n <= 5 ? 10 : n <= 10 ? 7 : n <= 20 ? 5 : 3);
 export const chapterLevel = (n: number): Level => (['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as Level[])[Math.min(5, Math.floor((n - 1) / 10))];
@@ -54,5 +54,5 @@ export async function saveChapter(lang: string, n: number, stars: number, now = 
 }
 export async function grantChapterExtra() {
   const s = await loadMap();
-  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 1) })); } catch {}
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 2) })); } catch {}
 }

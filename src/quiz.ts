@@ -117,10 +117,10 @@ export async function saveRound(wrongWords: string[], rightWords: string[], corr
   return next;
 }
 
-/** Ödüllü reklam izlenince bugünkü sayaçtan 1 düşer (= +1 tur). */
+/** Ödüllü reklam izlenince bugünkü sayaçtan 2 düşer (= +2 tur). */
 export async function grantQuizExtra() {
   const s = await loadQuiz();
-  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 1) })); } catch {}
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 2) })); } catch {}
 }
 export const roundsLeft = (s: QuizStats, pro: boolean): number => (pro ? 99 : Math.max(0, FREE_ROUNDS_PER_DAY - s.today));
 

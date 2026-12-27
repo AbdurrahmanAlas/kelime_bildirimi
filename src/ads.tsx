@@ -156,7 +156,7 @@ export function afterGame(pro: boolean): Promise<void> {
 }
 const preloadInterstitialLater = () => { if (gamesSince >= EVERY_N_GAMES - 1) preloadInterstitial(); };
 
-/** Günlük hak bitince: "Reklam izle, +1 hak". Kullanıcı isteyerek izler, zorlanmaz. */
+/** Günlük hak bitince: "Reklam izle, +2 hak". Kullanıcı isteyerek izler, zorlanmaz. */
 export function ExtraPlayButton({ onGrant, accent, label }: { onGrant: () => void | Promise<void>; accent: string; label?: string }) {
   const [busy, setBusy] = useState(false);
   const go = async () => {
@@ -169,7 +169,7 @@ export function ExtraPlayButton({ onGrant, accent, label }: { onGrant: () => voi
   };
   return (
     <Pressable onPress={go} disabled={busy} style={{ borderRadius: 18, paddingVertical: 15, alignItems: 'center', borderWidth: 2, borderColor: accent, backgroundColor: 'rgba(255,255,255,0.06)', opacity: busy ? 0.6 : 1 }}>
-      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? 'Reklam yükleniyor…' : label ?? '▶️ Kısa reklam izle, +1 hak kazan'}</Text>
+      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? 'Reklam yükleniyor…' : label ?? '▶️ Kısa reklam izle, +2 hak kazan'}</Text>
     </Pressable>
   );
 }
