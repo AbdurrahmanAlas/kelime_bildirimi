@@ -71036,205 +71036,307 @@
   "tr": "alışmak (iklime)",
   "en": "acclimate",
   "de": "sich akklimatisieren",
-  "level": "C2"
+  "level": "C2",
+  "es": "aclimatarse",
+  "fr": "s'acclimater",
+  "ar": "يعتاد المناخ"
  },
  {
   "tr": "hırçın düşmanlık",
   "en": "acrimony",
   "de": "Bitterkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "acritud",
+  "fr": "aigreur",
+  "ar": "مرارة وضغينة"
  },
  {
   "tr": "dert",
   "en": "affliction",
   "de": "Leiden",
-  "level": "C2"
+  "level": "C2",
+  "es": "aflicción",
+  "fr": "affliction",
+  "ar": "غم وابتلاء"
  },
  {
   "tr": "atfetmek",
   "en": "ascribe",
   "de": "zuschreiben",
-  "level": "C2"
+  "level": "C2",
+  "es": "atribuir",
+  "fr": "imputer",
+  "ar": "يعزو"
  },
  {
   "tr": "hayranlık dolu korku",
   "en": "awe",
   "de": "Ehrfurcht",
-  "level": "C2"
+  "level": "C2",
+  "es": "sobrecogimiento",
+  "fr": "émerveillement mêlé de crainte",
+  "ar": "رهبة"
  },
  {
   "tr": "utangaç",
   "en": "bashful",
   "de": "schüchtern",
-  "level": "C2"
+  "level": "C2",
+  "es": "vergonzoso",
+  "fr": "pudique, timide",
+  "ar": "حيي"
  },
  {
   "tr": "güneşlenmek",
   "en": "bask",
   "de": "sich sonnen",
-  "level": "C2"
+  "level": "C2",
+  "es": "tomar el sol",
+  "fr": "se prélasser",
+  "ar": "يتشمس"
  },
  {
   "tr": "küçümseyen",
   "en": "contemptuous",
   "de": "verächtlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "despectivo",
+  "fr": "méprisant",
+  "ar": "محتقر"
  },
  {
   "tr": "zorba",
   "en": "despotic",
   "de": "despotisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "despótico",
+  "fr": "despotique",
+  "ar": "استبدادي"
  },
  {
   "tr": "yırtıcı",
   "en": "ferocious",
   "de": "wild",
-  "level": "C2"
+  "level": "C2",
+  "es": "feroz",
+  "fr": "féroce",
+  "ar": "ضار"
  },
  {
   "tr": "akın",
   "en": "foray",
   "de": "Vorstoß",
-  "level": "C2"
+  "level": "C2",
+  "es": "incursión",
+  "fr": "incursion",
+  "ar": "غارة"
  },
  {
   "tr": "grotesk",
   "en": "grotesque",
   "de": "grotesk",
-  "level": "C2"
+  "level": "C2",
+  "es": "grotesco",
+  "fr": "grotesque",
+  "ar": "مسخ مضحك"
  },
  {
   "tr": "hazcılık",
   "en": "hedonism",
   "de": "Hedonismus",
-  "level": "C2"
+  "level": "C2",
+  "es": "hedonismo",
+  "fr": "hédonisme",
+  "ar": "مذهب اللذة"
  },
  {
   "tr": "simge niteliğinde",
   "en": "iconic",
   "de": "ikonisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "icónico",
+  "fr": "emblématique",
+  "ar": "أيقوني"
  },
  {
   "tr": "zararsız",
   "en": "innocuous",
   "de": "harmlos",
-  "level": "C2"
+  "level": "C2",
+  "es": "inocuo",
+  "fr": "inoffensif",
+  "ar": "غير مؤذ"
  },
  {
   "tr": "aşılamaz",
   "en": "insurmountable",
   "de": "unüberwindbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "insuperable",
+  "fr": "insurmontable",
+  "ar": "لا يمكن تخطيه"
  },
  {
   "tr": "gözü pek",
   "en": "intrepid",
   "de": "unerschrocken",
-  "level": "C2"
+  "level": "C2",
+  "es": "intrépido",
+  "fr": "hardi",
+  "ar": "مقدام"
  },
  {
   "tr": "geri alınamaz",
   "en": "irrevocable",
   "de": "unwiderruflich",
-  "level": "C2"
+  "level": "C2",
+  "es": "irrevocable",
+  "fr": "irrévocable",
+  "ar": "قطعي لا رجوع فيه"
  },
  {
   "tr": "sağduyulu",
   "en": "judicious",
   "de": "klug abwägend",
-  "level": "C2"
+  "level": "C2",
+  "es": "juicioso",
+  "fr": "judicieux",
+  "ar": "سديد الرأي"
  },
  {
   "tr": "zahmetli",
   "en": "laborious",
   "de": "mühsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "laborioso",
+  "fr": "laborieux",
+  "ar": "مضن"
  },
  {
   "tr": "sönük",
   "en": "lackluster",
   "de": "glanzlos",
-  "level": "C2"
+  "level": "C2",
+  "es": "deslucido",
+  "fr": "terne",
+  "ar": "باهت الأداء"
  },
  {
   "tr": "göçebe",
   "en": "nomadic",
   "de": "nomadisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "nómada",
+  "fr": "nomade",
+  "ar": "مترحل"
  },
  {
   "tr": "ağır (yük)",
   "en": "onerous",
   "de": "beschwerlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "oneroso",
+  "fr": "onéreux, pesant",
+  "ar": "مرهق التكاليف"
  },
  {
   "tr": "hızla çoğalmak",
   "en": "proliferate",
   "de": "sich vermehren",
-  "level": "C2"
+  "level": "C2",
+  "es": "proliferar",
+  "fr": "proliférer",
+  "ar": "يتكاثر بسرعة"
  },
  {
   "tr": "cezalandırıcı",
   "en": "punitive",
   "de": "strafend",
-  "level": "C2"
+  "level": "C2",
+  "es": "punitivo",
+  "fr": "punitif",
+  "ar": "عقابي"
  },
  {
   "tr": "bastırmak",
   "en": "quell",
   "de": "unterdrücken",
-  "level": "C2"
+  "level": "C2",
+  "es": "sofocar",
+  "fr": "réprimer une émeute",
+  "ar": "يقمع"
  },
  {
   "tr": "münzevi",
   "en": "reclusive",
   "de": "zurückgezogen",
-  "level": "C2"
+  "level": "C2",
+  "es": "huraño",
+  "fr": "solitaire, reclus",
+  "ar": "انعزالي"
  },
  {
   "tr": "yinelemek",
   "en": "reiterate",
   "de": "wiederholen",
-  "level": "C2"
+  "level": "C2",
+  "es": "reiterar",
+  "fr": "réitérer",
+  "ar": "يكرر التأكيد"
  },
  {
   "tr": "yankı (sonuç)",
   "en": "repercussion",
   "de": "Folge",
-  "level": "C2"
+  "level": "C2",
+  "es": "repercusión",
+  "fr": "répercussion",
+  "ar": "تداعيات"
  },
  {
   "tr": "sadık",
   "en": "staunch",
   "de": "standhaft",
-  "level": "C2"
+  "level": "C2",
+  "es": "acérrimo",
+  "fr": "indéfectible",
+  "ar": "مخلص راسخ"
  },
  {
   "tr": "sıkı (kural)",
   "en": "stringent",
   "de": "streng",
-  "level": "C2"
+  "level": "C2",
+  "es": "estricto",
+  "fr": "strict, rigoureux",
+  "ar": "مشدد"
  },
  {
   "tr": "vicdansız",
   "en": "unscrupulous",
   "de": "skrupellos",
-  "level": "C2"
+  "level": "C2",
+  "es": "sin escrúpulos",
+  "fr": "sans scrupules",
+  "ar": "بلا ذمة"
  },
  {
   "tr": "yiğit",
   "en": "valiant",
   "de": "tapfer",
-  "level": "C2"
+  "level": "C2",
+  "es": "valeroso",
+  "fr": "valeureux",
+  "ar": "شجاع باسل"
  },
  {
   "tr": "kinci",
   "en": "vindictive",
   "de": "rachsüchtig",
-  "level": "C2"
+  "level": "C2",
+  "es": "vengativo",
+  "fr": "vindicatif",
+  "ar": "حقود"
  },
  {
   "tr": "Bir tane daha alabilir miyim?",
