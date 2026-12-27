@@ -1,0 +1,219 @@
+6983|ingenuo, candoroso|ingénu|بريء صادق
+6984|congraciarse|s'insinuer dans les bonnes grâces|يتقرب متملقا
+6985|adverso|hostile, néfaste|معاد ضار
+6986|inimitable|inimitable|لا يضاهى
+6987|insípido|insipide|مسيخ
+6988|despreocupado|insouciant|خالي البال
+6989|insurgente|insurgé|متمرد مسلح
+6990|intruso|intrus|دخيل متطفل
+6991|habituar|endurcir, aguerrir|يعود على المشقة
+6992|invectiva|invective|شتائم
+6993|empedernido|invétéré|متأصل
+6994|irascible|irascible|سريع الغضب
+6995|itinerante|itinérant|متجول
+6996|pueril, insustancial|creux, puéril|ضحل
+6997|patrioterismo|chauvinisme|التعصب القومي
+6998|laberinto|labyrinthe|متاهة
+6999|desganado|nonchalant, mou|متقاعس
+7000|loable|louable|محمود
+7001|largueza|largesse|سخاء
+7002|legión|légion|جحافل
+7003|ligereza|légèreté déplacée|استخفاف
+7004|léxico|lexique|معجم
+7005|licencioso|licencieux|ماجن
+7006|límpido|limpide|رائق
+7007|cimbreante|svelte et souple|رشيق القوام
+7008|reacio|peu enclin|كاره لفعل
+7009|detestar|détester profondément|يشمئز من
+7010|lúgubre|lugubre|مكتئب
+7011|luminoso|lumineux|مضيء
+7012|escabroso|sordide, sensationnel|مثير للاشمئزاز
+7013|macabro|macabre|مرعب كالموت
+7014|maquinaciones|machinations|مكائد
+7015|malicia|malice, malveillance|سوء النية
+7016|maleable|malléable|طيع التشكيل
+7017|manierismo|manie, tic de langage|لازمة سلوكية
+7018|marcial|martial|عسكري قتالي
+7019|mártir|martyr|شهيد
+7020|mascarada|bal masqué, mascarade|حفلة تنكرية
+7021|sensiblero|larmoyant|مغرق في العاطفة
+7022|ñoño|mièvre|عاطفي متكلف
+7023|mendaz|mensonger|كذاب
+7024|mercenario|mercenaire|مرتزق
+7025|voluble|versatile, lunatique|زئبقي المزاج
+7026|hipnotizar|hypnotiser|يسلب اللب
+7027|metáfora|métaphore|استعارة
+7028|temple|trempe|معدن الرجال
+7029|miasma|miasmes|أبخرة فاسدة
+7030|entorno|milieu social|الوسط المحيط
+7031|esbirro|sbire|تابع ذليل
+7032|misántropo|misanthrope|كاره البشر
+7033|bribón|mécréant|وغد
+7034|mnemotecnia|moyen mnémotechnique|وسيلة للتذكر
+7035|apaciguar|amadouer, calmer|يلين غضبه
+7036|hosco|morose|كئيب متجهم
+7037|munífico|munificent|جواد
+7038|mudable|changeant|متبدل
+7039|nadir|nadir|الحضيض
+7040|naciente|à l'état naissant|في مهده
+7041|némesis|némésis|الخصم القاهر
+7042|neófito|néophyte|حديث الانضمام
+7043|nepotismo|népotisme|المحسوبية
+7044|irritar|piquer au vif|يستثير
+7045|anodino|quelconque|لا يميزه شيء
+7046|insignificante|futile, sans valeur|عديم القيمة
+7047|empecinado|endurci|قاسي متصلب
+7048|ofuscar|obscurcir|يعمي المعنى
+7049|necrológica|nécrologie|نعي
+7050|oblicuo|oblique|منحرف مائل
+7051|oprobio|opprobre|ذم وتشنيع
+7052|obtuso|obtus|بليد
+7053|obviar|parer à|يغني عن
+7054|ocultismo|occultisme|علوم السحر
+7055|entrometido|zélé, envahissant|متدخل فضولي
+7056|olfativo|olfactif|شمي
+7057|aparente|apparent, prétendu|المعلن ظاهريا
+7058|marginar|ostraciser|ينبذ اجتماعيا
+7059|peán|péan|أنشودة النصر
+7060|sabroso, aceptable|acceptable, savoureux|مستساغ
+7061|palpable|palpable|محسوس
+7062|panacea|panacée|دواء لكل داء
+7063|panegírico|panégyrique|قصيدة مدح
+7064|panteón|panthéon|مجمع الآلهة
+7065|paria|paria|منبوذ
+7066|provinciano|borné, de clocher|ضيق الأفق
+7067|pastiche|pastiche|محاكاة أسلوبية
+7068|paternal|paternel|أبوي
+7069|patricio|patricien|من علية القوم
+7070|pecadillo|peccadille|زلة صغيرة
+7071|pecuniario|pécuniaire|مادي مالي
+7072|peyorativo|péjoratif|تحقيري
+7073|penitente|pénitent|تائب
+7074|penuria extrema|dénuement|فاقة
+7075|pérfido|perfide|غدار
+7076|perspicaz|perspicace|ثاقب النظر
+7077|malhumorado|boudeur, irritable|نزق
+7078|filisteo|béotien|عديم الذوق الفني
+7079|flemático|flegmatique|بارد الأعصاب
+7080|devoción religiosa|piété|التقوى
+7081|pillaje|pillage|سلب ونهب
+7082|enjundioso|lapidaire|بليغ موجز
+7083|aplacar|calmer, apaiser|يسترضي غاضبا
+7084|perogrullada|platitude, lieu commun|كلام مستهلك
+7085|plétora|pléthore|فيض
+7086|plutócrata|ploutocrate|حاكم بماله
+7087|polémica|polémique|سجال
+7088|corpulento|corpulent|ممتلئ الجسم
+7089|pragmatismo|pragmatisme|المذهب العملي
+7090|parlotear|jacasser|يهذر
+7091|precoz|précoce|مبكر النضج
+7092|predilección|prédilection|إيثار وولع
+7093|acicalarse|se pomponner|يتأنق معجبا
+7094|presagio|présage|نذير غيبي
+7095|tergiversar|tergiverser, biaiser|يماطل ويوارب
+7096|primigenio|primordial, originel|بدائي أولي
+7097|probidad|probité|استقامة
+7098|proclividad|inclination naturelle|استعداد للميل
+7099|pródigo|prodigue|مبذر
+7100|despilfarrador|dissipateur|متلاف
+7101|promulgar|promulguer une loi|يصدر القانون
+7102|propicio|propice, favorable|ميمون
+7103|prosaico|prosaïque|رتيب خال من الخيال
+7104|proscribir|proscrire|يحرم رسميا
+7105|proteico|protéiforme|متعدد الأشكال
+7106|provinciano|provincial|ريفي الطباع
+7107|mojigato|prude|متزمت محتشم
+7108|pueril|puéril|صبياني
+7109|hermosura|beauté physique|حسن
+7110|puntilloso|pointilleux|حريص على الدقائق
+7111|pretender|prétendre (se dire)|يزعم أنه
+7112|pusilánime|pusillanime|خائر العزم
+7113|putativo|putatif|المفترض
+7114|atolladero|bourbier|مستنقع المشاكل
+7115|quejumbroso|geignard|كثير الشكوى
+7116|quijotesco|chimérique|خيالي مثالي
+7117|cotidiano|quotidien|يومي معتاد
+7118|rabioso|enragé, fanatique|مسعور
+7119|narrador ameno|conteur|حكواتي
+7120|desenfadado|désinvolte et élégant|أنيق متهتك
+7121|rapaz|rapace|نهاب
+7122|selecto|raréfié, élitiste|رفيع نادر
+7123|estridente, ronco|rauque et bruyant|أجش صاخب
+7124|retractarse|se dédire|يتراجع عن قوله
+7125|recóndito|abscons|عسير الفهم
+7126|rectitud|rectitude|الاستقامة
+7127|evocador, oloroso|qui fleure, évocateur|فواح ويذكر
+7128|refractario|réfractaire|عصي
+7129|negligente|négligent|مقصر
+7130|protestar|protester vivement|يعاتب محتجا
+7131|desgarrar|déchirer|يمزق
+7132|réplica ingeniosa|repartie|رد ظريف
+7133|repleto|rempli|حافل
+7134|reprobable|répréhensible|مستهجن
+7135|indulto temporal|sursis|مهلة
+7136|réprobo|dépravé|فاسق
+7137|requisito|requis|لازم
+7138|resplandeciente|resplendissant|متألق
+7139|séquito|suite, cortège|حاشية
+7140|ensueño|rêverie|أحلام يقظة
+7141|abundante, extendido|répandu, foisonnant|منتشر بكثرة
+7142|risible|risible|مثير للسخرية
+7143|rococó|rococo|زخرفي مفرط
+7144|estrado|tribune|منصة الخطابة
+7145|rubicundo|rubicond|متورد الخدين
+7146|rumiar|ruminer|يجتر الأفكار
+7147|sobresaliente|saillant|بارز جلي
+7148|salubre|salubre|صحي
+7149|saludable|salutaire|مفيد العبرة
+7150|sardónico|sardonique|تهكمي
+7151|saciar|rassasier|يشبع تماما
+7152|saturnino|sombre, saturnien|كالح المزاج
+7153|ápice|once, parcelle|ذرة
+7154|difamatorio|calomnieux|بذيء قادح
+7155|sedición|sédition|فتنة
+7156|sintiente|sentient|ذو إحساس
+7157|sentencioso|sentencieux|متعالم
+7158|confinar|séquestrer|يعزل ويحجز
+7159|sibilante|sifflant|صافر
+7160|simiesco|simiesque|قردي
+7161|sinecura|sinécure|منصب مريح
+7162|sinuoso|sinueux|متعرج
+7163|desaseado|débraillé|رث الهيئة
+7164|sobriedad|sobriété|الصحو والاعتدال
+7165|empapado|détrempé|مبلل تماما
+7166|solícito|plein de sollicitude|مهتم حنون
+7167|solvente|solvable|مليء ماليا
+7168|somnoliento|somnolent|نعسان
+7169|sonoro|sonore|رنان
+7170|sofistería|sophisme subtil|سفسطة
+7171|soporífero|soporifique|منوم
+7172|especioso|spécieux|خادع المظهر
+7173|bilioso|atrabilaire|سيئ المزاج
+7174|formal|guindé|رصين متزمت
+7175|estentóreo|de stentor|جهوري
+7176|impasible|apathique, flegmatique|بليد الشعور
+7177|estridente|strident|حاد الصوت
+7178|embrutecer|abrutir|يبلد العقل
+7179|galante|suave, courtois|لبق جذاب
+7180|sublime|sublime|سام رفيع
+7181|sucinto|succinct|مختصر مفيد
+7182|socorro|secours|إغاثة
+7183|diversos|divers, assortis|متفرقات
+7184|altivo|sourcilleux|متكبر
+7185|supino|couché sur le dos|مستلق على ظهره
+7186|exceso|excès, satiété|تخمة
+7187|adulador|flagorneur|متزلف
+7188|selvático|sylvestre|غابي
+7189|hortera|clinquant|رخيص مبهرج
+7190|sostenible (argumento)|défendable|يمكن الدفاع عنه
+7191|precepto|précepte|مبدأ راسخ
+7192|terrestre|terrestre|أرضي
+7193|medroso|craintif, peureux|جبان خائف
+7194|perorata|tirade|خطبة غاضبة
+7195|torpe|engourdi|خدر متبلد
+7196|tratable|accommodant|سلس القياد
+7197|transgredir|transgresser|يتعدى الحدود
+7198|incisivo|mordant, tranchant|قاطع العبارة
+7199|agresivo|agressif, truculent|شرس الطبع
+7200|ampuloso|boursouflé|متضخم الأسلوب
+7201|vileza|turpitude|خسة

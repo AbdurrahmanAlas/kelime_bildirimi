@@ -37321,379 +37321,568 @@
   "tr": "nadasa bırakılmış",
   "en": "fallow",
   "de": "brach",
-  "level": "C2"
+  "level": "C2",
+  "es": "en barbecho",
+  "fr": "en jachère",
+  "ar": "أرض بور"
  },
  {
   "tr": "fanatik",
   "en": "fanatic",
   "de": "Fanatiker",
-  "level": "C2"
+  "level": "C2",
+  "es": "fanático",
+  "fr": "fanatique",
+  "ar": "متعصب"
  },
  {
   "tr": "anlamak, kavramak",
   "en": "fathom",
   "de": "ergründen",
-  "level": "C2"
+  "level": "C2",
+  "es": "desentrañar",
+  "fr": "sonder, saisir",
+  "ar": "يسبر الفهم"
  },
  {
   "tr": "numara yapmak, taklit etmek",
   "en": "feign",
   "de": "vortäuschen",
-  "level": "C2"
+  "level": "C2",
+  "es": "fingir",
+  "fr": "feindre",
+  "ar": "يتظاهر"
  },
  {
   "tr": "fiyasko",
   "en": "fiasco",
   "de": "Fiasko",
-  "level": "C2"
+  "level": "C2",
+  "es": "fiasco",
+  "fr": "fiasco",
+  "ar": "خيبة كبرى"
  },
  {
   "tr": "incelik, ustalık",
   "en": "finesse",
   "de": "Finesse",
-  "level": "C2"
+  "level": "C2",
+  "es": "finura",
+  "fr": "finesse",
+  "ar": "دقة ولباقة"
  },
  {
   "tr": "acemi, yeni",
   "en": "fledgling",
   "de": "Neuling",
-  "level": "C2"
+  "level": "C2",
+  "es": "incipiente, novato",
+  "fr": "débutant",
+  "ar": "حديث العهد"
  },
  {
   "tr": "saygısız, hafif",
   "en": "flippant",
   "de": "respektlos",
-  "level": "C2"
+  "level": "C2",
+  "es": "impertinente",
+  "fr": "désinvolte",
+  "ar": "مستهتر"
  },
  {
   "tr": "çiğnemek, hiçe saymak",
   "en": "flout",
   "de": "missachten",
-  "level": "C2"
+  "level": "C2",
+  "es": "burlar la norma",
+  "fr": "bafouer",
+  "ar": "يستهتر بالقانون"
  },
  {
   "tr": "körüklemek, kışkırtmak",
   "en": "foment",
   "de": "schüren",
-  "level": "C2"
+  "level": "C2",
+  "es": "fomentar disturbios",
+  "fr": "fomenter des troubles",
+  "ar": "يؤجج"
  },
  {
   "tr": "ileri görüşlülük",
   "en": "foresight",
   "de": "Weitblick",
-  "level": "C2"
+  "level": "C2",
+  "es": "previsión",
+  "fr": "clairvoyance",
+  "ar": "بعد النظر"
  },
  {
   "tr": "terk etmek",
   "en": "forsake",
   "de": "verlassen",
-  "level": "C2"
+  "level": "C2",
+  "es": "desamparar",
+  "fr": "délaisser",
+  "ar": "يتخلى عن"
  },
  {
   "tr": "zayıf, narin",
   "en": "frail",
   "de": "gebrechlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "endeble",
+  "fr": "chétif",
+  "ar": "ضعيف البنية"
  },
  {
   "tr": "çılgınlık, telaş",
   "en": "frenzy",
   "de": "Raserei",
-  "level": "C2"
+  "level": "C2",
+  "es": "frenesí",
+  "fr": "frénésie",
+  "ar": "هياج"
  },
  {
   "tr": "boş, önemsiz",
   "en": "frivolous",
   "de": "frivol",
-  "level": "C2"
+  "level": "C2",
+  "es": "frívolo",
+  "fr": "frivole",
+  "ar": "طائش"
  },
  {
   "tr": "aşırı, abartılı (övgü)",
   "en": "fulsome",
   "de": "überschwänglich",
-  "level": "C2"
+  "level": "C2",
+  "es": "empalagoso",
+  "fr": "excessif, outré",
+  "ar": "إطراء متكلف"
  },
  {
   "tr": "gizli, sinsi",
   "en": "furtive",
   "de": "verstohlen",
-  "level": "C2"
+  "level": "C2",
+  "es": "furtivo",
+  "fr": "furtif",
+  "ar": "خلسة"
  },
  {
   "tr": "gaf, pot",
   "en": "gaffe",
   "de": "Fauxpas",
-  "level": "C2"
+  "level": "C2",
+  "es": "metedura de pata",
+  "fr": "gaffe",
+  "ar": "هفوة محرجة"
  },
  {
   "tr": "harekete geçirmek",
   "en": "galvanize",
   "de": "aufrütteln",
-  "level": "C2"
+  "level": "C2",
+  "es": "galvanizar",
+  "fr": "galvaniser",
+  "ar": "يستنهض الهمم"
  },
  {
   "tr": "gösterişli, çiğ",
   "en": "garish",
   "de": "grell",
-  "level": "C2"
+  "level": "C2",
+  "es": "chillón",
+  "fr": "criard",
+  "ar": "صارخ الألوان"
  },
  {
   "tr": "toplamak, biriktirmek",
   "en": "garner",
   "de": "sammeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "recabar",
+  "fr": "recueillir",
+  "ar": "يحوز"
  },
  {
   "tr": "çiğ, zevksiz renkli",
   "en": "gaudy",
   "de": "protzig",
-  "level": "C2"
+  "level": "C2",
+  "es": "chabacano",
+  "fr": "tape-à-l'œil",
+  "ar": "مبهرج رخيص"
  },
  {
   "tr": "çökük, sıska",
   "en": "gaunt",
   "de": "hager",
-  "level": "C2"
+  "level": "C2",
+  "es": "demacrado",
+  "fr": "décharné",
+  "ar": "شاحب نحيل"
  },
  {
   "tr": "cana yakın",
   "en": "genial",
   "de": "freundlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "cordial",
+  "fr": "chaleureux",
+  "ar": "ودود"
  },
  {
   "tr": "konuyla ilgili",
   "en": "germane",
   "de": "relevant",
-  "level": "C2"
+  "level": "C2",
+  "es": "atinente",
+  "fr": "à propos",
+  "ar": "وثيق الصلة"
  },
  {
   "tr": "derlemek, toplamak",
   "en": "glean",
   "de": "sammeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "espigar información",
+  "fr": "glaner",
+  "ar": "يلتقط المعلومات"
  },
  {
   "tr": "sevinçle gülmek, böbürlenmek",
   "en": "gloat",
   "de": "sich hämisch freuen",
-  "level": "C2"
+  "level": "C2",
+  "es": "regodearse",
+  "fr": "jubiler avec malveillance",
+  "ar": "يشمت"
  },
  {
   "tr": "oburluk",
   "en": "gluttony",
   "de": "Völlerei",
-  "level": "C2"
+  "level": "C2",
+  "es": "gula",
+  "fr": "gloutonnerie",
+  "ar": "النهم"
  },
  {
   "tr": "dürtmek, kışkırtmak",
   "en": "goad",
   "de": "anstacheln",
-  "level": "C2"
+  "level": "C2",
+  "es": "aguijonear",
+  "fr": "aiguillonner",
+  "ar": "يحرض بالإلحاح"
  },
  {
   "tr": "gösterişli, ihtişamlı",
   "en": "grandiose",
   "de": "grandios",
-  "level": "C2"
+  "level": "C2",
+  "es": "grandioso",
+  "fr": "grandiose",
+  "ar": "فخم"
  },
  {
   "tr": "yaltaklanmak",
   "en": "grovel",
   "de": "kriechen",
-  "level": "C2"
+  "level": "C2",
+  "es": "arrastrarse servilmente",
+  "fr": "ramper devant",
+  "ar": "يتذلل"
  },
  {
   "tr": "saf, kolay kandırılan",
   "en": "gullible",
   "de": "leichtgläubig",
-  "level": "C2"
+  "level": "C2",
+  "es": "ingenuo",
+  "fr": "crédule, naïf",
+  "ar": "مخدوع بسهولة"
  },
  {
   "tr": "bitkin, yıpranmış",
   "en": "haggard",
   "de": "abgespannt",
-  "level": "C2"
+  "level": "C2",
+  "es": "ojeroso",
+  "fr": "hagard",
+  "ar": "شاحب مرهق"
  },
  {
   "tr": "ayırt edici özellik",
   "en": "hallmark",
   "de": "Kennzeichen",
-  "level": "C2"
+  "level": "C2",
+  "es": "sello distintivo",
+  "fr": "marque de fabrique",
+  "ar": "السمة المميزة"
  },
  {
   "tr": "huzurlu, mutlu",
   "en": "halcyon",
   "de": "friedlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "idílico, apacible",
+  "fr": "paisible, doré",
+  "ar": "زمن رغيد"
  },
  {
   "tr": "gelişigüzel",
   "en": "haphazard",
   "de": "planlos",
-  "level": "C2"
+  "level": "C2",
+  "es": "azaroso",
+  "fr": "au petit bonheur",
+  "ar": "عشوائي"
  },
  {
   "tr": "nutuk atmak",
   "en": "harangue",
   "de": "Strafpredigt",
-  "level": "C2"
+  "level": "C2",
+  "es": "arengar",
+  "fr": "haranguer",
+  "ar": "يخطب بحماسة"
  },
  {
   "tr": "talihsiz",
   "en": "hapless",
   "de": "glücklos",
-  "level": "C2"
+  "level": "C2",
+  "es": "desventurado",
+  "fr": "infortuné",
+  "ar": "سيئ الحظ"
  },
  {
   "tr": "kibirli",
   "en": "haughty",
   "de": "hochmütig",
-  "level": "C2"
+  "level": "C2",
+  "es": "altanero",
+  "fr": "hautain",
+  "ar": "متعال"
  },
  {
   "tr": "sığınak",
   "en": "haven",
   "de": "Zufluchtsort",
-  "level": "C2"
+  "level": "C2",
+  "es": "refugio",
+  "fr": "havre",
+  "ar": "مأوى آمن"
  },
  {
   "tr": "dikkate almak",
   "en": "heed",
   "de": "beachten",
-  "level": "C2"
+  "level": "C2",
+  "es": "hacer caso",
+  "fr": "tenir compte de",
+  "ar": "يصغي للنصيحة"
  },
  {
   "tr": "hegemonya",
   "en": "hegemony",
   "de": "Hegemonie",
-  "level": "C2"
+  "level": "C2",
+  "es": "hegemonía",
+  "fr": "hégémonie",
+  "ar": "هيمنة"
  },
  {
   "tr": "sapkınlık",
   "en": "heresy",
   "de": "Ketzerei",
-  "level": "C2"
+  "level": "C2",
+  "es": "herejía",
+  "fr": "hérésie",
+  "ar": "هرطقة"
  },
  {
   "tr": "engel",
   "en": "hindrance",
   "de": "Hindernis",
-  "level": "C2"
+  "level": "C2",
+  "es": "estorbo",
+  "fr": "obstacle, gêne",
+  "ar": "معوق"
  },
  {
   "tr": "aldatmaca",
   "en": "hoax",
   "de": "Schwindel",
-  "level": "C2"
+  "level": "C2",
+  "es": "bulo",
+  "fr": "canular",
+  "ar": "خدعة"
  },
  {
   "tr": "kibir, azgınlık",
   "en": "hubris",
   "de": "Hybris",
-  "level": "C2"
+  "level": "C2",
+  "es": "soberbia desmedida",
+  "fr": "démesure, orgueil",
+  "ar": "غطرسة"
  },
  {
   "tr": "insancıl",
   "en": "humane",
   "de": "human",
-  "level": "C2"
+  "level": "C2",
+  "es": "humanitario, compasivo",
+  "fr": "humain (compatissant)",
+  "ar": "إنساني رحيم"
  },
  {
   "tr": "alçakgönüllülük",
   "en": "humility",
   "de": "Demut",
-  "level": "C2"
+  "level": "C2",
+  "es": "humildad",
+  "fr": "humilité",
+  "ar": "تواضع"
  },
  {
   "tr": "ikiyüzlü kişi",
   "en": "hypocrite",
   "de": "Heuchler",
-  "level": "C2"
+  "level": "C2",
+  "es": "hipócrita",
+  "fr": "hypocrite",
+  "ar": "منافق"
  },
  {
   "tr": "gelenek yıkıcı",
   "en": "iconoclast",
   "de": "Bilderstürmer",
-  "level": "C2"
+  "level": "C2",
+  "es": "iconoclasta",
+  "fr": "iconoclaste",
+  "ar": "محطم المعتقدات"
  },
  {
   "tr": "kendine özgü",
   "en": "idiosyncratic",
   "de": "eigenwillig",
-  "level": "C2"
+  "level": "C2",
+  "es": "peculiar, propio",
+  "fr": "singulier, personnel",
+  "ar": "خاص به"
  },
  {
   "tr": "pastoral, cennet gibi",
   "en": "idyllic",
   "de": "idyllisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "idílico",
+  "fr": "idyllique",
+  "ar": "شاعري خلاب"
  },
  {
   "tr": "rezillik, utanç",
   "en": "ignominy",
   "de": "Schmach",
-  "level": "C2"
+  "level": "C2",
+  "es": "ignominia",
+  "fr": "ignominie",
+  "ar": "خزي"
  },
  {
   "tr": "yasa dışı",
   "en": "illicit",
   "de": "illegal",
-  "level": "C2"
+  "level": "C2",
+  "es": "ilícito",
+  "fr": "illicite",
+  "ar": "غير مشروع"
  },
  {
   "tr": "doldurmak, aşılamak",
   "en": "imbue",
   "de": "durchdringen",
-  "level": "C2"
+  "level": "C2",
+  "es": "imbuir",
+  "fr": "imprégner d'un sentiment",
+  "ar": "يشبع بـ"
  },
  {
   "tr": "tertemiz, kusursuz",
   "en": "immaculate",
   "de": "makellos",
-  "level": "C2"
+  "level": "C2",
+  "es": "inmaculado",
+  "fr": "immaculé",
+  "ar": "ناصع"
  },
  {
   "tr": "duygusuz, ifadesiz",
   "en": "impassive",
   "de": "ungerührt",
-  "level": "C2"
+  "level": "C2",
+  "es": "impasible",
+  "fr": "impassible",
+  "ar": "جامد الملامح"
  },
  {
   "tr": "engellemek",
   "en": "impede",
   "de": "behindern",
-  "level": "C2"
+  "level": "C2",
+  "es": "impedir",
+  "fr": "entraver",
+  "ar": "يعوق"
  },
  {
   "tr": "buyurgan",
   "en": "imperious",
   "de": "herrisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "imperioso",
+  "fr": "impérieux",
+  "ar": "متسلط آمر"
  },
  {
   "tr": "itici güç",
   "en": "impetus",
   "de": "Antrieb",
-  "level": "C2"
+  "level": "C2",
+  "es": "impulso motor",
+  "fr": "impulsion",
+  "ar": "دافع محرك"
  },
  {
   "tr": "uzlaşmaz, amansız",
   "en": "implacable",
   "de": "unerbittlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "implacable",
+  "fr": "implacable",
+  "ar": "لا يلين"
  },
  {
   "tr": "suça karıştırmak",
   "en": "implicate",
   "de": "verwickeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "implicar en un delito",
+  "fr": "impliquer dans un crime",
+  "ar": "يورط في جريمة"
  },
  {
   "tr": "hazırlıksız, doğaçlama",
   "en": "impromptu",
   "de": "spontan",
-  "level": "C2"
+  "level": "C2",
+  "es": "improvisado",
+  "fr": "impromptu",
+  "ar": "ارتجالي"
  },
  {
   "tr": "panel, kurul",
@@ -61046,2785 +61235,4177 @@
   "tr": "zımni",
   "en": "tacit",
   "de": "stillschweigend",
-  "level": "C2"
+  "level": "C2",
+  "es": "tácito",
+  "fr": "tacite",
+  "ar": "مفهوم ضمنا"
  },
  {
   "tr": "suskun",
   "en": "taciturn",
   "de": "wortkarg",
-  "level": "C2"
+  "level": "C2",
+  "es": "taciturno",
+  "fr": "taciturne",
+  "ar": "قليل الكلام"
  },
  {
   "tr": "lekeli",
   "en": "tainted",
   "de": "verdorben",
-  "level": "C2"
+  "level": "C2",
+  "es": "mancillado",
+  "fr": "souillé",
+  "ar": "ملطخ"
  },
  {
   "tr": "kurcalamak",
   "en": "tamper",
   "de": "manipulieren",
-  "level": "C2"
+  "level": "C2",
+  "es": "manipular indebidamente",
+  "fr": "trafiquer",
+  "ar": "يعبث خلسة"
  },
  {
   "tr": "teğet",
   "en": "tangent",
   "de": "Tangente",
-  "level": "C2"
+  "level": "C2",
+  "es": "tangente",
+  "fr": "tangente",
+  "ar": "مماس"
  },
  {
   "tr": "iştah kabartmak",
   "en": "tantalize",
   "de": "quälen (reizen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "tantalizar",
+  "fr": "allécher, tenter",
+  "ar": "يثير الاشتهاء"
  },
  {
   "tr": "matlaştırmak",
   "en": "tarnish",
   "de": "trüben",
-  "level": "C2"
+  "level": "C2",
+  "es": "empañar",
+  "fr": "ternir",
+  "ar": "يلوث البريق"
  },
  {
   "tr": "alay ederek kışkırtmak",
   "en": "taunt",
   "de": "verspotten (reizen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "provocar con burlas",
+  "fr": "narguer",
+  "ar": "يعير"
  },
  {
   "tr": "sıkıcı (uzun)",
   "en": "tedious",
   "de": "mühsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "tedioso",
+  "fr": "fastidieux",
+  "ar": "ممل"
  },
  {
   "tr": "kaynamak",
   "en": "teem",
   "de": "wimmeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "pulular",
+  "fr": "grouiller",
+  "ar": "يعج"
  },
  {
   "tr": "küstahlık",
   "en": "temerity",
   "de": "Dreistigkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "temeridad",
+  "fr": "témérité",
+  "ar": "تهور وقح"
  },
  {
   "tr": "zayıf",
   "en": "tenuous",
   "de": "dünn (schwach)",
-  "level": "C2"
+  "level": "C2",
+  "es": "tenue",
+  "fr": "ténu",
+  "ar": "واه"
  },
  {
   "tr": "ılık",
   "en": "tepid",
   "de": "lauwarm",
-  "level": "C2"
+  "level": "C2",
+  "es": "tibio",
+  "fr": "tiède",
+  "ar": "فاتر"
  },
  {
   "tr": "kısa ve öz",
   "en": "terse",
   "de": "knapp",
-  "level": "C2"
+  "level": "C2",
+  "es": "seco, conciso",
+  "fr": "laconique, sec",
+  "ar": "جاف مقتضب"
  },
  {
   "tr": "tutumlu",
   "en": "thrifty",
   "de": "sparsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "ahorrativo",
+  "fr": "économe",
+  "ar": "مدبر"
  },
  {
   "tr": "engellemek",
   "en": "thwart",
   "de": "vereiteln",
-  "level": "C2"
+  "level": "C2",
+  "es": "frustrar",
+  "fr": "contrecarrer",
+  "ar": "يحبط"
  },
  {
   "tr": "çekingen",
   "en": "timid",
   "de": "schüchtern (scheu)",
-  "level": "C2"
+  "level": "C2",
+  "es": "tímido",
+  "fr": "timide",
+  "ar": "هياب"
  },
  {
   "tr": "yorulmak bilmez",
   "en": "tireless",
   "de": "unermüdlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "incansable",
+  "fr": "infatigable",
+  "ar": "لا يكل"
  },
  {
   "tr": "çok çalışmak",
   "en": "toil",
   "de": "sich abmühen",
-  "level": "C2"
+  "level": "C2",
+  "es": "afanarse",
+  "fr": "trimer",
+  "ar": "يكدح"
  },
  {
   "tr": "işkence etmek",
   "en": "torment",
   "de": "quälen",
-  "level": "C2"
+  "level": "C2",
+  "es": "atormentar",
+  "fr": "tourmenter",
+  "ar": "يعذب"
  },
  {
   "tr": "sel (coşkun akış)",
   "en": "torrent",
   "de": "Sturzbach",
-  "level": "C2"
+  "level": "C2",
+  "es": "torrente",
+  "fr": "torrent",
+  "ar": "سيل جارف"
  },
  {
   "tr": "dolambaçlı",
   "en": "tortuous",
   "de": "gewunden",
-  "level": "C2"
+  "level": "C2",
+  "es": "tortuoso",
+  "fr": "tortueux",
+  "ar": "كثير الالتواء"
  },
  {
   "tr": "alıngan",
   "en": "touchy",
   "de": "empfindlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "susceptible",
+  "fr": "susceptible",
+  "ar": "سريع الانفعال"
  },
  {
   "tr": "pazarlamak",
   "en": "tout",
   "de": "anpreisen",
-  "level": "C2"
+  "level": "C2",
+  "es": "promocionar",
+  "fr": "vanter (pour vendre)",
+  "ar": "يروج للبيع"
  },
  {
   "tr": "zehirli",
   "en": "toxic",
   "de": "giftig",
-  "level": "C2"
+  "level": "C2",
+  "es": "tóxico",
+  "fr": "toxique",
+  "ar": "سام"
  },
  {
   "tr": "çekiş",
   "en": "traction",
   "de": "Traktion",
-  "level": "C2"
+  "level": "C2",
+  "es": "tracción",
+  "fr": "traction",
+  "ar": "قوة الجر"
  },
  {
   "tr": "aşmak",
   "en": "transcend",
   "de": "übersteigen",
-  "level": "C2"
+  "level": "C2",
+  "es": "trascender",
+  "fr": "transcender",
+  "ar": "يسمو فوق"
  },
  {
   "tr": "katetmek",
   "en": "traverse",
   "de": "durchqueren",
-  "level": "C2"
+  "level": "C2",
+  "es": "atravesar",
+  "fr": "traverser",
+  "ar": "يعبر"
  },
  {
   "tr": "hain",
   "en": "treacherous",
   "de": "tückisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "traicionero",
+  "fr": "traître, périlleux",
+  "ar": "غادر"
  },
  {
   "tr": "endişe",
   "en": "trepidation",
   "de": "Beklommenheit",
-  "level": "C2"
+  "level": "C2",
+  "es": "inquietud",
+  "fr": "appréhension, fébrilité",
+  "ar": "وجل"
  },
  {
   "tr": "çile",
   "en": "tribulation",
   "de": "Drangsal",
-  "level": "C2"
+  "level": "C2",
+  "es": "tribulación",
+  "fr": "tribulation",
+  "ar": "بلاء"
  },
  {
   "tr": "önemsiz şey",
   "en": "trifle",
   "de": "Kleinigkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "nimiedad",
+  "fr": "bagatelle",
+  "ar": "توافه"
  },
  {
   "tr": "ateşkes",
   "en": "truce",
   "de": "Waffenstillstand",
-  "level": "C2"
+  "level": "C2",
+  "es": "tregua",
+  "fr": "trêve",
+  "ar": "هدنة"
  },
  {
   "tr": "okuldan kaçan",
   "en": "truant",
   "de": "Schwänzer",
-  "level": "C2"
+  "level": "C2",
+  "es": "que hace novillos",
+  "fr": "élève absentéiste",
+  "ar": "متغيب عن المدرسة"
  },
  {
   "tr": "gürültü patırtı",
   "en": "tumult",
   "de": "Tumult",
-  "level": "C2"
+  "level": "C2",
+  "es": "tumulto",
+  "fr": "tumulte",
+  "ar": "صخب"
  },
  {
   "tr": "çalkantılı",
   "en": "turbulent",
   "de": "turbulent",
-  "level": "C2"
+  "level": "C2",
+  "es": "turbulento",
+  "fr": "turbulent, agité",
+  "ar": "مضطرب"
  },
  {
   "tr": "iş patronu",
   "en": "tycoon",
   "de": "Magnat",
-  "level": "C2"
+  "level": "C2",
+  "es": "magnate",
+  "fr": "magnat",
+  "ar": "قطب أعمال"
  },
  {
   "tr": "zorbalık",
   "en": "tyranny",
   "de": "Tyrannei",
-  "level": "C2"
+  "level": "C2",
+  "es": "tiranía",
+  "fr": "tyrannie",
+  "ar": "استبداد"
  },
  {
   "tr": "gizli (art niyet)",
   "en": "ulterior",
   "de": "Hintergedanke",
-  "level": "C2"
+  "level": "C2",
+  "es": "oculto, ulterior",
+  "fr": "inavoué, ultérieur",
+  "ar": "خفي مبيت"
  },
  {
   "tr": "alçakgönüllü",
   "en": "unassuming",
   "de": "bescheiden",
-  "level": "C2"
+  "level": "C2",
+  "es": "modesto",
+  "fr": "sans prétention",
+  "ar": "غير متكلف"
  },
  {
   "tr": "tarafsız",
   "en": "unbiased",
   "de": "unvoreingenommen",
-  "level": "C2"
+  "level": "C2",
+  "es": "imparcial",
+  "fr": "objectif, impartial",
+  "ar": "خال من التحيز"
  },
  {
   "tr": "tuhaf (ürpertici)",
   "en": "uncanny",
   "de": "unheimlich (merkwürdig)",
-  "level": "C2"
+  "level": "C2",
+  "es": "misterioso, asombroso",
+  "fr": "troublant, étrange",
+  "ar": "غريب بشكل مريب"
  },
  {
   "tr": "vurgulamak",
   "en": "underscore",
   "de": "unterstreichen",
-  "level": "C2"
+  "level": "C2",
+  "es": "subrayar",
+  "fr": "souligner l'importance",
+  "ar": "يشدد"
  },
  {
   "tr": "gün yüzüne çıkarmak",
   "en": "unearth",
   "de": "ausgraben (entdecken)",
-  "level": "C2"
+  "level": "C2",
+  "es": "desenterrar",
+  "fr": "exhumer",
+  "ar": "يكشف المستور"
  },
  {
   "tr": "asi",
   "en": "unruly",
   "de": "ungezogen",
-  "level": "C2"
+  "level": "C2",
+  "es": "revoltoso",
+  "fr": "indiscipliné",
+  "ar": "مشاغب"
  },
  {
   "tr": "sarsılmaz",
   "en": "unwavering",
   "de": "unerschütterlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "inquebrantable",
+  "fr": "inébranlable",
+  "ar": "لا يتزعزع"
  },
  {
   "tr": "karışıklık",
   "en": "upheaval",
   "de": "Umbruch",
-  "level": "C2"
+  "level": "C2",
+  "es": "agitación social",
+  "fr": "bouleversement",
+  "ar": "هزة واضطراب"
  },
  {
   "tr": "yokuş yukarı",
   "en": "uphill",
   "de": "bergauf",
-  "level": "C2"
+  "level": "C2",
+  "es": "cuesta arriba",
+  "fr": "ardu, en montée",
+  "ar": "صعود شاق"
  },
  {
   "tr": "gürültü (öfke)",
   "en": "uproar",
   "de": "Aufruhr",
-  "level": "C2"
+  "level": "C2",
+  "es": "alboroto",
+  "fr": "tollé",
+  "ar": "ضجة استنكار"
  },
  {
   "tr": "gasp etmek",
   "en": "usurp",
   "de": "usurpieren",
-  "level": "C2"
+  "level": "C2",
+  "es": "usurpar",
+  "fr": "usurper",
+  "ar": "يغتصب"
  },
  {
   "tr": "ütopya",
   "en": "utopia",
   "de": "Utopie",
-  "level": "C2"
+  "level": "C2",
+  "es": "utopía",
+  "fr": "utopie",
+  "ar": "المدينة الفاضلة"
  },
  {
   "tr": "bocalamak",
   "en": "vacillate",
   "de": "schwanken (zögern)",
-  "level": "C2"
+  "level": "C2",
+  "es": "vacilar",
+  "fr": "vaciller",
+  "ar": "يتأرجح في القرار"
  },
  {
   "tr": "serseri",
   "en": "vagabond",
   "de": "Landstreicher",
-  "level": "C2"
+  "level": "C2",
+  "es": "vagabundo",
+  "fr": "vagabond",
+  "ar": "متشرد"
  },
  {
   "tr": "yenmek (kesin)",
   "en": "vanquish",
   "de": "besiegen (endgültig)",
-  "level": "C2"
+  "level": "C2",
+  "es": "vencer rotundamente",
+  "fr": "terrasser",
+  "ar": "يقهر"
  },
  {
   "tr": "tatsız",
   "en": "vapid",
   "de": "fade",
-  "level": "C2"
+  "level": "C2",
+  "es": "insulso",
+  "fr": "insipide, fade",
+  "ar": "باهت"
  },
  {
   "tr": "şiddetli",
   "en": "vehement",
   "de": "heftig",
-  "level": "C2"
+  "level": "C2",
+  "es": "vehemente",
+  "fr": "véhément",
+  "ar": "عنيف اللهجة"
  },
  {
   "tr": "intikam",
   "en": "vengeance",
   "de": "Rache",
-  "level": "C2"
+  "level": "C2",
+  "es": "venganza",
+  "fr": "vengeance",
+  "ar": "انتقام"
  },
  {
   "tr": "zehir (hayvan)",
   "en": "venom",
   "de": "Gift (Tier)",
-  "level": "C2"
+  "level": "C2",
+  "es": "veneno animal",
+  "fr": "venin",
+  "ar": "سم الحيوان"
  },
  {
   "tr": "eşik",
   "en": "verge",
   "de": "Rand",
-  "level": "C2"
+  "level": "C2",
+  "es": "umbral",
+  "fr": "bord, seuil",
+  "ar": "حافة"
  },
  {
   "tr": "haşere",
   "en": "vermin",
   "de": "Ungeziefer",
-  "level": "C2"
+  "level": "C2",
+  "es": "alimañas",
+  "fr": "vermine",
+  "ar": "هوام"
  },
  {
   "tr": "baş dönmesi",
   "en": "vertigo",
   "de": "Schwindel",
-  "level": "C2"
+  "level": "C2",
+  "es": "vértigo",
+  "fr": "vertige",
+  "ar": "دوار"
  },
  {
   "tr": "iz (kalıntı)",
   "en": "vestige",
   "de": "Spur (Überrest)",
-  "level": "C2"
+  "level": "C2",
+  "es": "reducto",
+  "fr": "dernière trace",
+  "ar": "أثر باق"
  },
  {
   "tr": "kızdırmak",
   "en": "vex",
   "de": "ärgern (quälen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "irritar",
+  "fr": "vexer",
+  "ar": "يغيظ"
  },
  {
   "tr": "zalim",
   "en": "vicious",
   "de": "bösartig",
-  "level": "C2"
+  "level": "C2",
+  "es": "feroz, cruel",
+  "fr": "vicieux, féroce",
+  "ar": "شرس"
  },
  {
   "tr": "tetikte",
   "en": "vigilant",
   "de": "wachsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "vigilante",
+  "fr": "vigilant",
+  "ar": "يقظ"
  },
  {
   "tr": "karalamak",
   "en": "vilify",
   "de": "verleumden",
-  "level": "C2"
+  "level": "C2",
+  "es": "vilipendiar",
+  "fr": "vilipender",
+  "ar": "يحط من سمعته"
  },
  {
   "tr": "çok bulaşıcı",
   "en": "virulent",
   "de": "virulent",
-  "level": "C2"
+  "level": "C2",
+  "es": "virulento",
+  "fr": "virulent",
+  "ar": "شديد العدوى"
  },
  {
   "tr": "yapışkan",
   "en": "viscous",
   "de": "zähflüssig",
-  "level": "C2"
+  "level": "C2",
+  "es": "viscoso",
+  "fr": "visqueux",
+  "ar": "لزج"
  },
  {
   "tr": "canlılık",
   "en": "vitality",
   "de": "Vitalität",
-  "level": "C2"
+  "level": "C2",
+  "es": "vitalidad",
+  "fr": "vitalité",
+  "ar": "حيوية"
  },
  {
   "tr": "meslek (çağrı)",
   "en": "vocation",
   "de": "Berufung",
-  "level": "C2"
+  "level": "C2",
+  "es": "vocación",
+  "fr": "vocation",
+  "ar": "رسالة مهنية"
  },
  {
   "tr": "gürültülü (itiraz)",
   "en": "vociferous",
   "de": "lautstark",
-  "level": "C2"
+  "level": "C2",
+  "es": "vociferante",
+  "fr": "vociférant",
+  "ar": "صاخب الاحتجاج"
  },
  {
   "tr": "obur",
   "en": "voracious",
   "de": "gefräßig",
-  "level": "C2"
+  "level": "C2",
+  "es": "voraz",
+  "fr": "vorace",
+  "ar": "شره"
  },
  {
   "tr": "kefil olmak",
   "en": "vouch",
   "de": "bürgen",
-  "level": "C2"
+  "level": "C2",
+  "es": "avalar",
+  "fr": "répondre de",
+  "ar": "يشهد بصدقه"
  },
  {
   "tr": "yemin",
   "en": "vow",
   "de": "Gelübde",
-  "level": "C2"
+  "level": "C2",
+  "es": "voto solemne",
+  "fr": "vœu, serment",
+  "ar": "نذر"
  },
  {
   "tr": "bayağı",
   "en": "vulgar",
   "de": "vulgär",
-  "level": "C2"
+  "level": "C2",
+  "es": "vulgar",
+  "fr": "vulgaire",
+  "ar": "سوقي"
  },
  {
   "tr": "azalmak",
   "en": "wane",
   "de": "schwinden",
-  "level": "C2"
+  "level": "C2",
+  "es": "menguar",
+  "fr": "décroître",
+  "ar": "يتضاءل"
  },
  {
   "tr": "sebepsiz",
   "en": "wanton",
   "de": "mutwillig",
-  "level": "C2"
+  "level": "C2",
+  "es": "injustificado, desenfrenado",
+  "fr": "gratuit, débridé",
+  "ar": "طائش بلا مبرر"
  },
  {
   "tr": "ihtiyatlı",
   "en": "wary",
   "de": "vorsichtig",
-  "level": "C2"
+  "level": "C2",
+  "es": "receloso",
+  "fr": "méfiant",
+  "ar": "حذر متوجس"
  },
  {
   "tr": "ters (söz dinlemez)",
   "en": "wayward",
   "de": "eigensinnig",
-  "level": "C2"
+  "level": "C2",
+  "es": "díscolo",
+  "fr": "rebelle, capricieux",
+  "ar": "منحرف عن الطاعة"
  },
  {
   "tr": "geçici heves",
   "en": "whim",
   "de": "Laune",
-  "level": "C2"
+  "level": "C2",
+  "es": "antojo",
+  "fr": "lubie",
+  "ar": "نزوة"
  },
  {
   "tr": "kullanmak (güç)",
   "en": "wield",
   "de": "schwingen",
-  "level": "C2"
+  "level": "C2",
+  "es": "blandir, ejercer",
+  "fr": "manier, exercer",
+  "ar": "يمسك بزمام القوة"
  },
  {
   "tr": "kurnaz",
   "en": "wily",
   "de": "gerissen",
-  "level": "C2"
+  "level": "C2",
+  "es": "artero",
+  "fr": "rusé",
+  "ar": "محتال"
  },
  {
   "tr": "solmak",
   "en": "wither",
   "de": "verwelken",
-  "level": "C2"
+  "level": "C2",
+  "es": "marchitarse",
+  "fr": "se faner",
+  "ar": "يذبل"
  },
  {
   "tr": "dert",
   "en": "woe",
   "de": "Leid",
-  "level": "C2"
+  "level": "C2",
+  "es": "aflicción",
+  "fr": "malheur",
+  "ar": "بلوى"
  },
  {
   "tr": "öfke (büyük)",
   "en": "wrath",
   "de": "Zorn",
-  "level": "C2"
+  "level": "C2",
+  "es": "ira",
+  "fr": "courroux",
+  "ar": "غضب عارم"
  },
  {
   "tr": "burkmak",
   "en": "wrench",
   "de": "verrenken",
-  "level": "C2"
+  "level": "C2",
+  "es": "torcer",
+  "fr": "tordre violemment",
+  "ar": "يلوي بعنف"
  },
  {
   "tr": "sefil",
   "en": "wretched",
   "de": "elend",
-  "level": "C2"
+  "level": "C2",
+  "es": "desdichado",
+  "fr": "misérable",
+  "ar": "تعيس"
  },
  {
   "tr": "kıvranmak",
   "en": "writhe",
   "de": "sich winden",
-  "level": "C2"
+  "level": "C2",
+  "es": "retorcerse",
+  "fr": "se tordre de douleur",
+  "ar": "يتلوى"
  },
  {
   "tr": "özlem duymak",
   "en": "yearn",
   "de": "sich sehnen",
-  "level": "C2"
+  "level": "C2",
+  "es": "anhelar",
+  "fr": "aspirer ardemment",
+  "ar": "يتوق"
  },
  {
   "tr": "doruk",
   "en": "zenith",
   "de": "Zenit",
-  "level": "C2"
+  "level": "C2",
+  "es": "cenit",
+  "fr": "zénith",
+  "ar": "أوج"
  },
  {
   "tr": "himaye",
   "en": "aegis",
   "de": "Schirmherrschaft",
-  "level": "C2"
+  "level": "C2",
+  "es": "égida",
+  "fr": "égide",
+  "ar": "رعاية"
  },
  {
   "tr": "simya",
   "en": "alchemy",
   "de": "Alchemie",
-  "level": "C2"
+  "level": "C2",
+  "es": "alquimia",
+  "fr": "alchimie",
+  "ar": "الخيمياء"
  },
  {
   "tr": "girinti",
   "en": "alcove",
   "de": "Nische",
-  "level": "C2"
+  "level": "C2",
+  "es": "nicho",
+  "fr": "alcôve",
+  "ar": "كوة"
  },
  {
   "tr": "alegori",
   "en": "allegory",
   "de": "Allegorie",
-  "level": "C2"
+  "level": "C2",
+  "es": "alegoría",
+  "fr": "allégorie",
+  "ar": "قصة رمزية"
  },
  {
   "tr": "cazibe",
   "en": "allure",
   "de": "Reiz",
-  "level": "C2"
+  "level": "C2",
+  "es": "encanto seductor",
+  "fr": "attrait",
+  "ar": "إغراء"
  },
  {
   "tr": "havada",
   "en": "aloft",
   "de": "in der Höhe",
-  "level": "C2"
+  "level": "C2",
+  "es": "en alto",
+  "fr": "en l'air",
+  "ar": "عاليا"
  },
  {
   "tr": "karışım (alaşım)",
   "en": "amalgam",
   "de": "Amalgam",
-  "level": "C2"
+  "level": "C2",
+  "es": "amalgama",
+  "fr": "amalgame",
+  "ar": "خليط متنوع"
  },
  {
   "tr": "tanrı yemeği",
   "en": "ambrosia",
   "de": "Ambrosia",
-  "level": "C2"
+  "level": "C2",
+  "es": "ambrosía",
+  "fr": "ambroisie",
+  "ar": "طعام الآلهة"
  },
  {
   "tr": "uyumlu",
   "en": "amenable",
   "de": "zugänglich",
-  "level": "C2"
+  "level": "C2",
+  "es": "dispuesto a",
+  "fr": "disposé, réceptif",
+  "ar": "طيع قابل للإقناع"
  },
  {
   "tr": "anarşi",
   "en": "anarchy",
   "de": "Anarchie",
-  "level": "C2"
+  "level": "C2",
+  "es": "anarquía",
+  "fr": "anarchie",
+  "ar": "فوضوية"
  },
  {
   "tr": "soy",
   "en": "ancestry",
   "de": "Abstammung",
-  "level": "C2"
+  "level": "C2",
+  "es": "ascendencia",
+  "fr": "ascendance",
+  "ar": "النسب"
  },
  {
   "tr": "ıstırap",
   "en": "anguish",
   "de": "Qual",
-  "level": "C2"
+  "level": "C2",
+  "es": "angustia",
+  "fr": "angoisse",
+  "ar": "كرب"
  },
  {
   "tr": "marş",
   "en": "anthem",
   "de": "Hymne (National)",
-  "level": "C2"
+  "level": "C2",
+  "es": "himno nacional",
+  "fr": "hymne national",
+  "ar": "نشيد"
  },
  {
   "tr": "antik çağ",
   "en": "antiquity",
   "de": "Antike",
-  "level": "C2"
+  "level": "C2",
+  "es": "antigüedad",
+  "fr": "antiquité",
+  "ar": "العصور القديمة"
  },
  {
   "tr": "açıklık",
   "en": "aperture",
   "de": "Öffnung",
-  "level": "C2"
+  "level": "C2",
+  "es": "apertura",
+  "fr": "ouverture, orifice",
+  "ar": "فتحة"
  },
  {
   "tr": "özdeyiş",
   "en": "aphorism",
   "de": "Aphorismus",
-  "level": "C2"
+  "level": "C2",
+  "es": "aforismo",
+  "fr": "aphorisme",
+  "ar": "حكمة موجزة"
  },
  {
   "tr": "doruk noktası",
   "en": "apex",
   "de": "Gipfel (Spitze)",
-  "level": "C2"
+  "level": "C2",
+  "es": "cúspide",
+  "fr": "sommet",
+  "ar": "قمة الهرم"
  },
  {
   "tr": "doruk",
   "en": "apogee",
   "de": "Höhepunkt",
-  "level": "C2"
+  "level": "C2",
+  "es": "apogeo",
+  "fr": "apogée",
+  "ar": "أوج المجد"
  },
  {
   "tr": "havari",
   "en": "apostle",
   "de": "Apostel",
-  "level": "C2"
+  "level": "C2",
+  "es": "apóstol",
+  "fr": "apôtre",
+  "ar": "رسول داعية"
  },
  {
   "tr": "dehşete düşürmek",
   "en": "appall",
   "de": "entsetzen",
-  "level": "C2"
+  "level": "C2",
+  "es": "horrorizar",
+  "fr": "horrifier",
+  "ar": "يروع"
  },
  {
   "tr": "haberdar etmek",
   "en": "apprise",
   "de": "in Kenntnis setzen",
-  "level": "C2"
+  "level": "C2",
+  "es": "informar",
+  "fr": "informer, aviser",
+  "ar": "يطلع على"
  },
  {
   "tr": "hakem (karar veren)",
   "en": "arbiter",
   "de": "Schiedsrichter (Entscheider)",
-  "level": "C2"
+  "level": "C2",
+  "es": "árbitro",
+  "fr": "arbitre",
+  "ar": "الحكم الفاصل"
  },
  {
   "tr": "ateşkes anlaşması",
   "en": "armistice",
   "de": "Waffenstillstand",
-  "level": "C2"
+  "level": "C2",
+  "es": "armisticio",
+  "fr": "armistice",
+  "ar": "اتفاقية الهدنة"
  },
  {
   "tr": "cephanelik",
   "en": "arsenal",
   "de": "Arsenal",
-  "level": "C2"
+  "level": "C2",
+  "es": "arsenal",
+  "fr": "arsenal",
+  "ar": "ترسانة"
  },
  {
   "tr": "zanaatkar",
   "en": "artisan",
   "de": "Handwerker",
-  "level": "C2"
+  "level": "C2",
+  "es": "artesano",
+  "fr": "artisan d'art",
+  "ar": "صانع ماهر"
  },
  {
   "tr": "çarpık",
   "en": "askew",
   "de": "schief",
-  "level": "C2"
+  "level": "C2",
+  "es": "torcido",
+  "fr": "de travers",
+  "ar": "مائل"
  },
  {
   "tr": "iftira (leke)",
   "en": "aspersion",
   "de": "Verunglimpfung",
-  "level": "C2"
+  "level": "C2",
+  "es": "calumnia",
+  "fr": "insinuation malveillante",
+  "ar": "طعن في السمعة"
  },
  {
   "tr": "vahşet",
   "en": "atrocity",
   "de": "Gräueltat",
-  "level": "C2"
+  "level": "C2",
+  "es": "atrocidad",
+  "fr": "atrocité",
+  "ar": "فظاعة"
  },
  {
   "tr": "haber vermek",
   "en": "augur",
   "de": "verheißen",
-  "level": "C2"
+  "level": "C2",
+  "es": "augurar",
+  "fr": "augurer",
+  "ar": "يبشر أو ينذر"
  },
  {
   "tr": "aura",
   "en": "aura",
   "de": "Aura",
-  "level": "C2"
+  "level": "C2",
+  "es": "aura",
+  "fr": "aura",
+  "ar": "هالة"
  },
  {
   "tr": "açıkça itiraf etmek",
   "en": "avow",
   "de": "beteuern",
-  "level": "C2"
+  "level": "C2",
+  "es": "confesar",
+  "fr": "avouer ouvertement",
+  "ar": "يجاهر"
  },
  {
   "tr": "aksiyom",
   "en": "axiom",
   "de": "Axiom",
-  "level": "C2"
+  "level": "C2",
+  "es": "axioma",
+  "fr": "axiome",
+  "ar": "مسلمة"
  },
  {
   "tr": "gök mavisi",
   "en": "azure",
   "de": "Azurblau",
-  "level": "C2"
+  "level": "C2",
+  "es": "azul celeste",
+  "fr": "azur",
+  "ar": "لازوردي"
  },
  {
   "tr": "barok",
   "en": "baroque",
   "de": "Barock",
-  "level": "C2"
+  "level": "C2",
+  "es": "barroco",
+  "fr": "baroque",
+  "ar": "باروكي"
  },
  {
   "tr": "yalanlamak",
   "en": "belie",
   "de": "widerlegen (Lügen strafen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "desmentir",
+  "fr": "démentir",
+  "ar": "يناقض الظاهر"
  },
  {
   "tr": "savaş yanlısı",
   "en": "bellicose",
   "de": "kriegerisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "belicoso",
+  "fr": "belliqueux, va-t-en-guerre",
+  "ar": "محب للحرب"
  },
  {
   "tr": "yoksun kalmış",
   "en": "bereft",
   "de": "beraubt",
-  "level": "C2"
+  "level": "C2",
+  "es": "privado de",
+  "fr": "dépossédé",
+  "ar": "محروم"
  },
  {
   "tr": "kuşatmak",
   "en": "beset",
   "de": "bedrängen",
-  "level": "C2"
+  "level": "C2",
+  "es": "asediar",
+  "fr": "assaillir de soucis",
+  "ar": "يحيط به"
  },
  {
   "tr": "kuşatmak (şehir)",
   "en": "besiege",
   "de": "belagern",
-  "level": "C2"
+  "level": "C2",
+  "es": "sitiar",
+  "fr": "assiéger",
+  "ar": "يحاصر المدينة"
  },
  {
   "tr": "topluluk",
   "en": "bevy",
   "de": "Schar",
-  "level": "C2"
+  "level": "C2",
+  "es": "grupo numeroso",
+  "fr": "volée, groupe",
+  "ar": "سرب من الناس"
  },
  {
   "tr": "dolandırmak",
   "en": "bilk",
   "de": "prellen",
-  "level": "C2"
+  "level": "C2",
+  "es": "estafar",
+  "fr": "escroquer",
+  "ar": "يحتال على"
  },
  {
   "tr": "burjuva",
   "en": "bourgeois",
   "de": "bürgerlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "burgués",
+  "fr": "bourgeois",
+  "ar": "برجوازي"
  },
  {
   "tr": "dizgin",
   "en": "bridle",
   "de": "Zaumzeug",
-  "level": "C2"
+  "level": "C2",
+  "es": "brida",
+  "fr": "bride",
+  "ar": "لجام"
  },
  {
   "tr": "siper",
   "en": "bulwark",
   "de": "Bollwerk",
-  "level": "C2"
+  "level": "C2",
+  "es": "baluarte",
+  "fr": "rempart",
+  "ar": "حصن واق"
  },
  {
   "tr": "parlatmak",
   "en": "burnish",
   "de": "polieren",
-  "level": "C2"
+  "level": "C2",
+  "es": "bruñir",
+  "fr": "polir, lustrer",
+  "ar": "يلمع"
  },
  {
   "tr": "gizli depo",
   "en": "cache",
   "de": "Versteck",
-  "level": "C2"
+  "level": "C2",
+  "es": "escondrijo",
+  "fr": "cache",
+  "ar": "مخبأ"
  },
  {
   "tr": "toy",
   "en": "callow",
   "de": "unreif",
-  "level": "C2"
+  "level": "C2",
+  "es": "inexperto",
+  "fr": "novice, immature",
+  "ar": "غر"
  },
  {
   "tr": "temel",
   "en": "cardinal",
   "de": "Kardinal-",
-  "level": "C2"
+  "level": "C2",
+  "es": "cardinal",
+  "fr": "cardinal",
+  "ar": "رئيسي"
  },
  {
   "tr": "karikatür",
   "en": "caricature",
   "de": "Karikatur",
-  "level": "C2"
+  "level": "C2",
+  "es": "caricatura",
+  "fr": "caricature",
+  "ar": "رسم ساخر"
  },
  {
   "tr": "katliam",
   "en": "carnage",
   "de": "Gemetzel",
-  "level": "C2"
+  "level": "C2",
+  "es": "matanza",
+  "fr": "carnage",
+  "ar": "مجزرة"
  },
  {
   "tr": "umursamaz",
   "en": "cavalier",
   "de": "nonchalant",
-  "level": "C2"
+  "level": "C2",
+  "es": "altivo, despreocupado",
+  "fr": "cavalier, désinvolte",
+  "ar": "مستخف"
  },
  {
   "tr": "göksel",
   "en": "celestial",
   "de": "himmlisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "celestial",
+  "fr": "céleste",
+  "ar": "سماوي"
  },
  {
   "tr": "zihinsel",
   "en": "cerebral",
   "de": "geistig",
-  "level": "C2"
+  "level": "C2",
+  "es": "cerebral",
+  "fr": "cérébral",
+  "ar": "عقلاني"
  },
  {
   "tr": "şarlatan",
   "en": "charlatan",
   "de": "Scharlatan",
-  "level": "C2"
+  "level": "C2",
+  "es": "charlatán",
+  "fr": "charlatan",
+  "ar": "دجال"
  },
  {
   "tr": "şövalyelik",
   "en": "chivalry",
   "de": "Ritterlichkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "caballerosidad",
+  "fr": "chevalerie",
+  "ar": "الفروسية"
  },
  {
   "tr": "yarmak",
   "en": "cleave",
   "de": "spalten",
-  "level": "C2"
+  "level": "C2",
+  "es": "hender",
+  "fr": "fendre",
+  "ar": "يشق"
  },
  {
   "tr": "manastır avlusu",
   "en": "cloister",
   "de": "Kreuzgang",
-  "level": "C2"
+  "level": "C2",
+  "es": "claustro",
+  "fr": "cloître",
+  "ar": "رواق الدير"
  },
  {
   "tr": "özet derleme",
   "en": "compendium",
   "de": "Kompendium",
-  "level": "C2"
+  "level": "C2",
+  "es": "compendio",
+  "fr": "compendium",
+  "ar": "موجز جامع"
  },
  {
   "tr": "büyük yangın",
   "en": "conflagration",
   "de": "Großbrand",
-  "level": "C2"
+  "level": "C2",
+  "es": "conflagración",
+  "fr": "conflagration",
+  "ar": "حريق هائل"
  },
  {
   "tr": "tahmin",
   "en": "conjecture",
   "de": "Vermutung",
-  "level": "C2"
+  "level": "C2",
+  "es": "conjetura",
+  "fr": "conjecture",
+  "ar": "تخمين"
  },
  {
   "tr": "uzman (zevk)",
   "en": "connoisseur",
   "de": "Kenner",
-  "level": "C2"
+  "level": "C2",
+  "es": "entendido",
+  "fr": "connaisseur",
+  "ar": "خبير متذوق"
  },
  {
   "tr": "neşeli (arkadaş canlısı)",
   "en": "convivial",
   "de": "gesellig",
-  "level": "C2"
+  "level": "C2",
+  "es": "jovial",
+  "fr": "convivial",
+  "ar": "أنيس"
  },
  {
   "tr": "bereket",
   "en": "cornucopia",
   "de": "Füllhorn",
-  "level": "C2"
+  "level": "C2",
+  "es": "cornucopia",
+  "fr": "corne d'abondance",
+  "ar": "وفرة وخيرات"
  },
  {
   "tr": "açgözlülük",
   "en": "cupidity",
   "de": "Habgier",
-  "level": "C2"
+  "level": "C2",
+  "es": "codicia",
+  "fr": "cupidité",
+  "ar": "طمع"
  },
  {
   "tr": "huysuz ihtiyar",
   "en": "curmudgeon",
   "de": "Griesgram",
-  "level": "C2"
+  "level": "C2",
+  "es": "cascarrabias",
+  "fr": "vieux grincheux",
+  "ar": "عجوز نكد"
  },
  {
   "tr": "ilgi odağı",
   "en": "cynosure",
   "de": "Mittelpunkt",
-  "level": "C2"
+  "level": "C2",
+  "es": "centro de atención",
+  "fr": "point de mire",
+  "ar": "محط الأنظار"
  },
  {
   "tr": "çekinmek (itiraz)",
   "en": "demur",
   "de": "Einwände erheben",
-  "level": "C2"
+  "level": "C2",
+  "es": "objetar",
+  "fr": "soulever une objection",
+  "ar": "يعترض بتردد"
  },
  {
   "tr": "çözülme (hikaye sonu)",
   "en": "denouement",
   "de": "Auflösung",
-  "level": "C2"
+  "level": "C2",
+  "es": "desenlace",
+  "fr": "dénouement",
+  "ar": "حل العقدة"
  },
  {
   "tr": "içler acısı",
   "en": "deplorable",
   "de": "bedauernswert",
-  "level": "C2"
+  "level": "C2",
+  "es": "deplorable",
+  "fr": "déplorable",
+  "ar": "يرثى له"
  },
  {
   "tr": "kutsallığı bozmak",
   "en": "desecrate",
   "de": "schänden",
-  "level": "C2"
+  "level": "C2",
+  "es": "profanar",
+  "fr": "profaner",
+  "ar": "ينتهك الحرمة"
  },
  {
   "tr": "kurutmak",
   "en": "desiccate",
   "de": "austrocknen",
-  "level": "C2"
+  "level": "C2",
+  "es": "desecar",
+  "fr": "dessécher",
+  "ar": "يجفف تماما"
  },
  {
   "tr": "amatör (meraklı)",
   "en": "dilettante",
   "de": "Dilettant",
-  "level": "C2"
+  "level": "C2",
+  "es": "diletante",
+  "fr": "dilettante",
+  "ar": "هاو"
  },
  {
   "tr": "şaşkına çevirmek",
   "en": "discombobulate",
   "de": "verwirren (durcheinander)",
-  "level": "C2"
+  "level": "C2",
+  "es": "desconcertar del todo",
+  "fr": "déboussoler",
+  "ar": "يبلبل"
  },
  {
   "tr": "tarafsız (duygusuz)",
   "en": "dispassionate",
   "de": "leidenschaftslos",
-  "level": "C2"
+  "level": "C2",
+  "es": "desapasionado",
+  "fr": "dépassionné",
+  "ar": "هادئ موضوعي"
  },
  {
   "tr": "şişirmek",
   "en": "distend",
   "de": "aufblähen",
-  "level": "C2"
+  "level": "C2",
+  "es": "distender",
+  "fr": "distendre",
+  "ar": "يمدد بالانتفاخ"
  },
  {
   "tr": "gündüz etkin",
   "en": "diurnal",
   "de": "tagaktiv",
-  "level": "C2"
+  "level": "C2",
+  "es": "diurno",
+  "fr": "diurne",
+  "ar": "نهاري"
  },
  {
   "tr": "dogmatik",
   "en": "doctrinaire",
   "de": "doktrinär",
-  "level": "C2"
+  "level": "C2",
+  "es": "doctrinario",
+  "fr": "doctrinaire",
+  "ar": "متمسك بالنظريات"
  },
  {
   "tr": "durgunluk",
   "en": "doldrums",
   "de": "Flaute",
-  "level": "C2"
+  "level": "C2",
+  "es": "marasmo",
+  "fr": "marasme",
+  "ar": "خمول وكساد"
  },
  {
   "tr": "kederli",
   "en": "dolorous",
   "de": "schmerzvoll",
-  "level": "C2"
+  "level": "C2",
+  "es": "doloroso",
+  "fr": "douloureux, plaintif",
+  "ar": "حزين أليم"
  },
  {
   "tr": "cüruf",
   "en": "dross",
   "de": "Schlacke",
-  "level": "C2"
+  "level": "C2",
+  "es": "escoria",
+  "fr": "scories",
+  "ar": "خبث المعدن"
  },
  {
   "tr": "dövülebilir",
   "en": "ductile",
   "de": "dehnbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "dúctil",
+  "fr": "ductile",
+  "ar": "قابل للسحب"
  },
  {
   "tr": "kandırmak",
   "en": "dupe",
   "de": "täuschen (hereinlegen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "embaucar",
+  "fr": "duper",
+  "ar": "يغرر به"
  },
  {
   "tr": "baskı (zorlama)",
   "en": "duress",
   "de": "Zwang",
-  "level": "C2"
+  "level": "C2",
+  "es": "coacción",
+  "fr": "contrainte, coercition",
+  "ar": "إكراه"
  },
  {
   "tr": "ahlaken yükseltmek",
   "en": "edify",
   "de": "erbauen",
-  "level": "C2"
+  "level": "C2",
+  "es": "edificar moralmente",
+  "fr": "édifier",
+  "ar": "يهذب"
  },
  {
   "tr": "etkinlik",
   "en": "efficacy",
   "de": "Wirksamkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "eficacia",
+  "fr": "efficacité",
+  "ar": "فاعلية"
  },
  {
   "tr": "kukla (suret)",
   "en": "effigy",
   "de": "Abbild",
-  "level": "C2"
+  "level": "C2",
+  "es": "efigie",
+  "fr": "effigie",
+  "ar": "دمية تمثل شخصا"
  },
  {
   "tr": "atık su",
   "en": "effluent",
   "de": "Abwasser",
-  "level": "C2"
+  "level": "C2",
+  "es": "efluente",
+  "fr": "effluent",
+  "ar": "مياه صرف صناعية"
  },
  {
   "tr": "çıkış",
   "en": "egress",
   "de": "Ausgang",
-  "level": "C2"
+  "level": "C2",
+  "es": "salida",
+  "fr": "issue",
+  "ar": "مخرج"
  },
  {
   "tr": "iksir",
   "en": "elixir",
   "de": "Elixier",
-  "level": "C2"
+  "level": "C2",
+  "es": "elixir",
+  "fr": "élixir",
+  "ar": "إكسير"
  },
  {
   "tr": "karıştırmak",
   "en": "embroil",
   "de": "verwickeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "enredar en un lío",
+  "fr": "mêler à un conflit",
+  "ar": "يزج به"
  },
  {
   "tr": "büyük saygınlık",
   "en": "eminence",
   "de": "Eminenz",
-  "level": "C2"
+  "level": "C2",
+  "es": "eminencia",
+  "fr": "éminence",
+  "ar": "مكانة رفيعة"
  },
  {
   "tr": "elçi",
   "en": "emissary",
   "de": "Gesandter",
-  "level": "C2"
+  "level": "C2",
+  "es": "emisario",
+  "fr": "émissaire",
+  "ar": "مبعوث"
  },
  {
   "tr": "övgü",
   "en": "encomium",
   "de": "Lobrede",
-  "level": "C2"
+  "level": "C2",
+  "es": "encomio",
+  "fr": "panégyrique, éloge",
+  "ar": "مديح"
  },
  {
   "tr": "kendinden geçirmek",
   "en": "enrapture",
   "de": "entzücken",
-  "level": "C2"
+  "level": "C2",
+  "es": "arrobar",
+  "fr": "ravir",
+  "ar": "يأسر بالنشوة"
  },
  {
   "tr": "yerleşmek",
   "en": "ensconce",
   "de": "sich einnisten",
-  "level": "C2"
+  "level": "C2",
+  "es": "arrellanarse",
+  "fr": "s'installer confortablement",
+  "ar": "يتربع"
  },
  {
   "tr": "büyülemek (tutsak)",
   "en": "enthral",
   "de": "fesseln (bannen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "cautivar",
+  "fr": "captiver totalement",
+  "ar": "يستعبد بالسحر"
  },
  {
   "tr": "gurme",
   "en": "epicure",
   "de": "Feinschmecker",
-  "level": "C2"
+  "level": "C2",
+  "es": "sibarita",
+  "fr": "épicurien, gourmet",
+  "ar": "ذواقة"
  },
  {
   "tr": "lakap",
   "en": "epithet",
   "de": "Beiname",
-  "level": "C2"
+  "level": "C2",
+  "es": "epíteto",
+  "fr": "épithète",
+  "ar": "نعت"
  },
  {
   "tr": "yoldan sapmış",
   "en": "errant",
   "de": "fehlgeleitet",
-  "level": "C2"
+  "level": "C2",
+  "es": "descarriado",
+  "fr": "errant, égaré",
+  "ar": "ضال عن الطريق"
  },
  {
   "tr": "taklit",
   "en": "ersatz",
   "de": "Ersatz",
-  "level": "C2"
+  "level": "C2",
+  "es": "sucedáneo",
+  "fr": "ersatz",
+  "ar": "بديل مزيف"
  },
  {
   "tr": "eski (önceki)",
   "en": "erstwhile",
   "de": "ehemalig",
-  "level": "C2"
+  "level": "C2",
+  "es": "antiguo, otrora",
+  "fr": "d'autrefois",
+  "ar": "السابق"
  },
  {
   "tr": "ahlak anlayışı",
   "en": "ethos",
   "de": "Ethos",
-  "level": "C2"
+  "level": "C2",
+  "es": "ethos",
+  "fr": "éthos",
+  "ar": "روح القيم"
  },
  {
   "tr": "anma konuşması",
   "en": "eulogy",
   "de": "Trauerrede",
-  "level": "C2"
+  "level": "C2",
+  "es": "panegírico fúnebre",
+  "fr": "éloge funèbre",
+  "ar": "رثاء"
  },
  {
   "tr": "titiz (zorlu)",
   "en": "exacting",
   "de": "anspruchsvoll",
-  "level": "C2"
+  "level": "C2",
+  "es": "exigente",
+  "fr": "exigeant",
+  "ar": "متطلب"
  },
  {
   "tr": "berbat",
   "en": "execrable",
   "de": "abscheulich (schlecht)",
-  "level": "C2"
+  "level": "C2",
+  "es": "execrable",
+  "fr": "exécrable",
+  "ar": "رديء جدا"
  },
  {
   "tr": "acil durum",
   "en": "exigency",
   "de": "Notlage",
-  "level": "C2"
+  "level": "C2",
+  "es": "exigencia",
+  "fr": "exigence urgente",
+  "ar": "ضرورة ملحة"
  },
  {
   "tr": "gurbetçi",
   "en": "expatriate",
   "de": "Auswanderer",
-  "level": "C2"
+  "level": "C2",
+  "es": "expatriado",
+  "fr": "expatrié",
+  "ar": "مغترب"
  },
  {
   "tr": "açıklamak (ayrıntılı)",
   "en": "explicate",
   "de": "erläutern",
-  "level": "C2"
+  "level": "C2",
+  "es": "explicar a fondo",
+  "fr": "expliciter",
+  "ar": "يفصل الشرح"
  },
  {
   "tr": "itiraz etmek",
   "en": "expostulate",
   "de": "protestieren",
-  "level": "C2"
+  "level": "C2",
+  "es": "reconvenir",
+  "fr": "protester, sermonner",
+  "ar": "يجادل معترضا"
  },
  {
   "tr": "mevcut",
   "en": "extant",
   "de": "vorhanden",
-  "level": "C2"
+  "level": "C2",
+  "es": "existente",
+  "fr": "subsistant",
+  "ar": "لا يزال باقيا"
  },
  {
   "tr": "doğaçlama",
   "en": "extemporaneous",
   "de": "aus dem Stegreif",
-  "level": "C2"
+  "level": "C2",
+  "es": "improvisado",
+  "fr": "improvisé",
+  "ar": "مرتجل"
  },
  {
   "tr": "hafifletmek",
   "en": "extenuate",
   "de": "mildern",
-  "level": "C2"
+  "level": "C2",
+  "es": "atenuar la culpa",
+  "fr": "atténuer une faute",
+  "ar": "يخفف الذنب"
  },
  {
   "tr": "yaymak (sızdırmak)",
   "en": "exude",
   "de": "ausstrahlen",
-  "level": "C2"
+  "level": "C2",
+  "es": "exudar",
+  "fr": "exsuder",
+  "ar": "ينضح"
  },
  {
   "tr": "uydurmak",
   "en": "fabricate",
   "de": "erfinden (fälschen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "fabricar (mentiras)",
+  "fr": "fabriquer de toutes pièces",
+  "ar": "يختلق"
  },
  {
   "tr": "yüzeysel",
   "en": "facile",
   "de": "oberflächlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "simplista",
+  "fr": "facile, simpliste",
+  "ar": "سطحي مبسط"
  },
  {
   "tr": "dalkavukluk etmek",
   "en": "fawn",
   "de": "katzbuckeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "adular",
+  "fr": "flagorner",
+  "ar": "يتزلف"
  },
  {
   "tr": "bağlılık yemini",
   "en": "fealty",
   "de": "Treueid",
-  "level": "C2"
+  "level": "C2",
+  "es": "juramento de lealtad",
+  "fr": "allégeance féodale",
+  "ar": "عهد الولاء"
  },
  {
   "tr": "beceriksiz",
   "en": "feckless",
   "de": "nutzlos",
-  "level": "C2"
+  "level": "C2",
+  "es": "irresponsable",
+  "fr": "incapable, irresponsable",
+  "ar": "عديم الجدوى"
  },
  {
   "tr": "verimli",
   "en": "fecund",
   "de": "fruchtbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "fecundo",
+  "fr": "fécond",
+  "ar": "ولود"
  },
  {
   "tr": "pis kokulu",
   "en": "fetid",
   "de": "übelriechend",
-  "level": "C2"
+  "level": "C2",
+  "es": "fétido",
+  "fr": "fétide",
+  "ar": "نتن"
  },
  {
   "tr": "zincirlemek",
   "en": "fetter",
   "de": "fesseln",
-  "level": "C2"
+  "level": "C2",
+  "es": "encadenar",
+  "fr": "enchaîner",
+  "ar": "يكبل"
  },
  {
   "tr": "oyalama konuşması",
   "en": "filibuster",
   "de": "Dauerrede",
-  "level": "C2"
+  "level": "C2",
+  "es": "filibusterismo",
+  "fr": "obstruction parlementaire",
+  "ar": "تعطيل برلماني"
  },
  {
   "tr": "titiz (seçici)",
   "en": "finicky",
   "de": "wählerisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "quisquilloso",
+  "fr": "pointilleux, difficile",
+  "ar": "متأنق في الاختيار"
  },
  {
   "tr": "sarkık",
   "en": "flaccid",
   "de": "schlaff",
-  "level": "C2"
+  "level": "C2",
+  "es": "flácido",
+  "fr": "flasque",
+  "ar": "مترهل"
  },
  {
   "tr": "kırbaçlamak",
   "en": "flagellate",
   "de": "geißeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "flagelar",
+  "fr": "flageller",
+  "ar": "يجلد"
  },
  {
   "tr": "kırmızımsı (süslü)",
   "en": "florid",
   "de": "blumig",
-  "level": "C2"
+  "level": "C2",
+  "es": "rubicundo, recargado",
+  "fr": "fleuri, rougeaud",
+  "ar": "متورد ومنمق"
  },
  {
   "tr": "yeminle bırakmak",
   "en": "forswear",
   "de": "abschwören",
-  "level": "C2"
+  "level": "C2",
+  "es": "abjurar",
+  "fr": "abjurer",
+  "ar": "يقسم بالتخلي"
  },
  {
   "tr": "sert eleştirmek",
   "en": "fulminate",
   "de": "wettern",
-  "level": "C2"
+  "level": "C2",
+  "es": "fulminar",
+  "fr": "fulminer",
+  "ar": "يرعد منددا"
  },
  {
   "tr": "küf kokulu",
   "en": "fusty",
   "de": "muffig",
-  "level": "C2"
+  "level": "C2",
+  "es": "rancio, anticuado",
+  "fr": "qui sent le renfermé",
+  "ar": "عفن قديم"
  },
  {
   "tr": "inkar etmek",
   "en": "gainsay",
   "de": "bestreiten",
-  "level": "C2"
+  "level": "C2",
+  "es": "contradecir",
+  "fr": "contester",
+  "ar": "يجحد"
  },
  {
   "tr": "beceriksiz (sosyal)",
   "en": "gauche",
   "de": "unbeholfen (gesellschaftlich)",
-  "level": "C2"
+  "level": "C2",
+  "es": "torpe socialmente",
+  "fr": "gauche, maladroit",
+  "ar": "فج في التعامل"
  },
  {
   "tr": "sıska ve sakar",
   "en": "gawky",
   "de": "schlaksig",
-  "level": "C2"
+  "level": "C2",
+  "es": "desgarbado",
+  "fr": "dégingandé",
+  "ar": "طويل أخرق"
  },
  {
   "tr": "kibar (zarif)",
   "en": "genteel",
   "de": "vornehm",
-  "level": "C2"
+  "level": "C2",
+  "es": "refinado",
+  "fr": "distingué",
+  "ar": "راق"
  },
  {
   "tr": "ince tül",
   "en": "gossamer",
   "de": "hauchdünn",
-  "level": "C2"
+  "level": "C2",
+  "es": "gasa fina",
+  "fr": "fil de la Vierge",
+  "ar": "نسيج رقيق كالعنكبوت"
  },
  {
   "tr": "şatafatlı konuşan",
   "en": "grandiloquent",
   "de": "hochtrabend",
-  "level": "C2"
+  "level": "C2",
+  "es": "altisonante",
+  "fr": "pompeux",
+  "ar": "متشدق"
  },
  {
   "tr": "kahkaha",
   "en": "guffaw",
   "de": "schallendes Gelächter",
-  "level": "C2"
+  "level": "C2",
+  "es": "carcajada",
+  "fr": "gros éclat de rire",
+  "ar": "قهقهة"
  },
  {
   "tr": "tatla ilgili",
   "en": "gustatory",
   "de": "geschmacklich",
-  "level": "C2"
+  "level": "C2",
+  "es": "gustativo",
+  "fr": "gustatif",
+  "ar": "ذوقي"
  },
  {
   "tr": "aşırı övgü dolu biyografi",
   "en": "hagiography",
   "de": "Heiligenbiografie",
-  "level": "C2"
+  "level": "C2",
+  "es": "hagiografía",
+  "fr": "hagiographie",
+  "ar": "سيرة تقديسية"
  },
  {
   "tr": "ara",
   "en": "hiatus",
   "de": "Pause (Unterbrechung)",
-  "level": "C2"
+  "level": "C2",
+  "es": "hiato",
+  "fr": "hiatus",
+  "ar": "انقطاع مؤقت"
  },
  {
   "tr": "kıllı",
   "en": "hirsute",
   "de": "behaart",
-  "level": "C2"
+  "level": "C2",
+  "es": "hirsuto",
+  "fr": "hirsute",
+  "ar": "أشعر"
  },
  {
   "tr": "abartılı",
   "en": "histrionic",
   "de": "theatralisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "histriónico",
+  "fr": "histrionique",
+  "ar": "مسرحي مبالغ"
  },
  {
   "tr": "abartı",
   "en": "hyperbole",
   "de": "Übertreibung",
-  "level": "C2"
+  "level": "C2",
+  "es": "hipérbole",
+  "fr": "hyperbole",
+  "ar": "غلو"
  },
  {
   "tr": "yanıltıcı",
   "en": "illusory",
   "de": "illusorisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "ilusorio",
+  "fr": "illusoire",
+  "ar": "وهمي"
  },
  {
   "tr": "karmaşık durum",
   "en": "imbroglio",
   "de": "Wirrwarr",
-  "level": "C2"
+  "level": "C2",
+  "es": "embrollo",
+  "fr": "imbroglio",
+  "ar": "ورطة متشابكة"
  },
  {
   "tr": "beş parasız",
   "en": "impecunious",
   "de": "mittellos",
-  "level": "C2"
+  "level": "C2",
+  "es": "sin un céntimo",
+  "fr": "impécunieux",
+  "ar": "مفلس معدم"
  },
  {
   "tr": "saygısız",
   "en": "impertinent",
   "de": "unverschämt",
-  "level": "C2"
+  "level": "C2",
+  "es": "impertinente",
+  "fr": "impertinent",
+  "ar": "قليل الأدب"
  },
  {
   "tr": "soğukkanlı",
   "en": "imperturbable",
   "de": "unerschütterlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "imperturbable",
+  "fr": "imperturbable",
+  "ar": "لا يضطرب"
  },
  {
   "tr": "ısrar etmek",
   "en": "importune",
   "de": "bedrängen",
-  "level": "C2"
+  "level": "C2",
+  "es": "importunar",
+  "fr": "importuner",
+  "ar": "يلح مزعجا"
  },
  {
   "tr": "beddua",
   "en": "imprecation",
   "de": "Verwünschung",
-  "level": "C2"
+  "level": "C2",
+  "es": "imprecación",
+  "fr": "imprécation",
+  "ar": "لعنة"
  },
  {
   "tr": "arsız",
   "en": "impudent",
   "de": "frech",
-  "level": "C2"
+  "level": "C2",
+  "es": "impúdico",
+  "fr": "impudent",
+  "ar": "صفيق"
  },
  {
   "tr": "şüpheyle karşılamak",
   "en": "impugn",
   "de": "anzweifeln",
-  "level": "C2"
+  "level": "C2",
+  "es": "impugnar",
+  "fr": "mettre en cause",
+  "ar": "يطعن في"
  },
  {
   "tr": "henüz şekillenmemiş",
   "en": "inchoate",
   "de": "unfertig",
-  "level": "C2"
+  "level": "C2",
+  "es": "incipiente",
+  "fr": "embryonnaire",
+  "ar": "في طور التكوين"
  },
  {
   "tr": "ıslah olmaz",
   "en": "incorrigible",
   "de": "unverbesserlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "incorregible",
+  "fr": "incorrigible",
+  "ar": "لا يرجى إصلاحه"
  },
  {
   "tr": "inanmaz",
   "en": "incredulous",
   "de": "ungläubig",
-  "level": "C2"
+  "level": "C2",
+  "es": "incrédulo",
+  "fr": "incrédule",
+  "ar": "غير مصدق"
  },
  {
   "tr": "aşılamak",
   "en": "inculcate",
   "de": "einprägen",
-  "level": "C2"
+  "level": "C2",
+  "es": "inculcar",
+  "fr": "inculquer",
+  "ar": "يغرس"
  },
  {
   "tr": "saf (dürüst)",
   "en": "ingenuous",
   "de": "arglos",
-  "level": "C2"
+  "level": "C2",
+  "es": "ingenuo, candoroso",
+  "fr": "ingénu",
+  "ar": "بريء صادق"
  },
  {
   "tr": "sevdirmeye çalışmak",
   "en": "ingratiate",
   "de": "sich einschmeicheln",
-  "level": "C2"
+  "level": "C2",
+  "es": "congraciarse",
+  "fr": "s'insinuer dans les bonnes grâces",
+  "ar": "يتقرب متملقا"
  },
  {
   "tr": "düşmanca",
   "en": "inimical",
   "de": "feindselig",
-  "level": "C2"
+  "level": "C2",
+  "es": "adverso",
+  "fr": "hostile, néfaste",
+  "ar": "معاد ضار"
  },
  {
   "tr": "taklit edilemez",
   "en": "inimitable",
   "de": "unnachahmlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "inimitable",
+  "fr": "inimitable",
+  "ar": "لا يضاهى"
  },
  {
   "tr": "tatsız",
   "en": "insipid",
   "de": "geschmacklos",
-  "level": "C2"
+  "level": "C2",
+  "es": "insípido",
+  "fr": "insipide",
+  "ar": "مسيخ"
  },
  {
   "tr": "kaygısız",
   "en": "insouciant",
   "de": "unbekümmert",
-  "level": "C2"
+  "level": "C2",
+  "es": "despreocupado",
+  "fr": "insouciant",
+  "ar": "خالي البال"
  },
  {
   "tr": "isyancı",
   "en": "insurgent",
   "de": "Aufständischer",
-  "level": "C2"
+  "level": "C2",
+  "es": "insurgente",
+  "fr": "insurgé",
+  "ar": "متمرد مسلح"
  },
  {
   "tr": "davetsiz misafir",
   "en": "interloper",
   "de": "Eindringling",
-  "level": "C2"
+  "level": "C2",
+  "es": "intruso",
+  "fr": "intrus",
+  "ar": "دخيل متطفل"
  },
  {
   "tr": "alıştırmak",
   "en": "inure",
   "de": "abhärten",
-  "level": "C2"
+  "level": "C2",
+  "es": "habituar",
+  "fr": "endurcir, aguerrir",
+  "ar": "يعود على المشقة"
  },
  {
   "tr": "ağır sözler",
   "en": "invective",
   "de": "Beschimpfung",
-  "level": "C2"
+  "level": "C2",
+  "es": "invectiva",
+  "fr": "invective",
+  "ar": "شتائم"
  },
  {
   "tr": "kökleşmiş",
   "en": "inveterate",
   "de": "eingefleischt",
-  "level": "C2"
+  "level": "C2",
+  "es": "empedernido",
+  "fr": "invétéré",
+  "ar": "متأصل"
  },
  {
   "tr": "çabuk öfkelenen",
   "en": "irascible",
   "de": "jähzornig",
-  "level": "C2"
+  "level": "C2",
+  "es": "irascible",
+  "fr": "irascible",
+  "ar": "سريع الغضب"
  },
  {
   "tr": "gezgin",
   "en": "itinerant",
   "de": "umherziehend",
-  "level": "C2"
+  "level": "C2",
+  "es": "itinerante",
+  "fr": "itinérant",
+  "ar": "متجول"
  },
  {
   "tr": "sığ",
   "en": "jejune",
   "de": "naiv (fade)",
-  "level": "C2"
+  "level": "C2",
+  "es": "pueril, insustancial",
+  "fr": "creux, puéril",
+  "ar": "ضحل"
  },
  {
   "tr": "şovenlik",
   "en": "jingoism",
   "de": "Chauvinismus",
-  "level": "C2"
+  "level": "C2",
+  "es": "patrioterismo",
+  "fr": "chauvinisme",
+  "ar": "التعصب القومي"
  },
  {
   "tr": "labirent",
   "en": "labyrinth",
   "de": "Labyrinth",
-  "level": "C2"
+  "level": "C2",
+  "es": "laberinto",
+  "fr": "labyrinthe",
+  "ar": "متاهة"
  },
  {
   "tr": "isteksiz",
   "en": "lackadaisical",
   "de": "lustlos",
-  "level": "C2"
+  "level": "C2",
+  "es": "desganado",
+  "fr": "nonchalant, mou",
+  "ar": "متقاعس"
  },
  {
   "tr": "övgüye değer",
   "en": "laudable",
   "de": "lobenswert",
-  "level": "C2"
+  "level": "C2",
+  "es": "loable",
+  "fr": "louable",
+  "ar": "محمود"
  },
  {
   "tr": "cömertlik",
   "en": "largess",
   "de": "Großzügigkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "largueza",
+  "fr": "largesse",
+  "ar": "سخاء"
  },
  {
   "tr": "kalabalık (lejyon)",
   "en": "legion",
   "de": "Legion",
-  "level": "C2"
+  "level": "C2",
+  "es": "legión",
+  "fr": "légion",
+  "ar": "جحافل"
  },
  {
   "tr": "hafiflik",
   "en": "levity",
   "de": "Leichtfertigkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "ligereza",
+  "fr": "légèreté déplacée",
+  "ar": "استخفاف"
  },
  {
   "tr": "sözlük (dağarcık)",
   "en": "lexicon",
   "de": "Lexikon",
-  "level": "C2"
+  "level": "C2",
+  "es": "léxico",
+  "fr": "lexique",
+  "ar": "معجم"
  },
  {
   "tr": "ahlaksız",
   "en": "licentious",
   "de": "zügellos",
-  "level": "C2"
+  "level": "C2",
+  "es": "licencioso",
+  "fr": "licencieux",
+  "ar": "ماجن"
  },
  {
   "tr": "berrak",
   "en": "limpid",
   "de": "klar (durchsichtig)",
-  "level": "C2"
+  "level": "C2",
+  "es": "límpido",
+  "fr": "limpide",
+  "ar": "رائق"
  },
  {
   "tr": "esnek (vücut)",
   "en": "lithe",
   "de": "geschmeidig",
-  "level": "C2"
+  "level": "C2",
+  "es": "cimbreante",
+  "fr": "svelte et souple",
+  "ar": "رشيق القوام"
  },
  {
   "tr": "isteksiz",
   "en": "loath",
   "de": "abgeneigt",
-  "level": "C2"
+  "level": "C2",
+  "es": "reacio",
+  "fr": "peu enclin",
+  "ar": "كاره لفعل"
  },
  {
   "tr": "tiksinmek",
   "en": "loathe",
   "de": "verabscheuen",
-  "level": "C2"
+  "level": "C2",
+  "es": "detestar",
+  "fr": "détester profondément",
+  "ar": "يشمئز من"
  },
  {
   "tr": "hüzünlü",
   "en": "lugubrious",
   "de": "trübselig",
-  "level": "C2"
+  "level": "C2",
+  "es": "lúgubre",
+  "fr": "lugubre",
+  "ar": "مكتئب"
  },
  {
   "tr": "ışıklı",
   "en": "luminous",
   "de": "leuchtend",
-  "level": "C2"
+  "level": "C2",
+  "es": "luminoso",
+  "fr": "lumineux",
+  "ar": "مضيء"
  },
  {
   "tr": "dehşet verici",
   "en": "lurid",
   "de": "reißerisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "escabroso",
+  "fr": "sordide, sensationnel",
+  "ar": "مثير للاشمئزاز"
  },
  {
   "tr": "ürpertici",
   "en": "macabre",
   "de": "makaber",
-  "level": "C2"
+  "level": "C2",
+  "es": "macabro",
+  "fr": "macabre",
+  "ar": "مرعب كالموت"
  },
  {
   "tr": "entrikalar",
   "en": "machinations",
   "de": "Machenschaften",
-  "level": "C2"
+  "level": "C2",
+  "es": "maquinaciones",
+  "fr": "machinations",
+  "ar": "مكائد"
  },
  {
   "tr": "kötü niyet",
   "en": "malice",
   "de": "Bosheit",
-  "level": "C2"
+  "level": "C2",
+  "es": "malicia",
+  "fr": "malice, malveillance",
+  "ar": "سوء النية"
  },
  {
   "tr": "şekillendirilebilir",
   "en": "malleable",
   "de": "formbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "maleable",
+  "fr": "malléable",
+  "ar": "طيع التشكيل"
  },
  {
   "tr": "tavır (alışkanlık)",
   "en": "mannerism",
   "de": "Eigenart",
-  "level": "C2"
+  "level": "C2",
+  "es": "manierismo",
+  "fr": "manie, tic de langage",
+  "ar": "لازمة سلوكية"
  },
  {
   "tr": "savaşa ait",
   "en": "martial",
   "de": "kriegerisch (Kampf-)",
-  "level": "C2"
+  "level": "C2",
+  "es": "marcial",
+  "fr": "martial",
+  "ar": "عسكري قتالي"
  },
  {
   "tr": "şehit",
   "en": "martyr",
   "de": "Märtyrer",
-  "level": "C2"
+  "level": "C2",
+  "es": "mártir",
+  "fr": "martyr",
+  "ar": "شهيد"
  },
  {
   "tr": "maskeli balo",
   "en": "masquerade",
   "de": "Maskerade",
-  "level": "C2"
+  "level": "C2",
+  "es": "mascarada",
+  "fr": "bal masqué, mascarade",
+  "ar": "حفلة تنكرية"
  },
  {
   "tr": "aşırı duygusal",
   "en": "maudlin",
   "de": "rührselig",
-  "level": "C2"
+  "level": "C2",
+  "es": "sensiblero",
+  "fr": "larmoyant",
+  "ar": "مغرق في العاطفة"
  },
  {
   "tr": "yavan duygusal",
   "en": "mawkish",
   "de": "süßlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "ñoño",
+  "fr": "mièvre",
+  "ar": "عاطفي متكلف"
  },
  {
   "tr": "yalancı",
   "en": "mendacious",
   "de": "verlogen",
-  "level": "C2"
+  "level": "C2",
+  "es": "mendaz",
+  "fr": "mensonger",
+  "ar": "كذاب"
  },
  {
   "tr": "paralı asker",
   "en": "mercenary",
   "de": "Söldner",
-  "level": "C2"
+  "level": "C2",
+  "es": "mercenario",
+  "fr": "mercenaire",
+  "ar": "مرتزق"
  },
  {
   "tr": "kararsız (değişken)",
   "en": "mercurial",
   "de": "launisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "voluble",
+  "fr": "versatile, lunatique",
+  "ar": "زئبقي المزاج"
  },
  {
   "tr": "büyülemek",
   "en": "mesmerize",
   "de": "hypnotisieren",
-  "level": "C2"
+  "level": "C2",
+  "es": "hipnotizar",
+  "fr": "hypnotiser",
+  "ar": "يسلب اللب"
  },
  {
   "tr": "mecaz",
   "en": "metaphor",
   "de": "Metapher",
-  "level": "C2"
+  "level": "C2",
+  "es": "metáfora",
+  "fr": "métaphore",
+  "ar": "استعارة"
  },
  {
   "tr": "cesaret (karakter)",
   "en": "mettle",
   "de": "Mut (Charakter)",
-  "level": "C2"
+  "level": "C2",
+  "es": "temple",
+  "fr": "trempe",
+  "ar": "معدن الرجال"
  },
  {
   "tr": "kötü hava",
   "en": "miasma",
   "de": "Miasma",
-  "level": "C2"
+  "level": "C2",
+  "es": "miasma",
+  "fr": "miasmes",
+  "ar": "أبخرة فاسدة"
  },
  {
   "tr": "çevre (ortam)",
   "en": "milieu",
   "de": "Milieu",
-  "level": "C2"
+  "level": "C2",
+  "es": "entorno",
+  "fr": "milieu social",
+  "ar": "الوسط المحيط"
  },
  {
   "tr": "uşak",
   "en": "minion",
   "de": "Handlanger",
-  "level": "C2"
+  "level": "C2",
+  "es": "esbirro",
+  "fr": "sbire",
+  "ar": "تابع ذليل"
  },
  {
   "tr": "insan düşmanı",
   "en": "misanthrope",
   "de": "Menschenfeind",
-  "level": "C2"
+  "level": "C2",
+  "es": "misántropo",
+  "fr": "misanthrope",
+  "ar": "كاره البشر"
  },
  {
   "tr": "serseri",
   "en": "miscreant",
   "de": "Schurke",
-  "level": "C2"
+  "level": "C2",
+  "es": "bribón",
+  "fr": "mécréant",
+  "ar": "وغد"
  },
  {
   "tr": "akılda tutma tekniği",
   "en": "mnemonic",
   "de": "Eselsbrücke",
-  "level": "C2"
+  "level": "C2",
+  "es": "mnemotecnia",
+  "fr": "moyen mnémotechnique",
+  "ar": "وسيلة للتذكر"
  },
  {
   "tr": "yatıştırmak",
   "en": "mollify",
   "de": "besänftigen",
-  "level": "C2"
+  "level": "C2",
+  "es": "apaciguar",
+  "fr": "amadouer, calmer",
+  "ar": "يلين غضبه"
  },
  {
   "tr": "somurtkan",
   "en": "morose",
   "de": "mürrisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "hosco",
+  "fr": "morose",
+  "ar": "كئيب متجهم"
  },
  {
   "tr": "çok cömert",
   "en": "munificent",
   "de": "großzügig (sehr)",
-  "level": "C2"
+  "level": "C2",
+  "es": "munífico",
+  "fr": "munificent",
+  "ar": "جواد"
  },
  {
   "tr": "değişebilir",
   "en": "mutable",
   "de": "veränderlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "mudable",
+  "fr": "changeant",
+  "ar": "متبدل"
  },
  {
   "tr": "en alt nokta",
   "en": "nadir",
   "de": "Tiefpunkt",
-  "level": "C2"
+  "level": "C2",
+  "es": "nadir",
+  "fr": "nadir",
+  "ar": "الحضيض"
  },
  {
   "tr": "doğmakta olan",
   "en": "nascent",
   "de": "entstehend",
-  "level": "C2"
+  "level": "C2",
+  "es": "naciente",
+  "fr": "à l'état naissant",
+  "ar": "في مهده"
  },
  {
   "tr": "amansız düşman",
   "en": "nemesis",
   "de": "Erzfeind",
-  "level": "C2"
+  "level": "C2",
+  "es": "némesis",
+  "fr": "némésis",
+  "ar": "الخصم القاهر"
  },
  {
   "tr": "acemi (yeni dönme)",
   "en": "neophyte",
   "de": "Neuling",
-  "level": "C2"
+  "level": "C2",
+  "es": "neófito",
+  "fr": "néophyte",
+  "ar": "حديث الانضمام"
  },
  {
   "tr": "kayırmacılık",
   "en": "nepotism",
   "de": "Vetternwirtschaft",
-  "level": "C2"
+  "level": "C2",
+  "es": "nepotismo",
+  "fr": "népotisme",
+  "ar": "المحسوبية"
  },
  {
   "tr": "sinirlendirmek",
   "en": "nettle",
   "de": "ärgern (reizen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "irritar",
+  "fr": "piquer au vif",
+  "ar": "يستثير"
  },
  {
   "tr": "sıradan",
   "en": "nondescript",
   "de": "unscheinbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "anodino",
+  "fr": "quelconque",
+  "ar": "لا يميزه شيء"
  },
  {
   "tr": "önemsiz",
   "en": "nugatory",
   "de": "belanglos",
-  "level": "C2"
+  "level": "C2",
+  "es": "insignificante",
+  "fr": "futile, sans valeur",
+  "ar": "عديم القيمة"
  },
  {
   "tr": "inatçı (acımasız)",
   "en": "obdurate",
   "de": "verstockt",
-  "level": "C2"
+  "level": "C2",
+  "es": "empecinado",
+  "fr": "endurci",
+  "ar": "قاسي متصلب"
  },
  {
   "tr": "karıştırmak (anlaşılmaz yapmak)",
   "en": "obfuscate",
   "de": "verschleiern",
-  "level": "C2"
+  "level": "C2",
+  "es": "ofuscar",
+  "fr": "obscurcir",
+  "ar": "يعمي المعنى"
  },
  {
   "tr": "ölüm ilanı",
   "en": "obituary",
   "de": "Nachruf",
-  "level": "C2"
+  "level": "C2",
+  "es": "necrológica",
+  "fr": "nécrologie",
+  "ar": "نعي"
  },
  {
   "tr": "eğik",
   "en": "oblique",
   "de": "schräg",
-  "level": "C2"
+  "level": "C2",
+  "es": "oblicuo",
+  "fr": "oblique",
+  "ar": "منحرف مائل"
  },
  {
   "tr": "kötüleme",
   "en": "obloquy",
   "de": "Schmähung",
-  "level": "C2"
+  "level": "C2",
+  "es": "oprobio",
+  "fr": "opprobre",
+  "ar": "ذم وتشنيع"
  },
  {
   "tr": "kalın kafalı",
   "en": "obtuse",
   "de": "begriffsstutzig",
-  "level": "C2"
+  "level": "C2",
+  "es": "obtuso",
+  "fr": "obtus",
+  "ar": "بليد"
  },
  {
   "tr": "ortadan kaldırmak",
   "en": "obviate",
   "de": "überflüssig machen",
-  "level": "C2"
+  "level": "C2",
+  "es": "obviar",
+  "fr": "parer à",
+  "ar": "يغني عن"
  },
  {
   "tr": "gizli bilimler",
   "en": "occult",
   "de": "Okkultismus",
-  "level": "C2"
+  "level": "C2",
+  "es": "ocultismo",
+  "fr": "occultisme",
+  "ar": "علوم السحر"
  },
  {
   "tr": "müdahaleci",
   "en": "officious",
   "de": "übereifrig",
-  "level": "C2"
+  "level": "C2",
+  "es": "entrometido",
+  "fr": "zélé, envahissant",
+  "ar": "متدخل فضولي"
  },
  {
   "tr": "koku alma ile ilgili",
   "en": "olfactory",
   "de": "olfaktorisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "olfativo",
+  "fr": "olfactif",
+  "ar": "شمي"
  },
  {
   "tr": "görünürdeki",
   "en": "ostensible",
   "de": "angeblich",
-  "level": "C2"
+  "level": "C2",
+  "es": "aparente",
+  "fr": "apparent, prétendu",
+  "ar": "المعلن ظاهريا"
  },
  {
   "tr": "dışlamak",
   "en": "ostracize",
   "de": "ausgrenzen",
-  "level": "C2"
+  "level": "C2",
+  "es": "marginar",
+  "fr": "ostraciser",
+  "ar": "ينبذ اجتماعيا"
  },
  {
   "tr": "zafer şarkısı",
   "en": "paean",
   "de": "Lobgesang",
-  "level": "C2"
+  "level": "C2",
+  "es": "peán",
+  "fr": "péan",
+  "ar": "أنشودة النصر"
  },
  {
   "tr": "lezzetli (kabul edilebilir)",
   "en": "palatable",
   "de": "schmackhaft",
-  "level": "C2"
+  "level": "C2",
+  "es": "sabroso, aceptable",
+  "fr": "acceptable, savoureux",
+  "ar": "مستساغ"
  },
  {
   "tr": "elle tutulur",
   "en": "palpable",
   "de": "greifbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "palpable",
+  "fr": "palpable",
+  "ar": "محسوس"
  },
  {
   "tr": "her derde deva",
   "en": "panacea",
   "de": "Allheilmittel",
-  "level": "C2"
+  "level": "C2",
+  "es": "panacea",
+  "fr": "panacée",
+  "ar": "دواء لكل داء"
  },
  {
   "tr": "övgü yazısı",
   "en": "panegyric",
   "de": "Lobrede (schriftlich)",
-  "level": "C2"
+  "level": "C2",
+  "es": "panegírico",
+  "fr": "panégyrique",
+  "ar": "قصيدة مدح"
  },
  {
   "tr": "tanrılar topluluğu",
   "en": "pantheon",
   "de": "Pantheon",
-  "level": "C2"
+  "level": "C2",
+  "es": "panteón",
+  "fr": "panthéon",
+  "ar": "مجمع الآلهة"
  },
  {
   "tr": "dışlanmış kişi",
   "en": "pariah",
   "de": "Ausgestoßener",
-  "level": "C2"
+  "level": "C2",
+  "es": "paria",
+  "fr": "paria",
+  "ar": "منبوذ"
  },
  {
   "tr": "dar kafalı",
   "en": "parochial",
   "de": "engstirnig (provinziell)",
-  "level": "C2"
+  "level": "C2",
+  "es": "provinciano",
+  "fr": "borné, de clocher",
+  "ar": "ضيق الأفق"
  },
  {
   "tr": "taklit eser",
   "en": "pastiche",
   "de": "Pastiche",
-  "level": "C2"
+  "level": "C2",
+  "es": "pastiche",
+  "fr": "pastiche",
+  "ar": "محاكاة أسلوبية"
  },
  {
   "tr": "babaya ait",
   "en": "paternal",
   "de": "väterlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "paternal",
+  "fr": "paternel",
+  "ar": "أبوي"
  },
  {
   "tr": "soylu",
   "en": "patrician",
   "de": "Patrizier",
-  "level": "C2"
+  "level": "C2",
+  "es": "patricio",
+  "fr": "patricien",
+  "ar": "من علية القوم"
  },
  {
   "tr": "küçük kusur",
   "en": "peccadillo",
   "de": "kleine Sünde",
-  "level": "C2"
+  "level": "C2",
+  "es": "pecadillo",
+  "fr": "peccadille",
+  "ar": "زلة صغيرة"
  },
  {
   "tr": "parasal",
   "en": "pecuniary",
   "de": "finanziell",
-  "level": "C2"
+  "level": "C2",
+  "es": "pecuniario",
+  "fr": "pécuniaire",
+  "ar": "مادي مالي"
  },
  {
   "tr": "aşağılayıcı",
   "en": "pejorative",
   "de": "abwertend",
-  "level": "C2"
+  "level": "C2",
+  "es": "peyorativo",
+  "fr": "péjoratif",
+  "ar": "تحقيري"
  },
  {
   "tr": "pişman",
   "en": "penitent",
   "de": "reumütig",
-  "level": "C2"
+  "level": "C2",
+  "es": "penitente",
+  "fr": "pénitent",
+  "ar": "تائب"
  },
  {
   "tr": "yoksulluk",
   "en": "penury",
   "de": "Armut",
-  "level": "C2"
+  "level": "C2",
+  "es": "penuria extrema",
+  "fr": "dénuement",
+  "ar": "فاقة"
  },
  {
   "tr": "hain",
   "en": "perfidious",
   "de": "perfide",
-  "level": "C2"
+  "level": "C2",
+  "es": "pérfido",
+  "fr": "perfide",
+  "ar": "غدار"
  },
  {
   "tr": "anlayışlı",
   "en": "perspicacious",
   "de": "scharfsinnig",
-  "level": "C2"
+  "level": "C2",
+  "es": "perspicaz",
+  "fr": "perspicace",
+  "ar": "ثاقب النظر"
  },
  {
   "tr": "huysuz",
   "en": "petulant",
   "de": "gereizt",
-  "level": "C2"
+  "level": "C2",
+  "es": "malhumorado",
+  "fr": "boudeur, irritable",
+  "ar": "نزق"
  },
  {
   "tr": "bayağı zevkli kimse",
   "en": "philistine",
   "de": "Banause",
-  "level": "C2"
+  "level": "C2",
+  "es": "filisteo",
+  "fr": "béotien",
+  "ar": "عديم الذوق الفني"
  },
  {
   "tr": "soğukkanlı (ağır)",
   "en": "phlegmatic",
   "de": "phlegmatisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "flemático",
+  "fr": "flegmatique",
+  "ar": "بارد الأعصاب"
  },
  {
   "tr": "dindarlık",
   "en": "piety",
   "de": "Frömmigkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "devoción religiosa",
+  "fr": "piété",
+  "ar": "التقوى"
  },
  {
   "tr": "yağmalamak",
   "en": "pillage",
   "de": "plündern",
-  "level": "C2"
+  "level": "C2",
+  "es": "pillaje",
+  "fr": "pillage",
+  "ar": "سلب ونهب"
  },
  {
   "tr": "özlü",
   "en": "pithy",
   "de": "prägnant",
-  "level": "C2"
+  "level": "C2",
+  "es": "enjundioso",
+  "fr": "lapidaire",
+  "ar": "بليغ موجز"
  },
  {
   "tr": "yatıştırmak",
   "en": "placate",
   "de": "besänftigen",
-  "level": "C2"
+  "level": "C2",
+  "es": "aplacar",
+  "fr": "calmer, apaiser",
+  "ar": "يسترضي غاضبا"
  },
  {
   "tr": "basmakalıp söz",
   "en": "platitude",
   "de": "Plattitüde",
-  "level": "C2"
+  "level": "C2",
+  "es": "perogrullada",
+  "fr": "platitude, lieu commun",
+  "ar": "كلام مستهلك"
  },
  {
   "tr": "bolluk",
   "en": "plethora",
   "de": "Fülle",
-  "level": "C2"
+  "level": "C2",
+  "es": "plétora",
+  "fr": "pléthore",
+  "ar": "فيض"
  },
  {
   "tr": "zengin yönetici",
   "en": "plutocrat",
   "de": "Plutokrat",
-  "level": "C2"
+  "level": "C2",
+  "es": "plutócrata",
+  "fr": "ploutocrate",
+  "ar": "حاكم بماله"
  },
  {
   "tr": "sert tartışma",
   "en": "polemic",
   "de": "Polemik",
-  "level": "C2"
+  "level": "C2",
+  "es": "polémica",
+  "fr": "polémique",
+  "ar": "سجال"
  },
  {
   "tr": "iri yarı",
   "en": "portly",
   "de": "beleibt",
-  "level": "C2"
+  "level": "C2",
+  "es": "corpulento",
+  "fr": "corpulent",
+  "ar": "ممتلئ الجسم"
  },
  {
   "tr": "pragmatizm",
   "en": "pragmatism",
   "de": "Pragmatismus",
-  "level": "C2"
+  "level": "C2",
+  "es": "pragmatismo",
+  "fr": "pragmatisme",
+  "ar": "المذهب العملي"
  },
  {
   "tr": "boş boş konuşmak",
   "en": "prattle",
   "de": "plappern",
-  "level": "C2"
+  "level": "C2",
+  "es": "parlotear",
+  "fr": "jacasser",
+  "ar": "يهذر"
  },
  {
   "tr": "erken gelişmiş",
   "en": "precocious",
   "de": "frühreif",
-  "level": "C2"
+  "level": "C2",
+  "es": "precoz",
+  "fr": "précoce",
+  "ar": "مبكر النضج"
  },
  {
   "tr": "düşkünlük",
   "en": "predilection",
   "de": "Vorliebe",
-  "level": "C2"
+  "level": "C2",
+  "es": "predilección",
+  "fr": "prédilection",
+  "ar": "إيثار وولع"
  },
  {
   "tr": "süslenmek",
   "en": "preen",
   "de": "sich putzen",
-  "level": "C2"
+  "level": "C2",
+  "es": "acicalarse",
+  "fr": "se pomponner",
+  "ar": "يتأنق معجبا"
  },
  {
   "tr": "önceden haber vermek",
   "en": "presage",
   "de": "ankündigen (Vorzeichen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "presagio",
+  "fr": "présage",
+  "ar": "نذير غيبي"
  },
  {
   "tr": "dolambaçlı konuşmak",
   "en": "prevaricate",
   "de": "ausweichen (Rede)",
-  "level": "C2"
+  "level": "C2",
+  "es": "tergiversar",
+  "fr": "tergiverser, biaiser",
+  "ar": "يماطل ويوارب"
  },
  {
   "tr": "ilk (ilkel)",
   "en": "primordial",
   "de": "uranfänglich",
-  "level": "C2"
+  "level": "C2",
+  "es": "primigenio",
+  "fr": "primordial, originel",
+  "ar": "بدائي أولي"
  },
  {
   "tr": "dürüstlük",
   "en": "probity",
   "de": "Redlichkeit",
-  "level": "C2"
+  "level": "C2",
+  "es": "probidad",
+  "fr": "probité",
+  "ar": "استقامة"
  },
  {
   "tr": "eğilim",
   "en": "proclivity",
   "de": "Hang",
-  "level": "C2"
+  "level": "C2",
+  "es": "proclividad",
+  "fr": "inclination naturelle",
+  "ar": "استعداد للميل"
  },
  {
   "tr": "savurgan",
   "en": "prodigal",
   "de": "verschwenderisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "pródigo",
+  "fr": "prodigue",
+  "ar": "مبذر"
  },
  {
   "tr": "müsrif",
   "en": "profligate",
   "de": "verschwenderisch (ausschweifend)",
-  "level": "C2"
+  "level": "C2",
+  "es": "despilfarrador",
+  "fr": "dissipateur",
+  "ar": "متلاف"
  },
  {
   "tr": "ilan etmek (yasa)",
   "en": "promulgate",
   "de": "verkünden",
-  "level": "C2"
+  "level": "C2",
+  "es": "promulgar",
+  "fr": "promulguer une loi",
+  "ar": "يصدر القانون"
  },
  {
   "tr": "elverişli",
   "en": "propitious",
   "de": "günstig",
-  "level": "C2"
+  "level": "C2",
+  "es": "propicio",
+  "fr": "propice, favorable",
+  "ar": "ميمون"
  },
  {
   "tr": "sıradan (yavan)",
   "en": "prosaic",
   "de": "prosaisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "prosaico",
+  "fr": "prosaïque",
+  "ar": "رتيب خال من الخيال"
  },
  {
   "tr": "yasaklamak (resmen)",
   "en": "proscribe",
   "de": "verbieten (offiziell)",
-  "level": "C2"
+  "level": "C2",
+  "es": "proscribir",
+  "fr": "proscrire",
+  "ar": "يحرم رسميا"
  },
  {
   "tr": "çok yönlü",
   "en": "protean",
   "de": "wandlungsfähig",
-  "level": "C2"
+  "level": "C2",
+  "es": "proteico",
+  "fr": "protéiforme",
+  "ar": "متعدد الأشكال"
  },
  {
   "tr": "taşralı",
   "en": "provincial",
   "de": "provinziell",
-  "level": "C2"
+  "level": "C2",
+  "es": "provinciano",
+  "fr": "provincial",
+  "ar": "ريفي الطباع"
  },
  {
   "tr": "aşırı ahlakçı",
   "en": "prudish",
   "de": "prüde",
-  "level": "C2"
+  "level": "C2",
+  "es": "mojigato",
+  "fr": "prude",
+  "ar": "متزمت محتشم"
  },
  {
   "tr": "çocukça",
   "en": "puerile",
   "de": "kindisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "pueril",
+  "fr": "puéril",
+  "ar": "صبياني"
  },
  {
   "tr": "güzellik",
   "en": "pulchritude",
   "de": "Schönheit",
-  "level": "C2"
+  "level": "C2",
+  "es": "hermosura",
+  "fr": "beauté physique",
+  "ar": "حسن"
  },
  {
   "tr": "titiz",
   "en": "punctilious",
   "de": "peinlich genau",
-  "level": "C2"
+  "level": "C2",
+  "es": "puntilloso",
+  "fr": "pointilleux",
+  "ar": "حريص على الدقائق"
  },
  {
   "tr": "iddia etmek",
   "en": "purport",
   "de": "vorgeben",
-  "level": "C2"
+  "level": "C2",
+  "es": "pretender",
+  "fr": "prétendre (se dire)",
+  "ar": "يزعم أنه"
  },
  {
   "tr": "ödlek",
   "en": "pusillanimous",
   "de": "feige",
-  "level": "C2"
+  "level": "C2",
+  "es": "pusilánime",
+  "fr": "pusillanime",
+  "ar": "خائر العزم"
  },
  {
   "tr": "sözde",
   "en": "putative",
   "de": "mutmaßlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "putativo",
+  "fr": "putatif",
+  "ar": "المفترض"
  },
  {
   "tr": "bataklık (çıkmaz)",
   "en": "quagmire",
   "de": "Morast",
-  "level": "C2"
+  "level": "C2",
+  "es": "atolladero",
+  "fr": "bourbier",
+  "ar": "مستنقع المشاكل"
  },
  {
   "tr": "şikayetçi",
   "en": "querulous",
   "de": "nörglerisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "quejumbroso",
+  "fr": "geignard",
+  "ar": "كثير الشكوى"
  },
  {
   "tr": "hayalperest",
   "en": "quixotic",
   "de": "idealistisch (weltfremd)",
-  "level": "C2"
+  "level": "C2",
+  "es": "quijotesco",
+  "fr": "chimérique",
+  "ar": "خيالي مثالي"
  },
  {
   "tr": "günlük",
   "en": "quotidian",
   "de": "alltäglich",
-  "level": "C2"
+  "level": "C2",
+  "es": "cotidiano",
+  "fr": "quotidien",
+  "ar": "يومي معتاد"
  },
  {
   "tr": "kuduz",
   "en": "rabid",
   "de": "tollwütig",
-  "level": "C2"
+  "level": "C2",
+  "es": "rabioso",
+  "fr": "enragé, fanatique",
+  "ar": "مسعور"
  },
  {
   "tr": "hikaye anlatan kişi",
   "en": "raconteur",
   "de": "Erzähler",
-  "level": "C2"
+  "level": "C2",
+  "es": "narrador ameno",
+  "fr": "conteur",
+  "ar": "حكواتي"
  },
  {
   "tr": "çapkın havalı",
   "en": "rakish",
   "de": "verwegen",
-  "level": "C2"
+  "level": "C2",
+  "es": "desenfadado",
+  "fr": "désinvolte et élégant",
+  "ar": "أنيق متهتك"
  },
  {
   "tr": "açgözlü",
   "en": "rapacious",
   "de": "raffgierig",
-  "level": "C2"
+  "level": "C2",
+  "es": "rapaz",
+  "fr": "rapace",
+  "ar": "نهاب"
  },
  {
   "tr": "seçkin",
   "en": "rarefied",
   "de": "exklusiv",
-  "level": "C2"
+  "level": "C2",
+  "es": "selecto",
+  "fr": "raréfié, élitiste",
+  "ar": "رفيع نادر"
  },
  {
   "tr": "gürültülü (boğuk)",
   "en": "raucous",
   "de": "rau (laut)",
-  "level": "C2"
+  "level": "C2",
+  "es": "estridente, ronco",
+  "fr": "rauque et bruyant",
+  "ar": "أجش صاخب"
  },
  {
   "tr": "geri almak (söz)",
   "en": "recant",
   "de": "widerrufen (Aussage)",
-  "level": "C2"
+  "level": "C2",
+  "es": "retractarse",
+  "fr": "se dédire",
+  "ar": "يتراجع عن قوله"
  },
  {
   "tr": "anlaşılması zor",
   "en": "recondite",
   "de": "abstrus",
-  "level": "C2"
+  "level": "C2",
+  "es": "recóndito",
+  "fr": "abscons",
+  "ar": "عسير الفهم"
  },
  {
   "tr": "doğruluk",
   "en": "rectitude",
   "de": "Rechtschaffenheit",
-  "level": "C2"
+  "level": "C2",
+  "es": "rectitud",
+  "fr": "rectitude",
+  "ar": "الاستقامة"
  },
  {
   "tr": "anımsatan (kokulu)",
   "en": "redolent",
   "de": "erinnernd (duftend)",
-  "level": "C2"
+  "level": "C2",
+  "es": "evocador, oloroso",
+  "fr": "qui fleure, évocateur",
+  "ar": "فواح ويذكر"
  },
  {
   "tr": "dik başlı",
   "en": "refractory",
   "de": "widerspenstig",
-  "level": "C2"
+  "level": "C2",
+  "es": "refractario",
+  "fr": "réfractaire",
+  "ar": "عصي"
  },
  {
   "tr": "ihmalkar",
   "en": "remiss",
   "de": "nachlässig",
-  "level": "C2"
+  "level": "C2",
+  "es": "negligente",
+  "fr": "négligent",
+  "ar": "مقصر"
  },
  {
   "tr": "itiraz etmek (sert)",
   "en": "remonstrate",
   "de": "Einspruch erheben",
-  "level": "C2"
+  "level": "C2",
+  "es": "protestar",
+  "fr": "protester vivement",
+  "ar": "يعاتب محتجا"
  },
  {
   "tr": "yırtmak",
   "en": "rend",
   "de": "zerreißen",
-  "level": "C2"
+  "level": "C2",
+  "es": "desgarrar",
+  "fr": "déchirer",
+  "ar": "يمزق"
  },
  {
   "tr": "nükteli karşılık",
   "en": "repartee",
   "de": "schlagfertiges Gespräch",
-  "level": "C2"
+  "level": "C2",
+  "es": "réplica ingeniosa",
+  "fr": "repartie",
+  "ar": "رد ظريف"
  },
  {
   "tr": "dolu",
   "en": "replete",
   "de": "gefüllt",
-  "level": "C2"
+  "level": "C2",
+  "es": "repleto",
+  "fr": "rempli",
+  "ar": "حافل"
  },
  {
   "tr": "kınanacak",
   "en": "reprehensible",
   "de": "verwerflich",
-  "level": "C2"
+  "level": "C2",
+  "es": "reprobable",
+  "fr": "répréhensible",
+  "ar": "مستهجن"
  },
  {
   "tr": "erteleme (af)",
   "en": "reprieve",
   "de": "Aufschub",
-  "level": "C2"
+  "level": "C2",
+  "es": "indulto temporal",
+  "fr": "sursis",
+  "ar": "مهلة"
  },
  {
   "tr": "ahlaksız kimse",
   "en": "reprobate",
   "de": "Taugenichts",
-  "level": "C2"
+  "level": "C2",
+  "es": "réprobo",
+  "fr": "dépravé",
+  "ar": "فاسق"
  },
  {
   "tr": "gerekli",
   "en": "requisite",
   "de": "erforderlich",
-  "level": "C2"
+  "level": "C2",
+  "es": "requisito",
+  "fr": "requis",
+  "ar": "لازم"
  },
  {
   "tr": "ışıltılı",
   "en": "resplendent",
   "de": "prächtig (glänzend)",
-  "level": "C2"
+  "level": "C2",
+  "es": "resplandeciente",
+  "fr": "resplendissant",
+  "ar": "متألق"
  },
  {
   "tr": "maiyet",
   "en": "retinue",
   "de": "Gefolge",
-  "level": "C2"
+  "level": "C2",
+  "es": "séquito",
+  "fr": "suite, cortège",
+  "ar": "حاشية"
  },
  {
   "tr": "dalgınlık",
   "en": "reverie",
   "de": "Träumerei",
-  "level": "C2"
+  "level": "C2",
+  "es": "ensueño",
+  "fr": "rêverie",
+  "ar": "أحلام يقظة"
  },
  {
   "tr": "yaygın",
   "en": "rife",
   "de": "weit verbreitet",
-  "level": "C2"
+  "level": "C2",
+  "es": "abundante, extendido",
+  "fr": "répandu, foisonnant",
+  "ar": "منتشر بكثرة"
  },
  {
   "tr": "gülünç",
   "en": "risible",
   "de": "lächerlich (zum Lachen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "risible",
+  "fr": "risible",
+  "ar": "مثير للسخرية"
  },
  {
   "tr": "rokoko",
   "en": "rococo",
   "de": "Rokoko",
-  "level": "C2"
+  "level": "C2",
+  "es": "rococó",
+  "fr": "rococo",
+  "ar": "زخرفي مفرط"
  },
  {
   "tr": "kürsü",
   "en": "rostrum",
   "de": "Rednerpult",
-  "level": "C2"
+  "level": "C2",
+  "es": "estrado",
+  "fr": "tribune",
+  "ar": "منصة الخطابة"
  },
  {
   "tr": "al yanaklı",
   "en": "rubicund",
   "de": "rotbackig",
-  "level": "C2"
+  "level": "C2",
+  "es": "rubicundo",
+  "fr": "rubicond",
+  "ar": "متورد الخدين"
  },
  {
   "tr": "derin derin düşünmek",
   "en": "ruminate",
   "de": "grübeln (wiederkäuen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "rumiar",
+  "fr": "ruminer",
+  "ar": "يجتر الأفكار"
  },
  {
   "tr": "göze çarpan",
   "en": "salient",
   "de": "hervorstechend",
-  "level": "C2"
+  "level": "C2",
+  "es": "sobresaliente",
+  "fr": "saillant",
+  "ar": "بارز جلي"
  },
  {
   "tr": "sağlıklı",
   "en": "salubrious",
   "de": "heilsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "salubre",
+  "fr": "salubre",
+  "ar": "صحي"
  },
  {
   "tr": "yararlı (ders)",
   "en": "salutary",
   "de": "heilsam (lehrreich)",
-  "level": "C2"
+  "level": "C2",
+  "es": "saludable",
+  "fr": "salutaire",
+  "ar": "مفيد العبرة"
  },
  {
   "tr": "alaycı",
   "en": "sardonic",
   "de": "sardonisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "sardónico",
+  "fr": "sardonique",
+  "ar": "تهكمي"
  },
  {
   "tr": "doyurmak",
   "en": "satiate",
   "de": "sättigen",
-  "level": "C2"
+  "level": "C2",
+  "es": "saciar",
+  "fr": "rassasier",
+  "ar": "يشبع تماما"
  },
  {
   "tr": "asık suratlı",
   "en": "saturnine",
   "de": "griesgrämig",
-  "level": "C2"
+  "level": "C2",
+  "es": "saturnino",
+  "fr": "sombre, saturnien",
+  "ar": "كالح المزاج"
  },
  {
   "tr": "zerre",
   "en": "scintilla",
   "de": "Funke (Spur)",
-  "level": "C2"
+  "level": "C2",
+  "es": "ápice",
+  "fr": "once, parcelle",
+  "ar": "ذرة"
  },
  {
   "tr": "aşağılık (iftiralı)",
   "en": "scurrilous",
   "de": "verleumderisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "difamatorio",
+  "fr": "calomnieux",
+  "ar": "بذيء قادح"
  },
  {
   "tr": "isyana tahrik",
   "en": "sedition",
   "de": "Aufwiegelung",
-  "level": "C2"
+  "level": "C2",
+  "es": "sedición",
+  "fr": "sédition",
+  "ar": "فتنة"
  },
  {
   "tr": "duyarlı (bilinçli)",
   "en": "sentient",
   "de": "empfindungsfähig",
-  "level": "C2"
+  "level": "C2",
+  "es": "sintiente",
+  "fr": "sentient",
+  "ar": "ذو إحساس"
  },
  {
   "tr": "ahkam kesen",
   "en": "sententious",
   "de": "salbungsvoll",
-  "level": "C2"
+  "level": "C2",
+  "es": "sentencioso",
+  "fr": "sentencieux",
+  "ar": "متعالم"
  },
  {
   "tr": "tecrit etmek",
   "en": "sequester",
   "de": "abschirmen",
-  "level": "C2"
+  "level": "C2",
+  "es": "confinar",
+  "fr": "séquestrer",
+  "ar": "يعزل ويحجز"
  },
  {
   "tr": "ıslık gibi (sesli)",
   "en": "sibilant",
   "de": "zischend",
-  "level": "C2"
+  "level": "C2",
+  "es": "sibilante",
+  "fr": "sifflant",
+  "ar": "صافر"
  },
  {
   "tr": "maymun gibi",
   "en": "simian",
   "de": "äffisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "simiesco",
+  "fr": "simiesque",
+  "ar": "قردي"
  },
  {
   "tr": "kolay iş",
   "en": "sinecure",
   "de": "Pfründe",
-  "level": "C2"
+  "level": "C2",
+  "es": "sinecura",
+  "fr": "sinécure",
+  "ar": "منصب مريح"
  },
  {
   "tr": "kıvrımlı",
   "en": "sinuous",
   "de": "gewunden (schlängelnd)",
-  "level": "C2"
+  "level": "C2",
+  "es": "sinuoso",
+  "fr": "sinueux",
+  "ar": "متعرج"
  },
  {
   "tr": "pasaklı",
   "en": "slovenly",
   "de": "schlampig (unordentlich)",
-  "level": "C2"
+  "level": "C2",
+  "es": "desaseado",
+  "fr": "débraillé",
+  "ar": "رث الهيئة"
  },
  {
   "tr": "ayıklık",
   "en": "sobriety",
   "de": "Nüchternheit",
-  "level": "C2"
+  "level": "C2",
+  "es": "sobriedad",
+  "fr": "sobriété",
+  "ar": "الصحو والاعتدال"
  },
  {
   "tr": "sırılsıklam",
   "en": "sodden",
   "de": "durchnässt",
-  "level": "C2"
+  "level": "C2",
+  "es": "empapado",
+  "fr": "détrempé",
+  "ar": "مبلل تماما"
  },
  {
   "tr": "ilgili (özenli)",
   "en": "solicitous",
   "de": "besorgt (fürsorglich)",
-  "level": "C2"
+  "level": "C2",
+  "es": "solícito",
+  "fr": "plein de sollicitude",
+  "ar": "مهتم حنون"
  },
  {
   "tr": "ödeme gücü olan",
   "en": "solvent",
   "de": "zahlungsfähig",
-  "level": "C2"
+  "level": "C2",
+  "es": "solvente",
+  "fr": "solvable",
+  "ar": "مليء ماليا"
  },
  {
   "tr": "uykulu",
   "en": "somnolent",
   "de": "schläfrig",
-  "level": "C2"
+  "level": "C2",
+  "es": "somnoliento",
+  "fr": "somnolent",
+  "ar": "نعسان"
  },
  {
   "tr": "gür sesli",
   "en": "sonorous",
   "de": "klangvoll",
-  "level": "C2"
+  "level": "C2",
+  "es": "sonoro",
+  "fr": "sonore",
+  "ar": "رنان"
  },
  {
   "tr": "safsata",
   "en": "sophistry",
   "de": "Sophisterei",
-  "level": "C2"
+  "level": "C2",
+  "es": "sofistería",
+  "fr": "sophisme subtil",
+  "ar": "سفسطة"
  },
  {
   "tr": "uyutucu",
   "en": "soporific",
   "de": "einschläfernd",
-  "level": "C2"
+  "level": "C2",
+  "es": "soporífero",
+  "fr": "soporifique",
+  "ar": "منوم"
  },
  {
   "tr": "aldatıcı",
   "en": "specious",
   "de": "trügerisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "especioso",
+  "fr": "spécieux",
+  "ar": "خادع المظهر"
  },
  {
   "tr": "huysuz (öfkeli)",
   "en": "splenetic",
   "de": "reizbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "bilioso",
+  "fr": "atrabilaire",
+  "ar": "سيئ المزاج"
  },
  {
   "tr": "ağırbaşlı",
   "en": "staid",
   "de": "gesetzt",
-  "level": "C2"
+  "level": "C2",
+  "es": "formal",
+  "fr": "guindé",
+  "ar": "رصين متزمت"
  },
  {
   "tr": "gür (ses)",
   "en": "stentorian",
   "de": "gewaltig (Stimme)",
-  "level": "C2"
+  "level": "C2",
+  "es": "estentóreo",
+  "fr": "de stentor",
+  "ar": "جهوري"
  },
  {
   "tr": "duygusuz",
   "en": "stolid",
   "de": "stoisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "impasible",
+  "fr": "apathique, flegmatique",
+  "ar": "بليد الشعور"
  },
  {
   "tr": "tiz",
   "en": "strident",
   "de": "schrill",
-  "level": "C2"
+  "level": "C2",
+  "es": "estridente",
+  "fr": "strident",
+  "ar": "حاد الصوت"
  },
  {
   "tr": "aptallaştırmak",
   "en": "stultify",
   "de": "abstumpfen lassen",
-  "level": "C2"
+  "level": "C2",
+  "es": "embrutecer",
+  "fr": "abrutir",
+  "ar": "يبلد العقل"
  },
  {
   "tr": "kibar ve çekici",
   "en": "suave",
   "de": "weltmännisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "galante",
+  "fr": "suave, courtois",
+  "ar": "لبق جذاب"
  },
  {
   "tr": "yüce",
   "en": "sublime",
   "de": "erhaben",
-  "level": "C2"
+  "level": "C2",
+  "es": "sublime",
+  "fr": "sublime",
+  "ar": "سام رفيع"
  },
  {
   "tr": "özlü",
   "en": "succinct",
   "de": "knapp (prägnant)",
-  "level": "C2"
+  "level": "C2",
+  "es": "sucinto",
+  "fr": "succinct",
+  "ar": "مختصر مفيد"
  },
  {
   "tr": "yardım (acil)",
   "en": "succor",
   "de": "Beistand",
-  "level": "C2"
+  "level": "C2",
+  "es": "socorro",
+  "fr": "secours",
+  "ar": "إغاثة"
  },
  {
   "tr": "çeşitli",
   "en": "sundry",
   "de": "diverse",
-  "level": "C2"
+  "level": "C2",
+  "es": "diversos",
+  "fr": "divers, assortis",
+  "ar": "متفرقات"
  },
  {
   "tr": "kibirli",
   "en": "supercilious",
   "de": "überheblich",
-  "level": "C2"
+  "level": "C2",
+  "es": "altivo",
+  "fr": "sourcilleux",
+  "ar": "متكبر"
  },
  {
   "tr": "sırtüstü",
   "en": "supine",
   "de": "auf dem Rücken",
-  "level": "C2"
+  "level": "C2",
+  "es": "supino",
+  "fr": "couché sur le dos",
+  "ar": "مستلق على ظهره"
  },
  {
   "tr": "aşırılık",
   "en": "surfeit",
   "de": "Übermaß",
-  "level": "C2"
+  "level": "C2",
+  "es": "exceso",
+  "fr": "excès, satiété",
+  "ar": "تخمة"
  },
  {
   "tr": "dalkavuk",
   "en": "sycophant",
   "de": "Speichellecker",
-  "level": "C2"
+  "level": "C2",
+  "es": "adulador",
+  "fr": "flagorneur",
+  "ar": "متزلف"
  },
  {
   "tr": "ormanlık",
   "en": "sylvan",
   "de": "waldig",
-  "level": "C2"
+  "level": "C2",
+  "es": "selvático",
+  "fr": "sylvestre",
+  "ar": "غابي"
  },
  {
   "tr": "ucuz ve gösterişli",
   "en": "tawdry",
   "de": "billig und protzig",
-  "level": "C2"
+  "level": "C2",
+  "es": "hortera",
+  "fr": "clinquant",
+  "ar": "رخيص مبهرج"
  },
  {
   "tr": "savunulabilir",
   "en": "tenable",
   "de": "haltbar",
-  "level": "C2"
+  "level": "C2",
+  "es": "sostenible (argumento)",
+  "fr": "défendable",
+  "ar": "يمكن الدفاع عنه"
  },
  {
   "tr": "ilke",
   "en": "tenet",
   "de": "Grundsatz",
-  "level": "C2"
+  "level": "C2",
+  "es": "precepto",
+  "fr": "précepte",
+  "ar": "مبدأ راسخ"
  },
  {
   "tr": "karasal",
   "en": "terrestrial",
   "de": "terrestrisch",
-  "level": "C2"
+  "level": "C2",
+  "es": "terrestre",
+  "fr": "terrestre",
+  "ar": "أرضي"
  },
  {
   "tr": "ürkek",
   "en": "timorous",
   "de": "furchtsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "medroso",
+  "fr": "craintif, peureux",
+  "ar": "جبان خائف"
  },
  {
   "tr": "sert tirat",
   "en": "tirade",
   "de": "Tirade",
-  "level": "C2"
+  "level": "C2",
+  "es": "perorata",
+  "fr": "tirade",
+  "ar": "خطبة غاضبة"
  },
  {
   "tr": "uyuşuk",
   "en": "torpid",
   "de": "träge (benommen)",
-  "level": "C2"
+  "level": "C2",
+  "es": "torpe",
+  "fr": "engourdi",
+  "ar": "خدر متبلد"
  },
  {
   "tr": "uysal",
   "en": "tractable",
   "de": "fügsam",
-  "level": "C2"
+  "level": "C2",
+  "es": "tratable",
+  "fr": "accommodant",
+  "ar": "سلس القياد"
  },
  {
   "tr": "aşmak (kural)",
   "en": "transgress",
   "de": "übertreten",
-  "level": "C2"
+  "level": "C2",
+  "es": "transgredir",
+  "fr": "transgresser",
+  "ar": "يتعدى الحدود"
  },
  {
   "tr": "keskin (söz)",
   "en": "trenchant",
   "de": "scharf (Kritik)",
-  "level": "C2"
+  "level": "C2",
+  "es": "incisivo",
+  "fr": "mordant, tranchant",
+  "ar": "قاطع العبارة"
  },
  {
   "tr": "kavgacı",
   "en": "truculent",
   "de": "streitlustig",
-  "level": "C2"
+  "level": "C2",
+  "es": "agresivo",
+  "fr": "agressif, truculent",
+  "ar": "شرس الطبع"
  },
  {
   "tr": "şişkin (üslup)",
   "en": "turgid",
   "de": "schwülstig",
-  "level": "C2"
+  "level": "C2",
+  "es": "ampuloso",
+  "fr": "boursouflé",
+  "ar": "متضخم الأسلوب"
  },
  {
   "tr": "alçaklık",
   "en": "turpitude",
   "de": "Verworfenheit",
-  "level": "C2"
+  "level": "C2",
+  "es": "vileza",
+  "fr": "turpitude",
+  "ar": "خسة"
  },
  {
   "tr": "okçuluk",

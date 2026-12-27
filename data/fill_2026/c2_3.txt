@@ -1,0 +1,308 @@
+4110|en barbecho|en jachère|أرض بور
+4111|fanático|fanatique|متعصب
+4112|desentrañar|sonder, saisir|يسبر الفهم
+4113|fingir|feindre|يتظاهر
+4114|fiasco|fiasco|خيبة كبرى
+4115|finura|finesse|دقة ولباقة
+4116|incipiente, novato|débutant|حديث العهد
+4117|impertinente|désinvolte|مستهتر
+4118|burlar la norma|bafouer|يستهتر بالقانون
+4119|fomentar disturbios|fomenter des troubles|يؤجج
+4120|previsión|clairvoyance|بعد النظر
+4121|desamparar|délaisser|يتخلى عن
+4122|endeble|chétif|ضعيف البنية
+4123|frenesí|frénésie|هياج
+4124|frívolo|frivole|طائش
+4125|empalagoso|excessif, outré|إطراء متكلف
+4126|furtivo|furtif|خلسة
+4127|metedura de pata|gaffe|هفوة محرجة
+4128|galvanizar|galvaniser|يستنهض الهمم
+4129|chillón|criard|صارخ الألوان
+4130|recabar|recueillir|يحوز
+4131|chabacano|tape-à-l'œil|مبهرج رخيص
+4132|demacrado|décharné|شاحب نحيل
+4133|cordial|chaleureux|ودود
+4134|atinente|à propos|وثيق الصلة
+4135|espigar información|glaner|يلتقط المعلومات
+4136|regodearse|jubiler avec malveillance|يشمت
+4137|gula|gloutonnerie|النهم
+4138|aguijonear|aiguillonner|يحرض بالإلحاح
+4139|grandioso|grandiose|فخم
+4140|arrastrarse servilmente|ramper devant|يتذلل
+4141|ingenuo|crédule, naïf|مخدوع بسهولة
+4142|ojeroso|hagard|شاحب مرهق
+4143|sello distintivo|marque de fabrique|السمة المميزة
+4144|idílico, apacible|paisible, doré|زمن رغيد
+4145|azaroso|au petit bonheur|عشوائي
+4146|arengar|haranguer|يخطب بحماسة
+4147|desventurado|infortuné|سيئ الحظ
+4148|altanero|hautain|متعال
+4149|refugio|havre|مأوى آمن
+4150|hacer caso|tenir compte de|يصغي للنصيحة
+4151|hegemonía|hégémonie|هيمنة
+4152|herejía|hérésie|هرطقة
+4153|estorbo|obstacle, gêne|معوق
+4154|bulo|canular|خدعة
+4155|soberbia desmedida|démesure, orgueil|غطرسة
+4156|humanitario, compasivo|humain (compatissant)|إنساني رحيم
+4157|humildad|humilité|تواضع
+4158|hipócrita|hypocrite|منافق
+4159|iconoclasta|iconoclaste|محطم المعتقدات
+4160|peculiar, propio|singulier, personnel|خاص به
+4161|idílico|idyllique|شاعري خلاب
+4162|ignominia|ignominie|خزي
+4163|ilícito|illicite|غير مشروع
+4164|imbuir|imprégner d'un sentiment|يشبع بـ
+4165|inmaculado|immaculé|ناصع
+4166|impasible|impassible|جامد الملامح
+4167|impedir|entraver|يعوق
+4168|imperioso|impérieux|متسلط آمر
+4169|impulso motor|impulsion|دافع محرك
+4170|implacable|implacable|لا يلين
+4171|implicar en un delito|impliquer dans un crime|يورط في جريمة
+4172|improvisado|impromptu|ارتجالي
+6738|tácito|tacite|مفهوم ضمنا
+6739|taciturno|taciturne|قليل الكلام
+6740|mancillado|souillé|ملطخ
+6741|manipular indebidamente|trafiquer|يعبث خلسة
+6742|tangente|tangente|مماس
+6743|tantalizar|allécher, tenter|يثير الاشتهاء
+6744|empañar|ternir|يلوث البريق
+6745|provocar con burlas|narguer|يعير
+6746|tedioso|fastidieux|ممل
+6747|pulular|grouiller|يعج
+6748|temeridad|témérité|تهور وقح
+6749|tenue|ténu|واه
+6750|tibio|tiède|فاتر
+6751|seco, conciso|laconique, sec|جاف مقتضب
+6752|ahorrativo|économe|مدبر
+6753|frustrar|contrecarrer|يحبط
+6754|tímido|timide|هياب
+6755|incansable|infatigable|لا يكل
+6756|afanarse|trimer|يكدح
+6757|atormentar|tourmenter|يعذب
+6758|torrente|torrent|سيل جارف
+6759|tortuoso|tortueux|كثير الالتواء
+6760|susceptible|susceptible|سريع الانفعال
+6761|promocionar|vanter (pour vendre)|يروج للبيع
+6762|tóxico|toxique|سام
+6763|tracción|traction|قوة الجر
+6764|trascender|transcender|يسمو فوق
+6765|atravesar|traverser|يعبر
+6766|traicionero|traître, périlleux|غادر
+6767|inquietud|appréhension, fébrilité|وجل
+6768|tribulación|tribulation|بلاء
+6769|nimiedad|bagatelle|توافه
+6770|tregua|trêve|هدنة
+6771|que hace novillos|élève absentéiste|متغيب عن المدرسة
+6772|tumulto|tumulte|صخب
+6773|turbulento|turbulent, agité|مضطرب
+6774|magnate|magnat|قطب أعمال
+6775|tiranía|tyrannie|استبداد
+6776|oculto, ulterior|inavoué, ultérieur|خفي مبيت
+6777|modesto|sans prétention|غير متكلف
+6778|imparcial|objectif, impartial|خال من التحيز
+6779|misterioso, asombroso|troublant, étrange|غريب بشكل مريب
+6780|subrayar|souligner l'importance|يشدد
+6781|desenterrar|exhumer|يكشف المستور
+6782|revoltoso|indiscipliné|مشاغب
+6783|inquebrantable|inébranlable|لا يتزعزع
+6784|agitación social|bouleversement|هزة واضطراب
+6785|cuesta arriba|ardu, en montée|صعود شاق
+6786|alboroto|tollé|ضجة استنكار
+6787|usurpar|usurper|يغتصب
+6788|utopía|utopie|المدينة الفاضلة
+6789|vacilar|vaciller|يتأرجح في القرار
+6790|vagabundo|vagabond|متشرد
+6791|vencer rotundamente|terrasser|يقهر
+6792|insulso|insipide, fade|باهت
+6793|vehemente|véhément|عنيف اللهجة
+6794|venganza|vengeance|انتقام
+6795|veneno animal|venin|سم الحيوان
+6796|umbral|bord, seuil|حافة
+6797|alimañas|vermine|هوام
+6798|vértigo|vertige|دوار
+6799|reducto|dernière trace|أثر باق
+6800|irritar|vexer|يغيظ
+6801|feroz, cruel|vicieux, féroce|شرس
+6802|vigilante|vigilant|يقظ
+6803|vilipendiar|vilipender|يحط من سمعته
+6804|virulento|virulent|شديد العدوى
+6805|viscoso|visqueux|لزج
+6806|vitalidad|vitalité|حيوية
+6807|vocación|vocation|رسالة مهنية
+6808|vociferante|vociférant|صاخب الاحتجاج
+6809|voraz|vorace|شره
+6810|avalar|répondre de|يشهد بصدقه
+6811|voto solemne|vœu, serment|نذر
+6812|vulgar|vulgaire|سوقي
+6813|menguar|décroître|يتضاءل
+6814|injustificado, desenfrenado|gratuit, débridé|طائش بلا مبرر
+6815|receloso|méfiant|حذر متوجس
+6816|díscolo|rebelle, capricieux|منحرف عن الطاعة
+6817|antojo|lubie|نزوة
+6818|blandir, ejercer|manier, exercer|يمسك بزمام القوة
+6819|artero|rusé|محتال
+6820|marchitarse|se faner|يذبل
+6821|aflicción|malheur|بلوى
+6822|ira|courroux|غضب عارم
+6823|torcer|tordre violemment|يلوي بعنف
+6824|desdichado|misérable|تعيس
+6825|retorcerse|se tordre de douleur|يتلوى
+6826|anhelar|aspirer ardemment|يتوق
+6827|cenit|zénith|أوج
+6828|égida|égide|رعاية
+6829|alquimia|alchimie|الخيمياء
+6830|nicho|alcôve|كوة
+6831|alegoría|allégorie|قصة رمزية
+6832|encanto seductor|attrait|إغراء
+6833|en alto|en l'air|عاليا
+6834|amalgama|amalgame|خليط متنوع
+6835|ambrosía|ambroisie|طعام الآلهة
+6836|dispuesto a|disposé, réceptif|طيع قابل للإقناع
+6837|anarquía|anarchie|فوضوية
+6838|ascendencia|ascendance|النسب
+6839|angustia|angoisse|كرب
+6840|himno nacional|hymne national|نشيد
+6841|antigüedad|antiquité|العصور القديمة
+6842|apertura|ouverture, orifice|فتحة
+6843|aforismo|aphorisme|حكمة موجزة
+6844|cúspide|sommet|قمة الهرم
+6845|apogeo|apogée|أوج المجد
+6846|apóstol|apôtre|رسول داعية
+6847|horrorizar|horrifier|يروع
+6848|informar|informer, aviser|يطلع على
+6849|árbitro|arbitre|الحكم الفاصل
+6850|armisticio|armistice|اتفاقية الهدنة
+6851|arsenal|arsenal|ترسانة
+6852|artesano|artisan d'art|صانع ماهر
+6853|torcido|de travers|مائل
+6854|calumnia|insinuation malveillante|طعن في السمعة
+6855|atrocidad|atrocité|فظاعة
+6856|augurar|augurer|يبشر أو ينذر
+6857|aura|aura|هالة
+6858|confesar|avouer ouvertement|يجاهر
+6859|axioma|axiome|مسلمة
+6860|azul celeste|azur|لازوردي
+6861|barroco|baroque|باروكي
+6862|desmentir|démentir|يناقض الظاهر
+6863|belicoso|belliqueux, va-t-en-guerre|محب للحرب
+6864|privado de|dépossédé|محروم
+6865|asediar|assaillir de soucis|يحيط به
+6866|sitiar|assiéger|يحاصر المدينة
+6867|grupo numeroso|volée, groupe|سرب من الناس
+6868|estafar|escroquer|يحتال على
+6869|burgués|bourgeois|برجوازي
+6870|brida|bride|لجام
+6871|baluarte|rempart|حصن واق
+6872|bruñir|polir, lustrer|يلمع
+6873|escondrijo|cache|مخبأ
+6874|inexperto|novice, immature|غر
+6875|cardinal|cardinal|رئيسي
+6876|caricatura|caricature|رسم ساخر
+6877|matanza|carnage|مجزرة
+6878|altivo, despreocupado|cavalier, désinvolte|مستخف
+6879|celestial|céleste|سماوي
+6880|cerebral|cérébral|عقلاني
+6881|charlatán|charlatan|دجال
+6882|caballerosidad|chevalerie|الفروسية
+6883|hender|fendre|يشق
+6884|claustro|cloître|رواق الدير
+6885|compendio|compendium|موجز جامع
+6886|conflagración|conflagration|حريق هائل
+6887|conjetura|conjecture|تخمين
+6888|entendido|connaisseur|خبير متذوق
+6889|jovial|convivial|أنيس
+6890|cornucopia|corne d'abondance|وفرة وخيرات
+6891|codicia|cupidité|طمع
+6892|cascarrabias|vieux grincheux|عجوز نكد
+6893|centro de atención|point de mire|محط الأنظار
+6894|objetar|soulever une objection|يعترض بتردد
+6895|desenlace|dénouement|حل العقدة
+6896|deplorable|déplorable|يرثى له
+6897|profanar|profaner|ينتهك الحرمة
+6898|desecar|dessécher|يجفف تماما
+6899|diletante|dilettante|هاو
+6900|desconcertar del todo|déboussoler|يبلبل
+6901|desapasionado|dépassionné|هادئ موضوعي
+6902|distender|distendre|يمدد بالانتفاخ
+6903|diurno|diurne|نهاري
+6904|doctrinario|doctrinaire|متمسك بالنظريات
+6905|marasmo|marasme|خمول وكساد
+6906|doloroso|douloureux, plaintif|حزين أليم
+6907|escoria|scories|خبث المعدن
+6908|dúctil|ductile|قابل للسحب
+6909|embaucar|duper|يغرر به
+6910|coacción|contrainte, coercition|إكراه
+6911|edificar moralmente|édifier|يهذب
+6912|eficacia|efficacité|فاعلية
+6913|efigie|effigie|دمية تمثل شخصا
+6914|efluente|effluent|مياه صرف صناعية
+6915|salida|issue|مخرج
+6916|elixir|élixir|إكسير
+6917|enredar en un lío|mêler à un conflit|يزج به
+6918|eminencia|éminence|مكانة رفيعة
+6919|emisario|émissaire|مبعوث
+6920|encomio|panégyrique, éloge|مديح
+6921|arrobar|ravir|يأسر بالنشوة
+6922|arrellanarse|s'installer confortablement|يتربع
+6923|cautivar|captiver totalement|يستعبد بالسحر
+6924|sibarita|épicurien, gourmet|ذواقة
+6925|epíteto|épithète|نعت
+6926|descarriado|errant, égaré|ضال عن الطريق
+6927|sucedáneo|ersatz|بديل مزيف
+6928|antiguo, otrora|d'autrefois|السابق
+6929|ethos|éthos|روح القيم
+6930|panegírico fúnebre|éloge funèbre|رثاء
+6931|exigente|exigeant|متطلب
+6932|execrable|exécrable|رديء جدا
+6933|exigencia|exigence urgente|ضرورة ملحة
+6934|expatriado|expatrié|مغترب
+6935|explicar a fondo|expliciter|يفصل الشرح
+6936|reconvenir|protester, sermonner|يجادل معترضا
+6937|existente|subsistant|لا يزال باقيا
+6938|improvisado|improvisé|مرتجل
+6939|atenuar la culpa|atténuer une faute|يخفف الذنب
+6940|exudar|exsuder|ينضح
+6941|fabricar (mentiras)|fabriquer de toutes pièces|يختلق
+6942|simplista|facile, simpliste|سطحي مبسط
+6943|adular|flagorner|يتزلف
+6944|juramento de lealtad|allégeance féodale|عهد الولاء
+6945|irresponsable|incapable, irresponsable|عديم الجدوى
+6946|fecundo|fécond|ولود
+6947|fétido|fétide|نتن
+6948|encadenar|enchaîner|يكبل
+6949|filibusterismo|obstruction parlementaire|تعطيل برلماني
+6950|quisquilloso|pointilleux, difficile|متأنق في الاختيار
+6951|flácido|flasque|مترهل
+6952|flagelar|flageller|يجلد
+6953|rubicundo, recargado|fleuri, rougeaud|متورد ومنمق
+6954|abjurar|abjurer|يقسم بالتخلي
+6955|fulminar|fulminer|يرعد منددا
+6956|rancio, anticuado|qui sent le renfermé|عفن قديم
+6957|contradecir|contester|يجحد
+6958|torpe socialmente|gauche, maladroit|فج في التعامل
+6959|desgarbado|dégingandé|طويل أخرق
+6960|refinado|distingué|راق
+6961|gasa fina|fil de la Vierge|نسيج رقيق كالعنكبوت
+6962|altisonante|pompeux|متشدق
+6963|carcajada|gros éclat de rire|قهقهة
+6964|gustativo|gustatif|ذوقي
+6965|hagiografía|hagiographie|سيرة تقديسية
+6966|hiato|hiatus|انقطاع مؤقت
+6967|hirsuto|hirsute|أشعر
+6968|histriónico|histrionique|مسرحي مبالغ
+6969|hipérbole|hyperbole|غلو
+6970|ilusorio|illusoire|وهمي
+6971|embrollo|imbroglio|ورطة متشابكة
+6972|sin un céntimo|impécunieux|مفلس معدم
+6973|impertinente|impertinent|قليل الأدب
+6974|imperturbable|imperturbable|لا يضطرب
+6975|importunar|importuner|يلح مزعجا
+6976|imprecación|imprécation|لعنة
+6977|impúdico|impudent|صفيق
+6978|impugnar|mettre en cause|يطعن في
+6979|incipiente|embryonnaire|في طور التكوين
+6980|incorregible|incorrigible|لا يرجى إصلاحه
+6981|incrédulo|incrédule|غير مصدق
+6982|inculcar|inculquer|يغرس
