@@ -1,0 +1,223 @@
+549|identificar|identifier|يحدد الهوية
+556|individual|individuel|فردي
+582|grado|degré|درجة
+612|afectar|affecter|يؤثر في
+623|federal|fédéral|اتحادي
+627|fondo|fonds|صندوق مالي
+644|imagen|image|صورة
+673|implicar|impliquer|ينطوي على
+676|afirmación, afirmar|affirmation, prétendre|زعم
+683|bien, fino|bien, fin|جيد
+698|comparar|comparer|يقارن
+735|cultural|culturel|ثقافي
+746|trabajo|travail|وظيفة
+752|disponible|disponible|متاح
+759|enfocar|se focaliser|يركز على
+764|década|décennie|عقد من الزمن
+770|artículo, ítem|article|عنصر
+788|a pesar de|malgré|بالرغم من
+805|público, audiencia|public, auditoire|جمهور المشاهدين
+817|mantener|maintenir|يحافظ على
+834|diseño|conception|تصميم
+841|comunidad|communauté|مجتمع
+849|aplicar, solicitar|appliquer, postuler|يطبق، يتقدم بطلب
+852|experto|expert|خبير
+858|suponer|supposer|يفرض
+860|datos|données|بيانات
+874|crear|créer|يخلق
+876|legal|légal|قانوني
+890|administración|administration|إدارة
+921|opción|option|خيار
+923|propiedad|propriété|ملكية
+926|juventud|jeunesse|الشباب
+935|así|ainsi|وهكذا
+993|físico|physique|بدني
+1024|red|réseau|شبكة
+1045|socio, pareja|partenaire|شريك
+1079|ocurrir|se produire|يحدث
+1108|medios de comunicación|médias|وسائل الإعلام
+1116|militar|militaire|عسكري
+1173|significativo|significatif|مهم
+1203|comercio|commerce|تجارة
+1433|abolir|abolir|يلغي القانون
+1434|lograr|accomplir|ينجز
+1435|preciso|précis|دقيق
+1436|adquirir|acquérir|يكتسب
+1437|adherirse|adhérer|يتقيد بـ
+1438|adyacente|adjacent|مجاور
+1439|agravar|aggraver|يفاقم
+1440|aliviar|soulager|يخفف
+1441|alterar|modifier|يغير
+1442|ambicioso|ambitieux|طموح
+1443|enmendar|amender|يعدل القانون
+1444|amplio|ample|فسيح
+1445|evidente|apparent|ظاهر
+1446|apropiado|approprié|مناسب
+1447|aproximadamente|approximativement|تقريبا
+1448|valorar|évaluer|يقدر
+1449|asignar|assigner|يكلف
+1450|alcanzar|atteindre|يبلغ
+1451|atribuir, atributo|attribuer, attribut|ينسب، صفة
+1452|apenas|à peine|بالكاد
+1453|beneficioso|bénéfique|مفيد
+1454|sesgo|préjugé, biais|تحيز
+1455|límite|frontière|حدود
+1456|breve|bref|موجز
+1457|cesar|cesser|يتوقف
+1458|circunstancia|circonstance|ظرف
+1459|citar|citer|يقتبس
+1460|aclarar|clarifier|يوضح
+1461|derrumbarse|s'effondrer|ينهار
+1462|colega|collègue|زميل
+1463|concentrarse|se concentrer|يتركز
+1464|confirmar|confirmer|يؤكد
+1465|conflicto|conflit|صراع
+1466|consentimiento|consentement|موافقة
+1467|conservar recursos|préserver|يصون الموارد
+1468|considerable|considérable|لا يستهان به
+1469|constante|constant|ثابت
+1470|consumir|consommer|يستهلك
+1471|transmitir|transmettre|ينقل
+1472|convencer|convaincre|يقنع
+1473|cooperar|coopérer|يتعاون
+1474|decisivo, clave|crucial|حاسم الأهمية
+1475|declinar|décliner|ينخفض
+1476|deducir|déduire|يستنبط
+1477|demostrar|démontrer|يبين بالدليل
+1478|denunciar|dénoncer|يندد
+1479|derivar|dériver|يشتق
+1480|detectar|détecter|يكشف
+1481|deteriorarse|se détériorer|يتدهور
+1482|consagrar|consacrer|يخصص نفسه
+1483|desechar|se débarrasser|يطرح جانبا
+1484|revelar|divulguer|يفصح
+1485|distinguir|distinguer|يفرق بين
+1486|distribuir|distribuer|يوزع
+1487|molestar|déranger|يزعج
+1488|doméstico, nacional|domestique, intérieur|محلي، منزلي
+1489|morar|demeurer|يسكن
+1490|ansioso por|désireux|تواق
+1491|recalcar|mettre l'accent sur|يؤكد على
+1492|esforzarse|s'efforcer|يسعى
+1493|esencial|essentiel|أساسي
+1494|estimar|estimer|يقدر تقريبيا
+1495|excluir|exclure|يستبعد
+1496|agotar|épuiser|يستنفد
+1497|expandir|étendre|يوسع
+1498|explotar (aprovechar)|exploiter|يستغل
+1499|exponer|exposer|يعرض، يفضح
+1500|extender|prolonger|يمدد
+1501|externo|externe|خارجي
+1502|extinto|éteint (espèce)|منقرض
+1503|facilitar|faciliter|يسهل
+1504|factible|faisable|ممكن التنفيذ
+1505|flexible|flexible|مرن
+1506|cumplir|remplir, accomplir|يفي بـ
+1507|además|de plus|علاوة على ذلك
+1508|generar|générer|يولد
+1509|genuino|authentique, sincère|حقيقي
+1510|otorgar|accorder|يمنح الإذن
+1511|garantizar|garantir|يكفل
+1512|dañino|nuisible|ضار
+1513|vacilar|hésiter|يتردد
+1514|hostil|hostile|عدائي
+1515|idéntico|identique|مطابق
+1516|ignorar|ignorer|يتجاهل
+1517|ejemplificar|illustrer|يوضح بالأمثلة
+1518|inmenso|immense|ضخم
+1519|imponer|imposer|يفرض
+1520|indagar|se renseigner|يستفسر
+1521|insistir|insister|يصر
+1522|instalar|installer|يثبت
+1523|tener la intención|avoir l'intention|ينوي
+1524|interferir|interférer|يتدخل في
+1525|aislado|isolé|معزول
+1526|lanzar|lancer|يدشن
+1527|del mismo modo|de même|بالمثل
+1528|alojamiento|hébergement|مكان الإقامة
+1529|adolescente|adolescent|مراهق
+1530|publicidad|publicité|إعلان تجاري
+1531|agricultura|agriculture|زراعة
+1532|alternativa|alternative|بديل
+1533|arquitectura|architecture|العمارة
+1534|atmósfera|atmosphère|الغلاف الجوي
+1535|biodiversidad|biodiversité|التنوع الحيوي
+1536|carbono|carbone|كربون
+1537|desplazarse al trabajo|faire la navette|يتنقل للعمل
+1538|consumo|consommation|استهلاك
+1539|delincuente|criminel|مجرم
+1540|deforestación|déforestation|إزالة الغابات
+1541|demográfico|démographique|سكاني
+1542|destino|destination|وجهة
+1543|discapacidad|handicap|إعاقة
+1544|emisión de gases|émission|انبعاث
+1545|en peligro de extinción|en voie de disparition|مهدد بالانقراض
+1546|equipamiento|équipement|معدات
+1547|erosión|érosion|تعرية
+1548|ético|éthique|أخلاقي
+1549|expedición|expédition|رحلة استكشافية
+1550|combustible fósil|combustible fossile|وقود أحفوري
+1551|globalización|mondialisation|العولمة
+1552|invernadero|serre|دفيئة زراعية
+1553|hábitat|habitat|موطن طبيعي
+1554|higiene|hygiène|النظافة الصحية
+1555|inmigración|immigration|الهجرة الوافدة
+1556|infraestructura|infrastructure|البنية التحتية
+1557|innovación|innovation|ابتكار
+1558|alfabetización|alphabétisation|محو الأمية
+1559|esperanza de vida útil|durée de vie|مدى العمر
+1560|desempleo|chômage|بطالة
+1561|obesidad|obésité|السمنة
+1562|pobreza|pauvreté|فقر
+1563|privacidad|vie privée|الخصوصية
+1564|productividad|productivité|الإنتاجية
+1565|reciclaje|recyclage|إعادة التدوير
+1566|beca|bourse d'études|منحة دراسية
+1567|sedentario|sédentaire|قليل الحركة
+1568|especie|espèce|نوع حيوي
+1569|estereotipo|stéréotype|صورة نمطية
+1570|sostenibilidad|durabilité|الاستدامة
+1571|matrícula de estudios|frais de scolarité|الرسوم الدراسية
+1572|urbanización|urbanisation|التحضر
+1573|vacuna|vaccin|لقاح
+1574|vegetariano|végétarien|نباتي
+1575|voluntario|bénévole|متطوع
+1576|fauna silvestre|faune sauvage|الحياة البرية
+1577|población activa|main-d'œuvre|القوى العاملة
+1578|promedio|moyenne|متوسط
+1579|avance decisivo|percée|إنجاز علمي كبير
+1580|plan de estudios|programme d'études|المنهاج
+1581|diagnóstico|diagnostic|تشخيص
+1582|fecha límite|date limite|الموعد النهائي
+1583|desventaja|désavantage|عيب
+1584|sequía|sécheresse|جفاف
+1585|terremoto|tremblement de terre|زلزال
+1586|inscripción|inscription|تسجيل
+1587|exposición|exposition|معرض
+1588|instalación|installation|مرفق
+1589|inundación|inondation|فيضان
+1590|titular|gros titre|عنوان رئيسي
+1591|ingresos|revenu|دخل
+1592|inflación|inflation|تضخم
+1593|clase magistral|cours magistral|محاضرة
+1594|paisaje|paysage|منظر طبيعي
+1595|hipoteca|prêt hypothécaire|رهن عقاري
+1596|nutrición|nutrition|تغذية
+1597|orquesta|orchestre|أوركسترا
+1598|pensión|pension de retraite|معاش تقاعدي
+1599|plataforma, andén|plateforme, quai|منصة، رصيف
+1600|prejuicio|préjugé|حكم مسبق
+1601|refugiado|réfugié|لاجئ
+1602|reforma de obra|rénovation|ترميم
+1603|embalse|réservoir|خزان مياه
+1604|facturación, ingresos|recettes|إيرادات
+1605|satélite|satellite|قمر صناعي
+1606|seminario|séminaire|ندوة
+1607|escasez|pénurie|عجز في المتوفر
+1608|estadística|statistiques|إحصاءات
+1609|encuesta|enquête|استبيان
+1610|turismo|tourisme|سياحة
+1611|transporte|transport|وسائل النقل
+1612|urbano|urbain|حضري
+1613|riqueza|richesse|ثروة
+1614|bienestar social|protection sociale|الرعاية الاجتماعية

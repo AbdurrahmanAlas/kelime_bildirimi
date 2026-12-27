@@ -1,0 +1,129 @@
+1823|en el extranjero|à l'étranger|خارج البلاد
+1824|gastronomía|cuisine|المطبخ الشعبي
+1825|ecosistema|écosystème|نظام بيئي
+1826|inscribirse|s'inscrire|يسجل نفسه
+1827|gas de efecto invernadero|gaz à effet de serre|غاز دفيء
+1828|hogar|ménage|أسرة معيشية
+1829|inmigrante|immigré|مهاجر
+1830|superpoblación|surpopulation|الاكتظاظ السكاني
+1831|peatón|piéton|مشاة
+1832|plagio|plagiat|انتحال
+1833|transporte público|transports en commun|النقل العام
+1834|rural|rural|ريفي
+1835|saneamiento|assainissement|الصرف الصحي
+1836|vigilancia|surveillance|مراقبة
+1837|tasas de matrícula|droits d'inscription|رسوم التعليم
+1838|vacunación|vaccination|تطعيم
+1839|teletrabajo|télétravail|العمل عن بعد
+1840|huella de carbono|empreinte carbone|البصمة الكربونية
+1841|esperanza de vida|espérance de vie|متوسط العمر المتوقع
+1842|nivel de vida|niveau de vie|مستوى المعيشة
+1843|presión de grupo|pression des pairs|ضغط الأقران
+1844|equilibrio entre trabajo y vida|équilibre travail-vie privée|التوازن بين العمل والحياة
+1845|energía renovable|énergie renouvelable|الطاقة المتجددة
+1846|tasa de desempleo|taux de chômage|معدل البطالة
+1847|cambio climático|changement climatique|تغير المناخ
+1848|calentamiento global|réchauffement climatique|الاحترار العالمي
+1849|adaptar|adapter|يكيف
+1850|apreciar|apprécier|يقدر الفضل
+1851|asociar|associer|يقرن
+1852|relación, relevancia|rapport, portée|صلة وتأثير
+1853|capaz|capable|قادر
+1854|combinar|combiner|يدمج معا
+1855|llevar a cabo|mener|يجري
+1856|constituir|constituer|يشكل
+1857|definir|définir|يعرف المفهوم
+1858|disputa|litige|نزاع
+1859|posibilitar|permettre de|يتيح
+1860|toparse con|rencontrer|يصادف
+1861|manifiesto|évident|جلي
+1862|extenso|vaste|واسع
+1863|de ahí que|d'où|ومن ثم
+1864|hipótesis|hypothèse|فرضية
+1865|inferir|inférer|يستدل
+1866|invariablemente|invariablement|دائما دون تغير
+1867|no obstante|néanmoins|ومع ذلك
+1868|aun así|toutefois|مع هذا
+1869|a despecho de|nonobstant|على الرغم من
+1870|obtener|obtenir|يحصل على
+1871|vencer|surmonter|يتغلب على
+1872|perspectiva|perspective|منظور
+1873|predominantemente|principalement|في الغالب
+1874|presumir|présumer|يظن
+1875|previo|précédent|سابق
+1876|principalmente|avant tout|في المقام الأول
+1877|reforzar|renforcer|يقوي
+1878|pertinente|pertinent|ذو صلة
+1879|a regañadientes|à contrecœur|على مضض
+1880|raramente|rarement|نادرا
+1881|pocas veces|peu souvent|قلما
+1882|sustituir|substituer|يستبدل
+1883|de ese modo|de ce fait|وبذلك
+1884|someterse a|subir|يخضع لـ
+1885|emprender|entreprendre|يتعهد بالقيام
+1886|mientras que|tandis que|بينما
+1887|mediante el cual|par lequel|الذي بموجبه
+1975|ayuda|aide|معونة
+1976|asignación|allocation|مخصصات
+1977|antibiótico|antibiotique|مضاد حيوي
+1978|censo|recensement|تعداد السكان
+1979|viajero diario|navetteur|متنقل يومي للعمل
+1980|congestión|congestion|ازدحام
+1981|conservación|conservation|حفظ الطبيعة
+1982|índice de criminalidad|taux de criminalité|معدل الجريمة
+1983|tesis|mémoire de recherche|أطروحة
+1984|resistente a la sequía|résistant à la sécheresse|مقاوم للجفاف
+1985|hambruna|famine|مجاعة
+1986|fértil|fertile|خصب
+1987|glaciar|glacier|نهر جليدي
+1988|graduado|diplômé|خريج
+1989|patrimonio|patrimoine|تراث
+1990|desigualdad|inégalité|عدم المساواة
+1991|nuclear|nucléaire|نووي
+1992|brote|flambée épidémique|تفش
+1993|península|péninsule|شبه جزيرة
+1994|cuestionario|questionnaire|استمارة أسئلة
+1995|subvención|subvention|دعم حكومي
+1996|suburbio|banlieue|ضاحية
+1997|desarrollo sostenible|développement durable|التنمية المستدامة
+1998|volumen de negocio|chiffre d'affaires|رقم الأعمال
+1999|estudiante de grado|étudiant de licence|طالب جامعي
+2000|aguas residuales|eaux usées|مياه الصرف
+2001|tsunami|tsunami|تسونامي
+2002|cultivar|cultiver|يزرع
+2003|riego|irrigation|ري
+2004|panel solar|panneau solaire|لوح شمسي
+2005|es más|qui plus est|فضلا عن ذلك
+2006|en consecuencia|par conséquent|وبالتالي
+2007|en función de ello|en conséquence|بناء على ذلك
+2008|al tiempo que|alors que|في حين
+2009|si bien lentamente|quoique lentement|وإن ببطء
+2010|pese a|en dépit de|رغم
+2011|debido a|en raison de|نظرا لـ
+2012|a causa de|à cause de|بسبب
+2013|en lo que respecta a|en termes de|من حيث
+2014|al contrario|au contraire|على العكس
+2015|en contraposición a|par opposition à|خلافا لـ
+2016|con respecto a|en ce qui concerne|فيما يتعلق بـ
+2017|además de|en plus de|بالإضافة إلى
+2018|con anterioridad a|préalablement à|قبيل
+2019|independientemente de|indépendamment de|بصرف النظر عن
+2020|siempre que|tant que|طالما
+2021|a condición de que|à condition que|شريطة أن
+2022|a menos que|à moins que|ما لم
+2023|por si acaso|au cas où|تحسبا لـ
+2024|a largo plazo|à long terme|على المدى البعيد
+2025|hasta cierto punto|dans une certaine mesure|إلى حد ما
+2026|en gran medida|dans une large mesure|إلى حد كبير
+2027|en representación de|pour le compte de|بالنيابة عن
+2028|vocabulario|vocabulaire|المفردات
+2029|contaminante|polluant|ملوث
+2030|vertedero|décharge|مكب النفايات
+2031|cazador furtivo|braconnier|صياد غير قانوني
+2032|epidemia|épidémie|وباء
+2033|dieta|régime alimentaire|نظام غذائي
+2034|salario|salaire|أجر
+2035|banda ancha|haut débit|إنترنت عريض النطاق
+2036|brecha generacional|fossé des générations|الفجوة بين الأجيال
+2037|cosmopolita|cosmopolite|عالمي الطابع
+2038|residencial|résidentiel|سكني
