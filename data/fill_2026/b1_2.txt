@@ -1,0 +1,420 @@
+3274|admitir|admettre|يعترف
+3275|aconsejar|conseiller|ينصح
+3276|estar de acuerdo|être d'accord|يوافق الرأي
+3277|permitir|autoriser|يسمح
+3278|anunciar|annoncer|يعلن
+3279|solicitar|postuler|يتقدم بطلب
+3280|discutir|se disputer|يتجادل
+3281|atacar|attaquer|يهاجم
+3282|evitar|éviter|يتفادى
+3283|pertenecer|appartenir|ينتمي إلى
+3284|culpar|accuser|يلقي اللوم
+3285|reservar|réserver|يحجز
+3286|calmar|calmer|يهدئ
+3287|celebrar|fêter|يحتفل
+3288|cobrar, cargar|facturer, recharger|يشحن، يتقاضى
+3289|comprobar|vérifier|يفحص
+3290|aplaudir|applaudir|يصفق
+3291|completar|achever|يتمم
+3292|conectar|connecter|يوصل
+3293|consistir|consister|يتكون من
+3294|continuar|continuer|يستمر
+3295|controlar|contrôler|يضبط
+3296|convencer|convaincre|يقنع
+3297|arreglárselas|faire face|يتأقلم
+3298|cruzar|traverser|يعبر
+3299|dañar|endommager|يلحق الضرر
+3300|entregar|livrer|يسلم
+3301|merecer|mériter|يستحق
+3302|destruir|détruire|يدمر
+3303|desaparecer|disparaître|يختفي
+3304|descubrir|découvrir|يكتشف
+3305|dividir|diviser|يقسم
+3306|dudar|douter|يشك
+3307|vestirse|s'habiller|يرتدي ملابسه
+3308|dejar caer|laisser tomber|يسقط
+3309|educar|éduquer|يربي ويعلم
+3310|emplear|employer|يوظف
+3311|entrar|entrer|يدخل
+3312|escapar|s'échapper|يهرب
+3313|examinar|examiner|يفحص بدقة
+3314|existir|exister|يوجد
+3315|esperar|attendre|ينتظر
+3316|expresar|exprimer|يعبر عن
+3317|fracasar|échouer|يفشل
+3318|pelear|se battre|يقاتل
+3319|caber, quedar bien|rentrer, aller|يلائم
+3320|obtener|obtenir|يحرز
+3321|reunirse, recoger|se rassembler|يتجمع
+3322|odiar|détester|يكره
+3323|contratar|embaucher|يستأجر
+3324|doler, herir|blesser|يؤذي
+3325|ignorar|ignorer|يتجاهل
+3326|incluir|inclure|يشمل
+3327|informar|informer|يبلغ
+3328|presentar|présenter|يقدم ويعرف
+3329|involucrar|impliquer|يشرك
+3330|juzgar|juger|يحكم على
+3331|matar|tuer|يقتل
+3332|carecer|manquer de|يفتقر
+3333|durar|durer|يدوم
+3334|liderar|mener|يقود
+3335|apoyarse|s'appuyer|يستند
+3336|limitar|limiter|يحد
+3337|medir|mesurer|يقيس
+3338|importar, molestar|être dérangé|يمانع
+3339|asentir|hocher la tête|يومئ برأسه
+3340|obedecer|obéir|يطيع
+3341|ofrecer|proposer|يعرض
+3342|operar|opérer|يشغل، يجري عملية
+3343|poseer|posséder|يمتلك
+3344|interpretar, realizar|interpréter|يؤدي
+3345|persuadir|persuader|يستميل
+3346|señalar|indiquer|يشير
+3347|practicar|s'entraîner|يتمرن
+3348|predecir|prédire|يتنبأ
+3349|preferir|préférer|يفضل
+3350|fingir|faire semblant|يتظاهر
+3351|prometer|promettre|يعد
+3352|publicar|publier|ينشر
+3353|castigar|punir|يعاقب
+3354|abandonar|quitter|يقلع عن
+3355|subir, criar|augmenter, élever|يرفع، يربي
+3356|clasificar|classer|يرتب حسب المرتبة
+3357|reaccionar|réagir|يتفاعل
+3358|recibir|recevoir|يستلم
+3359|grabar|enregistrer|يسجل
+3360|referirse|se référer|يرجع إلى
+3361|arrepentirse|regretter|يندم
+3362|relajarse|se détendre|يسترخي
+3363|liberar, publicar|libérer, publier|يطلق سراح، يصدر
+3364|alquilar|louer|يؤجر
+3365|repetir|répéter|يعيد
+3366|representar|représenter|يمثل
+3367|rescatar|sauver|ينقذ
+3368|jubilarse|prendre sa retraite|يتقاعد
+3369|recompensar|récompenser|يكافئ
+3370|arriesgar|risquer|يخاطر
+3371|apresurarse|se précipiter|يستعجل
+3372|satisfacer|satisfaire|يرضي
+3373|gritar|crier|يصرخ
+3374|seleccionar|sélectionner|ينتقي
+3375|establecerse, resolver|s'installer, régler|يستقر، يسوي
+3376|sacudir, temblar|secouer, trembler|يهز، يرتجف
+3377|brillar|briller|يلمع
+3378|disparar|tirer|يطلق النار
+3379|suspirar|soupirer|يتنهد
+3380|hundirse|couler|يغرق
+3381|resbalar|glisser|ينزلق
+3382|extender, difundir|répandre|ينشر، ينتشر
+3383|robar|voler|يسرق
+3384|estirar|étirer|يمدد
+3385|luchar|lutter|يكافح
+3386|suministrar|fournir|يزود
+3387|apoyar|soutenir|يدعم
+3388|suponer|supposer|يفترض
+3389|sorprender|surprendre|يفاجئ
+3390|rodear|entourer|يحيط
+3391|padecer|souffrir|يقاسي
+3392|tender a|tendre à|يميل إلى
+3393|amenazar|menacer|يهدد
+3394|traducir|traduire|يترجم
+3395|tratar|traiter|يعامل، يعالج
+3396|confiar|faire confiance|يثق
+3397|unir|unir|يوحد
+3398|disgustar|contrarier|يزعج
+3399|votar|voter|يصوت
+3400|deambular|errer|يتجول
+3401|susurrar|chuchoter|يهمس
+3402|preguntarse|se demander|يتساءل
+3403|chillar|hurler|يصيح
+3404|activo|actif|نشيط
+3405|verdadero, real|réel|فعلي
+3406|adicional|supplémentaire|إضافي
+3407|ansioso|anxieux|قلق
+3408|horrible|affreux|فظيع
+3409|amargo|amer|مر
+3410|ciego|aveugle|أعمى
+3411|valiente|courageux|شجاع
+3412|brillante|brillant|باهر
+3413|tranquilo|calme|هادئ
+3414|alegre|joyeux|مبتهج
+3415|torpe|maladroit|أخرق
+3416|complicado|compliqué|معقد
+3417|seguro de sí mismo|sûr de soi|واثق من نفسه
+3418|confundido|confus|مرتبك
+3419|conveniente|pratique|مناسب ومريح
+3420|creativo|créatif|مبدع
+3421|curioso|curieux|فضولي
+3422|mono|mignon|ظريف
+3423|diario|quotidien|يومي
+3424|delicioso|délicieux|لذيذ
+3425|digital|numérique|رقمي
+3426|directo|direct|مباشر
+3427|discapacitado|handicapé|ذو إعاقة
+3428|distante|lointain|بعيد
+3429|previsto, vencido|attendu, dû|مستحق، متوقع
+3430|eléctrico|électrique|كهربائي
+3431|avergonzado|gêné|محرج
+3432|emocional|émotionnel|عاطفي
+3433|exacto|exact|دقيق
+3434|emocionante|passionnant|مثير
+3435|agotado|épuisé|منهك
+3436|familiar|familier|مألوف
+3437|elegante, lujoso|chic|فاخر
+3438|feroz|féroce|شرس
+3439|plano|plat|مسطح
+3440|necio|sot|أحمق
+3441|formal|formel|رسمي
+3442|aterrorizado|effrayé|مذعور
+3443|furioso|furieux|غاضب جدا
+3444|suave|doux|لطيف
+3445|gigante|géant|عملاق
+3446|contento|ravi|مسرور
+3447|agradecido|reconnaissant|ممتن
+3448|culpable|coupable|مذنب
+3449|guapo|beau|وسيم
+3450|indefenso|impuissant|عاجز
+3451|inmediato|immédiat|فوري
+3452|inocente|innocent|بريء
+3453|inteligente|intelligent|ذكي
+3454|celoso|jaloux|غيور
+3455|subalterno, joven|subalterne, cadet|مبتدئ
+3456|perezoso|paresseux|كسول
+3457|literario|littéraire|أدبي
+3458|encantador|charmant|بديع
+3459|loco, enfadado|fou, furieux|مجنون، غاضب
+3460|magia, mágico|magie, magique|سحر، سحري
+3461|enorme|massif|هائل
+3462|templado, leve|doux, léger|معتدل، خفيف
+3463|menor|mineur|طفيف
+3464|modesto|modeste|متواضع
+3465|moral|moral|أخلاقي
+3466|misterioso|mystérieux|غامض
+3467|nativo|natif|أصلي
+3468|pulcro|soigné|أنيق ومرتب
+3469|cercano|proche|مجاور
+3470|normal|normal|عادي
+3471|raro|bizarre|غريب
+3472|corriente|ordinaire|اعتيادي
+3473|original|original|أصلي
+3474|al aire libre|en plein air|في الهواء الطلق
+3475|pálido|pâle|شاحب
+3476|perfecto|parfait|مثالي
+3477|permanente|permanent|دائم
+3478|sencillo, liso|simple, uni|بسيط
+3479|agradable|agréable|ممتع
+3480|poderoso|puissant|قوي
+3481|práctico|pratique|عملي
+3482|precioso|précieux|ثمين
+3483|primario|primaire|أولي
+3484|principal|principal|رئيسي
+3485|adecuado|convenable|لائق
+3486|puro|pur|نقي
+3487|raro, infrecuente|rare|نادر
+3488|crudo|cru|نيء
+3489|regular|régulier|منتظم
+3490|relajado|détendu|مسترخ
+3491|remoto|reculé|ناء
+3492|grosero|impoli|وقح
+3493|satisfecho|satisfait|راض
+3494|asustado|apeuré|خائف
+3495|seguro|sécurisé|آمن
+3496|sensato|sensé|عاقل
+3497|severo|sévère|شديد
+3498|poco profundo|peu profond|ضحل
+3499|tonto|bête|سخيف
+3500|sincero|sincère|صادق
+3501|leve|léger|طفيف
+3502|listo|futé|نبيه
+3503|sólido|solide|صلب
+3504|arrepentido|désolé|آسف
+3505|constante|stable|ثابت
+3506|rígido|raide|متصلب
+3507|estricto|strict|صارم
+3508|estúpido|stupide|غبي
+3509|repentino|soudain|مفاجئ
+3510|apropiado|adapté|ملائم
+3511|soleado|ensoleillé|مشمس
+3512|súper|super|رائع
+3513|tierno|tendre|طري
+3514|terrible|terrible|مريع
+3515|grueso|épais|سميك
+3516|fino, delgado|fin, mince|رقيق
+3517|atento|attentionné|مراع للآخرين
+3518|típico|typique|نموذجي
+3519|incapaz|incapable|غير قادر
+3520|único|unique|فريد
+3521|superior|supérieur|علوي
+3522|urgente|urgent|عاجل
+3523|útil|utile|مفيد
+3524|habitual|habituel|معتاد
+3525|vasto|vaste|شاسع
+3526|violento|violent|عنيف
+3527|visible|visible|مرئي
+3528|vital|vital|حيوي
+3529|extraño|étrange|عجيب
+3530|sabio|sage|حكيم
+3531|maravilloso|merveilleux|مدهش
+3532|que vale la pena|qui vaut la peine|جدير بالاهتمام
+5696|ausencia|absence|غياب
+5697|absoluto|absolu|مطلق
+5698|acusar|accuser|يتهم
+5699|admirar|admirer|يعجب بـ
+5700|adoptar|adopter|يتبنى
+5701|avanzar|avancer|يتقدم
+5702|asunto|affaire|قضية
+5703|anciano|âgé|مسن
+5704|agresivo|agressif|عدواني
+5705|álbum|album|ألبوم
+5706|alerta|vigilant|متيقظ
+5707|extraterrestre|extraterrestre|كائن فضائي
+5708|asombrar|stupéfier|يذهل
+5709|ángulo|angle|زاوية
+5710|anunciar|annoncer|يعلن
+5711|molestar|agacer|يضايق
+5712|anual|annuel|سنوي
+5713|separado|à part|منفصل
+5714|disculparse|s'excuser|يعتذر
+5715|aplaudir|applaudir|يصفق
+5716|nombrar|nommer|يعين
+5717|aprobar|approuver|يصادق على
+5718|atraer|attirer|يجذب
+5719|automático|automatique|تلقائي
+5720|premio|récompense|جائزة
+5721|hacia atrás|en arrière|إلى الخلف
+5722|básico|de base|أساسي
+5723|bahía|baie|خليج صغير
+5724|debajo|sous|تحت
+5725|doblar|courber|يثني
+5726|pujar|enchérir|يزايد
+5727|mezclar|mélanger|يمزج
+5728|bendecir|bénir|يبارك
+5729|florecer|fleurir|يزهر
+5730|borrosidad|flou|ضبابية
+5731|presumir|se vanter|يتباهى
+5732|audaz|audacieux|جريء
+5733|rebotar|rebondir|يرتد
+5734|oficina, departamento|bureau|مكتب رسمي
+5735|vitrina|vitrine|خزانة عرض
+5736|capturar|capturer|يأسر
+5737|informal|décontracté|غير رسمي
+5738|techo|plafond|سقف
+5739|cámara, sala|chambre, salle|حجرة
+5740|campeonato|championnat|بطولة
+5741|caos|chaos|فوضى
+5742|encanto|charme|جاذبية
+5743|perseguir|poursuivre|يطارد
+5744|jefe|chef|رئيس
+5745|cliente|client|زبون
+5746|aferrarse|s'accrocher|يتشبث
+5747|clínico|clinique|سريري
+5748|clon|clone|نسخة مستنسخة
+5749|racimo|grappe|عنقود
+5750|coincidencia|coïncidence|صدفة
+5751|columna|colonne|عمود
+5752|comedia|comédie|كوميديا
+5753|componer|composer|يلحن
+5754|hormigón|béton|خرسانة
+5755|confesar|avouer|يعترف
+5756|felicitar|féliciter|يهنئ
+5757|consciente|conscient|واع
+5758|conservador|conservateur|محافظ
+5759|corregir|corriger|يصحح
+5760|corrupto|corrompu|فاسد
+5761|cortesía|courtoisie|لباقة
+5762|tripulación|équipage|طاقم
+5763|crítico|critique|ناقد
+5764|cruel|cruel|قاس
+5765|crucero|croisière|رحلة بحرية
+5766|astuto|rusé|ماكر
+5767|curva|courbe|منحنى
+5768|deterioro|pourrissement|تعفن
+5769|declarar|déclarer|يصرح
+5770|derrotar|vaincre|يهزم
+5771|defender|défendre|يدافع
+5772|definitivo|certain|أكيد
+5773|delicado|délicat|رقيق
+5774|deleite|délice|بهجة
+5775|deprimir|déprimer|يحبط
+5776|descender|descendre|ينزل
+5777|desesperado|désespéré|يائس
+5778|diagrama|diagramme|رسم تخطيطي
+5779|diámetro|diamètre|قطر
+5780|diplomático|diplomate|دبلوماسي
+5781|directorio|annuaire|دليل
+5782|dosis|dose|جرعة
+5783|pavor|effroi|رهبة
+5784|ir a la deriva|dériver|ينجرف
+5785|taladro|perceuse|مثقاب
+5786|facilidad|aisance|يسر
+5787|edición|édition|طبعة
+5788|eficiente|efficace|كفء
+5789|elegir|élire|ينتخب
+5790|electrónico|électronique|إلكتروني
+5791|elegante|élégant|أنيق
+5792|abrazar|étreindre|يحتضن
+5793|animar|encourager|يشجع
+5794|soportar|endurer|يتحمل
+5795|dar derecho|donner droit|يخول
+5796|episodio|épisode|حلقة
+5797|era|ère|حقبة
+5798|sobresalir|exceller|يتفوق
+5799|exceso|excès|فائض
+5800|explotar|exploser|ينفجر
+5801|extremo|extrême|متطرف
+5802|fabuloso|fabuleux|خرافي
+5803|facultad|faculté|كلية جامعية
+5804|desvanecerse|s'estomper|يبهت
+5805|mareado|défaillant|واهن
+5806|bastante|assez|إلى حد كبير
+5807|compañero|confrère|زميل
+5808|apto|apte|صالح
+5809|sabor|parfum|طعم
+5810|defecto|défaut|عيب
+5811|huir|fuir|يفر
+5812|aficionado|attaché|مولع
+5813|afortunado|chanceux|محظوظ
+5814|franco|franc|صريح
+5815|fraude|fraude|احتيال
+5816|frecuente|fréquent|متكرر
+5817|frustrar|frustrer|يخيب
+5818|cumplir|accomplir|ينجز
+5819|apostar|parier|يقامر
+5820|genio|génie|عبقري
+5821|echar un vistazo|jeter un coup d'œil|يلمح
+5822|gobernar|gouverner|يحكم
+5823|duelo|deuil|حزن الفقد
+5824|sonreír de oreja a oreja|sourire largement|يبتسم ابتسامة عريضة
+5825|agarrar|empoigner|يقبض
+5826|detener|stopper|يوقف
+5827|útil, práctico|commode|عملي الاستعمال
+5828|apenas|à peine|بالكاد
+5829|áspero|rude|خشن وقاس
+5830|hueco|creux|أجوف
+5831|honor|honneur|شرف
+5832|horror|horreur|رعب
+5833|humilde|humble|متواضع
+5834|húmedo|humide|رطب
+5835|humor|humour|فكاهة
+5836|imitar|imiter|يقلد
+5837|impresionar|impressionner|يبهر
+5838|incidente|incident|حادثة
+5839|inclinarse|pencher|يميل
+5840|bebé|nourrisson|رضيع
+5841|infectar|infecter|يعدي
+5842|habitar|habiter|يقطن
+5843|heredar|hériter|يرث
+5844|inyectar|injecter|يحقن
+5845|instantáneo|instantané|لحظي
+5846|interrumpir|interrompre|يقاطع
+5847|invadir|envahir|يغزو
+5848|invisible|invisible|غير مرئي
+5849|irritar|irriter|يغيظ
+5850|celos|jalousie|غيرة
+5851|juicio, dictamen|jugement|حكم
+5852|cruce|carrefour|مفترق طرق
+5853|secuestrar|enlever|يختطف
+5854|duradero|durable|مستمر
+5855|disposición|disposition|تخطيط
+5856|legado|héritage|إرث

@@ -5,12 +5,12 @@ root = os.path.join(os.path.dirname(__file__), '..')
 p = os.path.join(root, 'data', 'words.json')
 w = json.load(open(p, encoding='utf-8'))
 filled = 0
-for f in sorted(glob.glob(os.path.join(root, 'data', 'fill_2026', 'a[0-9]_*.txt'))):
+for f in sorted(glob.glob(os.path.join(root, 'data', 'fill_2026', '*_[0-9]*.txt'))):
     for line in open(f, encoding='utf-8'):
         i, es, fr, ar = line.rstrip('\n').split('|')
         x = w[int(i)]
         for k, v in (('es', es), ('fr', fr), ('ar', ar)):
-            if not x.get(k):
+            if v and not x.get(k):
                 x[k] = v; filled += 1
 fixed = 0
 for line in open(os.path.join(root, 'data', 'fill_2026', 'fix.txt'), encoding='utf-8'):

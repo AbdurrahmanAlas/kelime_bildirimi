@@ -1,0 +1,270 @@
+5857|limitación|limitation|تقييد
+5858|lineal|linéaire|خطي
+5859|lealtad|loyauté|ولاء
+5860|magnífico|magnifique|فخم
+5861|corriente principal|courant dominant|التيار السائد
+5862|manual|manuel|كتيب إرشادات
+5863|mientras tanto|entre-temps|في هذه الأثناء
+5864|medieval|médiéval|من القرون الوسطى
+5865|mercader|marchand|تاجر
+5866|misericordia|miséricorde|رحمة
+5867|meramente|simplement|مجرد
+5868|milagro|miracle|معجزة
+5869|engañar|induire en erreur|يضلل
+5870|humedad|humidité|رطوبة
+5871|movimiento|mouvement|حركة
+5872|motivar|motiver|يحفز
+5873|montar|monter|يمتطي
+5874|multiplicar|multiplier|يضرب (حسابيا)
+5875|orientarse|s'orienter|يهتدي إلى الطريق
+5876|negativo|négatif|سلبي
+5877|disparate|bêtise|هراء
+5878|obligación|obligation|التزام
+5879|observar|observer|يراقب
+5880|ocasión|occasion|مناسبة
+5881|ofensivo|offensant|مسيء
+5882|omitir|omettre|يغفل
+5883|oponente|adversaire|خصم
+5884|oponerse|s'opposer|يعارض
+5885|optimista|optimiste|متفائل
+5886|órbita|orbite|مدار
+5887|origen|origine|أصل
+5888|perspectiva|point de vue|نظرة
+5889|pasar por alto|négliger|يسهو عن
+5890|supervisar|superviser|يشرف على
+5891|abrumar|accabler|يرهق
+5892|paralelo|parallèle|متواز
+5893|patrulla|patrouille|دورية
+5894|campesino|paysan|فلاح
+5895|sanción|pénalité|عقوبة
+5896|percepción|perception|إدراك
+5897|permiso|permission|إذن
+5898|personalidad|personnalité|شخصية
+5899|pionero|pionnier|رائد
+5900|trama|intrigue|حبكة
+5901|posar|poser|يتخذ وضعية للتصوير
+5902|predicar|prêcher|يعظ
+5903|preciso|précis|محدد
+5904|prima|prime|علاوة
+5905|recetar|prescrire|يصف دواء
+5906|preservar|préserver|يصون
+5907|previo|préalable|سابق
+5908|privilegio|privilège|امتياز
+5909|probable|probable|محتمل
+5910|profesión|profession|مهنة
+5911|perfil|profil|ملف شخصي
+5912|prosperar|prospérer|يزدهر
+5913|publicidad|publicité|دعاية
+5914|puntual|ponctuel|منضبط في الموعد
+5915|cualificarse|se qualifier|يتأهل
+5916|cantidad|quantité|كمية
+5917|búsqueda|quête|مسعى
+5918|reacción|réaction|رد فعل
+5919|reino, ámbito|royaume, domaine|عالم
+5920|recordar|se rappeler|يستذكر
+5921|calcular, creer|estimer|يحسب أن
+5922|reclutar|recruter|يجند
+5923|reinar|régner|يملك الحكم
+5924|alivio|soulagement|ارتياح
+5925|renombrado|renommé|ذائع الصيت
+5926|reemplazar|remplacer|يستبدل
+5927|parecerse|ressembler|يشبه
+5928|reservar|réserver|يحجز مسبقا
+5929|dimitir|démissionner|يستقيل
+5930|resistir|résister|يقاوم
+5931|retirarse|se retirer|ينسحب
+5932|ritual|rituel|طقس
+5933|rival|rival|منافس
+5934|robusto|robuste|متين
+5935|rutina|routine|روتين
+5936|sacrificio|sacrifice|تضحية
+5937|esparcir|éparpiller|ينثر
+5938|senado|sénat|مجلس الشيوخ
+5939|sentimiento|sentiment|عاطفة
+5940|sesión|séance|جلسة
+5941|simultáneo|simultané|متزامن
+5942|eslogan|slogan|شعار
+5943|sobrio|sobre|صاح
+5944|sofisticado|sophistiqué|متطور
+5945|lapso|laps de temps|مدى زمني
+5946|espectacular|spectaculaire|مذهل
+5947|espiritual|spirituel|روحي
+5948|postura|position|موقف
+5949|fortalecer|renforcer|يقوي
+5950|sustancia|substance|مادة
+5951|cumbre|sommet|قمة
+5952|soberbio|superbe|ممتاز
+5953|superior|supérieur|متفوق
+5954|rendirse|se rendre|يستسلم
+5955|sospechar|soupçonner|يشتبه
+5956|simpatía|compassion|تعاطف
+5957|síntoma|symptôme|عرض
+5958|táctica|tactique|تكتيك
+5959|temperamento|tempérament|طبع
+5960|terminal|terminal|محطة طرفية
+5961|terreno|terrain|تضاريس
+5962|aterrorizar|terrifier|يرهب
+5963|testificar|témoigner|يدلي بشهادته
+5964|textura|texture|ملمس
+5965|terapia|thérapie|علاج
+5966|umbral|seuil|عتبة
+5967|peaje|péage|رسم عبور
+5968|rasgo|trait|سمة
+5969|transacción|transaction|معاملة
+5970|trauma|traumatisme|صدمة نفسية
+5971|tremendo|formidable|ضخم جدا
+5972|tribu|tribu|قبيلة
+5973|homenaje|hommage|تكريم
+5974|triunfo|triomphe|انتصار
+5975|subrayar|souligner|يضع خطا تحت
+5976|universal|universel|عالمي
+5977|desvelar|dévoiler|يكشف الستار
+5978|actualización|mise à jour|تحديث
+5979|mejorar de categoría|mettre à niveau|يرقي
+5980|total, absoluto|total|تام
+5981|vacante|vacant|شاغر
+5982|valioso|précieux|قيم
+5983|variable|variable|متغير
+5984|variedad|variété|تنوع
+5985|empresa arriesgada|entreprise|مشروع تجاري
+5986|veredicto|verdict|قرار المحكمة
+5987|navío|navire|سفينة
+5988|veterano|ancien combattant|محارب قديم
+5989|vibrante|vibrant|نابض بالحياة
+5990|vicio|vice|رذيلة
+5991|infracción|violation|انتهاك
+5992|virtud|vertu|فضيلة
+5993|vívido|éclatant|زاه
+5994|testigo|témoin|شاهد
+5995|adorar|vénérer|يعبد
+5996|fervor|ferveur|حماسة
+7573|lienzo|toile|قماش الرسم
+7574|caballete|chevalet|حامل الرسم
+7575|paleta|palette|لوحة الألوان
+7576|boceto|croquis|رسم أولي
+7577|retrato|portrait|صورة شخصية
+7578|paisaje pintado|peinture de paysage|لوحة منظر طبيعي
+7579|bodegón|nature morte|طبيعة صامتة
+7580|acuarela|aquarelle|ألوان مائية
+7581|carboncillo|fusain|فحم الرسم
+7582|alfarería|poterie|فخار
+7583|mosaico|mosaïque|فسيفساء
+7584|grafiti|graffiti|كتابة على الجدران
+7585|grabado|gravure|نقش
+7586|collage|collage|كولاج
+7587|obra maestra|chef-d'œuvre|تحفة فنية
+7588|pincelada|coup de pinceau|ضربة فرشاة
+7589|arte abstracto|art abstrait|الفن التجريدي
+7590|impresionismo|impressionnisme|الانطباعية
+7591|renacimiento|renaissance|عصر النهضة
+7592|restauración|restauration|ترميم
+7593|tarjeta de embarque|carte d'embarquement|بطاقة الصعود
+7594|mostrador de facturación|comptoir d'enregistrement|مكتب التسجيل
+7595|escala|escale|توقف ترانزيت
+7596|equipaje de mano|bagage cabine|حقيبة المقصورة
+7597|recogida de equipaje|retrait des bagages|استلام الحقائب
+7598|sala de embarque|salle d'embarquement|صالة المغادرة
+7599|pista de aterrizaje|piste d'atterrissage|مدرج المطار
+7600|cabina de mando|poste de pilotage|قمرة القيادة
+7601|turbulencia|turbulence|مطبات هوائية
+7602|mochilero|routard|رحالة بحقيبة ظهر
+7603|guía turístico|guide touristique|مرشد سياحي
+7604|viaje de ida y vuelta|aller-retour|رحلة ذهاب وإياب
+7605|billete de ida|aller simple|تذكرة ذهاب فقط
+7606|horario de salidas|horaire|جدول المواعيد
+7607|coche cama|wagon-lit|عربة النوم
+7608|barco de crucero|paquebot de croisière|سفينة سياحية
+7609|góndola|gondole|جندول
+7610|teleférico|téléphérique|تلفريك
+7611|globo aerostático|montgolfière|منطاد الهواء الساخن
+7612|caravana|caravane|مقطورة سكنية
+7613|borde del camino|bord de la route|جانب الطريق
+7614|carretera de peaje|route à péage|طريق مدفوع
+7615|área de descanso|aire de repos|استراحة الطريق
+7616|límite de velocidad|limitation de vitesse|السرعة القصوى
+7617|paso de cebra|passage piéton|ممر المشاة
+7618|tela vaquera|denim|قماش الجينز
+7619|terciopelo|velours|مخمل
+7620|lino|lin|كتان
+7621|pana|velours côtelé|قطيفة مضلعة
+7622|satén|satin|ساتان
+7623|encaje|dentelle|دانتيل
+7624|poliéster|polyester|بوليستر
+7625|nailon|nylon|نايلون
+7626|forro polar|polaire|صوف صناعي
+7627|tweed|tweed|تويد
+7628|cachemira|cachemire|كشمير
+7629|dobladillo|ourlet|حاشية الثوب
+7630|cuello|col|ياقة
+7631|puño de camisa|poignet de chemise|طرف الكم
+7632|forro|doublure|بطانة
+7633|puntada|point de couture|غرزة
+7634|bordado|broderie|تطريز
+7635|a cuadros|à carreaux|ذو مربعات
+7636|de lunares|à pois|منقط
+7637|tartán|tartan|قماش مربعات
+7638|chaleco de traje|gilet de costume|صديري
+7639|americana|blazer|سترة رسمية
+7640|chaqueta de punto|cardigan|كارديغان
+7641|sudadera con capucha|sweat à capuche|سترة بقلنسوة
+7642|mono de trabajo|salopette|أفرول
+7643|mallas|legging|بنطال ضيق مطاطي
+7644|pantalones cortos|short|سروال قصير
+7645|chándal|survêtement|بدلة رياضية
+7646|biquini|bikini|بيكيني
+7647|delantal|tablier|مريلة
+7648|pajarita|nœud papillon|ربطة الفراشة
+7649|gemelo|bouton de manchette|زر الكم
+7650|boina|béret|بيريه
+7651|toca|bonnet|قلنسوة نسائية
+7652|capa|cape|عباءة قصيرة
+7653|poncho|poncho|بونشو
+7654|kimono|kimono|كيمونو
+7655|sari|sari|ساري
+7656|turbante|turban|عمامة
+7657|ladrillo|brique|طوب
+7658|cemento|ciment|أسمنت
+7659|bloque de hormigón|parpaing|كتلة خرسانية
+7660|yeso|plâtre|جص
+7661|andamio|échafaudage|سقالة
+7662|excavadora de empuje|bulldozer|جرافة
+7663|grúa|grue|رافعة
+7664|excavadora|pelleteuse|حفارة
+7665|hormigonera|bétonnière|خلاطة الأسمنت
+7666|viga de acero|poutre d'acier|عارضة فولاذية
+7667|arco|arche|قوس
+7668|cúpula|dôme|قبة
+7669|tejado de tejas|toit en tuiles|سقف قرميدي
+7670|claraboya|lucarne|نافذة سقفية
+7671|alféizar|rebord de fenêtre|حافة النافذة
+7672|marco de la puerta|encadrement de porte|إطار الباب
+7673|pestillo|loquet|مزلاج
+7674|perno|boulon|برغي بصامولة
+7675|destornillador|tournevis|مفك
+7676|alicates|pince|كماشة
+7677|hoja de sierra|lame de scie|شفرة المنشار
+7678|cincel|ciseau à bois|إزميل
+7679|papel de lija|papier de verre|ورق صنفرة
+7680|brocha|pinceau|فرشاة طلاء
+7681|rodillo de pintar|rouleau à peinture|أسطوانة الطلاء
+7682|caja de herramientas|boîte à outils|صندوق العدة
+7683|cinta métrica|mètre ruban|شريط القياس
+7684|nivel de burbuja|niveau à bulle|ميزان الماء
+7685|banco de trabajo|établi|طاولة العمل
+7686|tornillo de banco|étau|ملزمة
+7687|semestre|semestre|فصل دراسي
+7688|aula magna|amphithéâtre|مدرج
+7689|prueba corta|interrogation|اختبار قصير
+7690|examen parcial|examen de mi-semestre|امتحان منتصف الفصل
+7691|graduación|remise des diplômes|تخرج
+7692|bata de laboratorio|blouse de laboratoire|معطف المختبر
+7693|tubo de ensayo|éprouvette|أنبوب اختبار
+7694|vaso de precipitados|bécher|كأس زجاجية مدرجة
+7695|matraz|fiole|دورق مخروطي
+7696|mechero Bunsen|bec Bunsen|موقد بنزن
+7697|tabla periódica|tableau périodique|الجدول الدوري
+7698|pizarra blanca|tableau blanc|سبورة بيضاء
+7699|proyector|projecteur|جهاز العرض
+7700|tarjeta de memoria visual|fiche mémoire|بطاقة تعليمية
+7701|marcapáginas|marque-page|فاصل كتب
+7702|carné de biblioteca|carte de bibliothèque|بطاقة المكتبة

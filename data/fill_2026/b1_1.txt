@@ -1,0 +1,227 @@
+119|adormilarse|s'assoupir|يغفو
+120|superar|surmonter|يتغلب على
+132|mantener|maintenir|يحافظ على
+339|envidiar|envier|يحسد
+349|reconocer|reconnaître|يتعرف على
+367|mudarse de casa|déménager|ينتقل من منزله
+368|registrarse|s'inscrire|يسجل نفسه
+384|semejanza|ressemblance|تشابه
+506|claramente|clairement|بوضوح
+507|explicar|expliquer|يشرح
+510|dirección|adresse|عنوان
+513|agencia|agence|وكالة
+523|entre|entre|بين
+526|detrás|derrière|خلف
+528|en efecto|en effet|حقا
+532|abogado|avocat|محام
+545|capital|capitale|عاصمة
+557|final|fin|نهاية
+560|crecimiento|croissance|نمو
+563|empleado|employé|موظف
+566|pareja|couple|زوجان
+573|porque|parce que|لأن
+574|mejor|meilleur|أفضل
+579|cambio|changement|تغيير
+585|curso|cours|دورة دراسية
+587|otro|un autre|آخر
+590|escuchar|écouter|يستمع
+595|sentimiento|sentiment|شعور
+600|efecto|effet|تأثير
+613|alrededor|autour|حول
+617|acción|action|فعل
+632|desarrollar|développer|يطور
+643|aparecer|apparaître|يظهر
+649|enfermedad|maladie|مرض
+652|animal|animal|حيوان
+655|de todos modos|de toute façon|على أي حال
+663|cuenta|compte|حساب
+667|dentro|à l'intérieur|داخل
+672|contener|contenir|يحتوي
+679|creer|croire|يعتقد
+686|capacidad|capacité|قدرة
+687|aceptar|accepter|يقبل
+691|cáncer|cancer|سرطان
+695|decidir|décider|يقرر
+696|carrera profesional|carrière|مسيرة مهنية
+697|contra|contre|ضد
+699|al otro lado|en face|عبر
+709|sí mismo|lui-même|نفسه
+711|exactamente|exactement|بالضبط
+718|iglesia|église|كنيسة
+719|cualquiera|n'importe qui|أي شخص
+724|universidad|collège universitaire|كلية
+727|control|contrôle|تحكم
+729|asunto|affaire|مسألة
+734|poco|peu|قليل
+736|líder|chef|قائد
+738|artículo|article|مقالة
+744|centro|centre|مركز
+745|central|central|مركزي
+747|desafío|défi|تحد
+748|mil millones|milliard|مليار
+749|probable|probable|مرجح
+755|casi|presque|تقريبا
+760|evento|événement|حدث
+761|ocurrir|se produire|يحدث
+762|llegar a ser|devenir|يصبح
+779|anterior|ancien|سابق
+784|más allá|au-delà|ما وراء
+786|dedo|doigt|إصبع
+795|ataque|attaque|هجوم
+796|artista|artiste|فنان
+798|defensa|défense|دفاع
+800|elección|choix|اختيار
+801|elegir|choisir|يختار
+808|durante|pendant|خلال
+819|oportunidad|chance|فرصة
+820|cargar|charger|يشحن
+822|cifra, figura|figure|شكل
+823|actual|actuel|الحالي
+825|seguir|suivre|يتبع
+827|entero|entier|كامل
+833|debatir|discuter|يناقش
+847|esperar|s'attendre à|يتوقع
+848|olvidar|oublier|ينسى
+857|llegar|arriver|يصل
+863|o|soit|إما
+879|autor|auteur|مؤلف
+884|suficiente|assez|كاف
+891|gestionar|gérer|يدير
+897|siglo|siècle|قرن
+898|ya|déjà|بالفعل
+900|suelo|sol|أرض
+906|único|seul|واحد
+908|momento|moment|لحظة
+918|esos|ceux-là|أولئك
+920|registro|enregistrement|سجل
+922|sistema|système|نظام
+928|permanecer|demeurer|يبقى
+929|todavía|encore|لا يزال
+932|trabajador|travailleur|عامل
+938|estilo|style|أسلوب
+943|fuerte|fort|قوي
+944|hacia|vers|نحو
+947|público|public|عام
+949|visitar|rendre visite|يزور
+952|sur|sud|جنوب
+954|notar|remarquer|يلاحظ
+965|arma|arme|سلاح
+966|cebra|zèbre|حمار وحشي
+967|juicio, prueba|procès, essai|محاكمة، تجربة
+968|realmente|vraiment|حقا
+969|temporada|saison|موسم
+972|sufrir|souffrir|يعاني
+977|viajar|voyager|يسافر
+980|dentro de|au sein de|ضمن
+989|agradecer|remercier|يشكر
+995|zodíaco|zodiaque|دائرة البروج
+1002|gente|les gens|الناس
+1013|escenario|scène|مسرح
+1021|pensar|penser|يفكر
+1022|nación|nation|أمة
+1023|equivocado|faux|خطأ
+1030|región|région|منطقة
+1032|condicional (-ría)|conditionnel (-rait)|سوف (للشرط)
+1035|reducir|réduire|يقلل
+1039|estado|état|دولة، حالة
+1043|hablar|parler|يتكلم
+1054|revelar|révéler|يكشف
+1062|espacio|espace|فراغ
+1066|casi|presque|على وشك
+1078|voz|voix|صوت
+1081|estos|ceux-ci|هؤلاء
+1082|cosa|chose|شيء
+1083|padre o madre|parent|والد
+1092|aunque|bien que|مع أن
+1095|hasta|jusqu'à|حتى
+1097|tratar|traiter|يعالج
+1098|mientras|pendant que|بينما
+1099|simplemente|simplement|ببساطة
+1102|lanzar|jeter|يرمي
+1110|policía|police|شرطة
+1114|cuál|lequel|أي
+1120|verdad|vérité|حقيقة
+1125|personal|personnel|طاقم العمل
+1129|superior, mayor|aîné|أقدم
+1132|moderno|moderne|حديث
+1134|su (de ellos)|leur|خاصتهم
+1139|informe|rapport|تقرير
+1146|total|total|إجمالي
+1150|reciente|récent|حديث العهد
+1153|historia|histoire|قصة
+1154|dónde|où|أين
+1158|gastar|dépenser|ينفق
+1160|persona|personne|شخص
+1169|más bien|plutôt|بالأحرى
+1171|otros|les autres|الآخرون
+1175|escribir|écrire|يكتب
+1176|cuyo|dont, à qui|لمن
+1182|quitar|enlever|يزيل
+1186|peso|poids|وزن
+1187|enseñar|enseigner|يعلم
+1199|período|période|فترة
+1202|comienzo|début|بداية
+1204|tercero|troisième|ثالث
+1210|miembro|membre|عضو
+1211|existencias|stock|مخزون
+1213|bajo|sous|تحت
+1215|estudio|étude|دراسة
+1217|medio|milieu|وسط
+1219|relacionar|établir un lien|يربط
+1224|cremallera|fermeture éclair|سحاب
+1230|vista|vue|منظر
+1234|preguntarse|se demander|يتساءل
+1240|cosas|trucs|أشياء
+1242|víctima|victime|ضحية
+1250|zombi|zombie|زومبي
+1254|estar de pie|se tenir debout|يقف
+1261|discurso|discours|خطاب
+1262|regreso|retour|عودة
+1265|serie|série|سلسلة
+1281|tienda|magasin|متجر
+1284|debería|devrait|ينبغي
+1286|anual|annuel|سنوي
+1288|jugador|joueur|لاعب
+1289|yo mismo|moi-même|نفسي
+1290|bonito|joli|جميل
+1291|duro|dur|قاس
+1292|social|social|اجتماعي
+1293|oficina|bureau|مكتب
+1630|consejo|conseil|نصيحة
+1631|actitud|attitude|موقف
+1632|cómodo|confortable|مريح
+1633|confianza|confiance en soi|ثقة بالنفس
+1634|conexión|connexion|اتصال
+1635|decepcionado|déçu|خائب الأمل
+1636|estilo de vida|mode de vie|نمط الحياة
+1637|estado de ánimo|humeur|مزاج
+1638|barrio|quartier|حي
+1639|reembolso|remboursement|استرداد المال
+1640|reseña|critique|مراجعة
+1641|horario|emploi du temps|جدول
+1642|estrés|stress|توتر
+1643|turista|touriste|سائح
+1644|tráfico|circulation|حركة المرور
+1645|pronóstico del tiempo|météo|توقعات الطقس
+1646|permitirse|avoir les moyens|يقدر على الشراء
+1647|aparecer|apparaître|يبدو للعيان
+1648|organizar|arranger|يرتب
+1649|asistir|assister|يحضر
+1650|pedir prestado|emprunter|يستعير
+1651|depender|dépendre|يعتمد على
+1652|no estar de acuerdo|ne pas être d'accord|يخالف الرأي
+1653|ganar|gagner|يكسب
+1654|disfrutar|apprécier|يستمتع
+1655|arreglar|réparer|يصلح
+1656|seguir|suivre|يتابع
+1657|darse prisa|se dépêcher|يسرع
+1658|invitar|inviter|يدعو
+1659|prestar|prêter|يقرض
+1660|mencionar|mentionner|يذكر
+1661|darse cuenta|se rendre compte|يدرك
+1662|disminuir|diminuer|يخفض
+1663|confiar en|compter sur|يتكل على
+1664|reparar|réparer|يرمم
+1665|buscar|chercher|يبحث
+1666|resolver|résoudre|يحل
+1667|desperdiciar|gaspiller|يبذر
