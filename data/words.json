@@ -96278,1249 +96278,1873 @@
   "tr": "oturma izni",
   "en": "residence permit",
   "de": "die Aufenthaltserlaubnis",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "permiso de residencia",
+  "fr": "titre de séjour",
+  "ar": "تصريح الإقامة"
  },
  {
   "tr": "nüfus/ikamet kayıt dairesi",
   "en": "registration office",
   "de": "das Einwohnermeldeamt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oficina de empadronamiento",
+  "fr": "bureau d'enregistrement",
+  "ar": "مكتب تسجيل السكان"
  },
  {
   "tr": "ikamet belgesi",
   "en": "registration certificate",
   "de": "die Meldebescheinigung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificado de registro",
+  "fr": "attestation d'enregistrement",
+  "ar": "شهادة تسجيل السكن"
  },
  {
   "tr": "vergi numarası",
   "en": "tax number",
   "de": "die Steuernummer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "número de identificación fiscal",
+  "fr": "numéro fiscal",
+  "ar": "الرقم الضريبي"
  },
  {
   "tr": "sağlık sigortası kartı",
   "en": "health insurance card",
   "de": "die Krankenversicherungskarte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tarjeta sanitaria",
+  "fr": "carte d'assurance maladie",
+  "ar": "بطاقة التأمين الصحي"
  },
  {
   "tr": "sosyal sigorta",
   "en": "social insurance",
   "de": "die Sozialversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro social",
+  "fr": "assurance sociale",
+  "ar": "التأمين الاجتماعي"
  },
  {
   "tr": "çocuk parası",
   "en": "child benefit",
   "de": "das Kindergeld",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "prestación por hijo",
+  "fr": "allocations familiales",
+  "ar": "إعانة الطفل"
  },
  {
   "tr": "ebeveyn ödeneği",
   "en": "parental allowance",
   "de": "das Elterngeld",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "subsidio parental",
+  "fr": "allocation parentale",
+  "ar": "إعانة الوالدين"
  },
  {
   "tr": "entegrasyon kursu",
   "en": "integration course",
   "de": "der Integrationskurs",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "curso de integración",
+  "fr": "cours d'intégration",
+  "ar": "دورة الاندماج"
  },
  {
   "tr": "dil kursu belgesi",
   "en": "language course certificate",
   "de": "das Sprachzertifikat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificado de curso de idiomas",
+  "fr": "certificat de cours de langue",
+  "ar": "شهادة دورة اللغة"
  },
  {
   "tr": "vatandaşlık sınavı",
   "en": "citizenship test",
   "de": "der Einbürgerungstest",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "examen de nacionalidad",
+  "fr": "test de citoyenneté",
+  "ar": "اختبار الجنسية"
  },
  {
   "tr": "çalışma izni",
   "en": "work permit",
   "de": "die Arbeitserlaubnis",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "permiso de trabajo",
+  "fr": "permis de travail",
+  "ar": "تصريح العمل"
  },
  {
   "tr": "vize başvurusu",
   "en": "visa application",
   "de": "der Visumantrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "solicitud de visado",
+  "fr": "demande de visa",
+  "ar": "طلب التأشيرة"
  },
  {
   "tr": "gelir belgesi",
   "en": "proof of income",
   "de": "der Einkommensnachweis",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "justificante de ingresos",
+  "fr": "justificatif de revenus",
+  "ar": "إثبات الدخل"
  },
  {
   "tr": "kira sözleşmesi (kiracı)",
   "en": "rental contract",
   "de": "der Mietvertrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "contrato de alquiler",
+  "fr": "contrat de location",
+  "ar": "عقد إيجار المستأجر"
  },
  {
   "tr": "ek giderler",
   "en": "additional costs",
   "de": "die Nebenkosten",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "gastos adicionales",
+  "fr": "charges supplémentaires",
+  "ar": "تكاليف إضافية"
  },
  {
   "tr": "ısınma giderleri",
   "en": "heating costs",
   "de": "die Heizkosten",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "gastos de calefacción",
+  "fr": "frais de chauffage",
+  "ar": "تكاليف التدفئة"
  },
  {
   "tr": "fesih bildirimi",
   "en": "notice of termination",
   "de": "die Kündigung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "preaviso de rescisión",
+  "fr": "préavis de résiliation",
+  "ar": "إشعار إنهاء العقد"
  },
  {
   "tr": "taşınıp çıkma",
   "en": "moving out",
   "de": "der Auszug",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "mudanza de salida",
+  "fr": "départ du logement",
+  "ar": "مغادرة السكن"
  },
  {
   "tr": "taşınıp girme",
   "en": "moving in",
   "de": "der Einzug",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "mudanza de entrada",
+  "fr": "emménagement",
+  "ar": "الانتقال إلى السكن"
  },
  {
   "tr": "komşu şikayeti",
   "en": "neighbor complaint",
   "de": "die Nachbarbeschwerde",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "queja vecinal",
+  "fr": "plainte de voisinage",
+  "ar": "شكوى الجيران"
  },
  {
   "tr": "apartman kuralları",
   "en": "house rules",
   "de": "die Hausordnung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "normas de la comunidad",
+  "fr": "règlement intérieur",
+  "ar": "قواعد العمارة"
  },
  {
   "tr": "atık ayrıştırma",
   "en": "waste separation",
   "de": "die Mülltrennung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "separación de residuos",
+  "fr": "tri des déchets",
+  "ar": "فرز النفايات"
  },
  {
   "tr": "hacimli atık",
   "en": "bulky waste",
   "de": "der Sperrmüll",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "residuos voluminosos",
+  "fr": "encombrants",
+  "ar": "النفايات الضخمة"
  },
  {
   "tr": "depozitolu şişe",
   "en": "deposit bottle",
   "de": "die Pfandflasche",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "botella retornable",
+  "fr": "bouteille consignée",
+  "ar": "زجاجة بعربون مسترد"
  },
  {
   "tr": "toplu taşıma kartı",
   "en": "public transport pass",
   "de": "die Fahrkarte (Dauerkarte)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "abono de transporte",
+  "fr": "abonnement de transport",
+  "ar": "بطاقة المواصلات العامة"
  },
  {
   "tr": "aylık bilet",
   "en": "monthly ticket",
   "de": "die Monatskarte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "billete mensual",
+  "fr": "ticket mensuel",
+  "ar": "تذكرة شهرية"
  },
  {
   "tr": "kaçak yolculuk cezası",
   "en": "fine for fare dodging",
   "de": "das erhöhte Beförderungsentgelt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "multa por viajar sin billete",
+  "fr": "amende pour fraude dans les transports",
+  "ar": "غرامة الركوب بلا تذكرة"
  },
  {
   "tr": "ehliyet",
   "en": "driver's license",
   "de": "der Führerschein",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "carné de conducir",
+  "fr": "permis de conduire",
+  "ar": "رخصة القيادة"
  },
  {
   "tr": "yol çalışması",
   "en": "road construction",
   "de": "die Baustelle (Straße)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "obras en la carretera",
+  "fr": "travaux routiers",
+  "ar": "أشغال الطرق"
  },
  {
   "tr": "park cezası",
   "en": "parking ticket",
   "de": "der Strafzettel",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "multa de aparcamiento",
+  "fr": "contravention de stationnement",
+  "ar": "مخالفة ركن"
  },
  {
   "tr": "bisiklet yolu",
   "en": "bicycle path",
   "de": "der Fahrradweg",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "carril bici",
+  "fr": "piste cyclable",
+  "ar": "مسار الدراجات"
  },
  {
   "tr": "yaya bölgesi",
   "en": "pedestrian zone",
   "de": "die Fußgängerzone",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "zona peatonal",
+  "fr": "zone piétonne",
+  "ar": "منطقة المشاة"
  },
  {
   "tr": "vatandaş hizmetleri ofisi",
   "en": "citizen's office",
   "de": "das Bürgeramt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oficina de atención ciudadana",
+  "fr": "guichet des citoyens",
+  "ar": "مكتب خدمة المواطنين"
  },
  {
   "tr": "postane gişesi",
   "en": "post office counter",
   "de": "der Postschalter",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "ventanilla de correos",
+  "fr": "guichet de la poste",
+  "ar": "شباك البريد"
  },
  {
   "tr": "taahhütlü mektup",
   "en": "registered letter",
   "de": "der Einschreibebrief",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "carta certificada",
+  "fr": "lettre recommandée",
+  "ar": "رسالة مسجلة"
  },
  {
   "tr": "paket bildirimi",
   "en": "parcel notification",
   "de": "die Paketbenachrichtigung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "aviso de paquete",
+  "fr": "avis de colis",
+  "ar": "إشعار طرد"
  },
  {
   "tr": "banka hesabı",
   "en": "bank account",
   "de": "das Bankkonto",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cuenta bancaria",
+  "fr": "compte en banque",
+  "ar": "حساب مصرفي"
  },
  {
   "tr": "hesap numarası",
   "en": "account number",
   "de": "die Kontonummer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "número de cuenta",
+  "fr": "numéro de compte",
+  "ar": "رقم الحساب"
  },
  {
   "tr": "bankamatik",
   "en": "cash machine",
   "de": "der Geldautomat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cajero automático",
+  "fr": "distributeur de billets",
+  "ar": "الصراف الآلي"
  },
  {
   "tr": "maaş bordrosu",
   "en": "pay slip",
   "de": "die Gehaltsabrechnung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "nómina",
+  "fr": "fiche de paie",
+  "ar": "قسيمة الراتب"
  },
  {
   "tr": "iş sözleşmesi",
   "en": "employment contract",
   "de": "der Arbeitsvertrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "contrato de trabajo",
+  "fr": "contrat de travail",
+  "ar": "عقد العمل"
  },
  {
   "tr": "deneme süresi (iş)",
   "en": "trial period",
   "de": "die Probezeit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "período de prueba laboral",
+  "fr": "période d'essai",
+  "ar": "فترة التجربة في العمل"
  },
  {
   "tr": "toplu sözleşme",
   "en": "collective agreement",
   "de": "der Tarifvertrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "convenio colectivo",
+  "fr": "convention collective",
+  "ar": "اتفاقية جماعية"
  },
  {
   "tr": "işyeri çalışan temsilciliği",
   "en": "works council",
   "de": "der Betriebsrat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "comité de empresa",
+  "fr": "comité d'entreprise",
+  "ar": "مجلس العمال"
  },
  {
   "tr": "iş kurumu",
   "en": "job center",
   "de": "das Jobcenter",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oficina de empleo",
+  "fr": "agence pour l'emploi",
+  "ar": "مكتب العمل"
  },
  {
   "tr": "iş başvurusu",
   "en": "job application",
   "de": "die Bewerbung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "solicitud de empleo",
+  "fr": "candidature à un emploi",
+  "ar": "طلب توظيف"
  },
  {
   "tr": "mülakat daveti",
   "en": "interview invitation",
   "de": "die Einladung zum Vorstellungsgespräch",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "convocatoria a entrevista",
+  "fr": "convocation à un entretien",
+  "ar": "دعوة للمقابلة"
  },
  {
   "tr": "çıraklık yeri",
   "en": "apprenticeship place",
   "de": "der Ausbildungsplatz",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "plaza de aprendiz",
+  "fr": "place d'apprentissage",
+  "ar": "مقعد تدريب مهني"
  },
  {
   "tr": "meslek okulu",
   "en": "vocational school",
   "de": "die Berufsschule",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "escuela de formación profesional",
+  "fr": "lycée professionnel",
+  "ar": "مدرسة مهنية"
  },
  {
   "tr": "lise (Gymnasium)",
   "en": "grammar school",
   "de": "das Gymnasium",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "instituto de bachillerato",
+  "fr": "lycée général",
+  "ar": "الثانوية العامة"
  },
  {
   "tr": "veli toplantısı",
   "en": "parent-teacher meeting",
   "de": "der Elternabend",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "reunión de padres",
+  "fr": "réunion parents-professeurs",
+  "ar": "اجتماع أولياء الأمور"
  },
  {
   "tr": "karne",
   "en": "school report",
   "de": "das Zeugnis",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "boletín de notas",
+  "fr": "bulletin scolaire",
+  "ar": "الشهادة المدرسية"
  },
  {
   "tr": "sınıf gezisi",
   "en": "class trip",
   "de": "die Klassenfahrt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "excursión escolar",
+  "fr": "voyage de classe",
+  "ar": "رحلة الصف"
  },
  {
   "tr": "anaokulu kontenjanı",
   "en": "kindergarten place",
   "de": "der Kindergartenplatz",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "plaza de guardería infantil",
+  "fr": "place en maternelle",
+  "ar": "مقعد في الروضة"
  },
  {
   "tr": "kreş",
   "en": "daycare",
   "de": "die Kita",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "guardería",
+  "fr": "crèche",
+  "ar": "حضانة"
  },
  {
   "tr": "uzman doktor",
   "en": "specialist doctor",
   "de": "der Facharzt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "médico especialista",
+  "fr": "médecin spécialiste",
+  "ar": "طبيب أخصائي"
  },
  {
   "tr": "sevk belgesi",
   "en": "referral",
   "de": "die Überweisung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "derivación médica",
+  "fr": "recommandation vers un spécialiste",
+  "ar": "إحالة طبية"
  },
  {
   "tr": "sağlık raporu",
   "en": "medical certificate",
   "de": "das ärztliche Attest",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificado médico",
+  "fr": "certificat médical",
+  "ar": "تقرير طبي"
  },
  {
   "tr": "hastalık raporu (iş)",
   "en": "sick note",
   "de": "die Krankschreibung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "baja por enfermedad",
+  "fr": "arrêt maladie",
+  "ar": "إجازة مرضية مكتوبة"
  },
  {
   "tr": "reçete ücreti",
   "en": "prescription fee",
   "de": "die Rezeptgebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "copago de la receta",
+  "fr": "participation aux frais d'ordonnance",
+  "ar": "رسوم الوصفة"
  },
  {
   "tr": "acil servis",
   "en": "emergency service",
   "de": "der Notdienst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "servicio de urgencias",
+  "fr": "service d'urgence",
+  "ar": "خدمة الإسعاف والطوارئ"
  },
  {
   "tr": "nöbetçi eczane",
   "en": "pharmacy night service",
   "de": "der Apothekennotdienst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "farmacia de guardia",
+  "fr": "pharmacie de garde",
+  "ar": "صيدلية مناوبة"
  },
  {
   "tr": "aşı kartı",
   "en": "vaccination card",
   "de": "der Impfpass",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cartilla de vacunación",
+  "fr": "carnet de vaccination",
+  "ar": "بطاقة التطعيم"
  },
  {
   "tr": "diş kontrolü",
   "en": "dental check-up",
   "de": "die Zahnvorsorge",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "revisión dental",
+  "fr": "contrôle dentaire",
+  "ar": "فحص الأسنان"
  },
  {
   "tr": "sağlık sigortası kurumu",
   "en": "health insurance fund",
   "de": "die Krankenkasse",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "caja de seguro médico",
+  "fr": "caisse d'assurance maladie",
+  "ar": "صندوق التأمين الصحي"
  },
  {
   "tr": "ek sigorta",
   "en": "supplementary insurance",
   "de": "die Zusatzversicherung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "seguro complementario",
+  "fr": "assurance complémentaire",
+  "ar": "تأمين تكميلي"
  },
  {
   "tr": "bakım hizmeti",
   "en": "nursing care",
   "de": "die Pflege",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cuidados de enfermería",
+  "fr": "soins infirmiers de longue durée",
+  "ar": "خدمة الرعاية التمريضية"
  },
  {
   "tr": "rehabilitasyon kliniği",
   "en": "rehabilitation clinic",
   "de": "die Rehaklinik",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "clínica de rehabilitación",
+  "fr": "clinique de rééducation",
+  "ar": "عيادة إعادة التأهيل"
  },
  {
   "tr": "randevu hatırlatması",
   "en": "appointment reminder",
   "de": "die Terminerinnerung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "recordatorio de cita",
+  "fr": "rappel de rendez-vous",
+  "ar": "تذكير بالموعد"
  },
  {
   "tr": "bekleme odası",
   "en": "waiting room",
   "de": "das Wartezimmer",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "sala de espera",
+  "fr": "salle d'attente",
+  "ar": "غرفة الانتظار"
  },
  {
   "tr": "çalışma saatleri",
   "en": "opening hours",
   "de": "die Öffnungszeiten",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "horario de apertura",
+  "fr": "heures d'ouverture",
+  "ar": "ساعات العمل"
  },
  {
   "tr": "köprü günü",
   "en": "bridge day",
   "de": "der Brückentag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "día puente",
+  "fr": "jour de pont",
+  "ar": "يوم الجسر بين عطلتين"
  },
  {
   "tr": "haftalık pazar",
   "en": "weekly market",
   "de": "der Wochenmarkt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "mercado semanal",
+  "fr": "marché hebdomadaire",
+  "ar": "السوق الأسبوعي"
  },
  {
   "tr": "büyük mağaza",
   "en": "department store",
   "de": "das Kaufhaus",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "grandes almacenes",
+  "fr": "grand magasin",
+  "ar": "متجر كبير متعدد الأقسام"
  },
  {
   "tr": "indirim marketi",
   "en": "discount store",
   "de": "der Discounter",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tienda de descuento",
+  "fr": "magasin discount",
+  "ar": "متجر التخفيضات"
  },
  {
   "tr": "özel teklif",
   "en": "special offer",
   "de": "das Sonderangebot",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oferta especial",
+  "fr": "offre spéciale",
+  "ar": "عرض خاص"
  },
  {
   "tr": "satış fişi",
   "en": "sales slip",
   "de": "der Kassenzettel",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tique de compra",
+  "fr": "ticket d'achat",
+  "ar": "قسيمة البيع"
  },
  {
   "tr": "teslimat hizmeti",
   "en": "delivery service",
   "de": "der Lieferservice",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "servicio de reparto",
+  "fr": "service de livraison",
+  "ar": "خدمة التوصيل"
  },
  {
   "tr": "çevrimiçi sipariş",
   "en": "online order",
   "de": "die Online-Bestellung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "pedido en línea",
+  "fr": "commande en ligne",
+  "ar": "طلب عبر الإنترنت"
  },
  {
   "tr": "kapıda ödeme",
   "en": "cash on delivery",
   "de": "die Nachnahme",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "pago contra reembolso",
+  "fr": "paiement à la livraison",
+  "ar": "الدفع عند الاستلام"
  },
  {
   "tr": "iade etiketi",
   "en": "return label",
   "de": "das Retourenlabel",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "etiqueta de devolución",
+  "fr": "étiquette de retour",
+  "ar": "ملصق الإرجاع"
  },
  {
   "tr": "müşteri kartı",
   "en": "customer card",
   "de": "die Kundenkarte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tarjeta de cliente",
+  "fr": "carte client",
+  "ar": "بطاقة العميل"
  },
  {
   "tr": "sadakat puanları",
   "en": "loyalty points",
   "de": "die Bonuspunkte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "puntos de fidelidad",
+  "fr": "points de fidélité",
+  "ar": "نقاط الولاء"
  },
  {
   "tr": "sabit menü",
   "en": "set menu",
   "de": "das Menü (Gericht)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "menú cerrado",
+  "fr": "menu à prix fixe",
+  "ar": "قائمة وجبة محددة"
  },
  {
   "tr": "müdavim masası",
   "en": "regular table",
   "de": "der Stammtisch",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "mesa de los habituales",
+  "fr": "table des habitués",
+  "ar": "طاولة الزبائن الدائمين"
  },
  {
   "tr": "bira bahçesi",
   "en": "beer garden",
   "de": "der Biergarten",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "terraza cervecera",
+  "fr": "jardin à bière",
+  "ar": "حديقة البيرة"
  },
  {
   "tr": "sosisli standı",
   "en": "sausage stand",
   "de": "die Würstchenbude",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "puesto de salchichas",
+  "fr": "stand de saucisses",
+  "ar": "كشك النقانق"
  },
  {
   "tr": "kasap tezgahı",
   "en": "butcher counter",
   "de": "die Fleischtheke",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "mostrador de carnicería",
+  "fr": "rayon boucherie",
+  "ar": "قسم الجزارة"
  },
  {
   "tr": "şarküteri",
   "en": "delicatessen",
   "de": "das Feinkostgeschäft",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "charcutería",
+  "fr": "épicerie fine",
+  "ar": "محل المأكولات الفاخرة"
  },
  {
   "tr": "Sayın yetkili",
   "en": "Dear Sir or Madam",
   "de": "Sehr geehrte Damen und Herren",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Estimados señores",
+  "fr": "Madame, Monsieur",
+  "ar": "السادة المحترمون"
  },
  {
   "tr": "saygılarımla",
   "en": "Yours sincerely",
   "de": "Mit freundlichen Grüßen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Atentamente",
+  "fr": "Veuillez agréer mes salutations",
+  "ar": "وتفضلوا بقبول فائق الاحترام"
  },
  {
   "tr": "sevgi ve saygılarla",
   "en": "Kind regards",
   "de": "Viele Grüße",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Un cordial saludo",
+  "fr": "Bien cordialement",
+  "ar": "مع أطيب التحيات"
  },
  {
   "tr": "en iyi dileklerimle",
   "en": "Best wishes",
   "de": "Alles Gute",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Mis mejores deseos",
+  "fr": "Meilleurs vœux",
+  "ar": "مع خالص الأمنيات"
  },
  {
   "tr": "bilgi almak için yazıyorum",
   "en": "I am writing to inquire",
   "de": "Ich schreibe, um mich zu erkundigen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Le escribo para informarme",
+  "fr": "Je vous écris pour me renseigner",
+  "ar": "أكتب إليكم للاستفسار"
  },
  {
   "tr": "başvurmak istiyorum",
   "en": "I would like to apply",
   "de": "Ich möchte mich bewerben",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Quisiera presentar mi candidatura",
+  "fr": "Je souhaite poser ma candidature",
+  "ar": "أود التقدم بطلب"
  },
  {
   "tr": "şikayet etmek için yazıyorum",
   "en": "I am writing to complain",
   "de": "Ich schreibe, um mich zu beschweren",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Le escribo para presentar una queja",
+  "fr": "Je vous écris pour me plaindre",
+  "ar": "أكتب إليكم لتقديم شكوى"
  },
  {
   "tr": "şimdiden teşekkürler",
   "en": "Thank you in advance",
   "de": "Vielen Dank im Voraus",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Gracias de antemano",
+  "fr": "Merci d'avance",
+  "ar": "شكرا مقدما"
  },
  {
   "tr": "cevabınızı bekliyorum",
   "en": "I look forward to hearing from you",
   "de": "Ich freue mich auf Ihre Antwort",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Quedo a la espera de su respuesta",
+  "fr": "Dans l'attente de votre réponse",
+  "ar": "في انتظار ردكم"
  },
  {
   "tr": "ekte bulabilirsiniz",
   "en": "Please find attached",
   "de": "Anbei finden Sie",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Le adjunto",
+  "fr": "Veuillez trouver ci-joint",
+  "ar": "تجدون مرفقا"
  },
  {
   "tr": "ekte bulacaksınız",
   "en": "Enclosed you will find",
   "de": "Beigefügt finden Sie",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "Encontrará adjunto",
+  "fr": "Vous trouverez sous ce pli",
+  "ar": "تجدون في طيه"
  },
  {
   "tr": "mektubunuza istinaden",
   "en": "with reference to your letter",
   "de": "Bezugnehmend auf Ihr Schreiben",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en referencia a su carta",
+  "fr": "en référence à votre courrier",
+  "ar": "بالإشارة إلى رسالتكم"
  },
  {
   "tr": "üzülerek bildiririm",
   "en": "I regret to inform you",
   "de": "Leider muss ich Ihnen mitteilen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "lamento comunicarle",
+  "fr": "j'ai le regret de vous informer",
+  "ar": "يؤسفني إبلاغكم"
  },
  {
   "tr": "... rica ederim",
   "en": "I would be grateful if",
   "de": "Ich wäre dankbar, wenn",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "le agradecería que",
+  "fr": "je vous serais reconnaissant de",
+  "ar": "أكون ممتنا لو"
  },
  {
   "tr": "bir yandan",
   "en": "on the one hand",
   "de": "einerseits",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por un lado",
+  "fr": "d'une part",
+  "ar": "من ناحية"
  },
  {
   "tr": "bence",
   "en": "in my opinion",
   "de": "meiner Meinung nach",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en mi opinión",
+  "fr": "à mon avis",
+  "ar": "في رأيي"
  },
  {
   "tr": "benim bakış açımdan",
   "en": "from my point of view",
   "de": "aus meiner Sicht",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "desde mi punto de vista",
+  "fr": "de mon point de vue",
+  "ar": "من وجهة نظري"
  },
  {
   "tr": "katılıyorum",
   "en": "I agree with",
   "de": "Ich stimme zu",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "estoy de acuerdo con",
+  "fr": "je suis d'accord avec",
+  "ar": "أتفق مع"
  },
  {
   "tr": "katılmıyorum",
   "en": "I disagree with",
   "de": "Ich bin anderer Meinung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "no estoy de acuerdo con",
+  "fr": "je ne suis pas d'accord avec",
+  "ar": "أختلف مع"
  },
  {
   "tr": "... olduğuna ikna oldum",
   "en": "I am convinced that",
   "de": "Ich bin überzeugt, dass",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "estoy convencido de que",
+  "fr": "je suis convaincu que",
+  "ar": "أنا مقتنع بأن"
  },
  {
   "tr": "lehindeyim",
   "en": "I am in favor of",
   "de": "Ich bin dafür",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "estoy a favor de",
+  "fr": "je suis partisan de",
+  "ar": "أنا مؤيد لـ"
  },
  {
   "tr": "aleyhindeyim",
   "en": "I am against",
   "de": "Ich bin dagegen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "estoy en contra de",
+  "fr": "je suis contre",
+  "ar": "أنا ضد"
  },
  {
   "tr": "bana gelince",
   "en": "as far as I am concerned",
   "de": "was mich betrifft",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por lo que a mí respecta",
+  "fr": "en ce qui me concerne",
+  "ar": "أما بالنسبة لي"
  },
  {
   "tr": "öncelikle",
   "en": "to begin with",
   "de": "zunächst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "para empezar",
+  "fr": "pour commencer",
+  "ar": "بادئ ذي بدء"
  },
  {
   "tr": "her şeyden önce",
   "en": "first of all",
   "de": "zuallererst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en primer lugar",
+  "fr": "tout d'abord",
+  "ar": "أولا وقبل كل شيء"
  },
  {
   "tr": "sonuç olarak",
   "en": "in conclusion",
   "de": "abschließend",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en conclusión",
+  "fr": "en conclusion",
+  "ar": "ختاما"
  },
  {
   "tr": "özetlemek gerekirse",
   "en": "to sum up",
   "de": "zusammenfassend",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en resumen",
+  "fr": "pour résumer",
+  "ar": "خلاصة القول"
  },
  {
   "tr": "örneğin",
   "en": "for example",
   "de": "zum Beispiel",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por ejemplo",
+  "fr": "par exemple",
+  "ar": "على سبيل المثال"
  },
  {
   "tr": "mesela",
   "en": "for instance",
   "de": "beispielsweise",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "pongamos por caso",
+  "fr": "à titre d'exemple",
+  "ar": "مثلا"
  },
  {
   "tr": "başka bir deyişle",
   "en": "in other words",
   "de": "mit anderen Worten",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en otras palabras",
+  "fr": "autrement dit",
+  "ar": "بعبارة أخرى"
  },
  {
   "tr": "her halükarda",
   "en": "in any case",
   "de": "auf jeden Fall",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en cualquier caso",
+  "fr": "en tout cas",
+  "ar": "على أية حال"
  },
  {
   "tr": "bu arada",
   "en": "by the way",
   "de": "übrigens",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por cierto",
+  "fr": "au fait",
+  "ar": "على فكرة"
  },
  {
   "tr": "bu arada, şimdilik",
   "en": "in the meantime",
   "de": "inzwischen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "mientras tanto",
+  "fr": "entre-temps",
+  "ar": "في غضون ذلك"
  },
  {
   "tr": "şu anda",
   "en": "at the moment",
   "de": "im Moment",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en este momento",
+  "fr": "en ce moment",
+  "ar": "في الوقت الحالي"
  },
  {
   "tr": "önce, başlangıçta",
   "en": "at first",
   "de": "zuerst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "al principio",
+  "fr": "au début",
+  "ar": "في البداية"
  },
  {
   "tr": "sonunda",
   "en": "in the end",
   "de": "am Ende",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "al final",
+  "fr": "à la fin",
+  "ar": "في النهاية"
  },
  {
   "tr": "er ya da geç",
   "en": "sooner or later",
   "de": "früher oder später",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tarde o temprano",
+  "fr": "tôt ou tard",
+  "ar": "عاجلا أم آجلا"
  },
  {
   "tr": "ara sıra",
   "en": "from time to time",
   "de": "von Zeit zu Zeit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "de vez en cuando",
+  "fr": "de temps à autre",
+  "ar": "من حين لآخر"
  },
  {
   "tr": "arada bir",
   "en": "once in a while",
   "de": "ab und zu",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "de cuando en cuando",
+  "fr": "une fois de temps en temps",
+  "ar": "بين الفينة والأخرى"
  },
  {
   "tr": "önceden",
   "en": "in advance",
   "de": "im Voraus",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por adelantado",
+  "fr": "à l'avance",
+  "ar": "مسبقا"
  },
  {
   "tr": "mümkün olan en kısa sürede",
   "en": "as soon as possible",
   "de": "so bald wie möglich",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "lo antes posible",
+  "fr": "dès que possible",
+  "ar": "في أقرب وقت ممكن"
  },
  {
   "tr": "genel olarak",
   "en": "in general",
   "de": "im Allgemeinen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en general",
+  "fr": "en général",
+  "ar": "بشكل عام"
  },
  {
   "tr": "özellikle",
   "en": "in particular",
   "de": "insbesondere",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en particular",
+  "fr": "en particulier",
+  "ar": "على وجه الخصوص"
  },
  {
   "tr": "her şeyden önce, özellikle",
   "en": "above all",
   "de": "vor allem",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "sobre todo",
+  "fr": "par-dessus tout",
+  "ar": "قبل كل شيء"
  },
  {
   "tr": "sonuçta",
   "en": "after all",
   "de": "schließlich",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "al fin y al cabo",
+  "fr": "après tout",
+  "ar": "في نهاية المطاف"
  },
  {
   "tr": "genel olarak, toplamda",
   "en": "all in all",
   "de": "alles in allem",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en conjunto",
+  "fr": "dans l'ensemble",
+  "ar": "إجمالا"
  },
  {
   "tr": "en azından",
   "en": "at least",
   "de": "mindestens",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "al menos",
+  "fr": "au moins",
+  "ar": "على الأقل"
  },
  {
   "tr": "en fazla",
   "en": "at most",
   "de": "höchstens",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "como máximo",
+  "fr": "au maximum",
+  "ar": "على الأكثر"
  },
  {
   "tr": "aşağı yukarı",
   "en": "more or less",
   "de": "mehr oder weniger",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "más o menos",
+  "fr": "plus ou moins",
+  "ar": "تقريبا"
  },
  {
   "tr": "şimdiye kadar",
   "en": "so far",
   "de": "bisher",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "hasta ahora",
+  "fr": "jusqu'ici",
+  "ar": "حتى الآن"
  },
  {
   "tr": "şimdiye kadar",
   "en": "up to now",
   "de": "bis jetzt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "hasta la fecha",
+  "fr": "jusqu'à présent",
+  "ar": "إلى يومنا هذا"
  },
  {
   "tr": "bundan sonra",
   "en": "from now on",
   "de": "ab jetzt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "de ahora en adelante",
+  "fr": "désormais",
+  "ar": "من الآن فصاعدا"
  },
  {
   "tr": "gelecekte",
   "en": "in future",
   "de": "in Zukunft",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en el futuro",
+  "fr": "à l'avenir",
+  "ar": "في المستقبل"
  },
  {
   "tr": "geçmişte",
   "en": "in the past",
   "de": "in der Vergangenheit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en el pasado",
+  "fr": "par le passé",
+  "ar": "في الماضي"
  },
  {
   "tr": "günümüzde",
   "en": "nowadays",
   "de": "heutzutage",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "hoy en día",
+  "fr": "de nos jours",
+  "ar": "في أيامنا هذه"
  },
  {
   "tr": "son zamanlarda",
   "en": "lately",
   "de": "in letzter Zeit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "últimamente",
+  "fr": "dernièrement",
+  "ar": "مؤخرا"
  },
  {
   "tr": "önceden",
   "en": "beforehand",
   "de": "vorher",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "de antemano",
+  "fr": "au préalable",
+  "ar": "من قبل"
  },
  {
   "tr": "görünüşe göre",
   "en": "apparently",
   "de": "anscheinend",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "al parecer",
+  "fr": "apparemment",
+  "ar": "على ما يبدو"
  },
  {
   "tr": "açıkça",
   "en": "obviously",
   "de": "offensichtlich",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "obviamente",
+  "fr": "manifestement",
+  "ar": "من الواضح"
  },
  {
   "tr": "kesinlikle",
   "en": "definitely",
   "de": "auf jeden Fall (bestimmt)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "sin duda",
+  "fr": "assurément",
+  "ar": "بالتأكيد"
  },
  {
   "tr": "muhtemelen, belki",
   "en": "possibly",
   "de": "möglicherweise",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "posiblemente",
+  "fr": "éventuellement",
+  "ar": "ربما"
  },
  {
   "tr": "ne yazık ki",
   "en": "unfortunately",
   "de": "leider",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por desgracia",
+  "fr": "malheureusement",
+  "ar": "للأسف"
  },
  {
   "tr": "neyse ki",
   "en": "fortunately",
   "de": "zum Glück",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "afortunadamente",
+  "fr": "heureusement",
+  "ar": "لحسن الحظ"
  },
  {
   "tr": "şans eseri",
   "en": "luckily",
   "de": "glücklicherweise",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por suerte",
+  "fr": "par chance",
+  "ar": "بالصدفة السعيدة"
  },
  {
   "tr": "şaşırtıcı biçimde",
   "en": "surprisingly",
   "de": "überraschenderweise",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "sorprendentemente",
+  "fr": "étonnamment",
+  "ar": "بشكل مفاجئ"
  },
  {
   "tr": "temelde",
   "en": "basically",
   "de": "im Grunde",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "básicamente",
+  "fr": "fondamentalement",
+  "ar": "في الأساس"
  },
  {
   "tr": "esasen",
   "en": "essentially",
   "de": "im Wesentlichen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "esencialmente",
+  "fr": "essentiellement",
+  "ar": "جوهريا"
  },
  {
   "tr": "kabaca",
   "en": "roughly",
   "de": "grob",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "aproximadamente",
+  "fr": "grosso modo",
+  "ar": "على وجه التقريب"
  },
  {
   "tr": "zar zor",
   "en": "scarcely",
   "de": "kaum (gerade noch)",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "apenas",
+  "fr": "à peine",
+  "ar": "بالكاد"
  },
  {
   "tr": "son derece",
   "en": "extremely",
   "de": "äußerst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "extremadamente",
+  "fr": "extrêmement",
+  "ar": "للغاية"
  },
  {
   "tr": "kesinlikle, tamamen",
   "en": "absolutely",
   "de": "absolut",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "absolutamente",
+  "fr": "absolument",
+  "ar": "قطعا"
  },
  {
   "tr": "tamamen",
   "en": "entirely",
   "de": "völlig",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "por completo",
+  "fr": "entièrement",
+  "ar": "كليا"
  },
  {
   "tr": "tamamen",
   "en": "totally",
   "de": "total",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "totalmente",
+  "fr": "totalement",
+  "ar": "تماما"
  },
  {
   "tr": "hafifçe",
   "en": "slightly",
   "de": "geringfügig",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "ligeramente",
+  "fr": "légèrement",
+  "ar": "قليلا"
  },
  {
   "tr": "esas olarak",
   "en": "mainly",
   "de": "hauptsächlich",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "principalmente",
+  "fr": "principalement",
+  "ar": "بصفة رئيسية"
  },
  {
   "tr": "çoğunlukla",
   "en": "mostly",
   "de": "meistens",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en su mayoría",
+  "fr": "pour la plupart",
+  "ar": "في الغالب"
  },
  {
   "tr": "kısmen",
   "en": "partly",
   "de": "teilweise",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "en parte",
+  "fr": "en partie",
+  "ar": "جزئيا"
  },
  {
   "tr": "hatta",
   "en": "even",
   "de": "sogar",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "incluso",
+  "fr": "même",
+  "ar": "حتى"
  },
  {
   "tr": "mahalle partisi",
   "en": "neighborhood party",
   "de": "das Nachbarschaftsfest",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "fiesta del barrio",
+  "fr": "fête de quartier",
+  "ar": "حفلة الحي"
  },
  {
   "tr": "daire gezme",
   "en": "apartment viewing",
   "de": "die Wohnungsbesichtigung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "visita a un piso",
+  "fr": "visite d'appartement",
+  "ar": "معاينة شقة"
  },
  {
   "tr": "ortak ev",
   "en": "shared flat",
   "de": "die Wohngemeinschaft",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "piso compartido",
+  "fr": "colocation",
+  "ar": "سكن مشترك"
  },
  {
   "tr": "ev arkadaşı",
   "en": "flatmate",
   "de": "der Mitbewohner",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "compañero de piso",
+  "fr": "colocataire",
+  "ar": "شريك السكن"
  },
  {
   "tr": "temizlik programı",
   "en": "cleaning schedule",
   "de": "der Putzplan",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "turnos de limpieza",
+  "fr": "planning de ménage",
+  "ar": "جدول التنظيف"
  },
  {
   "tr": "çamaşır odası",
   "en": "laundry room",
   "de": "der Waschkeller",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "lavadero",
+  "fr": "buanderie",
+  "ar": "غرفة الغسيل"
  },
  {
   "tr": "anahtar teslimi",
   "en": "key handover",
   "de": "die Schlüsselübergabe",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "entrega de llaves",
+  "fr": "remise des clés",
+  "ar": "تسليم المفاتيح"
  },
  {
   "tr": "posta kutusu anahtarı",
   "en": "mailbox key",
   "de": "der Briefkastenschlüssel",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "llave del buzón",
+  "fr": "clé de la boîte aux lettres",
+  "ar": "مفتاح صندوق البريد"
  },
  {
   "tr": "asansör arızalı",
   "en": "lift out of order",
   "de": "der Aufzug ist defekt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "ascensor fuera de servicio",
+  "fr": "ascenseur en panne",
+  "ar": "المصعد معطل"
  },
  {
   "tr": "pazar sessizliği",
   "en": "Sunday rest",
   "de": "die Sonntagsruhe",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "descanso dominical",
+  "fr": "repos dominical",
+  "ar": "هدوء يوم الأحد"
  },
  {
   "tr": "şişe depozito makinesi",
   "en": "bottle deposit machine",
   "de": "der Pfandautomat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "máquina de retorno de botellas",
+  "fr": "automate de consigne",
+  "ar": "آلة استرجاع الزجاجات"
  },
  {
   "tr": "tren tarifesi",
   "en": "train timetable",
   "de": "der Fahrplan",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "horario de trenes",
+  "fr": "horaire des trains",
+  "ar": "جدول القطارات"
  },
  {
   "tr": "peron değişikliği",
   "en": "platform change",
   "de": "die Gleisänderung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "cambio de andén",
+  "fr": "changement de quai",
+  "ar": "تغيير الرصيف"
  },
  {
   "tr": "yer ayırtma",
   "en": "seat reservation",
   "de": "die Sitzplatzreservierung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "reserva de asiento",
+  "fr": "réservation de place",
+  "ar": "حجز مقعد"
  },
  {
   "tr": "tren kartı",
   "en": "rail pass",
   "de": "der Bahnpass",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "pase de tren",
+  "fr": "carte ferroviaire",
+  "ar": "بطاقة القطار"
  },
  {
   "tr": "bölgesel tren",
   "en": "regional train",
   "de": "der Regionalzug",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tren regional",
+  "fr": "train régional",
+  "ar": "قطار إقليمي"
  },
  {
   "tr": "gecikme anonsu",
   "en": "delay announcement",
   "de": "die Verspätungsansage",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "aviso de retraso",
+  "fr": "annonce de retard",
+  "ar": "إعلان التأخير"
  },
  {
   "tr": "ikame otobüs",
   "en": "replacement bus",
   "de": "der Schienenersatzverkehr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "autobús de sustitución",
+  "fr": "bus de remplacement",
+  "ar": "حافلة بديلة"
  },
  {
   "tr": "kayıp eşya bürosu",
   "en": "lost property office",
   "de": "das Fundbüro",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "oficina de objetos perdidos",
+  "fr": "bureau des objets trouvés",
+  "ar": "مكتب المفقودات"
  },
  {
   "tr": "turist danışma",
   "en": "tourist information",
   "de": "die Touristeninformation",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "información turística",
+  "fr": "office de tourisme",
+  "ar": "استعلامات السياح"
  },
  {
   "tr": "rehberli tur",
   "en": "guided tour",
   "de": "die Führung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "visita guiada",
+  "fr": "visite guidée",
+  "ar": "جولة بصحبة مرشد"
  },
  {
   "tr": "müze bileti",
   "en": "museum ticket",
   "de": "die Museumskarte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "entrada al museo",
+  "fr": "billet de musée",
+  "ar": "تذكرة المتحف"
  },
  {
   "tr": "öğrenci indirimi",
   "en": "student discount",
   "de": "der Studentenrabatt",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "descuento para estudiantes",
+  "fr": "réduction étudiante",
+  "ar": "خصم الطلاب"
  },
  {
   "tr": "aile bileti",
   "en": "family ticket",
   "de": "die Familienkarte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "billete familiar",
+  "fr": "billet famille",
+  "ar": "تذكرة عائلية"
  },
  {
   "tr": "gençlik yurdu",
   "en": "youth hostel",
   "de": "die Jugendherberge",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "albergue juvenil",
+  "fr": "auberge de jeunesse",
+  "ar": "بيت الشباب"
  },
  {
   "tr": "tatil dairesi",
   "en": "holiday apartment",
   "de": "die Ferienwohnung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "apartamento vacacional",
+  "fr": "appartement de vacances",
+  "ar": "شقة للعطلات"
  },
  {
   "tr": "yarım pansiyon",
   "en": "half board",
   "de": "die Halbpension",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "media pensión",
+  "fr": "demi-pension",
+  "ar": "إقامة بوجبتين"
  },
  {
   "tr": "tam pansiyon",
   "en": "full board",
   "de": "die Vollpension",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "pensión completa",
+  "fr": "pension complète",
+  "ar": "إقامة كاملة الوجبات"
  },
  {
   "tr": "otelden çıkış saati",
   "en": "check-out time",
   "de": "die Abreisezeit",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "hora de salida del hotel",
+  "fr": "heure de départ de l'hôtel",
+  "ar": "موعد مغادرة الفندق"
  },
  {
   "tr": "aşı sertifikası",
   "en": "vaccination certificate",
   "de": "das Impfzertifikat",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "certificado de vacunación",
+  "fr": "certificat de vaccination",
+  "ar": "شهادة التطعيم"
  },
  {
   "tr": "gümrük beyanı",
   "en": "customs declaration",
   "de": "die Zollerklärung",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "declaración de aduanas",
+  "fr": "déclaration en douane",
+  "ar": "الإقرار الجمركي"
  },
  {
   "tr": "gümrüksüz mağaza",
   "en": "duty-free shop",
   "de": "der Duty-free-Shop",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tienda libre de impuestos",
+  "fr": "boutique hors taxes",
+  "ar": "السوق الحرة"
  },
  {
   "tr": "döviz bürosu",
   "en": "currency exchange",
   "de": "die Wechselstube",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "casa de cambio",
+  "fr": "bureau de change",
+  "ar": "مكتب الصرافة"
  },
  {
   "tr": "araç muayenesi",
   "en": "car inspection",
   "de": "der TÜV",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "inspección técnica del vehículo",
+  "fr": "contrôle technique",
+  "ar": "الفحص الدوري للسيارة"
  },
  {
   "tr": "kış lastiği",
   "en": "winter tires",
   "de": "die Winterreifen",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "neumáticos de invierno",
+  "fr": "pneus hiver",
+  "ar": "إطارات شتوية"
  },
  {
   "tr": "yol yardım hizmeti",
   "en": "breakdown service",
   "de": "der Pannendienst",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "servicio de asistencia en carretera",
+  "fr": "service de dépannage",
+  "ar": "خدمة المساعدة على الطريق"
  },
  {
   "tr": "otoyol ücreti",
   "en": "motorway toll",
   "de": "die Autobahngebühr",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "peaje de autopista",
+  "fr": "péage autoroutier",
+  "ar": "رسوم الطريق السريع"
  },
  {
   "tr": "cep telefonu sözleşmesi",
   "en": "mobile phone contract",
   "de": "der Handyvertrag",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "contrato de móvil",
+  "fr": "forfait mobile avec engagement",
+  "ar": "عقد الهاتف المحمول"
  },
  {
   "tr": "ön ödemeli kart",
   "en": "prepaid card",
   "de": "die Prepaid-Karte",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "tarjeta prepago",
+  "fr": "carte prépayée",
+  "ar": "بطاقة مسبقة الدفع"
  },
  {
   "tr": "tüketici danışma merkezi",
   "en": "consumer advice center",
   "de": "die Verbraucherzentrale",
-  "level": "GOETHE"
+  "level": "GOETHE",
+  "es": "centro de asesoría al consumidor",
+  "fr": "centre de conseil aux consommateurs",
+  "ar": "مركز استشارة المستهلك"
  },
  {
   "tr": "ders notu alma",

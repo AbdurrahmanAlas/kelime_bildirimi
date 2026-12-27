@@ -1,0 +1,208 @@
+10575|permiso de residencia|titre de séjour|تصريح الإقامة
+10576|oficina de empadronamiento|bureau d'enregistrement|مكتب تسجيل السكان
+10577|certificado de registro|attestation d'enregistrement|شهادة تسجيل السكن
+10578|número de identificación fiscal|numéro fiscal|الرقم الضريبي
+10579|tarjeta sanitaria|carte d'assurance maladie|بطاقة التأمين الصحي
+10580|seguro social|assurance sociale|التأمين الاجتماعي
+10581|prestación por hijo|allocations familiales|إعانة الطفل
+10582|subsidio parental|allocation parentale|إعانة الوالدين
+10583|curso de integración|cours d'intégration|دورة الاندماج
+10584|certificado de curso de idiomas|certificat de cours de langue|شهادة دورة اللغة
+10585|examen de nacionalidad|test de citoyenneté|اختبار الجنسية
+10586|permiso de trabajo|permis de travail|تصريح العمل
+10587|solicitud de visado|demande de visa|طلب التأشيرة
+10588|justificante de ingresos|justificatif de revenus|إثبات الدخل
+10589|contrato de alquiler|contrat de location|عقد إيجار المستأجر
+10590|gastos adicionales|charges supplémentaires|تكاليف إضافية
+10591|gastos de calefacción|frais de chauffage|تكاليف التدفئة
+10592|preaviso de rescisión|préavis de résiliation|إشعار إنهاء العقد
+10593|mudanza de salida|départ du logement|مغادرة السكن
+10594|mudanza de entrada|emménagement|الانتقال إلى السكن
+10595|queja vecinal|plainte de voisinage|شكوى الجيران
+10596|normas de la comunidad|règlement intérieur|قواعد العمارة
+10597|separación de residuos|tri des déchets|فرز النفايات
+10598|residuos voluminosos|encombrants|النفايات الضخمة
+10599|botella retornable|bouteille consignée|زجاجة بعربون مسترد
+10600|abono de transporte|abonnement de transport|بطاقة المواصلات العامة
+10601|billete mensual|ticket mensuel|تذكرة شهرية
+10602|multa por viajar sin billete|amende pour fraude dans les transports|غرامة الركوب بلا تذكرة
+10603|carné de conducir|permis de conduire|رخصة القيادة
+10604|obras en la carretera|travaux routiers|أشغال الطرق
+10605|multa de aparcamiento|contravention de stationnement|مخالفة ركن
+10606|carril bici|piste cyclable|مسار الدراجات
+10607|zona peatonal|zone piétonne|منطقة المشاة
+10608|oficina de atención ciudadana|guichet des citoyens|مكتب خدمة المواطنين
+10609|ventanilla de correos|guichet de la poste|شباك البريد
+10610|carta certificada|lettre recommandée|رسالة مسجلة
+10611|aviso de paquete|avis de colis|إشعار طرد
+10612|cuenta bancaria|compte en banque|حساب مصرفي
+10613|número de cuenta|numéro de compte|رقم الحساب
+10614|cajero automático|distributeur de billets|الصراف الآلي
+10615|nómina|fiche de paie|قسيمة الراتب
+10616|contrato de trabajo|contrat de travail|عقد العمل
+10617|período de prueba laboral|période d'essai|فترة التجربة في العمل
+10618|convenio colectivo|convention collective|اتفاقية جماعية
+10619|comité de empresa|comité d'entreprise|مجلس العمال
+10620|oficina de empleo|agence pour l'emploi|مكتب العمل
+10621|solicitud de empleo|candidature à un emploi|طلب توظيف
+10622|convocatoria a entrevista|convocation à un entretien|دعوة للمقابلة
+10623|plaza de aprendiz|place d'apprentissage|مقعد تدريب مهني
+10624|escuela de formación profesional|lycée professionnel|مدرسة مهنية
+10625|instituto de bachillerato|lycée général|الثانوية العامة
+10626|reunión de padres|réunion parents-professeurs|اجتماع أولياء الأمور
+10627|boletín de notas|bulletin scolaire|الشهادة المدرسية
+10628|excursión escolar|voyage de classe|رحلة الصف
+10629|plaza de guardería infantil|place en maternelle|مقعد في الروضة
+10630|guardería|crèche|حضانة
+10631|médico especialista|médecin spécialiste|طبيب أخصائي
+10632|derivación médica|recommandation vers un spécialiste|إحالة طبية
+10633|certificado médico|certificat médical|تقرير طبي
+10634|baja por enfermedad|arrêt maladie|إجازة مرضية مكتوبة
+10635|copago de la receta|participation aux frais d'ordonnance|رسوم الوصفة
+10636|servicio de urgencias|service d'urgence|خدمة الإسعاف والطوارئ
+10637|farmacia de guardia|pharmacie de garde|صيدلية مناوبة
+10638|cartilla de vacunación|carnet de vaccination|بطاقة التطعيم
+10639|revisión dental|contrôle dentaire|فحص الأسنان
+10640|caja de seguro médico|caisse d'assurance maladie|صندوق التأمين الصحي
+10641|seguro complementario|assurance complémentaire|تأمين تكميلي
+10642|cuidados de enfermería|soins infirmiers de longue durée|خدمة الرعاية التمريضية
+10643|clínica de rehabilitación|clinique de rééducation|عيادة إعادة التأهيل
+10644|recordatorio de cita|rappel de rendez-vous|تذكير بالموعد
+10645|sala de espera|salle d'attente|غرفة الانتظار
+10646|horario de apertura|heures d'ouverture|ساعات العمل
+10647|día puente|jour de pont|يوم الجسر بين عطلتين
+10648|mercado semanal|marché hebdomadaire|السوق الأسبوعي
+10649|grandes almacenes|grand magasin|متجر كبير متعدد الأقسام
+10650|tienda de descuento|magasin discount|متجر التخفيضات
+10651|oferta especial|offre spéciale|عرض خاص
+10652|tique de compra|ticket d'achat|قسيمة البيع
+10653|servicio de reparto|service de livraison|خدمة التوصيل
+10654|pedido en línea|commande en ligne|طلب عبر الإنترنت
+10655|pago contra reembolso|paiement à la livraison|الدفع عند الاستلام
+10656|etiqueta de devolución|étiquette de retour|ملصق الإرجاع
+10657|tarjeta de cliente|carte client|بطاقة العميل
+10658|puntos de fidelidad|points de fidélité|نقاط الولاء
+10659|menú cerrado|menu à prix fixe|قائمة وجبة محددة
+10660|mesa de los habituales|table des habitués|طاولة الزبائن الدائمين
+10661|terraza cervecera|jardin à bière|حديقة البيرة
+10662|puesto de salchichas|stand de saucisses|كشك النقانق
+10663|mostrador de carnicería|rayon boucherie|قسم الجزارة
+10664|charcutería|épicerie fine|محل المأكولات الفاخرة
+10665|Estimados señores|Madame, Monsieur|السادة المحترمون
+10666|Atentamente|Veuillez agréer mes salutations|وتفضلوا بقبول فائق الاحترام
+10667|Un cordial saludo|Bien cordialement|مع أطيب التحيات
+10668|Mis mejores deseos|Meilleurs vœux|مع خالص الأمنيات
+10669|Le escribo para informarme|Je vous écris pour me renseigner|أكتب إليكم للاستفسار
+10670|Quisiera presentar mi candidatura|Je souhaite poser ma candidature|أود التقدم بطلب
+10671|Le escribo para presentar una queja|Je vous écris pour me plaindre|أكتب إليكم لتقديم شكوى
+10672|Gracias de antemano|Merci d'avance|شكرا مقدما
+10673|Quedo a la espera de su respuesta|Dans l'attente de votre réponse|في انتظار ردكم
+10674|Le adjunto|Veuillez trouver ci-joint|تجدون مرفقا
+10675|Encontrará adjunto|Vous trouverez sous ce pli|تجدون في طيه
+10676|en referencia a su carta|en référence à votre courrier|بالإشارة إلى رسالتكم
+10677|lamento comunicarle|j'ai le regret de vous informer|يؤسفني إبلاغكم
+10678|le agradecería que|je vous serais reconnaissant de|أكون ممتنا لو
+10679|por un lado|d'une part|من ناحية
+10680|en mi opinión|à mon avis|في رأيي
+10681|desde mi punto de vista|de mon point de vue|من وجهة نظري
+10682|estoy de acuerdo con|je suis d'accord avec|أتفق مع
+10683|no estoy de acuerdo con|je ne suis pas d'accord avec|أختلف مع
+10684|estoy convencido de que|je suis convaincu que|أنا مقتنع بأن
+10685|estoy a favor de|je suis partisan de|أنا مؤيد لـ
+10686|estoy en contra de|je suis contre|أنا ضد
+10687|por lo que a mí respecta|en ce qui me concerne|أما بالنسبة لي
+10688|para empezar|pour commencer|بادئ ذي بدء
+10689|en primer lugar|tout d'abord|أولا وقبل كل شيء
+10690|en conclusión|en conclusion|ختاما
+10691|en resumen|pour résumer|خلاصة القول
+10692|por ejemplo|par exemple|على سبيل المثال
+10693|pongamos por caso|à titre d'exemple|مثلا
+10694|en otras palabras|autrement dit|بعبارة أخرى
+10695|en cualquier caso|en tout cas|على أية حال
+10696|por cierto|au fait|على فكرة
+10697|mientras tanto|entre-temps|في غضون ذلك
+10698|en este momento|en ce moment|في الوقت الحالي
+10699|al principio|au début|في البداية
+10700|al final|à la fin|في النهاية
+10701|tarde o temprano|tôt ou tard|عاجلا أم آجلا
+10702|de vez en cuando|de temps à autre|من حين لآخر
+10703|de cuando en cuando|une fois de temps en temps|بين الفينة والأخرى
+10704|por adelantado|à l'avance|مسبقا
+10705|lo antes posible|dès que possible|في أقرب وقت ممكن
+10706|en general|en général|بشكل عام
+10707|en particular|en particulier|على وجه الخصوص
+10708|sobre todo|par-dessus tout|قبل كل شيء
+10709|al fin y al cabo|après tout|في نهاية المطاف
+10710|en conjunto|dans l'ensemble|إجمالا
+10711|al menos|au moins|على الأقل
+10712|como máximo|au maximum|على الأكثر
+10713|más o menos|plus ou moins|تقريبا
+10714|hasta ahora|jusqu'ici|حتى الآن
+10715|hasta la fecha|jusqu'à présent|إلى يومنا هذا
+10716|de ahora en adelante|désormais|من الآن فصاعدا
+10717|en el futuro|à l'avenir|في المستقبل
+10718|en el pasado|par le passé|في الماضي
+10719|hoy en día|de nos jours|في أيامنا هذه
+10720|últimamente|dernièrement|مؤخرا
+10721|de antemano|au préalable|من قبل
+10722|al parecer|apparemment|على ما يبدو
+10723|obviamente|manifestement|من الواضح
+10724|sin duda|assurément|بالتأكيد
+10725|posiblemente|éventuellement|ربما
+10726|por desgracia|malheureusement|للأسف
+10727|afortunadamente|heureusement|لحسن الحظ
+10728|por suerte|par chance|بالصدفة السعيدة
+10729|sorprendentemente|étonnamment|بشكل مفاجئ
+10730|básicamente|fondamentalement|في الأساس
+10731|esencialmente|essentiellement|جوهريا
+10732|aproximadamente|grosso modo|على وجه التقريب
+10733|apenas|à peine|بالكاد
+10734|extremadamente|extrêmement|للغاية
+10735|absolutamente|absolument|قطعا
+10736|por completo|entièrement|كليا
+10737|totalmente|totalement|تماما
+10738|ligeramente|légèrement|قليلا
+10739|principalmente|principalement|بصفة رئيسية
+10740|en su mayoría|pour la plupart|في الغالب
+10741|en parte|en partie|جزئيا
+10742|incluso|même|حتى
+10743|fiesta del barrio|fête de quartier|حفلة الحي
+10744|visita a un piso|visite d'appartement|معاينة شقة
+10745|piso compartido|colocation|سكن مشترك
+10746|compañero de piso|colocataire|شريك السكن
+10747|turnos de limpieza|planning de ménage|جدول التنظيف
+10748|lavadero|buanderie|غرفة الغسيل
+10749|entrega de llaves|remise des clés|تسليم المفاتيح
+10750|llave del buzón|clé de la boîte aux lettres|مفتاح صندوق البريد
+10751|ascensor fuera de servicio|ascenseur en panne|المصعد معطل
+10752|descanso dominical|repos dominical|هدوء يوم الأحد
+10753|máquina de retorno de botellas|automate de consigne|آلة استرجاع الزجاجات
+10754|horario de trenes|horaire des trains|جدول القطارات
+10755|cambio de andén|changement de quai|تغيير الرصيف
+10756|reserva de asiento|réservation de place|حجز مقعد
+10757|pase de tren|carte ferroviaire|بطاقة القطار
+10758|tren regional|train régional|قطار إقليمي
+10759|aviso de retraso|annonce de retard|إعلان التأخير
+10760|autobús de sustitución|bus de remplacement|حافلة بديلة
+10761|oficina de objetos perdidos|bureau des objets trouvés|مكتب المفقودات
+10762|información turística|office de tourisme|استعلامات السياح
+10763|visita guiada|visite guidée|جولة بصحبة مرشد
+10764|entrada al museo|billet de musée|تذكرة المتحف
+10765|descuento para estudiantes|réduction étudiante|خصم الطلاب
+10766|billete familiar|billet famille|تذكرة عائلية
+10767|albergue juvenil|auberge de jeunesse|بيت الشباب
+10768|apartamento vacacional|appartement de vacances|شقة للعطلات
+10769|media pensión|demi-pension|إقامة بوجبتين
+10770|pensión completa|pension complète|إقامة كاملة الوجبات
+10771|hora de salida del hotel|heure de départ de l'hôtel|موعد مغادرة الفندق
+10772|certificado de vacunación|certificat de vaccination|شهادة التطعيم
+10773|declaración de aduanas|déclaration en douane|الإقرار الجمركي
+10774|tienda libre de impuestos|boutique hors taxes|السوق الحرة
+10775|casa de cambio|bureau de change|مكتب الصرافة
+10776|inspección técnica del vehículo|contrôle technique|الفحص الدوري للسيارة
+10777|neumáticos de invierno|pneus hiver|إطارات شتوية
+10778|servicio de asistencia en carretera|service de dépannage|خدمة المساعدة على الطريق
+10779|peaje de autopista|péage autoroutier|رسوم الطريق السريع
+10780|contrato de móvil|forfait mobile avec engagement|عقد الهاتف المحمول
+10781|tarjeta prepago|carte prépayée|بطاقة مسبقة الدفع
+10782|centro de asesoría al consumidor|centre de conseil aux consommateurs|مركز استشارة المستهلك
