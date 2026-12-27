@@ -449,6 +449,17 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(JSON.stringify(q1) === JSON.stringify(q2), 'quiz: aynı tohum aynı sorular');
   }
 
+  {
+    const ls = load(ROOT + '/src/listen.ts');
+    let s = await ls.saveListen(7);
+    s = await ls.saveListen(5); s = await ls.saveListen(9);
+    ok(ls.listenLeft(s, false) === 0 && s.best === 9 && ls.listenLeft(s, true) === 99, 'dinle: günde 3 ücretsiz tur');
+    await ls.grantListenExtra();
+    ok(ls.listenLeft(await ls.loadListen(), false) === 2, 'dinle: reklam +2 hak');
+    const tt = await ls.saveListen(3, 'B1');
+    ok(ls.listenTasteUsed(tt, 'B1') && ls.listenLeft(tt, false) === 2, 'dinle: tadımlık haktan düşmez');
+  }
+
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);
 })();

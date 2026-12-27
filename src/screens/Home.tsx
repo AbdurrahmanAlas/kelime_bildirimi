@@ -174,8 +174,8 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </LinearGradient>
       </Pressable>
       <View style={h.games}>
-        {([['wheel', '🎡', 'Harf çarkı', 'A\'dan Z\'ye'], ['puzzle', '🧩', 'Bulmaca', 'Kelimeyi bul'], ['match', '🔗', 'Eşleştir', 'Hızlı oyun'], ['quiz', '🎯', 'Quiz', 'Kendini dene']] as const).map(([id, emoji, title, text]) => (
-          <Pressable key={id} onPress={() => { openGame(id); goTo('learn'); }} style={h.gameCard}>
+        {([['wheel', '🎡', 'Harf çarkı', 'A\'dan Z\'ye'], ['puzzle', '🧩', 'Bulmaca', 'Kelimeyi bul'], ['match', '🔗', 'Eşleştir', 'Hızlı oyun'], ['quiz', '🎯', 'Quiz', 'Kendini dene'], ['listen', '🎧', 'Dinle ve bul', 'Kulağını alıştır']] as const).map(([id, emoji, title, text]) => (
+          <Pressable key={id} onPress={() => { openGame(id); goTo('learn'); }} style={[h.gameCard, id === 'listen' && { width: '100%', flexBasis: '100%' }]}>
             <Text style={h.quizEmoji}>{emoji}</Text>
             <View style={{ flex: 1 }}><Text style={h.quizTitle} numberOfLines={1}>{title}</Text><Text style={h.quizText} numberOfLines={1}>{text}</Text></View>
           </Pressable>

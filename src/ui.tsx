@@ -143,7 +143,7 @@ export const u = StyleSheet.create({
   h1sub: { color: C.muted, fontSize: 14, marginTop: 4, lineHeight: 20 },
   seg: { flexDirection: 'row', backgroundColor: C.chip, borderRadius: 16, padding: 4, borderWidth: 1, borderColor: C.cardBorder },
   segItem: { flex: 1, paddingVertical: 12, borderRadius: 12, alignItems: 'center' },
-  segText: { color: 'rgba(255,255,255,0.75)', fontWeight: '700', fontSize: 14 },
+  segText: { color: 'rgba(255,255,255,0.75)', fontWeight: '700', fontSize: 14, textAlign: 'center' },
   card: { backgroundColor: C.card, borderRadius: 26, padding: 20, borderWidth: 1, borderColor: C.cardBorder, borderTopColor: 'rgba(255,255,255,0.22)', marginBottom: 14 },
   head: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   iconBox: { width: 38, height: 38, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.12)', alignItems: 'center', justifyContent: 'center' },

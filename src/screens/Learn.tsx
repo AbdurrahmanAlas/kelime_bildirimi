@@ -12,12 +12,13 @@ import { Quiz } from './Quiz';
 import { PuzzleGame } from './Puzzle';
 import { WheelGame } from './Wheel';
 import { MatchGame } from './Match';
+import { ListenGame } from './Listen';
 import { ChallengeScreen } from './Challenge';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
 
-export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle';
+export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle' | 'listen';
 let nextMode: GameMode = 'wheel';
 /** Başka bir sekmeden belli bir oyunu açmak için: önce bunu çağır, sonra Öğren sekmesine geç. */
 export const openGame = (m: GameMode) => { nextMode = m; };
@@ -33,9 +34,9 @@ export function Learn(props: ScreenProps) {
     <>
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
       {!playing && <View style={{ marginBottom: 10 }}>
-        <Segmented accent={props.t.accent} value={mode} onChange={(m) => { setPlaying(false); setMode(m); }} options={[{ id: 'wheel', label: '🎡 Çark' }, { id: 'match', label: '🔗 Eşleştir' }, { id: 'quiz', label: '🎯 Quiz' }, { id: 'puzzle', label: '🧩 Bulmaca' }]} />
+        <Segmented accent={props.t.accent} value={mode} onChange={(m) => { setPlaying(false); setMode(m); }} options={[{ id: 'wheel', label: '🎡\nÇark' }, { id: 'match', label: '🔗\nEşleştir' }, { id: 'listen', label: '🎧\nDinle' }, { id: 'quiz', label: '🎯\nQuiz' }, { id: 'puzzle', label: '🧩\nBulmaca' }]} />
       </View>}
-      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
+      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
     </>
   );
 }
