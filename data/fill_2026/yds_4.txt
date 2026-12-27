@@ -1,0 +1,379 @@
+2428|crecimiento económico|croissance économique|النمو الاقتصادي
+2429|emergencia|urgence|حالة طوارئ
+2430|empleador|employeur|صاحب العمل
+2431|entretenimiento|divertissement|ترفيه
+2432|emprendedor|entrepreneur|رائد أعمال
+2433|igualdad|égalité|المساواة
+2434|gasto|dépense|إنفاق
+2435|exploración|exploration|استكشاف
+2436|exportación|exportation|تصدير
+2437|extinción|extinction|انقراض
+2438|tarifa del billete|prix du billet|أجرة الركوب
+2439|fertilizante|engrais|سماد
+2440|horario flexible|horaires flexibles|ساعات عمل مرنة
+2441|pronosticar|prévision, prévoir|يتوقع
+2442|fósil|fossile|أحفورة
+2443|financiación|financement|التمويل المالي
+2444|género|genre (sexe)|الجنس
+2445|brecha|écart|فجوة
+2446|bruto|brut|إجمالي قبل الخصم
+2447|atención sanitaria|soins de santé|الرعاية الصحية
+2448|instituto|institut|معهد
+2449|instruir|instruire|يعطي التعليمات
+2450|intelectual|intellectuel|فكري
+2451|interactuar|interagir|يتفاعل
+2452|interno|interne|داخلي
+2453|invertir|investir|يستثمر
+2454|investigar|enquêter|يتحرى
+2455|revista especializada|revue|دورية علمية
+2456|etiqueta|étiquette|ملصق تعريفي
+2457|mano de obra|travail, main-d'œuvre|عمل وجهد
+2458|capa|couche|طبقة
+2459|legislación|législation|تشريعات
+2460|gravar con impuestos|prélever|يفرض ضريبة
+2461|liberal|libéral|متحرر
+2462|licencia|permis|رخصة
+2463|probabilidad|vraisemblance|احتمالية
+2464|vínculo|lien|رابط
+2465|localizar|localiser|يحدد الموقع
+2466|lógica|logique|المنطق
+2467|principal, importante|majeur|رئيسي
+2468|manipular|manipuler|يتلاعب
+2469|margen|marge|هامش
+2470|masa|masse|كتلة
+2471|maduro|mûr|ناضج
+2472|máximo|maximum|الحد الأقصى
+2473|mecanismo|mécanisme|آلية
+2474|mental|mental|ذهني
+2475|mínimo, escaso|minime|طفيف
+2476|minimizar|minimiser|يقلل إلى أدنى حد
+2477|mínimo|minimum|الحد الأدنى
+2478|ministerio|ministère|وزارة
+2479|modo|mode|نمط
+2480|modificar|modifier|يعدل
+2481|norma|norme|معيار متبع
+2482|objetivo|objectif|هدف، موضوعي
+2483|obvio|évident, manifeste|واضح
+2484|ocupar|occuper|يشغل
+2485|compensar|contrebalancer|يعادل
+2486|en curso|en cours|جار
+2487|orientar|orienter|يوجه
+2488|producción, salida|production, sortie|ناتج
+2489|en conjunto|globalement|إجمالا
+2490|solaparse|se chevaucher|يتداخل
+2491|peligro|risque, danger|خطر
+2492|analfabetismo|illettrisme|الأمية
+2493|importación|importation|استيراد
+2494|habitante|habitant|ساكن
+2495|lesión|blessure|إصابة
+2496|seguro|assurance|تأمين
+2497|inteligencia|intelligence|ذكاء
+2498|jurado|jury|هيئة المحلفين
+2499|mercado laboral|marché du travail|سوق العمل
+2500|ocio|loisirs|وقت الفراغ
+2501|ganado|bétail|الماشية
+2502|tala|exploitation forestière|قطع الأشجار
+2503|de bajos ingresos|à faible revenu|محدود الدخل
+2504|lujo|luxe|رفاهية
+2505|desnutrición|malnutrition|سوء التغذية
+2506|fabricar|fabriquer|يصنع
+2507|marino|marin|بحري
+2508|medios de masas|médias de masse|وسائل الإعلام الجماهيرية
+2509|medio de transporte|moyen de transport|وسيلة نقل
+2510|salario mínimo|salaire minimum|الحد الأدنى للأجور
+2511|minería|exploitation minière|التعدين
+2512|mortalidad|mortalité|معدل الوفيات
+2513|multicultural|multiculturel|متعدد الثقافات
+2514|municipal|municipal|بلدي
+2515|nacionalidad|nationalité|الجنسية
+2516|recursos naturales|ressources naturelles|الموارد الطبيعية
+2517|guardería, vivero|crèche, pépinière|حضانة، مشتل
+2518|ocupación|métier|مهنة
+2519|compras en línea|achats en ligne|التسوق الإلكتروني
+2520|orgánico|biologique|عضوي
+2521|en ultramar|outre-mer|وراء البحار
+2522|horas extra|heures supplémentaires|ساعات إضافية
+2523|parlamento|parlement|البرلمان
+2524|pasajero|passager|راكب
+2525|pesticida|pesticide|مبيد حشري
+2526|farmacia|pharmacie|صيدلية
+2527|preservación|préservation|صون
+2528|preescolar|préscolaire|ما قبل المدرسة
+2529|ascenso, promoción|promotion|ترقية، ترويج
+2530|prosperidad|prospérité|رخاء
+2531|salud pública|santé publique|الصحة العامة
+2532|cualificación|qualification|مؤهل
+2533|precipitaciones|pluviométrie|كمية الأمطار
+2534|contratación|recrutement|التوظيف
+2535|rehabilitación|réhabilitation|إعادة التأهيل
+2536|remedio|remède|علاج
+2537|alquiler|loyer|إيجار
+2538|residente|résident|مقيم
+2539|venta al por menor|vente au détail|البيع بالتجزئة
+2540|jubilación|retraite|التقاعد
+2541|basura|ordures|قمامة
+2542|zona rural|zone rurale|منطقة ريفية
+2543|ahorros|épargne|مدخرات
+2544|sector|secteur|قطاع اقتصادي
+2545|autónomo|travailleur indépendant|يعمل لحسابه
+2546|trabajo por turnos|travail posté|العمل بنظام المناوبات
+2547|rascacielos|gratte-ciel|ناطحة سحاب
+2548|barrio de chabolas|bidonville|حي فقير عشوائي
+2549|redes sociales|réseaux sociaux|وسائل التواصل الاجتماعي
+2550|estabilidad|stabilité|استقرار
+2551|supermercado|supermarché|متجر كبير
+2552|suministro|offre, approvisionnement|العرض والتوريد
+2553|inquilino|locataire|مستأجر
+2554|libro de texto|manuel scolaire|كتاب مدرسي
+2555|desempleado|chômeur|عاطل عن العمل
+2556|prestación por desempleo|allocation chômage|إعانة البطالة
+2557|servicio público|service public|مرفق خدمي
+2558|residuos|déchets|نفايات
+2559|estado del bienestar|État-providence|دولة الرفاه
+2560|parámetro|paramètre|معلمة
+2561|carga de trabajo|charge de travail|عبء العمل
+2562|lugar de trabajo|lieu de travail|مكان العمل
+2563|zonificación|zonage|تقسيم المناطق
+2564|incendio forestal|feu de forêt|حريق غابات
+2565|energía eólica|énergie éolienne|طاقة الرياح
+2566|voluntariado|bénévolat|العمل التطوعي
+2567|planificación urbana|urbanisme|التخطيط العمراني
+2568|atracción turística|site touristique|معلم سياحي
+2569|profesional (formación)|professionnel, de métier|مهني
+2570|tasa de rotación|taux de rotation|معدل دوران الموظفين
+2571|sindicato|syndicat|نقابة
+4173|panel|panel|لوحة خبراء
+4174|párrafo|paragraphe|فقرة
+4175|participar|participer|يشترك
+4176|asociación|partenariat|شراكة
+4177|pasivo|passif|سلبي
+4178|porcentaje|pourcentage|نسبة مئوية
+4179|persistir|persister|يستمر
+4180|fase|phase|مرحلة
+4181|filosofía|philosophie|فلسفة
+4182|más, además|plus|زائد
+4183|porción|portion|حصة من الشيء
+4184|potencial|potentiel|إمكانات
+4185|profesional en ejercicio|praticien|ممارس
+4186|predecir|prédire|يتنبأ بـ
+4187|primordial|principal, primordial|رئيس
+4188|principio|principe|مبدأ
+4189|proceder|procéder|يمضي قدما
+4190|psicología|psychologie|علم النفس
+4191|publicación|publication|منشور
+4192|aleatorio|aléatoire|عشوائي
+4193|razón, ratio|ratio|معدل النسبة
+4194|reaccionar|réagir|يتفاعل رد فعل
+4195|recuperarse|se rétablir|يتعافى
+4196|registrarse|s'enregistrer|يسجل اسمه
+4197|regular|réglementer|يضبط بالقوانين
+4198|rechazar|rejeter|يرفض
+4199|relajarse|se détendre|يسترخي
+4200|liberar, publicar|libérer, publier|يطلق، ينشر
+4201|confiar|se fier|يعتمد على
+4202|invertir, revés|inverser, inverse|يعكس
+4203|revolución|révolution|ثورة شعبية
+4204|escenario hipotético|scénario|سيناريو
+4205|plan, esquema|projet, schéma|مخطط عمل
+4206|seleccionar|sélectionner|يختار
+4207|llamado, supuesto|soi-disant|ما يسمى
+4208|algo, un tanto|quelque peu|نوعا ما
+4209|especificar|spécifier|يحدد
+4210|esfera|sphère|مجال كروي
+4211|estable|stable|مستقر
+4212|estatus|statut|مكانة
+4213|sencillo|simple, direct|واضح ومباشر
+4214|presentar|soumettre|يقدم
+4215|filial|filiale|شركة تابعة
+4216|suma|somme|مبلغ
+4217|resumen|résumé|ملخص
+4218|sobrevivir|survivre|يبقى حيا
+4219|símbolo|symbole|رمز
+4220|objetivo, diana|cible|هدف مستهدف
+4221|técnico|technique|تقني
+4222|técnica|technique|أسلوب تقني
+4223|temporal|temporaire|مؤقت
+4224|tenso|tendu|متوتر
+4225|texto|texte|نص
+4226|tesis doctoral|thèse|رسالة جامعية
+4227|tema|sujet|موضوع
+4228|rastro, rastrear|trace, retracer|أثر، يتعقب
+4229|transferir|transférer|ينقل ويحول
+4230|tránsito|transit|عبور
+4231|transmitir|transmettre|يبث وينقل
+4232|vehículo|véhicule|مركبة
+4233|versión|version|نسخة
+4234|vía|via|عبر
+4235|visión|vision|رؤية
+4236|visual|visuel|بصري
+4237|acompañar|accompagner|يرافق
+4238|conseguir|réaliser, atteindre|يحقق
+4239|añadir al final|ajouter en annexe|يلحق
+4240|aproximado|approximatif|تقريبي
+4241|adjuntar, sujetar|attacher|يربط
+4242|automatizar|automatiser|يؤتمت
+4243|consciente|conscient|واع بـ
+4244|vínculo, bono|lien, obligation|رابطة، سند
+4245|gráfico|graphique|رسم بياني
+4246|cláusula|clause|بند
+4247|código|code|شيفرة
+4248|comisión|commission|لجنة، عمولة
+4249|simultáneo|simultané|متزامن
+4250|consiguiente|consécutif, résultant|الناتج عنه
+4251|construir|construire|يبني
+4252|conversar, lo inverso|converser, inverse|يتحادث
+4253|convertir|convertir|يحوله إلى
+4254|corporativo|d'entreprise|متعلق بالشركات
+4255|explicar, representar|expliquer, représenter|يفسر، يشكل نسبة
+4256|actuar según|agir d'après|يعمل بمقتضى
+4257|cuadrar, sumar|additionner, tenir debout|يجمع، يكون منطقيا
+4258|respaldar|appuyer, sauvegarder|يساند
+4259|provocar un cambio|provoquer|يحدث تغييرا
+4260|criar, sacar a colación|élever, aborder|يربي، يطرح موضوعا
+4261|averiarse|tomber en panne|يتعطل
+4262|irrumpir|entrer par effraction|يقتحم المنزل
+4263|estallar|éclater|يندلع فجأة
+4264|romper, disolverse|rompre, se disperser|ينفصل
+4265|traer de vuelta|ramener|يعيده معه
+4266|acumularse|s'accroître|يتزايد
+4267|arder por completo|brûler entièrement|يحترق تماما
+4268|exigir|réclamer|يطالب بـ
+4269|suspender, cancelar|annuler|يلغي الموعد
+4270|recurrir a|faire appel à|يدعو شخصا للمساعدة
+4271|calmarse|se calmer|يهدأ
+4272|atender|s'occuper de|يعتني بـ
+4273|seguir adelante|continuer|يواصل العمل
+4274|realizar|effectuer|يقوم بتنفيذ
+4275|ponerse de moda, pillar|prendre, piger|ينتشر، يفهم
+4276|alcanzar|rattraper quelqu'un|يدرك من سبقه
+4277|registrarse al llegar|s'enregistrer à l'arrivée|يسجل الدخول بالفندق
+4278|dejar el hotel, mirar|quitter l'hôtel, vérifier|يغادر، يتفحص
+4279|animarse|se réjouir, égayer|يبتهج
+4280|aclarar, recoger|éclaircir, ranger|يجلي، يرتب
+4281|toparse|tomber sur|يعثر صدفة
+4282|venir también, progresar|venir avec, avancer|يأتي مع، يتقدم
+4283|regresar|revenir|يعود
+4284|contraer (enfermedad)|attraper une maladie|يصاب بمرض
+4285|salir a la luz|paraître|يصدر
+4286|ocurrírsele|trouver une idée|يبتكر حلا
+4287|contar con|compter sur|يثق بدعمه
+4288|recortar gastos|réduire les dépenses|يقلص النفقات
+4289|cortar|couper|يقطع
+4290|ocuparse de|traiter|يتعامل مع
+4291|depender de|dépendre de|يرتهن بـ
+4292|extinguirse|disparaître|يندثر
+4293|suprimir|supprimer|يتخلص من العادة
+4294|prescindir|se passer de|يستغني عن
+4295|redactar|rédiger|يحرر الوثيقة
+4296|disfrazarse, arreglarse|se déguiser, se mettre sur son 31|يتأنق
+4297|dejarse caer|passer à l'improviste|يزور دون موعد
+4298|abandonar los estudios|abandonner ses études|يترك الدراسة
+4299|terminar en|se retrouver|يؤول به الحال
+4300|desmoronarse|tomber en morceaux|يتفكك
+4301|rezagarse|prendre du retard|يتخلف
+4302|enamorarse, caer en la trampa|tomber amoureux, se laisser avoir|يقع في حبه
+4303|frustrarse (plan)|tomber à l'eau|يفشل المشروع
+4304|descifrar|comprendre, résoudre|يكتشف الحل
+4305|rellenar|remplir|يملأ الفراغ
+4306|cumplimentar|remplir un formulaire|يعبئ الاستمارة
+4307|averiguar|découvrir, apprendre|يعرف الحقيقة
+4308|llevarse bien con|s'entendre avec|يتفق مع
+4309|escaparse|s'échapper|يفر
+4310|volver|rentrer|يرجع
+4311|ir tirando|s'en tirer|يتدبر حاله
+4312|ponerse a|se mettre à|يشرع بجد
+4313|reponerse|se remettre|يتجاوز المحنة
+4314|levantarse|se lever|ينهض
+4315|regalar, delatar|donner, trahir|يتبرع، يفضح
+4316|ceder|céder|يستسلم للضغط
+4317|repartir|distribuer|يوزع على الجميع
+4318|seguir adelante|aller de l'avant|يباشر
+4319|estar de acuerdo con|suivre l'avis de|يوافق مجاراة
+4320|regresar|retourner|يرجع إلى
+4321|explotar, sonar, estropearse|exploser, sonner, se gâter|ينفجر، يرن، يفسد
+4322|continuar|poursuivre|يستمر
+4323|repasar|revoir|يعيد النظر
+4324|pasar por, examinar|traverser, examiner|يمر بتجربة
+4325|crecer|grandir|يكبر
+4326|entregar|remettre un travail|يسلم الواجب
+4327|repartir|distribuer des feuilles|يوزع الأوراق
+4328|esperar, agarrarse|patienter, s'accrocher|انتظر، تمسك
+4329|pasar el rato|traîner avec des amis|يقضي الوقت
+4330|aguardar|attendre|يتمهل
+4331|retrasar, atracar|retarder, braquer|يعطل، يسطو
+4332|no parar de|continuer à|يواظب على
+4333|seguir el ritmo|suivre le rythme|يجاري
+4334|derribar|abattre|يهدم بالضرب
+4335|decepcionar|laisser tomber|يخذل
+4336|menospreciar|mépriser|يحتقر
+4337|esperar con ilusión|avoir hâte de|يتطلع إلى
+4338|indagar|se pencher sur|يبحث في الأمر
+4339|estar atento|prendre garde|انتبه
+4340|buscar (diccionario)|chercher (dictionnaire)|يبحث عن كلمة
+4341|admirar|admirer|يتخذه قدوة
+4342|distinguir, entender|distinguer|يتبين
+4343|inventar, reconciliarse|inventer, se réconcilier|يختلق، يتصالح
+4344|compensar|se rattraper|يعوض عما فات
+4345|instalarse|emménager|ينتقل للسكن
+4346|pasar página|passer à autre chose|يمضي إلى الأمام
+4347|fallecer|s'éteindre|يتوفى
+4348|desmayarse|s'évanouir|يغشى عليه
+4349|devolver el dinero|rembourser|يرد المال
+4350|escoger|choisir parmi|ينتقي
+4351|señalar|faire remarquer|ينبه إلى
+4352|demoler|raser un bâtiment|يهدم المبنى
+4353|guardar|ranger à sa place|يضعه في مكانه
+4354|posponer|remettre à plus tard|يماطل
+4355|ponerse|mettre, enfiler|يرتدي
+4356|apagar (fuego)|éteindre un feu|يطفئ الحريق
+4357|aguantar|supporter|يتحمل
+4358|confiar en|compter sur|يتكل على
+4359|descartar|exclure une possibilité|يستبعد الاحتمال
+4360|fugarse|s'enfuir|يهرب
+4361|encontrarse por casualidad|croiser par hasard|يلتقيه صدفة
+4362|quedarse sin|manquer de|ينفد لديه
+4363|atropellar|écraser|يدهس
+4364|despedir a alguien|accompagner au départ|يودع المسافر
+4365|agotarse (ventas)|être en rupture de stock|تنفد الكمية
+4366|partir|se mettre en route|ينطلق
+4367|emprender, proponerse|partir, se donner pour but|يهدف ويشرع
+4368|montar, establecer|mettre en place|يقيم مشروعا
+4369|sentar cabeza|se ranger|يستقر في حياته
+4370|presumir|frimer|يتباهى
+4371|presentarse|se pointer|يحضر
+4372|clausurar|fermer boutique|يغلق المنشأة
+4373|apuntarse|s'inscrire à|يشترك في
+4374|sentarse|s'asseoir|يجلس
+4375|solucionar|régler|يسوي الأمر
+4376|hablar más alto|parler plus fort|يرفع صوته
+4377|apoyar, estar listo|soutenir, se tenir prêt|يقف إلى جانبه
+4378|significar, defender|signifier, défendre|يرمز إلى
+4379|destacarse|se démarquer|يتميز عن غيره
+4380|salir en defensa|prendre la défense de|يدافع عن
+4381|dimitir|démissionner|يتنحى
+4382|parecerse a|tenir de|يشبه أحد والديه
+4383|desmontar|démonter|يفك القطع
+4384|quitar, llevarse|emporter, enlever|يأخذ بعيدا
+4385|recuperar, retractarse|reprendre|يسترد
+4386|asimilar, engañar, acoger|assimiler, duper, accueillir|يفهم، يخدع، يؤوي
+4387|despegar, quitarse|décoller, ôter|تقلع، يخلع
+4388|asumir|assumer|يتولى المسؤولية
+4389|tomar el control|reprendre les rênes|يستلم الإدارة
+4390|tomar parte|prendre part|يشارك في
+4391|empezar (afición), ocupar|se mettre à, occuper|يبدأ هواية، يشغل حيزا
+4392|echar abajo|démolir|يقوض البناء
+4393|meditarlo|réfléchir à|يتروى
+4394|tirar a la basura|jeter|يرمي
+4395|probarse|essayer un vêtement|يقيس الملابس
+4396|poner a prueba|tester|يجرب
+4397|rechazar, bajar volumen|refuser, baisser|يرفض، يخفض الصوت
+4398|convertirse en|se transformer en|يصير
+4399|apagar|couper, éteindre|يطفئ الجهاز
+4400|encender|allumer, mettre en marche|يشغل الجهاز
+4401|resultar ser|s'avérer|يتبين أنه
+4402|aparecer, subir volumen|arriver, monter le son|يظهر، يرفع الصوت
+4403|gastar del todo|utiliser entièrement|يستهلك كامل الكمية
+4404|calentar|s'échauffer, réchauffer|يسخن
+4405|desgastar|user|يبلي
+4406|resolver, entrenar|résoudre, faire du sport|يحل، يتمرن
+4407|apuntar|noter par écrit|يكتب للتذكر

@@ -1,0 +1,252 @@
+4408|año académico|année universitaire|العام الدراسي
+4409|edad adulta|âge adulte|سن الرشد
+4410|publicidad (sector)|publicité (métier)|صناعة الإعلان
+4411|asequible|abordable|معقول السعر
+4412|aerolínea|compagnie aérienne|شركة طيران
+4413|alergia|allergie|حساسية
+4414|diversión|amusement|تسلية
+4415|derechos de los animales|droits des animaux|حقوق الحيوان
+4416|aprendizaje de oficio|apprentissage|التلمذة المهنية
+4417|acuario|aquarium|حوض السمك
+4418|arqueología|archéologie|علم الآثار
+4419|inteligencia artificial|intelligence artificielle|الذكاء الاصطناعي
+4420|asilo|asile|اللجوء
+4421|subasta|vente aux enchères|مزاد
+4422|avalancha|avalanche|انهيار ثلجي
+4423|soltero, licenciado|célibataire, licencié|أعزب
+4424|bancarrota|faillite|إفلاس
+4425|ganga, regatear|bonne affaire|صفقة رابحة
+4426|biografía|biographie|سيرة حياة
+4427|biología|biologie|علم الأحياء
+4428|natalidad|natalité|نسبة الولادات
+4429|apagón|panne de courant|انقطاع الكهرباء
+4430|bloguero|blogueur|مدون
+4431|internado|internat|مدرسة داخلية
+4432|acoso escolar|harcèlement scolaire|التنمر
+4433|ladrón de casas|cambrioleur|لص المنازل
+4434|ciudad capital|capitale|العاصمة
+4435|dióxido de carbono|dioxyde de carbone|ثاني أكسيد الكربون
+4436|trayectoria profesional|parcours professionnel|المسار المهني
+4437|ganado vacuno|bovins|الأبقار
+4438|famoso|célébrité|شخص مشهور
+4439|ceremonia|cérémonie|مراسم
+4440|certificado|certificat|شهادة
+4441|enfermedad crónica|maladie chronique|مرض مزمن
+4442|ciudadanía|citoyenneté|المواطنة
+4443|clínica|clinique|عيادة
+4444|desplazamiento diario|trajets quotidiens|التنقل للعمل
+4445|compost|compost|سماد عضوي
+4446|contaminación|contamination|تلوث بالمواد
+4447|cosméticos|cosmétiques|مستحضرات التجميل
+4448|orientador|conseiller|مرشد نفسي
+4449|sala del tribunal|salle d'audience|قاعة المحكمة
+4450|artesano|artisan|حرفي
+4451|ciberdelito|cybercriminalité|الجريمة الإلكترونية
+4452|rutina diaria|routine quotidienne|الروتين اليومي
+4453|base de datos|base de données|قاعدة بيانات
+4454|deshidratación|déshydratation|الجفاف الجسدي
+4455|dental|dentaire|متعلق بالأسنان
+4456|depresión|dépression|اكتئاب
+4457|país en desarrollo|pays en développement|دولة نامية
+4458|diabetes|diabète|داء السكري
+4459|divorcio|divorce|طلاق
+4460|documental|documentaire|فيلم وثائقي
+4461|ecología|écologie|علم البيئة
+4462|electricidad|électricité|الكهرباء
+4463|emigrar|émigrer|يغترب
+4464|especie amenazada|espèce menacée|نوع مهدد
+4465|estudiante de intercambio|étudiant d'échange|طالب تبادل
+4466|extraescolar|extrascolaire|خارج المنهج
+4467|planificación familiar|planification familiale|تنظيم الأسرة
+4468|bellas artes|beaux-arts|الفنون الجميلة
+4469|pesca|pêche|صيد السمك
+4470|popular, tradicional|populaire, folklorique|شعبي تراثي
+4471|extranjero|étranger|أجنبي
+4472|trabajo independiente|en free-lance|عمل حر
+4473|combustible|carburant|وقود
+4474|recaudación de fondos|collecte de fonds|جمع التبرعات
+4475|artilugio|gadget|أداة ذكية
+4476|año sabático|année sabbatique|سنة التوقف الدراسي
+4477|genético|génétique|وراثي
+4478|geografía|géographie|الجغرافيا
+4479|cuidado de la salud|soins médicaux|العناية الطبية
+4480|sin hogar|sans-abri|بلا مأوى
+4481|deberes|devoirs|الواجب المنزلي
+4482|vivienda|logement|الإسكان
+4483|humanidad|humanité|البشرية
+4484|tipo de interés|taux d'intérêt|سعر الفائدة
+4485|prácticas|stage|تدريب عملي
+4486|periodismo|journalisme|الصحافة
+4487|jardín de infancia|jardin d'enfants|روضة الأطفال
+4488|laboratorio|laboratoire|مختبر
+4489|ordenador portátil|ordinateur portable|حاسوب محمول
+4490|localidad|localité|ناحية
+4491|lotería|loterie|يانصيب
+4492|maratón|marathon|ماراثون
+4493|mercadotecnia|marketing|التسويق
+4494|alcalde|maire|رئيس البلدية
+4495|afiliación como socio|adhésion|العضوية
+4496|mentor|mentor|موجه
+4497|teléfono móvil|téléphone portable|هاتف محمول
+4498|monumento|monument|نصب تذكاري
+4499|desastre natural|catastrophe naturelle|كارثة طبيعية
+4500|huérfano|orphelin|يتيم
+4501|ozono|ozone|أوزون
+4502|médico|médecin|طبيب
+4503|peregrinación|pèlerinage|رحلة الحج
+4504|receta médica|ordonnance|وصفة طبية
+4505|propaganda|propagande|دعاية سياسية
+4506|protesta|manifestation|احتجاج
+4507|día festivo|jour férié|عطلة رسمية
+4508|editorial (empresa)|éditeur|ناشر
+4509|cuarentena|quarantaine|حجر صحي
+4510|radiación|radiation|إشعاع
+4511|selva tropical|forêt tropicale|غابة مطيرة
+4512|referéndum|référendum|استفتاء
+4513|teléfono inteligente|smartphone|هاتف ذكي
+4514|solar|solaire|شمسي
+4515|patrocinador|sponsor|راع ممول
+4516|temario|programme de cours|مقرر دراسي
+4517|adolescente|jeune de 13 à 19 ans|مراهق يافع
+4518|terrorismo|terrorisme|الإرهاب
+4519|robo|vol|سرقة
+4520|trasplante|transplantation|زراعة عضو
+4521|precio de entrada|droit d'entrée|رسم الدخول
+4522|contaminación del aire|pollution de l'air|تلوث الهواء
+4523|algoritmo|algorithme|خوارزمية
+4524|energía alternativa|énergie alternative|طاقة بديلة
+4525|antropología|anthropologie|علم الإنسان
+4526|antigüedad (objeto)|antiquité (objet)|تحفة قديمة
+4527|archivo histórico|archives|أرشيف
+4528|artefacto histórico|artéfact|قطعة أثرية
+4529|astronomía|astronomie|علم الفلك
+4530|atletismo|athlétisme|ألعاب القوى
+4531|atractivo turístico|attraction|عامل جذب
+4532|mochilear|voyage sac au dos|السفر بحقيبة الظهر
+4533|bacterias|bactéries|بكتيريا
+4534|biodiésel|biodiesel|ديزل حيوي
+4535|avistamiento de aves|observation des oiseaux|مراقبة الطيور
+4536|botánica|botanique|علم النبات
+4537|hacer lluvia de ideas|faire un remue-méninges|يعصف ذهنيا
+4538|locutor|diffuseur|مذيع
+4539|folleto|brochure|كتيب دعائي
+4540|zona de acampada|terrain de camping|مخيم
+4541|impuesto al carbono|taxe carbone|ضريبة الكربون
+4542|coche compartido|covoiturage|مشاركة السيارة
+4543|servicio de catering|service traiteur|تموين الحفلات
+4544|ciencia ciudadana|science participative|علم المواطن
+4545|erosión costera|érosion côtière|تآكل السواحل
+4546|colonización|colonisation|استعمار
+4547|centro cívico|centre communautaire|مركز اجتماعي
+4548|obligatorio|obligatoire|إجباري
+4549|conservacionista|défenseur de la nature|ناشط في حماية الطبيعة
+4550|consulta médica|consultation|استشارة
+4551|cooperativa|coopérative|تعاونية
+4552|derechos de autor|droit d'auteur|حقوق النشر
+4553|micromecenazgo|financement participatif|التمويل الجماعي
+4554|patrimonio cultural|patrimoine culturel|التراث الثقافي
+4555|agente de aduanas|douanier|موظف الجمارك
+4556|carril bici|piste cyclable|مسار الدراجات
+4557|protección de datos|protection des données|حماية البيانات
+4558|decimal|décimal|عشري
+4559|detención, castigo|détention, retenue|احتجاز
+4560|alfabetización digital|culture numérique|الثقافة الرقمية
+4561|residencia estudiantil|dortoir|سكن جامعي
+4562|descargar|télécharger|ينزل ملفا
+4563|dron|drone|طائرة مسيرة
+4564|dislexia|dyslexie|عسر القراءة
+4565|comercio electrónico|commerce en ligne|التجارة الإلكترونية
+4566|ecológico|écologique|صديق للبيئة
+4567|vehículo eléctrico|véhicule électrique|سيارة كهربائية
+4568|embajada|ambassade|سفارة
+4569|enciclopedia|encyclopédie|موسوعة
+4570|ingeniería|ingénierie|الهندسة
+4571|examen de ingreso|examen d'entrée|امتحان القبول
+4572|ecuador|équateur|خط الاستواء
+4573|ética|éthique (discipline)|علم الأخلاق
+4574|excursión|excursion|نزهة
+4575|exótico|exotique|غريب من بلاد بعيدة
+4576|comida rápida|restauration rapide|وجبات سريعة
+4577|transbordador|ferry|عبارة
+4578|fibra|fibre|ألياف
+4579|forma física|forme physique|اللياقة البدنية
+4580|auxiliar de vuelo|agent de bord|مضيف طيران
+4581|cadena alimentaria|chaîne alimentaire|السلسلة الغذائية
+4582|forense|médico-légal|جنائي
+4583|frontera|frontière, confins|تخوم
+4584|galaxia|galaxie|مجرة
+4585|prenda de vestir|vêtement|قطعة ملابس
+4586|gen|gène|مورثة
+4587|gravedad|gravité|الجاذبية
+4588|guía de viaje|guide touristique (livre)|دليل سياحي
+4589|gimnasia|gymnastique|الجمباز
+4590|herbal|à base de plantes|عشبي
+4591|senderismo|randonnée|المشي الجبلي
+4592|historiador|historien|مؤرخ
+4593|albergue|auberge de jeunesse|نزل الشباب
+4594|humedad|humidité|رطوبة
+4595|hidroeléctrico|hydroélectrique|كهرومائي
+4596|sistema inmunitario|système immunitaire|جهاز المناعة
+4597|indígena|indigène|أصلي من السكان
+4598|instructor|instructeur|مدرب
+4599|aislamiento térmico|isolation|العزل
+4600|intérprete|interprète|مترجم فوري
+4601|itinerario|itinéraire|خط سير الرحلة
+4602|desfase horario|décalage horaire|اضطراب فرق التوقيت
+4603|discurso principal|discours d'ouverture|الخطاب الرئيسي
+4604|casero|propriétaire bailleur|مالك العقار
+4605|tasa de alfabetización|taux d'alphabétisation|معدل الإلمام بالقراءة
+4606|longitud geográfica|longitude|خط الطول
+4607|manuscrito|manuscrit|مخطوطة
+4608|transporte masivo|transport de masse|النقل الجماعي
+4609|mecánico|mécanicien|ميكانيكي
+4610|microscopio|microscope|مجهر
+4611|mineral|minéral|معدن
+4612|monzón|mousson|رياح موسمية
+4613|niñera interna|nounou|مربية
+4614|navegación|navigation|الملاحة
+4615|boletín informativo|lettre d'information|نشرة إخبارية
+4616|nómada|nomade|بدوي مترحل
+4617|agricultura ecológica|agriculture biologique|الزراعة العضوية
+4618|pandemia|pandémie|جائحة
+4619|petróleo|pétrole|نفط
+4620|farmacéutico|pharmaceutique|دوائي
+4621|fotosíntesis|photosynthèse|التمثيل الضوئي
+4622|residuos plásticos|déchets plastiques|مخلفات بلاستيكية
+4623|aves de corral|volaille|دواجن
+4624|precipitación|précipitations|هطول
+4625|prehistórico|préhistorique|ما قبل التاريخ
+4626|prototipo|prototype|نموذج أولي
+4627|materia prima|matière première|مادة خام
+4628|receta de cocina|recette|وصفة طبخ
+4629|arrecife|récif|شعاب
+4630|residencia|résidence|محل الإقامة
+4631|complejo turístico|station de vacances|منتجع
+4632|minorista|détaillant|تاجر تجزئة
+4633|robot|robot|روبوت
+4634|safari|safari|سفاري
+4635|escultura|sculpture|منحوتة
+4636|envío|expédition de colis|شحن
+4637|turismo de visita|visite touristique|زيارة المعالم
+4638|perfil urbano|ligne d'horizon urbaine|أفق المدينة
+4639|recuerdo|souvenir (objet)|تذكار
+4640|nave espacial|vaisseau spatial|مركبة فضائية
+4641|aspersor|arroseur automatique|مرش المياه
+4642|protector solar|écran solaire|كريم الشمس
+4643|cirugía|chirurgie|جراحة
+4644|arancel|tarif douanier|تعرفة جمركية
+4645|telescopio|télescope|تلسكوب
+4646|mareal|marémoteur, de marée|مدي جزري
+4647|madera de construcción|bois d'œuvre|خشب البناء
+4648|marca registrada|marque déposée|علامة مسجلة
+4649|atasco|embouteillage|زحمة مرور
+4650|transmisión|transmission|انتقال الإرسال
+4651|profesor particular|professeur particulier|مدرس خصوصي
+4652|tifón|typhon|إعصار مداري
+4653|expansión urbana|étalement urbain|الزحف العمراني
+4654|vegetación|végétation|غطاء نباتي
+4655|visado|visa|تأشيرة
+4656|volcán|volcan|بركان
+4657|catarata|chute d'eau|مسقط مائي
+4658|aerogenerador|éolienne|توربين رياح
+4659|reserva natural|réserve naturelle|محمية طبيعية

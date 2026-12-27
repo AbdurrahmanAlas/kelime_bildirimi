@@ -1,0 +1,108 @@
+2320|abandonar|abandonner|يهجر
+2321|abundancia|abondance|وفرة
+2322|acceso|accès|إمكانية الوصول
+2323|ajustar|ajuster|يضبط
+2324|administrar|administrer|يدير شؤون
+2325|pretender|viser|يهدف
+2326|analizar|analyser|يحلل
+2327|antiguo|ancien|قديم جدا
+2328|surgir|survenir|ينشأ
+2329|organizar|arranger|يرتب
+2330|aspecto|aspect|ناحية
+2331|asistir|assister|يعين
+2332|intento|tentative|محاولة
+2333|categoría|catégorie|فئة
+2334|coincidir|coïncider|يتزامن
+2335|comprometerse, cometer|s'engager, commettre|يلتزم، يرتكب
+2336|comunicarse|communiquer|يتواصل
+2337|competir|concourir|ينافس
+2338|componente|composant|مكون
+2339|concepto|concept|مفهوم
+2340|concluir|conclure|ينهي، يخلص
+2341|consistir|consister|يتكون
+2342|consultar|consulter|يستشير
+2343|contacto|contact|اتصال
+2344|contexto|contexte|سياق
+2345|contrato|contrat|عقد
+2346|contrario|contraire|مخالف
+2347|contribuir|contribuer|يسهم
+2348|controversia|controverse|جدل
+2349|convención|convention|اتفاقية
+2350|coordinar|coordonner|ينسق
+2351|núcleo|cœur|لب
+2352|corresponder|correspondre|يطابق، يراسل
+2353|criterios|critères|معايير
+2354|ciclo|cycle|دورة
+2355|negar|nier|ينكر
+2356|depender|dépendre|يعتمد
+2357|dispositivo|dispositif|جهاز
+2358|diferir|différer|يختلف
+2359|dimensión|dimension|بعد
+2360|discriminar|discriminer|يميز عنصريا
+2361|mostrar|afficher|يعرض
+2362|dominante|dominant|مهيمن
+2363|borrador|brouillon|مسودة
+2364|espectacular|spectaculaire|مذهل
+2365|editar|éditer|يحرر
+2366|elemento|élément|عنصر أساسي
+2367|étnico|ethnique|عرقي
+2368|finalmente|finalement|في آخر الأمر
+2369|evolución|évolution|التطور
+2370|ejecutar|exécuter|ينفذ
+2371|exhibir|exposer|يعرض للجمهور
+2372|cuota|frais|رسم
+2373|archivo|dossier|ملف
+2374|finanzas|financement|تمويل
+2375|formato|format|صيغة
+2376|fórmula|formule|معادلة
+2377|fundación|fondation|مؤسسة خيرية، أساس
+2378|función|fonction|وظيفة
+2379|global|mondial|عالمي
+2380|directriz|ligne directrice|إرشادات
+2381|destacar|souligner|يبرز
+2382|índice|indice|فهرس، مؤشر
+2383|inicial|initial|أولي
+2384|iniciar|initier|يستهل
+2385|herir|blesser|يجرح
+2386|entrada de datos|intrant, saisie|مدخلات
+2387|inspeccionar|inspecter|يفتش
+2388|abuso|abus|إساءة استخدام
+2389|académico|universitaire|أكاديمي
+2390|adicción|dépendance (addiction)|إدمان
+2391|anunciar|faire de la publicité|يعلن عن
+2392|población envejecida|population vieillissante|شيخوخة السكان
+2393|alcohol|alcool|كحول
+2394|antepasado|ancêtre|سلف جد
+2395|electrodoméstico|appareil ménager|جهاز منزلي
+2396|artificial|artificiel|اصطناعي
+2397|atleta|athlète|رياضي
+2398|asistencia a clase|assiduité|المواظبة
+2399|automatización|automatisation|الأتمتة
+2400|tasa de natalidad|taux de natalité|معدل المواليد
+2401|aburrimiento|ennui|ملل
+2402|campus|campus|الحرم الجامعي
+2403|copiar en un examen|tricher|يغش
+2404|cuidado infantil|garde d'enfants|رعاية الأطفال
+2405|civilización|civilisation|حضارة
+2406|línea de costa|côte|الساحل
+2407|colonia|colonie|مستعمرة
+2408|servicio comunitario|travail d'intérêt général|خدمة المجتمع
+2409|competidor|concurrent|منافس
+2410|reclamación|plainte|شكوى
+2411|contaminar|contaminer|يلوث
+2412|consejo municipal|conseil municipal|مجلس بلدي
+2413|creatividad|créativité|الإبداع
+2414|moneda|devise|عملة
+2415|aduana, costumbres|douane, coutumes|جمارك، عادات
+2416|reducir, talar|réduire, abattre|يقلل، يقطع
+2417|lácteos|produits laitiers|منتجات الألبان
+2418|densidad|densité|كثافة
+2419|dependencia|dépendance|تبعية
+2420|depósito|dépôt|وديعة
+2421|desierto|désert|صحراء
+2422|desastre|désastre|مصيبة كبرى
+2423|disciplina|discipline|انضباط
+2424|discriminación|discrimination|تمييز عنصري
+2425|enseñanza a distancia|enseignement à distance|التعليم عن بعد
+2426|donación|don|تبرع
+2427|ganancias|gains|مكاسب

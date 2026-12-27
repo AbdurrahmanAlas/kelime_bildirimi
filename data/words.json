@@ -20268,1513 +20268,2269 @@
   "tr": "terk etmek",
   "en": "abandon",
   "de": "aufgeben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "abandonar",
+  "fr": "abandonner",
+  "ar": "يهجر"
  },
  {
   "tr": "bolluk",
   "en": "abundance",
   "de": "Fülle",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "abundancia",
+  "fr": "abondance",
+  "ar": "وفرة"
  },
  {
   "tr": "erişim, ulaşım",
   "en": "access",
   "de": "Zugang",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "acceso",
+  "fr": "accès",
+  "ar": "إمكانية الوصول"
  },
  {
   "tr": "ayarlamak, uyum sağlamak",
   "en": "adjust",
   "de": "anpassen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ajustar",
+  "fr": "ajuster",
+  "ar": "يضبط"
  },
  {
   "tr": "yönetmek, uygulamak",
   "en": "administer",
   "de": "verwalten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "administrar",
+  "fr": "administrer",
+  "ar": "يدير شؤون"
  },
  {
   "tr": "amaçlamak",
   "en": "aim",
   "de": "zielen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pretender",
+  "fr": "viser",
+  "ar": "يهدف"
  },
  {
   "tr": "çözümlemek",
   "en": "analyse",
   "de": "analysieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "analizar",
+  "fr": "analyser",
+  "ar": "يحلل"
  },
  {
   "tr": "antik, çok eski",
   "en": "ancient",
   "de": "antik",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "antiguo",
+  "fr": "ancien",
+  "ar": "قديم جدا"
  },
  {
   "tr": "ortaya çıkmak",
   "en": "arise",
   "de": "entstehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "surgir",
+  "fr": "survenir",
+  "ar": "ينشأ"
  },
  {
   "tr": "düzenlemek",
   "en": "arrange",
   "de": "arrangieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "organizar",
+  "fr": "arranger",
+  "ar": "يرتب"
  },
  {
   "tr": "yön, boyut",
   "en": "aspect",
   "de": "Aspekt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aspecto",
+  "fr": "aspect",
+  "ar": "ناحية"
  },
  {
   "tr": "yardım etmek",
   "en": "assist",
   "de": "unterstützen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "asistir",
+  "fr": "assister",
+  "ar": "يعين"
  },
  {
   "tr": "girişim, denemek",
   "en": "attempt",
   "de": "Versuch",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "intento",
+  "fr": "tentative",
+  "ar": "محاولة"
  },
  {
   "tr": "kategori",
   "en": "category",
   "de": "Kategorie",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "categoría",
+  "fr": "catégorie",
+  "ar": "فئة"
  },
  {
   "tr": "aynı zamana denk gelmek",
   "en": "coincide",
   "de": "zusammenfallen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "coincidir",
+  "fr": "coïncider",
+  "ar": "يتزامن"
  },
  {
   "tr": "taahhüt etmek, işlemek",
   "en": "commit",
   "de": "sich verpflichten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "comprometerse, cometer",
+  "fr": "s'engager, commettre",
+  "ar": "يلتزم، يرتكب"
  },
  {
   "tr": "iletişim kurmak",
   "en": "communicate",
   "de": "kommunizieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "comunicarse",
+  "fr": "communiquer",
+  "ar": "يتواصل"
  },
  {
   "tr": "rekabet etmek",
   "en": "compete",
   "de": "konkurrieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "competir",
+  "fr": "concourir",
+  "ar": "ينافس"
  },
  {
   "tr": "bileşen",
   "en": "component",
   "de": "Bestandteil",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "componente",
+  "fr": "composant",
+  "ar": "مكون"
  },
  {
   "tr": "kavram",
   "en": "concept",
   "de": "Konzept",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "concepto",
+  "fr": "concept",
+  "ar": "مفهوم"
  },
  {
   "tr": "sonuçlandırmak, vardığı sonuç",
   "en": "conclude",
   "de": "schließen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "concluir",
+  "fr": "conclure",
+  "ar": "ينهي، يخلص"
  },
  {
   "tr": "oluşmak",
   "en": "consist",
   "de": "bestehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "consistir",
+  "fr": "consister",
+  "ar": "يتكون"
  },
  {
   "tr": "danışmak",
   "en": "consult",
   "de": "konsultieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "consultar",
+  "fr": "consulter",
+  "ar": "يستشير"
  },
  {
   "tr": "temas, iletişim",
   "en": "contact",
   "de": "Kontakt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contacto",
+  "fr": "contact",
+  "ar": "اتصال"
  },
  {
   "tr": "bağlam",
   "en": "context",
   "de": "Kontext",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contexto",
+  "fr": "contexte",
+  "ar": "سياق"
  },
  {
   "tr": "sözleşme",
   "en": "contract",
   "de": "Vertrag",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contrato",
+  "fr": "contrat",
+  "ar": "عقد"
  },
  {
   "tr": "aksine, zıt",
   "en": "contrary",
   "de": "gegenteilig",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contrario",
+  "fr": "contraire",
+  "ar": "مخالف"
  },
  {
   "tr": "katkıda bulunmak",
   "en": "contribute",
   "de": "beitragen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contribuir",
+  "fr": "contribuer",
+  "ar": "يسهم"
  },
  {
   "tr": "tartışma, çekişme",
   "en": "controversy",
   "de": "Kontroverse",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "controversia",
+  "fr": "controverse",
+  "ar": "جدل"
  },
  {
   "tr": "gelenek, sözleşme",
   "en": "convention",
   "de": "Konvention",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "convención",
+  "fr": "convention",
+  "ar": "اتفاقية"
  },
  {
   "tr": "koordine etmek",
   "en": "coordinate",
   "de": "koordinieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "coordinar",
+  "fr": "coordonner",
+  "ar": "ينسق"
  },
  {
   "tr": "çekirdek, öz",
   "en": "core",
   "de": "Kern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "núcleo",
+  "fr": "cœur",
+  "ar": "لب"
  },
  {
   "tr": "karşılık gelmek, yazışmak",
   "en": "correspond",
   "de": "entsprechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "corresponder",
+  "fr": "correspondre",
+  "ar": "يطابق، يراسل"
  },
  {
   "tr": "ölçütler",
   "en": "criteria",
   "de": "Kriterien",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "criterios",
+  "fr": "critères",
+  "ar": "معايير"
  },
  {
   "tr": "döngü",
   "en": "cycle",
   "de": "Zyklus",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ciclo",
+  "fr": "cycle",
+  "ar": "دورة"
  },
  {
   "tr": "inkâr etmek",
   "en": "deny",
   "de": "leugnen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "negar",
+  "fr": "nier",
+  "ar": "ينكر"
  },
  {
   "tr": "bağlı olmak",
   "en": "depend",
   "de": "abhängen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "depender",
+  "fr": "dépendre",
+  "ar": "يعتمد"
  },
  {
   "tr": "aygıt",
   "en": "device",
   "de": "Gerät",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dispositivo",
+  "fr": "dispositif",
+  "ar": "جهاز"
  },
  {
   "tr": "farklı olmak",
   "en": "differ",
   "de": "sich unterscheiden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "diferir",
+  "fr": "différer",
+  "ar": "يختلف"
  },
  {
   "tr": "boyut",
   "en": "dimension",
   "de": "Dimension",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dimensión",
+  "fr": "dimension",
+  "ar": "بعد"
  },
  {
   "tr": "ayrım yapmak",
   "en": "discriminate",
   "de": "diskriminieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "discriminar",
+  "fr": "discriminer",
+  "ar": "يميز عنصريا"
  },
  {
   "tr": "sergilemek, göstermek",
   "en": "display",
   "de": "ausstellen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mostrar",
+  "fr": "afficher",
+  "ar": "يعرض"
  },
  {
   "tr": "baskın",
   "en": "dominant",
   "de": "dominant",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dominante",
+  "fr": "dominant",
+  "ar": "مهيمن"
  },
  {
   "tr": "taslak",
   "en": "draft",
   "de": "Entwurf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "borrador",
+  "fr": "brouillon",
+  "ar": "مسودة"
  },
  {
   "tr": "çarpıcı",
   "en": "dramatic",
   "de": "dramatisch",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "espectacular",
+  "fr": "spectaculaire",
+  "ar": "مذهل"
  },
  {
   "tr": "düzenlemek",
   "en": "edit",
   "de": "bearbeiten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "editar",
+  "fr": "éditer",
+  "ar": "يحرر"
  },
  {
   "tr": "öğe, unsur",
   "en": "element",
   "de": "Element",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "elemento",
+  "fr": "élément",
+  "ar": "عنصر أساسي"
  },
  {
   "tr": "etnik",
   "en": "ethnic",
   "de": "ethnisch",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "étnico",
+  "fr": "ethnique",
+  "ar": "عرقي"
  },
  {
   "tr": "sonunda",
   "en": "eventually",
   "de": "schließlich",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "finalmente",
+  "fr": "finalement",
+  "ar": "في آخر الأمر"
  },
  {
   "tr": "evrim",
   "en": "evolution",
   "de": "Evolution",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "evolución",
+  "fr": "évolution",
+  "ar": "التطور"
  },
  {
   "tr": "yürütmek, uygulamak",
   "en": "execute",
   "de": "ausführen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ejecutar",
+  "fr": "exécuter",
+  "ar": "ينفذ"
  },
  {
   "tr": "sergilemek",
   "en": "exhibit",
   "de": "ausstellen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "exhibir",
+  "fr": "exposer",
+  "ar": "يعرض للجمهور"
  },
  {
   "tr": "ücret",
   "en": "fee",
   "de": "Gebühr",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cuota",
+  "fr": "frais",
+  "ar": "رسم"
  },
  {
   "tr": "dosya",
   "en": "file",
   "de": "Datei",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "archivo",
+  "fr": "dossier",
+  "ar": "ملف"
  },
  {
   "tr": "finansman",
   "en": "finance",
   "de": "Finanzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "finanzas",
+  "fr": "financement",
+  "ar": "تمويل"
  },
  {
   "tr": "biçim",
   "en": "format",
   "de": "Format",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "formato",
+  "fr": "format",
+  "ar": "صيغة"
  },
  {
   "tr": "formül",
   "en": "formula",
   "de": "Formel",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fórmula",
+  "fr": "formule",
+  "ar": "معادلة"
  },
  {
   "tr": "temel, vakıf",
   "en": "foundation",
   "de": "Grundlage",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fundación",
+  "fr": "fondation",
+  "ar": "مؤسسة خيرية، أساس"
  },
  {
   "tr": "işlev, görev",
   "en": "function",
   "de": "Funktion",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "función",
+  "fr": "fonction",
+  "ar": "وظيفة"
  },
  {
   "tr": "küresel",
   "en": "global",
   "de": "global",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "global",
+  "fr": "mondial",
+  "ar": "عالمي"
  },
  {
   "tr": "yönerge",
   "en": "guideline",
   "de": "Richtlinie",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "directriz",
+  "fr": "ligne directrice",
+  "ar": "إرشادات"
  },
  {
   "tr": "vurgulamak",
   "en": "highlight",
   "de": "hervorheben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "destacar",
+  "fr": "souligner",
+  "ar": "يبرز"
  },
  {
   "tr": "dizin, endeks",
   "en": "index",
   "de": "Index",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "índice",
+  "fr": "indice",
+  "ar": "فهرس، مؤشر"
  },
  {
   "tr": "ilk",
   "en": "initial",
   "de": "anfänglich",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "inicial",
+  "fr": "initial",
+  "ar": "أولي"
  },
  {
   "tr": "başlatmak",
   "en": "initiate",
   "de": "einleiten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "iniciar",
+  "fr": "initier",
+  "ar": "يستهل"
  },
  {
   "tr": "yaralamak",
   "en": "injure",
   "de": "verletzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "herir",
+  "fr": "blesser",
+  "ar": "يجرح"
  },
  {
   "tr": "girdi",
   "en": "input",
   "de": "Beitrag",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "entrada de datos",
+  "fr": "intrant, saisie",
+  "ar": "مدخلات"
  },
  {
   "tr": "incelemek, denetlemek",
   "en": "inspect",
   "de": "prüfen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "inspeccionar",
+  "fr": "inspecter",
+  "ar": "يفتش"
  },
  {
   "tr": "kötüye kullanma, istismar",
   "en": "abuse",
   "de": "Missbrauch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "abuso",
+  "fr": "abus",
+  "ar": "إساءة استخدام"
  },
  {
   "tr": "akademik",
   "en": "academic",
   "de": "akademisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "académico",
+  "fr": "universitaire",
+  "ar": "أكاديمي"
  },
  {
   "tr": "bağımlılık",
   "en": "addiction",
   "de": "Sucht",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "adicción",
+  "fr": "dépendance (addiction)",
+  "ar": "إدمان"
  },
  {
   "tr": "reklam yapmak",
   "en": "advertise",
   "de": "werben",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "anunciar",
+  "fr": "faire de la publicité",
+  "ar": "يعلن عن"
  },
  {
   "tr": "yaşlanan nüfus",
   "en": "aging population",
   "de": "alternde Bevölkerung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "población envejecida",
+  "fr": "population vieillissante",
+  "ar": "شيخوخة السكان"
  },
  {
   "tr": "alkol",
   "en": "alcohol",
   "de": "Alkohol",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "alcohol",
+  "fr": "alcool",
+  "ar": "كحول"
  },
  {
   "tr": "ata",
   "en": "ancestor",
   "de": "Vorfahre",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "antepasado",
+  "fr": "ancêtre",
+  "ar": "سلف جد"
  },
  {
   "tr": "ev aleti",
   "en": "appliance",
   "de": "Haushaltsgerät",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "electrodoméstico",
+  "fr": "appareil ménager",
+  "ar": "جهاز منزلي"
  },
  {
   "tr": "yapay",
   "en": "artificial",
   "de": "künstlich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "artificial",
+  "fr": "artificiel",
+  "ar": "اصطناعي"
  },
  {
   "tr": "sporcu",
   "en": "athlete",
   "de": "Sportler",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atleta",
+  "fr": "athlète",
+  "ar": "رياضي"
  },
  {
   "tr": "devam, katılım",
   "en": "attendance",
   "de": "Anwesenheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "asistencia a clase",
+  "fr": "assiduité",
+  "ar": "المواظبة"
  },
  {
   "tr": "otomasyon",
   "en": "automation",
   "de": "Automatisierung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "automatización",
+  "fr": "automatisation",
+  "ar": "الأتمتة"
  },
  {
   "tr": "doğum oranı",
   "en": "birth rate",
   "de": "Geburtenrate",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tasa de natalidad",
+  "fr": "taux de natalité",
+  "ar": "معدل المواليد"
  },
  {
   "tr": "can sıkıntısı",
   "en": "boredom",
   "de": "Langeweile",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aburrimiento",
+  "fr": "ennui",
+  "ar": "ملل"
  },
  {
   "tr": "kampüs",
   "en": "campus",
   "de": "Campus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "campus",
+  "fr": "campus",
+  "ar": "الحرم الجامعي"
  },
  {
   "tr": "kopya çekmek",
   "en": "cheat",
   "de": "schummeln",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "copiar en un examen",
+  "fr": "tricher",
+  "ar": "يغش"
  },
  {
   "tr": "çocuk bakımı",
   "en": "childcare",
   "de": "Kinderbetreuung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cuidado infantil",
+  "fr": "garde d'enfants",
+  "ar": "رعاية الأطفال"
  },
  {
   "tr": "medeniyet",
   "en": "civilization",
   "de": "Zivilisation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "civilización",
+  "fr": "civilisation",
+  "ar": "حضارة"
  },
  {
   "tr": "kıyı şeridi",
   "en": "coastline",
   "de": "Küste",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "línea de costa",
+  "fr": "côte",
+  "ar": "الساحل"
  },
  {
   "tr": "koloni, sömürge",
   "en": "colony",
   "de": "Kolonie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "colonia",
+  "fr": "colonie",
+  "ar": "مستعمرة"
  },
  {
   "tr": "toplum hizmeti",
   "en": "community service",
   "de": "Gemeinschaftsdienst",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "servicio comunitario",
+  "fr": "travail d'intérêt général",
+  "ar": "خدمة المجتمع"
  },
  {
   "tr": "rakip",
   "en": "competitor",
   "de": "Konkurrent",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "competidor",
+  "fr": "concurrent",
+  "ar": "منافس"
  },
  {
   "tr": "şikâyet",
   "en": "complaint",
   "de": "Beschwerde",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "reclamación",
+  "fr": "plainte",
+  "ar": "شكوى"
  },
  {
   "tr": "kirletmek",
   "en": "contaminate",
   "de": "verunreinigen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contaminar",
+  "fr": "contaminer",
+  "ar": "يلوث"
  },
  {
   "tr": "belediye meclisi, konsey",
   "en": "council",
   "de": "Rat",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "consejo municipal",
+  "fr": "conseil municipal",
+  "ar": "مجلس بلدي"
  },
  {
   "tr": "yaratıcılık",
   "en": "creativity",
   "de": "Kreativität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "creatividad",
+  "fr": "créativité",
+  "ar": "الإبداع"
  },
  {
   "tr": "para birimi",
   "en": "currency",
   "de": "Währung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "moneda",
+  "fr": "devise",
+  "ar": "عملة"
  },
  {
   "tr": "gümrük, gelenekler",
   "en": "customs",
   "de": "Zoll",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aduana, costumbres",
+  "fr": "douane, coutumes",
+  "ar": "جمارك، عادات"
  },
  {
   "tr": "azaltmak, kesmek",
   "en": "cut down",
   "de": "reduzieren",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "reducir, talar",
+  "fr": "réduire, abattre",
+  "ar": "يقلل، يقطع"
  },
  {
   "tr": "süt ürünleri",
   "en": "dairy",
   "de": "Milchprodukt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lácteos",
+  "fr": "produits laitiers",
+  "ar": "منتجات الألبان"
  },
  {
   "tr": "yoğunluk",
   "en": "density",
   "de": "Dichte",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "densidad",
+  "fr": "densité",
+  "ar": "كثافة"
  },
  {
   "tr": "bağımlılık",
   "en": "dependence",
   "de": "Abhängigkeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dependencia",
+  "fr": "dépendance",
+  "ar": "تبعية"
  },
  {
   "tr": "depozito, mevduat",
   "en": "deposit",
   "de": "Kaution",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "depósito",
+  "fr": "dépôt",
+  "ar": "وديعة"
  },
  {
   "tr": "çöl",
   "en": "desert",
   "de": "Wüste",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desierto",
+  "fr": "désert",
+  "ar": "صحراء"
  },
  {
   "tr": "felaket",
   "en": "disaster",
   "de": "Katastrophe",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desastre",
+  "fr": "désastre",
+  "ar": "مصيبة كبرى"
  },
  {
   "tr": "disiplin",
   "en": "discipline",
   "de": "Disziplin",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "disciplina",
+  "fr": "discipline",
+  "ar": "انضباط"
  },
  {
   "tr": "ayrımcılık",
   "en": "discrimination",
   "de": "Diskriminierung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "discriminación",
+  "fr": "discrimination",
+  "ar": "تمييز عنصري"
  },
  {
   "tr": "uzaktan eğitim",
   "en": "distance learning",
   "de": "Fernunterricht",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "enseñanza a distancia",
+  "fr": "enseignement à distance",
+  "ar": "التعليم عن بعد"
  },
  {
   "tr": "bağış",
   "en": "donation",
   "de": "Spende",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "donación",
+  "fr": "don",
+  "ar": "تبرع"
  },
  {
   "tr": "kazanç",
   "en": "earnings",
   "de": "Einkünfte",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ganancias",
+  "fr": "gains",
+  "ar": "مكاسب"
  },
  {
   "tr": "ekonomik büyüme",
   "en": "economic growth",
   "de": "Wirtschaftswachstum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "crecimiento económico",
+  "fr": "croissance économique",
+  "ar": "النمو الاقتصادي"
  },
  {
   "tr": "acil durum",
   "en": "emergency",
   "de": "Notfall",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "emergencia",
+  "fr": "urgence",
+  "ar": "حالة طوارئ"
  },
  {
   "tr": "işveren",
   "en": "employer",
   "de": "Arbeitgeber",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "empleador",
+  "fr": "employeur",
+  "ar": "صاحب العمل"
  },
  {
   "tr": "eğlence",
   "en": "entertainment",
   "de": "Unterhaltung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "entretenimiento",
+  "fr": "divertissement",
+  "ar": "ترفيه"
  },
  {
   "tr": "girişimci",
   "en": "entrepreneur",
   "de": "Unternehmer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "emprendedor",
+  "fr": "entrepreneur",
+  "ar": "رائد أعمال"
  },
  {
   "tr": "eşitlik",
   "en": "equality",
   "de": "Gleichheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "igualdad",
+  "fr": "égalité",
+  "ar": "المساواة"
  },
  {
   "tr": "harcama",
   "en": "expenditure",
   "de": "Ausgaben",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gasto",
+  "fr": "dépense",
+  "ar": "إنفاق"
  },
  {
   "tr": "keşif",
   "en": "exploration",
   "de": "Erforschung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "exploración",
+  "fr": "exploration",
+  "ar": "استكشاف"
  },
  {
   "tr": "ihracat",
   "en": "export",
   "de": "Export",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "exportación",
+  "fr": "exportation",
+  "ar": "تصدير"
  },
  {
   "tr": "yok olma",
   "en": "extinction",
   "de": "Aussterben",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "extinción",
+  "fr": "extinction",
+  "ar": "انقراض"
  },
  {
   "tr": "bilet ücreti",
   "en": "fare",
   "de": "Fahrpreis",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tarifa del billete",
+  "fr": "prix du billet",
+  "ar": "أجرة الركوب"
  },
  {
   "tr": "gübre",
   "en": "fertilizer",
   "de": "Dünger",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fertilizante",
+  "fr": "engrais",
+  "ar": "سماد"
  },
  {
   "tr": "esnek çalışma saatleri",
   "en": "flexible hours",
   "de": "flexible Arbeitszeiten",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "horario flexible",
+  "fr": "horaires flexibles",
+  "ar": "ساعات عمل مرنة"
  },
  {
   "tr": "tahmin etmek",
   "en": "forecast",
   "de": "vorhersagen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pronosticar",
+  "fr": "prévision, prévoir",
+  "ar": "يتوقع"
  },
  {
   "tr": "fosil",
   "en": "fossil",
   "de": "Fossil",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fósil",
+  "fr": "fossile",
+  "ar": "أحفورة"
  },
  {
   "tr": "finansman",
   "en": "funding",
   "de": "Finanzierung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "financiación",
+  "fr": "financement",
+  "ar": "التمويل المالي"
  },
  {
   "tr": "cinsiyet",
   "en": "gender",
   "de": "Geschlecht",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "género",
+  "fr": "genre (sexe)",
+  "ar": "الجنس"
  },
  {
   "tr": "boşluk, fark",
   "en": "gap",
   "de": "Lücke",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "brecha",
+  "fr": "écart",
+  "ar": "فجوة"
  },
  {
   "tr": "brüt",
   "en": "gross",
   "de": "brutto",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "bruto",
+  "fr": "brut",
+  "ar": "إجمالي قبل الخصم"
  },
  {
   "tr": "sağlık hizmetleri",
   "en": "healthcare",
   "de": "Gesundheitswesen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atención sanitaria",
+  "fr": "soins de santé",
+  "ar": "الرعاية الصحية"
  },
  {
   "tr": "enstitü, kurum",
   "en": "institute",
   "de": "Institut",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "instituto",
+  "fr": "institut",
+  "ar": "معهد"
  },
  {
   "tr": "talimat vermek, öğretmek",
   "en": "instruct",
   "de": "anweisen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "instruir",
+  "fr": "instruire",
+  "ar": "يعطي التعليمات"
  },
  {
   "tr": "entelektüel, zihinsel",
   "en": "intellectual",
   "de": "intellektuell",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "intelectual",
+  "fr": "intellectuel",
+  "ar": "فكري"
  },
  {
   "tr": "etkileşim kurmak",
   "en": "interact",
   "de": "interagieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "interactuar",
+  "fr": "interagir",
+  "ar": "يتفاعل"
  },
  {
   "tr": "içsel, iç",
   "en": "internal",
   "de": "intern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "interno",
+  "fr": "interne",
+  "ar": "داخلي"
  },
  {
   "tr": "yatırım yapmak",
   "en": "invest",
   "de": "investieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "invertir",
+  "fr": "investir",
+  "ar": "يستثمر"
  },
  {
   "tr": "araştırmak, soruşturmak",
   "en": "investigate",
   "de": "untersuchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "investigar",
+  "fr": "enquêter",
+  "ar": "يتحرى"
  },
  {
   "tr": "dergi",
   "en": "journal",
   "de": "Fachzeitschrift",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "revista especializada",
+  "fr": "revue",
+  "ar": "دورية علمية"
  },
  {
   "tr": "etiket",
   "en": "label",
   "de": "Etikett",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "etiqueta",
+  "fr": "étiquette",
+  "ar": "ملصق تعريفي"
  },
  {
   "tr": "emek, iş gücü",
   "en": "labor",
   "de": "Arbeit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mano de obra",
+  "fr": "travail, main-d'œuvre",
+  "ar": "عمل وجهد"
  },
  {
   "tr": "katman",
   "en": "layer",
   "de": "Schicht",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "capa",
+  "fr": "couche",
+  "ar": "طبقة"
  },
  {
   "tr": "mevzuat",
   "en": "legislation",
   "de": "Gesetzgebung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "legislación",
+  "fr": "législation",
+  "ar": "تشريعات"
  },
  {
   "tr": "vergi koymak",
   "en": "levy",
   "de": "erheben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "gravar con impuestos",
+  "fr": "prélever",
+  "ar": "يفرض ضريبة"
  },
  {
   "tr": "özgürlükçü, cömert",
   "en": "liberal",
   "de": "liberal",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "liberal",
+  "fr": "libéral",
+  "ar": "متحرر"
  },
  {
   "tr": "ruhsat, lisans",
   "en": "license",
   "de": "Lizenz",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "licencia",
+  "fr": "permis",
+  "ar": "رخصة"
  },
  {
   "tr": "olasılık",
   "en": "likelihood",
   "de": "Wahrscheinlichkeit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "probabilidad",
+  "fr": "vraisemblance",
+  "ar": "احتمالية"
  },
  {
   "tr": "bağlantı, ilişki",
   "en": "link",
   "de": "Verbindung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "vínculo",
+  "fr": "lien",
+  "ar": "رابط"
  },
  {
   "tr": "bulmak, yerini belirlemek",
   "en": "locate",
   "de": "ausfindig machen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "localizar",
+  "fr": "localiser",
+  "ar": "يحدد الموقع"
  },
  {
   "tr": "mantık",
   "en": "logic",
   "de": "Logik",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "lógica",
+  "fr": "logique",
+  "ar": "المنطق"
  },
  {
   "tr": "büyük, önemli",
   "en": "major",
   "de": "bedeutend",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "principal, importante",
+  "fr": "majeur",
+  "ar": "رئيسي"
  },
  {
   "tr": "manipüle etmek",
   "en": "manipulate",
   "de": "manipulieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "manipular",
+  "fr": "manipuler",
+  "ar": "يتلاعب"
  },
  {
   "tr": "pay, kenar",
   "en": "margin",
   "de": "Spanne",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "margen",
+  "fr": "marge",
+  "ar": "هامش"
  },
  {
   "tr": "kitle",
   "en": "mass",
   "de": "Masse",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "masa",
+  "fr": "masse",
+  "ar": "كتلة"
  },
  {
   "tr": "olgun",
   "en": "mature",
   "de": "reif",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "maduro",
+  "fr": "mûr",
+  "ar": "ناضج"
  },
  {
   "tr": "en çok, azami",
   "en": "maximum",
   "de": "Maximum",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "máximo",
+  "fr": "maximum",
+  "ar": "الحد الأقصى"
  },
  {
   "tr": "mekanizma",
   "en": "mechanism",
   "de": "Mechanismus",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mecanismo",
+  "fr": "mécanisme",
+  "ar": "آلية"
  },
  {
   "tr": "zihinsel",
   "en": "mental",
   "de": "mental",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mental",
+  "fr": "mental",
+  "ar": "ذهني"
  },
  {
   "tr": "asgari, çok az",
   "en": "minimal",
   "de": "minimal",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mínimo, escaso",
+  "fr": "minime",
+  "ar": "طفيف"
  },
  {
   "tr": "en aza indirmek",
   "en": "minimize",
   "de": "minimieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "minimizar",
+  "fr": "minimiser",
+  "ar": "يقلل إلى أدنى حد"
  },
  {
   "tr": "asgari",
   "en": "minimum",
   "de": "Minimum",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "mínimo",
+  "fr": "minimum",
+  "ar": "الحد الأدنى"
  },
  {
   "tr": "bakanlık",
   "en": "ministry",
   "de": "Ministerium",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ministerio",
+  "fr": "ministère",
+  "ar": "وزارة"
  },
  {
   "tr": "kip, mod",
   "en": "mode",
   "de": "Modus",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "modo",
+  "fr": "mode",
+  "ar": "نمط"
  },
  {
   "tr": "değiştirmek",
   "en": "modify",
   "de": "ändern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "modificar",
+  "fr": "modifier",
+  "ar": "يعدل"
  },
  {
   "tr": "norm, kural",
   "en": "norm",
   "de": "Norm",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "norma",
+  "fr": "norme",
+  "ar": "معيار متبع"
  },
  {
   "tr": "amaç, nesnel",
   "en": "objective",
   "de": "Ziel",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "objetivo",
+  "fr": "objectif",
+  "ar": "هدف، موضوعي"
  },
  {
   "tr": "açık, belli",
   "en": "obvious",
   "de": "offensichtlich",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "obvio",
+  "fr": "évident, manifeste",
+  "ar": "واضح"
  },
  {
   "tr": "işgal etmek, meşgul etmek",
   "en": "occupy",
   "de": "besetzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ocupar",
+  "fr": "occuper",
+  "ar": "يشغل"
  },
  {
   "tr": "dengelemek",
   "en": "offset",
   "de": "ausgleichen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "compensar",
+  "fr": "contrebalancer",
+  "ar": "يعادل"
  },
  {
   "tr": "süren",
   "en": "ongoing",
   "de": "laufend",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "en curso",
+  "fr": "en cours",
+  "ar": "جار"
  },
  {
   "tr": "yönlendirmek",
   "en": "orient",
   "de": "ausrichten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "orientar",
+  "fr": "orienter",
+  "ar": "يوجه"
  },
  {
   "tr": "çıktı, üretim",
   "en": "output",
   "de": "Produktion",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "producción, salida",
+  "fr": "production, sortie",
+  "ar": "ناتج"
  },
  {
   "tr": "genel olarak",
   "en": "overall",
   "de": "insgesamt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "en conjunto",
+  "fr": "globalement",
+  "ar": "إجمالا"
  },
  {
   "tr": "çakışmak",
   "en": "overlap",
   "de": "überschneiden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "solaparse",
+  "fr": "se chevaucher",
+  "ar": "يتداخل"
  },
  {
   "tr": "tehlike, risk",
   "en": "hazard",
   "de": "Gefahr",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "peligro",
+  "fr": "risque, danger",
+  "ar": "خطر"
  },
  {
   "tr": "okuma yazma bilmemek",
   "en": "illiteracy",
   "de": "Analphabetismus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "analfabetismo",
+  "fr": "illettrisme",
+  "ar": "الأمية"
  },
  {
   "tr": "ithalat",
   "en": "import",
   "de": "Import",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "importación",
+  "fr": "importation",
+  "ar": "استيراد"
  },
  {
   "tr": "sakin",
   "en": "inhabitant",
   "de": "Einwohner",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "habitante",
+  "fr": "habitant",
+  "ar": "ساكن"
  },
  {
   "tr": "yaralanma",
   "en": "injury",
   "de": "Verletzung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lesión",
+  "fr": "blessure",
+  "ar": "إصابة"
  },
  {
   "tr": "sigorta",
   "en": "insurance",
   "de": "Versicherung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "seguro",
+  "fr": "assurance",
+  "ar": "تأمين"
  },
  {
   "tr": "zekâ",
   "en": "intelligence",
   "de": "Intelligenz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "inteligencia",
+  "fr": "intelligence",
+  "ar": "ذكاء"
  },
  {
   "tr": "jüri",
   "en": "jury",
   "de": "Jury",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "jurado",
+  "fr": "jury",
+  "ar": "هيئة المحلفين"
  },
  {
   "tr": "işgücü piyasası",
   "en": "labour market",
   "de": "Arbeitsmarkt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mercado laboral",
+  "fr": "marché du travail",
+  "ar": "سوق العمل"
  },
  {
   "tr": "boş zaman",
   "en": "leisure",
   "de": "Freizeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ocio",
+  "fr": "loisirs",
+  "ar": "وقت الفراغ"
  },
  {
   "tr": "çiftlik hayvanları",
   "en": "livestock",
   "de": "Vieh",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ganado",
+  "fr": "bétail",
+  "ar": "الماشية"
  },
  {
   "tr": "ağaç kesimi",
   "en": "logging",
   "de": "Holzeinschlag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tala",
+  "fr": "exploitation forestière",
+  "ar": "قطع الأشجار"
  },
  {
   "tr": "düşük gelirli",
   "en": "low-income",
   "de": "einkommensschwach",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "de bajos ingresos",
+  "fr": "à faible revenu",
+  "ar": "محدود الدخل"
  },
  {
   "tr": "lüks",
   "en": "luxury",
   "de": "Luxus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lujo",
+  "fr": "luxe",
+  "ar": "رفاهية"
  },
  {
   "tr": "yetersiz beslenme",
   "en": "malnutrition",
   "de": "Unterernährung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desnutrición",
+  "fr": "malnutrition",
+  "ar": "سوء التغذية"
  },
  {
   "tr": "üretmek",
   "en": "manufacture",
   "de": "herstellen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fabricar",
+  "fr": "fabriquer",
+  "ar": "يصنع"
  },
  {
   "tr": "deniz, denizle ilgili",
   "en": "marine",
   "de": "marin",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "marino",
+  "fr": "marin",
+  "ar": "بحري"
  },
  {
   "tr": "kitle iletişim araçları",
   "en": "mass media",
   "de": "Massenmedien",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "medios de masas",
+  "fr": "médias de masse",
+  "ar": "وسائل الإعلام الجماهيرية"
  },
  {
   "tr": "ulaşım aracı",
   "en": "means of transport",
   "de": "Verkehrsmittel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "medio de transporte",
+  "fr": "moyen de transport",
+  "ar": "وسيلة نقل"
  },
  {
   "tr": "asgari ücret",
   "en": "minimum wage",
   "de": "Mindestlohn",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "salario mínimo",
+  "fr": "salaire minimum",
+  "ar": "الحد الأدنى للأجور"
  },
  {
   "tr": "madencilik",
   "en": "mining",
   "de": "Bergbau",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "minería",
+  "fr": "exploitation minière",
+  "ar": "التعدين"
  },
  {
   "tr": "ölüm oranı",
   "en": "mortality",
   "de": "Sterblichkeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mortalidad",
+  "fr": "mortalité",
+  "ar": "معدل الوفيات"
  },
  {
   "tr": "çok kültürlü",
   "en": "multicultural",
   "de": "multikulturell",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "multicultural",
+  "fr": "multiculturel",
+  "ar": "متعدد الثقافات"
  },
  {
   "tr": "belediyeye ait",
   "en": "municipal",
   "de": "kommunal",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "municipal",
+  "fr": "municipal",
+  "ar": "بلدي"
  },
  {
   "tr": "uyruk",
   "en": "nationality",
   "de": "Staatsangehörigkeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "nacionalidad",
+  "fr": "nationalité",
+  "ar": "الجنسية"
  },
  {
   "tr": "doğal kaynaklar",
   "en": "natural resources",
   "de": "Bodenschätze",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "recursos naturales",
+  "fr": "ressources naturelles",
+  "ar": "الموارد الطبيعية"
  },
  {
   "tr": "kreş, fidanlık",
   "en": "nursery",
   "de": "Kindergarten",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "guardería, vivero",
+  "fr": "crèche, pépinière",
+  "ar": "حضانة، مشتل"
  },
  {
   "tr": "meslek",
   "en": "occupation",
   "de": "Beruf",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ocupación",
+  "fr": "métier",
+  "ar": "مهنة"
  },
  {
   "tr": "çevrimiçi alışveriş",
   "en": "online shopping",
   "de": "Online-Shopping",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "compras en línea",
+  "fr": "achats en ligne",
+  "ar": "التسوق الإلكتروني"
  },
  {
   "tr": "organik",
   "en": "organic",
   "de": "biologisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "orgánico",
+  "fr": "biologique",
+  "ar": "عضوي"
  },
  {
   "tr": "yurt dışı",
   "en": "overseas",
   "de": "Übersee",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "en ultramar",
+  "fr": "outre-mer",
+  "ar": "وراء البحار"
  },
  {
   "tr": "fazla mesai",
   "en": "overtime",
   "de": "Überstunden",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "horas extra",
+  "fr": "heures supplémentaires",
+  "ar": "ساعات إضافية"
  },
  {
   "tr": "parlamento",
   "en": "parliament",
   "de": "Parlament",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "parlamento",
+  "fr": "parlement",
+  "ar": "البرلمان"
  },
  {
   "tr": "yolcu",
   "en": "passenger",
   "de": "Passagier",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pasajero",
+  "fr": "passager",
+  "ar": "راكب"
  },
  {
   "tr": "böcek ilacı",
   "en": "pesticide",
   "de": "Pestizid",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pesticida",
+  "fr": "pesticide",
+  "ar": "مبيد حشري"
  },
  {
   "tr": "eczane",
   "en": "pharmacy",
   "de": "Apotheke",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "farmacia",
+  "fr": "pharmacie",
+  "ar": "صيدلية"
  },
  {
   "tr": "koruma",
   "en": "preservation",
   "de": "Erhaltung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "preservación",
+  "fr": "préservation",
+  "ar": "صون"
  },
  {
   "tr": "okul öncesi",
   "en": "preschool",
   "de": "Vorschule",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "preescolar",
+  "fr": "préscolaire",
+  "ar": "ما قبل المدرسة"
  },
  {
   "tr": "terfi, tanıtım",
   "en": "promotion",
   "de": "Beförderung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ascenso, promoción",
+  "fr": "promotion",
+  "ar": "ترقية، ترويج"
  },
  {
   "tr": "refah",
   "en": "prosperity",
   "de": "Wohlstand",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prosperidad",
+  "fr": "prospérité",
+  "ar": "رخاء"
  },
  {
   "tr": "halk sağlığı",
   "en": "public health",
   "de": "öffentliche Gesundheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "salud pública",
+  "fr": "santé publique",
+  "ar": "الصحة العامة"
  },
  {
   "tr": "nitelik, diploma",
   "en": "qualification",
   "de": "Qualifikation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cualificación",
+  "fr": "qualification",
+  "ar": "مؤهل"
  },
  {
   "tr": "yağış",
   "en": "rainfall",
   "de": "Niederschlag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "precipitaciones",
+  "fr": "pluviométrie",
+  "ar": "كمية الأمطار"
  },
  {
   "tr": "işe alım",
   "en": "recruitment",
   "de": "Personalbeschaffung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contratación",
+  "fr": "recrutement",
+  "ar": "التوظيف"
  },
  {
   "tr": "rehabilitasyon",
   "en": "rehabilitation",
   "de": "Rehabilitation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "rehabilitación",
+  "fr": "réhabilitation",
+  "ar": "إعادة التأهيل"
  },
  {
   "tr": "çare, ilaç",
   "en": "remedy",
   "de": "Heilmittel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "remedio",
+  "fr": "remède",
+  "ar": "علاج"
  },
  {
   "tr": "kira",
   "en": "rent",
   "de": "Miete",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "alquiler",
+  "fr": "loyer",
+  "ar": "إيجار"
  },
  {
   "tr": "sakin",
   "en": "resident",
   "de": "Anwohner",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "residente",
+  "fr": "résident",
+  "ar": "مقيم"
  },
  {
   "tr": "perakende",
   "en": "retail",
   "de": "Einzelhandel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "venta al por menor",
+  "fr": "vente au détail",
+  "ar": "البيع بالتجزئة"
  },
  {
   "tr": "emeklilik",
   "en": "retirement",
   "de": "Ruhestand",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "jubilación",
+  "fr": "retraite",
+  "ar": "التقاعد"
  },
  {
   "tr": "çöp",
   "en": "rubbish",
   "de": "Müll",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "basura",
+  "fr": "ordures",
+  "ar": "قمامة"
  },
  {
   "tr": "kırsal bölge",
   "en": "rural area",
   "de": "ländliches Gebiet",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "zona rural",
+  "fr": "zone rurale",
+  "ar": "منطقة ريفية"
  },
  {
   "tr": "birikim",
   "en": "savings",
   "de": "Ersparnisse",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ahorros",
+  "fr": "épargne",
+  "ar": "مدخرات"
  },
  {
   "tr": "sektör",
   "en": "sector",
   "de": "Sektor",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sector",
+  "fr": "secteur",
+  "ar": "قطاع اقتصادي"
  },
  {
   "tr": "serbest çalışan",
   "en": "self-employed",
   "de": "selbstständig",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "autónomo",
+  "fr": "travailleur indépendant",
+  "ar": "يعمل لحسابه"
  },
  {
   "tr": "vardiyalı çalışma",
   "en": "shift work",
   "de": "Schichtarbeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trabajo por turnos",
+  "fr": "travail posté",
+  "ar": "العمل بنظام المناوبات"
  },
  {
   "tr": "gökdelen",
   "en": "skyscraper",
   "de": "Wolkenkratzer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "rascacielos",
+  "fr": "gratte-ciel",
+  "ar": "ناطحة سحاب"
  },
  {
   "tr": "gecekondu bölgesi",
   "en": "slum",
   "de": "Slum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "barrio de chabolas",
+  "fr": "bidonville",
+  "ar": "حي فقير عشوائي"
  },
  {
   "tr": "sosyal medya",
   "en": "social media",
   "de": "soziale Medien",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "redes sociales",
+  "fr": "réseaux sociaux",
+  "ar": "وسائل التواصل الاجتماعي"
  },
  {
   "tr": "istikrar",
   "en": "stability",
   "de": "Stabilität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "estabilidad",
+  "fr": "stabilité",
+  "ar": "استقرار"
  },
  {
   "tr": "süpermarket",
   "en": "supermarket",
   "de": "Supermarkt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "supermercado",
+  "fr": "supermarché",
+  "ar": "متجر كبير"
  },
  {
   "tr": "arz, tedarik",
   "en": "supply",
   "de": "Versorgung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "suministro",
+  "fr": "offre, approvisionnement",
+  "ar": "العرض والتوريد"
  },
  {
   "tr": "kiracı",
   "en": "tenant",
   "de": "Mieter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "inquilino",
+  "fr": "locataire",
+  "ar": "مستأجر"
  },
  {
   "tr": "ders kitabı",
   "en": "textbook",
   "de": "Lehrbuch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "libro de texto",
+  "fr": "manuel scolaire",
+  "ar": "كتاب مدرسي"
  },
  {
   "tr": "işsiz",
   "en": "unemployed",
   "de": "arbeitslos",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desempleado",
+  "fr": "chômeur",
+  "ar": "عاطل عن العمل"
  },
  {
   "tr": "işsizlik maaşı",
   "en": "unemployment benefit",
   "de": "Arbeitslosengeld",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prestación por desempleo",
+  "fr": "allocation chômage",
+  "ar": "إعانة البطالة"
  },
  {
   "tr": "kamu hizmeti",
   "en": "utility",
   "de": "Versorgungsbetrieb",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "servicio público",
+  "fr": "service public",
+  "ar": "مرفق خدمي"
  },
  {
   "tr": "atık",
   "en": "waste",
   "de": "Abfall",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "residuos",
+  "fr": "déchets",
+  "ar": "نفايات"
  },
  {
   "tr": "refah devleti",
   "en": "welfare state",
   "de": "Sozialstaat",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "estado del bienestar",
+  "fr": "État-providence",
+  "ar": "دولة الرفاه"
  },
  {
   "tr": "parametre",
   "en": "parameter",
   "de": "Parameter",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "parámetro",
+  "fr": "paramètre",
+  "ar": "معلمة"
  },
  {
   "tr": "iş yükü",
   "en": "workload",
   "de": "Arbeitspensum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "carga de trabajo",
+  "fr": "charge de travail",
+  "ar": "عبء العمل"
  },
  {
   "tr": "iş yeri",
   "en": "workplace",
   "de": "Arbeitsplatz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lugar de trabajo",
+  "fr": "lieu de travail",
+  "ar": "مكان العمل"
  },
  {
   "tr": "imar düzenlemesi",
   "en": "zoning",
   "de": "Flächennutzung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "zonificación",
+  "fr": "zonage",
+  "ar": "تقسيم المناطق"
  },
  {
   "tr": "orman yangını",
   "en": "wildfire",
   "de": "Waldbrand",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "incendio forestal",
+  "fr": "feu de forêt",
+  "ar": "حريق غابات"
  },
  {
   "tr": "rüzgâr enerjisi",
   "en": "wind power",
   "de": "Windkraft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "energía eólica",
+  "fr": "énergie éolienne",
+  "ar": "طاقة الرياح"
  },
  {
   "tr": "gönüllülük",
   "en": "volunteering",
   "de": "Ehrenamt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "voluntariado",
+  "fr": "bénévolat",
+  "ar": "العمل التطوعي"
  },
  {
   "tr": "kent planlaması",
   "en": "urban planning",
   "de": "Stadtplanung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "planificación urbana",
+  "fr": "urbanisme",
+  "ar": "التخطيط العمراني"
  },
  {
   "tr": "turistik yer",
   "en": "tourist attraction",
   "de": "Touristenattraktion",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atracción turística",
+  "fr": "site touristique",
+  "ar": "معلم سياحي"
  },
  {
   "tr": "mesleki",
   "en": "vocational",
   "de": "beruflich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "profesional (formación)",
+  "fr": "professionnel, de métier",
+  "ar": "مهني"
  },
  {
   "tr": "personel devir oranı",
   "en": "turnover rate",
   "de": "Fluktuationsrate",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tasa de rotación",
+  "fr": "taux de rotation",
+  "ar": "معدل دوران الموظفين"
  },
  {
   "tr": "sendika",
   "en": "trade union",
   "de": "Gewerkschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sindicato",
+  "fr": "syndicat",
+  "ar": "نقابة"
  },
  {
   "tr": "günaydın!",
@@ -35581,2923 +36337,4384 @@
   "tr": "panel, kurul",
   "en": "panel",
   "de": "Gremium",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "panel",
+  "fr": "panel",
+  "ar": "لوحة خبراء"
  },
  {
   "tr": "paragraf",
   "en": "paragraph",
   "de": "Absatz",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "párrafo",
+  "fr": "paragraphe",
+  "ar": "فقرة"
  },
  {
   "tr": "katılmak",
   "en": "participate",
   "de": "teilnehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "participar",
+  "fr": "participer",
+  "ar": "يشترك"
  },
  {
   "tr": "ortaklık",
   "en": "partnership",
   "de": "Partnerschaft",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "asociación",
+  "fr": "partenariat",
+  "ar": "شراكة"
  },
  {
   "tr": "pasif",
   "en": "passive",
   "de": "passiv",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pasivo",
+  "fr": "passif",
+  "ar": "سلبي"
  },
  {
   "tr": "yüzde, oran",
   "en": "percentage",
   "de": "Prozentsatz",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "porcentaje",
+  "fr": "pourcentage",
+  "ar": "نسبة مئوية"
  },
  {
   "tr": "ısrar etmek, sürmek",
   "en": "persist",
   "de": "andauern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "persistir",
+  "fr": "persister",
+  "ar": "يستمر"
  },
  {
   "tr": "aşama, evre",
   "en": "phase",
   "de": "Phase",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fase",
+  "fr": "phase",
+  "ar": "مرحلة"
  },
  {
   "tr": "felsefe",
   "en": "philosophy",
   "de": "Philosophie",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "filosofía",
+  "fr": "philosophie",
+  "ar": "فلسفة"
  },
  {
   "tr": "artı, ayrıca",
   "en": "plus",
   "de": "plus",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "más, además",
+  "fr": "plus",
+  "ar": "زائد"
  },
  {
   "tr": "pay, porsiyon",
   "en": "portion",
   "de": "Portion",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "porción",
+  "fr": "portion",
+  "ar": "حصة من الشيء"
  },
  {
   "tr": "potansiyel",
   "en": "potential",
   "de": "Potenzial",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "potencial",
+  "fr": "potentiel",
+  "ar": "إمكانات"
  },
  {
   "tr": "uygulayıcı, meslek sahibi",
   "en": "practitioner",
   "de": "Praktiker",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "profesional en ejercicio",
+  "fr": "praticien",
+  "ar": "ممارس"
  },
  {
   "tr": "tahmin etmek",
   "en": "predict",
   "de": "vorhersagen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "predecir",
+  "fr": "prédire",
+  "ar": "يتنبأ بـ"
  },
  {
   "tr": "ana, asıl",
   "en": "prime",
   "de": "Haupt-",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "primordial",
+  "fr": "principal, primordial",
+  "ar": "رئيس"
  },
  {
   "tr": "ilke",
   "en": "principle",
   "de": "Prinzip",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "principio",
+  "fr": "principe",
+  "ar": "مبدأ"
  },
  {
   "tr": "devam etmek, ilerlemek",
   "en": "proceed",
   "de": "fortfahren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "proceder",
+  "fr": "procéder",
+  "ar": "يمضي قدما"
  },
  {
   "tr": "psikoloji",
   "en": "psychology",
   "de": "Psychologie",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "psicología",
+  "fr": "psychologie",
+  "ar": "علم النفس"
  },
  {
   "tr": "yayın",
   "en": "publication",
   "de": "Veröffentlichung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "publicación",
+  "fr": "publication",
+  "ar": "منشور"
  },
  {
   "tr": "rastgele",
   "en": "random",
   "de": "zufällig",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aleatorio",
+  "fr": "aléatoire",
+  "ar": "عشوائي"
  },
  {
   "tr": "oran",
   "en": "ratio",
   "de": "Verhältnis",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "razón, ratio",
+  "fr": "ratio",
+  "ar": "معدل النسبة"
  },
  {
   "tr": "tepki vermek",
   "en": "react",
   "de": "reagieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "reaccionar",
+  "fr": "réagir",
+  "ar": "يتفاعل رد فعل"
  },
  {
   "tr": "iyileşmek, geri kazanmak",
   "en": "recover",
   "de": "sich erholen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "recuperarse",
+  "fr": "se rétablir",
+  "ar": "يتعافى"
  },
  {
   "tr": "kaydolmak",
   "en": "register",
   "de": "sich anmelden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "registrarse",
+  "fr": "s'enregistrer",
+  "ar": "يسجل اسمه"
  },
  {
   "tr": "düzenlemek, kontrol etmek",
   "en": "regulate",
   "de": "regulieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "regular",
+  "fr": "réglementer",
+  "ar": "يضبط بالقوانين"
  },
  {
   "tr": "reddetmek",
   "en": "reject",
   "de": "ablehnen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "rechazar",
+  "fr": "rejeter",
+  "ar": "يرفض"
  },
  {
   "tr": "rahatlamak",
   "en": "relax",
   "de": "entspannen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "relajarse",
+  "fr": "se détendre",
+  "ar": "يسترخي"
  },
  {
   "tr": "serbest bırakmak, yayımlamak",
   "en": "release",
   "de": "freilassen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "liberar, publicar",
+  "fr": "libérer, publier",
+  "ar": "يطلق، ينشر"
  },
  {
   "tr": "güvenmek",
   "en": "rely",
   "de": "sich verlassen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "confiar",
+  "fr": "se fier",
+  "ar": "يعتمد على"
  },
  {
   "tr": "ters, tersine çevirmek",
   "en": "reverse",
   "de": "umkehren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "invertir, revés",
+  "fr": "inverser, inverse",
+  "ar": "يعكس"
  },
  {
   "tr": "devrim",
   "en": "revolution",
   "de": "Revolution",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "revolución",
+  "fr": "révolution",
+  "ar": "ثورة شعبية"
  },
  {
   "tr": "senaryo",
   "en": "scenario",
   "de": "Szenario",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "escenario hipotético",
+  "fr": "scénario",
+  "ar": "سيناريو"
  },
  {
   "tr": "plan, düzen",
   "en": "scheme",
   "de": "Plan",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "plan, esquema",
+  "fr": "projet, schéma",
+  "ar": "مخطط عمل"
  },
  {
   "tr": "seçmek",
   "en": "select",
   "de": "auswählen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "seleccionar",
+  "fr": "sélectionner",
+  "ar": "يختار"
  },
  {
   "tr": "sözde",
   "en": "so-called",
   "de": "sogenannt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "llamado, supuesto",
+  "fr": "soi-disant",
+  "ar": "ما يسمى"
  },
  {
   "tr": "biraz, bir ölçüde",
   "en": "somewhat",
   "de": "etwas",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "algo, un tanto",
+  "fr": "quelque peu",
+  "ar": "نوعا ما"
  },
  {
   "tr": "belirtmek",
   "en": "specify",
   "de": "angeben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "especificar",
+  "fr": "spécifier",
+  "ar": "يحدد"
  },
  {
   "tr": "küre, alan",
   "en": "sphere",
   "de": "Bereich",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "esfera",
+  "fr": "sphère",
+  "ar": "مجال كروي"
  },
  {
   "tr": "dengeli, istikrarlı",
   "en": "stable",
   "de": "stabil",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "estable",
+  "fr": "stable",
+  "ar": "مستقر"
  },
  {
   "tr": "statü, durum",
   "en": "status",
   "de": "Status",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "estatus",
+  "fr": "statut",
+  "ar": "مكانة"
  },
  {
   "tr": "basit, açık",
   "en": "straightforward",
   "de": "unkompliziert",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "sencillo",
+  "fr": "simple, direct",
+  "ar": "واضح ومباشر"
  },
  {
   "tr": "sunmak, teslim etmek",
   "en": "submit",
   "de": "einreichen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "presentar",
+  "fr": "soumettre",
+  "ar": "يقدم"
  },
  {
   "tr": "yan kuruluş",
   "en": "subsidiary",
   "de": "Tochtergesellschaft",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "filial",
+  "fr": "filiale",
+  "ar": "شركة تابعة"
  },
  {
   "tr": "toplam, meblağ",
   "en": "sum",
   "de": "Summe",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "suma",
+  "fr": "somme",
+  "ar": "مبلغ"
  },
  {
   "tr": "özet",
   "en": "summary",
   "de": "Zusammenfassung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "resumen",
+  "fr": "résumé",
+  "ar": "ملخص"
  },
  {
   "tr": "hayatta kalmak",
   "en": "survive",
   "de": "überleben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "sobrevivir",
+  "fr": "survivre",
+  "ar": "يبقى حيا"
  },
  {
   "tr": "sembol",
   "en": "symbol",
   "de": "Symbol",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "símbolo",
+  "fr": "symbole",
+  "ar": "رمز"
  },
  {
   "tr": "hedef",
   "en": "target",
   "de": "Ziel",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "objetivo, diana",
+  "fr": "cible",
+  "ar": "هدف مستهدف"
  },
  {
   "tr": "teknik",
   "en": "technical",
   "de": "technisch",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "técnico",
+  "fr": "technique",
+  "ar": "تقني"
  },
  {
   "tr": "teknik, yöntem",
   "en": "technique",
   "de": "Technik",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "técnica",
+  "fr": "technique",
+  "ar": "أسلوب تقني"
  },
  {
   "tr": "geçici",
   "en": "temporary",
   "de": "vorübergehend",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "temporal",
+  "fr": "temporaire",
+  "ar": "مؤقت"
  },
  {
   "tr": "gergin",
   "en": "tense",
   "de": "angespannt",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tenso",
+  "fr": "tendu",
+  "ar": "متوتر"
  },
  {
   "tr": "metin",
   "en": "text",
   "de": "Text",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "texto",
+  "fr": "texte",
+  "ar": "نص"
  },
  {
   "tr": "tez",
   "en": "thesis",
   "de": "These",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tesis doctoral",
+  "fr": "thèse",
+  "ar": "رسالة جامعية"
  },
  {
   "tr": "konu",
   "en": "topic",
   "de": "Thema",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tema",
+  "fr": "sujet",
+  "ar": "موضوع"
  },
  {
   "tr": "iz, izini sürmek",
   "en": "trace",
   "de": "Spur",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "rastro, rastrear",
+  "fr": "trace, retracer",
+  "ar": "أثر، يتعقب"
  },
  {
   "tr": "aktarmak, transfer",
   "en": "transfer",
   "de": "übertragen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "transferir",
+  "fr": "transférer",
+  "ar": "ينقل ويحول"
  },
  {
   "tr": "geçiş, transit",
   "en": "transit",
   "de": "Transit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tránsito",
+  "fr": "transit",
+  "ar": "عبور"
  },
  {
   "tr": "iletmek",
   "en": "transmit",
   "de": "übertragen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "transmitir",
+  "fr": "transmettre",
+  "ar": "يبث وينقل"
  },
  {
   "tr": "araç",
   "en": "vehicle",
   "de": "Fahrzeug",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "vehículo",
+  "fr": "véhicule",
+  "ar": "مركبة"
  },
  {
   "tr": "sürüm, versiyon",
   "en": "version",
   "de": "Version",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "versión",
+  "fr": "version",
+  "ar": "نسخة"
  },
  {
   "tr": "aracılığıyla, üzerinden",
   "en": "via",
   "de": "über",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "vía",
+  "fr": "via",
+  "ar": "عبر"
  },
  {
   "tr": "görüş, vizyon",
   "en": "vision",
   "de": "Vision",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "visión",
+  "fr": "vision",
+  "ar": "رؤية"
  },
  {
   "tr": "görsel",
   "en": "visual",
   "de": "visuell",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "visual",
+  "fr": "visuel",
+  "ar": "بصري"
  },
  {
   "tr": "eşlik etmek",
   "en": "accompany",
   "de": "begleiten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "acompañar",
+  "fr": "accompagner",
+  "ar": "يرافق"
  },
  {
   "tr": "başarmak",
   "en": "achieve",
   "de": "erreichen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "conseguir",
+  "fr": "réaliser, atteindre",
+  "ar": "يحقق"
  },
  {
   "tr": "eklemek",
   "en": "append",
   "de": "anhängen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "añadir al final",
+  "fr": "ajouter en annexe",
+  "ar": "يلحق"
  },
  {
   "tr": "yaklaşık",
   "en": "approximate",
   "de": "ungefähr",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aproximado",
+  "fr": "approximatif",
+  "ar": "تقريبي"
  },
  {
   "tr": "eklemek, bağlamak",
   "en": "attach",
   "de": "befestigen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "adjuntar, sujetar",
+  "fr": "attacher",
+  "ar": "يربط"
  },
  {
   "tr": "otomatikleştirmek",
   "en": "automate",
   "de": "automatisieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "automatizar",
+  "fr": "automatiser",
+  "ar": "يؤتمت"
  },
  {
   "tr": "farkında",
   "en": "aware",
   "de": "bewusst",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "consciente",
+  "fr": "conscient",
+  "ar": "واع بـ"
  },
  {
   "tr": "bağ, tahvil",
   "en": "bond",
   "de": "Bindung",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "vínculo, bono",
+  "fr": "lien, obligation",
+  "ar": "رابطة، سند"
  },
  {
   "tr": "grafik, çizelge",
   "en": "chart",
   "de": "Diagramm",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "gráfico",
+  "fr": "graphique",
+  "ar": "رسم بياني"
  },
  {
   "tr": "madde, yan cümle",
   "en": "clause",
   "de": "Klausel",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cláusula",
+  "fr": "clause",
+  "ar": "بند"
  },
  {
   "tr": "kod, yasa",
   "en": "code",
   "de": "Code",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "código",
+  "fr": "code",
+  "ar": "شيفرة"
  },
  {
   "tr": "komisyon, görevlendirme",
   "en": "commission",
   "de": "Provision",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "comisión",
+  "fr": "commission",
+  "ar": "لجنة، عمولة"
  },
  {
   "tr": "eşzamanlı",
   "en": "concurrent",
   "de": "gleichzeitig",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "simultáneo",
+  "fr": "simultané",
+  "ar": "متزامن"
  },
  {
   "tr": "sonuç olarak ortaya çıkan",
   "en": "consequent",
   "de": "folgend",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "consiguiente",
+  "fr": "consécutif, résultant",
+  "ar": "الناتج عنه"
  },
  {
   "tr": "inşa etmek",
   "en": "construct",
   "de": "bauen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "construir",
+  "fr": "construire",
+  "ar": "يبني"
  },
  {
   "tr": "konuşmak, tersi",
   "en": "converse",
   "de": "sich unterhalten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "conversar, lo inverso",
+  "fr": "converser, inverse",
+  "ar": "يتحادث"
  },
  {
   "tr": "dönüştürmek",
   "en": "convert",
   "de": "umwandeln",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "convertir",
+  "fr": "convertir",
+  "ar": "يحوله إلى"
  },
  {
   "tr": "kurumsal",
   "en": "corporate",
   "de": "Unternehmens-",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "corporativo",
+  "fr": "d'entreprise",
+  "ar": "متعلق بالشركات"
  },
  {
   "tr": "açıklamak, oluşturmak",
   "en": "account for",
   "de": "erklären",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "explicar, representar",
+  "fr": "expliquer, représenter",
+  "ar": "يفسر، يشكل نسبة"
  },
  {
   "tr": "doğrultusunda hareket etmek",
   "en": "act on",
   "de": "handeln nach",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "actuar según",
+  "fr": "agir d'après",
+  "ar": "يعمل بمقتضى"
  },
  {
   "tr": "toplamak, mantıklı olmak",
   "en": "add up",
   "de": "zusammenzählen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cuadrar, sumar",
+  "fr": "additionner, tenir debout",
+  "ar": "يجمع، يكون منطقيا"
  },
  {
   "tr": "desteklemek, yedeklemek",
   "en": "back up",
   "de": "unterstützen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "respaldar",
+  "fr": "appuyer, sauvegarder",
+  "ar": "يساند"
  },
  {
   "tr": "neden olmak, gerçekleştirmek",
   "en": "bring about",
   "de": "herbeiführen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "provocar un cambio",
+  "fr": "provoquer",
+  "ar": "يحدث تغييرا"
  },
  {
   "tr": "yetiştirmek, gündeme getirmek",
   "en": "bring up",
   "de": "erziehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "criar, sacar a colación",
+  "fr": "élever, aborder",
+  "ar": "يربي، يطرح موضوعا"
  },
  {
   "tr": "bozulmak, çökmek",
   "en": "break down",
   "de": "kaputtgehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "averiarse",
+  "fr": "tomber en panne",
+  "ar": "يتعطل"
  },
  {
   "tr": "zorla girmek",
   "en": "break in",
   "de": "einbrechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "irrumpir",
+  "fr": "entrer par effraction",
+  "ar": "يقتحم المنزل"
  },
  {
   "tr": "patlak vermek",
   "en": "break out",
   "de": "ausbrechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "estallar",
+  "fr": "éclater",
+  "ar": "يندلع فجأة"
  },
  {
   "tr": "ayrılmak, dağılmak",
   "en": "break up",
   "de": "sich trennen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "romper, disolverse",
+  "fr": "rompre, se disperser",
+  "ar": "ينفصل"
  },
  {
   "tr": "geri getirmek",
   "en": "bring back",
   "de": "zurückbringen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "traer de vuelta",
+  "fr": "ramener",
+  "ar": "يعيده معه"
  },
  {
   "tr": "oluşturmak, artmak",
   "en": "build up",
   "de": "aufbauen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "acumularse",
+  "fr": "s'accroître",
+  "ar": "يتزايد"
  },
  {
   "tr": "yanıp kül olmak",
   "en": "burn down",
   "de": "abbrennen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "arder por completo",
+  "fr": "brûler entièrement",
+  "ar": "يحترق تماما"
  },
  {
   "tr": "gerektirmek, talep etmek",
   "en": "call for",
   "de": "erfordern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "exigir",
+  "fr": "réclamer",
+  "ar": "يطالب بـ"
  },
  {
   "tr": "iptal etmek",
   "en": "call off",
   "de": "absagen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "suspender, cancelar",
+  "fr": "annuler",
+  "ar": "يلغي الموعد"
  },
  {
   "tr": "ziyaret etmek, başvurmak",
   "en": "call on",
   "de": "besuchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "recurrir a",
+  "fr": "faire appel à",
+  "ar": "يدعو شخصا للمساعدة"
  },
  {
   "tr": "sakinleşmek",
   "en": "calm down",
   "de": "sich beruhigen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "calmarse",
+  "fr": "se calmer",
+  "ar": "يهدأ"
  },
  {
   "tr": "bakmak, hoşlanmak",
   "en": "care for",
   "de": "sich kümmern um",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "atender",
+  "fr": "s'occuper de",
+  "ar": "يعتني بـ"
  },
  {
   "tr": "devam etmek",
   "en": "carry on",
   "de": "weitermachen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "seguir adelante",
+  "fr": "continuer",
+  "ar": "يواصل العمل"
  },
  {
   "tr": "gerçekleştirmek, yürütmek",
   "en": "carry out",
   "de": "durchführen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "realizar",
+  "fr": "effectuer",
+  "ar": "يقوم بتنفيذ"
  },
  {
   "tr": "yaygınlaşmak, anlamak",
   "en": "catch on",
   "de": "ankommen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ponerse de moda, pillar",
+  "fr": "prendre, piger",
+  "ar": "ينتشر، يفهم"
  },
  {
   "tr": "yetişmek",
   "en": "catch up with",
   "de": "aufholen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "alcanzar",
+  "fr": "rattraper quelqu'un",
+  "ar": "يدرك من سبقه"
  },
  {
   "tr": "giriş yapmak",
   "en": "check in",
   "de": "einchecken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "registrarse al llegar",
+  "fr": "s'enregistrer à l'arrivée",
+  "ar": "يسجل الدخول بالفندق"
  },
  {
   "tr": "çıkış yapmak, incelemek",
   "en": "check out",
   "de": "auschecken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dejar el hotel, mirar",
+  "fr": "quitter l'hôtel, vérifier",
+  "ar": "يغادر، يتفحص"
  },
  {
   "tr": "neşelenmek",
   "en": "cheer up",
   "de": "aufmuntern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "animarse",
+  "fr": "se réjouir, égayer",
+  "ar": "يبتهج"
  },
  {
   "tr": "açıklığa kavuşturmak, toparlamak",
   "en": "clear up",
   "de": "aufklären",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aclarar, recoger",
+  "fr": "éclaircir, ranger",
+  "ar": "يجلي، يرتب"
  },
  {
   "tr": "rastlamak",
   "en": "come across",
   "de": "stoßen auf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "toparse",
+  "fr": "tomber sur",
+  "ar": "يعثر صدفة"
  },
  {
   "tr": "birlikte gelmek, ilerlemek",
   "en": "come along",
   "de": "mitkommen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "venir también, progresar",
+  "fr": "venir avec, avancer",
+  "ar": "يأتي مع، يتقدم"
  },
  {
   "tr": "geri dönmek",
   "en": "come back",
   "de": "zurückkommen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "regresar",
+  "fr": "revenir",
+  "ar": "يعود"
  },
  {
   "tr": "hastalığa yakalanmak",
   "en": "come down with",
   "de": "erkranken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contraer (enfermedad)",
+  "fr": "attraper une maladie",
+  "ar": "يصاب بمرض"
  },
  {
   "tr": "çıkmak, yayımlanmak",
   "en": "come out",
   "de": "herauskommen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "salir a la luz",
+  "fr": "paraître",
+  "ar": "يصدر"
  },
  {
   "tr": "bulmak, ortaya atmak",
   "en": "come up with",
   "de": "sich ausdenken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ocurrírsele",
+  "fr": "trouver une idée",
+  "ar": "يبتكر حلا"
  },
  {
   "tr": "güvenmek, bel bağlamak",
   "en": "count on",
   "de": "zählen auf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "contar con",
+  "fr": "compter sur",
+  "ar": "يثق بدعمه"
  },
  {
   "tr": "kısmak, azaltmak",
   "en": "cut back",
   "de": "einschränken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "recortar gastos",
+  "fr": "réduire les dépenses",
+  "ar": "يقلص النفقات"
  },
  {
   "tr": "kesmek",
   "en": "cut off",
   "de": "abschneiden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cortar",
+  "fr": "couper",
+  "ar": "يقطع"
  },
  {
   "tr": "ilgilenmek, başa çıkmak",
   "en": "deal with",
   "de": "sich befassen mit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ocuparse de",
+  "fr": "traiter",
+  "ar": "يتعامل مع"
  },
  {
   "tr": "bağlı olmak",
   "en": "depend on",
   "de": "abhängen von",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "depender de",
+  "fr": "dépendre de",
+  "ar": "يرتهن بـ"
  },
  {
   "tr": "neslinin tükenmesi, yok olmak",
   "en": "die out",
   "de": "aussterben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "extinguirse",
+  "fr": "disparaître",
+  "ar": "يندثر"
  },
  {
   "tr": "kaldırmak",
   "en": "do away with",
   "de": "abschaffen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "suprimir",
+  "fr": "supprimer",
+  "ar": "يتخلص من العادة"
  },
  {
   "tr": "olmadan idare etmek",
   "en": "do without",
   "de": "auskommen ohne",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "prescindir",
+  "fr": "se passer de",
+  "ar": "يستغني عن"
  },
  {
   "tr": "hazırlamak, taslak çıkarmak",
   "en": "draw up",
   "de": "aufsetzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "redactar",
+  "fr": "rédiger",
+  "ar": "يحرر الوثيقة"
  },
  {
   "tr": "süslenmek, kıyafet giymek",
   "en": "dress up",
   "de": "sich verkleiden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "disfrazarse, arreglarse",
+  "fr": "se déguiser, se mettre sur son 31",
+  "ar": "يتأنق"
  },
  {
   "tr": "uğramak",
   "en": "drop in",
   "de": "vorbeischauen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dejarse caer",
+  "fr": "passer à l'improviste",
+  "ar": "يزور دون موعد"
  },
  {
   "tr": "bırakmak (okul)",
   "en": "drop out",
   "de": "abbrechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "abandonar los estudios",
+  "fr": "abandonner ses études",
+  "ar": "يترك الدراسة"
  },
  {
   "tr": "sonunda ... olmak",
   "en": "end up",
   "de": "landen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "terminar en",
+  "fr": "se retrouver",
+  "ar": "يؤول به الحال"
  },
  {
   "tr": "dağılmak",
   "en": "fall apart",
   "de": "auseinanderfallen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "desmoronarse",
+  "fr": "tomber en morceaux",
+  "ar": "يتفكك"
  },
  {
   "tr": "geride kalmak",
   "en": "fall behind",
   "de": "zurückfallen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "rezagarse",
+  "fr": "prendre du retard",
+  "ar": "يتخلف"
  },
  {
   "tr": "âşık olmak, kanmak",
   "en": "fall for",
   "de": "hereinfallen auf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "enamorarse, caer en la trampa",
+  "fr": "tomber amoureux, se laisser avoir",
+  "ar": "يقع في حبه"
  },
  {
   "tr": "suya düşmek, gerçekleşmemek",
   "en": "fall through",
   "de": "scheitern",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "frustrarse (plan)",
+  "fr": "tomber à l'eau",
+  "ar": "يفشل المشروع"
  },
  {
   "tr": "çözmek, anlamak",
   "en": "figure out",
   "de": "herausfinden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "descifrar",
+  "fr": "comprendre, résoudre",
+  "ar": "يكتشف الحل"
  },
  {
   "tr": "doldurmak",
   "en": "fill in",
   "de": "ausfüllen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "rellenar",
+  "fr": "remplir",
+  "ar": "يملأ الفراغ"
  },
  {
   "tr": "doldurmak",
   "en": "fill out",
   "de": "ausfüllen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "cumplimentar",
+  "fr": "remplir un formulaire",
+  "ar": "يعبئ الاستمارة"
  },
  {
   "tr": "öğrenmek",
   "en": "find out",
   "de": "herausfinden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "averiguar",
+  "fr": "découvrir, apprendre",
+  "ar": "يعرف الحقيقة"
  },
  {
   "tr": "iyi geçinmek",
   "en": "get along with",
   "de": "auskommen mit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "llevarse bien con",
+  "fr": "s'entendre avec",
+  "ar": "يتفق مع"
  },
  {
   "tr": "kaçmak, uzaklaşmak",
   "en": "get away",
   "de": "entkommen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "escaparse",
+  "fr": "s'échapper",
+  "ar": "يفر"
  },
  {
   "tr": "geri dönmek",
   "en": "get back",
   "de": "zurückkehren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "volver",
+  "fr": "rentrer",
+  "ar": "يرجع"
  },
  {
   "tr": "idare etmek",
   "en": "get by",
   "de": "zurechtkommen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ir tirando",
+  "fr": "s'en tirer",
+  "ar": "يتدبر حاله"
  },
  {
   "tr": "işe koyulmak",
   "en": "get down to",
   "de": "sich ransetzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ponerse a",
+  "fr": "se mettre à",
+  "ar": "يشرع بجد"
  },
  {
   "tr": "atlatmak",
   "en": "get over",
   "de": "überwinden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "reponerse",
+  "fr": "se remettre",
+  "ar": "يتجاوز المحنة"
  },
  {
   "tr": "kalkmak",
   "en": "get up",
   "de": "aufstehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "levantarse",
+  "fr": "se lever",
+  "ar": "ينهض"
  },
  {
   "tr": "bedava vermek, ele vermek",
   "en": "give away",
   "de": "verschenken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "regalar, delatar",
+  "fr": "donner, trahir",
+  "ar": "يتبرع، يفضح"
  },
  {
   "tr": "pes etmek",
   "en": "give in",
   "de": "nachgeben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ceder",
+  "fr": "céder",
+  "ar": "يستسلم للضغط"
  },
  {
   "tr": "dağıtmak",
   "en": "give out",
   "de": "verteilen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "repartir",
+  "fr": "distribuer",
+  "ar": "يوزع على الجميع"
  },
  {
   "tr": "devam etmek, ilerlemek",
   "en": "go ahead",
   "de": "loslegen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "seguir adelante",
+  "fr": "aller de l'avant",
+  "ar": "يباشر"
  },
  {
   "tr": "katılmak, uymak",
   "en": "go along with",
   "de": "mitmachen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "estar de acuerdo con",
+  "fr": "suivre l'avis de",
+  "ar": "يوافق مجاراة"
  },
  {
   "tr": "geri dönmek",
   "en": "go back",
   "de": "zurückgehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "regresar",
+  "fr": "retourner",
+  "ar": "يرجع إلى"
  },
  {
   "tr": "patlamak, çalmak, bozulmak",
   "en": "go off",
   "de": "losgehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "explotar, sonar, estropearse",
+  "fr": "exploser, sonner, se gâter",
+  "ar": "ينفجر، يرن، يفسد"
  },
  {
   "tr": "devam etmek",
   "en": "go on",
   "de": "weitermachen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "continuar",
+  "fr": "poursuivre",
+  "ar": "يستمر"
  },
  {
   "tr": "gözden geçirmek",
   "en": "go over",
   "de": "durchgehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "repasar",
+  "fr": "revoir",
+  "ar": "يعيد النظر"
  },
  {
   "tr": "yaşamak, incelemek",
   "en": "go through",
   "de": "durchmachen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pasar por, examinar",
+  "fr": "traverser, examiner",
+  "ar": "يمر بتجربة"
  },
  {
   "tr": "büyümek",
   "en": "grow up",
   "de": "aufwachsen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "crecer",
+  "fr": "grandir",
+  "ar": "يكبر"
  },
  {
   "tr": "teslim etmek",
   "en": "hand in",
   "de": "abgeben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "entregar",
+  "fr": "remettre un travail",
+  "ar": "يسلم الواجب"
  },
  {
   "tr": "dağıtmak",
   "en": "hand out",
   "de": "austeilen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "repartir",
+  "fr": "distribuer des feuilles",
+  "ar": "يوزع الأوراق"
  },
  {
   "tr": "beklemek, tutunmak",
   "en": "hang on",
   "de": "warten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "esperar, agarrarse",
+  "fr": "patienter, s'accrocher",
+  "ar": "انتظر، تمسك"
  },
  {
   "tr": "takılmak",
   "en": "hang out",
   "de": "abhängen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pasar el rato",
+  "fr": "traîner avec des amis",
+  "ar": "يقضي الوقت"
  },
  {
   "tr": "beklemek, tutunmak",
   "en": "hold on",
   "de": "festhalten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aguardar",
+  "fr": "attendre",
+  "ar": "يتمهل"
  },
  {
   "tr": "geciktirmek, soymak",
   "en": "hold up",
   "de": "aufhalten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "retrasar, atracar",
+  "fr": "retarder, braquer",
+  "ar": "يعطل، يسطو"
  },
  {
   "tr": "devam etmek",
   "en": "keep on",
   "de": "weitermachen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "no parar de",
+  "fr": "continuer à",
+  "ar": "يواظب على"
  },
  {
   "tr": "ayak uydurmak",
   "en": "keep up with",
   "de": "Schritt halten mit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "seguir el ritmo",
+  "fr": "suivre le rythme",
+  "ar": "يجاري"
  },
  {
   "tr": "yıkmak",
   "en": "knock down",
   "de": "abreißen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "derribar",
+  "fr": "abattre",
+  "ar": "يهدم بالضرب"
  },
  {
   "tr": "hayal kırıklığına uğratmak",
   "en": "let down",
   "de": "im Stich lassen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "decepcionar",
+  "fr": "laisser tomber",
+  "ar": "يخذل"
  },
  {
   "tr": "küçümsemek",
   "en": "look down on",
   "de": "herabsehen auf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "menospreciar",
+  "fr": "mépriser",
+  "ar": "يحتقر"
  },
  {
   "tr": "sabırsızlıkla beklemek",
   "en": "look forward to",
   "de": "sich freuen auf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "esperar con ilusión",
+  "fr": "avoir hâte de",
+  "ar": "يتطلع إلى"
  },
  {
   "tr": "araştırmak, incelemek",
   "en": "look into",
   "de": "untersuchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "indagar",
+  "fr": "se pencher sur",
+  "ar": "يبحث في الأمر"
  },
  {
   "tr": "dikkat etmek",
   "en": "look out",
   "de": "aufpassen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "estar atento",
+  "fr": "prendre garde",
+  "ar": "انتبه"
  },
  {
   "tr": "aramak (sözlükte)",
   "en": "look up",
   "de": "nachschlagen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "buscar (diccionario)",
+  "fr": "chercher (dictionnaire)",
+  "ar": "يبحث عن كلمة"
  },
  {
   "tr": "saygı duymak, örnek almak",
   "en": "look up to",
   "de": "aufschauen zu",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "admirar",
+  "fr": "admirer",
+  "ar": "يتخذه قدوة"
  },
  {
   "tr": "anlamak, seçmek",
   "en": "make out",
   "de": "erkennen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "distinguir, entender",
+  "fr": "distinguer",
+  "ar": "يتبين"
  },
  {
   "tr": "uydurmak, barışmak",
   "en": "make up",
   "de": "erfinden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "inventar, reconciliarse",
+  "fr": "inventer, se réconcilier",
+  "ar": "يختلق، يتصالح"
  },
  {
   "tr": "telafi etmek",
   "en": "make up for",
   "de": "wiedergutmachen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "compensar",
+  "fr": "se rattraper",
+  "ar": "يعوض عما فات"
  },
  {
   "tr": "taşınmak (eve)",
   "en": "move in",
   "de": "einziehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "instalarse",
+  "fr": "emménager",
+  "ar": "ينتقل للسكن"
  },
  {
   "tr": "devam etmek, ilerlemek",
   "en": "move on",
   "de": "weitergehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "pasar página",
+  "fr": "passer à autre chose",
+  "ar": "يمضي إلى الأمام"
  },
  {
   "tr": "vefat etmek",
   "en": "pass away",
   "de": "sterben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fallecer",
+  "fr": "s'éteindre",
+  "ar": "يتوفى"
  },
  {
   "tr": "bayılmak",
   "en": "pass out",
   "de": "ohnmächtig werden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "desmayarse",
+  "fr": "s'évanouir",
+  "ar": "يغشى عليه"
  },
  {
   "tr": "geri ödemek",
   "en": "pay back",
   "de": "zurückzahlen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "devolver el dinero",
+  "fr": "rembourser",
+  "ar": "يرد المال"
  },
  {
   "tr": "seçmek",
   "en": "pick out",
   "de": "aussuchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "escoger",
+  "fr": "choisir parmi",
+  "ar": "ينتقي"
  },
  {
   "tr": "belirtmek, işaret etmek",
   "en": "point out",
   "de": "hinweisen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "señalar",
+  "fr": "faire remarquer",
+  "ar": "ينبه إلى"
  },
  {
   "tr": "yıkmak",
   "en": "pull down",
   "de": "abreißen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "demoler",
+  "fr": "raser un bâtiment",
+  "ar": "يهدم المبنى"
  },
  {
   "tr": "kaldırmak, yerine koymak",
   "en": "put away",
   "de": "wegräumen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "guardar",
+  "fr": "ranger à sa place",
+  "ar": "يضعه في مكانه"
  },
  {
   "tr": "ertelemek",
   "en": "put off",
   "de": "aufschieben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "posponer",
+  "fr": "remettre à plus tard",
+  "ar": "يماطل"
  },
  {
   "tr": "giymek, takmak",
   "en": "put on",
   "de": "anziehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "ponerse",
+  "fr": "mettre, enfiler",
+  "ar": "يرتدي"
  },
  {
   "tr": "söndürmek",
   "en": "put out",
   "de": "löschen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "apagar (fuego)",
+  "fr": "éteindre un feu",
+  "ar": "يطفئ الحريق"
  },
  {
   "tr": "katlanmak",
   "en": "put up with",
   "de": "ertragen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aguantar",
+  "fr": "supporter",
+  "ar": "يتحمل"
  },
  {
   "tr": "güvenmek",
   "en": "rely on",
   "de": "sich verlassen auf",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "confiar en",
+  "fr": "compter sur",
+  "ar": "يتكل على"
  },
  {
   "tr": "elemek, dışlamak",
   "en": "rule out",
   "de": "ausschließen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "descartar",
+  "fr": "exclure une possibilité",
+  "ar": "يستبعد الاحتمال"
  },
  {
   "tr": "kaçmak",
   "en": "run away",
   "de": "weglaufen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "fugarse",
+  "fr": "s'enfuir",
+  "ar": "يهرب"
  },
  {
   "tr": "rastlamak",
   "en": "run into",
   "de": "begegnen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "encontrarse por casualidad",
+  "fr": "croiser par hasard",
+  "ar": "يلتقيه صدفة"
  },
  {
   "tr": "bitmek, tükenmek",
   "en": "run out of",
   "de": "ausgehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "quedarse sin",
+  "fr": "manquer de",
+  "ar": "ينفد لديه"
  },
  {
   "tr": "ezmek",
   "en": "run over",
   "de": "überfahren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "atropellar",
+  "fr": "écraser",
+  "ar": "يدهس"
  },
  {
   "tr": "yolcu etmek",
   "en": "see off",
   "de": "verabschieden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "despedir a alguien",
+  "fr": "accompagner au départ",
+  "ar": "يودع المسافر"
  },
  {
   "tr": "tükenmek",
   "en": "sell out",
   "de": "ausverkaufen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "agotarse (ventas)",
+  "fr": "être en rupture de stock",
+  "ar": "تنفد الكمية"
  },
  {
   "tr": "yola çıkmak",
   "en": "set off",
   "de": "aufbrechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "partir",
+  "fr": "se mettre en route",
+  "ar": "ينطلق"
  },
  {
   "tr": "yola çıkmak, amaçlamak",
   "en": "set out",
   "de": "aufbrechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "emprender, proponerse",
+  "fr": "partir, se donner pour but",
+  "ar": "يهدف ويشرع"
  },
  {
   "tr": "kurmak",
   "en": "set up",
   "de": "gründen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "montar, establecer",
+  "fr": "mettre en place",
+  "ar": "يقيم مشروعا"
  },
  {
   "tr": "yerleşmek, sakinleşmek",
   "en": "settle down",
   "de": "sich niederlassen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "sentar cabeza",
+  "fr": "se ranger",
+  "ar": "يستقر في حياته"
  },
  {
   "tr": "gösteriş yapmak",
   "en": "show off",
   "de": "angeben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "presumir",
+  "fr": "frimer",
+  "ar": "يتباهى"
  },
  {
   "tr": "ortaya çıkmak",
   "en": "show up",
   "de": "auftauchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "presentarse",
+  "fr": "se pointer",
+  "ar": "يحضر"
  },
  {
   "tr": "kapatmak",
   "en": "shut down",
   "de": "schließen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "clausurar",
+  "fr": "fermer boutique",
+  "ar": "يغلق المنشأة"
  },
  {
   "tr": "kaydolmak",
   "en": "sign up",
   "de": "sich anmelden",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "apuntarse",
+  "fr": "s'inscrire à",
+  "ar": "يشترك في"
  },
  {
   "tr": "oturmak",
   "en": "sit down",
   "de": "sich hinsetzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "sentarse",
+  "fr": "s'asseoir",
+  "ar": "يجلس"
  },
  {
   "tr": "çözmek, düzene sokmak",
   "en": "sort out",
   "de": "klären",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "solucionar",
+  "fr": "régler",
+  "ar": "يسوي الأمر"
  },
  {
   "tr": "yüksek sesle konuşmak",
   "en": "speak up",
   "de": "lauter sprechen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "hablar más alto",
+  "fr": "parler plus fort",
+  "ar": "يرفع صوته"
  },
  {
   "tr": "desteklemek, hazır beklemek",
   "en": "stand by",
   "de": "zu jemandem stehen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "apoyar, estar listo",
+  "fr": "soutenir, se tenir prêt",
+  "ar": "يقف إلى جانبه"
  },
  {
   "tr": "anlamına gelmek, savunmak",
   "en": "stand for",
   "de": "stehen für",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "significar, defender",
+  "fr": "signifier, défendre",
+  "ar": "يرمز إلى"
  },
  {
   "tr": "öne çıkmak",
   "en": "stand out",
   "de": "auffallen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "destacarse",
+  "fr": "se démarquer",
+  "ar": "يتميز عن غيره"
  },
  {
   "tr": "savunmak",
   "en": "stand up for",
   "de": "eintreten für",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "salir en defensa",
+  "fr": "prendre la défense de",
+  "ar": "يدافع عن"
  },
  {
   "tr": "istifa etmek, çekilmek",
   "en": "step down",
   "de": "zurücktreten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "dimitir",
+  "fr": "démissionner",
+  "ar": "يتنحى"
  },
  {
   "tr": "benzemek",
   "en": "take after",
   "de": "ähneln",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "parecerse a",
+  "fr": "tenir de",
+  "ar": "يشبه أحد والديه"
  },
  {
   "tr": "sökmek",
   "en": "take apart",
   "de": "auseinandernehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "desmontar",
+  "fr": "démonter",
+  "ar": "يفك القطع"
  },
  {
   "tr": "götürmek, çıkarmak",
   "en": "take away",
   "de": "wegnehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "quitar, llevarse",
+  "fr": "emporter, enlever",
+  "ar": "يأخذ بعيدا"
  },
  {
   "tr": "geri almak",
   "en": "take back",
   "de": "zurücknehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "recuperar, retractarse",
+  "fr": "reprendre",
+  "ar": "يسترد"
  },
  {
   "tr": "anlamak, kandırmak, kabul etmek",
   "en": "take in",
   "de": "aufnehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "asimilar, engañar, acoger",
+  "fr": "assimiler, duper, accueillir",
+  "ar": "يفهم، يخدع، يؤوي"
  },
  {
   "tr": "havalanmak, çıkarmak",
   "en": "take off",
   "de": "abheben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "despegar, quitarse",
+  "fr": "décoller, ôter",
+  "ar": "تقلع، يخلع"
  },
  {
   "tr": "üstlenmek",
   "en": "take on",
   "de": "übernehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "asumir",
+  "fr": "assumer",
+  "ar": "يتولى المسؤولية"
  },
  {
   "tr": "devralmak",
   "en": "take over",
   "de": "übernehmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tomar el control",
+  "fr": "reprendre les rênes",
+  "ar": "يستلم الإدارة"
  },
  {
   "tr": "katılmak",
   "en": "take part in",
   "de": "teilnehmen an",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tomar parte",
+  "fr": "prendre part",
+  "ar": "يشارك في"
  },
  {
   "tr": "başlamak (hobi), yer kaplamak",
   "en": "take up",
   "de": "anfangen mit",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "empezar (afición), ocupar",
+  "fr": "se mettre à, occuper",
+  "ar": "يبدأ هواية، يشغل حيزا"
  },
  {
   "tr": "yıkmak",
   "en": "tear down",
   "de": "abreißen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "echar abajo",
+  "fr": "démolir",
+  "ar": "يقوض البناء"
  },
  {
   "tr": "düşünüp taşınmak",
   "en": "think over",
   "de": "überdenken",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "meditarlo",
+  "fr": "réfléchir à",
+  "ar": "يتروى"
  },
  {
   "tr": "atmak",
   "en": "throw away",
   "de": "wegwerfen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "tirar a la basura",
+  "fr": "jeter",
+  "ar": "يرمي"
  },
  {
   "tr": "denemek (kıyafet)",
   "en": "try on",
   "de": "anprobieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "probarse",
+  "fr": "essayer un vêtement",
+  "ar": "يقيس الملابس"
  },
  {
   "tr": "denemek",
   "en": "try out",
   "de": "ausprobieren",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "poner a prueba",
+  "fr": "tester",
+  "ar": "يجرب"
  },
  {
   "tr": "reddetmek, kısmak",
   "en": "turn down",
   "de": "ablehnen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "rechazar, bajar volumen",
+  "fr": "refuser, baisser",
+  "ar": "يرفض، يخفض الصوت"
  },
  {
   "tr": "dönüşmek",
   "en": "turn into",
   "de": "sich verwandeln",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "convertirse en",
+  "fr": "se transformer en",
+  "ar": "يصير"
  },
  {
   "tr": "kapatmak",
   "en": "turn off",
   "de": "ausschalten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "apagar",
+  "fr": "couper, éteindre",
+  "ar": "يطفئ الجهاز"
  },
  {
   "tr": "açmak",
   "en": "turn on",
   "de": "einschalten",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "encender",
+  "fr": "allumer, mettre en marche",
+  "ar": "يشغل الجهاز"
  },
  {
   "tr": "sonuçlanmak, ortaya çıkmak",
   "en": "turn out",
   "de": "sich herausstellen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "resultar ser",
+  "fr": "s'avérer",
+  "ar": "يتبين أنه"
  },
  {
   "tr": "ortaya çıkmak, sesi açmak",
   "en": "turn up",
   "de": "auftauchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "aparecer, subir volumen",
+  "fr": "arriver, monter le son",
+  "ar": "يظهر، يرفع الصوت"
  },
  {
   "tr": "tüketmek",
   "en": "use up",
   "de": "aufbrauchen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "gastar del todo",
+  "fr": "utiliser entièrement",
+  "ar": "يستهلك كامل الكمية"
  },
  {
   "tr": "ısınmak, ısıtmak",
   "en": "warm up",
   "de": "aufwärmen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "calentar",
+  "fr": "s'échauffer, réchauffer",
+  "ar": "يسخن"
  },
  {
   "tr": "aşındırmak, yıpratmak",
   "en": "wear out",
   "de": "abnutzen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "desgastar",
+  "fr": "user",
+  "ar": "يبلي"
  },
  {
   "tr": "çözmek, antrenman yapmak",
   "en": "work out",
   "de": "ausrechnen",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "resolver, entrenar",
+  "fr": "résoudre, faire du sport",
+  "ar": "يحل، يتمرن"
  },
  {
   "tr": "not almak",
   "en": "write down",
   "de": "aufschreiben",
-  "level": "YDS"
+  "level": "YDS",
+  "es": "apuntar",
+  "fr": "noter par écrit",
+  "ar": "يكتب للتذكر"
  },
  {
   "tr": "akademik yıl",
   "en": "academic year",
   "de": "Studienjahr",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "año académico",
+  "fr": "année universitaire",
+  "ar": "العام الدراسي"
  },
  {
   "tr": "yetişkinlik",
   "en": "adulthood",
   "de": "Erwachsenenalter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "edad adulta",
+  "fr": "âge adulte",
+  "ar": "سن الرشد"
  },
  {
   "tr": "reklamcılık",
   "en": "advertising",
   "de": "Werbung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "publicidad (sector)",
+  "fr": "publicité (métier)",
+  "ar": "صناعة الإعلان"
  },
  {
   "tr": "uygun fiyatlı",
   "en": "affordable",
   "de": "erschwinglich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "asequible",
+  "fr": "abordable",
+  "ar": "معقول السعر"
  },
  {
   "tr": "havayolu şirketi",
   "en": "airline",
   "de": "Fluggesellschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aerolínea",
+  "fr": "compagnie aérienne",
+  "ar": "شركة طيران"
  },
  {
   "tr": "alerji",
   "en": "allergy",
   "de": "Allergie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "alergia",
+  "fr": "allergie",
+  "ar": "حساسية"
  },
  {
   "tr": "eğlence",
   "en": "amusement",
   "de": "Vergnügen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "diversión",
+  "fr": "amusement",
+  "ar": "تسلية"
  },
  {
   "tr": "hayvan hakları",
   "en": "animal rights",
   "de": "Tierrechte",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "derechos de los animales",
+  "fr": "droits des animaux",
+  "ar": "حقوق الحيوان"
  },
  {
   "tr": "çıraklık",
   "en": "apprenticeship",
   "de": "Lehre",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aprendizaje de oficio",
+  "fr": "apprentissage",
+  "ar": "التلمذة المهنية"
  },
  {
   "tr": "akvaryum",
   "en": "aquarium",
   "de": "Aquarium",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "acuario",
+  "fr": "aquarium",
+  "ar": "حوض السمك"
  },
  {
   "tr": "arkeoloji",
   "en": "archaeology",
   "de": "Archäologie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "arqueología",
+  "fr": "archéologie",
+  "ar": "علم الآثار"
  },
  {
   "tr": "yapay zekâ",
   "en": "artificial intelligence",
   "de": "künstliche Intelligenz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "inteligencia artificial",
+  "fr": "intelligence artificielle",
+  "ar": "الذكاء الاصطناعي"
  },
  {
   "tr": "sığınma",
   "en": "asylum",
   "de": "Asyl",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "asilo",
+  "fr": "asile",
+  "ar": "اللجوء"
  },
  {
   "tr": "müzayede",
   "en": "auction",
   "de": "Auktion",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "subasta",
+  "fr": "vente aux enchères",
+  "ar": "مزاد"
  },
  {
   "tr": "çığ",
   "en": "avalanche",
   "de": "Lawine",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "avalancha",
+  "fr": "avalanche",
+  "ar": "انهيار ثلجي"
  },
  {
   "tr": "bekâr, lisans",
   "en": "bachelor",
   "de": "Junggeselle",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "soltero, licenciado",
+  "fr": "célibataire, licencié",
+  "ar": "أعزب"
  },
  {
   "tr": "iflas",
   "en": "bankruptcy",
   "de": "Insolvenz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "bancarrota",
+  "fr": "faillite",
+  "ar": "إفلاس"
  },
  {
   "tr": "kelepir, pazarlık",
   "en": "bargain",
   "de": "Schnäppchen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ganga, regatear",
+  "fr": "bonne affaire",
+  "ar": "صفقة رابحة"
  },
  {
   "tr": "biyografi",
   "en": "biography",
   "de": "Biografie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "biografía",
+  "fr": "biographie",
+  "ar": "سيرة حياة"
  },
  {
   "tr": "biyoloji",
   "en": "biology",
   "de": "Biologie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "biología",
+  "fr": "biologie",
+  "ar": "علم الأحياء"
  },
  {
   "tr": "doğum oranı",
   "en": "birthrate",
   "de": "Geburtenrate",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "natalidad",
+  "fr": "natalité",
+  "ar": "نسبة الولادات"
  },
  {
   "tr": "elektrik kesintisi",
   "en": "blackout",
   "de": "Stromausfall",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "apagón",
+  "fr": "panne de courant",
+  "ar": "انقطاع الكهرباء"
  },
  {
   "tr": "blog yazarı",
   "en": "blogger",
   "de": "Blogger",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "bloguero",
+  "fr": "blogueur",
+  "ar": "مدون"
  },
  {
   "tr": "yatılı okul",
   "en": "boarding school",
   "de": "Internat",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "internado",
+  "fr": "internat",
+  "ar": "مدرسة داخلية"
  },
  {
   "tr": "zorbalık",
   "en": "bullying",
   "de": "Mobbing",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "acoso escolar",
+  "fr": "harcèlement scolaire",
+  "ar": "التنمر"
  },
  {
   "tr": "hırsız",
   "en": "burglar",
   "de": "Einbrecher",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ladrón de casas",
+  "fr": "cambrioleur",
+  "ar": "لص المنازل"
  },
  {
   "tr": "başkent",
   "en": "capital city",
   "de": "Hauptstadt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ciudad capital",
+  "fr": "capitale",
+  "ar": "العاصمة"
  },
  {
   "tr": "karbondioksit",
   "en": "carbon dioxide",
   "de": "Kohlendioxid",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dióxido de carbono",
+  "fr": "dioxyde de carbone",
+  "ar": "ثاني أكسيد الكربون"
  },
  {
   "tr": "kariyer yolu",
   "en": "career path",
   "de": "Karriereweg",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trayectoria profesional",
+  "fr": "parcours professionnel",
+  "ar": "المسار المهني"
  },
  {
   "tr": "sığır, büyükbaş hayvan",
   "en": "cattle",
   "de": "Vieh",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ganado vacuno",
+  "fr": "bovins",
+  "ar": "الأبقار"
  },
  {
   "tr": "ünlü kişi",
   "en": "celebrity",
   "de": "Berühmtheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "famoso",
+  "fr": "célébrité",
+  "ar": "شخص مشهور"
  },
  {
   "tr": "tören",
   "en": "ceremony",
   "de": "Zeremonie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ceremonia",
+  "fr": "cérémonie",
+  "ar": "مراسم"
  },
  {
   "tr": "sertifika",
   "en": "certificate",
   "de": "Zertifikat",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "certificado",
+  "fr": "certificat",
+  "ar": "شهادة"
  },
  {
   "tr": "kronik hastalık",
   "en": "chronic illness",
   "de": "chronische Krankheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "enfermedad crónica",
+  "fr": "maladie chronique",
+  "ar": "مرض مزمن"
  },
  {
   "tr": "vatandaşlık",
   "en": "citizenship",
   "de": "Staatsbürgerschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ciudadanía",
+  "fr": "citoyenneté",
+  "ar": "المواطنة"
  },
  {
   "tr": "klinik",
   "en": "clinic",
   "de": "Klinik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "clínica",
+  "fr": "clinique",
+  "ar": "عيادة"
  },
  {
   "tr": "işe gidip gelme",
   "en": "commuting",
   "de": "Pendeln",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desplazamiento diario",
+  "fr": "trajets quotidiens",
+  "ar": "التنقل للعمل"
  },
  {
   "tr": "kompost",
   "en": "compost",
   "de": "Kompost",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "compost",
+  "fr": "compost",
+  "ar": "سماد عضوي"
  },
  {
   "tr": "kirlenme",
   "en": "contamination",
   "de": "Verunreinigung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contaminación",
+  "fr": "contamination",
+  "ar": "تلوث بالمواد"
  },
  {
   "tr": "kozmetik",
   "en": "cosmetics",
   "de": "Kosmetik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cosméticos",
+  "fr": "cosmétiques",
+  "ar": "مستحضرات التجميل"
  },
  {
   "tr": "danışman",
   "en": "counselor",
   "de": "Berater",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "orientador",
+  "fr": "conseiller",
+  "ar": "مرشد نفسي"
  },
  {
   "tr": "mahkeme salonu",
   "en": "courtroom",
   "de": "Gerichtssaal",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sala del tribunal",
+  "fr": "salle d'audience",
+  "ar": "قاعة المحكمة"
  },
  {
   "tr": "usta, zanaatkâr",
   "en": "craftsman",
   "de": "Handwerker",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "artesano",
+  "fr": "artisan",
+  "ar": "حرفي"
  },
  {
   "tr": "siber suç",
   "en": "cybercrime",
   "de": "Cyberkriminalität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ciberdelito",
+  "fr": "cybercriminalité",
+  "ar": "الجريمة الإلكترونية"
  },
  {
   "tr": "günlük rutin",
   "en": "daily routine",
   "de": "Tagesablauf",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "rutina diaria",
+  "fr": "routine quotidienne",
+  "ar": "الروتين اليومي"
  },
  {
   "tr": "veri tabanı",
   "en": "database",
   "de": "Datenbank",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "base de datos",
+  "fr": "base de données",
+  "ar": "قاعدة بيانات"
  },
  {
   "tr": "susuzluk, dehidrasyon",
   "en": "dehydration",
   "de": "Dehydrierung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "deshidratación",
+  "fr": "déshydratation",
+  "ar": "الجفاف الجسدي"
  },
  {
   "tr": "diş ile ilgili",
   "en": "dental",
   "de": "zahnärztlich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dental",
+  "fr": "dentaire",
+  "ar": "متعلق بالأسنان"
  },
  {
   "tr": "depresyon",
   "en": "depression",
   "de": "Depression",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "depresión",
+  "fr": "dépression",
+  "ar": "اكتئاب"
  },
  {
   "tr": "gelişmekte olan ülke",
   "en": "developing country",
   "de": "Entwicklungsland",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "país en desarrollo",
+  "fr": "pays en développement",
+  "ar": "دولة نامية"
  },
  {
   "tr": "diyabet",
   "en": "diabetes",
   "de": "Diabetes",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "diabetes",
+  "fr": "diabète",
+  "ar": "داء السكري"
  },
  {
   "tr": "boşanma",
   "en": "divorce",
   "de": "Scheidung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "divorcio",
+  "fr": "divorce",
+  "ar": "طلاق"
  },
  {
   "tr": "belgesel",
   "en": "documentary",
   "de": "Dokumentarfilm",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "documental",
+  "fr": "documentaire",
+  "ar": "فيلم وثائقي"
  },
  {
   "tr": "ekoloji",
   "en": "ecology",
   "de": "Ökologie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ecología",
+  "fr": "écologie",
+  "ar": "علم البيئة"
  },
  {
   "tr": "elektrik",
   "en": "electricity",
   "de": "Elektrizität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "electricidad",
+  "fr": "électricité",
+  "ar": "الكهرباء"
  },
  {
   "tr": "göç etmek, yurt dışına çıkmak",
   "en": "emigrate",
   "de": "auswandern",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "emigrar",
+  "fr": "émigrer",
+  "ar": "يغترب"
  },
  {
   "tr": "nesli tükenmekte olan tür",
   "en": "endangered species",
   "de": "gefährdete Art",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "especie amenazada",
+  "fr": "espèce menacée",
+  "ar": "نوع مهدد"
  },
  {
   "tr": "değişim öğrencisi",
   "en": "exchange student",
   "de": "Austauschschüler",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "estudiante de intercambio",
+  "fr": "étudiant d'échange",
+  "ar": "طالب تبادل"
  },
  {
   "tr": "ders dışı",
   "en": "extracurricular",
   "de": "außerschulisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "extraescolar",
+  "fr": "extrascolaire",
+  "ar": "خارج المنهج"
  },
  {
   "tr": "aile planlaması",
   "en": "family planning",
   "de": "Familienplanung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "planificación familiar",
+  "fr": "planification familiale",
+  "ar": "تنظيم الأسرة"
  },
  {
   "tr": "güzel sanatlar",
   "en": "fine arts",
   "de": "schöne Künste",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "bellas artes",
+  "fr": "beaux-arts",
+  "ar": "الفنون الجميلة"
  },
  {
   "tr": "balıkçılık, balık tutma",
   "en": "fishing",
   "de": "Fischerei",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pesca",
+  "fr": "pêche",
+  "ar": "صيد السمك"
  },
  {
   "tr": "halk, geleneksel",
   "en": "folk",
   "de": "Volk",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "popular, tradicional",
+  "fr": "populaire, folklorique",
+  "ar": "شعبي تراثي"
  },
  {
   "tr": "yabancı",
   "en": "foreigner",
   "de": "Ausländer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "extranjero",
+  "fr": "étranger",
+  "ar": "أجنبي"
  },
  {
   "tr": "serbest çalışan",
   "en": "freelance",
   "de": "freiberuflich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trabajo independiente",
+  "fr": "en free-lance",
+  "ar": "عمل حر"
  },
  {
   "tr": "yakıt",
   "en": "fuel",
   "de": "Kraftstoff",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "combustible",
+  "fr": "carburant",
+  "ar": "وقود"
  },
  {
   "tr": "bağış toplama",
   "en": "fundraising",
   "de": "Spendensammlung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "recaudación de fondos",
+  "fr": "collecte de fonds",
+  "ar": "جمع التبرعات"
  },
  {
   "tr": "alet, cihaz",
   "en": "gadget",
   "de": "Gerät",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "artilugio",
+  "fr": "gadget",
+  "ar": "أداة ذكية"
  },
  {
   "tr": "boşluk yılı",
   "en": "gap year",
   "de": "Auszeit-Jahr",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "año sabático",
+  "fr": "année sabbatique",
+  "ar": "سنة التوقف الدراسي"
  },
  {
   "tr": "genetik",
   "en": "genetic",
   "de": "genetisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "genético",
+  "fr": "génétique",
+  "ar": "وراثي"
  },
  {
   "tr": "coğrafya",
   "en": "geography",
   "de": "Geografie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "geografía",
+  "fr": "géographie",
+  "ar": "الجغرافيا"
  },
  {
   "tr": "sağlık hizmeti",
   "en": "health care",
   "de": "Gesundheitsversorgung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cuidado de la salud",
+  "fr": "soins médicaux",
+  "ar": "العناية الطبية"
  },
  {
   "tr": "evsiz",
   "en": "homeless",
   "de": "obdachlos",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sin hogar",
+  "fr": "sans-abri",
+  "ar": "بلا مأوى"
  },
  {
   "tr": "ödev",
   "en": "homework",
   "de": "Hausaufgaben",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "deberes",
+  "fr": "devoirs",
+  "ar": "الواجب المنزلي"
  },
  {
   "tr": "konut, barınma",
   "en": "housing",
   "de": "Wohnraum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "vivienda",
+  "fr": "logement",
+  "ar": "الإسكان"
  },
  {
   "tr": "insanlık",
   "en": "humanity",
   "de": "Menschheit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "humanidad",
+  "fr": "humanité",
+  "ar": "البشرية"
  },
  {
   "tr": "faiz oranı",
   "en": "interest rate",
   "de": "Zinssatz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tipo de interés",
+  "fr": "taux d'intérêt",
+  "ar": "سعر الفائدة"
  },
  {
   "tr": "staj",
   "en": "internship",
   "de": "Praktikum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prácticas",
+  "fr": "stage",
+  "ar": "تدريب عملي"
  },
  {
   "tr": "gazetecilik",
   "en": "journalism",
   "de": "Journalismus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "periodismo",
+  "fr": "journalisme",
+  "ar": "الصحافة"
  },
  {
   "tr": "anaokulu",
   "en": "kindergarten",
   "de": "Kindergarten",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "jardín de infancia",
+  "fr": "jardin d'enfants",
+  "ar": "روضة الأطفال"
  },
  {
   "tr": "laboratuvar",
   "en": "laboratory",
   "de": "Labor",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "laboratorio",
+  "fr": "laboratoire",
+  "ar": "مختبر"
  },
  {
   "tr": "dizüstü bilgisayar",
   "en": "laptop",
   "de": "Laptop",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ordenador portátil",
+  "fr": "ordinateur portable",
+  "ar": "حاسوب محمول"
  },
  {
   "tr": "bölge, yöre",
   "en": "locality",
   "de": "Ortschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "localidad",
+  "fr": "localité",
+  "ar": "ناحية"
  },
  {
   "tr": "piyango",
   "en": "lottery",
   "de": "Lotterie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "lotería",
+  "fr": "loterie",
+  "ar": "يانصيب"
  },
  {
   "tr": "maraton",
   "en": "marathon",
   "de": "Marathon",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "maratón",
+  "fr": "marathon",
+  "ar": "ماراثون"
  },
  {
   "tr": "pazarlama",
   "en": "marketing",
   "de": "Marketing",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mercadotecnia",
+  "fr": "marketing",
+  "ar": "التسويق"
  },
  {
   "tr": "belediye başkanı",
   "en": "mayor",
   "de": "Bürgermeister",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "alcalde",
+  "fr": "maire",
+  "ar": "رئيس البلدية"
  },
  {
   "tr": "üyelik",
   "en": "membership",
   "de": "Mitgliedschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "afiliación como socio",
+  "fr": "adhésion",
+  "ar": "العضوية"
  },
  {
   "tr": "akıl hocası",
   "en": "mentor",
   "de": "Mentor",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mentor",
+  "fr": "mentor",
+  "ar": "موجه"
  },
  {
   "tr": "cep telefonu",
   "en": "mobile phone",
   "de": "Handy",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "teléfono móvil",
+  "fr": "téléphone portable",
+  "ar": "هاتف محمول"
  },
  {
   "tr": "anıt",
   "en": "monument",
   "de": "Denkmal",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "monumento",
+  "fr": "monument",
+  "ar": "نصب تذكاري"
  },
  {
   "tr": "doğal afet",
   "en": "natural disaster",
   "de": "Naturkatastrophe",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desastre natural",
+  "fr": "catastrophe naturelle",
+  "ar": "كارثة طبيعية"
  },
  {
   "tr": "yetim",
   "en": "orphan",
   "de": "Waise",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "huérfano",
+  "fr": "orphelin",
+  "ar": "يتيم"
  },
  {
   "tr": "ozon",
   "en": "ozone",
   "de": "Ozon",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ozono",
+  "fr": "ozone",
+  "ar": "أوزون"
  },
  {
   "tr": "hekim",
   "en": "physician",
   "de": "Arzt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "médico",
+  "fr": "médecin",
+  "ar": "طبيب"
  },
  {
   "tr": "hac, kutsal yolculuk",
   "en": "pilgrimage",
   "de": "Pilgerreise",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "peregrinación",
+  "fr": "pèlerinage",
+  "ar": "رحلة الحج"
  },
  {
   "tr": "reçete",
   "en": "prescription",
   "de": "Rezept",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "receta médica",
+  "fr": "ordonnance",
+  "ar": "وصفة طبية"
  },
  {
   "tr": "propaganda",
   "en": "propaganda",
   "de": "Propaganda",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "propaganda",
+  "fr": "propagande",
+  "ar": "دعاية سياسية"
  },
  {
   "tr": "protesto",
   "en": "protest",
   "de": "Protest",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "protesta",
+  "fr": "manifestation",
+  "ar": "احتجاج"
  },
  {
   "tr": "resmî tatil",
   "en": "public holiday",
   "de": "Feiertag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "día festivo",
+  "fr": "jour férié",
+  "ar": "عطلة رسمية"
  },
  {
   "tr": "yayıncı",
   "en": "publisher",
   "de": "Verlag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "editorial (empresa)",
+  "fr": "éditeur",
+  "ar": "ناشر"
  },
  {
   "tr": "karantina",
   "en": "quarantine",
   "de": "Quarantäne",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cuarentena",
+  "fr": "quarantaine",
+  "ar": "حجر صحي"
  },
  {
   "tr": "radyasyon",
   "en": "radiation",
   "de": "Strahlung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "radiación",
+  "fr": "radiation",
+  "ar": "إشعاع"
  },
  {
   "tr": "yağmur ormanı",
   "en": "rainforest",
   "de": "Regenwald",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "selva tropical",
+  "fr": "forêt tropicale",
+  "ar": "غابة مطيرة"
  },
  {
   "tr": "referandum",
   "en": "referendum",
   "de": "Volksabstimmung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "referéndum",
+  "fr": "référendum",
+  "ar": "استفتاء"
  },
  {
   "tr": "akıllı telefon",
   "en": "smartphone",
   "de": "Smartphone",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "teléfono inteligente",
+  "fr": "smartphone",
+  "ar": "هاتف ذكي"
  },
  {
   "tr": "güneş enerjisi ile ilgili",
   "en": "solar",
   "de": "Solar-",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "solar",
+  "fr": "solaire",
+  "ar": "شمسي"
  },
  {
   "tr": "sponsor",
   "en": "sponsor",
   "de": "Sponsor",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "patrocinador",
+  "fr": "sponsor",
+  "ar": "راع ممول"
  },
  {
   "tr": "ders programı",
   "en": "syllabus",
   "de": "Lehrplan",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "temario",
+  "fr": "programme de cours",
+  "ar": "مقرر دراسي"
  },
  {
   "tr": "genç, ergen",
   "en": "teenager",
   "de": "Teenager",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "adolescente",
+  "fr": "jeune de 13 à 19 ans",
+  "ar": "مراهق يافع"
  },
  {
   "tr": "terörizm",
   "en": "terrorism",
   "de": "Terrorismus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "terrorismo",
+  "fr": "terrorisme",
+  "ar": "الإرهاب"
  },
  {
   "tr": "hırsızlık",
   "en": "theft",
   "de": "Diebstahl",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "robo",
+  "fr": "vol",
+  "ar": "سرقة"
  },
  {
   "tr": "organ nakli",
   "en": "transplant",
   "de": "Transplantation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "trasplante",
+  "fr": "transplantation",
+  "ar": "زراعة عضو"
  },
  {
   "tr": "giriş ücreti",
   "en": "admission fee",
   "de": "Eintrittspreis",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "precio de entrada",
+  "fr": "droit d'entrée",
+  "ar": "رسم الدخول"
  },
  {
   "tr": "hava kirliliği",
   "en": "air pollution",
   "de": "Luftverschmutzung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "contaminación del aire",
+  "fr": "pollution de l'air",
+  "ar": "تلوث الهواء"
  },
  {
   "tr": "algoritma",
   "en": "algorithm",
   "de": "Algorithmus",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "algoritmo",
+  "fr": "algorithme",
+  "ar": "خوارزمية"
  },
  {
   "tr": "alternatif enerji",
   "en": "alternative energy",
   "de": "alternative Energie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "energía alternativa",
+  "fr": "énergie alternative",
+  "ar": "طاقة بديلة"
  },
  {
   "tr": "antropoloji",
   "en": "anthropology",
   "de": "Anthropologie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "antropología",
+  "fr": "anthropologie",
+  "ar": "علم الإنسان"
  },
  {
   "tr": "antika",
   "en": "antique",
   "de": "Antiquität",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "antigüedad (objeto)",
+  "fr": "antiquité (objet)",
+  "ar": "تحفة قديمة"
  },
  {
   "tr": "arşiv",
   "en": "archive",
   "de": "Archiv",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "archivo histórico",
+  "fr": "archives",
+  "ar": "أرشيف"
  },
  {
   "tr": "eser, tarihî nesne",
   "en": "artifact",
   "de": "Artefakt",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "artefacto histórico",
+  "fr": "artéfact",
+  "ar": "قطعة أثرية"
  },
  {
   "tr": "astronomi",
   "en": "astronomy",
   "de": "Astronomie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "astronomía",
+  "fr": "astronomie",
+  "ar": "علم الفلك"
  },
  {
   "tr": "atletizm",
   "en": "athletics",
   "de": "Leichtathletik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atletismo",
+  "fr": "athlétisme",
+  "ar": "ألعاب القوى"
  },
  {
   "tr": "cazibe, turistik yer",
   "en": "attraction",
   "de": "Attraktion",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atractivo turístico",
+  "fr": "attraction",
+  "ar": "عامل جذب"
  },
  {
   "tr": "sırt çantasıyla gezme",
   "en": "backpacking",
   "de": "Rucksackreisen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mochilear",
+  "fr": "voyage sac au dos",
+  "ar": "السفر بحقيبة الظهر"
  },
  {
   "tr": "bakteri",
   "en": "bacteria",
   "de": "Bakterien",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "bacterias",
+  "fr": "bactéries",
+  "ar": "بكتيريا"
  },
  {
   "tr": "biyodizel",
   "en": "biodiesel",
   "de": "Biodiesel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "biodiésel",
+  "fr": "biodiesel",
+  "ar": "ديزل حيوي"
  },
  {
   "tr": "kuş gözlemciliği",
   "en": "bird watching",
   "de": "Vogelbeobachtung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "avistamiento de aves",
+  "fr": "observation des oiseaux",
+  "ar": "مراقبة الطيور"
  },
  {
   "tr": "botanik",
   "en": "botany",
   "de": "Botanik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "botánica",
+  "fr": "botanique",
+  "ar": "علم النبات"
  },
  {
   "tr": "beyin fırtınası yapmak",
   "en": "brainstorm",
   "de": "Brainstorming",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "hacer lluvia de ideas",
+  "fr": "faire un remue-méninges",
+  "ar": "يعصف ذهنيا"
  },
  {
   "tr": "yayıncı",
   "en": "broadcaster",
   "de": "Sender",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "locutor",
+  "fr": "diffuseur",
+  "ar": "مذيع"
  },
  {
   "tr": "broşür",
   "en": "brochure",
   "de": "Broschüre",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "folleto",
+  "fr": "brochure",
+  "ar": "كتيب دعائي"
  },
  {
   "tr": "kamp alanı",
   "en": "campsite",
   "de": "Campingplatz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "zona de acampada",
+  "fr": "terrain de camping",
+  "ar": "مخيم"
  },
  {
   "tr": "karbon vergisi",
   "en": "carbon tax",
   "de": "CO2-Steuer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "impuesto al carbono",
+  "fr": "taxe carbone",
+  "ar": "ضريبة الكربون"
  },
  {
   "tr": "ortak araç kullanımı",
   "en": "carpool",
   "de": "Fahrgemeinschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "coche compartido",
+  "fr": "covoiturage",
+  "ar": "مشاركة السيارة"
  },
  {
   "tr": "yemek hizmeti",
   "en": "catering",
   "de": "Catering",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "servicio de catering",
+  "fr": "service traiteur",
+  "ar": "تموين الحفلات"
  },
  {
   "tr": "vatandaş bilimi",
   "en": "citizen science",
   "de": "Bürgerwissenschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ciencia ciudadana",
+  "fr": "science participative",
+  "ar": "علم المواطن"
  },
  {
   "tr": "kıyı erozyonu",
   "en": "coastal erosion",
   "de": "Küstenerosion",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "erosión costera",
+  "fr": "érosion côtière",
+  "ar": "تآكل السواحل"
  },
  {
   "tr": "sömürgeleştirme",
   "en": "colonization",
   "de": "Kolonisierung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "colonización",
+  "fr": "colonisation",
+  "ar": "استعمار"
  },
  {
   "tr": "toplum merkezi",
   "en": "community center",
   "de": "Gemeindezentrum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "centro cívico",
+  "fr": "centre communautaire",
+  "ar": "مركز اجتماعي"
  },
  {
   "tr": "zorunlu",
   "en": "compulsory",
   "de": "obligatorisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "obligatorio",
+  "fr": "obligatoire",
+  "ar": "إجباري"
  },
  {
   "tr": "doğa koruyucu",
   "en": "conservationist",
   "de": "Naturschützer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "conservacionista",
+  "fr": "défenseur de la nature",
+  "ar": "ناشط في حماية الطبيعة"
  },
  {
   "tr": "danışma, muayene",
   "en": "consultation",
   "de": "Beratung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "consulta médica",
+  "fr": "consultation",
+  "ar": "استشارة"
  },
  {
   "tr": "kooperatif, iş birliğine açık",
   "en": "cooperative",
   "de": "Genossenschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cooperativa",
+  "fr": "coopérative",
+  "ar": "تعاونية"
  },
  {
   "tr": "telif hakkı",
   "en": "copyright",
   "de": "Urheberrecht",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "derechos de autor",
+  "fr": "droit d'auteur",
+  "ar": "حقوق النشر"
  },
  {
   "tr": "kitle fonlaması",
   "en": "crowdfunding",
   "de": "Crowdfunding",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "micromecenazgo",
+  "fr": "financement participatif",
+  "ar": "التمويل الجماعي"
  },
  {
   "tr": "kültürel miras",
   "en": "cultural heritage",
   "de": "Kulturerbe",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "patrimonio cultural",
+  "fr": "patrimoine culturel",
+  "ar": "التراث الثقافي"
  },
  {
   "tr": "gümrük memuru",
   "en": "customs officer",
   "de": "Zollbeamter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "agente de aduanas",
+  "fr": "douanier",
+  "ar": "موظف الجمارك"
  },
  {
   "tr": "bisiklet yolu",
   "en": "cycling lane",
   "de": "Radweg",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "carril bici",
+  "fr": "piste cyclable",
+  "ar": "مسار الدراجات"
  },
  {
   "tr": "veri koruma",
   "en": "data protection",
   "de": "Datenschutz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "protección de datos",
+  "fr": "protection des données",
+  "ar": "حماية البيانات"
  },
  {
   "tr": "ondalık",
   "en": "decimal",
   "de": "Dezimal",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "decimal",
+  "fr": "décimal",
+  "ar": "عشري"
  },
  {
   "tr": "gözaltı, ceza",
   "en": "detention",
   "de": "Haft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "detención, castigo",
+  "fr": "détention, retenue",
+  "ar": "احتجاز"
  },
  {
   "tr": "dijital okuryazarlık",
   "en": "digital literacy",
   "de": "digitale Kompetenz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "alfabetización digital",
+  "fr": "culture numérique",
+  "ar": "الثقافة الرقمية"
  },
  {
   "tr": "yurt",
   "en": "dormitory",
   "de": "Wohnheim",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "residencia estudiantil",
+  "fr": "dortoir",
+  "ar": "سكن جامعي"
  },
  {
   "tr": "indirmek",
   "en": "download",
   "de": "herunterladen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "descargar",
+  "fr": "télécharger",
+  "ar": "ينزل ملفا"
  },
  {
   "tr": "dron, insansız hava aracı",
   "en": "drone",
   "de": "Drohne",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dron",
+  "fr": "drone",
+  "ar": "طائرة مسيرة"
  },
  {
   "tr": "disleksi",
   "en": "dyslexia",
   "de": "Legasthenie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "dislexia",
+  "fr": "dyslexie",
+  "ar": "عسر القراءة"
  },
  {
   "tr": "e-ticaret",
   "en": "e-commerce",
   "de": "E-Commerce",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "comercio electrónico",
+  "fr": "commerce en ligne",
+  "ar": "التجارة الإلكترونية"
  },
  {
   "tr": "çevre dostu",
   "en": "eco-friendly",
   "de": "umweltfreundlich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ecológico",
+  "fr": "écologique",
+  "ar": "صديق للبيئة"
  },
  {
   "tr": "elektrikli araç",
   "en": "electric vehicle",
   "de": "Elektrofahrzeug",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "vehículo eléctrico",
+  "fr": "véhicule électrique",
+  "ar": "سيارة كهربائية"
  },
  {
   "tr": "elçilik, büyükelçilik",
   "en": "embassy",
   "de": "Botschaft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "embajada",
+  "fr": "ambassade",
+  "ar": "سفارة"
  },
  {
   "tr": "ansiklopedi",
   "en": "encyclopedia",
   "de": "Enzyklopädie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "enciclopedia",
+  "fr": "encyclopédie",
+  "ar": "موسوعة"
  },
  {
   "tr": "mühendislik",
   "en": "engineering",
   "de": "Ingenieurwesen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ingeniería",
+  "fr": "ingénierie",
+  "ar": "الهندسة"
  },
  {
   "tr": "giriş sınavı",
   "en": "entrance exam",
   "de": "Aufnahmeprüfung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "examen de ingreso",
+  "fr": "examen d'entrée",
+  "ar": "امتحان القبول"
  },
  {
   "tr": "ekvator",
   "en": "equator",
   "de": "Äquator",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ecuador",
+  "fr": "équateur",
+  "ar": "خط الاستواء"
  },
  {
   "tr": "etik",
   "en": "ethics",
   "de": "Ethik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "ética",
+  "fr": "éthique (discipline)",
+  "ar": "علم الأخلاق"
  },
  {
   "tr": "gezi",
   "en": "excursion",
   "de": "Ausflug",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "excursión",
+  "fr": "excursion",
+  "ar": "نزهة"
  },
  {
   "tr": "egzotik",
   "en": "exotic",
   "de": "exotisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "exótico",
+  "fr": "exotique",
+  "ar": "غريب من بلاد بعيدة"
  },
  {
   "tr": "fast food",
   "en": "fast food",
   "de": "Fastfood",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "comida rápida",
+  "fr": "restauration rapide",
+  "ar": "وجبات سريعة"
  },
  {
   "tr": "feribot",
   "en": "ferry",
   "de": "Fähre",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "transbordador",
+  "fr": "ferry",
+  "ar": "عبارة"
  },
  {
   "tr": "lif",
   "en": "fiber",
   "de": "Ballaststoff",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fibra",
+  "fr": "fibre",
+  "ar": "ألياف"
  },
  {
   "tr": "zindelik, fitness",
   "en": "fitness",
   "de": "Fitness",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "forma física",
+  "fr": "forme physique",
+  "ar": "اللياقة البدنية"
  },
  {
   "tr": "uçuş görevlisi",
   "en": "flight attendant",
   "de": "Flugbegleiter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "auxiliar de vuelo",
+  "fr": "agent de bord",
+  "ar": "مضيف طيران"
  },
  {
   "tr": "besin zinciri",
   "en": "food chain",
   "de": "Nahrungskette",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cadena alimentaria",
+  "fr": "chaîne alimentaire",
+  "ar": "السلسلة الغذائية"
  },
  {
   "tr": "adli",
   "en": "forensic",
   "de": "forensisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "forense",
+  "fr": "médico-légal",
+  "ar": "جنائي"
  },
  {
   "tr": "sınır, bölge sınırı",
   "en": "frontier",
   "de": "Grenze",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "frontera",
+  "fr": "frontière, confins",
+  "ar": "تخوم"
  },
  {
   "tr": "galaksi",
   "en": "galaxy",
   "de": "Galaxie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "galaxia",
+  "fr": "galaxie",
+  "ar": "مجرة"
  },
  {
   "tr": "giysi",
   "en": "garment",
   "de": "Kleidungsstück",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prenda de vestir",
+  "fr": "vêtement",
+  "ar": "قطعة ملابس"
  },
  {
   "tr": "gen",
   "en": "gene",
   "de": "Gen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gen",
+  "fr": "gène",
+  "ar": "مورثة"
  },
  {
   "tr": "yerçekimi",
   "en": "gravity",
   "de": "Schwerkraft",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gravedad",
+  "fr": "gravité",
+  "ar": "الجاذبية"
  },
  {
   "tr": "rehber kitap",
   "en": "guidebook",
   "de": "Reiseführer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "guía de viaje",
+  "fr": "guide touristique (livre)",
+  "ar": "دليل سياحي"
  },
  {
   "tr": "jimnastik",
   "en": "gymnastics",
   "de": "Gymnastik",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "gimnasia",
+  "fr": "gymnastique",
+  "ar": "الجمباز"
  },
  {
   "tr": "bitkisel",
   "en": "herbal",
   "de": "pflanzlich",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "herbal",
+  "fr": "à base de plantes",
+  "ar": "عشبي"
  },
  {
   "tr": "doğa yürüyüşü",
   "en": "hiking",
   "de": "Wandern",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "senderismo",
+  "fr": "randonnée",
+  "ar": "المشي الجبلي"
  },
  {
   "tr": "tarihçi",
   "en": "historian",
   "de": "Historiker",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "historiador",
+  "fr": "historien",
+  "ar": "مؤرخ"
  },
  {
   "tr": "pansiyon, hostel",
   "en": "hostel",
   "de": "Herberge",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "albergue",
+  "fr": "auberge de jeunesse",
+  "ar": "نزل الشباب"
  },
  {
   "tr": "nem",
   "en": "humidity",
   "de": "Luftfeuchtigkeit",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "humedad",
+  "fr": "humidité",
+  "ar": "رطوبة"
  },
  {
   "tr": "hidroelektrik",
   "en": "hydroelectric",
   "de": "Wasserkraft-",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "hidroeléctrico",
+  "fr": "hydroélectrique",
+  "ar": "كهرومائي"
  },
  {
   "tr": "bağışıklık sistemi",
   "en": "immune system",
   "de": "Immunsystem",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "sistema inmunitario",
+  "fr": "système immunitaire",
+  "ar": "جهاز المناعة"
  },
  {
   "tr": "yerli",
   "en": "indigenous",
   "de": "indigen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "indígena",
+  "fr": "indigène",
+  "ar": "أصلي من السكان"
  },
  {
   "tr": "eğitmen",
   "en": "instructor",
   "de": "Ausbilder",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "instructor",
+  "fr": "instructeur",
+  "ar": "مدرب"
  },
  {
   "tr": "yalıtım",
   "en": "insulation",
   "de": "Dämmung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aislamiento térmico",
+  "fr": "isolation",
+  "ar": "العزل"
  },
  {
   "tr": "tercüman",
   "en": "interpreter",
   "de": "Dolmetscher",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "intérprete",
+  "fr": "interprète",
+  "ar": "مترجم فوري"
  },
  {
   "tr": "güzergâh, seyahat programı",
   "en": "itinerary",
   "de": "Reiseroute",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "itinerario",
+  "fr": "itinéraire",
+  "ar": "خط سير الرحلة"
  },
  {
   "tr": "jet lag",
   "en": "jet lag",
   "de": "Jetlag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "desfase horario",
+  "fr": "décalage horaire",
+  "ar": "اضطراب فرق التوقيت"
  },
  {
   "tr": "ana konuşma",
   "en": "keynote",
   "de": "Grundsatzrede",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "discurso principal",
+  "fr": "discours d'ouverture",
+  "ar": "الخطاب الرئيسي"
  },
  {
   "tr": "ev sahibi",
   "en": "landlord",
   "de": "Vermieter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "casero",
+  "fr": "propriétaire bailleur",
+  "ar": "مالك العقار"
  },
  {
   "tr": "okuryazarlık oranı",
   "en": "literacy rate",
   "de": "Alphabetisierungsrate",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tasa de alfabetización",
+  "fr": "taux d'alphabétisation",
+  "ar": "معدل الإلمام بالقراءة"
  },
  {
   "tr": "boylam",
   "en": "longitude",
   "de": "Längengrad",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "longitud geográfica",
+  "fr": "longitude",
+  "ar": "خط الطول"
  },
  {
   "tr": "el yazması",
   "en": "manuscript",
   "de": "Manuskript",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "manuscrito",
+  "fr": "manuscrit",
+  "ar": "مخطوطة"
  },
  {
   "tr": "toplu taşıma",
   "en": "mass transit",
   "de": "öffentlicher Nahverkehr",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "transporte masivo",
+  "fr": "transport de masse",
+  "ar": "النقل الجماعي"
  },
  {
   "tr": "tamirci",
   "en": "mechanic",
   "de": "Mechaniker",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mecánico",
+  "fr": "mécanicien",
+  "ar": "ميكانيكي"
  },
  {
   "tr": "mikroskop",
   "en": "microscope",
   "de": "Mikroskop",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "microscopio",
+  "fr": "microscope",
+  "ar": "مجهر"
  },
  {
   "tr": "mineral",
   "en": "mineral",
   "de": "Mineral",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mineral",
+  "fr": "minéral",
+  "ar": "معدن"
  },
  {
   "tr": "muson",
   "en": "monsoon",
   "de": "Monsun",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "monzón",
+  "fr": "mousson",
+  "ar": "رياح موسمية"
  },
  {
   "tr": "dadı",
   "en": "nanny",
   "de": "Kindermädchen",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "niñera interna",
+  "fr": "nounou",
+  "ar": "مربية"
  },
  {
   "tr": "navigasyon",
   "en": "navigation",
   "de": "Navigation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "navegación",
+  "fr": "navigation",
+  "ar": "الملاحة"
  },
  {
   "tr": "bülten",
   "en": "newsletter",
   "de": "Newsletter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "boletín informativo",
+  "fr": "lettre d'information",
+  "ar": "نشرة إخبارية"
  },
  {
   "tr": "göçebe",
   "en": "nomad",
   "de": "Nomade",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "nómada",
+  "fr": "nomade",
+  "ar": "بدوي مترحل"
  },
  {
   "tr": "organik tarım",
   "en": "organic farming",
   "de": "ökologischer Landbau",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "agricultura ecológica",
+  "fr": "agriculture biologique",
+  "ar": "الزراعة العضوية"
  },
  {
   "tr": "pandemi",
   "en": "pandemic",
   "de": "Pandemie",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "pandemia",
+  "fr": "pandémie",
+  "ar": "جائحة"
  },
  {
   "tr": "petrol",
   "en": "petroleum",
   "de": "Erdöl",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "petróleo",
+  "fr": "pétrole",
+  "ar": "نفط"
  },
  {
   "tr": "ilaç, ilaçla ilgili",
   "en": "pharmaceutical",
   "de": "pharmazeutisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "farmacéutico",
+  "fr": "pharmaceutique",
+  "ar": "دوائي"
  },
  {
   "tr": "fotosentez",
   "en": "photosynthesis",
   "de": "Photosynthese",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "fotosíntesis",
+  "fr": "photosynthèse",
+  "ar": "التمثيل الضوئي"
  },
  {
   "tr": "plastik atık",
   "en": "plastic waste",
   "de": "Plastikmüll",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "residuos plásticos",
+  "fr": "déchets plastiques",
+  "ar": "مخلفات بلاستيكية"
  },
  {
   "tr": "kümes hayvanları",
   "en": "poultry",
   "de": "Geflügel",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aves de corral",
+  "fr": "volaille",
+  "ar": "دواجن"
  },
  {
   "tr": "yağış",
   "en": "precipitation",
   "de": "Niederschlag",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "precipitación",
+  "fr": "précipitations",
+  "ar": "هطول"
  },
  {
   "tr": "tarih öncesi",
   "en": "prehistoric",
   "de": "prähistorisch",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prehistórico",
+  "fr": "préhistorique",
+  "ar": "ما قبل التاريخ"
  },
  {
   "tr": "prototip",
   "en": "prototype",
   "de": "Prototyp",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "prototipo",
+  "fr": "prototype",
+  "ar": "نموذج أولي"
  },
  {
   "tr": "hammadde",
   "en": "raw material",
   "de": "Rohstoff",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "materia prima",
+  "fr": "matière première",
+  "ar": "مادة خام"
  },
  {
   "tr": "tarif",
   "en": "recipe",
   "de": "Rezept",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "receta de cocina",
+  "fr": "recette",
+  "ar": "وصفة طبخ"
  },
  {
   "tr": "resif",
   "en": "reef",
   "de": "Riff",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "arrecife",
+  "fr": "récif",
+  "ar": "شعاب"
  },
  {
   "tr": "ikametgâh, konut",
   "en": "residence",
   "de": "Wohnsitz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "residencia",
+  "fr": "résidence",
+  "ar": "محل الإقامة"
  },
  {
   "tr": "tatil köyü",
   "en": "resort",
   "de": "Urlaubsort",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "complejo turístico",
+  "fr": "station de vacances",
+  "ar": "منتجع"
  },
  {
   "tr": "perakendeci",
   "en": "retailer",
   "de": "Einzelhändler",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "minorista",
+  "fr": "détaillant",
+  "ar": "تاجر تجزئة"
  },
  {
   "tr": "robot",
   "en": "robot",
   "de": "Roboter",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "robot",
+  "fr": "robot",
+  "ar": "روبوت"
  },
  {
   "tr": "safari",
   "en": "safari",
   "de": "Safari",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "safari",
+  "fr": "safari",
+  "ar": "سفاري"
  },
  {
   "tr": "heykel",
   "en": "sculpture",
   "de": "Skulptur",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "escultura",
+  "fr": "sculpture",
+  "ar": "منحوتة"
  },
  {
   "tr": "nakliye, gönderim",
   "en": "shipping",
   "de": "Versand",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "envío",
+  "fr": "expédition de colis",
+  "ar": "شحن"
  },
  {
   "tr": "gezi, turistik gezi",
   "en": "sightseeing",
   "de": "Besichtigung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "turismo de visita",
+  "fr": "visite touristique",
+  "ar": "زيارة المعالم"
  },
  {
   "tr": "silüet, ufuk çizgisi",
   "en": "skyline",
   "de": "Skyline",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "perfil urbano",
+  "fr": "ligne d'horizon urbaine",
+  "ar": "أفق المدينة"
  },
  {
   "tr": "hatıra eşya",
   "en": "souvenir",
   "de": "Souvenir",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "recuerdo",
+  "fr": "souvenir (objet)",
+  "ar": "تذكار"
  },
  {
   "tr": "uzay aracı",
   "en": "spacecraft",
   "de": "Raumfahrzeug",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "nave espacial",
+  "fr": "vaisseau spatial",
+  "ar": "مركبة فضائية"
  },
  {
   "tr": "yağmurlama sistemi",
   "en": "sprinkler",
   "de": "Sprinkler",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aspersor",
+  "fr": "arroseur automatique",
+  "ar": "مرش المياه"
  },
  {
   "tr": "güneş kremi",
   "en": "sunscreen",
   "de": "Sonnencreme",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "protector solar",
+  "fr": "écran solaire",
+  "ar": "كريم الشمس"
  },
  {
   "tr": "ameliyat, cerrahi",
   "en": "surgery",
   "de": "Operation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "cirugía",
+  "fr": "chirurgie",
+  "ar": "جراحة"
  },
  {
   "tr": "tarife, gümrük vergisi",
   "en": "tariff",
   "de": "Zoll",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "arancel",
+  "fr": "tarif douanier",
+  "ar": "تعرفة جمركية"
  },
  {
   "tr": "teleskop",
   "en": "telescope",
   "de": "Teleskop",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "telescopio",
+  "fr": "télescope",
+  "ar": "تلسكوب"
  },
  {
   "tr": "gelgit ile ilgili",
   "en": "tidal",
   "de": "Gezeiten-",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "mareal",
+  "fr": "marémoteur, de marée",
+  "ar": "مدي جزري"
  },
  {
   "tr": "kereste",
   "en": "timber",
   "de": "Holz",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "madera de construcción",
+  "fr": "bois d'œuvre",
+  "ar": "خشب البناء"
  },
  {
   "tr": "ticari marka",
   "en": "trademark",
   "de": "Marke",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "marca registrada",
+  "fr": "marque déposée",
+  "ar": "علامة مسجلة"
  },
  {
   "tr": "trafik sıkışıklığı",
   "en": "traffic jam",
   "de": "Stau",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "atasco",
+  "fr": "embouteillage",
+  "ar": "زحمة مرور"
  },
  {
   "tr": "iletim, şanzıman",
   "en": "transmission",
   "de": "Übertragung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "transmisión",
+  "fr": "transmission",
+  "ar": "انتقال الإرسال"
  },
  {
   "tr": "özel öğretmen",
   "en": "tutor",
   "de": "Nachhilfelehrer",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "profesor particular",
+  "fr": "professeur particulier",
+  "ar": "مدرس خصوصي"
  },
  {
   "tr": "tayfun",
   "en": "typhoon",
   "de": "Taifun",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "tifón",
+  "fr": "typhon",
+  "ar": "إعصار مداري"
  },
  {
   "tr": "kentsel yayılma",
   "en": "urban sprawl",
   "de": "Zersiedelung",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "expansión urbana",
+  "fr": "étalement urbain",
+  "ar": "الزحف العمراني"
  },
  {
   "tr": "bitki örtüsü",
   "en": "vegetation",
   "de": "Vegetation",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "vegetación",
+  "fr": "végétation",
+  "ar": "غطاء نباتي"
  },
  {
   "tr": "vize",
   "en": "visa",
   "de": "Visum",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "visado",
+  "fr": "visa",
+  "ar": "تأشيرة"
  },
  {
   "tr": "yanardağ",
   "en": "volcano",
   "de": "Vulkan",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "volcán",
+  "fr": "volcan",
+  "ar": "بركان"
  },
  {
   "tr": "şelale",
   "en": "waterfall",
   "de": "Wasserfall",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "catarata",
+  "fr": "chute d'eau",
+  "ar": "مسقط مائي"
  },
  {
   "tr": "rüzgâr türbini",
   "en": "wind turbine",
   "de": "Windturbine",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "aerogenerador",
+  "fr": "éolienne",
+  "ar": "توربين رياح"
  },
  {
   "tr": "yaban hayatı koruma alanı",
   "en": "wildlife reserve",
   "de": "Wildreservat",
-  "level": "IELTS"
+  "level": "IELTS",
+  "es": "reserva natural",
+  "fr": "réserve naturelle",
+  "ar": "محمية طبيعية"
  },
  {
   "tr": "Bugün harika görünüyorsun.",
