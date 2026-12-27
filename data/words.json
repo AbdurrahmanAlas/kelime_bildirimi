@@ -91121,1435 +91121,2152 @@
   "tr": "soyutlama",
   "en": "abstraction",
   "de": "Abstraktion",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "abstracción",
+  "fr": "abstraction",
+  "ar": "تجريد"
  },
  {
   "tr": "bağlılık, uyum",
   "en": "adherence",
   "de": "Einhaltung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "adhesión a normas",
+  "fr": "observance",
+  "ar": "التزام"
  },
  {
   "tr": "savunuculuk",
   "en": "advocacy",
   "de": "Fürsprache",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "defensa activa (de una causa)",
+  "fr": "plaidoyer",
+  "ar": "المناصرة"
  },
  {
   "tr": "tahsis, dağıtım",
   "en": "allocation",
   "de": "Zuteilung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "asignación de recursos",
+  "fr": "allocation",
+  "ar": "تخصيص"
  },
  {
   "tr": "öncül, önceki olay",
   "en": "antecedent",
   "de": "Vorläufer",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "antecedente",
+  "fr": "antécédent",
+  "ar": "سابقة ممهدة"
  },
  {
   "tr": "özümseme, uyum sağlama",
   "en": "assimilation",
   "de": "Assimilation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "asimilación",
+  "fr": "assimilation",
+  "ar": "استيعاب واندماج"
  },
  {
   "tr": "erişilebilirlik",
   "en": "availability",
   "de": "Verfügbarkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "disponibilidad",
+  "fr": "disponibilité",
+  "ar": "التوافر"
  },
  {
   "tr": "davranışsal",
   "en": "behavioral",
   "de": "Verhaltens-",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "conductual",
+  "fr": "comportemental",
+  "ar": "سلوكي"
  },
  {
   "tr": "biliş",
   "en": "cognition",
   "de": "Kognition",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cognición",
+  "fr": "cognition",
+  "ar": "الإدراك المعرفي"
  },
  {
   "tr": "tutarlılık",
   "en": "coherence",
   "de": "Kohärenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "coherencia",
+  "fr": "cohérence",
+  "ar": "الاتساق"
  },
  {
   "tr": "kohort, deney grubu",
   "en": "cohort",
   "de": "Kohorte",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cohorte",
+  "fr": "cohorte",
+  "ar": "مجموعة أترابية"
  },
  {
   "tr": "uyumluluk",
   "en": "compatibility",
   "de": "Kompatibilität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "compatibilidad",
+  "fr": "compatibilité",
+  "ar": "التوافق"
  },
  {
   "tr": "pekiştirme, birleştirme",
   "en": "consolidation",
   "de": "Konsolidierung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "consolidación",
+  "fr": "consolidation",
+  "ar": "ترسيخ"
  },
  {
   "tr": "çıkarım, kesinti",
   "en": "deduction",
   "de": "Schlussfolgerung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "deducción",
+  "fr": "déduction",
+  "ar": "استنتاج، خصم"
  },
  {
   "tr": "sapma",
   "en": "deviation",
   "de": "Abweichung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "desviación",
+  "fr": "déviation",
+  "ar": "انحراف"
  },
  {
   "tr": "yayma, yayılma",
   "en": "dissemination",
   "de": "Verbreitung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "difusión",
+  "fr": "dissémination",
+  "ar": "نشر وتعميم"
  },
  {
   "tr": "dinamikler",
   "en": "dynamics",
   "de": "Dynamik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "dinámica",
+  "fr": "dynamique",
+  "ar": "ديناميكيات"
  },
  {
   "tr": "geliştirme, artırma",
   "en": "enhancement",
   "de": "Verbesserung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "mejora",
+  "fr": "amélioration",
+  "ar": "تعزيز وتحسين"
  },
  {
   "tr": "tırmanma",
   "en": "escalation",
   "de": "Eskalation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "escalada",
+  "fr": "escalade",
+  "ar": "تصعيد"
  },
  {
   "tr": "dışlama",
   "en": "exclusion",
   "de": "Ausschluss",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "exclusión",
+  "fr": "exclusion",
+  "ar": "استبعاد"
  },
  {
   "tr": "dışdeğerlemek, tahmin etmek",
   "en": "extrapolate",
   "de": "extrapolieren",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "extrapolar",
+  "fr": "extrapoler",
+  "ar": "يستقرئ"
  },
  {
   "tr": "uygulanabilirlik",
   "en": "feasibility",
   "de": "Machbarkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "viabilidad",
+  "fr": "faisabilité",
+  "ar": "الجدوى"
  },
  {
   "tr": "dalgalanma",
   "en": "fluctuation",
   "de": "Schwankung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fluctuación",
+  "fr": "fluctuation",
+  "ar": "تقلب"
  },
  {
   "tr": "gösterge",
   "en": "indicator",
   "de": "Indikator",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "indicador",
+  "fr": "indicateur",
+  "ar": "مؤشر"
  },
  {
   "tr": "müdahale",
   "en": "intervention",
   "de": "Eingriff",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "intervención",
+  "fr": "intervention",
+  "ar": "تدخل"
  },
  {
   "tr": "değişiklik",
   "en": "modification",
   "de": "Änderung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "modificación",
+  "fr": "modification",
+  "ar": "تحوير"
  },
  {
   "tr": "yaygınlık",
   "en": "prevalence",
   "de": "Verbreitung (Häufigkeit)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prevalencia",
+  "fr": "prévalence",
+  "ar": "معدل الانتشار"
  },
  {
   "tr": "öncelik vermek",
   "en": "prioritize",
   "de": "priorisieren",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "priorizar",
+  "fr": "prioriser",
+  "ar": "يرتب الأولويات"
  },
  {
   "tr": "gerekçe",
   "en": "rationale",
   "de": "Begründung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "justificación",
+  "fr": "justification",
+  "ar": "المسوغ"
  },
  {
   "tr": "ilgililik, uygunluk",
   "en": "relevance",
   "de": "Relevanz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "pertinencia",
+  "fr": "pertinence",
+  "ar": "الملاءمة"
  },
  {
   "tr": "güvenilirlik",
   "en": "reliability",
   "de": "Zuverlässigkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fiabilidad",
+  "fr": "fiabilité",
+  "ar": "الموثوقية"
  },
  {
   "tr": "tekrarlamak (deney)",
   "en": "replicate",
   "de": "replizieren",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "replicar",
+  "fr": "reproduire (expérience)",
+  "ar": "يعيد إجراء التجربة"
  },
  {
   "tr": "kısıtlama",
   "en": "restriction",
   "de": "Einschränkung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "restricción",
+  "fr": "restriction",
+  "ar": "تقييد"
  },
  {
   "tr": "gözden geçirme",
   "en": "revision",
   "de": "Überarbeitung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "revisión",
+  "fr": "révision",
+  "ar": "مراجعة وتنقيح"
  },
  {
   "tr": "simülasyon",
   "en": "simulation",
   "de": "Simulation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "simulación",
+  "fr": "simulation",
+  "ar": "محاكاة"
  },
  {
   "tr": "spektrum",
   "en": "spectrum",
   "de": "Spektrum",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "espectro",
+  "fr": "spectre",
+  "ar": "طيف"
  },
  {
   "tr": "uyaran",
   "en": "stimulus",
   "de": "Reiz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estímulo",
+  "fr": "stimulus",
+  "ar": "مثير"
  },
  {
   "tr": "sentez",
   "en": "synthesis",
   "de": "Synthese",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "síntesis",
+  "fr": "synthèse",
+  "ar": "توليف"
  },
  {
   "tr": "sistematik",
   "en": "systematic",
   "de": "systematisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sistemático",
+  "fr": "systématique",
+  "ar": "منهجي"
  },
  {
   "tr": "sona erdirme",
   "en": "termination",
   "de": "Beendigung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "terminación",
+  "fr": "résiliation, fin",
+  "ar": "إنهاء"
  },
  {
   "tr": "geçerlilik",
   "en": "validity",
   "de": "Gültigkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "validez",
+  "fr": "validité",
+  "ar": "الصلاحية"
  },
  {
   "tr": "risk faktörü",
   "en": "risk factor",
   "de": "Risikofaktor",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "factor de riesgo",
+  "fr": "facteur de risque",
+  "ar": "عامل الخطر"
  },
  {
   "tr": "ölüm oranı",
   "en": "mortality rate",
   "de": "Sterblichkeitsrate",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tasa de mortalidad",
+  "fr": "taux de mortalité",
+  "ar": "معدل الإماتة"
  },
  {
   "tr": "genetik bozukluk",
   "en": "genetic disorder",
   "de": "Erbkrankheit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "trastorno genético",
+  "fr": "maladie génétique",
+  "ar": "اضطراب وراثي"
  },
  {
   "tr": "kronik hastalık",
   "en": "chronic disease",
   "de": "chronische Krankheit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "enfermedad crónica",
+  "fr": "affection chronique",
+  "ar": "داء مزمن"
  },
  {
   "tr": "ilaç direnci",
   "en": "drug resistance",
   "de": "Medikamentenresistenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "resistencia a los fármacos",
+  "fr": "résistance aux médicaments",
+  "ar": "مقاومة الأدوية"
  },
  {
   "tr": "epidemiyoloji",
   "en": "epidemiology",
   "de": "Epidemiologie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "epidemiología",
+  "fr": "épidémiologie",
+  "ar": "علم الأوبئة"
  },
  {
   "tr": "patojen",
   "en": "pathogen",
   "de": "Krankheitserreger",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "patógeno",
+  "fr": "agent pathogène",
+  "ar": "مسبب المرض"
  },
  {
   "tr": "ayakta tedavi gören hasta",
   "en": "outpatient",
   "de": "ambulanter Patient",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "paciente ambulatorio",
+  "fr": "patient en ambulatoire",
+  "ar": "مريض العيادات الخارجية"
  },
  {
   "tr": "yatan hasta",
   "en": "inpatient",
   "de": "stationärer Patient",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "paciente hospitalizado",
+  "fr": "patient hospitalisé",
+  "ar": "مريض مقيم"
  },
  {
   "tr": "zehirlilik",
   "en": "toxicity",
   "de": "Toxizität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "toxicidad",
+  "fr": "toxicité",
+  "ar": "السمية"
  },
  {
   "tr": "yenilenme",
   "en": "regeneration",
   "de": "Regeneration",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "regeneración",
+  "fr": "régénération",
+  "ar": "التجدد"
  },
  {
   "tr": "kromozom",
   "en": "chromosome",
   "de": "Chromosom",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cromosoma",
+  "fr": "chromosome",
+  "ar": "صبغي"
  },
  {
   "tr": "evrimsel",
   "en": "evolutionary",
   "de": "evolutionär",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "evolutivo",
+  "fr": "évolutif",
+  "ar": "تطوري"
  },
  {
   "tr": "karbon salımı",
   "en": "carbon emission",
   "de": "Kohlenstoffemission",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "emisión de carbono",
+  "fr": "émission de carbone",
+  "ar": "انبعاث الكربون"
  },
  {
   "tr": "yoksulluk sınırı",
   "en": "poverty line",
   "de": "Armutsgrenze",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "umbral de pobreza",
+  "fr": "seuil de pauvreté",
+  "ar": "خط الفقر"
  },
  {
   "tr": "toplumsal sınıf",
   "en": "social class",
   "de": "soziale Klasse",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "clase social",
+  "fr": "classe sociale",
+  "ar": "طبقة اجتماعية"
  },
  {
   "tr": "gayrisafi yurtiçi hasıla",
   "en": "gross domestic product",
   "de": "Bruttoinlandsprodukt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "producto interior bruto",
+  "fr": "produit intérieur brut",
+  "ar": "الناتج المحلي الإجمالي"
  },
  {
   "tr": "dış ticaret açığı",
   "en": "trade deficit",
   "de": "Handelsdefizit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "déficit comercial",
+  "fr": "déficit commercial",
+  "ar": "العجز التجاري"
  },
  {
   "tr": "döviz kuru",
   "en": "exchange rate",
   "de": "Wechselkurs",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tipo de cambio",
+  "fr": "taux de change",
+  "ar": "سعر الصرف"
  },
  {
   "tr": "para politikası",
   "en": "monetary policy",
   "de": "Geldpolitik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "política monetaria",
+  "fr": "politique monétaire",
+  "ar": "السياسة النقدية"
  },
  {
   "tr": "maliye politikası",
   "en": "fiscal policy",
   "de": "Fiskalpolitik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "política fiscal",
+  "fr": "politique budgétaire",
+  "ar": "السياسة المالية"
  },
  {
   "tr": "arz ve talep",
   "en": "supply and demand",
   "de": "Angebot und Nachfrage",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "oferta y demanda",
+  "fr": "l'offre et la demande",
+  "ar": "العرض والطلب"
  },
  {
   "tr": "tüketici harcaması",
   "en": "consumer spending",
   "de": "Konsumausgaben",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "gasto del consumidor",
+  "fr": "dépenses des ménages",
+  "ar": "إنفاق المستهلكين"
  },
  {
   "tr": "egemenlik",
   "en": "sovereignty",
   "de": "Souveränität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "soberanía",
+  "fr": "souveraineté",
+  "ar": "السيادة"
  },
  {
   "tr": "anayasa",
   "en": "constitution",
   "de": "Verfassung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "constitución",
+  "fr": "constitution",
+  "ar": "الدستور"
  },
  {
   "tr": "yasama organı",
   "en": "legislature",
   "de": "Legislative",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "poder legislativo",
+  "fr": "législature",
+  "ar": "السلطة التشريعية"
  },
  {
   "tr": "koalisyon",
   "en": "coalition",
   "de": "Koalition",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "coalición",
+  "fr": "coalition",
+  "ar": "ائتلاف"
  },
  {
   "tr": "diplomasi",
   "en": "diplomacy",
   "de": "Diplomatie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "diplomacia",
+  "fr": "diplomatie",
+  "ar": "الدبلوماسية"
  },
  {
   "tr": "antlaşma",
   "en": "treaty",
   "de": "Vertrag (Staatsvertrag)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tratado",
+  "fr": "traité",
+  "ar": "معاهدة"
  },
  {
   "tr": "milliyetçilik",
   "en": "nationalism",
   "de": "Nationalismus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "nacionalismo",
+  "fr": "nationalisme",
+  "ar": "القومية"
  },
  {
   "tr": "sömürgecilik",
   "en": "colonialism",
   "de": "Kolonialismus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "colonialismo",
+  "fr": "colonialisme",
+  "ar": "الاستعمارية"
  },
  {
   "tr": "emperyalizm",
   "en": "imperialism",
   "de": "Imperialismus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "imperialismo",
+  "fr": "impérialisme",
+  "ar": "الإمبريالية"
  },
  {
   "tr": "medeni haklar",
   "en": "civil rights",
   "de": "Bürgerrechte",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "derechos civiles",
+  "fr": "droits civiques",
+  "ar": "الحقوق المدنية"
  },
  {
   "tr": "insan hakları",
   "en": "human rights",
   "de": "Menschenrechte",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "derechos humanos",
+  "fr": "droits de l'homme",
+  "ar": "حقوق الإنسان"
  },
  {
   "tr": "akademik başarı",
   "en": "academic achievement",
   "de": "akademische Leistung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "rendimiento académico",
+  "fr": "réussite scolaire",
+  "ar": "التحصيل الدراسي"
  },
  {
   "tr": "hipotez testi",
   "en": "hypothesis testing",
   "de": "Hypothesentest",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "contraste de hipótesis",
+  "fr": "test d'hypothèse",
+  "ar": "اختبار الفرضيات"
  },
  {
   "tr": "istatistiksel anlamlılık",
   "en": "statistical significance",
   "de": "statistische Signifikanz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "significación estadística",
+  "fr": "signification statistique",
+  "ar": "الدلالة الإحصائية"
  },
  {
   "tr": "standart sapma",
   "en": "standard deviation",
   "de": "Standardabweichung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "desviación típica",
+  "fr": "écart type",
+  "ar": "الانحراف المعياري"
  },
  {
   "tr": "korelasyon katsayısı",
   "en": "correlation coefficient",
   "de": "Korrelationskoeffizient",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "coeficiente de correlación",
+  "fr": "coefficient de corrélation",
+  "ar": "معامل الارتباط"
  },
  {
   "tr": "niteliksel",
   "en": "qualitative",
   "de": "qualitativ",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cualitativo",
+  "fr": "qualitatif",
+  "ar": "نوعي"
  },
  {
   "tr": "niceliksel",
   "en": "quantitative",
   "de": "quantitativ",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cuantitativo",
+  "fr": "quantitatif",
+  "ar": "كمي"
  },
  {
   "tr": "vaka çalışması",
   "en": "case study",
   "de": "Fallstudie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estudio de caso",
+  "fr": "étude de cas",
+  "ar": "دراسة حالة"
  },
  {
   "tr": "boylamsal",
   "en": "longitudinal",
   "de": "Längsschnitt-",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "longitudinal",
+  "fr": "longitudinal",
+  "ar": "طولي"
  },
  {
   "tr": "kesitsel",
   "en": "cross-sectional",
   "de": "Querschnitts-",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "transversal",
+  "fr": "transversal",
+  "ar": "مقطعي"
  },
  {
   "tr": "yol açmak",
   "en": "give rise to",
   "de": "hervorrufen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "dar lugar a",
+  "fr": "donner lieu à",
+  "ar": "يفضي إلى"
  },
  {
   "tr": "... gerekçesiyle",
   "en": "on the grounds that",
   "de": "mit der Begründung, dass",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "con el argumento de que",
+  "fr": "au motif que",
+  "ar": "بحجة أن"
  },
  {
   "tr": "-e uygun olarak",
   "en": "in accordance with",
   "de": "in Übereinstimmung mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "de acuerdo con",
+  "fr": "conformément à",
+  "ar": "طبقا لـ"
  },
  {
   "tr": "sayesinde, gereği",
   "en": "by virtue of",
   "de": "aufgrund",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "en virtud de",
+  "fr": "en vertu de",
+  "ar": "بحكم"
  },
  {
   "tr": "ışığında",
   "en": "in the light of",
   "de": "angesichts",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "a la luz de",
+  "fr": "à la lumière de",
+  "ar": "في ضوء"
  },
  {
   "tr": "bir dereceye kadar",
   "en": "to some degree",
   "de": "bis zu einem gewissen Grad",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "en cierta medida",
+  "fr": "à un certain degré",
+  "ar": "بقدر ما"
  },
  {
   "tr": "uzun vadede",
   "en": "in the long term",
   "de": "langfristig",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "a la larga",
+  "fr": "sur le long terme",
+  "ar": "في الأمد البعيد"
  },
  {
   "tr": "yokluğunda",
   "en": "in the absence of",
   "de": "in Ermangelung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "a falta de",
+  "fr": "en l'absence de",
+  "ar": "في غياب"
  },
  {
   "tr": "pahasına",
   "en": "at the expense of",
   "de": "auf Kosten von",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "a expensas de",
+  "fr": "aux dépens de",
+  "ar": "على حساب"
  },
  {
   "tr": "lehine",
   "en": "in favor of",
   "de": "zugunsten von",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "a favor de",
+  "fr": "en faveur de",
+  "ar": "لصالح"
  },
  {
   "tr": "-in aksine",
   "en": "in contrast to",
   "de": "im Gegensatz zu",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "en contraste con",
+  "fr": "contrairement à",
+  "ar": "على النقيض من"
  },
  {
   "tr": "ile birlikte",
   "en": "in conjunction with",
   "de": "in Verbindung mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "en combinación con",
+  "fr": "conjointement avec",
+  "ar": "بالاقتران مع"
  },
  {
   "tr": "karşılık olarak",
   "en": "in response to",
   "de": "als Reaktion auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "en respuesta a",
+  "fr": "en réponse à",
+  "ar": "ردا على"
  },
  {
   "tr": "sayesinde",
   "en": "thanks to",
   "de": "dank",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "gracias a",
+  "fr": "grâce à",
+  "ar": "بفضل"
  },
  {
   "tr": "bu nedenle",
   "en": "therefore",
   "de": "deshalb",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "por lo tanto",
+  "fr": "donc",
+  "ar": "لذلك"
  },
  {
   "tr": "ölçüde",
   "en": "insofar as",
   "de": "insofern als",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "en la medida en que",
+  "fr": "dans la mesure où",
+  "ar": "بالقدر الذي"
  },
  {
   "tr": "-diği ölçüde",
   "en": "inasmuch as",
   "de": "insofern als (da)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "puesto que",
+  "fr": "attendu que",
+  "ar": "من حيث إن"
  },
  {
   "tr": "... olup olmadığı",
   "en": "whether",
   "de": "ob",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "si (o no)",
+  "fr": "que ... ou non",
+  "ar": "ما إذا"
  },
  {
   "tr": "-den ziyade",
   "en": "rather than",
   "de": "anstatt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "más que",
+  "fr": "plutôt que",
+  "ar": "بدلا من"
  },
  {
   "tr": "... amacıyla",
   "en": "so as to",
   "de": "um zu",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "con el fin de",
+  "fr": "de manière à",
+  "ar": "بحيث"
  },
  {
   "tr": "... için, ... amacıyla",
   "en": "in order to",
   "de": "um zu",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "para",
+  "fr": "afin de",
+  "ar": "من أجل"
  },
  {
   "tr": "-e yol açmak",
   "en": "lead to",
   "de": "führen zu",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "conducir a",
+  "fr": "mener à",
+  "ar": "يؤدي إلى"
  },
  {
   "tr": "sonuçlanmak",
   "en": "result in",
   "de": "zur Folge haben",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "resultar en",
+  "fr": "aboutir à",
+  "ar": "يسفر عن"
  },
  {
   "tr": "-den kaynaklanmak",
   "en": "result from",
   "de": "sich ergeben aus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "resultar de",
+  "fr": "résulter de",
+  "ar": "ينتج عن"
  },
  {
   "tr": "-den kaynaklanmak",
   "en": "stem from",
   "de": "herrühren von",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "provenir de",
+  "fr": "découler de",
+  "ar": "ينبع من"
  },
  {
   "tr": "-den doğmak",
   "en": "arise from",
   "de": "entstehen aus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "surgir de",
+  "fr": "naître de",
+  "ar": "ينشأ عن"
  },
  {
   "tr": "-den türemek",
   "en": "derive from",
   "de": "abstammen von",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "derivarse de",
+  "fr": "dériver de",
+  "ar": "يشتق من"
  },
  {
   "tr": "-den kaynaklanmak",
   "en": "originate from",
   "de": "stammen aus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "originarse en",
+  "fr": "tirer son origine de",
+  "ar": "يرجع أصله إلى"
  },
  {
   "tr": "katkıda bulunmak",
   "en": "contribute to",
   "de": "beitragen zu",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "contribuir a",
+  "fr": "contribuer à",
+  "ar": "يسهم في"
  },
  {
   "tr": "-e atfetmek",
   "en": "attribute to",
   "de": "zuschreiben",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "atribuir a",
+  "fr": "attribuer à",
+  "ar": "يعزو إلى"
  },
  {
   "tr": "değinmek, başvurmak",
   "en": "refer to",
   "de": "sich beziehen auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "referirse a",
+  "fr": "se référer à",
+  "ar": "يشير إلى"
  },
  {
   "tr": "ilgili olmak",
   "en": "relate to",
   "de": "sich beziehen auf (zusammenhängen)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "relacionarse con",
+  "fr": "se rapporter à",
+  "ar": "يتعلق بـ"
  },
  {
   "tr": "uygulanmak, başvurmak",
   "en": "apply to",
   "de": "gelten für",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "aplicarse a",
+  "fr": "s'appliquer à",
+  "ar": "ينطبق على"
  },
  {
   "tr": "uymak, bağlı kalmak",
   "en": "adhere to",
   "de": "sich halten an",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ceñirse a",
+  "fr": "se tenir à",
+  "ar": "يتمسك بـ"
  },
  {
   "tr": "uymak",
   "en": "conform to",
   "de": "entsprechen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ajustarse a",
+  "fr": "se plier à",
+  "ar": "ينسجم مع"
  },
  {
   "tr": "karşılık gelmek",
   "en": "correspond to",
   "de": "entsprechen (zuordnen)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "corresponder a",
+  "fr": "correspondre à",
+  "ar": "يقابل"
  },
  {
   "tr": "toplamak, varmak",
   "en": "amount to",
   "de": "sich belaufen auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ascender a",
+  "fr": "s'élever à",
+  "ar": "يبلغ مجموعه"
  },
  {
   "tr": "özetle ... olmak",
   "en": "boil down to",
   "de": "hinauslaufen auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "reducirse a",
+  "fr": "se ramener à",
+  "ar": "خلاصته"
  },
  {
   "tr": "... meselesi olmak",
   "en": "come down to",
   "de": "ankommen auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "depender al final de",
+  "fr": "se jouer sur",
+  "ar": "يتوقف في النهاية على"
  },
  {
   "tr": "hesaba katmak",
   "en": "take into account",
   "de": "berücksichtigen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tener en cuenta",
+  "fr": "prendre en compte",
+  "ar": "يأخذ في الحسبان"
  },
  {
   "tr": "rol oynamak",
   "en": "play a role in",
   "de": "eine Rolle spielen bei",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "desempeñar un papel en",
+  "fr": "jouer un rôle dans",
+  "ar": "يؤدي دورا في"
  },
  {
   "tr": "aydınlatmak",
   "en": "shed light on",
   "de": "Licht auf etwas werfen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "arrojar luz sobre",
+  "fr": "jeter la lumière sur",
+  "ar": "يلقي الضوء على"
  },
  {
   "tr": "dikkat çekmek",
   "en": "draw attention to",
   "de": "aufmerksam machen auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "llamar la atención sobre",
+  "fr": "attirer l'attention sur",
+  "ar": "يلفت الانتباه إلى"
  },
  {
   "tr": "sonuç çıkarmak",
   "en": "draw a conclusion",
   "de": "einen Schluss ziehen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sacar una conclusión",
+  "fr": "tirer une conclusion",
+  "ar": "يستخلص نتيجة"
  },
  {
   "tr": "vurgu yapmak",
   "en": "lay emphasis on",
   "de": "Wert legen auf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "hacer hincapié en",
+  "fr": "insister sur",
+  "ar": "يركز التأكيد على"
  },
  {
   "tr": "sorgulamak",
   "en": "call into question",
   "de": "infrage stellen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "poner en duda",
+  "fr": "remettre en question",
+  "ar": "يشكك في"
  },
  {
   "tr": "kabullenmek",
   "en": "come to terms with",
   "de": "sich abfinden mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "llegar a aceptar",
+  "fr": "se résoudre à accepter",
+  "ar": "يتقبل الواقع"
  },
  {
   "tr": "anlam vermek",
   "en": "make sense of",
   "de": "etwas verstehen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "encontrar sentido a",
+  "fr": "trouver un sens à",
+  "ar": "يفهم مغزى"
  },
  {
   "tr": "ayak uydurmak",
   "en": "keep pace with",
   "de": "Schritt halten mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "seguir el ritmo de",
+  "fr": "suivre la cadence de",
+  "ar": "يواكب"
  },
  {
   "tr": "yetersiz kalmak",
   "en": "fall short of",
   "de": "nicht erreichen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "no alcanzar",
+  "fr": "ne pas être à la hauteur de",
+  "ar": "يقصر عن"
  },
  {
   "tr": "başa çıkmak",
   "en": "cope with",
   "de": "zurechtkommen mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "hacer frente a",
+  "fr": "faire face à",
+  "ar": "يواجه ويتحمل"
  },
  {
   "tr": "uymak",
   "en": "comply with",
   "de": "einhalten",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cumplir con",
+  "fr": "se conformer à",
+  "ar": "يمتثل لـ"
  },
  {
   "tr": "karışmak, engel olmak",
   "en": "interfere with",
   "de": "stören",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "interferir con",
+  "fr": "gêner, interférer avec",
+  "ar": "يعيق سير"
  },
  {
   "tr": "çakışmak",
   "en": "coincide with",
   "de": "zusammenfallen mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "coincidir con",
+  "fr": "coïncider avec",
+  "ar": "يتزامن مع"
  },
  {
   "tr": "işbirliği yapmak",
   "en": "collaborate with",
   "de": "zusammenarbeiten mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "colaborar con",
+  "fr": "collaborer avec",
+  "ar": "يتعاون مع"
  },
  {
   "tr": "rekabet etmek",
   "en": "compete with",
   "de": "konkurrieren mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "competir con",
+  "fr": "rivaliser avec",
+  "ar": "ينافس"
  },
  {
   "tr": "ilişkilendirmek",
   "en": "associate with",
   "de": "in Verbindung bringen mit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "asociar con",
+  "fr": "associer à",
+  "ar": "يربط بـ"
  },
  {
   "tr": "biyokimya",
   "en": "biochemistry",
   "de": "Biochemie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "bioquímica",
+  "fr": "biochimie",
+  "ar": "الكيمياء الحيوية"
  },
  {
   "tr": "haritacılık",
   "en": "cartography",
   "de": "Kartografie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cartografía",
+  "fr": "cartographie",
+  "ar": "رسم الخرائط"
  },
  {
   "tr": "kriminoloji",
   "en": "criminology",
   "de": "Kriminologie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "criminología",
+  "fr": "criminologie",
+  "ar": "علم الإجرام"
  },
  {
   "tr": "ekonometri",
   "en": "econometrics",
   "de": "Ökonometrie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "econometría",
+  "fr": "économétrie",
+  "ar": "الاقتصاد القياسي"
  },
  {
   "tr": "jeoloji",
   "en": "geology",
   "de": "Geologie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "geología",
+  "fr": "géologie",
+  "ar": "علم الأرض"
  },
  {
   "tr": "göz hastalıkları",
   "en": "ophthalmology",
   "de": "Augenheilkunde",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "oftalmología",
+  "fr": "ophtalmologie",
+  "ar": "طب العيون"
  },
  {
   "tr": "ortopedi",
   "en": "orthopedics",
   "de": "Orthopädie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ortopedia",
+  "fr": "orthopédie",
+  "ar": "طب العظام"
  },
  {
   "tr": "farmakoloji",
   "en": "pharmacology",
   "de": "Pharmakologie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "farmacología",
+  "fr": "pharmacologie",
+  "ar": "علم الأدوية"
  },
  {
   "tr": "radyoloji",
   "en": "radiology",
   "de": "Radiologie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "radiología",
+  "fr": "radiologie",
+  "ar": "علم الأشعة"
  },
  {
   "tr": "termodinamik",
   "en": "thermodynamics",
   "de": "Thermodynamik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "termodinámica",
+  "fr": "thermodynamique",
+  "ar": "الديناميكا الحرارية"
  },
  {
   "tr": "şifreleme",
   "en": "encryption",
   "de": "Verschlüsselung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cifrado",
+  "fr": "chiffrement",
+  "ar": "التشفير"
  },
  {
   "tr": "bant genişliği",
   "en": "bandwidth",
   "de": "Bandbreite",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ancho de banda",
+  "fr": "bande passante",
+  "ar": "عرض النطاق"
  },
  {
   "tr": "süper iletken",
   "en": "superconductor",
   "de": "Supraleiter",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "superconductor",
+  "fr": "supraconducteur",
+  "ar": "موصل فائق"
  },
  {
   "tr": "nükleer fisyon",
   "en": "nuclear fission",
   "de": "Kernspaltung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fisión nuclear",
+  "fr": "fission nucléaire",
+  "ar": "الانشطار النووي"
  },
  {
   "tr": "nükleer füzyon",
   "en": "nuclear fusion",
   "de": "Kernfusion",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fusión nuclear",
+  "fr": "fusion nucléaire",
+  "ar": "الاندماج النووي"
  },
  {
   "tr": "radyoaktif",
   "en": "radioactive",
   "de": "radioaktiv",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "radiactivo",
+  "fr": "radioactif",
+  "ar": "مشع"
  },
  {
   "tr": "yarılanma ömrü",
   "en": "half-life",
   "de": "Halbwertszeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "periodo de semidesintegración",
+  "fr": "demi-vie",
+  "ar": "عمر النصف"
  },
  {
   "tr": "kuantum",
   "en": "quantum",
   "de": "Quanten-",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cuántico",
+  "fr": "quantique",
+  "ar": "كمومي"
  },
  {
   "tr": "görelilik",
   "en": "relativity",
   "de": "Relativität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "relatividad",
+  "fr": "relativité",
+  "ar": "النسبية"
  },
  {
   "tr": "dalga boyu",
   "en": "wavelength",
   "de": "Wellenlänge",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "longitud de onda",
+  "fr": "longueur d'onde",
+  "ar": "طول الموجة"
  },
  {
   "tr": "genlik",
   "en": "amplitude",
   "de": "Amplitude",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "amplitud",
+  "fr": "amplitude",
+  "ar": "سعة الموجة"
  },
  {
   "tr": "polimer",
   "en": "polymer",
   "de": "Polymer",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "polímero",
+  "fr": "polymère",
+  "ar": "بوليمر"
  },
  {
   "tr": "korozyon",
   "en": "corrosion",
   "de": "Korrosion",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "corrosión",
+  "fr": "corrosion",
+  "ar": "تآكل المعادن"
  },
  {
   "tr": "fermantasyon",
   "en": "fermentation",
   "de": "Gärung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fermentación",
+  "fr": "fermentation",
+  "ar": "التخمر"
  },
  {
   "tr": "metabolizma",
   "en": "metabolism",
   "de": "Stoffwechsel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "metabolismo",
+  "fr": "métabolisme",
+  "ar": "الأيض"
  },
  {
   "tr": "enzim",
   "en": "enzyme",
   "de": "Enzym",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "enzima",
+  "fr": "enzyme",
+  "ar": "إنزيم"
  },
  {
   "tr": "besin öğesi",
   "en": "nutrient",
   "de": "Nährstoff",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "nutriente",
+  "fr": "nutriment",
+  "ar": "عنصر غذائي"
  },
  {
   "tr": "vitamin eksikliği",
   "en": "vitamin deficiency",
   "de": "Vitaminmangel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "déficit vitamínico",
+  "fr": "carence en vitamines",
+  "ar": "نقص الفيتامينات"
  },
  {
   "tr": "antibiyotik direnci",
   "en": "antibiotic resistance",
   "de": "Antibiotikaresistenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "resistencia a los antibióticos",
+  "fr": "antibiorésistance",
+  "ar": "مقاومة المضادات الحيوية"
  },
  {
   "tr": "anestezik",
   "en": "anesthetic",
   "de": "Betäubungsmittel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "anestésico",
+  "fr": "anesthésique",
+  "ar": "مخدر"
  },
  {
   "tr": "plasebo etkisi",
   "en": "placebo effect",
   "de": "Placeboeffekt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "efecto placebo",
+  "fr": "effet placebo",
+  "ar": "تأثير الدواء الوهمي"
  },
  {
   "tr": "çift kör",
   "en": "double-blind",
   "de": "doppelblind",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "doble ciego",
+  "fr": "en double aveugle",
+  "ar": "مزدوج التعمية"
  },
  {
   "tr": "remisyon",
   "en": "remission",
   "de": "Remission",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "remisión",
+  "fr": "rémission",
+  "ar": "هدأة المرض"
  },
  {
   "tr": "nüks",
   "en": "relapse",
   "de": "Rückfall",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "recaída",
+  "fr": "rechute",
+  "ar": "انتكاسة"
  },
  {
   "tr": "palyatif bakım",
   "en": "palliative care",
   "de": "Palliativpflege",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cuidados paliativos",
+  "fr": "soins palliatifs",
+  "ar": "الرعاية التلطيفية"
  },
  {
   "tr": "hayati tehlike taşıyan",
   "en": "life-threatening",
   "de": "lebensbedrohlich",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "potencialmente mortal",
+  "fr": "potentiellement mortel",
+  "ar": "مهدد للحياة"
  },
  {
   "tr": "ölümcül hastalık",
   "en": "terminal illness",
   "de": "unheilbare Krankheit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "enfermedad terminal",
+  "fr": "maladie en phase terminale",
+  "ar": "مرض عضال"
  },
  {
   "tr": "kalıtsal",
   "en": "hereditary",
   "de": "erblich",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "hereditario",
+  "fr": "héréditaire",
+  "ar": "وراثي"
  },
  {
   "tr": "doğuştan",
   "en": "congenital",
   "de": "angeboren",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "congénito",
+  "fr": "congénital",
+  "ar": "خلقي"
  },
  {
   "tr": "kötü huylu",
   "en": "malignant",
   "de": "bösartig",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "maligno",
+  "fr": "malin",
+  "ar": "خبيث"
  },
  {
   "tr": "bulaşıcı",
   "en": "infectious",
   "de": "ansteckend",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "infeccioso",
+  "fr": "infectieux",
+  "ar": "معد"
  },
  {
   "tr": "öldürücü",
   "en": "lethal",
   "de": "tödlich",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "letal",
+  "fr": "létal",
+  "ar": "قاتل"
  },
  {
   "tr": "dirençli",
   "en": "resistant",
   "de": "resistent",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "resistente",
+  "fr": "résistant",
+  "ar": "مقاوم"
  },
  {
   "tr": "hoşgörülü, toleranslı",
   "en": "tolerant",
   "de": "tolerant",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tolerante",
+  "fr": "tolérant",
+  "ar": "متسامح"
  },
  {
   "tr": "paradigma değişimi",
   "en": "paradigm shift",
   "de": "Paradigmenwechsel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cambio de paradigma",
+  "fr": "changement de paradigme",
+  "ar": "تحول جذري في النموذج"
  },
  {
   "tr": "akademik",
   "en": "scholarly",
   "de": "wissenschaftlich",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "erudito, académico",
+  "fr": "savant",
+  "ar": "علمي رصين"
  },
  {
   "tr": "tez cümlesi",
   "en": "thesis statement",
   "de": "These (Kernaussage)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "enunciado de tesis",
+  "fr": "énoncé de thèse",
+  "ar": "جملة الأطروحة"
  },
  {
   "tr": "araştırma boşluğu",
   "en": "research gap",
   "de": "Forschungslücke",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "vacío en la investigación",
+  "fr": "lacune dans la recherche",
+  "ar": "فجوة بحثية"
  },
  {
   "tr": "deneysel kanıt",
   "en": "empirical evidence",
   "de": "empirischer Beweis",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "evidencia empírica",
+  "fr": "preuve empirique",
+  "ar": "دليل تجريبي"
  },
  {
   "tr": "kuramsal çerçeve",
   "en": "theoretical framework",
   "de": "theoretischer Rahmen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "marco teórico",
+  "fr": "cadre théorique",
+  "ar": "الإطار النظري"
  },
  {
   "tr": "kavramsal",
   "en": "conceptual",
   "de": "konzeptionell",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "conceptual",
+  "fr": "conceptuel",
+  "ar": "مفاهيمي"
  },
  {
   "tr": "tümevarımsal",
   "en": "inductive",
   "de": "induktiv",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "inductivo",
+  "fr": "inductif",
+  "ar": "استقرائي"
  },
  {
   "tr": "tümdengelimsel",
   "en": "deductive",
   "de": "deduktiv",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "deductivo",
+  "fr": "déductif",
+  "ar": "استنباطي"
  },
  {
   "tr": "çürütmek, yanlışlamak",
   "en": "falsify",
   "de": "widerlegen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "falsar",
+  "fr": "falsifier une théorie",
+  "ar": "يفند"
  },
  {
   "tr": "kanıtlarla desteklemek",
   "en": "substantiate",
   "de": "belegen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fundamentar",
+  "fr": "étayer par des preuves",
+  "ar": "يدعم بالأدلة"
  },
  {
   "tr": "varsaymak",
   "en": "postulate",
   "de": "postulieren",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "postular",
+  "fr": "postuler",
+  "ar": "يسلم جدلا"
  },
  {
   "tr": "hipotez kurmak",
   "en": "hypothesize",
   "de": "eine Hypothese aufstellen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "formular hipótesis",
+  "fr": "émettre une hypothèse",
+  "ar": "يضع فرضية"
  },
  {
   "tr": "doğal sonuç",
   "en": "corollary",
   "de": "Folgesatz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "corolario",
+  "fr": "corollaire",
+  "ar": "نتيجة لازمة"
  },
  {
   "tr": "anlambilim",
   "en": "semantics",
   "de": "Semantik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "semántica",
+  "fr": "sémantique",
+  "ar": "علم الدلالة"
  },
  {
   "tr": "sözdizimi",
   "en": "syntax",
   "de": "Syntax",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sintaxis",
+  "fr": "syntaxe",
+  "ar": "علم التراكيب"
  },
  {
   "tr": "biçimbilim",
   "en": "morphology",
   "de": "Morphologie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "morfología",
+  "fr": "morphologie",
+  "ar": "علم الصرف"
  },
  {
   "tr": "ses bilgisi",
   "en": "phonetics",
   "de": "Phonetik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fonética",
+  "fr": "phonétique",
+  "ar": "علم الأصوات"
  },
  {
   "tr": "iki dillilik",
   "en": "bilingualism",
   "de": "Zweisprachigkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "bilingüismo",
+  "fr": "bilinguisme",
+  "ar": "الازدواجية اللغوية"
  },
  {
   "tr": "yükseköğretim",
   "en": "higher education",
   "de": "Hochschulbildung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "educación superior",
+  "fr": "enseignement supérieur",
+  "ar": "التعليم العالي"
  },
  {
   "tr": "okulu bırakan",
   "en": "dropout",
   "de": "Abbrecher",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "alumno que abandona",
+  "fr": "décrocheur",
+  "ar": "المتسرب من الدراسة"
  },
  {
   "tr": "mesleki eğitim",
   "en": "vocational training",
   "de": "Berufsausbildung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "formación profesional",
+  "fr": "formation professionnelle",
+  "ar": "التدريب المهني"
  },
  {
   "tr": "yaşam boyu öğrenme",
   "en": "lifelong learning",
   "de": "lebenslanges Lernen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "aprendizaje permanente",
+  "fr": "formation tout au long de la vie",
+  "ar": "التعلم مدى الحياة"
  },
  {
   "tr": "uzaktan eğitim",
   "en": "distance education",
   "de": "Fernunterricht",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "educación a distancia",
+  "fr": "éducation à distance",
+  "ar": "التعلم عن بعد"
  },
  {
   "tr": "burslu öğrenci",
   "en": "scholarship holder",
   "de": "Stipendiat",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "becario",
+  "fr": "boursier",
+  "ar": "حاصل على منحة"
  },
  {
   "tr": "disiplinler arası",
   "en": "interdisciplinary",
   "de": "interdisziplinär",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "interdisciplinario",
+  "fr": "interdisciplinaire",
+  "ar": "بيني التخصصات"
  },
  {
   "tr": "çok disiplinli",
   "en": "multidisciplinary",
   "de": "multidisziplinär",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "multidisciplinar",
+  "fr": "multidisciplinaire",
+  "ar": "متعدد التخصصات"
  },
  {
   "tr": "kültürler arası",
   "en": "cross-cultural",
   "de": "interkulturell (kulturübergreifend)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "transcultural",
+  "fr": "transculturel",
+  "ar": "عابر للثقافات"
  },
  {
   "tr": "kültürlerarası",
   "en": "intercultural",
   "de": "interkulturell",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "intercultural",
+  "fr": "interculturel",
+  "ar": "بين الثقافات"
  },
  {
   "tr": "etnosentrizm",
   "en": "ethnocentrism",
   "de": "Ethnozentrismus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "etnocentrismo",
+  "fr": "ethnocentrisme",
+  "ar": "التمركز العرقي"
  },
  {
   "tr": "ötekileştirilmiş",
   "en": "marginalized",
   "de": "marginalisiert",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "marginado",
+  "fr": "marginalisé",
+  "ar": "مهمش"
  },
  {
   "tr": "dezavantajlı",
   "en": "disadvantaged",
   "de": "benachteiligt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "desfavorecido",
+  "fr": "défavorisé",
+  "ar": "محروم من الفرص"
  },
  {
   "tr": "yoksun, imkansız",
   "en": "underprivileged",
   "de": "unterprivilegiert",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sin recursos",
+  "fr": "démuni",
+  "ar": "قليل الحظ"
  },
  {
   "tr": "yoksullaşmış",
   "en": "impoverished",
   "de": "verarmt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "empobrecido",
+  "fr": "appauvri",
+  "ar": "مفقر"
  },
  {
   "tr": "zengin",
   "en": "wealthy",
   "de": "wohlhabend",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "adinerado",
+  "fr": "fortuné",
+  "ar": "ثري"
  },
  {
   "tr": "savaş sonrası",
   "en": "post-war",
   "de": "Nachkriegs-",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "de posguerra",
+  "fr": "d'après-guerre",
+  "ar": "ما بعد الحرب"
  },
  {
   "tr": "sanayi öncesi",
   "en": "pre-industrial",
   "de": "vorindustriell",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "preindustrial",
+  "fr": "préindustriel",
+  "ar": "ما قبل الصناعة"
  },
  {
   "tr": "sanayi devrimi",
   "en": "industrial revolution",
   "de": "industrielle Revolution",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "revolución industrial",
+  "fr": "révolution industrielle",
+  "ar": "الثورة الصناعية"
  },
  {
   "tr": "soğuk savaş",
   "en": "cold war",
   "de": "Kalter Krieg",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "guerra fría",
+  "fr": "guerre froide",
+  "ar": "الحرب الباردة"
  },
  {
   "tr": "soykırım",
   "en": "genocide",
   "de": "Völkermord",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "genocidio",
+  "fr": "génocide",
+  "ar": "إبادة جماعية"
  },
  {
   "tr": "mülteci krizi",
   "en": "refugee crisis",
   "de": "Flüchtlingskrise",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "crisis de refugiados",
+  "fr": "crise des réfugiés",
+  "ar": "أزمة اللاجئين"
  },
  {
   "tr": "sığınmacı",
   "en": "asylum seeker",
   "de": "Asylbewerber",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "solicitante de asilo",
+  "fr": "demandeur d'asile",
+  "ar": "طالب لجوء"
  },
  {
   "tr": "insani yardım",
   "en": "humanitarian aid",
   "de": "humanitäre Hilfe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ayuda humanitaria",
+  "fr": "aide humanitaire",
+  "ar": "مساعدات إنسانية"
  },
  {
   "tr": "deprem bölgesi",
   "en": "earthquake zone",
   "de": "Erdbebengebiet",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "zona sísmica",
+  "fr": "zone sismique",
+  "ar": "منطقة زلازل"
  },
  {
   "tr": "acil müdahale",
   "en": "emergency response",
   "de": "Notfalleinsatz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "respuesta de emergencia",
+  "fr": "intervention d'urgence",
+  "ar": "الاستجابة للطوارئ"
  },
  {
   "tr": "konut sıkıntısı",
   "en": "housing shortage",
   "de": "Wohnungsmangel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "escasez de vivienda",
+  "fr": "pénurie de logements",
+  "ar": "أزمة السكن"
  },
  {
   "tr": "soylulaştırma",
   "en": "gentrification",
   "de": "Gentrifizierung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "gentrificación",
+  "fr": "embourgeoisement",
+  "ar": "الاستطباق العمراني"
  },
  {
   "tr": "doğum kontrolü",
   "en": "birth control",
   "de": "Empfängnisverhütung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "control de natalidad",
+  "fr": "régulation des naissances",
+  "ar": "تنظيم النسل"
  },
  {
   "tr": "sosyal güvenlik",
   "en": "social security",
   "de": "soziale Sicherheit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "seguridad social",
+  "fr": "sécurité sociale",
+  "ar": "الضمان الاجتماعي"
  },
  {
   "tr": "sağlık sistemi",
   "en": "healthcare system",
   "de": "Gesundheitssystem",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sistema sanitario",
+  "fr": "système de santé",
+  "ar": "المنظومة الصحية"
  },
  {
   "tr": "evrensel sağlık hizmeti",
   "en": "universal healthcare",
   "de": "allgemeine Gesundheitsversorgung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sanidad universal",
+  "fr": "couverture santé universelle",
+  "ar": "الرعاية الصحية الشاملة"
  },
  {
   "tr": "sigorta primi",
   "en": "insurance premium",
   "de": "Versicherungsprämie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prima del seguro",
+  "fr": "prime d'assurance",
+  "ar": "قسط التأمين"
  },
  {
   "tr": "görev ihmali, hatalı uygulama",
   "en": "malpractice",
   "de": "Kunstfehler",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "mala praxis",
+  "fr": "faute professionnelle",
+  "ar": "سوء الممارسة المهنية"
  },
  {
   "tr": "asistan, yardımcı eğitmen",
@@ -97889,1351 +98606,2026 @@
   "tr": "arkeolog",
   "en": "archaeologist",
   "de": "Archäologe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "arqueólogo",
+  "fr": "archéologue",
+  "ar": "عالم آثار"
  },
  {
   "tr": "sosyolog",
   "en": "sociologist",
   "de": "Soziologe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sociólogo",
+  "fr": "sociologue",
+  "ar": "عالم اجتماع"
  },
  {
   "tr": "dilbilimci",
   "en": "linguist",
   "de": "Linguist",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "lingüista",
+  "fr": "linguiste",
+  "ar": "عالم لغويات"
  },
  {
   "tr": "ekonomist",
   "en": "economist",
   "de": "Ökonom",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economista",
+  "fr": "économiste",
+  "ar": "خبير اقتصادي"
  },
  {
   "tr": "coğrafyacı",
   "en": "geographer",
   "de": "Geograph",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "geógrafo",
+  "fr": "géographe",
+  "ar": "عالم جغرافيا"
  },
  {
   "tr": "filozof",
   "en": "philosopher",
   "de": "Philosoph",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "filósofo",
+  "fr": "philosophe",
+  "ar": "فيلسوف"
  },
  {
   "tr": "biyolog",
   "en": "biologist",
   "de": "Biologe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "biólogo",
+  "fr": "biologiste",
+  "ar": "عالم أحياء"
  },
  {
   "tr": "kimyager",
   "en": "chemist",
   "de": "Chemiker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "químico",
+  "fr": "chimiste",
+  "ar": "كيميائي"
  },
  {
   "tr": "fizikçi",
   "en": "physicist",
   "de": "Physiker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "físico",
+  "fr": "physicien",
+  "ar": "فيزيائي"
  },
  {
   "tr": "matematikçi",
   "en": "mathematician",
   "de": "Mathematiker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "matemático",
+  "fr": "mathématicien",
+  "ar": "عالم رياضيات"
  },
  {
   "tr": "istatistikçi",
   "en": "statistician",
   "de": "Statistiker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estadístico",
+  "fr": "statisticien",
+  "ar": "خبير إحصاء"
  },
  {
   "tr": "ekolog",
   "en": "ecologist",
   "de": "Ökologe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ecólogo",
+  "fr": "écologue",
+  "ar": "عالم بيئة"
  },
  {
   "tr": "genetikçi",
   "en": "geneticist",
   "de": "Genetiker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "genetista",
+  "fr": "généticien",
+  "ar": "عالم وراثة"
  },
  {
   "tr": "nörobilimci",
   "en": "neuroscientist",
   "de": "Neurowissenschaftler",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "neurocientífico",
+  "fr": "neuroscientifique",
+  "ar": "عالم أعصاب"
  },
  {
   "tr": "epidemiyolog",
   "en": "epidemiologist",
   "de": "Epidemiologe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "epidemiólogo",
+  "fr": "épidémiologiste",
+  "ar": "عالم أوبئة"
  },
  {
   "tr": "demograf",
   "en": "demographer",
   "de": "Demograf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "demógrafo",
+  "fr": "démographe",
+  "ar": "عالم سكان"
  },
  {
   "tr": "kuramcı",
   "en": "theorist",
   "de": "Theoretiker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "teórico",
+  "fr": "théoricien",
+  "ar": "منظر"
  },
  {
   "tr": "bilgin",
   "en": "scholar",
   "de": "Gelehrter",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estudioso",
+  "fr": "érudit",
+  "ar": "باحث متبحر"
  },
  {
   "tr": "araştırmacı",
   "en": "researcher",
   "de": "Forscher",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "investigador",
+  "fr": "chercheur",
+  "ar": "باحث"
  },
  {
   "tr": "emekli profesör",
   "en": "professor emeritus",
   "de": "emeritierter Professor",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "profesor emérito",
+  "fr": "professeur émérite",
+  "ar": "أستاذ متقاعد فخري"
  },
  {
   "tr": "küratör",
   "en": "curator",
   "de": "Kurator",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "comisario de exposiciones",
+  "fr": "conservateur de musée",
+  "ar": "أمين المتحف"
  },
  {
   "tr": "antropolojik",
   "en": "anthropological",
   "de": "anthropologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "antropológico",
+  "fr": "anthropologique",
+  "ar": "أنثروبولوجي"
  },
  {
   "tr": "arkeolojik",
   "en": "archaeological",
   "de": "archäologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "arqueológico",
+  "fr": "archéologique",
+  "ar": "أثري"
  },
  {
   "tr": "sosyolojik",
   "en": "sociological",
   "de": "soziologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sociológico",
+  "fr": "sociologique",
+  "ar": "اجتماعي (علم الاجتماع)"
  },
  {
   "tr": "dilsel",
   "en": "linguistic",
   "de": "sprachlich",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "lingüístico",
+  "fr": "linguistique",
+  "ar": "لغوي"
  },
  {
   "tr": "tarihsel",
   "en": "historical",
   "de": "historisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "histórico",
+  "fr": "historique",
+  "ar": "تاريخي"
  },
  {
   "tr": "coğrafi",
   "en": "geographical",
   "de": "geografisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "geográfico",
+  "fr": "géographique",
+  "ar": "جغرافي"
  },
  {
   "tr": "felsefi",
   "en": "philosophical",
   "de": "philosophisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "filosófico",
+  "fr": "philosophique",
+  "ar": "فلسفي"
  },
  {
   "tr": "psikolojik",
   "en": "psychological",
   "de": "psychologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "psicológico",
+  "fr": "psychologique",
+  "ar": "نفسي"
  },
  {
   "tr": "biyolojik",
   "en": "biological",
   "de": "biologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "biológico",
+  "fr": "biologique",
+  "ar": "حيوي"
  },
  {
   "tr": "matematiksel",
   "en": "mathematical",
   "de": "mathematisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "matemático",
+  "fr": "mathématique",
+  "ar": "رياضي (حسابي)"
  },
  {
   "tr": "istatistiksel",
   "en": "statistical",
   "de": "statistisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estadístico",
+  "fr": "statistique",
+  "ar": "إحصائي"
  },
  {
   "tr": "ekolojik",
   "en": "ecological",
   "de": "ökologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ecológico",
+  "fr": "écologique",
+  "ar": "إيكولوجي"
  },
  {
   "tr": "nörolojik",
   "en": "neurological",
   "de": "neurologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "neurológico",
+  "fr": "neurologique",
+  "ar": "عصبي"
  },
  {
   "tr": "epidemiyolojik",
   "en": "epidemiological",
   "de": "epidemiologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "epidemiológico",
+  "fr": "épidémiologique",
+  "ar": "وبائي"
  },
  {
   "tr": "deneysel araştırma",
   "en": "empirical research",
   "de": "empirische Forschung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "investigación empírica",
+  "fr": "recherche empirique",
+  "ar": "بحث تجريبي ميداني"
  },
  {
   "tr": "nitel araştırma",
   "en": "qualitative research",
   "de": "qualitative Forschung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "investigación cualitativa",
+  "fr": "recherche qualitative",
+  "ar": "البحث النوعي"
  },
  {
   "tr": "nicel araştırma",
   "en": "quantitative research",
   "de": "quantitative Forschung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "investigación cuantitativa",
+  "fr": "recherche quantitative",
+  "ar": "البحث الكمي"
  },
  {
   "tr": "deney tasarımı",
   "en": "experimental design",
   "de": "Versuchsplanung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "diseño experimental",
+  "fr": "plan expérimental",
+  "ar": "التصميم التجريبي"
  },
  {
   "tr": "gözlemsel çalışma",
   "en": "observational study",
   "de": "Beobachtungsstudie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estudio observacional",
+  "fr": "étude observationnelle",
+  "ar": "دراسة رصدية"
  },
  {
   "tr": "rastgele kontrollü deney",
   "en": "randomized trial",
   "de": "randomisierte Studie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ensayo aleatorizado",
+  "fr": "essai randomisé",
+  "ar": "تجربة معشاة"
  },
  {
   "tr": "sistematik derleme",
   "en": "systematic review",
   "de": "systematische Übersichtsarbeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "revisión sistemática",
+  "fr": "revue systématique",
+  "ar": "مراجعة منهجية"
  },
  {
   "tr": "meta analiz",
   "en": "meta-analysis",
   "de": "Metaanalyse",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "metaanálisis",
+  "fr": "méta-analyse",
+  "ar": "التحليل التلوي"
  },
  {
   "tr": "hakemli dergi",
   "en": "peer-reviewed journal",
   "de": "begutachtete Fachzeitschrift",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "revista arbitrada",
+  "fr": "revue à comité de lecture",
+  "ar": "مجلة محكمة"
  },
  {
   "tr": "etki faktörü",
   "en": "impact factor",
   "de": "Impact-Faktor",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "factor de impacto",
+  "fr": "facteur d'impact",
+  "ar": "معامل التأثير"
  },
  {
   "tr": "atıf dizini",
   "en": "citation index",
   "de": "Zitationsindex",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "índice de citas",
+  "fr": "index de citations",
+  "ar": "كشاف الاستشهادات"
  },
  {
   "tr": "açık erişim",
   "en": "open access",
   "de": "Open Access",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "acceso abierto",
+  "fr": "libre accès",
+  "ar": "الوصول المفتوح"
  },
  {
   "tr": "ön baskı",
   "en": "preprint",
   "de": "Preprint",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prepublicación",
+  "fr": "prépublication",
+  "ar": "مسودة ما قبل النشر"
  },
  {
   "tr": "konferans bildirisi",
   "en": "conference paper",
   "de": "Konferenzbeitrag",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ponencia",
+  "fr": "communication de colloque",
+  "ar": "ورقة مؤتمر"
  },
  {
   "tr": "açılış konuşması",
   "en": "keynote speech",
   "de": "Grundsatzrede",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "discurso inaugural",
+  "fr": "conférence plénière",
+  "ar": "كلمة الافتتاح"
  },
  {
   "tr": "poster sunumu",
   "en": "poster presentation",
   "de": "Posterpräsentation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "presentación en póster",
+  "fr": "présentation par affiche",
+  "ar": "عرض الملصقات"
  },
  {
   "tr": "literatür taraması",
   "en": "literature search",
   "de": "Literaturrecherche",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "búsqueda bibliográfica",
+  "fr": "recherche bibliographique",
+  "ar": "البحث في الأدبيات"
  },
  {
   "tr": "açıklamalı kaynakça",
   "en": "annotated bibliography",
   "de": "kommentierte Bibliografie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "bibliografía comentada",
+  "fr": "bibliographie annotée",
+  "ar": "ببليوغرافيا مشروحة"
  },
  {
   "tr": "araştırma sorusu",
   "en": "research question",
   "de": "Forschungsfrage",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "pregunta de investigación",
+  "fr": "question de recherche",
+  "ar": "سؤال البحث"
  },
  {
   "tr": "amaç ve hedefler",
   "en": "aim and objectives",
   "de": "Ziel und Zielsetzung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "finalidad y objetivos",
+  "fr": "but et objectifs",
+  "ar": "الغاية والأهداف"
  },
  {
   "tr": "kapsam ve sınırlılıklar",
   "en": "scope and limitations",
   "de": "Umfang und Grenzen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "alcance y limitaciones",
+  "fr": "portée et limites",
+  "ar": "نطاق البحث وحدوده"
  },
  {
   "tr": "etik kurul onayı",
   "en": "ethical approval",
   "de": "Ethikvotum",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "aprobación ética",
+  "fr": "approbation éthique",
+  "ar": "الموافقة الأخلاقية"
  },
  {
   "tr": "anonimlik",
   "en": "anonymity",
   "de": "Anonymität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "anonimato",
+  "fr": "anonymat",
+  "ar": "إخفاء الهوية"
  },
  {
   "tr": "gizlilik",
   "en": "confidentiality",
   "de": "Vertraulichkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "confidencialidad",
+  "fr": "confidentialité",
+  "ar": "السرية"
  },
  {
   "tr": "yanlılığı azaltma",
   "en": "bias reduction",
   "de": "Verzerrungsreduktion",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "reducción de sesgos",
+  "fr": "réduction des biais",
+  "ar": "تقليل التحيز"
  },
  {
   "tr": "tekrarlanabilirlik",
   "en": "reproducibility",
   "de": "Reproduzierbarkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "reproducibilidad",
+  "fr": "reproductibilité",
+  "ar": "قابلية إعادة الإنتاج"
  },
  {
   "tr": "genellenebilirlik",
   "en": "generalizability",
   "de": "Verallgemeinerbarkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "generalizabilidad",
+  "fr": "généralisabilité",
+  "ar": "قابلية التعميم"
  },
  {
   "tr": "dış geçerlik",
   "en": "external validity",
   "de": "externe Validität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "validez externa",
+  "fr": "validité externe",
+  "ar": "الصدق الخارجي"
  },
  {
   "tr": "iç geçerlik",
   "en": "internal validity",
   "de": "interne Validität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "validez interna",
+  "fr": "validité interne",
+  "ar": "الصدق الداخلي"
  },
  {
   "tr": "yapı geçerliği",
   "en": "construct validity",
   "de": "Konstruktvalidität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "validez de constructo",
+  "fr": "validité de construit",
+  "ar": "صدق البناء"
  },
  {
   "tr": "güvenilirlik testi",
   "en": "reliability test",
   "de": "Reliabilitätstest",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prueba de fiabilidad",
+  "fr": "test de fiabilité",
+  "ar": "اختبار الثبات"
  },
  {
   "tr": "pilot test",
   "en": "pilot test",
   "de": "Pilottest",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prueba piloto",
+  "fr": "test pilote",
+  "ar": "اختبار استطلاعي"
  },
  {
   "tr": "deneme çalıştırması",
   "en": "trial run",
   "de": "Probelauf",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ensayo de prueba",
+  "fr": "essai à blanc",
+  "ar": "تشغيل تجريبي"
  },
  {
   "tr": "başlangıç düzeyi",
   "en": "baseline",
   "de": "Ausgangswert",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "línea de base",
+  "fr": "niveau de référence",
+  "ar": "خط الأساس"
  },
  {
   "tr": "bırakma oranı",
   "en": "dropout rate",
   "de": "Abbruchquote",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tasa de abandono",
+  "fr": "taux d'abandon",
+  "ar": "معدل التسرب"
  },
  {
   "tr": "yanıt oranı",
   "en": "response rate",
   "de": "Rücklaufquote",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tasa de respuesta",
+  "fr": "taux de réponse",
+  "ar": "معدل الاستجابة"
  },
  {
   "tr": "örneklem popülasyonu",
   "en": "sample population",
   "de": "Stichprobenpopulation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "población muestral",
+  "fr": "population de l'échantillon",
+  "ar": "مجتمع العينة"
  },
  {
   "tr": "hedef kitle",
   "en": "target population",
   "de": "Zielpopulation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "población objetivo",
+  "fr": "population cible",
+  "ar": "المجتمع المستهدف"
  },
  {
   "tr": "dahil etme ölçütleri",
   "en": "inclusion criteria",
   "de": "Einschlusskriterien",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "criterios de inclusión",
+  "fr": "critères d'inclusion",
+  "ar": "معايير الاشتمال"
  },
  {
   "tr": "dışlama ölçütleri",
   "en": "exclusion criteria",
   "de": "Ausschlusskriterien",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "criterios de exclusión",
+  "fr": "critères d'exclusion",
+  "ar": "معايير الاستبعاد"
  },
  {
   "tr": "demografik değişken",
   "en": "demographic variable",
   "de": "demografische Variable",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "variable demográfica",
+  "fr": "variable démographique",
+  "ar": "متغير سكاني"
  },
  {
   "tr": "sosyoekonomik durum",
   "en": "socioeconomic status",
   "de": "sozioökonomischer Status",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "nivel socioeconómico",
+  "fr": "statut socio-économique",
+  "ar": "الوضع الاجتماعي الاقتصادي"
  },
  {
   "tr": "hane geliri",
   "en": "household income",
   "de": "Haushaltseinkommen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ingresos del hogar",
+  "fr": "revenu du ménage",
+  "ar": "دخل الأسرة"
  },
  {
   "tr": "eğitim düzeyi",
   "en": "educational attainment",
   "de": "Bildungsstand",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "nivel de estudios",
+  "fr": "niveau d'instruction",
+  "ar": "المستوى التعليمي"
  },
  {
   "tr": "işgücü",
   "en": "labor force",
   "de": "Erwerbsbevölkerung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "fuerza laboral",
+  "fr": "force de travail",
+  "ar": "القوة العاملة"
  },
  {
   "tr": "işgücüne katılım",
   "en": "workforce participation",
   "de": "Erwerbsbeteiligung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "participación laboral",
+  "fr": "participation au marché du travail",
+  "ar": "المشاركة في سوق العمل"
  },
  {
   "tr": "cinsiyet farkı",
   "en": "gender gap",
   "de": "Geschlechterlücke",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "brecha de género",
+  "fr": "écart entre les sexes",
+  "ar": "الفجوة بين الجنسين"
  },
  {
   "tr": "ücret farkı",
   "en": "wage gap",
   "de": "Lohnlücke",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "brecha salarial",
+  "fr": "écart salarial",
+  "ar": "الفجوة في الأجور"
  },
  {
   "tr": "cam tavan",
   "en": "glass ceiling",
   "de": "gläserne Decke",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "techo de cristal",
+  "fr": "plafond de verre",
+  "ar": "السقف الزجاجي"
  },
  {
   "tr": "işe devamsızlık",
   "en": "absenteeism",
   "de": "Fehlzeiten",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "absentismo",
+  "fr": "absentéisme",
+  "ar": "التغيب عن العمل"
  },
  {
   "tr": "verimlilik artışı",
   "en": "productivity growth",
   "de": "Produktivitätswachstum",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "crecimiento de la productividad",
+  "fr": "gains de productivité",
+  "ar": "نمو الإنتاجية"
  },
  {
   "tr": "teknolojik değişim",
   "en": "technological change",
   "de": "technologischer Wandel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cambio tecnológico",
+  "fr": "changement technologique",
+  "ar": "التغير التقني"
  },
  {
   "tr": "dijital uçurum",
   "en": "digital divide",
   "de": "digitale Kluft",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "brecha digital",
+  "fr": "fracture numérique",
+  "ar": "الفجوة الرقمية"
  },
  {
   "tr": "otomasyon riski",
   "en": "automation risk",
   "de": "Automatisierungsrisiko",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "riesgo de automatización",
+  "fr": "risque d'automatisation",
+  "ar": "خطر الأتمتة"
  },
  {
   "tr": "platform ekonomisi",
   "en": "platform economy",
   "de": "Plattformökonomie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economía de plataformas",
+  "fr": "économie des plateformes",
+  "ar": "اقتصاد المنصات"
  },
  {
   "tr": "geçici işler ekonomisi",
   "en": "gig economy",
   "de": "Gig-Economy",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economía de bolos",
+  "fr": "économie à la tâche",
+  "ar": "اقتصاد العمل المؤقت"
  },
  {
   "tr": "paylaşım ekonomisi",
   "en": "sharing economy",
   "de": "Sharing Economy",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economía colaborativa",
+  "fr": "économie du partage",
+  "ar": "اقتصاد المشاركة"
  },
  {
   "tr": "döngüsel ekonomi",
   "en": "circular economy",
   "de": "Kreislaufwirtschaft",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economía circular",
+  "fr": "économie circulaire",
+  "ar": "الاقتصاد الدائري"
  },
  {
   "tr": "yeşil ekonomi",
   "en": "green economy",
   "de": "grüne Wirtschaft",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economía verde",
+  "fr": "économie verte",
+  "ar": "الاقتصاد الأخضر"
  },
  {
   "tr": "kayıt dışı ekonomi",
   "en": "informal economy",
   "de": "informelle Wirtschaft",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "economía informal",
+  "fr": "économie informelle",
+  "ar": "الاقتصاد غير الرسمي"
  },
  {
   "tr": "karaborsa",
   "en": "black market",
   "de": "Schwarzmarkt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "mercado negro",
+  "fr": "marché noir",
+  "ar": "السوق السوداء"
  },
  {
   "tr": "şeffaflık",
   "en": "transparency",
   "de": "Transparenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "transparencia",
+  "fr": "transparence",
+  "ar": "الشفافية"
  },
  {
   "tr": "iyi yönetişim",
   "en": "good governance",
   "de": "gute Regierungsführung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "buena gobernanza",
+  "fr": "bonne gouvernance",
+  "ar": "الحكم الرشيد"
  },
  {
   "tr": "hukuk devleti",
   "en": "rule of law",
   "de": "Rechtsstaatlichkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "estado de derecho",
+  "fr": "état de droit",
+  "ar": "سيادة القانون"
  },
  {
   "tr": "güçler ayrılığı",
   "en": "separation of powers",
   "de": "Gewaltenteilung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "separación de poderes",
+  "fr": "séparation des pouvoirs",
+  "ar": "الفصل بين السلطات"
  },
  {
   "tr": "denge ve denetim",
   "en": "checks and balances",
   "de": "Gewaltenkontrolle",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "pesos y contrapesos",
+  "fr": "freins et contrepoids",
+  "ar": "الضوابط والتوازنات"
  },
  {
   "tr": "yargı bağımsızlığı",
   "en": "judicial independence",
   "de": "richterliche Unabhängigkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "independencia judicial",
+  "fr": "indépendance de la justice",
+  "ar": "استقلال القضاء"
  },
  {
   "tr": "seçim sistemi",
   "en": "electoral system",
   "de": "Wahlsystem",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sistema electoral",
+  "fr": "système électoral",
+  "ar": "النظام الانتخابي"
  },
  {
   "tr": "nispi temsil",
   "en": "proportional representation",
   "de": "Verhältniswahlrecht",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "representación proporcional",
+  "fr": "représentation proportionnelle",
+  "ar": "التمثيل النسبي"
  },
  {
   "tr": "çoğunluk yönetimi",
   "en": "majority rule",
   "de": "Mehrheitsprinzip",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "gobierno de la mayoría",
+  "fr": "règle de la majorité",
+  "ar": "حكم الأغلبية"
  },
  {
   "tr": "seçmen katılımı",
   "en": "voter turnout",
   "de": "Wahlbeteiligung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "participación electoral",
+  "fr": "taux de participation",
+  "ar": "نسبة الإقبال على التصويت"
  },
  {
   "tr": "siyasi parti",
   "en": "political party",
   "de": "politische Partei",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "partido político",
+  "fr": "parti politique",
+  "ar": "حزب سياسي"
  },
  {
   "tr": "muhalefet",
   "en": "opposition",
   "de": "Opposition",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "oposición",
+  "fr": "opposition",
+  "ar": "المعارضة"
  },
  {
   "tr": "başbakan",
   "en": "prime minister",
   "de": "Premierminister",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "primer ministro",
+  "fr": "Premier ministre",
+  "ar": "رئيس الوزراء"
  },
  {
   "tr": "devlet başkanı",
   "en": "head of state",
   "de": "Staatsoberhaupt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "jefe de Estado",
+  "fr": "chef de l'État",
+  "ar": "رئيس الدولة"
  },
  {
   "tr": "kamu hizmeti",
   "en": "civil service",
   "de": "öffentlicher Dienst",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "función pública",
+  "fr": "fonction publique",
+  "ar": "الخدمة المدنية"
  },
  {
   "tr": "kamu yönetimi",
   "en": "public administration",
   "de": "öffentliche Verwaltung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "administración pública",
+  "fr": "administration publique",
+  "ar": "الإدارة العامة"
  },
  {
   "tr": "yerelleşme",
   "en": "decentralization",
   "de": "Dezentralisierung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "descentralización",
+  "fr": "décentralisation",
+  "ar": "اللامركزية"
  },
  {
   "tr": "federalizm",
   "en": "federalism",
   "de": "Föderalismus",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "federalismo",
+  "fr": "fédéralisme",
+  "ar": "الفيدرالية"
  },
  {
   "tr": "yerel yönetim",
   "en": "local government",
   "de": "Kommunalverwaltung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "gobierno local",
+  "fr": "collectivité locale",
+  "ar": "الحكم المحلي"
  },
  {
   "tr": "belediye",
   "en": "municipality",
   "de": "Gemeinde",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "municipio",
+  "fr": "municipalité",
+  "ar": "البلدية"
  },
  {
   "tr": "kalp-damar",
   "en": "cardiovascular",
   "de": "kardiovaskulär",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cardiovascular",
+  "fr": "cardiovasculaire",
+  "ar": "قلبي وعائي"
  },
  {
   "tr": "solunum",
   "en": "respiratory",
   "de": "respiratorisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "respiratorio",
+  "fr": "respiratoire",
+  "ar": "تنفسي"
  },
  {
   "tr": "sindirim sistemi",
   "en": "gastrointestinal",
   "de": "gastrointestinal",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "gastrointestinal",
+  "fr": "gastro-intestinal",
+  "ar": "معدي معوي"
  },
  {
   "tr": "kas-iskelet",
   "en": "musculoskeletal",
   "de": "muskuloskelettal",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "musculoesquelético",
+  "fr": "musculo-squelettique",
+  "ar": "عضلي هيكلي"
  },
  {
   "tr": "cildiyeyle ilgili",
   "en": "dermatological",
   "de": "dermatologisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "dermatológico",
+  "fr": "dermatologique",
+  "ar": "جلدي"
  },
  {
   "tr": "endokrin",
   "en": "endocrine",
   "de": "endokrin",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "endocrino",
+  "fr": "endocrinien",
+  "ar": "متعلق بالغدد الصماء"
  },
  {
   "tr": "bağışıklık tepkisi",
   "en": "immune response",
   "de": "Immunantwort",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "respuesta inmunitaria",
+  "fr": "réponse immunitaire",
+  "ar": "الاستجابة المناعية"
  },
  {
   "tr": "otoimmün",
   "en": "autoimmune",
   "de": "Autoimmun-",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "autoinmune",
+  "fr": "auto-immun",
+  "ar": "مناعي ذاتي"
  },
  {
   "tr": "alerjen",
   "en": "allergen",
   "de": "Allergen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "alérgeno",
+  "fr": "allergène",
+  "ar": "مادة مسببة للحساسية"
  },
  {
   "tr": "anafilaksi",
   "en": "anaphylaxis",
   "de": "Anaphylaxie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "anafilaxia",
+  "fr": "anaphylaxie",
+  "ar": "صدمة تحسسية"
  },
  {
   "tr": "yüksek tansiyon",
   "en": "hypertension",
   "de": "Bluthochdruck",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "hipertensión",
+  "fr": "hypertension",
+  "ar": "ارتفاع ضغط الدم"
  },
  {
   "tr": "obezite salgını",
   "en": "obesity epidemic",
   "de": "Adipositas-Epidemie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "epidemia de obesidad",
+  "fr": "épidémie d'obésité",
+  "ar": "وباء السمنة"
  },
  {
   "tr": "hareketsiz yaşam",
   "en": "sedentary lifestyle",
   "de": "bewegungsarmer Lebensstil",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sedentarismo",
+  "fr": "mode de vie sédentaire",
+  "ar": "نمط حياة خامل"
  },
  {
   "tr": "besin etiketi",
   "en": "nutrition label",
   "de": "Nährwertkennzeichnung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "etiqueta nutricional",
+  "fr": "étiquette nutritionnelle",
+  "ar": "الملصق الغذائي"
  },
  {
   "tr": "gıda takviyesi",
   "en": "dietary supplement",
   "de": "Nahrungsergänzungsmittel",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "suplemento dietético",
+  "fr": "complément alimentaire",
+  "ar": "مكمل غذائي"
  },
  {
   "tr": "kalori alımı",
   "en": "calorie intake",
   "de": "Kalorienaufnahme",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ingesta calórica",
+  "fr": "apport calorique",
+  "ar": "المدخول من السعرات"
  },
  {
   "tr": "beden kitle indeksi",
   "en": "body mass index",
   "de": "Body-Mass-Index",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "índice de masa corporal",
+  "fr": "indice de masse corporelle",
+  "ar": "مؤشر كتلة الجسم"
  },
  {
   "tr": "kan basıncı",
   "en": "blood pressure",
   "de": "Blutdruck",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "presión arterial",
+  "fr": "tension artérielle",
+  "ar": "ضغط الدم"
  },
  {
   "tr": "kalp atış hızı",
   "en": "heart rate",
   "de": "Herzfrequenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "frecuencia cardíaca",
+  "fr": "fréquence cardiaque",
+  "ar": "معدل ضربات القلب"
  },
  {
   "tr": "nabız",
   "en": "pulse",
   "de": "Puls",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "pulso",
+  "fr": "pouls",
+  "ar": "النبض"
  },
  {
   "tr": "oksijen satürasyonu",
   "en": "oxygen saturation",
   "de": "Sauerstoffsättigung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "saturación de oxígeno",
+  "fr": "saturation en oxygène",
+  "ar": "تشبع الأكسجين"
  },
  {
   "tr": "kan sayımı",
   "en": "blood count",
   "de": "Blutbild",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "hemograma",
+  "fr": "numération sanguine",
+  "ar": "تعداد الدم"
  },
  {
   "tr": "kan şekeri",
   "en": "blood sugar",
   "de": "Blutzucker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "azúcar en sangre",
+  "fr": "glycémie",
+  "ar": "سكر الدم"
  },
  {
   "tr": "idrar tahlili",
   "en": "urine test",
   "de": "Urintest",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "análisis de orina",
+  "fr": "analyse d'urine",
+  "ar": "تحليل البول"
  },
  {
   "tr": "röntgen",
   "en": "x-ray",
   "de": "Röntgenbild",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "radiografía",
+  "fr": "radiographie",
+  "ar": "صورة أشعة"
  },
  {
   "tr": "MR görüntüleme",
   "en": "MRI scan",
   "de": "MRT-Untersuchung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "resonancia magnética",
+  "fr": "IRM",
+  "ar": "تصوير بالرنين المغناطيسي"
  },
  {
   "tr": "bilgisayarlı tomografi",
   "en": "CT scan",
   "de": "CT-Untersuchung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tomografía computarizada",
+  "fr": "scanner tomographique",
+  "ar": "تصوير مقطعي محوسب"
  },
  {
   "tr": "ultrason",
   "en": "ultrasound",
   "de": "Ultraschall",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ecografía",
+  "fr": "échographie",
+  "ar": "تصوير بالموجات فوق الصوتية"
  },
  {
   "tr": "endoskopi",
   "en": "endoscopy",
   "de": "Endoskopie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "endoscopia",
+  "fr": "endoscopie",
+  "ar": "تنظير داخلي"
  },
  {
   "tr": "anjiyografi",
   "en": "angiography",
   "de": "Angiografie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "angiografía",
+  "fr": "angiographie",
+  "ar": "تصوير الأوعية"
  },
  {
   "tr": "diyaliz",
   "en": "dialysis",
   "de": "Dialyse",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "diálisis",
+  "fr": "dialyse",
+  "ar": "غسيل الكلى"
  },
  {
   "tr": "kemoterapi",
   "en": "chemotherapy",
   "de": "Chemotherapie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "quimioterapia",
+  "fr": "chimiothérapie",
+  "ar": "العلاج الكيميائي"
  },
  {
   "tr": "radyoterapi",
   "en": "radiotherapy",
   "de": "Strahlentherapie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "radioterapia",
+  "fr": "radiothérapie",
+  "ar": "العلاج الإشعاعي"
  },
  {
   "tr": "immünoterapi",
   "en": "immunotherapy",
   "de": "Immuntherapie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "inmunoterapia",
+  "fr": "immunothérapie",
+  "ar": "العلاج المناعي"
  },
  {
   "tr": "gen tedavisi",
   "en": "gene therapy",
   "de": "Gentherapie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "terapia génica",
+  "fr": "thérapie génique",
+  "ar": "العلاج الجيني"
  },
  {
   "tr": "organ bağışı",
   "en": "organ donation",
   "de": "Organspende",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "donación de órganos",
+  "fr": "don d'organes",
+  "ar": "التبرع بالأعضاء"
  },
  {
   "tr": "kan nakli",
   "en": "blood transfusion",
   "de": "Bluttransfusion",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "transfusión de sangre",
+  "fr": "transfusion sanguine",
+  "ar": "نقل الدم"
  },
  {
   "tr": "kemik iliği",
   "en": "bone marrow",
   "de": "Knochenmark",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "médula ósea",
+  "fr": "moelle osseuse",
+  "ar": "نخاع العظم"
  },
  {
   "tr": "deri grefti",
   "en": "skin graft",
   "de": "Hauttransplantation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "injerto de piel",
+  "fr": "greffe de peau",
+  "ar": "ترقيع الجلد"
  },
  {
   "tr": "protez",
   "en": "prosthesis",
   "de": "Prothese",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prótesis",
+  "fr": "prothèse",
+  "ar": "طرف صناعي"
  },
  {
   "tr": "implant",
   "en": "implant",
   "de": "Implantat",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "implante",
+  "fr": "implant",
+  "ar": "غرسة طبية"
  },
  {
   "tr": "kalp pili",
   "en": "pacemaker",
   "de": "Herzschrittmacher",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "marcapasos",
+  "fr": "stimulateur cardiaque",
+  "ar": "منظم ضربات القلب"
  },
  {
   "tr": "solunum cihazı",
   "en": "ventilator",
   "de": "Beatmungsgerät",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "respirador",
+  "fr": "respirateur artificiel",
+  "ar": "جهاز التنفس الاصطناعي"
  },
  {
   "tr": "acil servis",
   "en": "emergency room",
   "de": "Notaufnahme",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "sala de urgencias",
+  "fr": "service des urgences",
+  "ar": "قسم الطوارئ"
  },
  {
   "tr": "aciliyet sıralaması",
   "en": "triage",
   "de": "Triage",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "triaje",
+  "fr": "triage",
+  "ar": "فرز المرضى"
  },
  {
   "tr": "vizit",
   "en": "ward round",
   "de": "Visite",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "ronda médica",
+  "fr": "visite au lit des malades",
+  "ar": "جولة الأطباء"
  },
  {
   "tr": "hasta ile iletişim tarzı",
   "en": "bedside manner",
   "de": "Umgang mit Patienten",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "trato al paciente",
+  "fr": "manière avec les patients",
+  "ar": "أسلوب التعامل مع المريض"
  },
  {
   "tr": "bilinçli karar",
   "en": "informed decision",
   "de": "fundierte Entscheidung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "decisión informada",
+  "fr": "décision éclairée",
+  "ar": "قرار عن علم"
  },
  {
   "tr": "hasta gizliliği",
   "en": "patient confidentiality",
   "de": "ärztliche Schweigepflicht",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "secreto médico",
+  "fr": "secret médical",
+  "ar": "سرية المريض"
  },
  {
   "tr": "tıbbi kayıt",
   "en": "medical record",
   "de": "Krankenakte",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "historial médico",
+  "fr": "dossier médical",
+  "ar": "السجل الطبي"
  },
  {
   "tr": "sevk mektubu",
   "en": "referral letter",
   "de": "Überweisungsschreiben",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "volante de derivación",
+  "fr": "lettre d'orientation",
+  "ar": "خطاب الإحالة"
  },
  {
   "tr": "taburcu özeti",
   "en": "discharge summary",
   "de": "Entlassungsbericht",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "informe de alta",
+  "fr": "compte rendu de sortie",
+  "ar": "ملخص الخروج"
  },
  {
   "tr": "kontrol randevusu",
   "en": "follow-up appointment",
   "de": "Kontrolltermin",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "cita de seguimiento",
+  "fr": "rendez-vous de suivi",
+  "ar": "موعد المتابعة"
  },
  {
   "tr": "yan etki profili",
   "en": "side effect profile",
   "de": "Nebenwirkungsprofil",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "perfil de efectos secundarios",
+  "fr": "profil des effets indésirables",
+  "ar": "ملف الآثار الجانبية"
  },
  {
   "tr": "kontrendikasyon",
   "en": "contraindication",
   "de": "Gegenanzeige",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "contraindicación",
+  "fr": "contre-indication",
+  "ar": "موانع الاستعمال"
  },
  {
   "tr": "yoksunluk belirtileri",
   "en": "withdrawal symptoms",
   "de": "Entzugserscheinungen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "síntomas de abstinencia",
+  "fr": "symptômes de sevrage",
+  "ar": "أعراض الانقطاع"
  },
  {
   "tr": "yeme bozukluğu",
   "en": "eating disorder",
   "de": "Essstörung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "trastorno alimentario",
+  "fr": "trouble alimentaire",
+  "ar": "اضطراب الأكل"
  },
  {
   "tr": "bipolar bozukluk",
   "en": "bipolar disorder",
   "de": "bipolare Störung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "trastorno bipolar",
+  "fr": "trouble bipolaire",
+  "ar": "اضطراب ثنائي القطب"
  },
  {
   "tr": "şizofreni",
   "en": "schizophrenia",
   "de": "Schizophrenie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "esquizofrenia",
+  "fr": "schizophrénie",
+  "ar": "الفصام"
  },
  {
   "tr": "bunama",
   "en": "dementia",
   "de": "Demenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "demencia",
+  "fr": "démence",
+  "ar": "الخرف"
  },
  {
   "tr": "Alzheimer hastalığı",
   "en": "Alzheimer's disease",
   "de": "Alzheimer-Krankheit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "enfermedad de Alzheimer",
+  "fr": "maladie d'Alzheimer",
+  "ar": "مرض ألزهايمر"
  },
  {
   "tr": "Parkinson hastalığı",
   "en": "Parkinson's disease",
   "de": "Parkinson-Krankheit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "enfermedad de Parkinson",
+  "fr": "maladie de Parkinson",
+  "ar": "مرض باركنسون"
  },
  {
   "tr": "epilepsi",
   "en": "epilepsy",
   "de": "Epilepsie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "epilepsia",
+  "fr": "épilepsie",
+  "ar": "الصرع"
  },
  {
   "tr": "omurilik",
   "en": "spinal cord",
   "de": "Rückenmark",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "médula espinal",
+  "fr": "moelle épinière",
+  "ar": "الحبل الشوكي"
  },
  {
   "tr": "sinir hasarı",
   "en": "nerve damage",
   "de": "Nervenschaden",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "daño nervioso",
+  "fr": "lésion nerveuse",
+  "ar": "تلف الأعصاب"
  },
  {
   "tr": "felç",
   "en": "paralysis",
   "de": "Lähmung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "parálisis",
+  "fr": "paralysie",
+  "ar": "الشلل"
  },
  {
   "tr": "kemik erimesi",
   "en": "osteoporosis",
   "de": "Osteoporose",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "osteoporosis",
+  "fr": "ostéoporose",
+  "ar": "هشاشة العظام"
  },
  {
   "tr": "skolyoz",
   "en": "scoliosis",
   "de": "Skoliose",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "escoliosis",
+  "fr": "scoliose",
+  "ar": "الجنف"
  },
  {
   "tr": "tendon yaralanması",
   "en": "tendon injury",
   "de": "Sehnenverletzung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "lesión de tendón",
+  "fr": "blessure au tendon",
+  "ar": "إصابة الوتر"
  },
  {
   "tr": "bağ yırtığı",
   "en": "ligament tear",
   "de": "Bänderriss",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "rotura de ligamento",
+  "fr": "déchirure ligamentaire",
+  "ar": "تمزق الرباط"
  },
  {
   "tr": "iş uğraşı tedavisi",
   "en": "occupational therapy",
   "de": "Ergotherapie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "terapia ocupacional",
+  "fr": "ergothérapie",
+  "ar": "العلاج الوظيفي"
  },
  {
   "tr": "konuşma terapisi",
   "en": "speech therapy",
   "de": "Logopädie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "logopedia",
+  "fr": "orthophonie",
+  "ar": "علاج النطق"
  },
  {
   "tr": "halk sağlığı kampanyası",
   "en": "public health campaign",
   "de": "Gesundheitskampagne",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "campaña de salud pública",
+  "fr": "campagne de santé publique",
+  "ar": "حملة صحية عامة"
  },
  {
   "tr": "sağlık okuryazarlığı",
   "en": "health literacy",
   "de": "Gesundheitskompetenz",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "alfabetización en salud",
+  "fr": "littératie en santé",
+  "ar": "الثقافة الصحية"
  },
  {
   "tr": "koruyucu sağlık hizmeti",
   "en": "preventive care",
   "de": "Vorsorge",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "atención preventiva",
+  "fr": "soins préventifs",
+  "ar": "الرعاية الوقائية"
  },
  {
   "tr": "tarama programı",
   "en": "screening program",
   "de": "Screening-Programm",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "programa de cribado",
+  "fr": "programme de dépistage",
+  "ar": "برنامج الفحص المبكر"
  },
  {
   "tr": "sürü bağışıklığı",
   "en": "herd immunity",
   "de": "Herdenimmunität",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "inmunidad de grupo",
+  "fr": "immunité collective",
+  "ar": "المناعة الجماعية"
  },
  {
   "tr": "temas takibi",
   "en": "contact tracing",
   "de": "Kontaktverfolgung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "rastreo de contactos",
+  "fr": "traçage des contacts",
+  "ar": "تتبع المخالطين"
  },
  {
   "tr": "kuluçka dönemi",
   "en": "incubation period",
   "de": "Inkubationszeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "periodo de incubación",
+  "fr": "période d'incubation",
+  "ar": "فترة الحضانة"
  },
  {
   "tr": "bulaş oranı",
   "en": "transmission rate",
   "de": "Übertragungsrate",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tasa de transmisión",
+  "fr": "taux de transmission",
+  "ar": "معدل انتقال العدوى"
  },
  {
   "tr": "belirtisiz",
   "en": "asymptomatic",
   "de": "asymptomatisch",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "asintomático",
+  "fr": "asymptomatique",
+  "ar": "بلا أعراض"
  },
  {
   "tr": "mutasyon hızı",
   "en": "mutation rate",
   "de": "Mutationsrate",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tasa de mutación",
+  "fr": "taux de mutation",
+  "ar": "معدل الطفرات"
  },
  {
   "tr": "antiviral",
   "en": "antiviral",
   "de": "antiviral",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "antiviral",
+  "fr": "antiviral",
+  "ar": "مضاد للفيروسات"
  },
  {
   "tr": "mantar önleyici",
   "en": "antifungal",
   "de": "Antimykotikum",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "antifúngico",
+  "fr": "antifongique",
+  "ar": "مضاد للفطريات"
  },
  {
   "tr": "antiseptik",
   "en": "antiseptic",
   "de": "Antiseptikum",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "antiséptico",
+  "fr": "antiseptique",
+  "ar": "مطهر للجروح"
  },
  {
   "tr": "sterilizasyon",
   "en": "sterilization",
   "de": "Sterilisation",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "esterilización",
+  "fr": "stérilisation",
+  "ar": "التعقيم"
  },
  {
   "tr": "yetersiz beslenmiş",
   "en": "malnourished",
   "de": "unterernährt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "desnutrido",
+  "fr": "sous-alimenté",
+  "ar": "مصاب بسوء التغذية"
  },
  {
   "tr": "bodur kalma",
   "en": "stunting",
   "de": "Wachstumsverzögerung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "retraso del crecimiento",
+  "fr": "retard de croissance",
+  "ar": "التقزم"
  },
  {
   "tr": "anne ölümleri",
   "en": "maternal mortality",
   "de": "Müttersterblichkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "mortalidad materna",
+  "fr": "mortalité maternelle",
+  "ar": "وفيات الأمهات"
  },
  {
   "tr": "bebek ölümleri",
   "en": "infant mortality",
   "de": "Säuglingssterblichkeit",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "mortalidad infantil",
+  "fr": "mortalité infantile",
+  "ar": "وفيات الرضع"
  },
  {
   "tr": "yenidoğan",
   "en": "neonatal",
   "de": "neonatal",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "neonatal",
+  "fr": "néonatal",
+  "ar": "متعلق بحديثي الولادة"
  },
  {
   "tr": "doğum öncesi",
   "en": "prenatal",
   "de": "pränatal",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "prenatal",
+  "fr": "prénatal",
+  "ar": "قبل الولادة"
  },
  {
   "tr": "doğum sonrası",
   "en": "postnatal",
   "de": "postnatal",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "posnatal",
+  "fr": "postnatal",
+  "ar": "بعد الولادة"
  },
  {
   "tr": "doğurganlık oranı",
   "en": "fertility rate",
   "de": "Geburtenrate (Fertilität)",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "tasa de fertilidad",
+  "fr": "taux de fécondité",
+  "ar": "معدل الخصوبة"
  },
  {
   "tr": "doğum kontrolü",
   "en": "contraception",
   "de": "Verhütung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "anticoncepción",
+  "fr": "contraception",
+  "ar": "منع الحمل"
  },
  {
   "tr": "kürtaj tartışması",
   "en": "abortion debate",
   "de": "Abtreibungsdebatte",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "debate sobre el aborto",
+  "fr": "débat sur l'avortement",
+  "ar": "الجدل حول الإجهاض"
  },
  {
   "tr": "ötanazi",
   "en": "euthanasia",
   "de": "Sterbehilfe",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "eutanasia",
+  "fr": "euthanasie",
+  "ar": "القتل الرحيم"
  },
  {
   "tr": "biyoetik",
   "en": "bioethics",
   "de": "Bioethik",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "bioética",
+  "fr": "bioéthique",
+  "ar": "أخلاقيات علم الأحياء"
  },
  {
   "tr": "klonlama",
   "en": "cloning",
   "de": "Klonen",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "clonación",
+  "fr": "clonage",
+  "ar": "الاستنساخ"
  },
  {
   "tr": "genom",
   "en": "genome",
   "de": "Genom",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "genoma",
+  "fr": "génome",
+  "ar": "الجينوم"
  },
  {
   "tr": "gen düzenleme",
   "en": "gene editing",
   "de": "Genom-Editierung",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "edición genética",
+  "fr": "édition du génome",
+  "ar": "التعديل الجيني"
  },
  {
   "tr": "CRISPR (gen düzenleme aracı)",
   "en": "CRISPR",
   "de": "CRISPR",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "CRISPR",
+  "fr": "CRISPR",
+  "ar": "تقنية كريسبر"
  },
  {
   "tr": "biyobelirteç",
   "en": "biomarker",
   "de": "Biomarker",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "biomarcador",
+  "fr": "biomarqueur",
+  "ar": "مؤشر حيوي"
  },
  {
   "tr": "kişiselleştirilmiş tıp",
   "en": "personalized medicine",
   "de": "personalisierte Medizin",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "medicina personalizada",
+  "fr": "médecine personnalisée",
+  "ar": "الطب الشخصي"
  },
  {
   "tr": "tele tıp",
   "en": "telemedicine",
   "de": "Telemedizin",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "telemedicina",
+  "fr": "télémédecine",
+  "ar": "التطبيب عن بعد"
  },
  {
   "tr": "giyilebilir cihaz",
   "en": "wearable device",
   "de": "tragbares Gerät",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "dispositivo portátil",
+  "fr": "objet connecté de santé",
+  "ar": "جهاز قابل للارتداء"
  },
  {
   "tr": "sağlık uygulaması",
   "en": "health app",
   "de": "Gesundheits-App",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "aplicación de salud",
+  "fr": "application de santé",
+  "ar": "تطبيق صحي"
  },
  {
   "tr": "tıbbi cihaz",
   "en": "medical device",
   "de": "Medizinprodukt",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "dispositivo médico",
+  "fr": "dispositif médical",
+  "ar": "جهاز طبي"
  },
  {
   "tr": "klinik kılavuz",
   "en": "clinical guideline",
   "de": "klinische Leitlinie",
-  "level": "YOKDIL"
+  "level": "YOKDIL",
+  "es": "guía clínica",
+  "fr": "recommandation clinique",
+  "ar": "دليل الممارسة السريرية"
  },
  {
   "tr": "başarım açıldı",

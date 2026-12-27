@@ -1,0 +1,225 @@
+11130|arqueólogo|archéologue|عالم آثار
+11131|sociólogo|sociologue|عالم اجتماع
+11132|lingüista|linguiste|عالم لغويات
+11133|economista|économiste|خبير اقتصادي
+11134|geógrafo|géographe|عالم جغرافيا
+11135|filósofo|philosophe|فيلسوف
+11136|biólogo|biologiste|عالم أحياء
+11137|químico|chimiste|كيميائي
+11138|físico|physicien|فيزيائي
+11139|matemático|mathématicien|عالم رياضيات
+11140|estadístico|statisticien|خبير إحصاء
+11141|ecólogo|écologue|عالم بيئة
+11142|genetista|généticien|عالم وراثة
+11143|neurocientífico|neuroscientifique|عالم أعصاب
+11144|epidemiólogo|épidémiologiste|عالم أوبئة
+11145|demógrafo|démographe|عالم سكان
+11146|teórico|théoricien|منظر
+11147|estudioso|érudit|باحث متبحر
+11148|investigador|chercheur|باحث
+11149|profesor emérito|professeur émérite|أستاذ متقاعد فخري
+11150|comisario de exposiciones|conservateur de musée|أمين المتحف
+11151|antropológico|anthropologique|أنثروبولوجي
+11152|arqueológico|archéologique|أثري
+11153|sociológico|sociologique|اجتماعي (علم الاجتماع)
+11154|lingüístico|linguistique|لغوي
+11155|histórico|historique|تاريخي
+11156|geográfico|géographique|جغرافي
+11157|filosófico|philosophique|فلسفي
+11158|psicológico|psychologique|نفسي
+11159|biológico|biologique|حيوي
+11160|matemático|mathématique|رياضي (حسابي)
+11161|estadístico|statistique|إحصائي
+11162|ecológico|écologique|إيكولوجي
+11163|neurológico|neurologique|عصبي
+11164|epidemiológico|épidémiologique|وبائي
+11165|investigación empírica|recherche empirique|بحث تجريبي ميداني
+11166|investigación cualitativa|recherche qualitative|البحث النوعي
+11167|investigación cuantitativa|recherche quantitative|البحث الكمي
+11168|diseño experimental|plan expérimental|التصميم التجريبي
+11169|estudio observacional|étude observationnelle|دراسة رصدية
+11170|ensayo aleatorizado|essai randomisé|تجربة معشاة
+11171|revisión sistemática|revue systématique|مراجعة منهجية
+11172|metaanálisis|méta-analyse|التحليل التلوي
+11173|revista arbitrada|revue à comité de lecture|مجلة محكمة
+11174|factor de impacto|facteur d'impact|معامل التأثير
+11175|índice de citas|index de citations|كشاف الاستشهادات
+11176|acceso abierto|libre accès|الوصول المفتوح
+11177|prepublicación|prépublication|مسودة ما قبل النشر
+11178|ponencia|communication de colloque|ورقة مؤتمر
+11179|discurso inaugural|conférence plénière|كلمة الافتتاح
+11180|presentación en póster|présentation par affiche|عرض الملصقات
+11181|búsqueda bibliográfica|recherche bibliographique|البحث في الأدبيات
+11182|bibliografía comentada|bibliographie annotée|ببليوغرافيا مشروحة
+11183|pregunta de investigación|question de recherche|سؤال البحث
+11184|finalidad y objetivos|but et objectifs|الغاية والأهداف
+11185|alcance y limitaciones|portée et limites|نطاق البحث وحدوده
+11186|aprobación ética|approbation éthique|الموافقة الأخلاقية
+11187|anonimato|anonymat|إخفاء الهوية
+11188|confidencialidad|confidentialité|السرية
+11189|reducción de sesgos|réduction des biais|تقليل التحيز
+11190|reproducibilidad|reproductibilité|قابلية إعادة الإنتاج
+11191|generalizabilidad|généralisabilité|قابلية التعميم
+11192|validez externa|validité externe|الصدق الخارجي
+11193|validez interna|validité interne|الصدق الداخلي
+11194|validez de constructo|validité de construit|صدق البناء
+11195|prueba de fiabilidad|test de fiabilité|اختبار الثبات
+11196|prueba piloto|test pilote|اختبار استطلاعي
+11197|ensayo de prueba|essai à blanc|تشغيل تجريبي
+11198|línea de base|niveau de référence|خط الأساس
+11199|tasa de abandono|taux d'abandon|معدل التسرب
+11200|tasa de respuesta|taux de réponse|معدل الاستجابة
+11201|población muestral|population de l'échantillon|مجتمع العينة
+11202|población objetivo|population cible|المجتمع المستهدف
+11203|criterios de inclusión|critères d'inclusion|معايير الاشتمال
+11204|criterios de exclusión|critères d'exclusion|معايير الاستبعاد
+11205|variable demográfica|variable démographique|متغير سكاني
+11206|nivel socioeconómico|statut socio-économique|الوضع الاجتماعي الاقتصادي
+11207|ingresos del hogar|revenu du ménage|دخل الأسرة
+11208|nivel de estudios|niveau d'instruction|المستوى التعليمي
+11209|fuerza laboral|force de travail|القوة العاملة
+11210|participación laboral|participation au marché du travail|المشاركة في سوق العمل
+11211|brecha de género|écart entre les sexes|الفجوة بين الجنسين
+11212|brecha salarial|écart salarial|الفجوة في الأجور
+11213|techo de cristal|plafond de verre|السقف الزجاجي
+11214|absentismo|absentéisme|التغيب عن العمل
+11215|crecimiento de la productividad|gains de productivité|نمو الإنتاجية
+11216|cambio tecnológico|changement technologique|التغير التقني
+11217|brecha digital|fracture numérique|الفجوة الرقمية
+11218|riesgo de automatización|risque d'automatisation|خطر الأتمتة
+11219|economía de plataformas|économie des plateformes|اقتصاد المنصات
+11220|economía de bolos|économie à la tâche|اقتصاد العمل المؤقت
+11221|economía colaborativa|économie du partage|اقتصاد المشاركة
+11222|economía circular|économie circulaire|الاقتصاد الدائري
+11223|economía verde|économie verte|الاقتصاد الأخضر
+11224|economía informal|économie informelle|الاقتصاد غير الرسمي
+11225|mercado negro|marché noir|السوق السوداء
+11226|transparencia|transparence|الشفافية
+11227|buena gobernanza|bonne gouvernance|الحكم الرشيد
+11228|estado de derecho|état de droit|سيادة القانون
+11229|separación de poderes|séparation des pouvoirs|الفصل بين السلطات
+11230|pesos y contrapesos|freins et contrepoids|الضوابط والتوازنات
+11231|independencia judicial|indépendance de la justice|استقلال القضاء
+11232|sistema electoral|système électoral|النظام الانتخابي
+11233|representación proporcional|représentation proportionnelle|التمثيل النسبي
+11234|gobierno de la mayoría|règle de la majorité|حكم الأغلبية
+11235|participación electoral|taux de participation|نسبة الإقبال على التصويت
+11236|partido político|parti politique|حزب سياسي
+11237|oposición|opposition|المعارضة
+11238|primer ministro|Premier ministre|رئيس الوزراء
+11239|jefe de Estado|chef de l'État|رئيس الدولة
+11240|función pública|fonction publique|الخدمة المدنية
+11241|administración pública|administration publique|الإدارة العامة
+11242|descentralización|décentralisation|اللامركزية
+11243|federalismo|fédéralisme|الفيدرالية
+11244|gobierno local|collectivité locale|الحكم المحلي
+11245|municipio|municipalité|البلدية
+11246|cardiovascular|cardiovasculaire|قلبي وعائي
+11247|respiratorio|respiratoire|تنفسي
+11248|gastrointestinal|gastro-intestinal|معدي معوي
+11249|musculoesquelético|musculo-squelettique|عضلي هيكلي
+11250|dermatológico|dermatologique|جلدي
+11251|endocrino|endocrinien|متعلق بالغدد الصماء
+11252|respuesta inmunitaria|réponse immunitaire|الاستجابة المناعية
+11253|autoinmune|auto-immun|مناعي ذاتي
+11254|alérgeno|allergène|مادة مسببة للحساسية
+11255|anafilaxia|anaphylaxie|صدمة تحسسية
+11256|hipertensión|hypertension|ارتفاع ضغط الدم
+11257|epidemia de obesidad|épidémie d'obésité|وباء السمنة
+11258|sedentarismo|mode de vie sédentaire|نمط حياة خامل
+11259|etiqueta nutricional|étiquette nutritionnelle|الملصق الغذائي
+11260|suplemento dietético|complément alimentaire|مكمل غذائي
+11261|ingesta calórica|apport calorique|المدخول من السعرات
+11262|índice de masa corporal|indice de masse corporelle|مؤشر كتلة الجسم
+11263|presión arterial|tension artérielle|ضغط الدم
+11264|frecuencia cardíaca|fréquence cardiaque|معدل ضربات القلب
+11265|pulso|pouls|النبض
+11266|saturación de oxígeno|saturation en oxygène|تشبع الأكسجين
+11267|hemograma|numération sanguine|تعداد الدم
+11268|azúcar en sangre|glycémie|سكر الدم
+11269|análisis de orina|analyse d'urine|تحليل البول
+11270|radiografía|radiographie|صورة أشعة
+11271|resonancia magnética|IRM|تصوير بالرنين المغناطيسي
+11272|tomografía computarizada|scanner tomographique|تصوير مقطعي محوسب
+11273|ecografía|échographie|تصوير بالموجات فوق الصوتية
+11274|endoscopia|endoscopie|تنظير داخلي
+11275|angiografía|angiographie|تصوير الأوعية
+11276|diálisis|dialyse|غسيل الكلى
+11277|quimioterapia|chimiothérapie|العلاج الكيميائي
+11278|radioterapia|radiothérapie|العلاج الإشعاعي
+11279|inmunoterapia|immunothérapie|العلاج المناعي
+11280|terapia génica|thérapie génique|العلاج الجيني
+11281|donación de órganos|don d'organes|التبرع بالأعضاء
+11282|transfusión de sangre|transfusion sanguine|نقل الدم
+11283|médula ósea|moelle osseuse|نخاع العظم
+11284|injerto de piel|greffe de peau|ترقيع الجلد
+11285|prótesis|prothèse|طرف صناعي
+11286|implante|implant|غرسة طبية
+11287|marcapasos|stimulateur cardiaque|منظم ضربات القلب
+11288|respirador|respirateur artificiel|جهاز التنفس الاصطناعي
+11289|sala de urgencias|service des urgences|قسم الطوارئ
+11290|triaje|triage|فرز المرضى
+11291|ronda médica|visite au lit des malades|جولة الأطباء
+11292|trato al paciente|manière avec les patients|أسلوب التعامل مع المريض
+11293|decisión informada|décision éclairée|قرار عن علم
+11294|secreto médico|secret médical|سرية المريض
+11295|historial médico|dossier médical|السجل الطبي
+11296|volante de derivación|lettre d'orientation|خطاب الإحالة
+11297|informe de alta|compte rendu de sortie|ملخص الخروج
+11298|cita de seguimiento|rendez-vous de suivi|موعد المتابعة
+11299|perfil de efectos secundarios|profil des effets indésirables|ملف الآثار الجانبية
+11300|contraindicación|contre-indication|موانع الاستعمال
+11301|síntomas de abstinencia|symptômes de sevrage|أعراض الانقطاع
+11302|trastorno alimentario|trouble alimentaire|اضطراب الأكل
+11303|trastorno bipolar|trouble bipolaire|اضطراب ثنائي القطب
+11304|esquizofrenia|schizophrénie|الفصام
+11305|demencia|démence|الخرف
+11306|enfermedad de Alzheimer|maladie d'Alzheimer|مرض ألزهايمر
+11307|enfermedad de Parkinson|maladie de Parkinson|مرض باركنسون
+11308|epilepsia|épilepsie|الصرع
+11309|médula espinal|moelle épinière|الحبل الشوكي
+11310|daño nervioso|lésion nerveuse|تلف الأعصاب
+11311|parálisis|paralysie|الشلل
+11312|osteoporosis|ostéoporose|هشاشة العظام
+11313|escoliosis|scoliose|الجنف
+11314|lesión de tendón|blessure au tendon|إصابة الوتر
+11315|rotura de ligamento|déchirure ligamentaire|تمزق الرباط
+11316|terapia ocupacional|ergothérapie|العلاج الوظيفي
+11317|logopedia|orthophonie|علاج النطق
+11318|campaña de salud pública|campagne de santé publique|حملة صحية عامة
+11319|alfabetización en salud|littératie en santé|الثقافة الصحية
+11320|atención preventiva|soins préventifs|الرعاية الوقائية
+11321|programa de cribado|programme de dépistage|برنامج الفحص المبكر
+11322|inmunidad de grupo|immunité collective|المناعة الجماعية
+11323|rastreo de contactos|traçage des contacts|تتبع المخالطين
+11324|periodo de incubación|période d'incubation|فترة الحضانة
+11325|tasa de transmisión|taux de transmission|معدل انتقال العدوى
+11326|asintomático|asymptomatique|بلا أعراض
+11327|tasa de mutación|taux de mutation|معدل الطفرات
+11328|antiviral|antiviral|مضاد للفيروسات
+11329|antifúngico|antifongique|مضاد للفطريات
+11330|antiséptico|antiseptique|مطهر للجروح
+11331|esterilización|stérilisation|التعقيم
+11332|desnutrido|sous-alimenté|مصاب بسوء التغذية
+11333|retraso del crecimiento|retard de croissance|التقزم
+11334|mortalidad materna|mortalité maternelle|وفيات الأمهات
+11335|mortalidad infantil|mortalité infantile|وفيات الرضع
+11336|neonatal|néonatal|متعلق بحديثي الولادة
+11337|prenatal|prénatal|قبل الولادة
+11338|posnatal|postnatal|بعد الولادة
+11339|tasa de fertilidad|taux de fécondité|معدل الخصوبة
+11340|anticoncepción|contraception|منع الحمل
+11341|debate sobre el aborto|débat sur l'avortement|الجدل حول الإجهاض
+11342|eutanasia|euthanasie|القتل الرحيم
+11343|bioética|bioéthique|أخلاقيات علم الأحياء
+11344|clonación|clonage|الاستنساخ
+11345|genoma|génome|الجينوم
+11346|edición genética|édition du génome|التعديل الجيني
+11347|CRISPR|CRISPR|تقنية كريسبر
+11348|biomarcador|biomarqueur|مؤشر حيوي
+11349|medicina personalizada|médecine personnalisée|الطب الشخصي
+11350|telemedicina|télémédecine|التطبيب عن بعد
+11351|dispositivo portátil|objet connecté de santé|جهاز قابل للارتداء
+11352|aplicación de salud|application de santé|تطبيق صحي
+11353|dispositivo médico|dispositif médical|جهاز طبي
+11354|guía clínica|recommandation clinique|دليل الممارسة السريرية

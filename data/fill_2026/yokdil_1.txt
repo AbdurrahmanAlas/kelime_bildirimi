@@ -1,0 +1,239 @@
+10002|abstracción|abstraction|تجريد
+10003|adhesión a normas|observance|التزام
+10004|defensa activa (de una causa)|plaidoyer|المناصرة
+10005|asignación de recursos|allocation|تخصيص
+10006|antecedente|antécédent|سابقة ممهدة
+10007|asimilación|assimilation|استيعاب واندماج
+10008|disponibilidad|disponibilité|التوافر
+10009|conductual|comportemental|سلوكي
+10010|cognición|cognition|الإدراك المعرفي
+10011|coherencia|cohérence|الاتساق
+10012|cohorte|cohorte|مجموعة أترابية
+10013|compatibilidad|compatibilité|التوافق
+10014|consolidación|consolidation|ترسيخ
+10015|deducción|déduction|استنتاج، خصم
+10016|desviación|déviation|انحراف
+10017|difusión|dissémination|نشر وتعميم
+10018|dinámica|dynamique|ديناميكيات
+10019|mejora|amélioration|تعزيز وتحسين
+10020|escalada|escalade|تصعيد
+10021|exclusión|exclusion|استبعاد
+10022|extrapolar|extrapoler|يستقرئ
+10023|viabilidad|faisabilité|الجدوى
+10024|fluctuación|fluctuation|تقلب
+10025|indicador|indicateur|مؤشر
+10026|intervención|intervention|تدخل
+10027|modificación|modification|تحوير
+10028|prevalencia|prévalence|معدل الانتشار
+10029|priorizar|prioriser|يرتب الأولويات
+10030|justificación|justification|المسوغ
+10031|pertinencia|pertinence|الملاءمة
+10032|fiabilidad|fiabilité|الموثوقية
+10033|replicar|reproduire (expérience)|يعيد إجراء التجربة
+10034|restricción|restriction|تقييد
+10035|revisión|révision|مراجعة وتنقيح
+10036|simulación|simulation|محاكاة
+10037|espectro|spectre|طيف
+10038|estímulo|stimulus|مثير
+10039|síntesis|synthèse|توليف
+10040|sistemático|systématique|منهجي
+10041|terminación|résiliation, fin|إنهاء
+10042|validez|validité|الصلاحية
+10043|factor de riesgo|facteur de risque|عامل الخطر
+10044|tasa de mortalidad|taux de mortalité|معدل الإماتة
+10045|trastorno genético|maladie génétique|اضطراب وراثي
+10046|enfermedad crónica|affection chronique|داء مزمن
+10047|resistencia a los fármacos|résistance aux médicaments|مقاومة الأدوية
+10048|epidemiología|épidémiologie|علم الأوبئة
+10049|patógeno|agent pathogène|مسبب المرض
+10050|paciente ambulatorio|patient en ambulatoire|مريض العيادات الخارجية
+10051|paciente hospitalizado|patient hospitalisé|مريض مقيم
+10052|toxicidad|toxicité|السمية
+10053|regeneración|régénération|التجدد
+10054|cromosoma|chromosome|صبغي
+10055|evolutivo|évolutif|تطوري
+10056|emisión de carbono|émission de carbone|انبعاث الكربون
+10057|umbral de pobreza|seuil de pauvreté|خط الفقر
+10058|clase social|classe sociale|طبقة اجتماعية
+10059|producto interior bruto|produit intérieur brut|الناتج المحلي الإجمالي
+10060|déficit comercial|déficit commercial|العجز التجاري
+10061|tipo de cambio|taux de change|سعر الصرف
+10062|política monetaria|politique monétaire|السياسة النقدية
+10063|política fiscal|politique budgétaire|السياسة المالية
+10064|oferta y demanda|l'offre et la demande|العرض والطلب
+10065|gasto del consumidor|dépenses des ménages|إنفاق المستهلكين
+10066|soberanía|souveraineté|السيادة
+10067|constitución|constitution|الدستور
+10068|poder legislativo|législature|السلطة التشريعية
+10069|coalición|coalition|ائتلاف
+10070|diplomacia|diplomatie|الدبلوماسية
+10071|tratado|traité|معاهدة
+10072|nacionalismo|nationalisme|القومية
+10073|colonialismo|colonialisme|الاستعمارية
+10074|imperialismo|impérialisme|الإمبريالية
+10075|derechos civiles|droits civiques|الحقوق المدنية
+10076|derechos humanos|droits de l'homme|حقوق الإنسان
+10077|rendimiento académico|réussite scolaire|التحصيل الدراسي
+10078|contraste de hipótesis|test d'hypothèse|اختبار الفرضيات
+10079|significación estadística|signification statistique|الدلالة الإحصائية
+10080|desviación típica|écart type|الانحراف المعياري
+10081|coeficiente de correlación|coefficient de corrélation|معامل الارتباط
+10082|cualitativo|qualitatif|نوعي
+10083|cuantitativo|quantitatif|كمي
+10084|estudio de caso|étude de cas|دراسة حالة
+10085|longitudinal|longitudinal|طولي
+10086|transversal|transversal|مقطعي
+10087|dar lugar a|donner lieu à|يفضي إلى
+10088|con el argumento de que|au motif que|بحجة أن
+10089|de acuerdo con|conformément à|طبقا لـ
+10090|en virtud de|en vertu de|بحكم
+10091|a la luz de|à la lumière de|في ضوء
+10092|en cierta medida|à un certain degré|بقدر ما
+10093|a la larga|sur le long terme|في الأمد البعيد
+10094|a falta de|en l'absence de|في غياب
+10095|a expensas de|aux dépens de|على حساب
+10096|a favor de|en faveur de|لصالح
+10097|en contraste con|contrairement à|على النقيض من
+10098|en combinación con|conjointement avec|بالاقتران مع
+10099|en respuesta a|en réponse à|ردا على
+10100|gracias a|grâce à|بفضل
+10101|por lo tanto|donc|لذلك
+10102|en la medida en que|dans la mesure où|بالقدر الذي
+10103|puesto que|attendu que|من حيث إن
+10104|si (o no)|que ... ou non|ما إذا
+10105|más que|plutôt que|بدلا من
+10106|con el fin de|de manière à|بحيث
+10107|para|afin de|من أجل
+10108|conducir a|mener à|يؤدي إلى
+10109|resultar en|aboutir à|يسفر عن
+10110|resultar de|résulter de|ينتج عن
+10111|provenir de|découler de|ينبع من
+10112|surgir de|naître de|ينشأ عن
+10113|derivarse de|dériver de|يشتق من
+10114|originarse en|tirer son origine de|يرجع أصله إلى
+10115|contribuir a|contribuer à|يسهم في
+10116|atribuir a|attribuer à|يعزو إلى
+10117|referirse a|se référer à|يشير إلى
+10118|relacionarse con|se rapporter à|يتعلق بـ
+10119|aplicarse a|s'appliquer à|ينطبق على
+10120|ceñirse a|se tenir à|يتمسك بـ
+10121|ajustarse a|se plier à|ينسجم مع
+10122|corresponder a|correspondre à|يقابل
+10123|ascender a|s'élever à|يبلغ مجموعه
+10124|reducirse a|se ramener à|خلاصته
+10125|depender al final de|se jouer sur|يتوقف في النهاية على
+10126|tener en cuenta|prendre en compte|يأخذ في الحسبان
+10127|desempeñar un papel en|jouer un rôle dans|يؤدي دورا في
+10128|arrojar luz sobre|jeter la lumière sur|يلقي الضوء على
+10129|llamar la atención sobre|attirer l'attention sur|يلفت الانتباه إلى
+10130|sacar una conclusión|tirer une conclusion|يستخلص نتيجة
+10131|hacer hincapié en|insister sur|يركز التأكيد على
+10132|poner en duda|remettre en question|يشكك في
+10133|llegar a aceptar|se résoudre à accepter|يتقبل الواقع
+10134|encontrar sentido a|trouver un sens à|يفهم مغزى
+10135|seguir el ritmo de|suivre la cadence de|يواكب
+10136|no alcanzar|ne pas être à la hauteur de|يقصر عن
+10137|hacer frente a|faire face à|يواجه ويتحمل
+10138|cumplir con|se conformer à|يمتثل لـ
+10139|interferir con|gêner, interférer avec|يعيق سير
+10140|coincidir con|coïncider avec|يتزامن مع
+10141|colaborar con|collaborer avec|يتعاون مع
+10142|competir con|rivaliser avec|ينافس
+10143|asociar con|associer à|يربط بـ
+10144|bioquímica|biochimie|الكيمياء الحيوية
+10145|cartografía|cartographie|رسم الخرائط
+10146|criminología|criminologie|علم الإجرام
+10147|econometría|économétrie|الاقتصاد القياسي
+10148|geología|géologie|علم الأرض
+10149|oftalmología|ophtalmologie|طب العيون
+10150|ortopedia|orthopédie|طب العظام
+10151|farmacología|pharmacologie|علم الأدوية
+10152|radiología|radiologie|علم الأشعة
+10153|termodinámica|thermodynamique|الديناميكا الحرارية
+10154|cifrado|chiffrement|التشفير
+10155|ancho de banda|bande passante|عرض النطاق
+10156|superconductor|supraconducteur|موصل فائق
+10157|fisión nuclear|fission nucléaire|الانشطار النووي
+10158|fusión nuclear|fusion nucléaire|الاندماج النووي
+10159|radiactivo|radioactif|مشع
+10160|periodo de semidesintegración|demi-vie|عمر النصف
+10161|cuántico|quantique|كمومي
+10162|relatividad|relativité|النسبية
+10163|longitud de onda|longueur d'onde|طول الموجة
+10164|amplitud|amplitude|سعة الموجة
+10165|polímero|polymère|بوليمر
+10166|corrosión|corrosion|تآكل المعادن
+10167|fermentación|fermentation|التخمر
+10168|metabolismo|métabolisme|الأيض
+10169|enzima|enzyme|إنزيم
+10170|nutriente|nutriment|عنصر غذائي
+10171|déficit vitamínico|carence en vitamines|نقص الفيتامينات
+10172|resistencia a los antibióticos|antibiorésistance|مقاومة المضادات الحيوية
+10173|anestésico|anesthésique|مخدر
+10174|efecto placebo|effet placebo|تأثير الدواء الوهمي
+10175|doble ciego|en double aveugle|مزدوج التعمية
+10176|remisión|rémission|هدأة المرض
+10177|recaída|rechute|انتكاسة
+10178|cuidados paliativos|soins palliatifs|الرعاية التلطيفية
+10179|potencialmente mortal|potentiellement mortel|مهدد للحياة
+10180|enfermedad terminal|maladie en phase terminale|مرض عضال
+10181|hereditario|héréditaire|وراثي
+10182|congénito|congénital|خلقي
+10183|maligno|malin|خبيث
+10184|infeccioso|infectieux|معد
+10185|letal|létal|قاتل
+10186|resistente|résistant|مقاوم
+10187|tolerante|tolérant|متسامح
+10188|cambio de paradigma|changement de paradigme|تحول جذري في النموذج
+10189|erudito, académico|savant|علمي رصين
+10190|enunciado de tesis|énoncé de thèse|جملة الأطروحة
+10191|vacío en la investigación|lacune dans la recherche|فجوة بحثية
+10192|evidencia empírica|preuve empirique|دليل تجريبي
+10193|marco teórico|cadre théorique|الإطار النظري
+10194|conceptual|conceptuel|مفاهيمي
+10195|inductivo|inductif|استقرائي
+10196|deductivo|déductif|استنباطي
+10197|falsar|falsifier une théorie|يفند
+10198|fundamentar|étayer par des preuves|يدعم بالأدلة
+10199|postular|postuler|يسلم جدلا
+10200|formular hipótesis|émettre une hypothèse|يضع فرضية
+10201|corolario|corollaire|نتيجة لازمة
+10202|semántica|sémantique|علم الدلالة
+10203|sintaxis|syntaxe|علم التراكيب
+10204|morfología|morphologie|علم الصرف
+10205|fonética|phonétique|علم الأصوات
+10206|bilingüismo|bilinguisme|الازدواجية اللغوية
+10207|educación superior|enseignement supérieur|التعليم العالي
+10208|alumno que abandona|décrocheur|المتسرب من الدراسة
+10209|formación profesional|formation professionnelle|التدريب المهني
+10210|aprendizaje permanente|formation tout au long de la vie|التعلم مدى الحياة
+10211|educación a distancia|éducation à distance|التعلم عن بعد
+10212|becario|boursier|حاصل على منحة
+10213|interdisciplinario|interdisciplinaire|بيني التخصصات
+10214|multidisciplinar|multidisciplinaire|متعدد التخصصات
+10215|transcultural|transculturel|عابر للثقافات
+10216|intercultural|interculturel|بين الثقافات
+10217|etnocentrismo|ethnocentrisme|التمركز العرقي
+10218|marginado|marginalisé|مهمش
+10219|desfavorecido|défavorisé|محروم من الفرص
+10220|sin recursos|démuni|قليل الحظ
+10221|empobrecido|appauvri|مفقر
+10222|adinerado|fortuné|ثري
+10223|de posguerra|d'après-guerre|ما بعد الحرب
+10224|preindustrial|préindustriel|ما قبل الصناعة
+10225|revolución industrial|révolution industrielle|الثورة الصناعية
+10226|guerra fría|guerre froide|الحرب الباردة
+10227|genocidio|génocide|إبادة جماعية
+10228|crisis de refugiados|crise des réfugiés|أزمة اللاجئين
+10229|solicitante de asilo|demandeur d'asile|طالب لجوء
+10230|ayuda humanitaria|aide humanitaire|مساعدات إنسانية
+10231|zona sísmica|zone sismique|منطقة زلازل
+10232|respuesta de emergencia|intervention d'urgence|الاستجابة للطوارئ
+10233|escasez de vivienda|pénurie de logements|أزمة السكن
+10234|gentrificación|embourgeoisement|الاستطباق العمراني
+10235|control de natalidad|régulation des naissances|تنظيم النسل
+10236|seguridad social|sécurité sociale|الضمان الاجتماعي
+10237|sistema sanitario|système de santé|المنظومة الصحية
+10238|sanidad universal|couverture santé universelle|الرعاية الصحية الشاملة
+10239|prima del seguro|prime d'assurance|قسط التأمين
+10240|mala praxis|faute professionnelle|سوء الممارسة المهنية
