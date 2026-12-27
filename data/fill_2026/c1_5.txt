@@ -1,0 +1,125 @@
+9133|imperio|empire|إمبراطورية
+9134|dinastía|dynastie|سلالة حاكمة
+9135|sultán|sultan|سلطان
+9136|califa|calife|خليفة
+9137|faraón|pharaon|فرعون
+9138|emperador|empereur|إمبراطور
+9139|caballero|chevalier|فارس
+9140|asedio|siège|حصار
+9141|cruzada|croisade|حملة صليبية
+9142|conquista|conquête|فتح
+9143|invasión|invasion|غزو
+9144|rebelión|rébellion|تمرد
+9145|república|république|جمهورية
+9146|alto el fuego|cessez-le-feu|وقف إطلاق النار
+9147|campo de batalla|champ de bataille|ساحة المعركة
+9148|almirante|amiral|أميرال
+9149|coronel|colonel|عقيد
+9150|sargento|sergent|رقيب
+9151|regimiento|régiment|فوج
+9152|batallón|bataillon|كتيبة
+9153|artillería|artillerie|مدفعية
+9154|caballería|cavalerie|سلاح الفرسان
+9155|infantería|infanterie|المشاة
+9156|fortaleza|forteresse|قلعة حصينة
+9157|foso|douve|خندق مائي
+9158|puente levadizo|pont-levis|جسر متحرك
+9159|catapulta|catapulte|منجنيق
+9160|armadura|armure|درع واق
+9161|escudo|bouclier|ترس
+9162|lanza|lance|رمح
+9163|arco y flecha|arc et flèche|قوس وسهم
+9164|daga|poignard|خنجر
+9165|mosquete|mousquet|بندقية قديمة
+9166|cañón|canon|مدفع
+9167|trinchera|tranchée|خندق
+9168|búnker|bunker|مخبأ محصن
+9169|portaaviones|porte-avions|حاملة طائرات
+9170|caza de combate|avion de chasse|طائرة مقاتلة
+9171|bombardero|bombardier|قاذفة قنابل
+9172|misil|missile|صاروخ
+9173|radar|radar|رادار
+9174|moralidad|moralité|الأخلاق
+9175|existencialismo|existentialisme|الوجودية
+9176|empirismo|empirisme|التجريبية
+9177|racionalismo|rationalisme|العقلانية
+9178|utilitarismo|utilitarisme|النفعية
+9179|idealismo|idéalisme|المثالية
+9180|nihilismo|nihilisme|العدمية
+9181|escepticismo|scepticisme|مذهب الشك
+9182|silogismo|syllogisme|قياس منطقي
+9183|teorema|théorème|مبرهنة
+9184|libre albedrío|libre arbitre|الإرادة الحرة
+9185|determinismo|déterminisme|الحتمية
+9186|metafísica|métaphysique|ما وراء الطبيعة
+9187|estética|esthétique|علم الجمال
+9188|epistemología|épistémologie|نظرية المعرفة
+9189|ilustración (movimiento)|les Lumières|عصر التنوير
+9190|humanismo|humanisme|النزعة الإنسانية
+9191|laicismo|laïcité|العلمانية
+9192|ateísmo|athéisme|الإلحاد
+9193|agnosticismo|agnosticisme|اللاأدرية
+9194|teología|théologie|علم اللاهوت
+9195|escrituras sagradas|écritures saintes|النصوص المقدسة
+9196|sermón|sermon|موعظة
+9197|ayuno|jeûne|صيام
+9198|monasterio|monastère|دير
+9199|convento|couvent|دير الراهبات
+9200|sacerdote|prêtre|كاهن
+9201|monje|moine|راهب
+9202|monja|religieuse|راهبة
+9203|imán (religioso)|imam|إمام
+9204|rabino|rabbin|حاخام
+9205|minarete|minaret|مئذنة
+9206|altar|autel|مذبح
+9207|catedral|cathédrale|كاتدرائية
+9208|capilla|chapelle|كنيسة صغيرة
+9209|santuario funerario|tombeau saint|ضريح
+9210|reliquia|relique|أثر مقدس
+9660|ponerse en camino|prendre la route|ينطلق في رحلته
+9661|en la cuerda floja|sur une pente glissante|في وضع حرج
+9662|no tomarlo al pie de la letra|ne pas prendre pour argent comptant|لا يصدقه تماما
+9663|abogado del diablo|avocat du diable|محامي الشيطان
+9664|sacar de quicio|rendre fou|يثير جنونه
+9665|pasar desapercibido|passer entre les mailles du filet|يسقط سهوا
+9666|tratar con frialdad|tourner le dos froidement|يصد بجفاء
+9667|pasarlo bomba|s'éclater|يستمتع غاية المتعة
+9668|locamente enamorado|fou amoureux|غارق في الحب
+9669|para el carro|minute, papillon|على رسلك
+9670|conocer el oficio|connaître les ficelles|يعرف خبايا العمل
+9671|hacer una montaña de un grano de arena|en faire toute une montagne|يصنع من الحبة قبة
+9672|poderoso caballero es don dinero|l'argent est roi|المال يتكلم
+9673|cortar de raíz|tuer dans l'œuf|يقضي عليه في مهده
+9674|gato escaldado del agua fría huye|chat échaudé craint l'eau froide|الملدوغ يخاف الحبل
+9675|mover hilos|faire jouer ses relations|يستخدم الواسطة
+9676|meter la pata al hablar|mettre les pieds dans le plat|يقول ما لا يليق
+9677|papeleo|paperasserie administrative|روتين إداري
+9678|guardar las apariencias|sauver la face|يحفظ ماء وجهه
+9679|dudas de última hora|arrière-pensées, doutes|إعادة نظر وتردد
+9680|tirar piedras contra el propio tejado|se tirer une balle dans le pied|يضر نفسه بنفسه
+9681|no ceder terreno|tenir tête|يثبت على موقفه
+9682|no valorar lo que se tiene|ne pas apprécier à sa valeur|يستهين بالنعمة
+9683|casarse|se passer la bague au doigt|يعقد قرانه
+9684|andar con pies de plomo|marcher sur des œufs|يمشي على قشر البيض
+9685|situación en la que todos ganan|situation gagnant-gagnant|وضع رابح للجميع
+9686|valer su peso en oro|valoir son pesant d'or|يساوي وزنه ذهبا
+9687|y que lo digas|tu l'as dit|صدقت تماما
+9688|una gota en el océano|une goutte d'eau dans la mer|قطرة في بحر
+9689|entre la espada y la pared|dos au mur|في موقف لا مخرج منه
+9690|entre bastidores|dans les coulisses|خلف الكواليس
+9691|oveja negra|brebis galeuse|العنصر السيئ في العائلة
+9692|dejar de golpe|sevrage brutal|الإقلاع المفاجئ
+9693|candidato sorpresa|outsider inattendu|الحصان الأسود
+9694|valor aparente|au premier degré|القيمة الظاهرية
+9695|como pez fuera del agua|comme un poisson hors de l'eau|كالسمكة خارج الماء
+9696|flor de un día|feu de paille|نجاح عابر
+9697|verde de envidia|vert de jalousie|يتميز غيرة
+9698|de la mano, conchabados|de mèche|متواطئ معه
+9699|en la estacada|le bec dans l'eau|متروك بلا سند
+9700|por escrito|noir sur blanc|مكتوب صراحة
+9701|aprendiz de mucho|touche-à-tout|صاحب السبع صنائع
+9702|estirar la pata|casser sa pipe|يودع الدنيا
+9703|sin compromiso|sans conditions|دون أي التزامات
+9704|pesado, incordio|casse-pieds|مصدر إزعاج
+9705|persona íntegra|la crème des gens|من خيرة الناس
+9706|mentira piadosa|pieux mensonge|كذبة بيضاء
