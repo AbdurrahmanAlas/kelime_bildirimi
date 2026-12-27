@@ -1,0 +1,280 @@
+2185|amainar|s'apaiser|يهدأ
+2186|abdicar|abdiquer|يتنحى عن العرش
+2187|aborrecer|abhorrer|يبغض
+2188|abyecto|abject|حقير مزر
+2189|abrasivo|abrasif|خشن
+2190|abstenerse de votar|s'abstenir|يمسك عن
+2191|galardón|distinction, éloge|وسام تقدير
+2192|perspicacia|flair, sagacité|حذق
+2193|adagio|adage|قول مأثور
+2194|amonestar|admonester|ينصح محذرا
+2195|diestro|adroit|ماهر
+2196|afable|affable|دمث
+2197|engrandecer|agrandir son pouvoir|يعظم من شأنه
+2198|amalgamar|amalgamer|يمزج
+2199|anatema|anathème|أمر ممقوت
+2200|animar|animer|يبث الحياة
+2201|aniquilar|annihiler|يبيد
+2202|antagonizar|contrarier|يستعدي
+2203|anticuado|suranné|بال قديم
+2204|apático|apathique|فاتر الهمة
+2205|espantoso|épouvantable|مريع
+2206|arcano|mystérieux, obscur|مستور
+2207|ardiente|ardent|متوقد
+2208|cerciorarse|vérifier, établir|يتحقق
+2209|asceta|ascétique|زاهد
+2210|mitigar|adoucir|يسكن ويهدئ
+2211|atenuar|atténuer|يوهن
+2212|auspicioso|de bon augure|مبشر بالخير
+2213|avaricia|avarice|جشع
+2214|aversión|aversion|نفور
+2215|bastión|bastion|معقل
+2216|seducir|envoûter, duper|يغوي
+2217|benigno|bénin|حميد
+2218|legar|léguer|يوصي بالإرث
+2219|increpar|tancer|يعنف
+2220|descarado|criant|فاضح
+2221|rimbombante|grandiloquent|رنان طنان
+2222|insolente, descarado|effronté|سافر الوقاحة
+2223|brotar|bourgeonner|ينمو بسرعة
+2224|cacofonía|cacophonie|نشاز
+2225|insensible|insensible, dur|قاسي القلب
+2226|camaradería|camaraderie|رفقة
+2227|fustigar|fustiger|يقرع
+2228|catarsis|catharsis|التطهير النفسي
+2229|censurar, censura|blâmer, blâme|استنكار
+2230|disgusto|dépit|غم
+2231|tortuoso|détourné|غير مباشر ملتو
+2232|coaccionar|contraindre par la force|يكره
+2233|sabedor|conscient, informé|على دراية
+2234|proporcional|proportionné|متناسب
+2235|compasivo|compatissant|رحيم
+2236|autocomplaciente|complaisant, trop satisfait|متهاون راض عن نفسه
+2237|conciso|concis|وجيز
+2238|tolerar, justificar|cautionner, fermer les yeux sur|يتغاضى
+2239|desconcertar|confondre|يذهل
+2240|connotación|connotation|دلالة ضمنية
+2241|contencioso|litigieux|خلافي
+2242|contrito|contrit|نادم
+2243|encubierto|secret, masqué|مستتر
+2244|cobarde|poltron|جبان
+2245|crédulo|crédule|سريع التصديق
+2246|culpable|fautif|مذنب
+2247|cercenar|amputer, réduire|يقلص
+2248|intimidante|intimidant|مهيب مثبط
+2249|carestía|manque criant|شح
+2250|decadente|décadent|منحط
+2251|diezmar|décimer|يفتك بـ
+2252|difamación|diffamation|تشهير
+2253|extinto, difunto|défunt, disparu|لم يعد قائما
+2254|degradar|dégrader|يحط من قدر
+2255|deletéreo|délétère|مؤذ
+2256|porte|comportement, allure|سلوك ظاهر
+2257|fallecimiento|disparition, fin|زوال
+2258|denigrar|dénigrer|يقلل من قدره
+2259|depravación|dépravation|فسوق
+2260|escarnecer|tourner en dérision|يهزأ
+2261|desolado|désolé, désert|مقفر
+2262|indigente|indigent|معدم
+2263|disuadir|dissuader|يردع
+2264|detrimento|détriment|ضرر
+2265|taimado|retors|مخادع
+2266|dicotomía|dichotomie|ازدواجية متقابلة
+2267|didáctico|didactique|تعليمي
+2268|apocado|timoré|متردد خجول
+2269|divagar|digresser|يستطرد
+2270|discordia|discorde|شقاق
+2271|desilusionar|désillusionner|يزيل الوهم
+2272|menospreciar|dénigrer, rabaisser|يبخس
+2273|disentir|dissidence|معارضة الرأي
+2274|disuadir|détourner d'un projet|يثني عن
+2275|dócil|docile|مطواع
+2276|dogmático|dogmatique|متزمت
+2277|adusto|revêche|عبوس
+2278|draconiano|draconien|قاس صارم
+2279|borrar|effacer toute trace|يطمس
+2280|efervescente|effervescent|فوار مرح
+2281|eficaz|efficace|ناجع
+2282|desfachatez|effronterie|صفاقة
+2283|elegía|élégie|مرثية
+2284|dilucidar|élucider|يجلي الغموض
+2285|demacrado|émacié|هزيل جدا
+2286|embellecer|embellir|يزين
+2287|estorbar|encombrer|يثقل كاهله
+2288|endémico|endémique|متوطن
+2289|enervar|affaiblir, épuiser|يوهن العزيمة
+2290|engendrar|engendrer|يولد
+2291|enemistad|inimitié|عداوة
+2292|hastío|ennui, lassitude|سأم
+2293|epítome|incarnation parfaite|خير مثال
+2294|equitativo|équitable|منصف
+2295|erudito|érudit|علامة
+2296|abrazar una causa|épouser une cause|يعتنق
+2297|distanciar|éloigner, brouiller|يباعد بينهم
+2298|euforia|euphorie|نشوة فرح
+2299|evanescente|évanescent|متلاش
+2300|exasperar|exaspérer|يستفز غيظا
+2301|exhortar|exhorter vivement|يحض
+2302|apremiante|pressant|ملح
+2303|conveniente|opportun, expédient|ملائم للغرض
+2304|expurgar|expurger|يشطب نهائيا
+2305|ensalzar|louer, vanter|يطري بإفراط
+2306|extraño, ajeno|étranger au sujet|دخيل
+2307|exuberante|exubérant|جياش
+2308|falible|faillible|غير معصوم
+2309|fatuo|inepte, sot|أحمق
+2310|feliz, acertado|heureux, bien trouvé|موفق
+2311|fervor|ferveur|حماسة متقدة
+2312|voluble|inconstant|متلون
+2313|extravagante|flamboyant|مبهرج
+2314|flaqueza|petit travers|عيب بسيط
+2315|indulgencia|longanimité|حلم وأناة
+2316|anticiparse a|devancer, prévenir|يحبط مسبقا
+2317|desamparado|désespéré, délaissé|كسير مهجور
+2318|entereza|courage moral|جلد
+2319|díscolo|grincheux, indocile|شكس
+3832|suspensión|suspens|تعليق مؤقت
+3833|abominable|abominable|مقزز
+3834|abreviar|abréger|يختصر
+3835|abrogar|abroger une loi|يلغي التشريع
+3836|fugarse|s'enfuir avec la caisse|يفر خلسة
+3837|absolver|absoudre|يحله من الذنب
+3838|abstemio|sobre|معتدل متقشف
+3839|abstinencia|abstinence|امتناع
+3840|abismo|abîme|هاوية سحيقة
+3841|acceder|accéder à une demande|يوافق على
+3842|acentuar|accentuer|يبرز
+3843|aclimatar|acclimater|يتأقلم
+3844|abordar|accoster quelqu'un|يعترض طريقه
+3845|acerbo|acerbe|لاذع
+3846|acre|âcre, piquant|خانق
+3847|experto|habile, expert|حاذق
+3848|aplazar la sesión|ajourner|يرفع الجلسة
+3849|adornar|orner|يزخرف
+3850|adulación|adulation|تملق مفرط
+3851|adversario|adversaire|غريم
+3852|afinidad|affinité|ميل وتجانس
+3853|afrenta|affront|إهانة
+3854|disipar temores|calmer les craintes|يبدد المخاوف
+3855|altercado|altercation|مشادة
+3856|acumular|amasser une fortune|يكدس
+3857|amable|aimable|لطيف المعشر
+3858|amnistía|amnistie|عفو عام
+3859|anales|annales|حوليات
+3860|anomalía|anomalie|شذوذ
+3861|antídoto|antidote|ترياق
+3862|antipatía|antipathie|كراهية
+3863|aplomo|aplomb|ثبات
+3864|aprehender|appréhender|يلقي القبض
+3865|arquetipo|archétype|النموذج الأصلي
+3866|ardor|ardeur|حمية
+3867|árido|aride|قاحل جاف
+3868|arrogante|arrogant|متغطرس
+3869|asaltar|assaillir|ينقض على
+3870|asiduo|assidu|دؤوب
+3871|expiar|expier une faute|يكفر
+3872|desgaste|attrition, usure|استنزاف
+3873|aumentar|augmenter, accroître|يزيد
+3874|aseverar|affirmer catégoriquement|يقرر جازما
+3875|desconcertar|dérouter|يحير العقل
+3876|azote|fléau, calamité|آفة
+3877|bardo|barde|شاعر منشد
+3878|aluvión|déluge, barrage|وابل
+3879|faro|balise, fanal|منارة
+3880|caos|chahut, pagaille|فوضى عارمة
+3881|contemplar|contempler|يشاهد
+3882|tardío|tardif|متأخر
+3883|asediar|accabler|يحاصر بالمتاعب
+3884|menospreciar|rabaisser|يستهين
+3885|legado|legs|تركة
+3886|otorgar|octroyer|يمنح
+3887|plaga|fléau végétal, pourriture|آفة مدمرة
+3888|dicha|félicité|هناء
+3889|grandilocuencia|emphase|كلام منمق
+3890|bendición|aubaine|منحة
+3891|abundante|généreux, abondant|وافر
+3892|borde|bord du gouffre|شفا
+3893|quebradizo|cassant|هش
+3894|moratón|ecchymose|كدمة
+3895|boyante|jovial, flottant|طاف ومتفائل
+3896|camarilla|cabale|عصبة متآمرة
+3897|franqueza|franchise (sincérité)|صدق ووضوح
+3898|capitular|capituler|يذعن
+3899|cáustico|caustique|كاو لاذع
+3900|cese|cessation|انقطاع
+3901|sima|gouffre|هوة
+3902|castigar|châtier|يؤدب
+3903|regañar|gronder|يلوم
+3904|grosero|rustre|فظ
+3905|circunscribir|circonscrire|يحصر
+3906|circunspecto|circonspect|متحوط
+3907|cohesionado|cohésif|متلاحم
+3908|confabularse|comploter|يتواطأ
+3909|colosal|colossal|عملاق
+3910|encomiar|saluer les mérites|يثني على
+3911|compadecer|compatir|يواسي
+3912|compasión|compassion|شفقة
+3913|complacencia|autosatisfaction|تقاعس
+3914|remordimiento|componction|وخز الندم
+3915|conciliar|concilier|يوفق بين
+3916|urdir|concocter|يلفق
+3917|condescender|condescendre|يتنازل متعاليا
+3918|simpático|avenant|مؤنس
+3919|confabular|être de connivence|يتستر على
+3920|consagrar|consacrer (religion)|يقدس
+3921|consternación|consternation|ذعر
+3922|círculo íntimo|coterie|زمرة
+3923|semblante, aprobar|contenance, tolérer|ملامح
+3924|codiciar|convoiter|يطمع في
+3925|acobardarse|se recroqueviller de peur|ينكمش خوفا
+3926|credulidad|crédulité|سذاجة التصديق
+3927|quid|nœud du problème|جوهر المسألة
+3928|críptico|cryptique|مبهم
+3929|entresacar|trier, sélectionner|ينتقي ويستبعد
+3930|intrépido|intrépide|باسل
+3931|debacle|débâcle|انهيار مخز
+3932|envilecer|avilir|يبتذل
+3933|debilitar|débiliter|ينهك
+3934|decadencia|décadence|انحلال
+3935|decreto|décret|مرسوم
+3936|censurar|décrier|يشجب
+3937|hábil|habile, agile|رشيق المهارة
+3938|recatado|sage, réservé|محتشم
+3939|agotar|appauvrir les réserves|يستنزف
+3940|deplorar|déplorer|يأسف
+3941|abandonado|à l'abandon|مهمل متداع
+3942|divisar|apercevoir au loin|يلمح
+3943|déspota|despote|طاغية
+3944|inconexo|décousu|متخبط
+3945|restar mérito|amoindrir le mérite|ينتقص
+3946|diatriba|diatribe|هجوم كلامي
+3947|destartalado|délabré|متهدم
+3948|turbar|troubler, déconcerter|يربكه
+3949|desacreditar|discréditer|يشوه السمعة
+3950|disgustado|mécontent|متذمر
+3951|disipar|dissiper un doute|يزيل
+3952|disiparse|se dissiper|يتبدد
+3953|disonancia|dissonance|تنافر
+3954|consternado|bouleversé|منهار حزنا
+3955|divulgar|divulguer un secret|يذيع
+3956|dogma|dogme|عقيدة جامدة
+3957|heces|lie|حثالة
+3958|doblez|duplicité|رياء
+3959|reflujo|reflux|جزر وانحسار
+3960|ecléctico|éclectique|انتقائي متنوع
+3961|edicto|édit|أمر سلطاني
+3962|efusivo|expansif|فياض العاطفة
+3963|igualitario|égalitaire|مساواتي
+3964|eufórico|exalté, ravi|جذلان
+3965|malversar|détourner des fonds|يختلس
+3966|emular|imiter un modèle|يحاكي القدوة
+3967|enamorado|épris|مولع
+3968|invadir|empiéter|يتعدى
+3969|erróneo|erroné|خاطئ
+3970|etéreo|éthéré|أثيري
+3971|exaltar|exalter|يمجد
+3972|vituperar|éreinter|يسلخ بالنقد
+3973|exculpar|disculper|ينفي عنه التهمة
+3974|exorbitante|exorbitant|باهظ
+3975|expiar|expier|يمحو ذنبه
+3976|sacar de apuros|tirer d'affaire|يخلصه من ورطة

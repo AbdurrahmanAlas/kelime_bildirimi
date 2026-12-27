@@ -1,0 +1,174 @@
+1373|ubicuo|omniprésent|كلي الوجود
+1374|efímero|éphémère|زائل
+1375|meticuloso|méticuleux|مدقق في التفاصيل
+1376|pragmático|pragmatique|براغماتي
+1377|elocuente|éloquent|بليغ
+1378|cándido, sincero|franc, sincère|صريح بلا مواربة
+1379|arduo|ardu|شاق
+1380|benévolo|bienveillant|محب للخير
+1381|conspicuo|voyant|لافت للنظر
+1382|copioso|abondant|غزير
+1383|cínico|cynique|متهكم مرتاب
+1384|dilema|dilemme|معضلة
+1385|excéntrico|excentrique|غريب الأطوار
+1386|empatía|empathie|التعاطف الوجداني
+1387|exacerbar|exacerber|يزيد الأمر سوءا
+1388|formidable|redoutable|مهيب صعب
+1389|sociable|grégaire|اجتماعي بطبعه
+1390|hipocresía|hypocrisie|النفاق
+1391|impecable|impeccable|لا تشوبه شائبة
+1392|sin querer|par inadvertance|عن غير قصد
+1393|indispensable|indispensable|لا غنى عنه
+1394|lúcido|lucide|صافي الذهن
+1395|malicioso|malveillant|خبيث
+1396|mundano|banal, terre-à-terre|دنيوي اعتيادي
+1397|nostalgia|nostalgie|الحنين إلى الماضي
+1398|obsoleto|obsolète|عفا عليه الزمن
+1399|ostentoso|ostentatoire|متباه بالمظاهر
+1400|paradoja|paradoxe|مفارقة
+1401|pensativo|pensif|شارد الفكر
+1402|perpetuo|perpétuel|سرمدي
+1403|pertinente|pertinent|في محله
+1404|plausible|plausible|معقول ظاهريا
+1405|prístino|virginal, intact|بكر لم يمس
+1406|prolífico|prolifique|غزير الإنتاج
+1407|por antonomasia|par excellence|النموذج المثالي
+1408|evocador|qui rappelle|يذكر بـ
+1409|resiliencia|résilience|المرونة النفسية
+1410|serendipia|sérendipité|اكتشاف سعيد بالصدفة
+1411|escéptico|sceptique|مرتاب
+1412|soledad elegida|solitude choisie|الخلوة
+1413|espontáneo|spontané|عفوي
+1414|superfluo|superflu|فائض لا حاجة له
+1415|tenaz|tenace|صلب المثابرة
+1416|transitorio|passager|عابر زائل
+1417|trivial|trivial|سخيف الأهمية
+1418|unánime|unanime|بالإجماع
+1419|vindicar|disculper, justifier|يثبت براءته
+1420|volátil|volatil|متقلب
+1421|caprichoso|fantasque|غريب طريف
+1422|fervoroso|zélé|متحمس غيور
+1423|estético|esthétique|جمالي
+1424|ambivalente|ambivalent|متناقض المشاعر
+1425|temerario|audacieux|جسور
+1426|beligerante|belliqueux|عدواني ميال للقتال
+1427|voluble|capricieux|متقلب المزاج
+1428|enigma complejo|casse-tête|أحجية عويصة
+1429|disparidad|disparité|تفاوت كبير
+1430|eufemismo|euphémisme|تلطيف العبارة
+1431|gratuito (sin motivo)|gratuit, injustifié|بلا مبرر
+1432|yuxtaponer|juxtaposer|يجاور للمقارنة
+1747|aberración|aberration|انحراف شاذ
+1748|consentir a regañadientes|acquiescer|يذعن صامتا
+1749|enconado|acrimonieux|لاذع العداوة
+1750|adversidad|adversité|شدائد
+1751|presteza|empressement|خفة ورغبة
+1752|altruista|altruiste|إيثاري
+1753|mejorar|améliorer une situation|يحسن الحال
+1754|anacronismo|anachronisme|مفارقة تاريخية
+1755|animadversión|animosité|ضغينة
+1756|antítesis|antithèse|النقيض التام
+1757|apatía|apathie|لامبالاة
+1758|aplacar|apaiser les tensions|يسترضي
+1759|astuto|astucieux|فطن
+1760|austero|austère|متقشف
+1761|banal|banal|مبتذل
+1762|apuntalar|étayer|يدعم ويقوي
+1763|eludir|contourner la règle|يتحايل على
+1764|clandestino|clandestin|سري مستتر
+1765|contundente|probant|مقنع الحجة
+1766|coloquial|familier|عامي دارج
+1767|conciliador|conciliant|مهادن
+1768|somero|sommaire|سطحي عابر
+1769|debilitante|débilitant|منهك للقوى
+1770|delinear|délimiter, esquisser|يرسم الحدود
+1771|abatido|abattu|يائس مغموم
+1772|diligente|diligent|مجتهد
+1773|discernir|discerner|يتبين الفرق
+1774|dudoso|douteux|مشكوك فيه
+1775|exultante|exubérant|فياض بالمرح
+1776|enigma|énigme|لغز
+1777|equívoco|équivoque|ملتبس المعنى
+1778|errático|erratique|مضطرب غير منتظم
+1779|ejemplar|exemplaire|قدوة
+1780|jocoso|facétieux|مازح ساخر
+1781|puntilloso|difficile, tatillon|صعب الإرضاء
+1782|fortuito|fortuit|بمحض الصدفة
+1783|frugal|frugal|مقتصد
+1784|fútil|vain|عبثي
+1785|gárrulo|loquace, bavard|ثرثار
+1786|manido|rebattu|مستهلك مكرر
+1787|idiosincrasia|idiosyncrasie|طبع خاص
+1788|inmutable|immuable|لا يتغير
+1789|imparcial|impartial|غير منحاز
+1790|impetuoso|impétueux|متهور مندفع
+1791|involuntario|involontaire|غير مقصود
+1792|incesante|incessant|لا ينقطع
+1793|incongruente|incongru|غير منسجم
+1794|indolente|indolent|متكاسل
+1795|inefable|ineffable|لا يوصف
+1796|inexorable|inexorable|لا مرد له
+1797|insidioso|insidieux|ماكر خفي
+1798|intransigente|intransigeant|متعنت
+1799|inundar|inonder|يغرق بالكثرة
+1800|lacónico|laconique|مقتضب الكلام
+1801|lánguido|langoureux, languissant|فاتر متراخ
+1802|magnánimo|magnanime|كريم النفس
+1803|malévolo|malintentionné|حاقد
+1804|nebuloso|nébuleux|ضبابي المعنى
+1805|nefario|infâme|دنيء آثم
+1806|obsequioso|obséquieux|متملق
+1807|pernicioso|pernicieux|مهلك
+1808|omnipresente|envahissant|متغلغل
+1809|plácido|placide|وديع ساكن
+1810|prodigioso|prodigieux|خارق
+1811|prudente|prudent|حصيف
+1812|recalcitrante|récalcitrant|متمرد عنيد
+1813|reservado|réservé, taiseux|متحفظ
+1814|sagaz|sagace|حكيم بعيد النظر
+1815|escrupuloso|scrupuleux|نزيه مدقق
+1816|esporádico|sporadique|متفرق
+1817|estoico|stoïque|صابر رابط الجأش
+1818|subrepticio|subreptice|مختلس
+1819|apacible|paisible|ساكن مطمئن
+1820|venerable|vénérable|جليل
+1821|verboso|verbeux|مسهب
+1822|añorante|mélancolique, nostalgique|متحسر بحنين
+1937|abstruso|abstrus|مستغلق
+1938|absolver|acquitter|يبرئ
+1939|inflexible|catégorique|مصر لا يتزحزح
+1940|distante|distant, hautain|متباعد
+1941|amistoso|amiable|ودي
+1942|perplejo|perplexe|مستغرب
+1943|bucólico|bucolique|رعوي
+1944|engatusar|cajoler|يتملق ليقنع
+1945|artimaña|chicanerie|مراوغة
+1946|clemencia|clémence|رأفة
+1947|enrevesado|alambiqué|ملتو معقد
+1948|culminar|culminer|يبلغ ذروته
+1949|decoro|bienséance|لياقة
+1950|deferencia|déférence|توقير
+1951|desdén|dédain|استصغار
+1952|flagrante, atroz|flagrant, énorme|فادح
+1953|ecuanimidad|équanimité|اتزان النفس
+1954|esotérico|ésotérique|مقصور على الخاصة
+1955|exonerar|exonérer|يعفي من التهمة
+1956|falacia|sophisme|مغالطة
+1957|ferviente|fervent|متقد الحماس
+1958|flagrante|flagrant|سافر
+1959|labioso|beau parleur|معسول اللسان
+1960|precursor|avant-coureur|نذير
+1961|inminente|imminent|وشيك
+1962|impermeable|imperméable|منيع لا يتأثر
+1963|inescrutable|impénétrable|لا يسبر غوره
+1964|aletargado|léthargique|خامل
+1965|locuaz|volubile|كثير الكلام
+1966|despreocupado|nonchalant|غير مكترث
+1967|ajeno, inconsciente|inconscient de|غافل
+1968|dechado|parangon|مثال يحتذى
+1969|propensión|penchant|ولع
+1970|superficial (de trámite)|expéditif, machinal|روتيني بلا اهتمام
+1971|pugnaz|pugnace|مشاكس
+1972|disyuntiva|embarras, dilemme|حيرة
+1973|rencor|rancœur|حقد
+1974|optimista|optimiste, confiant|متفائل
