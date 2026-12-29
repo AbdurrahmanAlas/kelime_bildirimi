@@ -163,10 +163,10 @@ export async function savePuzzle(o: { stars: number; daily: boolean; taste?: PLe
   try { await AsyncStorage.setItem(KEY, JSON.stringify(n)); } catch {}
   return n;
 }
-/** Ödüllü reklam izlenince bugünkü sayaçtan 2 düşer (= +2 hak). */
+/** Ödüllü reklam izlenince bugünkü sayaçtan 3 düşer (= +3 hak). */
 export async function grantPuzzleExtra() {
   const s = await loadPuzzle();
-  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 2) })); } catch {}
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: s.today - 3 })); } catch {}
 }
 export const puzzlesLeft = (s: PuzzleStats, pro: boolean) => (pro ? 99 : Math.max(0, FREE_PUZZLES_PER_DAY - s.today));
 export const puzzleTasteUsed = (s: PuzzleStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);

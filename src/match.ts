@@ -63,7 +63,7 @@ export async function saveMatch(o: { score: number; daily: boolean; taste?: PLev
 }
 export async function grantMatchExtra() {
   const s = await loadMatch();
-  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 2) })); } catch {}
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: s.today - 3 })); } catch {}
 }
 export const matchLeft = (s: MatchStats, pro: boolean) => (pro ? 99 : Math.max(0, MATCH_FREE_PER_DAY - s.today));
 export const matchTasteUsed = (s: MatchStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);

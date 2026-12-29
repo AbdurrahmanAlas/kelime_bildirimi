@@ -37,8 +37,8 @@ export async function loadTaboo(now = new Date()): Promise<TabooStats> {
 }
 async function store(s: TabooStats) { try { await AsyncStorage.setItem(KEY, JSON.stringify(s)); } catch {} return s; }
 export async function startTabooMatch(now = new Date()) { const s = await loadTaboo(now); return store({ ...s, today: s.today + 1 }); }
-/** Ödüllü reklam izlenince +2 maç. */
-export async function grantTabooExtra() { const s = await loadTaboo(); return store({ ...s, today: Math.max(0, s.today - 2) }); }
+/** Ödüllü reklam izlenince +3 maç. */
+export async function grantTabooExtra() { const s = await loadTaboo(); return store({ ...s, today: s.today - 3 }); }
 export const tabooLeft = (s: TabooStats, pro: boolean) => (pro ? 99 : Math.max(0, TABOO_FREE_PER_DAY - s.today));
 
 // Yasak Kelime'nin kendi müzik tercihi (ilk açılışta açık)

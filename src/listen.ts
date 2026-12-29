@@ -23,10 +23,10 @@ export async function saveListen(correct: number, taste?: PLevel, now = new Date
   try { await AsyncStorage.setItem(KEY, JSON.stringify(n)); } catch {}
   return n;
 }
-/** Ödüllü reklam izlenince +2 hak. */
+/** Ödüllü reklam izlenince +3 hak. */
 export async function grantListenExtra() {
   const s = await loadListen();
-  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 2) })); } catch {}
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: s.today - 3 })); } catch {}
 }
 export const listenLeft = (s: ListenStats, pro: boolean) => (pro ? 99 : Math.max(0, LISTEN_FREE_PER_DAY - s.today));
 export const listenTasteUsed = (s: ListenStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);

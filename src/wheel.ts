@@ -82,10 +82,10 @@ export async function saveWheel(o: { correct: number; daily: boolean; taste?: PL
   try { await AsyncStorage.setItem(KEY, JSON.stringify(n)); } catch {}
   return n;
 }
-/** Ödüllü reklam izlenince bugünkü sayaçtan 2 düşer (= +2 hak). */
+/** Ödüllü reklam izlenince bugünkü sayaçtan 3 düşer (= +3 hak). */
 export async function grantWheelExtra() {
   const s = await loadWheel();
-  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: Math.max(0, s.today - 2) })); } catch {}
+  try { await AsyncStorage.setItem(KEY, JSON.stringify({ ...s, today: s.today - 3 })); } catch {}
 }
 export const wheelLeft = (s: WheelStats, pro: boolean) => (pro ? 99 : Math.max(0, WHEEL_LEVELS_FREE_PER_DAY - s.today));
 export const wheelTasteUsed = (s: WheelStats, lv: PLevel, now = new Date()) => s.tastes?.[lv] === dk(now);

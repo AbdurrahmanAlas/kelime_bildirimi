@@ -102,10 +102,10 @@ export function AdBanner({ pro }: { pro: boolean }) {
 
 // ---------------------------------------------------------------------------------------------
 // Geçiş (interstitial) reklamı: yalnızca oyun BİTTİKTEN sonra, "yeni oyun / menü" düğmesine basılınca.
-// Kullanıcıyı sıkmamak için sıkı sınırlar: ilk 24 saat yok, en az 3 oyunda bir, en az 4 dakika arayla.
+// Kullanıcıyı sıkmamak için sıkı sınırlar: ilk 24 saat yok, en az 2 oyunda bir, en az 3 dakika arayla.
 // Reklam önceden yüklenir; hazır değilse hiç beklenmez (kullanıcı gecikme görmez). Pro/deneme kullanıcısında yok.
 const FIRST_KEY = 'ads.first.v1';
-const GRACE_MS = 24 * 3600 * 1000, MIN_GAP_MS = 4 * 60 * 1000, EVERY_N_GAMES = 3;
+const GRACE_MS = 24 * 3600 * 1000, MIN_GAP_MS = 3 * 60 * 1000, EVERY_N_GAMES = 2;
 let firstSeen = 0, gamesSince = 0, lastShown = 0, inter: InterstitialAd | null = null, interReady = false;
 
 async function loadFirstSeen() {
@@ -156,7 +156,7 @@ export function afterGame(pro: boolean): Promise<void> {
 }
 const preloadInterstitialLater = () => { if (gamesSince >= EVERY_N_GAMES - 1) preloadInterstitial(); };
 
-/** Günlük hak bitince: "Reklam izle, +2 hak". Kullanıcı isteyerek izler, zorlanmaz. */
+/** Günlük hak bitince: "Reklam izle, +3 hak". Kullanıcı isteyerek izler, zorlanmaz. */
 export function ExtraPlayButton({ onGrant, accent, label }: { onGrant: () => void | Promise<void>; accent: string; label?: string }) {
   const [busy, setBusy] = useState(false);
   const go = async () => {
@@ -169,7 +169,7 @@ export function ExtraPlayButton({ onGrant, accent, label }: { onGrant: () => voi
   };
   return (
     <Pressable onPress={go} disabled={busy} style={{ borderRadius: 18, paddingVertical: 15, alignItems: 'center', borderWidth: 2, borderColor: accent, backgroundColor: 'rgba(255,255,255,0.06)', opacity: busy ? 0.6 : 1 }}>
-      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? 'Reklam yükleniyor…' : label ?? '▶️ Kısa reklam izle, +2 hak kazan'}</Text>
+      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? 'Reklam yükleniyor…' : label ?? '▶️ Kısa reklam izle, +3 hak kazan'}</Text>
     </Pressable>
   );
 }

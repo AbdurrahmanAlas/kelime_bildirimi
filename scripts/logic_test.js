@@ -455,9 +455,9 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     s = await ls.saveListen(5); s = await ls.saveListen(9);
     ok(ls.listenLeft(s, false) === 0 && s.best === 9 && ls.listenLeft(s, true) === 99, 'dinle: günde 3 ücretsiz tur');
     await ls.grantListenExtra();
-    ok(ls.listenLeft(await ls.loadListen(), false) === 2, 'dinle: reklam +2 hak');
+    ok(ls.listenLeft(await ls.loadListen(), false) === 3, 'dinle: reklam +3 hak');
     const tt = await ls.saveListen(3, 'B1');
-    ok(ls.listenTasteUsed(tt, 'B1') && ls.listenLeft(tt, false) === 2, 'dinle: tadımlık haktan düşmez');
+    ok(ls.listenTasteUsed(tt, 'B1') && ls.listenLeft(tt, false) === 3, 'dinle: tadımlık haktan düşmez');
   }
 
   {
@@ -467,7 +467,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(all.every((k) => k.word && k.banned.length >= 3 && new Set(k.banned).size === k.banned.length), 'yasak kelime: her kartta en az 3 farklı yasak söz');
     ok(tb.turnScore(['ok', 'ok', 'ban', 'pass']) === 1, 'yasak kelime: puan');
     let s = await tb.startTabooMatch(); s = await tb.startTabooMatch(); s = await tb.startTabooMatch();
-    ok(tb.tabooLeft(s, false) === 0 && tb.tabooLeft(await tb.grantTabooExtra(), false) === 2, 'yasak kelime: günde 3 maç, reklam +2');
+    ok(tb.tabooLeft(s, false) === 0 && tb.tabooLeft(await tb.grantTabooExtra(), false) === 3, 'yasak kelime: günde 3 maç, reklam +3');
   }
 
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
