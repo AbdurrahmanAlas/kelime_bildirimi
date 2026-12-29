@@ -1,3 +1,4 @@
+import { AppState } from 'react-native';
 import * as Speech from 'expo-speech';
 import { Lang } from './words';
 
@@ -49,6 +50,7 @@ export async function listVoices(lang: Lang): Promise<{ id: string; name: string
 // Android'de stop() ile hemen ardından gelen speak() bazen yutulur (ses hiç çıkmaz). Bu yüzden:
 // konuşuyorsa durdur → kısa bekle → oku; okuma hiç başlamazsa bir kez daha, seçili ses olmadan dene.
 let seq = 0;
+const hidden = () => AppState.currentState === 'background'; // arka planda konuşma yok
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
 async function quiet() {
@@ -61,7 +63,7 @@ function say(text: string, lang: Lang, rate: number, fin: () => void = () => {})
   const my = ++seq;
   void (async () => {
     await quiet();
-    if (my !== seq) return fin();
+    if (my !== seq || hidden()) return fin();
     let attempt = 0;
     let started = false;
     const go = (withVoice: boolean) => {
@@ -106,9 +108,11 @@ export function speakAll(items: { text: string; lang: Lang }[], rate = 0.85) {
   const my = ++seq;
   void (async () => {
     await quiet();
-    if (my !== seq) return;
+    if (my !== seq || hidden()) return;
     try { items.filter((x) => x.text).forEach((x) => Speech.speak(x.text, opts(x.lang, rate))); } catch {}
   })();
 }
+
+AppState.addEventListener('change', (a) => { if (a === 'background') stopSpeaking(); });
 
 export function stopSpeaking() { seq += 1; try { void Speech.stop(); } catch {} }

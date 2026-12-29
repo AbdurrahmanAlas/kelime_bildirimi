@@ -1,3 +1,4 @@
+import { AppState } from 'react-native';
 import { createAudioPlayer, setAudioModeAsync, AudioPlayer } from 'expo-audio';
 
 // Ses efektleri ve arka plan müziği. Hepsi cihazdaki küçük dosyalardır; internet gerekmez.
@@ -12,6 +13,16 @@ export type Sfx = keyof typeof FILES;
 const players: Partial<Record<Sfx, AudioPlayer>> = {};
 let music: AudioPlayer | null = null;
 let ready = false;
+let wantMusic = false;
+
+// Uygulama arka plandayken hiçbir ses çıkmaz (Kesintisiz mod açıkken JS çalışmaya devam eder).
+const hidden = () => AppState.currentState === 'background';
+AppState.addEventListener('change', (a) => {
+  try {
+    if (a === 'background') { music?.pause(); Object.values(players).forEach((p) => p?.pause()); }
+    else if (a === 'active' && wantMusic) music?.play();
+  } catch {}
+});
 
 async function init() {
   if (ready) return;
@@ -20,7 +31,7 @@ async function init() {
 }
 
 export async function playSfx(name: Sfx, on: boolean, volume = 0.8) {
-  if (!on) return;
+  if (!on || hidden()) return;
   try {
     await init();
     let p = players[name];
@@ -32,13 +43,14 @@ export async function playSfx(name: Sfx, on: boolean, volume = 0.8) {
 }
 
 export async function startMusic() {
+  wantMusic = true;
   try {
     await init();
     if (!music) { music = createAudioPlayer(require('../assets/sounds/music.wav')); music.loop = true; music.volume = 0.35; }
-    music.play();
+    if (wantMusic && !hidden()) music.play();
   } catch {}
 }
-export function stopMusic() { try { music?.pause(); } catch {} }
+export function stopMusic() { wantMusic = false; try { music?.pause(); } catch {} }
 export function releaseAudio() {
   stopMusic();
   try { music?.remove(); } catch {}

@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Animated, Pressable, StyleSheet, Text, TextInput, Vibration, View } from 'react-native';
+import { Animated, AppState, Pressable, StyleSheet, Text, TextInput, Vibration, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
@@ -55,6 +55,16 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
     return () => clearTimeout(h);
   }, [phase, count]);
   useEffect(() => { onPlay?.(phase !== 'menu'); return () => onPlay?.(false); }, [phase]);
+
+  // Arka plana geçince tur duraklar, geri sayım iptal olur
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (a) => {
+      if (a !== 'background') return;
+      if (phase === 'play') setPaused(true);
+      else if (phase === 'count') setPhase('ready');
+    });
+    return () => sub.remove();
+  }, [phase]);
 
   const team = turn % 2;
   const name = (i: number) => names[i].trim() || `Takım ${i + 1}`;

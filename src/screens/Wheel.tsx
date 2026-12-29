@@ -145,15 +145,21 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
 
   // Kopyaya karşı: cevaplamadan uygulamadan çıkan soruyu kaybeder.
   const leaveRef = useRef<() => void>(() => {});
+  const secRef = useRef(sec);
+  secRef.current = sec;
   leaveRef.current = () => { if (phase === 'play' && picked === null) { setLeftApp(true); answer(-1); } };
   useEffect(() => {
-    const sub = AppState.addEventListener('change', (a) => { if (a === 'background') leaveRef.current(); });
+    const sub = AppState.addEventListener('change', (a) => {
+      if (a === 'background') leaveRef.current();
+      else if (a === 'active') { deadline.current = Date.now() + secRef.current * 1000; setRemain(1); } // dönünce soru tam süreyle
+    });
     return () => sub.remove();
   }, []);
 
   useEffect(() => {
     if (phase !== 'play' || picked !== null) return;
     const h = setInterval(() => {
+      if (AppState.currentState === 'background') return; // arka planda süre işlemez, sorular yanmaz
       const r = (deadline.current - Date.now()) / (sec * 1000);
       if (r <= 0) { clearInterval(h); setRemain(0); answer(-1); } else {
         setRemain(r);

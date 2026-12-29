@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, Vibration, View } from 'react-native';
+import { AppState, Pressable, StyleSheet, Text, Vibration, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level } from '../words';
@@ -153,12 +153,22 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   useEffect(() => {
     if (phase !== 'play') return;
     const h = setInterval(() => {
-      if (busy.current) return;
+      if (busy.current || AppState.currentState === 'background') return;
       const rem = (deadline.current - Date.now()) / (MATCH_SEC * 1000);
       if (rem <= 0) { clearInterval(h); setRemain(0); endRound(true, doneRef.current); } else setRemain(rem);
     }, 150);
     return () => clearInterval(h);
   }, [phase, r, rounds]);
+
+  // Arka planda süre durur
+  const leftAt = useRef(0);
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (a) => {
+      if (a === 'background') leftAt.current = Date.now();
+      else if (a === 'active' && leftAt.current) { deadline.current += Date.now() - leftAt.current; leftAt.current = 0; }
+    });
+    return () => sub.remove();
+  }, []);
 
   const gated = (fn: () => void) => () => { void afterGame(pro).then(fn); };
 
