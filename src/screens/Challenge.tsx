@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { BackHandler, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { Lang, WORDS } from '../words';
@@ -21,13 +21,13 @@ const MEDAL = ['🥇', '🥈', '🥉'];
 const msgOf = (e: unknown) => (e instanceof Error ? e.message : 'Bir sorun oldu.');
 
 /** Meydan okuma: oda kur, 4 haneli kodu söyle, aynı soruları aynı anda (ya da sonradan) çöz. */
-export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
-  const { st, t, onBack } = props;
+export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinCode?: string }) {
+  const { st, t, onBack, joinCode } = props;
   const [me, setMe] = useState<Me | null>(null);
   const [code, setCode] = useState<string | null>(null);
   const [room, setRoom] = useState<Room | null>(null);
   const [playing, setPlaying] = useState(false);
-  const [entry, setEntry] = useState('');
+  const [entry, setEntry] = useState(joinCode ?? '');
   const [note, setNote] = useState('');
   const [busy, setBusy] = useState(false);
   const [now, setNow] = useState(Date.now());
@@ -72,9 +72,8 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
     else if (waiting.current && !mine.b) begin();
   }, [room, now]);
 
-  if (!me) return null;
   const persist = (m: Me) => { setMe(m); void saveMe(m); };
-  const myName = me.name.trim() || 'Oyuncu';
+  const myName = me?.name.trim() || 'Oyuncu';
 
   const open = async (fn: () => Promise<string>) => {
     if (busy) return;
@@ -82,14 +81,35 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
     try {
       const c = await fn();
       setRoom(null); setPlaying(false); waiting.current = false; setEntry('');
-      setCode(c); persist({ ...me, code: c });
+      setCode(c); persist({ ...me!, code: c });
     } catch (e) { setNote(msgOf(e)); }
     setBusy(false);
   };
-  const create = () => open(() => createRoom(newChallenge(game, lv, find, clue, x[game], myName), me.pid, myName));
-  const join = (c: string) => open(async () => { await joinRoom(c, me.pid, myName, WORDS.length); return c; });
-  const leave = () => { setCode(null); setRoom(null); setPlaying(false); setNote(''); persist({ ...me, code: undefined }); };
+  const create = () => open(() => createRoom(newChallenge(game, lv, find, clue, x[game], myName), me!.pid, myName));
+  const join = (c: string) => open(async () => { await joinRoom(c, me!.pid, myName, WORDS.length); return c; });
+  const leave = () => { setCode(null); setRoom(null); setPlaying(false); setNote(''); persist({ ...me!, code: undefined }); };
 
+  // Öğren sayfasından kodla gelindiyse ve takma ad kayıtlıysa doğrudan odaya gir
+  const autoJoined = useRef(false);
+  useEffect(() => {
+    if (!me || !joinCode || autoJoined.current) return;
+    autoJoined.current = true;
+    if (me.name.trim()) void join(joinCode);
+    else setNote('Takma adını yaz, sonra "Gir"e bas.');
+  }, [me]);
+
+  // Telefonun geri tuşu: oyundan odaya, odadan giriş ekranına, oradan Öğren'e döner
+  useEffect(() => {
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (playing) setPlaying(false);
+      else if (code) leave();
+      else onBack();
+      return true;
+    });
+    return () => sub.remove();
+  }, [playing, code, me, onBack]);
+
+  if (!me) return null;
   // ---------- Oyun
   if (playing && room && code) {
     const ch: Challenge = { g: room.g, s: room.s, l: room.l, f: room.f, c: room.c, x: room.x, v: room.v, n: '' };
@@ -128,7 +148,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
     const invite = () => Share.share({ message: `⚔️ Kelime Pop'ta odama gel!\n${room ? GAME_LABEL[room.g] : ''}\n\n🔑 Oda kodu: ${code}\n\nUygulamada: Öğren → Meydan oku → kodu yaz.` });
     return (
       <>
-        <Pressable onPress={leave} style={{ marginBottom: 8 }}><Text style={s.back}>‹ Odadan çık</Text></Pressable>
+        <Pressable onPress={leave} style={s.backBtn} hitSlop={10}><Text style={s.back}>‹  Geri (odadan çık)</Text></Pressable>
         <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.heroSub}>ODA KODU</Text>
           <View style={s.digits}>
@@ -176,7 +196,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
   const extra = game === 'wheel' ? `${x.wheel} saniye` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
   return (
     <>
-      <Pressable onPress={onBack} style={{ marginBottom: 8 }}><Text style={s.back}>‹ Öğren</Text></Pressable>
+      <Pressable onPress={onBack} style={s.backBtn} hitSlop={10}><Text style={s.back}>‹  Geri</Text></Pressable>
       <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
         <Text style={s.heroTitle}>⚔️ Meydan oku</Text>
         <Text style={s.heroSub}>Oda kur, 4 haneli kodu söyle, yarış!{'\n'}İnternet gerekir, hesap gerekmez.</Text>
@@ -227,7 +247,8 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void }) {
 }
 
 const s = StyleSheet.create({
-  back: { color: C.muted, fontSize: 15, fontWeight: '700' },
+  backBtn: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.3)', borderRadius: 16, paddingHorizontal: 18, paddingVertical: 11, marginBottom: 12 },
+  back: { color: '#fff', fontSize: 16, fontWeight: '800' },
   hero: { borderRadius: 30, paddingVertical: 20, paddingHorizontal: 18, alignItems: 'center', marginBottom: 14 },
   heroTitle: { color: '#fff', fontSize: 30, fontWeight: '900' },
   heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, fontWeight: '700', marginTop: 6, textAlign: 'center', lineHeight: 20 },

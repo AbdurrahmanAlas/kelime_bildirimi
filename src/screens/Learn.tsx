@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Animated, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Animated, Easing, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { LANGS, LEVEL_SHORT, Lang, Level, Word, emojiPrefix, exampleFor, exampleLangs, tx } from '../words';
@@ -31,11 +31,21 @@ export function Learn(props: ScreenProps) {
   const [mode, setMode] = useState<GameMode>(nextMode);
   useEffect(() => { nextMode = 'wheel'; }, []);
   const [duel, setDuel] = useState(false);
+  const [joinCode, setJoinCode] = useState<string | undefined>();
+  const [entry, setEntry] = useState('');
   const [playing, setPlaying] = useState(false);
-  if (duel) return <ChallengeScreen {...props} onBack={() => setDuel(false)} />;
+  if (duel) return <ChallengeScreen {...props} joinCode={joinCode} onBack={() => { setDuel(false); setJoinCode(undefined); }} />;
   return (
     <>
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
+      {!playing && (
+        <View style={ds.joinRow}>
+          <TextInput value={entry} onChangeText={(v) => setEntry(v.replace(/\D/g, '').slice(0, 4))} keyboardType="number-pad" maxLength={4} placeholder="Oda kodu (4 rakam)" placeholderTextColor={C.muted} style={ds.joinInput} />
+          <Pressable disabled={entry.length !== 4} onPress={() => { setJoinCode(entry); setEntry(''); setDuel(true); }} style={[ds.joinBtn, { backgroundColor: props.t.accent }, entry.length !== 4 && { opacity: 0.5 }]}>
+            <Text style={ds.joinText}>Odaya katıl</Text>
+          </Pressable>
+        </View>
+      )}
       {!playing && (
         <View style={ds.modes}>
           {MODES.map(([id, emoji, label]) => (
@@ -84,6 +94,10 @@ function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }
   );
 }
 const ds = StyleSheet.create({
+  joinRow: { flexDirection: 'row', gap: 8, marginBottom: 10 },
+  joinInput: { flex: 1, color: '#fff', fontSize: 17, fontWeight: '800', backgroundColor: C.card, borderRadius: 16, borderWidth: 1, borderColor: C.cardBorder, paddingHorizontal: 14, paddingVertical: 10 },
+  joinBtn: { borderRadius: 16, paddingHorizontal: 18, alignItems: 'center', justifyContent: 'center' },
+  joinText: { color: '#fff', fontSize: 15, fontWeight: '900' },
   modes: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 6, marginBottom: 10, backgroundColor: C.chip, borderRadius: 16, padding: 5, borderWidth: 1, borderColor: C.cardBorder },
   mode: { width: '32.5%', paddingVertical: 11, borderRadius: 12, alignItems: 'center' },
   modeText: { color: 'rgba(255,255,255,0.75)', fontWeight: '800', fontSize: 14 },
