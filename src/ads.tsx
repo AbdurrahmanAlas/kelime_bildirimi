@@ -3,7 +3,7 @@ import { Alert, Pressable, Text, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ADMIN_ENABLED } from './admin';
 import mobileAds, { AdEventType, AdsConsent, BannerAd, BannerAdSize, InterstitialAd, RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
-import { ADMOB_BANNER_ID, ADMOB_INTERSTITIAL_ID, ADMOB_REWARDED_ID, USE_TEST_ADS } from './config';
+import { ADMOB_BANNER_ID, ADMOB_INTERSTITIAL_ID, ADMOB_REWARDED_ID, OPEN_ALL, USE_TEST_ADS } from './config';
 import { C } from './theme';
 import { HOUR, MAX_HOURS, REWARD_HOURS, grantTrial, useTrialLeft } from './trial';
 
@@ -75,7 +75,9 @@ export function RewardCard({ pro }: { pro: boolean }) {
 }
 
 /** Uygulama içi banner. Pro kullanıcıya hiç görünmez. Widget ve bildirimde reklam yoktur. */
-export function AdBanner({ pro }: { pro: boolean }) {
+export function AdBanner({ pro: entitled }: { pro: boolean }) {
+  // Test APK'sında her şey açık olsa da alttaki reklam alanı deneme reklamıyla görünür.
+  const pro = entitled && !(OPEN_ALL && USE_TEST_ADS);
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
   const [err, setErr] = useState('');
