@@ -77,7 +77,7 @@ export function RewardCard({ pro }: { pro: boolean }) {
 /** Uygulama içi banner. Pro kullanıcıya hiç görünmez. Widget ve bildirimde reklam yoktur. */
 export function AdBanner({ pro: entitled }: { pro: boolean }) {
   // Test APK'sında her şey açık olsa da alttaki reklam alanı deneme reklamıyla görünür.
-  const pro = entitled && !(OPEN_ALL && USE_TEST_ADS);
+  const pro = entitled && !DEMO_ADS;
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
   const [err, setErr] = useState('');
@@ -118,8 +118,10 @@ async function loadFirstSeen() {
     if (!v) await AsyncStorage.setItem(FIRST_KEY, String(firstSeen));
   } catch { firstSeen = Date.now(); }
 }
+// Test APK'sı: her şey açık olsa da deneme reklamları görünür, ilk gün beklemesi de yoktur.
+const DEMO_ADS = OPEN_ALL && USE_TEST_ADS;
 export const interstitialEligible = (pro: boolean, now = Date.now()) =>
-  !pro && firstSeen > 0 && now - firstSeen >= GRACE_MS && gamesSince >= EVERY_N_GAMES && now - lastShown >= MIN_GAP_MS;
+  (!pro || DEMO_ADS) && firstSeen > 0 && (DEMO_ADS || now - firstSeen >= GRACE_MS) && gamesSince >= EVERY_N_GAMES && now - lastShown >= MIN_GAP_MS;
 
 function preloadInterstitial() {
   if (inter || interReady) return;
@@ -136,10 +138,10 @@ function preloadInterstitial() {
 
 /** Bir oyun/tur bitince çağır: sayacı artırır ve uygunsa sonraki reklamı arka planda yükler. */
 export async function noteGameDone(pro: boolean) {
-  if (pro) return;
+  if (pro && !DEMO_ADS) return;
   await loadFirstSeen();
   gamesSince++;
-  if (interstitialEligible(false)) preloadInterstitial();
+  if (interstitialEligible(pro)) preloadInterstitial();
 }
 
 /** "Yeni oyun / menüye dön" düğmelerinde çağır. Reklam gösterilirse kapanınca, gösterilmezse hemen döner. */

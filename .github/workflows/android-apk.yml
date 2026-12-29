@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       friends:
-        description: 'Arkadaşlar için (yönetici modu kapalı + her şey açık, yalnızca alt bantta deneme reklamı)'
+        description: 'Arkadaşlar için (yönetici modu kapalı + her şey açık, deneme reklamları görünür)'
         type: boolean
         default: false
       separate:
