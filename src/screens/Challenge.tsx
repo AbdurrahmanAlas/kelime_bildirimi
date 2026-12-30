@@ -15,9 +15,11 @@ import { Quiz } from './Quiz';
 import { PUZZLE_LANGS, DIFFS } from '../puzzle';
 import { WHEEL_SECS } from '../wheel';
 import { Challenge, ChallengeRun, GAME_LABEL, Game, fmtTime, newChallenge } from '../challenge';
-import { COLORS, COUNTDOWN, Me, Player, Room, createRoom, getRoom, joinRoom, loadMe, saveMe, serverNow, standings, startRoom, updatePlayer } from '../room';
+import { COUNTDOWN, Me, Player, Room, colorOf, createRoom, getRoom, joinRoom, loadMe, saveMe, serverNow, standings, startRoom, updatePlayer } from '../room';
 
 const MEDAL = ['🥇', '🥈', '🥉'];
+// Kalabalık odada oyun ekranı dolmasın: üstte ilk birkaç kişi + sen, çarkta en çok 8 renkli nokta.
+const STRIP_TOP = 5, MAX_PIPS = 8, CROWD = 10;
 const msgOf = (e: unknown) => (e instanceof Error ? e.message : 'Bir sorun oldu.');
 
 /** Meydan okuma: oda kur, 4 haneli kodu söyle, aynı soruları aynı anda (ya da sonradan) çöz. */
@@ -40,15 +42,18 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
 
   useEffect(() => { loadMe().then(setMe); }, []);
 
+  const crowded = Object.keys(room?.p ?? {}).length > CROWD;
+
   // Oda açıkken sunucudan tazele.
   useEffect(() => {
     if (!code) return;
     let alive = true;
     const pull = () => getRoom(code).then((r) => { if (alive && r) { setRoom(r); setNote(''); } }).catch((e) => { if (alive) setNote(msgOf(e)); });
-    const h = setInterval(pull, playing ? 2500 : 1500);
+    // Kalabalık odada daha seyrek sor: her istekte tüm oyuncular iner (Firebase ücretsiz indirme kotası).
+    const h = setInterval(pull, crowded ? 4000 : playing ? 2500 : 1500);
     void pull();
     return () => { alive = false; clearInterval(h); };
-  }, [code, playing]);
+  }, [code, playing, crowded]);
 
   const mine: Player | undefined = me ? room?.p?.[me.pid] : undefined;
   const startsIn = room?.start ? room.start + COUNTDOWN - serverNow() : null;
@@ -113,11 +118,13 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
   // ---------- Oyun
   if (playing && room && code) {
     const ch: Challenge = { g: room.g, s: room.s, l: room.l, f: room.f, c: room.c, x: room.x, v: room.v, n: '' };
-    const others = Object.entries(room.p ?? {}).filter(([id]) => id !== me.pid);
+    const all = standings(room);
+    const others = all.filter(([id]) => id !== me.pid).slice(0, MAX_PIPS);
+    const strip = all.filter(([id], i) => i < STRIP_TOP || id === me.pid);
     const run: ChallengeRun = {
       ch,
       firstPlay: true,
-      others: others.map(([, p]) => ({ color: COLORS[p.k] ?? '#fff', marks: p.m ?? '' })),
+      others: others.map(([, p]) => ({ color: colorOf(p.k), marks: p.m ?? '' })),
       onMarks: (m) => { void updatePlayer(code, me.pid, { m }).catch(() => {}); },
       onDone: ({ score, right, total, ms }) => {
         void updatePlayer(code, me.pid, { d: 1, s: score, r: right, o: total, ms }).catch((e) => setNote(msgOf(e)));
@@ -128,13 +135,14 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
     return (
       <>
         <View style={s.strip}>
-          {standings(room).map(([id, p]) => (
-            <View key={id} style={[s.tag, { borderColor: COLORS[p.k] }]}>
-              <View style={[s.tagDot, { backgroundColor: COLORS[p.k] }]} />
+          {strip.map(([id, p]) => (
+            <View key={id} style={[s.tag, { borderColor: colorOf(p.k) }]}>
+              <View style={[s.tagDot, { backgroundColor: colorOf(p.k) }]} />
               <Text style={s.tagText} numberOfLines={1}>{id === me.pid ? 'Sen' : p.n}</Text>
-              <Text style={[s.tagText, { color: COLORS[p.k] }]}>{p.d ? `🏁 ${p.s}` : room.g === 'wheel' ? `✓${(p.m ?? '').split('o').length - 1}` : p.b ? '…' : '⏳'}</Text>
+              <Text style={[s.tagText, { color: colorOf(p.k) }]}>{p.d ? `🏁 ${p.s}` : room.g === 'wheel' ? `✓${(p.m ?? '').split('o').length - 1}` : p.b ? '…' : '⏳'}</Text>
             </View>
           ))}
+          {all.length > strip.length && <Text style={s.tagText}>+{all.length - strip.length} kişi</Text>}
         </View>
         <Game_ {...props} challenge={run} key={`${code}-${room.s}`} />
       </>
@@ -176,13 +184,13 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
 
             <Text style={s.step}>{mine.d ? '🏆 SIRALAMA' : `OYUNCULAR · ${list.length}`}</Text>
             {list.map(([id, p], i) => (
-              <View key={id} style={[s.player, { borderColor: COLORS[p.k] }]}>
-                <View style={[s.avatar, { backgroundColor: COLORS[p.k] }]}><Text style={s.avatarText}>{p.d ? MEDAL[i] ?? i + 1 : p.n.slice(0, 1).toUpperCase()}</Text></View>
+              <View key={id} style={[s.player, { borderColor: colorOf(p.k) }]}>
+                <View style={[s.avatar, { backgroundColor: colorOf(p.k) }]}><Text style={s.avatarText}>{p.d ? MEDAL[i] ?? i + 1 : p.n.slice(0, 1).toUpperCase()}</Text></View>
                 <View style={{ flex: 1 }}>
                   <Text style={s.name} numberOfLines={1}>{p.n}{id === me.pid ? ' (sen)' : ''}{id === room.host ? ' 👑' : ''}</Text>
                   <Text style={s.sub}>{p.d ? `${p.r}/${p.o} · ${fmtTime(p.ms ?? 0)}` : p.b ? 'oynuyor…' : 'hazır'}</Text>
                 </View>
-                {p.d ? <Text style={[s.score, { color: COLORS[p.k] }]}>{p.s}</Text> : null}
+                {p.d ? <Text style={[s.score, { color: colorOf(p.k) }]}>{p.s}</Text> : null}
               </View>
             ))}
           </>

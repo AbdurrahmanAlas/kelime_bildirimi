@@ -6,8 +6,10 @@ import { Challenge } from './challenge';
 // oyuncular da ilerlemelerini yazar. Firebase REST ile; ek kütüphane yok, hesap yok.
 export const ROOM_LIFE = 24 * 3600 * 1000;
 export const COUNTDOWN = 4000;
-export const MAX_PLAYERS = 8;
+export const MAX_PLAYERS = 50;
 export const COLORS = ['#38bdf8', '#f472b6', '#facc15', '#a78bfa', '#4ade80', '#fb923c', '#f87171', '#2dd4bf'];
+/** 8'den fazla oyuncuda renkler baştan döner. */
+export const colorOf = (k: number) => COLORS[k % COLORS.length];
 
 /** n: ad, k: renk sırası, b: oyuna başladı, m: soru soru sonuç ('o' doğru, 'x' yanlış), d: bitirdi, s: puan, r/o: doğru/toplam, ms: süre */
 export type Player = { n: string; k: number; t?: number; b?: number; m?: string; d?: number; s?: number; r?: number; o?: number; ms?: number };
@@ -58,7 +60,8 @@ export async function joinRoom(code: string, pid: string, name: string, version:
   }
   const used = Object.values(players).map((p) => p.k);
   if (used.length >= MAX_PLAYERS) throw new RoomError(`Oda dolu (en çok ${MAX_PLAYERS} kişi).`);
-  const k = COLORS.findIndex((_, i) => !used.includes(i));
+  let k = 0;
+  while (used.includes(k)) k++;
   const me: Player = { n: name, k };
   syncClock(await api(`${code}/p/${pid}`, 'PUT', { ...me, t: TS }));
   return { ...room, p: { ...players, [pid]: me } };

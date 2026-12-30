@@ -433,6 +433,10 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(Object.keys(db.rooms[kod].p).length === 2, 'tekrar giriş yeni oyuncu eklemez');
     ok(await rm.joinRoom(kod, 'c3', 'X', ch.v + 1).then(() => false, (e) => /sürüm/.test(e.message)), 'farklı sürüm giremez');
     ok(await rm.joinRoom(kod === '1111' ? '2222' : '1111', 'c3', 'X', ch.v).then(() => false, (e) => /yok/.test(e.message)), 'olmayan oda');
+    for (let i = 3; i <= 50; i++) await rm.joinRoom(kod, 'x' + i, 'O' + i, ch.v);
+    const ks = Object.values(db.rooms[kod].p).map((p) => p.k);
+    ok(ks.length === 50 && new Set(ks).size === 50 && rm.COLORS.includes(rm.colorOf(49)), 'odaya 50 kişi girer, her renk geçerli');
+    ok(await rm.joinRoom(kod, 'x51', 'Fazla', ch.v).then(() => false, (e) => /dolu/.test(e.message)), '51. kişi giremez');
     await rm.startRoom(kod);
     await rm.updatePlayer(kod, 'a1', { m: 'oox', d: 1, s: 200, ms: 9000 });
     await rm.updatePlayer(kod, 'b2', { m: 'ooo', d: 1, s: 300, ms: 9000 });
