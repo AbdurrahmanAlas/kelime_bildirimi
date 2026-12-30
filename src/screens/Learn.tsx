@@ -16,6 +16,7 @@ import { ListenGame } from './Listen';
 import { TabooGame } from './Taboo';
 import { ChallengeScreen } from './Challenge';
 import { Mistakes, loadMistakes } from './Mistakes';
+import { Adventure } from './Adventure';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
@@ -36,9 +37,11 @@ export function Learn(props: ScreenProps) {
   const [entry, setEntry] = useState('');
   const [playing, setPlaying] = useState(false);
   const [mistakes, setMistakes] = useState(false);
+  const [adventure, setAdventure] = useState(false);
   const [wrongCount, setWrongCount] = useState(0);
   useEffect(() => { void loadMistakes('en', 'tr').then((l) => setWrongCount(l.length)); }, [mistakes, playing, mode]);
   if (duel) return <ChallengeScreen {...props} joinCode={joinCode} onBack={() => { setDuel(false); setJoinCode(undefined); }} />;
+  if (adventure) return <Adventure {...props} onBack={() => setAdventure(false)} />;
   if (mistakes) return <Mistakes {...props} onBack={() => setMistakes(false)} />;
   return (
     <>
@@ -59,6 +62,12 @@ export function Learn(props: ScreenProps) {
             </Pressable>
           ))}
         </View>
+      )}
+      {!playing && (
+        <Pressable onPress={() => setAdventure(true)} style={[ds.mistakes, { borderColor: '#f59e0b' }]}>
+          <Text style={ds.joinText}>🗺 Macera · Kayseri</Text>
+          <Text style={ds.joinText}>Oyna ›</Text>
+        </Pressable>
       )}
       {!playing && wrongCount > 0 && (
         <Pressable onPress={() => setMistakes(true)} style={ds.mistakes}>
