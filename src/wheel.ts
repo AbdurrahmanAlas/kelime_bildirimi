@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { PLevel } from './grades';
+import { PLevel, gradeWords } from './grades';
 import { freshFirst, markSeen } from './recent';
 import { Lang, Level, WORDS, Word, tx, txs } from './words';
 import { norm } from './puzzle';
@@ -21,7 +21,15 @@ const AR = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
 export const alphabetFor = (l: Lang) => (l === 'tr' ? TR : l === 'ar' ? AR : AZ);
 
 /** Resimli çark havuzu: emojisi olan temel kelimeler (herkese açık, seviye seçiminden bağımsız). */
-export const picturePool = (): Word[] => WORDS.filter((w) => !!w.emoji && w.level !== 'DAILY');
+export type PicLevel = 'ALL' | 'G1' | 'EASY' | 'MID' | 'HARD';
+export const PIC_LEVELS: { id: PicLevel; label: string }[] = [
+  { id: 'ALL', label: 'Hepsi' }, { id: 'G1', label: '🧸 1. sınıf' }, { id: 'EASY', label: '🟢 Kolay' }, { id: 'MID', label: '🟡 Orta' }, { id: 'HARD', label: '🔴 Zor' },
+];
+export const picturePool = (lv: PicLevel = 'ALL'): Word[] => {
+  const first = lv === 'G1' ? gradeWords('G1') : null;
+  const levels: Record<string, string[]> = { EASY: ['A1'], MID: ['A2'], HARD: ['B1', 'B2'] };
+  return WORDS.filter((w) => !!w.emoji && w.level !== 'DAILY' && (first ? first.has(w) : lv === 'ALL' || levels[lv].includes(w.level)));
+};
 
 export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => number = Math.random): WQ[] {
   const by = new Map<string, Word[]>();

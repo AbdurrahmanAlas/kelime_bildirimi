@@ -19,7 +19,7 @@ import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '..
 import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import { AddWheelButton } from '../widget/AddWheelButton';
 import {
-  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_SECS, WHEEL_SEC_DEFAULT, wheelSecOf, WQ, WheelStats, buildWheel, picturePool, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
+  WHEEL_LEVELS_FREE_PER_DAY, WHEEL_SECS, WHEEL_SEC_DEFAULT, wheelSecOf, WQ, WheelStats, buildWheel, picturePool, PIC_LEVELS, PicLevel, loadWheel, saveWheel, grantWheelExtra, wheelDailyDone, wheelLeft, wheelStars, wheelTasteUsed, wheelXp,
 } from '../wheel';
 import { CHAPTERS, MapState, chapterLevel, chapterSec, chapterStars, currentChapter, chaptersLeft, loadMap, pickChapter, saveChapter, totalStars } from '../wheelMap';
 import { WheelMapView } from './WheelMapView';
@@ -40,6 +40,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
   const clueLang: Lang = ch ? ch.c : clueFor(st, find);
   const [qs, setQs] = useState<WQ[]>([]);
   const [pics, setPics] = useState(false); // bu oyun resimli mi
+  const [picLv, setPicLv] = useState<PicLevel>('ALL');
   const [idx, setIdx] = useState(0);
   const [res, setRes] = useState<Res[]>([]);
   const [picked, setPicked] = useState<number | null>(null);
@@ -75,7 +76,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const { pool, taste: isTaste } = levelPool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf('wheel' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const usePics = !ch && !isDaily && !!st.wheelPictures;
-    const q = buildWheel(usePics ? picturePool() : pool, find, clueLang, rnd);
+    const q = buildWheel(usePics ? picturePool(picLv) : pool, find, clueLang, rnd);
     setPics(usePics);
     if (q.length < 8) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
     setChap(0); setLeftApp(false);
@@ -233,6 +234,9 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         </Collapsible>
         {!picOn && <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
+        </Collapsible>}
+        {picOn && <Collapsible title="📚 Seviye" value={PIC_LEVELS.find((x) => x.id === picLv)!.label}>
+          <Row cols={3}>{PIC_LEVELS.map((x) => <Chip key={x.id} accent={t.accent} on={picLv === x.id} onPress={() => setPicLv(x.id)} label={x.label} />)}</Row>
         </Collapsible>}
         <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
         {map && (

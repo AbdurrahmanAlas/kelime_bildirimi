@@ -345,6 +345,13 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(w2.filter((q) => used.has(q.word.en)).length <= 3, 'çark: art arda turlar neredeyse hep yeni kelime');
   }
 
+  // ---- resimli çark seviyeleri
+  {
+    const wh = load(ROOT + '/src/wheel.ts');
+    const n = wh.PIC_LEVELS.map((x) => [x.id, wh.buildWheel(wh.picturePool(x.id), 'en', 'tr').length, wh.buildWheel(wh.picturePool(x.id), 'tr', 'en').length]);
+    ok(n.every(([, en, tr]) => en >= 10 && tr >= 10), `resimli çark her seviyede kuruluyor (${n.map((x) => x.join(':')).join(' ')})`);
+  }
+
   // ---- bölüm haritası
   {
     const mp = load(ROOT + '/src/wheelMap.ts'), wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts');
