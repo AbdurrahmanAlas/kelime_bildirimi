@@ -204,10 +204,10 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
   const extra = game === 'wheel' ? `${x.wheel} saniye` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
   return (
     <>
-      <Pressable onPress={onBack} style={s.backBtn} hitSlop={10}><Text style={s.back}>‹  Geri</Text></Pressable>
-      <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
+      <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.entryHero}>
+        <Pressable onPress={onBack} style={s.cornerBack} hitSlop={12} accessibilityLabel="Geri"><Text style={s.cornerBackText}>‹</Text></Pressable>
         <Text style={s.heroTitle}>⚔️ Meydan oku</Text>
-        <Text style={s.heroSub}>Oda kur, 4 haneli kodu söyle, yarış!{'\n'}İnternet gerekir, hesap gerekmez.</Text>
+        <Text style={s.entrySub}>4 haneli kodla yarış · internet gerekir</Text>
       </LinearGradient>
 
       <View style={s.nameRow}>
@@ -258,14 +258,18 @@ const s = StyleSheet.create({
   backBtn: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.3)', borderRadius: 16, paddingHorizontal: 18, paddingVertical: 11, marginBottom: 12 },
   back: { color: '#fff', fontSize: 16, fontWeight: '800' },
   hero: { borderRadius: 30, paddingVertical: 20, paddingHorizontal: 18, alignItems: 'center', marginBottom: 14 },
-  heroTitle: { color: '#fff', fontSize: 30, fontWeight: '900' },
+  entryHero: { borderRadius: 22, paddingVertical: 12, paddingHorizontal: 52, alignItems: 'center', marginBottom: 10 },
+  cornerBack: { position: 'absolute', left: 10, top: 10, width: 40, height: 40, borderRadius: 20, backgroundColor: 'rgba(0,0,0,0.25)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.45)', alignItems: 'center', justifyContent: 'center' },
+  cornerBackText: { color: '#fff', fontSize: 28, lineHeight: 30, fontWeight: '900', marginTop: -2 },
+  entrySub: { color: 'rgba(255,255,255,0.92)', fontSize: 12, fontWeight: '700', marginTop: 2, textAlign: 'center' },
+  heroTitle: { color: '#fff', fontSize: 24, fontWeight: '900' },
   heroSub: { color: 'rgba(255,255,255,0.92)', fontSize: 14, fontWeight: '700', marginTop: 6, textAlign: 'center', lineHeight: 20 },
   digits: { flexDirection: 'row', gap: 10, marginTop: 10, marginBottom: 6 },
   digit: { width: 58, height: 72, borderRadius: 18, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 6 },
   digitText: { color: '#3b1d80', fontSize: 40, fontWeight: '900' },
   invite: { backgroundColor: 'rgba(0,0,0,0.3)', borderRadius: 16, paddingHorizontal: 20, paddingVertical: 11, marginTop: 14, borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' },
   btnText: { color: '#fff', fontSize: 15, fontWeight: '800', textAlign: 'center' },
-  nameRow: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.card, borderRadius: 20, borderWidth: 1, borderColor: C.cardBorder, paddingLeft: 16, paddingRight: 8, paddingVertical: 6, marginBottom: 18 },
+  nameRow: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.card, borderRadius: 20, borderWidth: 1, borderColor: C.cardBorder, paddingLeft: 16, paddingRight: 8, paddingVertical: 2, marginBottom: 8 },
   nameLabel: { color: C.muted, fontSize: 13, fontWeight: '700' },
   nameInput: { flex: 1, color: '#fff', fontSize: 17, fontWeight: '800', paddingVertical: 8, textAlign: 'right', paddingRight: 8 },
   step: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 1, marginBottom: 10, marginLeft: 4, marginTop: 6 },
