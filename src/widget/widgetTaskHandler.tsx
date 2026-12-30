@@ -4,6 +4,7 @@ import { bumpOffset, getOffset, loadSettings, setWidgetStamp } from '../storage'
 import { loadAccess } from '../trial';
 import { setProFlag } from '../entitlement';
 import { loadCachedConfig } from '../remoteConfig';
+import { topUpNotifications } from '../scheduler';
 import { recentWords } from '../wordPicker';
 import { WordWidget } from './WordWidget';
 import { WheelWidget } from './WheelWidget';
@@ -38,4 +39,5 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
   const offset = await getOffset();
   props.renderWidget(<WordWidget words={recentWords(settings, new Date(), offset)} settings={settings} widthDp={props.widgetInfo.width} heightDp={props.widgetInfo.height} />);
   await setWidgetStamp();
+  await topUpNotifications(settings);
 }

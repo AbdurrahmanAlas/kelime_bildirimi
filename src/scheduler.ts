@@ -8,9 +8,10 @@ import { themeOf } from './theme';
 // iOS en fazla 64 bekleyen yerel bildirime izin verir; 60 tanesini planlıyoruz.
 // Android'de daha fazlası mümkün (5 dk sıklıkta gün boyu yetsin diye 150).
 // Uygulama her açıldığında ve ayar değiştiğinde liste yenilenir.
-const MAX = Platform.OS === 'android' ? 150 : 60;
-const CHANNEL = 'words_silent';
-const OLD_CHANNELS = ['words'];
+const MAX = Platform.OS === 'android' ? 300 : 60; // 5 dk sıklıkta yaklaşık 2 gün
+const LOW = 100; // bundan az kalınca arka planda yeniden doldurulur
+const CHANNEL = 'words_pop';
+const OLD_CHANNELS = ['words', 'words_silent'];
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -23,11 +24,12 @@ Notifications.setNotificationHandler({
 
 export async function ensureChannel() {
   if (Platform.OS !== 'android') return;
-  // Android kanal ayarları sonradan değişmez; eski (sesli) kanalı silip sessiz yenisini açıyoruz.
+  // Android kanal ayarları sonradan değişmez; eski kanalları silip yenisini açıyoruz.
+  // Yüksek önem: bildirim ekranın üstünden açılır; ses ve titreşim yok.
   for (const id of OLD_CHANNELS) await Notifications.deleteNotificationChannelAsync(id);
   await Notifications.setNotificationChannelAsync(CHANNEL, {
-    name: 'Kelimeler (sessiz)',
-    importance: Notifications.AndroidImportance.DEFAULT,
+    name: 'Kelimeler',
+    importance: Notifications.AndroidImportance.HIGH,
     sound: null,
     vibrationPattern: null,
     lightColor: '#FF7A59',
@@ -73,7 +75,7 @@ function wordContent(title: string, body: string, s: Settings) {
   const data = s.visibleCount > 0
     ? { maxVisible: s.visibleCount, timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 }
     : {};
-  return { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT };
+  return { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.HIGH };
 }
 
 /** Bildirim yeni açılınca ilk kelimeyi beklemeden hemen gösterir. */
@@ -110,6 +112,14 @@ async function doReschedule(s: Settings) {
   for (let i = 0; i < reqs.length; i += 10) {
     await Promise.all(reqs.slice(i, i + 10).map((r) => Notifications.scheduleNotificationAsync(r)));
   }
+}
+
+/** Uygulama açılmasa da kuyruk bitmesin: widget arka planda yenilenirken azaldıysa doldurur. */
+export async function topUpNotifications(s: Settings) {
+  if (!s.enabled) return;
+  try {
+    if ((await Notifications.getAllScheduledNotificationsAsync()).length < LOW) await rescheduleAll(s);
+  } catch {}
 }
 
 // Aynı anda yalnızca bir planlama çalışır. Çalışırken yeni istek gelirse, bitince en güncel

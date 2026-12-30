@@ -126,6 +126,16 @@ export function Content({ st, t, update, pro, onBuy, admin, onAdminChange }: Scr
               : 'Sınırsız: bildirimler sen silene kadar birikir.'}
           </Text>
         </View>
+        <View style={s.block}>
+          <Text style={s.label}>Bildirimde ne görünsün?</Text>
+          <Segmented
+            accent={t.accent}
+            value={st.showExamples ? 'both' : 'word'}
+            onChange={(v) => update({ showExamples: v === 'both' })}
+            options={[{ id: 'word', label: 'Sadece kelime' }, { id: 'both', label: 'Kelime + cümle' }]}
+          />
+          <Text style={s.hint}>Bildirim ekranın üstünden açılmıyorsa telefon ayarlarından Kelime Pop için "Kayan bildirim" iznini aç.</Text>
+        </View>
 
       </Card>
 

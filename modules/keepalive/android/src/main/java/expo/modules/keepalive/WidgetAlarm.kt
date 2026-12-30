@@ -5,6 +5,7 @@ import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import android.util.Log
 import java.util.Calendar
 
@@ -46,7 +47,12 @@ object WidgetAlarm {
         ctx, 4712, Intent(ctx, WidgetAlarmReceiver::class.java),
         PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
       )
-      am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, next, pi)
+      // Tam zamanlı alarm izni varsa (Android 12-13'te hazır gelir, pil kısıtlaması kaldırılınca da açılır) geciktirilmez
+      if (Build.VERSION.SDK_INT < 31 || am.canScheduleExactAlarms()) {
+        am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, next, pi)
+      } else {
+        am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, next, pi)
+      }
     } catch (e: Exception) {
       Log.e("KelimeWidgetAlarm", "schedule failed", e)
     }
