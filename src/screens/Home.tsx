@@ -53,6 +53,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
   const addWidget = async () => {
     await addWidgetToHome();
     setTimeout(loadWidgets, 1500);
+    setTimeout(loadWidgets, 6000);
   };
 
   const interval = st.intervalMin >= 60 ? `${st.intervalMin / 60} saat` : `${st.intervalMin} dk`;
