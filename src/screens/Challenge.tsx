@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { BackHandler, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, BackHandler, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { Lang, WORDS } from '../words';
@@ -24,7 +24,7 @@ const msgOf = (e: unknown) => (e instanceof Error ? e.message : 'Bir sorun oldu.
 
 /** Meydan okuma: oda kur, 4 haneli kodu söyle, aynı soruları aynı anda (ya da sonradan) çöz. */
 export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinCode?: string }) {
-  const { st, t, onBack, joinCode } = props;
+  const { st, t, onBack, joinCode, onRace } = props;
   const [me, setMe] = useState<Me | null>(null);
   const [code, setCode] = useState<string | null>(null);
   const [room, setRoom] = useState<Room | null>(null);
@@ -34,6 +34,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
   const [busy, setBusy] = useState(false);
   const [now, setNow] = useState(Date.now());
   const waiting = useRef(false); // lobide bekliyordum → başlayınca oyun kendiliğinden açılsın
+  const finished = useRef(false); // bu yarışı bitirdim: çıkarken sorma
   const [game, setGame] = useState<Game>('wheel');
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
   const [find, setFind] = useState<Lang>(PUZZLE_LANGS.includes(st.langs[0]) ? st.langs[0] : 'en');
@@ -67,6 +68,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
 
   const begin = () => {
     if (!me || !code) return;
+    finished.current = false;
     waiting.current = false;
     setPlaying(true);
     void updatePlayer(code, me.pid, { b: 1 }).catch(() => {});
@@ -103,10 +105,20 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
     else setNote('Takma adını yaz, sonra "Gir"e bas.');
   }, [me]);
 
+  // Yarış sürerken geri tuşu / kaydırma / ✕ ile kendiliğinden çıkılmaz: önce sorulur
+  const exitGame = () => {
+    if (finished.current) return setPlaying(false);
+    Alert.alert('Yarıştan çıkılsın mı?', 'Çıkarsan bu yarışa geri dönemezsin.', [
+      { text: 'Oyuna devam', style: 'cancel' },
+      { text: 'Çık', style: 'destructive', onPress: () => setPlaying(false) },
+    ]);
+  };
+  useEffect(() => { onRace?.(playing); return () => onRace?.(false); }, [playing]);
+
   // Telefonun geri tuşu: oyundan odaya, odadan giriş ekranına, oradan Öğren'e döner
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
-      if (playing) setPlaying(false);
+      if (playing) exitGame();
       else if (code) leave();
       else onBack();
       return true;
@@ -127,9 +139,10 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
       others: others.map(([, p]) => ({ color: colorOf(p.k), marks: p.m ?? '' })),
       onMarks: (m) => { void updatePlayer(code, me.pid, { m }).catch(() => {}); },
       onDone: ({ score, right, total, ms }) => {
+        finished.current = true;
         void updatePlayer(code, me.pid, { d: 1, s: score, r: right, o: total, ms }).catch((e) => setNote(msgOf(e)));
       },
-      onExit: () => setPlaying(false),
+      onExit: exitGame,
     };
     const Game_ = ch.g === 'wheel' ? WheelGame : ch.g === 'puzzle' ? PuzzleGame : ch.g === 'match' ? MatchGame : Quiz;
     return (

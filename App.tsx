@@ -70,6 +70,7 @@ function Main() {
   useEffect(() => { setVoiceOverrides(st.voices); }, [st.voices]);
   useEffect(() => { widgetAlarmSet(st.widgetIntervalMin ?? st.intervalMin); }, [st.widgetIntervalMin, st.intervalMin]);
   const [ready, setReady] = useState(false);
+  const [racing, setRacing] = useState(false);
   const [tab, setTabRaw] = useState<Tab>('learn');
   const [sub, setSub] = useState<'content' | 'look' | 'more'>('content');
   // İçerik ve Görünüm artık Ayarlar sekmesinin içinde; eski yönlendirmeler buraya düşer
@@ -257,7 +258,7 @@ function Main() {
         <Animated.View style={{ opacity: pageAnim, transform: [{ translateX: pageAnim.interpolate({ inputRange: [0, 1], outputRange: [28, 0] }) }] }}>
         {tab === 'home' && <Home {...props} count={count} goTo={setTab} lowPower={lowPower} />}
         {tab === 'words' && <Library {...props} />}
-        {tab === 'learn' && <Learn {...props} />}
+        {tab === 'learn' && <Learn {...props} onRace={setRacing} />}
         {tab === 'journey' && <Journey {...props} />}
         {tab === 'more' && (
           <>
@@ -269,7 +270,7 @@ function Main() {
         </Animated.View>
       </ScrollView>
 
-      <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
+      {!racing && <View pointerEvents="box-none" style={[s.tabWrap, { bottom: Math.max(insets.bottom, 8) + 8 }]}>
         <View style={s.tabBar}>
           {TABS.map((x) => {
             const on = tab === x.id;
@@ -278,7 +279,7 @@ function Main() {
             );
           })}
         </View>
-      </View>
+      </View>}
     </LinearGradient>
   );
 }
