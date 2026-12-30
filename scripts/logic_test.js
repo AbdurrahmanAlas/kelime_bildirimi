@@ -422,7 +422,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(wh.wheelStars(26, 26) === 3 && wh.wheelStars(10, 26) === 1 && wh.wheelStars(2, 26) === 0, 'çark yıldızları');
     ok(wh.wheelXp(26, 26, false) === 26 * 3 + 35 && wh.wheelXp(5, 26, true) === 15 + 15 + 20, 'çark XP');
     const ws = await wh.saveWheel({ correct: 20, daily: false });
-    ok(ws.today === 1 && wh.wheelLeft(ws, false) === 1 && wh.wheelLeft(ws, true) === 99, 'çark günlük hak');
+    ok(ws.today === 1 && wh.wheelLeft(ws, false) === 2 && wh.wheelLeft(ws, true) === 99, 'çark günlük hak');
   }
 
   // ---- meydan okuma

@@ -56,4 +56,4 @@ Her kelimeyi dinle, telaffuzunu öğren. İstersen oyunlarda otomatik okusun.
 - Hedef kitle: 13 yaş ve üzeri.
 - Veri güvenliği formu: "Reklam kimliği" (cihaz veya diğer kimlikler) toplanıyor ve reklam amacıyla paylaşılıyor olarak işaretle. Başka veri toplanmıyor.
 - Uygulama içeriği → "Reklamlar içeriyor": Evet.
-- Uygulama içi ürünler: "Kelime Pro": tek seferlik "Ömür boyu" ve isteğe bağlı yıllık abonelik; tüm seviyeler + günlük konuşma + reklamsız. Ücretsiz paket: A1'den 150 ve A2'den 100 kelime (250 kelime), günlük oyun hakları (2 çark, 3 bulmaca, 5 quiz turu), reklamlı.
+- Uygulama içi ürünler: "Kelime Pro": tek seferlik "Ömür boyu" ve isteğe bağlı yıllık abonelik; tüm seviyeler + günlük konuşma + reklamsız. Ücretsiz paket: A1'den 150 ve A2'den 100 kelime (250 kelime), günlük oyun hakları (3 çark, 3 bulmaca, 5 quiz turu), reklamlı.

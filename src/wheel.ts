@@ -14,7 +14,7 @@ export const wheelSecOf = (x: string | number): number => {
   if (n >= 3 && n <= 15) return n;
   return [6, 4, 3][n] ?? WHEEL_SEC_DEFAULT;
 };
-export const WHEEL_LEVELS_FREE_PER_DAY = 2;
+export const WHEEL_LEVELS_FREE_PER_DAY = 3;
 const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const TR = 'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ';
 const AR = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
