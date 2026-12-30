@@ -59,7 +59,7 @@ export const DEFAULTS: Settings = {
   widgetLevels: ['A1', 'A2'],
   theme: 'sunset',
   enabled: false,
-  visibleCount: 2,
+  visibleCount: 3,
   levelLimit: 0,
   widgetVisibleCount: 1,
   fontScale: 0.9,
