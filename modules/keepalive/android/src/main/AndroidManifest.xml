@@ -12,5 +12,8 @@
     <receiver
       android:name="expo.modules.keepalive.WidgetAlarmReceiver"
       android:exported="false" />
+    <receiver
+      android:name="expo.modules.keepalive.PinnedReceiver"
+      android:exported="false" />
   </application>
 </manifest>

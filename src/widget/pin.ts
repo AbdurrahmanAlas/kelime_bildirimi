@@ -1,10 +1,9 @@
 import { Alert, Linking } from 'react-native';
-import { getWidgetInfo, requestPinWidget } from 'react-native-android-widget';
+import { requestPinWidget } from 'react-native-android-widget';
+import { pinWidgetNative, pinnedWidgetCount } from '../../modules/keepalive';
 
 type Name = 'WordWidget' | 'WheelWidget';
-const WAIT_MS = 6000;
-const count = async (widgetName: Name) => { try { return (await getWidgetInfo(widgetName)).length; } catch { return 0; } };
-
+const WAIT_MS = 10000;
 export function showWidgetHelp(widgetName: Name = 'WordWidget') {
   Alert.alert(
     'Widget eklenmedi mi?',
@@ -14,16 +13,14 @@ export function showWidgetHelp(widgetName: Name = 'WordWidget') {
   );
 }
 
-/** Telefonun "widget ekle" penceresini açar; açılmaz ya da widget eklenmezse elle ekleme adımlarını gösterir. */
+/** Telefonun "widget ekle" penceresini açar; açılmaz ya da onay gelmezse elle ekleme adımlarını gösterir. */
 export async function addWidgetToHome(widgetName: Name = 'WordWidget'): Promise<void> {
-  const before = await count(widgetName);
-  let ok = false;
-  try {
-    ok = await requestPinWidget({ widgetName });
-  } catch {
-    ok = false;
+  const before = pinnedWidgetCount(widgetName);
+  let ok = pinWidgetNative(widgetName);
+  if (!ok) {
+    try { ok = await requestPinWidget({ widgetName }); } catch { ok = false; }
   }
   if (!ok) return showWidgetHelp(widgetName);
-  // Bazı telefonlar (Xiaomi gibi) "tamam" deyip hiçbir şey yapmaz: biraz sonra gerçekten eklendi mi diye bak.
-  setTimeout(() => { void count(widgetName).then((n) => { if (n <= before) showWidgetHelp(widgetName); }); }, WAIT_MS);
+  // Bazı telefonlar "tamam" deyip hiçbir şey yapmaz: onay gelmediyse yardımı göster.
+  setTimeout(() => { if (pinnedWidgetCount(widgetName) <= before) showWidgetHelp(widgetName); }, WAIT_MS);
 }

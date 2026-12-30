@@ -1,9 +1,10 @@
 import { allowedLevels, freeTotal } from '../entitlement';
 import { openBatterySaverSettings, openBatterySettings } from '../battery';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
+import { Alert, Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { addWidgetToHome, showWidgetHelp } from '../widget/pin';
+import { pinnedWidgetCount } from '../../modules/keepalive';
 import { AdBanner, RewardCard } from '../ads';
 import { useTrialLeft } from '../trial';
 import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx, emojiPrefix } from '../words';
@@ -39,7 +40,18 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
   }, [w?.en, anim]);
 
   const [hideSaver, setHideSaver] = useState(false);
-  const addWidget = () => { void addWidgetToHome(); };
+  const [widgets, setWidgets] = useState(() => pinnedWidgetCount('WordWidget'));
+  const loadWidgets = useCallback(() => setWidgets(pinnedWidgetCount('WordWidget')), []);
+  useEffect(() => {
+    loadWidgets();
+    const timer = setInterval(loadWidgets, 2000); // onay, pencere kapandıktan sonra gelir
+    const sub = AppState.addEventListener('change', (a) => a === 'active' && loadWidgets());
+    return () => { clearInterval(timer); sub.remove(); };
+  }, [loadWidgets]);
+  const addWidget = () => {
+    if (!widgets) return void addWidgetToHome();
+    Alert.alert('Widget zaten eklendi ✅', 'Ana ekranda bir tane daha olsun mu?', [{ text: 'Vazgeç', style: 'cancel' }, { text: 'Bir tane daha', onPress: () => { void addWidgetToHome(); } }]);
+  };
 
   const interval = st.intervalMin >= 60 ? `${st.intervalMin / 60} saat` : `${st.intervalMin} dk`;
   const summary = [
@@ -94,11 +106,11 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
             <View style={h.rowBetween}>
               <View style={{ flex: 1, paddingRight: 12 }}>
                 <Text style={h.rowTitle}>Widget</Text>
-                <Text style={h.rowHint}>Ana ekranda büyük kelime kartı</Text>
+                <Text style={[h.rowHint, widgets > 0 && { color: '#4ade80', fontWeight: '800' }]}>{widgets > 0 ? `✅ ${widgets} widget eklendi` : 'Ana ekranda büyük kelime kartı'}</Text>
                 <Text style={[h.rowHint, { color: t.accent, fontWeight: '800' }]} onPress={() => showWidgetHelp()}>Ekranda görünmüyor mu? ›</Text>
               </View>
-              <Pressable style={[h.smallBtn, { backgroundColor: t.accent }]} onPress={addWidget}>
-                <Text style={h.smallBtnText}>Ekle</Text>
+              <Pressable style={[h.smallBtn, { backgroundColor: widgets > 0 ? 'rgba(255,255,255,0.14)' : t.accent }]} onPress={addWidget}>
+                <Text style={h.smallBtnText}>{widgets > 0 ? 'Bir tane daha' : 'Ekle'}</Text>
               </Pressable>
             </View>
             <View style={h.divider} />

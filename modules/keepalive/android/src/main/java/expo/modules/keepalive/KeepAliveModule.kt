@@ -13,5 +13,15 @@ class KeepAliveModule : Module() {
       WidgetAlarm.schedule(ctx, intervalMin)
       true
     }
+
+    Function("pinWidget") { name: String ->
+      val ctx = appContext.reactContext ?: return@Function false
+      Pinned.request(ctx, name)
+    }
+
+    Function("pinnedWidgetCount") { name: String ->
+      val ctx = appContext.reactContext ?: return@Function 0
+      Pinned.count(ctx, name)
+    }
   }
 }
