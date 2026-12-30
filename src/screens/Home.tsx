@@ -2,9 +2,8 @@ import { allowedLevels, freeTotal } from '../entitlement';
 import { openBatterySaverSettings, openBatterySettings } from '../battery';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
-import { getWidgetInfo } from 'react-native-android-widget';
 import { LinearGradient } from 'expo-linear-gradient';
-import { addWidgetToHome } from '../widget/pin';
+import { addWidgetToHome, widgetCountOnHome } from '../widget/pin';
 import { AdBanner, RewardCard } from '../ads';
 import { useTrialLeft } from '../trial';
 import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx, emojiPrefix } from '../words';
@@ -43,7 +42,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
   const [widgetCount, setWidgetCount] = useState(0);
   const loadWidgets = useCallback(async () => {
     if (Platform.OS !== 'android') return;
-    try { setWidgetCount((await getWidgetInfo('WordWidget')).length); } catch { setWidgetCount(0); }
+    setWidgetCount(await widgetCountOnHome());
   }, []);
   useEffect(() => {
     loadWidgets();

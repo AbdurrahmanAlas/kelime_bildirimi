@@ -14,7 +14,7 @@ import java.util.Calendar
  */
 class WidgetAlarmReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent?) {
-    KeepAliveService.refreshWidgets(context)
+    Widgets.refresh(context)
     WidgetAlarm.rescheduleFromPrefs(context)
   }
 }

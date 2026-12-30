@@ -6,7 +6,6 @@ import { LANGS, Lang, WORDS } from '../words';
 import { listVoices, speak } from '../speech';
 import { freeTotal, getFree } from '../entitlement';
 import { AdminFreeCount } from '../AdminFreeCount';
-import { keepAliveIsOn, keepAliveOpenNotificationSettings, keepAliveSet, keepAliveSupported } from '../../modules/keepalive';
 import { openAutoStartSettings, openBatterySaverSettings, openBatterySettings } from '../battery';
 import { Card, Chip, Row, ScreenHeader, Stepper } from '../ui';
 import { ScreenProps } from './types';
@@ -57,8 +56,6 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
   const realPro = pro && trialLeft === 0;
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [taps, setTaps] = useState(0);
-  const [keepOn, setKeepOn] = useState(keepAliveIsOn());
-  const toggleKeep = (v: boolean) => { const ok = keepAliveSet(v); setKeepOn(ok ? v : keepAliveIsOn()); };
 
   const [code, setCode] = useState('');
   const submitCode = () => {
@@ -129,25 +126,6 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
         ))}
       </Card>
 
-      {keepAliveSupported && (
-        <Card icon="shield-checkmark" title="Kesintisiz mod"
-          hint="Widget ya da bildirim sık sık duruyorsa aç. Telefonda küçük, sessiz bir 'Kelime Pop çalışıyor' bildirimi görünür; uygulama arka planda kapanmaz. Pili biraz daha fazla kullanır.">
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-            <Text style={s.statusText}>{keepOn ? 'Açık' : 'Kapalı'}</Text>
-            <Switch value={keepOn} onValueChange={toggleKeep} trackColor={{ true: t.accent }} />
-          </View>
-          {keepOn && (
-            <>
-              <Text style={[s.small, { marginTop: 10 }]}>Bildirimi görmek istemiyorsan: aşağıdaki düğmeye dokun, açılan ekranda bildirimi kapat. Bildirim gizlenir, kesintisiz mod çalışmaya devam eder.</Text>
-              <View style={s.btnRow}>
-                <Pressable style={s.btnGhost} onPress={() => keepAliveOpenNotificationSettings()}>
-                  <Text style={s.btnGhostText}>Bildirimi gizle</Text>
-                </Pressable>
-              </View>
-            </>
-          )}
-        </Card>
-      )}
       <Card icon="speedometer" title="Widget durursa: 3 ayar"
         hint="Telefon pil tasarrufunda uygulamayı kapatınca widget ve bildirim durabilir. Android bu ayarları uygulamanın yerine yapmaya izin vermez, ama her biri tek dokunuşla açılır. Üçünü bir kez yapman yeter.">
         <Text style={s.small}>1. Otomatik başlat: Kelime Pop için aç.{'\n'}2. Pil: Kelime Pop için "Kısıtlama yok" seç.{'\n'}3. Pil tasarrufu: mümkünse kapalı tut.{'\n'}Ayrıca son uygulamalar ekranında Kelime Pop kartını basılı tutup kilitle.</Text>

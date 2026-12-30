@@ -15,7 +15,7 @@ let music: AudioPlayer | null = null;
 let ready = false;
 let wantMusic = false;
 
-// Uygulama arka plandayken hiçbir ses çıkmaz (Kesintisiz mod açıkken JS çalışmaya devam eder).
+// Uygulama arka plandayken hiçbir ses çıkmaz (JS arka planda bir süre daha çalışabilir).
 const hidden = () => AppState.currentState === 'background';
 AppState.addEventListener('change', (a) => {
   try {

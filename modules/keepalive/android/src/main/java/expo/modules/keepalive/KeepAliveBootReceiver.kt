@@ -4,11 +4,10 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 
-/** Telefon açılınca, kesintisiz mod açıksa servisi yeniden başlatır. */
+/** Telefon açılınca ya da uygulama güncellenince widget alarmını yeniden kurar. */
 class KeepAliveBootReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent?) {
-    KeepAliveService.startIfEnabled(context)
     WidgetAlarm.rescheduleFromPrefs(context)
-    KeepAliveService.refreshWidgets(context)
+    Widgets.refresh(context)
   }
 }
