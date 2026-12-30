@@ -352,6 +352,13 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(n.every(([, en, tr]) => en >= 10 && tr >= 10), `resimli çark her seviyede kuruluyor (${n.map((x) => x.join(':')).join(' ')})`);
   }
 
+  // ---- puan isteme kuralı
+  {
+    const rv = load(ROOT + '/src/review.ts');
+    const day = 24 * 3600 * 1000, now = 1000 * day;
+    ok(rv.shouldAsk({ games: 8, first: now - 3 * day, asked: 0 }, now) && !rv.shouldAsk({ games: 7, first: now - 3 * day, asked: 0 }, now) && !rv.shouldAsk({ games: 20, first: now - day, asked: 0 }, now) && !rv.shouldAsk({ games: 20, first: 0, asked: now - 10 * day }, now), 'puan penceresi: 8 oyun, 2 gün, 90 günde bir');
+  }
+
   // ---- bölüm haritası
   {
     const mp = load(ROOT + '/src/wheelMap.ts'), wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts');

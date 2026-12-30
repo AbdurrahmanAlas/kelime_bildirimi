@@ -5,6 +5,7 @@ import { ADMIN_ENABLED } from './admin';
 import mobileAds, { AdEventType, AdsConsent, BannerAd, BannerAdSize, InterstitialAd, RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
 import { ADMOB_BANNER_ID, ADMOB_INTERSTITIAL_ID, ADMOB_REWARDED_ID, OPEN_ALL, USE_TEST_ADS } from './config';
 import { C } from './theme';
+import { noteGameForReview } from './review';
 import { HOUR, MAX_HOURS, REWARD_HOURS, grantTrial, useTrialLeft } from './trial';
 
 let initPromise: Promise<boolean> | null = null;
@@ -138,6 +139,7 @@ function preloadInterstitial() {
 
 /** Bir oyun/tur bitince çağır: sayacı artırır ve uygunsa sonraki reklamı arka planda yükler. */
 export async function noteGameDone(pro: boolean) {
+  void noteGameForReview(); // Pro olsun olmasın: ara sıra Play puan penceresi
   if (pro && !DEMO_ADS) return;
   await loadFirstSeen();
   gamesSince++;

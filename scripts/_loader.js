@@ -9,6 +9,7 @@ const anyProxy = () => new Proxy(function () {}, { get: (_, k) => (k === '__esMo
 const stubs = {
   'react-native': anyProxy(),
   'expo-notifications': anyProxy(),
+  'expo-store-review': anyProxy(),
   '@react-native-async-storage/async-storage': {
     __esModule: true,
     default: {

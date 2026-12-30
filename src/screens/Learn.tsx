@@ -15,6 +15,7 @@ import { MatchGame } from './Match';
 import { ListenGame } from './Listen';
 import { TabooGame } from './Taboo';
 import { ChallengeScreen } from './Challenge';
+import { Mistakes, loadMistakes } from './Mistakes';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
@@ -34,7 +35,11 @@ export function Learn(props: ScreenProps) {
   const [joinCode, setJoinCode] = useState<string | undefined>();
   const [entry, setEntry] = useState('');
   const [playing, setPlaying] = useState(false);
+  const [mistakes, setMistakes] = useState(false);
+  const [wrongCount, setWrongCount] = useState(0);
+  useEffect(() => { void loadMistakes('en', 'tr').then((l) => setWrongCount(l.length)); }, [mistakes, playing, mode]);
   if (duel) return <ChallengeScreen {...props} joinCode={joinCode} onBack={() => { setDuel(false); setJoinCode(undefined); }} />;
+  if (mistakes) return <Mistakes {...props} onBack={() => setMistakes(false)} />;
   return (
     <>
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
@@ -54,6 +59,12 @@ export function Learn(props: ScreenProps) {
             </Pressable>
           ))}
         </View>
+      )}
+      {!playing && wrongCount > 0 && (
+        <Pressable onPress={() => setMistakes(true)} style={ds.mistakes}>
+          <Text style={ds.joinText}>🌱 Yanlışlarım · {wrongCount} kelime</Text>
+          <Text style={ds.joinText}>Tekrar et ›</Text>
+        </Pressable>
       )}
       {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'taboo' ? <TabooGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
     </>
@@ -94,6 +105,7 @@ function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }
   );
 }
 const ds = StyleSheet.create({
+  mistakes: { flexDirection: 'row', justifyContent: 'space-between', backgroundColor: C.card, borderRadius: 16, borderWidth: 1, borderColor: '#4ade80', paddingHorizontal: 16, paddingVertical: 11, marginBottom: 10 },
   joinRow: { flexDirection: 'row', gap: 8, marginBottom: 10 },
   joinInput: { flex: 1, color: '#fff', fontSize: 17, fontWeight: '800', backgroundColor: C.card, borderRadius: 16, borderWidth: 1, borderColor: C.cardBorder, paddingHorizontal: 14, paddingVertical: 10 },
   joinBtn: { borderRadius: 16, paddingHorizontal: 18, alignItems: 'center', justifyContent: 'center' },
