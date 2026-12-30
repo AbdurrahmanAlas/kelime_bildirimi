@@ -31,8 +31,8 @@ import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
 
 const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap; color: string }[] = [
-  { id: 'home', label: 'Bugün', icon: 'sunny', color: '#fbbf24' },
   { id: 'learn', label: 'Öğren', icon: 'game-controller', color: '#34d399' },
+  { id: 'home', label: 'Bugün', icon: 'sunny', color: '#fbbf24' },
   { id: 'words', label: 'Kelimeler', icon: 'library', color: '#60a5fa' },
   { id: 'journey', label: 'Yolculuk', icon: 'rocket', color: '#c084fc' },
   { id: 'more', label: 'Ayarlar', icon: 'settings', color: '#fb923c' },
@@ -69,7 +69,7 @@ function Main() {
   useEffect(() => { setVoiceOverrides(st.voices); }, [st.voices]);
   useEffect(() => { widgetAlarmSet(st.widgetIntervalMin ?? st.intervalMin); }, [st.widgetIntervalMin, st.intervalMin]);
   const [ready, setReady] = useState(false);
-  const [tab, setTabRaw] = useState<Tab>('home');
+  const [tab, setTabRaw] = useState<Tab>('learn');
   const [sub, setSub] = useState<'content' | 'look' | 'more'>('content');
   // İçerik ve Görünüm artık Ayarlar sekmesinin içinde; eski yönlendirmeler buraya düşer
   const setTab = useCallback((x: Tab) => {
