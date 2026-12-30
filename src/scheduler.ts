@@ -67,6 +67,27 @@ export function formatWord(w: Word, s: Settings) {
   return { title, body };
 }
 
+function wordContent(title: string, body: string, s: Settings) {
+  // Android: bildirim, (kelime sayısı × sıklık) süre sonra kendiliğinden silinir.
+  // Böylece ekranda hep son N kelime kalır, eskiler döngü halinde kaybolur.
+  const data = s.visibleCount > 0
+    ? { maxVisible: s.visibleCount, timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 }
+    : {};
+  return { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT };
+}
+
+/** Bildirim yeni açılınca ilk kelimeyi beklemeden hemen gösterir. */
+export async function showNow(s: Settings) {
+  if (!s.enabled || s.langs.length < 2) return;
+  try {
+    await ensureChannel();
+    const w = wordAt(new Date(), s);
+    if (!w) return;
+    const { title, body } = formatWord(w, s);
+    await Notifications.scheduleNotificationAsync({ content: wordContent(title, body, s), trigger: { channelId: CHANNEL } });
+  } catch {}
+}
+
 async function doReschedule(s: Settings) {
   // Seri hatırlatmaları ('streak-' ile başlar) ayrı yönetilir; onlara dokunulmaz
   for (const n of await Notifications.getAllScheduledNotificationsAsync()) {
@@ -80,13 +101,8 @@ async function doReschedule(s: Settings) {
     const w = wordAt(date, s);
     if (!w) break;
     const { title, body } = formatWord(w, s);
-    // Android: bildirim, (kelime sayısı × sıklık) süre sonra kendiliğinden silinir.
-    // Böylece ekranda hep son N kelime kalır, eskiler döngü halinde kaybolur.
-    const data = s.visibleCount > 0
-      ? { maxVisible: s.visibleCount, timeoutAfterMs: s.visibleCount * s.intervalMin * 60000 }
-      : {};
     reqs.push({
-      content: { title, body, data, color: themeOf(s.theme).accent, autoDismiss: false, sound: false, priority: Notifications.AndroidNotificationPriority.DEFAULT },
+      content: wordContent(title, body, s),
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: CHANNEL },
     });
   }

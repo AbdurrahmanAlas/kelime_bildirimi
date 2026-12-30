@@ -6,8 +6,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { DEFAULTS, Settings, getWidgetStamp, loadSettings, saveSettings } from './src/storage';
 import {
-  ensurePermission, needsReschedule, permissionGranted, rescheduleAll, scheduledCount, sendTest,
-} from './src/scheduler';
+  ensurePermission, needsReschedule, permissionGranted, rescheduleAll, scheduledCount, sendTest, showNow } from './src/scheduler';
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
 import { Backdrop } from './src/Backdrop';
@@ -136,7 +135,13 @@ function Main() {
       setProFlag(p);
       setPro(p);
       await loadCachedConfig();
-      const v = await loadSettings();
+      let v = await loadSettings();
+      // Ayar "açık" ama izin yok (ör. silip yeniden yükleyince eski ayar geri geldi): izni hemen iste.
+      let firstNow = false;
+      if (v.enabled && v.onboarded && !(await permissionGranted())) {
+        if (await ensurePermission()) firstNow = true;
+        else { v = { ...v, enabled: false }; await saveSettings(v); }
+      }
       stRef.current = v;
       setSt(v);
       setReady(true);
@@ -146,6 +151,7 @@ function Main() {
       setProgressListener(() => { scheduleStreakReminders(stRef.current); });
       await refreshWidgets(v);
       await rescheduleAll(v);
+      if (firstNow) await showNow(v);
       await refreshStatus();
       // Yöneticinin uzaktan belirlediği ücretsiz kelime sayısı (en fazla 6 saatte bir indirilir)
       applyRemote();
@@ -178,6 +184,7 @@ function Main() {
 
   const update = useCallback(async (patch: Partial<Settings>) => {
     let denied = false;
+    const hadPermission = patch.enabled ? await permissionGranted() : true;
     if (patch.enabled && !(await ensurePermission())) {
       denied = true;
       Alert.alert('İzin gerekli', 'Bildirimleri telefon ayarlarından açmalısın.', [
@@ -192,6 +199,8 @@ function Main() {
     // Widget hemen güncellenir; yavaş olan bildirim planlaması arkasından, hata verse bile widget etkilenmez.
     await refreshWidgets(next);
     if (needsReschedule(before, next)) await rescheduleAll(next);
+    // Bildirim yeni açıldıysa (ya da izin yeni verildiyse) ilk kelime hemen gelir
+    if (patch.enabled && !denied && (!before.enabled || !hadPermission)) await showNow(next);
     if (patch.streakReminder !== undefined || patch.reminderHour !== undefined || patch.enabled) await scheduleStreakReminders(next);
     await refreshStatus();
   }, [refreshStatus]);

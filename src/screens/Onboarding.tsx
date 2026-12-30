@@ -38,7 +38,7 @@ export function Onboarding({ st, t, update, pro, onBuy, onDone }: ScreenProps & 
   useEffect(() => {
     if (step === last && !autoEnabled.current) {
       autoEnabled.current = true;
-      if (!st.enabled) update({ enabled: true });
+      update({ enabled: true });
     }
   }, [step]);
 
