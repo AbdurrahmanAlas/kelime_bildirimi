@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import data from '../data/taboo.json';
+import { freshFirst, markSeen } from './recent';
 
 // "Yasak Kelime": anlatan kişi, karttaki yasak sözleri kullanmadan kelimeyi takımına anlattırır. Tek telefon, iki takım.
 export type TLang = 'tr' | 'en';
@@ -17,8 +18,11 @@ export const cardOf = (c: Raw, wordLang: TLang, banLang: TLang): TabooCard => ({
 export function shuffledDeck(rnd: () => number = Math.random): number[] {
   const a = CARDS.map((_, i) => i);
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  return a;
+  return rnd === Math.random ? freshFirst(a, tabooKey) : a;
 }
+const tabooKey = (i: number) => 't:' + CARDS[i][0];
+/** Ekranda açılan kart: sonraki maçlarda en sona kalır. */
+export const seenCard = (i: number) => markSeen([tabooKey(i)]);
 
 export const PASS_LIMIT = 3;
 export type Mark = 'ok' | 'ban' | 'pass';

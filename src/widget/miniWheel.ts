@@ -3,6 +3,7 @@ import { Settings, clueFor } from '../storage';
 import { Lang } from '../words';
 import { alphabetFor, buildWheel, picturePool } from '../wheel';
 import { levelPool, updateWeak } from '../quiz';
+import { loadRecent } from '../recent';
 import { PUZZLE_LANGS } from '../puzzle';
 
 // Mini çark widget'ı: ana ekranda tek soru, 3 şık. Durum AsyncStorage'da tutulur (widget arka planda çalışır).
@@ -25,6 +26,7 @@ function langsFor(st: Settings): { find: Lang; clue: Lang } {
 
 /** Yeni soru üretir: gerçek çarktaki gibi harf sırasıyla ilerler; tur bitince harfler sıfırlanır. */
 export async function nextQuestion(st: Settings, pro: boolean): Promise<MiniState> {
+  await loadRecent();
   const prev = await loadMini();
   const { find, clue } = langsFor(st);
   const { pool } = levelPool('ALL', pro, find, clue);

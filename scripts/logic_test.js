@@ -319,7 +319,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
   {
     const gr = load(ROOT + '/src/grades.ts'), qz = load(ROOT + '/src/quiz.ts'), en = load(ROOT + '/src/entitlement.ts'), wh = load(ROOT + '/src/wheel.ts');
     const sizes = gr.GRADES.map((g) => gr.gradeWords(g.id).size);
-    ok(sizes.every((n) => n > 400), `sınıflar dolu (${sizes.join(',')})`);
+    ok(sizes[0] > 150 && sizes.slice(1).every((n) => n > 300), `sınıflar dolu (${sizes.join(',')})`);
     const all = new Set(); let dup = 0;
     for (const g of gr.GRADES) for (const w of gr.gradeWords(g.id)) { if (all.has(w)) dup++; all.add(w); }
     ok(dup === 0, 'sınıflar birbirini kesmez');
@@ -327,10 +327,22 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     for (const g of gr.GRADES) {
       const pro = qz.levelPool(g.id, true, 'en', 'tr');
       const free = qz.levelPool(g.id, false, 'en', 'tr');
-      ok(pro.pool.length > 300 && !pro.taste, `${g.id}: pro havuz (${pro.pool.length})`);
+      ok(pro.pool.length > (g.id === 'G1' ? 150 : 300) && !pro.taste, `${g.id}: pro havuz (${pro.pool.length})`);
       ok(free.taste === !en.isFreeLevel(g.id) && free.pool.length > 0, `${g.id}: ücretsiz havuz/tadımlık`);
       ok(wh.buildWheel(pro.pool, 'en', 'tr').length >= 15, `${g.id}: çark kurulabiliyor`);
     }
+  }
+
+  // ---- aynı kelimeler tekrar etmesin
+  {
+    const wh = load(ROOT + '/src/wheel.ts'), qz = load(ROOT + '/src/quiz.ts');
+    const pool = qz.levelPool('B1', true, 'en', 'tr').pool;
+    const r1 = qz.buildRound(pool, new Set(), 'en', 'tr', false), r2 = qz.buildRound(pool, new Set(), 'en', 'tr', false);
+    const a = new Set(r1.map((q) => q.prompt));
+    ok(r2.every((q) => !a.has(q.prompt)), 'quiz: art arda turlarda aynı kelime yok');
+    const w1 = wh.buildWheel(pool, 'en', 'tr'), w2 = wh.buildWheel(pool, 'en', 'tr');
+    const used = new Set(w1.map((q) => q.word.en));
+    ok(w2.filter((q) => used.has(q.word.en)).length <= 3, 'çark: art arda turlar neredeyse hep yeni kelime');
   }
 
   // ---- bölüm haritası

@@ -7,7 +7,7 @@ import { ScreenProps } from './types';
 import { GameHero } from '../gameUi';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { playSfx, startMusic, stopMusic } from '../sfx';
-import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, loadTabooMusic, saveTabooMusic, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
+import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, loadTabooMusic, saveTabooMusic, seenCard, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
 
 type Phase = 'menu' | 'ready' | 'count' | 'play' | 'turn' | 'end';
 const TEAM_COLORS: [string, string][] = [['#2563eb', '#06b6d4'], ['#db2777', '#f97316']];
@@ -71,6 +71,9 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
   const left = stats ? tabooLeft(stats, pro) : 0;
   const passLeft = PASS_LIMIT - marks.filter((x) => x.m === 'pass').length;
   const card = () => cardOf(CARDS[deck.current[pos % deck.current.length]], wordLang, banLang);
+
+  // Oynanırken ekrana gelen her kart "görüldü" sayılır
+  useEffect(() => { if (phase === 'play' && deck.current.length) seenCard(deck.current[pos % deck.current.length]); }, [phase, pos]);
 
   const startMatch = async () => {
     if (!stats || left <= 0) return;

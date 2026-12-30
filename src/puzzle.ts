@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PLevel } from './grades';
 import { Lang, Level, Word, tx, txs } from './words';
 import { levelPool } from './quiz';
+import { freshFirst, markSeen } from './recent';
 
 // Kelime bulmaca: harf ızgarasında gizlenmiş kelimeleri bul. İpucu başka dilde (ör. Türkçe), aranan kelime öğrendiğin dilde.
 export type Dir = [number, number];
@@ -56,8 +57,9 @@ export function chooseWords(pool: Word[], find: Lang, clueLang: Lang, d: Diff, r
     const n = norm(a, find).length;
     return n >= (find === 'ar' ? Math.max(3, d.minLen - 1) : d.minLen) && n <= Math.min(d.maxLen, d.size) && !!tx(w, clueLang);
   });
-  const arr = cand.slice();
+  let arr = cand.slice();
   for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
+  if (rnd === Math.random) arr = freshFirst(arr, (w) => w.en);
   const out: Word[] = [];
   const texts: string[] = [];
   for (const w of arr) {
@@ -100,6 +102,7 @@ export function generate(pool: Word[], find: Lang, clueLang: Lang, diff: Diff['i
     // boş yerleri, kelimelerdeki harflerden doldur (doğal görünür)
     const letters = placed.map((p) => p.text).join('').split('');
     for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (!g[r][c]) g[r][c] = letters[Math.floor(rnd() * letters.length)];
+    if (rnd === Math.random) markSeen(placed.map((p) => p.word.en));
     return { size: n, grid: g, words: placed, find, clueLang, diff, level };
   }
   return null;

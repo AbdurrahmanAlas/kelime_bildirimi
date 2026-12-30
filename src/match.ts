@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PLevel } from './grades';
 import { Lang, Level, Word, tx, txs } from './words';
+import { freshFirst, markSeen } from './recent';
 
 // Eşleştir: her turda 6 kelime ve 6 anlam karışık dizilir, çiftleri bul. 3 tur.
 export type MatchPair = { id: string; word: Word; a: string; c: string };
@@ -20,7 +21,7 @@ export function buildMatch(pool: Word[], find: Lang, clueLang: Lang, rnd: () => 
   }
   const out: MatchRound[] = [];
   const usedA = new Set<string>(), usedC = new Set<string>();
-  const s = shuf(ok);
+  const s = rnd === Math.random ? freshFirst(shuf(ok), (p) => p.id) : shuf(ok);
   let k = 0;
   for (let r = 0; r < rounds; r++) {
     const pairs: MatchPair[] = [];
@@ -34,6 +35,7 @@ export function buildMatch(pool: Word[], find: Lang, clueLang: Lang, rnd: () => 
     const idx = pairs.map((_, i) => i);
     out.push({ pairs, left: shuf(idx), right: shuf(idx) });
   }
+  if (rnd === Math.random) markSeen(out.flatMap((r) => r.pairs.map((p) => p.id)));
   return out;
 }
 

@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Lang, Level, LEVELS, Word, WORDS, hasAll, tx, txs } from './words';
 import { PLevel, gradeWords, isGrade } from './grades';
+import { freshFirst, markSeen } from './recent';
 import { Settings } from './storage';
 import { allowedLevels, isFreeLevel, isFreeWord } from './entitlement';
 
@@ -19,7 +20,7 @@ export function levelPool(lv: PLevel | 'ALL', pro: boolean, from: Lang, to: Lang
     // Sınıf: ücretsiz kullanıcıda ücretsiz kelimeleri içeren sınıflar açık, diğerleri tadımlık (tamamı Pro)
     const gs = gradeWords(lv);
     const locked = !pro && !isFreeLevel(lv);
-    return { pool: WORDS.filter((w) => gs.has(w) && (pro || locked || isFreeWord(w)) && okLang(w)), taste: locked };
+    return { pool: WORDS.filter((w) => gs.has(w) && (pro || locked || lv === 'G1' || isFreeWord(w)) && okLang(w)), taste: locked };
   }
   if (lv === 'ALL') {
     return { pool: WORDS.filter((w) => w.level !== 'DAILY' && (pro || isFreeWord(w)) && okLang(w)), taste: false };
@@ -66,12 +67,15 @@ export function makeQuestion(w: Word, pool: Word[], from: Lang, to: Lang, rnd: (
 export function pickRound(pool: Word[], weak: Set<string>, n = ROUND_SIZE, rnd: () => number = Math.random): Word[] {
   const weakWords = shuffle(pool.filter((w) => weak.has(w.en)), rnd).slice(0, Math.round(n * 0.3));
   const used = new Set(weakWords);
-  const rest = shuffle(pool.filter((w) => !used.has(w)), rnd).slice(0, n - weakWords.length);
+  const others = shuffle(pool.filter((w) => !used.has(w)), rnd);
+  const rest = (rnd === Math.random ? freshFirst(others, (w) => w.en) : others).slice(0, n - weakWords.length);
   return shuffle([...weakWords, ...rest], rnd);
 }
 
 export function buildRound(pool: Word[], weak: Set<string>, from: Lang, to: Lang, mixed: boolean, rnd: () => number = Math.random, n = ROUND_SIZE): Question[] {
-  return pickRound(pool, weak, n, rnd).map((w, i) => {
+  const words = pickRound(pool, weak, n, rnd);
+  if (rnd === Math.random) markSeen(words.map((w) => w.en));
+  return words.map((w, i) => {
     const rev = mixed && i % 2 === 1;
     return makeQuestion(w, pool, rev ? to : from, rev ? from : to, rnd);
   });

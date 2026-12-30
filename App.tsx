@@ -9,6 +9,7 @@ import {
   ensurePermission, needsReschedule, permissionGranted, rescheduleAll, scheduledCount, sendTest, showNow } from './src/scheduler';
 import { refreshWidgets } from './src/widget/refresh';
 import { themeOf } from './src/theme';
+import { loadRecent } from './src/recent';
 import { Backdrop } from './src/Backdrop';
 import { NO_PRICES, Prices, buyPro, buySub, initBilling, loadPro, restorePro } from './src/pro';
 import { loadAdmin, setAdmin } from './src/proStore';
@@ -135,6 +136,7 @@ function Main() {
       setProFlag(p);
       setPro(p);
       await loadCachedConfig();
+      await loadRecent();
       let v = await loadSettings();
       // Ayar "açık" ama izin yok (ör. silip yeniden yükleyince eski ayar geri geldi): izni hemen iste.
       let firstNow = false;

@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PLevel } from './grades';
+import { freshFirst, markSeen } from './recent';
 import { Lang, Level, WORDS, Word, tx, txs } from './words';
 import { norm } from './puzzle';
 
@@ -38,7 +39,7 @@ export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => 
   for (const L of alpha) {
     const ws = by.get(L);
     if (!ws || ws.length < 3) continue;
-    const s = shuf(ws);
+    const s = rnd === Math.random ? freshFirst(shuf(ws), (x) => x.en) : shuf(ws);
     const w = s[0];
     const wa = tx(w, find).toLowerCase(), wc = txs(w, clueLang, 30).toLowerCase();
     const seen = new Set([wa]);
@@ -54,6 +55,7 @@ export function buildWheel(pool: Word[], find: Lang, clueLang: Lang, rnd: () => 
     const opts = shuf([w, ...d]);
     out.push({ letter: L, word: w, prompt: txs(w, clueLang, 30), options: opts.map((x) => tx(x, find)), answer: opts.indexOf(w) });
   }
+  if (rnd === Math.random) markSeen(out.map((q) => q.word.en));
   return out;
 }
 
