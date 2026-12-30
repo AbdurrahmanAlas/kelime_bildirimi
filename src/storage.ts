@@ -50,8 +50,8 @@ export type Settings = {
 
 export const DEFAULTS: Settings = {
   langs: ['en', 'tr'],
-  intervalMin: 5,
-  widgetIntervalMin: 5,
+  intervalMin: 15,
+  widgetIntervalMin: 15,
   startHour: 9,
   endHour: 23,
   levels: ['A1', 'A2'],
