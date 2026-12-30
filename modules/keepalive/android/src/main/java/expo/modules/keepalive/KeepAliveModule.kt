@@ -13,10 +13,5 @@ class KeepAliveModule : Module() {
       WidgetAlarm.schedule(ctx, intervalMin)
       true
     }
-
-    Function("placedWidgetCount") { name: String ->
-      val ctx = appContext.reactContext ?: return@Function -1
-      Widgets.placedCount(ctx, name)
-    }
   }
 }

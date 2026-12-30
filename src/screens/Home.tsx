@@ -3,7 +3,7 @@ import { openBatterySaverSettings, openBatterySettings } from '../battery';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { addWidgetToHome, widgetCountOnHome } from '../widget/pin';
+import { addWidgetToHome, showWidgetHelp } from '../widget/pin';
 import { AdBanner, RewardCard } from '../ads';
 import { useTrialLeft } from '../trial';
 import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, tx, emojiPrefix } from '../words';
@@ -39,21 +39,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
   }, [w?.en, anim]);
 
   const [hideSaver, setHideSaver] = useState(false);
-  const [widgetCount, setWidgetCount] = useState(0);
-  const loadWidgets = useCallback(async () => {
-    if (Platform.OS !== 'android') return;
-    setWidgetCount(await widgetCountOnHome());
-  }, []);
-  useEffect(() => {
-    loadWidgets();
-    const sub = AppState.addEventListener('change', (a) => a === 'active' && loadWidgets());
-    return () => sub.remove();
-  }, [loadWidgets]);
-  const addWidget = async () => {
-    await addWidgetToHome();
-    setTimeout(loadWidgets, 1500);
-    setTimeout(loadWidgets, 6000);
-  };
+  const addWidget = () => { void addWidgetToHome(); };
 
   const interval = st.intervalMin >= 60 ? `${st.intervalMin / 60} saat` : `${st.intervalMin} dk`;
   const summary = [
@@ -108,10 +94,11 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
             <View style={h.rowBetween}>
               <View style={{ flex: 1, paddingRight: 12 }}>
                 <Text style={h.rowTitle}>Widget</Text>
-                <Text style={h.rowHint}>{widgetCount > 0 ? `Açık · ana ekranda ${widgetCount} widget` : 'Kapalı · ana ekranda widget yok'}</Text>
+                <Text style={h.rowHint}>Ana ekranda büyük kelime kartı</Text>
+                <Text style={[h.rowHint, { color: t.accent, fontWeight: '800' }]} onPress={() => showWidgetHelp()}>Ekranda görünmüyor mu? ›</Text>
               </View>
-              <Pressable style={[h.smallBtn, { backgroundColor: widgetCount > 0 ? 'rgba(255,255,255,0.14)' : t.accent }]} onPress={addWidget}>
-                <Text style={h.smallBtnText}>{widgetCount > 0 ? 'Bir tane daha' : 'Ekle'}</Text>
+              <Pressable style={[h.smallBtn, { backgroundColor: t.accent }]} onPress={addWidget}>
+                <Text style={h.smallBtnText}>Ekle</Text>
               </Pressable>
             </View>
             <View style={h.divider} />

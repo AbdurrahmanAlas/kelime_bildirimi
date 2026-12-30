@@ -21,21 +21,4 @@ object Widgets {
       Log.e("KelimeWidgets", "widget refresh failed", e)
     }
   }
-
-  /**
-   * Ana ekrana gerçekten yerleşmiş widget sayısı. Bazı telefonlar (Oppo, Realme, Xiaomi) izin yokken
-   * widget'a numara verir ama ekrana koymaz; bunların boyut bilgisi boş kalır, sayılmaz.
-   */
-  fun placedCount(ctx: Context, name: String): Int {
-    val manager = AppWidgetManager.getInstance(ctx)
-    var n = 0
-    for (info in manager.getInstalledProvidersForPackage(ctx.packageName, null)) {
-      if (!info.provider.className.endsWith(".$name")) continue
-      for (id in manager.getAppWidgetIds(info.provider)) {
-        val o = manager.getAppWidgetOptions(id)
-        if (o.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH) > 0 || o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH) > 0) n++
-      }
-    }
-    return n
-  }
 }
