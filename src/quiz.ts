@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Lang, Level, LEVELS, Word, WORDS, hasAll, tx, txs, inLevel, inLevels } from './words';
-import { PLevel, gradeWords, isGrade } from './grades';
+import { PLevel, gradeWords, isGrade, isOpenGrade } from './grades';
 import { freshFirst, markSeen } from './recent';
 import { Settings } from './storage';
 import { allowedLevels, isFreeLevel, isFreeWord } from './entitlement';
@@ -21,7 +21,7 @@ export function levelPool(lv: PLevel | 'ALL', pro: boolean, from: Lang, to: Lang
     // Sınıf: ücretsiz kullanıcıda ücretsiz kelimeleri içeren sınıflar açık, diğerleri tadımlık (tamamı Pro)
     const gs = gradeWords(lv);
     const locked = !pro && !isFreeLevel(lv);
-    return { pool: WORDS.filter((w) => gs.has(w) && (pro || locked || lv === 'G1' || isFreeWord(w)) && okLang(w)), taste: locked };
+    return { pool: WORDS.filter((w) => gs.has(w) && (pro || locked || isOpenGrade(lv) || isFreeWord(w)) && okLang(w)), taste: locked };
   }
   if (lv === 'ALL') {
     return { pool: WORDS.filter((w) => w.level !== 'DAILY' && (pro || isFreeWord(w)) && okLang(w)), taste: false };

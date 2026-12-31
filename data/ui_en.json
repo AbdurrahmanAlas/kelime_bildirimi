@@ -623,7 +623,7 @@
 "🎯 Quiz": "🎯 Quiz",
 "🔗 Eşleştir": "🔗 Matching",
 "İlkokul 1": "Grade 1",
-"1. sınıf": "1st grade",
+"1. sınıf": "Grade 1",
 "İlkokul 2": "Primary",
 "2-4. sınıf": "grades 2-4",
 "Ortaokul 1": "Middle 1",
@@ -718,5 +718,17 @@
 "Tur süresi": "Turn time",
 "Takım başına tur": "Turns per team",
 "Yasak cezası": "Taboo penalty",
-"{0} puan": "{0} points"
+"{0} puan": "{0} points",
+"2. sınıf": "Grade 2",
+"3. sınıf": "Grade 3",
+"4. sınıf": "Grade 4",
+"5. sınıf": "Grade 5",
+"6. sınıf": "Grade 6",
+"7. sınıf": "Grade 7",
+"8. sınıf": "Grade 8",
+"9. sınıf": "Grade 9",
+"10. sınıf": "Grade 10",
+"11. sınıf": "Grade 11",
+"12. sınıf": "Grade 12",
+"A1 · başlangıç": "A1 · beginner"
 }

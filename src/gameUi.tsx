@@ -118,7 +118,7 @@ export function LevelPicker({ value, onChange, pro, accent, showLocks = true }: 
     <View>
       <Chip accent={accent} on={value === 'ALL'} onPress={() => onChange('ALL')} label={L('Hepsi')} />
       <Text style={g.pickLabel}>{L('🏫 Sınıf')}</Text>
-      <Row cols={2}>
+      <Row cols={3}>
         {GRADES.map((x) => <Chip key={x.id} accent={accent} on={value === x.id} onPress={() => onChange(x.id)} label={`${lock(x.id)}${x.emoji} ${x.label}\n${x.sub}`} />)}
       </Row>
       <Text style={g.pickLabel}>{L('📚 Seviye ve sınav')}</Text>
