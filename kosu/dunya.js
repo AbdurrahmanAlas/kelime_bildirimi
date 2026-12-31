@@ -59,7 +59,9 @@ const gunes = new T.DirectionalLight(0xffe0b0, 2.4);
 gunes.position.set(10, 18, 8); gunes.target.position.set(0, 0, -18);
 gunes.castShadow = true; gunes.shadow.mapSize.set(1024, 1024); gunes.shadow.bias = -.0005;
 Object.assign(gunes.shadow.camera, { left: -26, right: 26, top: 36, bottom: -36, near: 1, far: 80 });
-scene.add(yari, gunes, gunes.target);
+// arkadan gelen serin kenar ışığı karakteri zeminden ayırır
+const kenar = new T.DirectionalLight(0x9fd0ff, 1.1); kenar.position.set(-8, 6, -10);
+scene.add(yari, gunes, gunes.target, kenar);
 
 const malzemeler = {}, geolar = {};
 const mat = r => r.isMaterial ? r : malzemeler[r] || (malzemeler[r] = new T.MeshLambertMaterial({ color: r }));

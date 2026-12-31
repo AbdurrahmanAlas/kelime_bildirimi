@@ -126,7 +126,13 @@ export function KosuScreen(props: ScreenProps & { onClose: () => void }) {
     let m: any;
     try { m = JSON.parse(ev.nativeEvent.data); } catch { return; }
     if (m.t === 'speak') speak(String(m.text), m.lang as Lang);
-    else if (m.t === 'save') { saveRef.current = m.save; void AsyncStorage.setItem(SAVE_KEY, JSON.stringify(m.save)).catch(() => {}); }
+    else if (m.t === 'save') {
+      saveRef.current = m.save;
+      void AsyncStorage.setItem(SAVE_KEY, JSON.stringify(m.save)).catch(() => {});
+      // oyunda yazılan isim yarış odasında da kullanılır
+      const name = typeof m.save?.isim === 'string' ? m.save.isim.slice(0, 14) : '';
+      if (me && name && name !== me.name) persist({ ...me, name });
+    }
     else if (m.t === 'answer') {
       const en = String(m.en);
       queue(async () => {
@@ -179,7 +185,7 @@ export function KosuScreen(props: ScreenProps & { onClose: () => void }) {
       {!code ? (
         <>
           <Text style={s.label}>{L('Takma adın')}</Text>
-          <TextInput value={me?.name ?? ''} onChangeText={(name) => me && persist({ ...me, name: name.slice(0, 14) })} style={s.input} maxLength={14} placeholder={L('Örn. Ali')} placeholderTextColor={C.muted} />
+          <TextInput value={me?.name ?? ''} onChangeText={(name) => { if (!me) return; persist({ ...me, name: name.slice(0, 14) }); saveRef.current = { ...(saveRef.current as object), isim: name.slice(0, 14) }; }} style={s.input} maxLength={14} placeholder={L('Örn. Ali')} placeholderTextColor={C.muted} />
           <Text style={s.label}>{L('ODAYA KATIL')}</Text>
           <TextInput value={entry} onChangeText={(v) => setEntry(v.replace(/\D/g, '').slice(0, 4))} keyboardType="number-pad" style={s.input} maxLength={4} placeholder="0000" placeholderTextColor={C.muted} />
           {button(L('Gir'), join, t.accent, busy || entry.length !== 4)}

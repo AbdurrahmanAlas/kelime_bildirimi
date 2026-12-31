@@ -21,19 +21,20 @@ function insanYap(k) {
   kapsul(govde, .23, .12, alt, 0, 1.02, 0).scale.set(1.15, .75, .8);
   silindir(govde, .085, .1, .18, ten, 0, 1.92, 0);
   silindir(govde, .26, .27, .07, boya(0x1b1b1b, .4), 0, 1.08, 0, 24).scale.z = .68;
-  const bas = new T.Group(); bas.position.y = 2.15; bas.scale.setScalar(.93); govde.add(bas);
-  kure(bas, .17, ten, 0, -.09, -.045).scale.set(1, .85, 1.05);          // çene
-  kure(bas, .24, ten, 0, 0, 0).scale.set(.93, 1.12, .96);
-  for (const x of [-.085, .085]) {
-    kure(bas, .03, boya(0xf3efe9, .25), x, .018, -.207).scale.set(1.15, .75, .7);
-    kure(bas, .016, boya(0x2a1a10, .1), x, .018, -.229);
-    kapsul(bas, .013, .06, ten, x, .048, -.222).rotation.z = Math.PI / 2;       // göz kapağı
-    kapsul(bas, .011, .075, sac, x * 1.02, .088, -.222).rotation.z = Math.PI / 2 + (x < 0 ? .08 : -.08);
+  const bas = new T.Group(); bas.position.y = 2.24; bas.scale.setScalar(1.2); govde.add(bas);
+  kure(bas, .17, ten, 0, -.085, -.045).scale.set(1.05, .85, 1.05);       // çene
+  kure(bas, .24, ten, 0, 0, 0).scale.set(.98, 1.08, .96);
+  const iris = boya(k.goz || 0x3b2414, .15), isik = new T.MeshBasicMaterial({ color: 0xffffff });
+  for (const x of [-.085, .085]) {                                        // büyük, parlak gözler
+    kure(bas, .052, boya(0xfaf7f2, .2), x, .015, -.195).scale.set(1, 1.15, .65);
+    kure(bas, .031, iris, x * .96, .01, -.224).scale.set(1, 1.1, .6);
+    kure(bas, .016, boya(0x0b0b0b, .1), x * .95, .01, -.24).scale.z = .5;
+    kure(bas, .008, isik, x * .95 + .012, .024, -.246);
+    kapsul(bas, .014, .075, sac, x * 1.05, .1, -.218).rotation.z = Math.PI / 2 + (x < 0 ? .14 : -.14);
+    kure(bas, .035, boya(0xe58f7c, .8), x * 1.75, -.07, -.185).scale.set(1, .6, .4);   // yanak
   }
-  kapsul(bas, .022, .055, ten, 0, -.025, -.228).rotation.x = -.25;
-  kure(bas, .03, ten, 0, -.062, -.232);
-  kapsul(bas, .014, .065, boya(0xa8524a, .35), 0, -.12, -.216).rotation.z = Math.PI / 2;
-  for (const x of [-.34, .34]) kure(govde, .1, ust, x * .92, 1.7, 0).scale.set(1.15, .95, .9);
+  kure(bas, .033, ten, 0, -.052, -.232);
+  parca(bas, geo("gulus", () => new T.TorusGeometry(.058, .012, 8, 20, Math.PI)), boya(0x8f3b36, .4), 0, -.095, -.222).rotation.z = Math.PI;
   for (const x of [-.225, .225]) kure(bas, .048, ten, x, -.01, 0);
   const tepe = (r, renk, y = .045, z = .025) => parca(bas, geo(`tepe${r}`, () => new T.SphereGeometry(r, 24, 16, 0, Math.PI * 2, 0, Math.PI * .5)), renk, 0, y, z);
   const ense = (r, renk, y, z) => kure(bas, r, renk, 0, y, z);
@@ -46,6 +47,8 @@ function insanYap(k) {
   // yaka, fermuar ve sırt çantası
   parca(govde, geo("yaka", () => new T.TorusGeometry(.13, .055, 10, 24)), aksan, 0, 1.84, 0).rotation.x = Math.PI / 2;
   kutu(govde, .022, .6, .02, boya(0xd9d9d9, .3, .8), 0, 1.45, -.225);
+  kure(govde, .19, ust, 0, 1.76, .17).scale.set(1.25, .75, .7);            // kapüşon
+  for (const x of [-.07, .07]) kapsul(govde, .012, .2, aksan, x, 1.65, -.232);  // bağcık
   const canta = boya(0xc7772e);
   kapsul(govde, .17, .24, canta, 0, 1.44, .29).scale.set(1.2, 1, .65);
   kapsul(govde, .1, .08, canta, 0, 1.3, .39).scale.set(1.5, 1, .5);
@@ -56,8 +59,9 @@ function insanYap(k) {
     const eklem = new T.Group(); eklem.position.y = -u; kok.add(eklem);
     silindir(eklem, r2, r3, a, altRenk, 0, -a / 2, 0, 16);
     if (ayak) {
-      kapsul(eklem, .1, .2, boya(0xf4f4f4, .5), 0, -a - .02, -.08).rotation.x = Math.PI / 2;
-      kutu(eklem, .18, .05, .38, aksan, 0, -a - .11, -.08);
+      kapsul(eklem, .125, .2, boya(0xf6f6f6, .35), 0, -a - .02, -.09).rotation.x = Math.PI / 2;
+      kapsul(eklem, .1, .24, aksan, 0, -a - .09, -.09).rotation.x = Math.PI / 2;
+      kure(eklem, .085, aksan, 0, -a + .02, .02);
     } else {
       kure(eklem, r3, altRenk, 0, -a, 0); kure(eklem, .07, ten, 0, -a - .07, 0).scale.set(.8, 1.2, .6);
       kapsul(eklem, .022, .05, ten, x < 0 ? .05 : -.05, -a - .06, -.02);
