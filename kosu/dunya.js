@@ -392,6 +392,7 @@ function kenaraKoy(g, x, z) {
 }
 function haritaKur(ad) {
   if (ad === haritaAd) return;
+  suYap(false);
   haritaAd = ad; const h = HARITALAR[ad];
   manzara.forEach(m => scene.remove(m)); manzara = [];
   scene.background = gokyuzu(...h.gok); scene.fog = new T.Fog(h.sis, 70, 200);
@@ -408,3 +409,11 @@ function haritaKur(ad) {
   }
 }
 yol.traverse(o => o.frustumCulled = false);
+// vapurdayken yol suya döner
+let yolDokusu = null;
+function suYap(acik) {
+  if (acik === !!yolDokusu) return;
+  if (acik) { yolDokusu = zeminMat.yol.map; zeminMat.yol.map = null; zeminMat.yol.color.set(0x2a86c4); }
+  else { zeminMat.yol.map = yolDokusu; zeminMat.yol.color.set(0xffffff); yolDokusu = null; }
+  zeminMat.yol.needsUpdate = true; cizgiler.forEach(c => c.visible = !acik);
+}
