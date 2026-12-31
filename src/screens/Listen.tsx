@@ -1,3 +1,4 @@
+import { clueFor } from '../storage';
 import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -14,7 +15,7 @@ import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '..
 import { recordQuiz } from '../progress';
 import { Question, buildRound, endMessage, levelPool, loadQuiz, starsFor, updateWeak, ROUND_SIZE, TASTE_SIZE } from '../quiz';
 import { LISTEN_FREE_PER_DAY, ListenStats, grantListenExtra, listenLeft, listenTasteUsed, loadListen, saveListen } from '../listen';
-import { L } from '../i18n';
+import { L, nativeLang } from '../i18n';
 
 type Phase = 'menu' | 'play' | 'end';
 const SLOW = 0.5;
@@ -24,10 +25,10 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
   const [stats, setStats] = useState<ListenStats | null>(null);
   const [phase, setPhase] = useState<Phase>('menu');
   const [lv, setLv] = useState<PLevel | 'ALL'>('ALL');
-  const native: Lang = st.langs.includes('tr') ? 'tr' : st.langs[1] ?? 'tr';
+  const native: Lang = st.langs.includes(nativeLang()) ? nativeLang() : st.langs[1] ?? nativeLang();
   const [find, setFind] = useState<Lang>(st.langs.find((l) => l !== native) ?? 'en');
   const [clue, setClue] = useState<Lang>(native);
-  const clueLang: Lang = clue !== find ? clue : find === 'tr' ? 'en' : 'tr';
+  const clueLang: Lang = clue !== find ? clue : clueFor({ langs: st.langs }, find);
   const [qs, setQs] = useState<Question[]>([]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);

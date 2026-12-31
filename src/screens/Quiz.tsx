@@ -15,7 +15,7 @@ import { recordQuiz } from '../progress';
 import { quizScore } from '../challenge';
 import { seeded } from '../puzzle';
 import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE, grantQuizExtra } from '../quiz';
-import { L } from '../i18n';
+import { L, nativeLang } from '../i18n';
 
 type Dir = 'ab' | 'ba' | 'mix';
 type Phase = 'menu' | 'play' | 'end';
@@ -210,6 +210,8 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
   // ---------- Oyun
   const q = qs[i];
   const ex = picked !== null ? exampleFor(q.word) : null;
+  // İngilizce cümlenin altına kullanıcının anlayacağı dildeki karşılığı
+  const exNative = ex ? ex[nativeLang() !== 'en' ? nativeLang() : q.from !== 'en' ? q.from : q.to] : undefined;
   const lastWrong = picked !== null && picked !== q.answer;
   return (
     <>
@@ -248,7 +250,7 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
           {!lastWrong && <Text style={s.nice}>{[L('Doğru! 👍'), L('Süper! ✨'), L('Aynen öyle 🎯'), L('Harika! 🙌')][i % 4]}</Text>}
           {lastWrong && (
             <>
-              {ex ? <Text style={s.example}>“{ex.en}”{ex.tr ? `\n${ex.tr}` : ''}</Text> : null}
+              {ex ? <Text style={s.example}>“{ex.en}”{exNative ? `\n${exNative}` : ''}</Text> : null}
               <Pressable onPress={() => next(i, correct, wrongList)} style={[s.btn, { backgroundColor: t.accent, marginTop: 12 }]}><Text style={s.btnText}>{L('Devam  →')}</Text></Pressable>
             </>
           )}

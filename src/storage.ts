@@ -1,3 +1,4 @@
+import { defaultLangs, nativeLang } from './i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Lang, Level } from './words';
 import { ThemeId } from './theme';
@@ -113,7 +114,7 @@ export async function bumpOffset(delta: number): Promise<number> {
 export async function loadSettings(): Promise<Settings> {
   const raw = await AsyncStorage.getItem(KEY);
   if (!raw) {
-    const fresh = { ...DEFAULTS, seed: Math.floor(Math.random() * 2147483647) };
+    const fresh = { ...DEFAULTS, langs: defaultLangs(), seed: Math.floor(Math.random() * 2147483647) };
     await AsyncStorage.setItem(KEY, JSON.stringify(fresh));
     return fresh;
   }
@@ -148,6 +149,10 @@ export async function saveSettings(s: Settings) {
   await AsyncStorage.setItem(KEY, JSON.stringify(s));
 }
 
-/** Oyunlarda soru dili: kullanıcının seçtiği; yoksa Türkçe (Türkçe öğreniliyorsa İngilizce). */
-export const clueFor = (st: Pick<Settings, 'clueLang'>, find: Lang): Lang =>
-  st.clueLang && st.clueLang !== find ? st.clueLang : find === 'tr' ? 'en' : 'tr';
+/** Oyunlarda soru dili: kullanıcının seçtiği; yoksa ana dili; ana dilini öğreniyorsa seçili diğer dil. */
+export const clueFor = (st: Pick<Settings, 'clueLang'> & { langs?: Lang[] }, find: Lang): Lang => {
+  if (st.clueLang && st.clueLang !== find) return st.clueLang;
+  const native = nativeLang();
+  if (native !== find) return native;
+  return st.langs?.find((l) => l !== find) ?? (find === 'en' ? 'de' : 'en');
+};

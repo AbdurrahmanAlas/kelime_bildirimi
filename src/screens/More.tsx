@@ -13,7 +13,7 @@ import { clearShown } from '../scheduler';
 import { AdBanner } from '../ads';
 import { useTrialLeft } from '../trial';
 import appJson from '../../app.json';
-import { L } from '../i18n';
+import { L, nativeLang } from '../i18n';
 import { LangSwitch } from '../LangSwitch';
 
 const PRIVACY = `Gizlilik Politikası
@@ -120,7 +120,7 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
         </View>
       </Card>
       <Card icon="mic" title={L('Ses seçimi')} hint={L('Her dil için bir ses seç, dokununca örnek cümleyi dinlersin. ♀ kadın sesi, ⭐ yüksek kalite. Ses telefonun kendi ses motorundan gelir.')}>
-        {Array.from(new Set<Lang>(['tr', ...st.langs])).map((l) => <VoicePicker key={l} lang={l} st={st} update={update} accent={t.accent} />)}
+        {Array.from(new Set<Lang>([nativeLang(), ...st.langs])).map((l) => <VoicePicker key={l} lang={l} st={st} update={update} accent={t.accent} />)}
         <Text style={{ color: C.muted, fontSize: 12, marginTop: 12, lineHeight: 17 }}>{L('Daha profesyonel sesler için: Telefon ayarları → Metin okuma → Google Konuşma Servisi → Ses verisini yükle, ilgili dilin yüksek kaliteli sesini indir. Sonra burada listede görünür.')}</Text>
       </Card>
       <Card icon="musical-notes" title={L('Oyun sesleri')} hint={L('Çark ve bulmacada doğru-yanlış sesleri, arka plan müziği ve çarkta soruları sesli okuma.')}>

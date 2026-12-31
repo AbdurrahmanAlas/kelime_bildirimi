@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import en from '../data/ui_en.json';
+import type { Lang } from './words';
 
 // Arayüz dili. Metinlerin Türkçesi anahtardır; İngilizcesi data/ui_en.json'dadır.
 export type UiLang = 'tr' | 'en';
@@ -10,10 +11,11 @@ const KEY = 'uiLang';
 let pref: UiPref = 'auto';
 let cur: UiLang = 'tr';
 
-const deviceLang = (): UiLang => {
-  try { return Intl.DateTimeFormat().resolvedOptions().locale.toLowerCase().startsWith('tr') ? 'tr' : 'en'; }
+const deviceBase = (): string => {
+  try { return Intl.DateTimeFormat().resolvedOptions().locale.toLowerCase().split(/[-_]/)[0]; }
   catch { return 'tr'; }
 };
+const deviceLang = (): UiLang => (deviceBase() === 'tr' ? 'tr' : 'en');
 
 const listeners = new Set<(l: UiLang) => void>();
 export function onLang(fn: (l: UiLang) => void): () => void {
@@ -23,6 +25,19 @@ export function onLang(fn: (l: UiLang) => void): () => void {
 
 export const uiLang = () => cur;
 export const uiPref = () => pref;
+
+/** Kullanıcının ana dili (soruların dili). Uygulamada kelimesi olmayan dillerde İngilizce sayılır. */
+export function nativeLang(): Lang {
+  if (cur === 'tr') return 'tr';
+  const d = deviceBase();
+  return d === 'tr' || d === 'de' || d === 'es' || d === 'fr' || d === 'ar' ? d : 'en';
+}
+
+/** İlk kurulumda seçili diller; ilki öğrenilen (büyük yazılan) dildir. Türkçe bilmeyende Türkçe gelmez. */
+export function defaultLangs(): Lang[] {
+  const n = nativeLang();
+  return n === 'tr' ? ['en', 'tr'] : n === 'en' ? ['de', 'en'] : ['en', n];
+}
 
 /** Uygulama, widget ve arka plan görevleri metin üretmeden önce çağırır. */
 export async function initLang(): Promise<UiLang> {

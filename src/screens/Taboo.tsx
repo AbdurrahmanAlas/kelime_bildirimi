@@ -8,7 +8,7 @@ import { GameHero } from '../gameUi';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, loadTabooMusic, saveTabooMusic, seenCard, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
-import { L, lz } from '../i18n';
+import { L, lz, nativeLang } from '../i18n';
 
 type Phase = 'menu' | 'ready' | 'count' | 'play' | 'turn' | 'end';
 const TEAM_COLORS: [string, string][] = [['#2563eb', '#06b6d4'], ['#db2777', '#f97316']];
@@ -18,7 +18,7 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
   const [stats, setStats] = useState<TabooStats | null>(null);
   const [phase, setPhase] = useState<Phase>('menu');
   const [wordLang, setWordLang] = useState<TLang>('en');
-  const [banLang, setBanLang] = useState<TLang>('tr');
+  const [banLang, setBanLang] = useState<TLang>(nativeLang() === 'tr' ? 'tr' : 'en');
   const [secs, setSecs] = useState(60);
   const [turns, setTurns] = useState(3);
   const [names, setNames] = useState([L('Takım 1'), L('Takım 2')]);
@@ -149,12 +149,14 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
             <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Sınırsız oynamak için Pro')}</Text></Pressable>
           </View>
         ) : null}
-        <Card title={L('Dil')} hint={L('İstediğin gibi karıştır.')}>
-          <Text style={s.label}>{L('Kelime hangi dilde olsun?')}</Text>
-          <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={wordLang === l} onPress={() => setWordLang(l)} label={FLAG[l]} />)}</Row>
-          <Text style={s.label}>{L('Yasak sözler hangi dilde olsun?')}</Text>
-          <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={banLang === l} onPress={() => setBanLang(l)} label={FLAG[l]} />)}</Row>
-        </Card>
+        {nativeLang() === 'tr' && (
+          <Card title={L('Dil')} hint={L('İstediğin gibi karıştır.')}>
+            <Text style={s.label}>{L('Kelime hangi dilde olsun?')}</Text>
+            <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={wordLang === l} onPress={() => setWordLang(l)} label={FLAG[l]} />)}</Row>
+            <Text style={s.label}>{L('Yasak sözler hangi dilde olsun?')}</Text>
+            <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={banLang === l} onPress={() => setBanLang(l)} label={FLAG[l]} />)}</Row>
+          </Card>
+        )}
         <Card title={L('Takımlar')}>
           {[0, 1].map((i) => (
             <TextInput key={i} value={names[i]} maxLength={16} onChangeText={(v) => setNames(names.map((n, j) => (j === i ? v : n)))}

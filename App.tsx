@@ -30,7 +30,7 @@ import { setVoiceOverrides, warmUpSpeech } from './src/speech';
 import { scheduleStreakReminders } from './src/streak';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
-import { L, initLang, lz, onLang, uiLang } from './src/i18n';
+import { L, defaultLangs, initLang, lz, onLang, uiLang } from './src/i18n';
 
 const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap; color: string }[] = lz([
   { id: 'learn', label: 'Öğren', icon: 'game-controller', color: '#34d399' },
@@ -192,6 +192,12 @@ function Main() {
   useEffect(() => onLang((l) => {
     setLang(l);
     void (async () => {
+      // Kurulum bitmeden dil değişirse öğrenilecek diller de ona göre ayarlanır
+      if (!stRef.current.onboarded) {
+        stRef.current = { ...stRef.current, langs: defaultLangs() };
+        setSt(stRef.current);
+        await saveSettings(stRef.current);
+      }
       await refreshWidgets(stRef.current);
       await rescheduleAll(stRef.current);
       await scheduleStreakReminders(stRef.current);

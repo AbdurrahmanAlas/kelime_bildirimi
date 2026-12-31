@@ -1,3 +1,4 @@
+import { clueFor } from '../storage';
 import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -38,7 +39,7 @@ export function Learn(props: ScreenProps) {
   const [playing, setPlaying] = useState(false);
   const [mistakes, setMistakes] = useState(false);
   const [wrongCount, setWrongCount] = useState(0);
-  useEffect(() => { void loadMistakes('en', 'tr').then((l) => setWrongCount(l.length)); }, [mistakes, playing, mode]);
+  useEffect(() => { void loadMistakes(props.st.langs[0], clueFor(props.st, props.st.langs[0])).then((l) => setWrongCount(l.length)); }, [mistakes, playing, mode, props.st]);
   if (duel) return <ChallengeScreen {...props} joinCode={joinCode} onBack={() => { setDuel(false); setJoinCode(undefined); }} />;
   if (mistakes) return <Mistakes {...props} onBack={() => setMistakes(false)} />;
   return (

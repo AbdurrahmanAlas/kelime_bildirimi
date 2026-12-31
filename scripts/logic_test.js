@@ -383,8 +383,13 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(i18n.L('Seviye {0} · {1}', 2, 'x') === 'Seviye 2 · x', 'varsayılan dil Türkçe, yer tutucu dolar');
     await i18n.setUiPref('en');
     ok(i18n.L('Ayarlar') === 'Settings' && load(ROOT + '/src/words.ts').LEVEL_LABEL.GOETHE === 'German exams', 'İngilizce seçilince menüler ve seviye adları çevrilir');
+    const sg = load(ROOT + '/src/storage.ts');
+    const foreign = i18n.defaultLangs();
+    ok(!foreign.includes('tr') && foreign.length === 2 && foreign[0] !== foreign[1], `yabancıda Türkçesiz dil seçimi: ${foreign}`);
+    ok(['en', 'de', 'es', 'fr', 'ar'].every((f) => { const c = sg.clueFor({ langs: foreign }, f); return c !== 'tr' && c !== f; }), 'yabancıda soru dili Türkçe olmaz');
     await i18n.setUiPref('tr');
     ok(i18n.L('Ayarlar') === 'Ayarlar', 'Türkçeye dönülür');
+    ok(i18n.defaultLangs().join() === 'en,tr' && sg.clueFor({}, 'en') === 'tr' && sg.clueFor({}, 'tr') === 'en', 'Türkte diller değişmedi');
   }
 
   // ---- bölüm haritası
