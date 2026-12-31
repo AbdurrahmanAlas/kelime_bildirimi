@@ -219,7 +219,7 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
           </View>
         </Card>
         <Card title={L('Oyun ayarları')}>
-          <Stepper label={L('Tur süresi')} values={[30, 60, 90, 120, 150, 180]} value={secs} show={(n) => L('{0} sn', n)} onChange={setSecs} />
+          <Stepper label={L('Tur süresi')} values={[30, 60, 90, 120, 150, 180, 240, 300, 420, 600]} value={secs} show={(n) => (n > 180 ? L('{0} dk', n / 60) : L('{0} sn', n))} onChange={setSecs} />
           <Stepper label={L('Takım başına tur')} values={[1, 2, 3, 5, 7, 10]} value={turns} show={String} onChange={setTurns} />
           <Stepper label={L('Pas hakkı')} values={[0, 3, 5, 999]} value={passes} show={(n) => (n === 999 ? '∞' : String(n))} onChange={setPasses} />
           <Stepper label={L('Yasak cezası')} values={[1, 2, 3]} value={penalty} show={(n) => `−${n}`} onChange={setPenalty} />
