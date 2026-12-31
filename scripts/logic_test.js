@@ -367,6 +367,26 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(list.length === 126 && pool.length > 100 && wh2.buildWheel(pool, 'en', 'tr').length >= 15 && list.every((w) => wd.exampleFor(w)), `YDS Çıkmış: ${list.length} kelime, hepsi cümleli, çark kuruluyor`);
   }
 
+  // ---- arayüz dili
+  {
+    const i18n = load(ROOT + '/src/i18n.ts'), en = require(ROOT + '/data/ui_en.json');
+    const holes = (x) => [...new Set(x.match(/\{\d\}/g) || [])];
+    ok(Object.entries(en).every(([k, v]) => v && holes(v).every((h) => holes(k).includes(h))), 'İngilizce arayüz: boş metin yok, yer tutucular uyumlu');
+    const fsx = require('fs');
+    const files = ['App.tsx', ...fsx.readdirSync(ROOT + '/src', { recursive: true }).filter((f) => /\.tsx?$/.test(f) && f !== 'i18n.ts' && !/admin/i.test(f)).map((f) => 'src/' + f)];
+    const missing = [];
+    for (const f of files) for (const m of fsx.readFileSync(ROOT + '/' + f, 'utf8').matchAll(/\bL\('((?:[^'\\\n]|\\.)*)'/g)) {
+      const k = m[1].replace(/\\n/g, '\n').replace(/\\(.)/g, '$1');
+      if (!(k in en)) missing.push(k);
+    }
+    ok(missing.length === 0, `tüm L() metinlerinin İngilizcesi var ${missing.slice(0, 5).join(' | ')}`);
+    ok(i18n.L('Seviye {0} · {1}', 2, 'x') === 'Seviye 2 · x', 'varsayılan dil Türkçe, yer tutucu dolar');
+    await i18n.setUiPref('en');
+    ok(i18n.L('Ayarlar') === 'Settings' && load(ROOT + '/src/words.ts').LEVEL_LABEL.GOETHE === 'German exams', 'İngilizce seçilince menüler ve seviye adları çevrilir');
+    await i18n.setUiPref('tr');
+    ok(i18n.L('Ayarlar') === 'Ayarlar', 'Türkçeye dönülür');
+  }
+
   // ---- bölüm haritası
   {
     const mp = load(ROOT + '/src/wheelMap.ts'), wh = load(ROOT + '/src/wheel.ts'), pz = load(ROOT + '/src/puzzle.ts');

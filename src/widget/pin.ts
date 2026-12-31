@@ -1,15 +1,16 @@
 import { Alert, Linking } from 'react-native';
 import { requestPinWidget } from 'react-native-android-widget';
 import { pinWidgetNative, pinnedWidgetCount } from '../../modules/keepalive';
+import { L } from '../i18n';
 
 type Name = 'WordWidget' | 'WheelWidget';
 const WAIT_MS = 10000;
 export function showWidgetHelp(widgetName: Name = 'WordWidget') {
   Alert.alert(
-    'Widget eklenmedi mi?',
-    `Elle ekle: ana ekranda boş bir yere uzun bas → Widget'lar → ${widgetName === 'WheelWidget' ? 'Kelime Pop · Mini Çark' : 'Kelime Pop'}'u ana ekrana sürükle.\n\n` +
-      'Xiaomi, Oppo, Realme: Uygulama ayarları → İzinler → "Ana ekran kısayolları" iznini aç, sonra tekrar dene.',
-    [{ text: 'Uygulama ayarları', onPress: () => { void Linking.openSettings(); } }, { text: 'Tamam' }]
+    L('Widget eklenmedi mi?'),
+    L('Elle ekle: ana ekranda boş bir yere uzun bas → Widget\'lar → {0}\'u ana ekrana sürükle.\n\n', widgetName === 'WheelWidget' ? L('Kelime Pop · Mini Çark') : 'Kelime Pop') +
+      L('Xiaomi, Oppo, Realme: Uygulama ayarları → İzinler → "Ana ekran kısayolları" iznini aç, sonra tekrar dene.'),
+    [{ text: L('Uygulama ayarları'), onPress: () => { void Linking.openSettings(); } }, { text: L('Tamam') }]
   );
 }
 

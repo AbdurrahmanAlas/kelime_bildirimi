@@ -9,6 +9,7 @@ import { Question, levelPool, loadQuiz, makeQuestion, updateWeak, ROUND_SIZE } f
 import { speak } from '../speech';
 import { AdBanner, afterGame, noteGameDone } from '../ads';
 import { ScreenProps } from './types';
+import { L } from '../i18n';
 
 /** Zayıf listesindeki (bilinemeyen) kelimeler, en son yanlış yapılan başta. */
 export async function loadMistakes(find: Lang, clue: Lang): Promise<Word[]> {
@@ -66,10 +67,10 @@ export function Mistakes({ st, t, pro, onBack }: ScreenProps & { onBack: () => v
     return (
       <>
         <LinearGradient colors={[t.g1, t.g2]} style={s.hero}>
-          <Text style={s.title}>{right}/{qs.length} doğru</Text>
-          <Text style={s.sub}>{right ? `${right} kelime listeden çıktı 🎉` : 'Sorun değil, tekrar etmek öğretir 🌱'}</Text>
+          <Text style={s.title}>{L('{0}/{1} doğru', right, qs.length)}</Text>
+          <Text style={s.sub}>{right ? L('{0} kelime listeden çıktı 🎉', right) : L('Sorun değil, tekrar etmek öğretir 🌱')}</Text>
         </LinearGradient>
-        <Pressable onPress={done} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Listeye dön</Text></Pressable>
+        <Pressable onPress={done} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Listeye dön')}</Text></Pressable>
         <AdBanner pro={pro} />
       </>
     );
@@ -79,31 +80,31 @@ export function Mistakes({ st, t, pro, onBack }: ScreenProps & { onBack: () => v
     const q = qs[i];
     return (
       <>
-        {back('Bırak', () => { setQs([]); reload(); })}
+        {back(L('Bırak'), () => { setQs([]); reload(); })}
         <Text style={s.count}>{i + 1} / {qs.length}</Text>
         <Pressable onPress={() => speak(q.prompt, q.from)} style={s.card}>
           <Text style={s.word}>{q.prompt}</Text>
-          <Text style={s.hint}>🔊 dinlemek için dokun</Text>
+          <Text style={s.hint}>{L('🔊 dinlemek için dokun')}</Text>
         </Pressable>
         {q.options.map((o, k) => (
           <Pressable key={k} onPress={() => answer(k)} style={[s.option, picked !== null && k === q.answer && s.ok, picked === k && k !== q.answer && s.bad]}>
             <Text style={s.optionText}>{o}</Text>
           </Pressable>
         ))}
-        {picked !== null && <Pressable onPress={next} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Devam  ▶</Text></Pressable>}
+        {picked !== null && <Pressable onPress={next} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Devam  ▶')}</Text></Pressable>}
       </>
     );
   }
 
   return (
     <>
-      {back('Geri', onBack)}
+      {back(L('Geri'), onBack)}
       <LinearGradient colors={[t.g1, t.g2]} style={s.hero}>
-        <Text style={s.title}>🌱 Yanlışlarım</Text>
-        <Text style={s.sub}>{list.length ? `${list.length} kelime tekrar bekliyor` : 'Listen boş. Oyunlarda bilemediklerin burada toplanır.'}</Text>
+        <Text style={s.title}>{L('🌱 Yanlışlarım')}</Text>
+        <Text style={s.sub}>{list.length ? L('{0} kelime tekrar bekliyor', list.length) : L('Listen boş. Oyunlarda bilemediklerin burada toplanır.')}</Text>
       </LinearGradient>
       {!!list.length && (
-        <Pressable onPress={start} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Tekrar et  ▶</Text></Pressable>
+        <Pressable onPress={start} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Tekrar et  ▶')}</Text></Pressable>
       )}
       {list.slice(0, 100).map((w) => (
         <View key={w.en} style={s.row}>
@@ -111,7 +112,7 @@ export function Mistakes({ st, t, pro, onBack }: ScreenProps & { onBack: () => v
             <Text style={s.rowWord}>{txs(w, find, 30)}</Text>
             <Text style={s.rowMean}>{txs(w, clue, 40)}</Text>
           </View>
-          <Pressable onPress={() => { void updateWeak([], [w.en]).then(reload); }} hitSlop={10} accessibilityLabel="Listeden çıkar"><Text style={s.remove}>✓ Öğrendim</Text></Pressable>
+          <Pressable onPress={() => { void updateWeak([], [w.en]).then(reload); }} hitSlop={10} accessibilityLabel={L('Listeden çıkar')}><Text style={s.remove}>{L('✓ Öğrendim')}</Text></Pressable>
         </View>
       ))}
       <AdBanner pro={pro} />

@@ -24,6 +24,7 @@ import {
 import { CHAPTERS, MapState, chapterLevel, chapterSec, chapterStars, currentChapter, chaptersLeft, loadMap, pickChapter, saveChapter, totalStars } from '../wheelMap';
 import { WheelMapView } from './WheelMapView';
 import { WheelResult } from './WheelResult';
+import { L } from '../i18n';
 
 type Phase = 'menu' | 'map' | 'play' | 'end';
 type Res = 'ok' | 'bad' | null;
@@ -78,7 +79,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const usePics = !ch && !isDaily && !!st.wheelPictures;
     const q = buildWheel(usePics ? picturePool(picLv) : pool, find, clueLang, rnd);
     setPics(usePics);
-    if (q.length < 8) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
+    if (q.length < 8) { setMsg(L('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.')); return; }
     setChap(0); setLeftApp(false);
     setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
     setDaily(!ch && isDaily); setTaste(!ch && !isDaily && !usePics && isTaste && level !== 'ALL' ? level : undefined);
@@ -92,7 +93,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const build = (l: PLevel | 'ALL') => buildWheel(st.wheelPictures ? picturePool() : levelPool(l, pro, find, clueLang).pool, find, clueLang);
     let full = build(level);
     if (full.length < 10) full = build('ALL');
-    if (full.length < 8) { setMsg('Bu dilde yeterli kelime çıkmadı. Başka dil dene.'); return; }
+    if (full.length < 8) { setMsg(L('Bu dilde yeterli kelime çıkmadı. Başka dil dene.')); return; }
     const q = pickChapter(full);
     setPics(!!st.wheelPictures); setChap(n); setLeftApp(false);
     setMsg(''); setQs(q); setIdx(0); setRes(q.map(() => null)); setPicked(null); setOut(null);
@@ -199,18 +200,18 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           <View style={s.headRow}>
             <Text style={s.headEmoji}>🎡</Text>
             <View style={{ flex: 1 }}>
-              <Text style={s.headTitle}>Harf Çarkı</Text>
-              <Text style={s.headSub}>{!pro && (!locked || picOn) ? `Bugün ${left} hak kaldı` : locked && !picOn ? '🔒 Bu seviyeden ücretsiz tadımlık' : 'Her harfe bir kelime, 3 şık. Hızlı ol!'}</Text>
+              <Text style={s.headTitle}>{L('Harf Çarkı')}</Text>
+              <Text style={s.headSub}>{!pro && (!locked || picOn) ? L('Bugün {0} hak kaldı', left) : locked && !picOn ? L('🔒 Bu seviyeden ücretsiz tadımlık') : L('Her harfe bir kelime, 3 şık. Hızlı ol!')}</Text>
             </View>
           </View>
           <Pulse amount={blocked ? 0 : 0.03}>
             <Pressable disabled={!!blocked} onPress={() => begin(false)} style={[s.cta, !!blocked && { opacity: 0.5 }]}>
-              <Text style={s.ctaText}>{blocked ? 'Bugünlük bitti' : locked && !picOn ? 'Tadımlık çevir  ▶' : 'Çarkı çevir  ▶'}</Text>
+              <Text style={s.ctaText}>{blocked ? L('Bugünlük bitti') : locked && !picOn ? L('Tadımlık çevir  ▶') : L('Çarkı çevir  ▶')}</Text>
             </Pressable>
           </Pulse>
         </LinearGradient>
         <View style={s.modes}>
-          {([[false, '🔤 Kelime çarkı', GAME_COLORS.wheel], [true, '🐧😊 Resimli çark', GAME_COLORS.puzzle]] as const).map(([v, label, colors]) => (
+          {([[false, L('🔤 Kelime çarkı'), GAME_COLORS.wheel], [true, L('🐧😊 Resimli çark'), GAME_COLORS.puzzle]] as const).map(([v, label, colors]) => (
             <Pressable key={label} onPress={() => update({ wheelPictures: v })} style={{ flex: 1 }}>
               {picOn === v
                 ? <LinearGradient colors={colors} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mode}><Text style={s.modeText} numberOfLines={1}>{label}</Text></LinearGradient>
@@ -219,33 +220,33 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           ))}
         </View>
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {!picOn && !pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={L('▶️ Reklam izle, {0} seviyesini bugünlük aç', levelLabel(lv))} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantWheelExtra(); setStats(await loadWheel()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
-            <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${WHEEL_LEVELS_FREE_PER_DAY} çark bitti · Sınırsız için Pro`}</Text>
+            <Text style={s.btnText}>{blocked === 'taste' ? L('💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç') : L('💎 Bugünkü {0} çark bitti · Sınırsız için Pro', WHEEL_LEVELS_FREE_PER_DAY)}</Text>
           </Pressable>
         ) : null}
-        <Collapsible title="⏱ Süre" value={`${sec} saniye`}>
-          <Row cols={4}>{WHEEL_SECS.map((x) => <Chip key={x} accent={t.accent} on={sec === x} onPress={() => update({ wheelSec: x })} label={`${x} sn`} />)}</Row>
+        <Collapsible title={L('⏱ Süre')} value={L('{0} saniye', sec)}>
+          <Row cols={4}>{WHEEL_SECS.map((x) => <Chip key={x} accent={t.accent} on={sec === x} onPress={() => update({ wheelSec: x })} label={L('{0} sn', x)} />)}</Row>
         </Collapsible>
-        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+        <Collapsible title={L('🌍 Dil')} value={pairLabel(clueLang, find)}>
           <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
-        {!picOn && <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+        {!picOn && <Collapsible title={L('📚 Seviye')} value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Collapsible>}
-        {picOn && <Collapsible title="📚 Seviye" value={PIC_LEVELS.find((x) => x.id === picLv)!.label}>
+        {picOn && <Collapsible title={L('📚 Seviye')} value={PIC_LEVELS.find((x) => x.id === picLv)!.label}>
           <Row cols={3}>{PIC_LEVELS.map((x) => <Chip key={x.id} accent={t.accent} on={picLv === x.id} onPress={() => setPicLv(x.id)} label={x.label} />)}</Row>
         </Collapsible>}
-        <DailyRow title="Günün çarkı" sub="Herkese aynı çark · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
+        <DailyRow title={L('Günün çarkı')} sub={L('Herkese aynı çark · +20 XP bonus')} done={!dailyOk} onPress={() => begin(true)} />
         {map && (
           <Pressable onPress={() => { setMsg(''); setPhase('map'); }} style={{ marginBottom: 14 }}>
             <LinearGradient colors={GAME_COLORS.quiz} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mapCard}>
               <Text style={{ fontSize: 30 }}>🗺</Text>
               <View style={{ flex: 1 }}>
-                <Text style={s.mapTitle}>Bölümler · {currentChapter(map, find)}. bölüm</Text>
-                <Text style={s.mapSub}>Geç, yıldız topla, hızlan · ⭐ {totalStars(map, find)}</Text>
+                <Text style={s.mapTitle}>{L('Bölümler · {0}. bölüm', currentChapter(map, find))}</Text>
+                <Text style={s.mapSub}>{L('Geç, yıldız topla, hızlan · ⭐ {0}', totalStars(map, find))}</Text>
               </View>
               <Text style={s.mapTitle}>›</Text>
             </LinearGradient>
@@ -269,21 +270,21 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     });
     // Üstteki ana düğme: yeni tur. Hak bittiyse bölümde haritaya, serbest oyunda menüye götürür.
     const primary = ch || daily || taste ? null : {
-      label: chap ? (out.stars ? 'Sonraki  ▶' : 'Tekrar  ↻') : 'Yeni çark  ▶',
+      label: chap ? (out.stars ? L('Sonraki  ▶') : L('Tekrar  ↻')) : L('Yeni çark  ▶'),
       onPress: !chap && blocked ? gated(() => setPhase('menu')) : again,
     };
     return (
       <>
         <WheelResult
           key={`${t0.current}`}
-          title={chap ? (out.stars ? `Bölüm ${chap} geçildi!` : `Bölüm ${chap} olmadı`) : 'Çark bitti!'}
+          title={chap ? (out.stars ? L('Bölüm {0} geçildi!', chap) : L('Bölüm {0} olmadı', chap)) : L('Çark bitti!')}
           stars={out.stars} correct={correct} total={qs.length}
           xp={ch && !challenge!.firstPlay ? null : out.xp}
-          note={chap && !out.stars ? 'Geçmek için 10 soruda 6 doğru lazım' : missed.length ? `${missed.length} kelime tekrar listene eklendi 🌱` : ''}
+          note={chap && !out.stars ? L('Geçmek için 10 soruda 6 doğru lazım') : missed.length ? L('{0} kelime tekrar listene eklendi 🌱', missed.length) : ''}
           primary={primary}
         />
         {missed.length ? (
-          <Card title="Kaçırdıkların" hint="Dokun, sesli dinle">
+          <Card title={L('Kaçırdıkların')} hint={L('Dokun, sesli dinle')}>
             {missed.map((q, i) => (
               <Pressable key={i} onPress={() => speak(q.options[q.answer], find)} style={s.learnRow}>
                 <Text style={[s.learnWord, { color: ORANGE }]}>{q.letter} · {q.options[q.answer]}</Text>
@@ -293,10 +294,10 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           </Card>
         ) : null}
         <View style={{ gap: 10 }}>
-          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {chap > 0 && <Pressable onPress={gated(() => setPhase('map'))} style={s.link}><Text style={s.linkText}>Haritaya dön</Text></Pressable>}
-          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          {!ch && !chap && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('⚔️ Meydana dön')}</Text></Pressable> : null}
+          {chap > 0 && <Pressable onPress={gated(() => setPhase('map'))} style={s.link}><Text style={s.linkText}>{L('Haritaya dön')}</Text></Pressable>}
+          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Bu seviyenin tamamını Pro ile aç')}</Text></Pressable> : null}
+          {!ch && !chap && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>{L('Menüye dön')}</Text></Pressable>}
           <ProNudge pro={pro} onBuy={onBuy} />
         </View>
         <AdBanner pro={pro} />
@@ -343,7 +344,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           );
         })}
         <LinearGradient colors={['#23234d', '#10102a']} start={{ x: 0.2, y: 0 }} end={{ x: 0.8, y: 1 }} style={[s.center, { width: inner, height: inner, borderRadius: inner / 2, left: (S - inner) / 2, top: (S - inner) / 2, borderColor: barColor, shadowColor: barColor }]}>
-          <Text style={s.pill}>{q.letter} HARFİ · {idx + 1}/{n}</Text>
+          <Text style={s.pill}>{L('{0} HARFİ · {1}/{2}', q.letter, idx + 1, n)}</Text>
           {pics && q.word.emoji ? (
             <>
               <Text style={s.picture}>{q.word.emoji}</Text>
@@ -352,12 +353,12 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           ) : (
             <Text style={s.prompt} adjustsFontSizeToFit numberOfLines={3}>{q.prompt}</Text>
           )}
-          <Text style={s.sub}>{flag(find)} {LANGS.find((x) => x.code === find)?.name} olarak?</Text>
+          <Text style={s.sub}>{L('{0} {1} olarak?', flag(find), LANGS.find((x) => x.code === find)?.name)}</Text>
           <View style={s.barBg}><View style={[s.barFill, { width: `${remain * 100}%`, backgroundColor: barColor }]} /></View>
           <Text style={[s.secs, { color: barColor }]}>{Math.max(0, Math.ceil(remain * sec))}</Text>
         </LinearGradient>
       </View>
-      {left_ && <Text style={s.warn}>Uygulamadan çıktın, bu soru yanlış sayıldı.</Text>}
+      {left_ && <Text style={s.warn}>{L('Uygulamadan çıktın, bu soru yanlış sayıldı.')}</Text>}
       <View style={{ gap: 9, marginTop: 10 }}>
         {q.options.map((o, i) => {
           const showRight = picked !== null && i === q.answer;
@@ -373,7 +374,7 @@ export function WheelGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         <View style={{ height: 50 }}>
           {picked !== null && (
             <Pressable onPress={() => nextRef.current?.()} style={[s.nextBtn, { borderColor: t.accent }]}>
-              <Text style={s.nextText}>Sonraki soru  ▶</Text>
+              <Text style={s.nextText}>{L('Sonraki soru  ▶')}</Text>
             </Pressable>
           )}
         </View>

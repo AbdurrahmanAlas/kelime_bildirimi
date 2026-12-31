@@ -8,10 +8,11 @@ import { GameHero } from '../gameUi';
 import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '../ads';
 import { playSfx, startMusic, stopMusic } from '../sfx';
 import { CARDS, Mark, PASS_LIMIT, TLang, TabooStats, cardOf, grantTabooExtra, loadTaboo, loadTabooMusic, saveTabooMusic, seenCard, shuffledDeck, startTabooMatch, tabooLeft, turnScore } from '../taboo';
+import { L, lz } from '../i18n';
 
 type Phase = 'menu' | 'ready' | 'count' | 'play' | 'turn' | 'end';
 const TEAM_COLORS: [string, string][] = [['#2563eb', '#06b6d4'], ['#db2777', '#f97316']];
-const FLAG: Record<TLang, string> = { tr: '🇹🇷 Türkçe', en: '🇬🇧 İngilizce' };
+const FLAG: Record<TLang, string> = lz({ tr: '🇹🇷 Türkçe', en: '🇬🇧 İngilizce' });
 
 export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?: (playing: boolean) => void }) {
   const [stats, setStats] = useState<TabooStats | null>(null);
@@ -20,7 +21,7 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
   const [banLang, setBanLang] = useState<TLang>('tr');
   const [secs, setSecs] = useState(60);
   const [turns, setTurns] = useState(3);
-  const [names, setNames] = useState(['Takım 1', 'Takım 2']);
+  const [names, setNames] = useState([L('Takım 1'), L('Takım 2')]);
   const [turn, setTurn] = useState(0);            // 0 .. turns*2-1
   const [scores, setScores] = useState([0, 0]);
   const [marks, setMarks] = useState<{ i: number; m: Mark }[]>([]);
@@ -67,7 +68,7 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
   }, [phase]);
 
   const team = turn % 2;
-  const name = (i: number) => names[i].trim() || `Takım ${i + 1}`;
+  const name = (i: number) => names[i].trim() || L('Takım {0}', i + 1);
   const left = stats ? tabooLeft(stats, pro) : 0;
   const passLeft = PASS_LIMIT - marks.filter((x) => x.m === 'pass').length;
   const card = () => cardOf(CARDS[deck.current[pos % deck.current.length]], wordLang, banLang);
@@ -139,37 +140,37 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
   if (phase === 'menu') {
     return (
       <>
-        <GameHero colors={['#7c3aed', '#db2777']} emoji="🤫" title="Yasak Kelime" subtitle="Yasak sözleri söylemeden anlat, takımın bilsin!"
-          cta={left > 0 || !stats ? 'Oyunu başlat  ▶' : 'Bugünlük bitti'} ctaDisabled={!stats || left <= 0} onCta={() => void startMatch()}
-          note={!pro && stats ? `Bugün ${left} maç hakkın var` : `${CARDS.length} kart`} />
+        <GameHero colors={['#7c3aed', '#db2777']} emoji="🤫" title={L('Yasak Kelime')} subtitle={L('Yasak sözleri söylemeden anlat, takımın bilsin!')}
+          cta={left > 0 || !stats ? L('Oyunu başlat  ▶') : L('Bugünlük bitti')} ctaDisabled={!stats || left <= 0} onCta={() => void startMatch()}
+          note={!pro && stats ? L('Bugün {0} maç hakkın var', left) : L('{0} kart', CARDS.length)} />
         {!pro && stats && left <= 0 ? (
           <View style={{ marginBottom: 14, gap: 10 }}>
             <ExtraPlayButton accent={t.accent} onGrant={async () => setStats(await grantTabooExtra())} />
-            <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Sınırsız oynamak için Pro</Text></Pressable>
+            <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Sınırsız oynamak için Pro')}</Text></Pressable>
           </View>
         ) : null}
-        <Card title="Dil" hint="İstediğin gibi karıştır.">
-          <Text style={s.label}>Kelime hangi dilde olsun?</Text>
+        <Card title={L('Dil')} hint={L('İstediğin gibi karıştır.')}>
+          <Text style={s.label}>{L('Kelime hangi dilde olsun?')}</Text>
           <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={wordLang === l} onPress={() => setWordLang(l)} label={FLAG[l]} />)}</Row>
-          <Text style={s.label}>Yasak sözler hangi dilde olsun?</Text>
+          <Text style={s.label}>{L('Yasak sözler hangi dilde olsun?')}</Text>
           <Row cols={2}>{(['tr', 'en'] as const).map((l) => <Chip key={l} accent={t.accent} on={banLang === l} onPress={() => setBanLang(l)} label={FLAG[l]} />)}</Row>
         </Card>
-        <Card title="Takımlar">
+        <Card title={L('Takımlar')}>
           {[0, 1].map((i) => (
             <TextInput key={i} value={names[i]} maxLength={16} onChangeText={(v) => setNames(names.map((n, j) => (j === i ? v : n)))}
-              placeholder={`Takım ${i + 1}`} placeholderTextColor={C.muted} style={[s.input, { borderColor: TEAM_COLORS[i][0] }]} />
+              placeholder={L('Takım {0}', i + 1)} placeholderTextColor={C.muted} style={[s.input, { borderColor: TEAM_COLORS[i][0] }]} />
           ))}
         </Card>
-        <Card title="Süre ve tur">
-          <Text style={s.label}>Her tur kaç saniye?</Text>
-          <Row cols={3}>{[30, 60, 90].map((n) => <Chip key={n} accent={t.accent} on={secs === n} onPress={() => setSecs(n)} label={`${n} sn`} />)}</Row>
-          <Text style={s.label}>Her takım kaç tur oynasın?</Text>
-          <Row cols={3}>{[2, 3, 5].map((n) => <Chip key={n} accent={t.accent} on={turns === n} onPress={() => setTurns(n)} label={`${n} tur`} />)}</Row>
+        <Card title={L('Süre ve tur')}>
+          <Text style={s.label}>{L('Her tur kaç saniye?')}</Text>
+          <Row cols={3}>{[30, 60, 90].map((n) => <Chip key={n} accent={t.accent} on={secs === n} onPress={() => setSecs(n)} label={L('{0} sn', n)} />)}</Row>
+          <Text style={s.label}>{L('Her takım kaç tur oynasın?')}</Text>
+          <Row cols={3}>{[2, 3, 5].map((n) => <Chip key={n} accent={t.accent} on={turns === n} onPress={() => setTurns(n)} label={L('{0} tur', n)} />)}</Row>
         </Card>
-        <Card title="Nasıl oynanır?" icon="help-circle">
-          <Text style={s.tip}>• Telefonu anlatan kişi tutar. Takım arkadaşları ekranı görmez.</Text>
-          <Text style={s.tip}>• Rakip takımdan biri yasak sözleri takip eder.</Text>
-          <Text style={s.tip}>• Bildi: +1 puan · Yasak söz: −1 puan · Pas: en fazla {PASS_LIMIT}.</Text>
+        <Card title={L('Nasıl oynanır?')} icon="help-circle">
+          <Text style={s.tip}>{L('• Telefonu anlatan kişi tutar. Takım arkadaşları ekranı görmez.')}</Text>
+          <Text style={s.tip}>{L('• Rakip takımdan biri yasak sözleri takip eder.')}</Text>
+          <Text style={s.tip}>{L('• Bildi: +1 puan · Yasak söz: −1 puan · Pas: en fazla {0}.', PASS_LIMIT)}</Text>
         </Card>
         <AdBanner pro={pro} />
       </>
@@ -182,12 +183,12 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
         {scoreBoard}
         <LinearGradient colors={TEAM_COLORS[team]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.ready}>
           <Text style={s.readyEmoji}>📱</Text>
-          <Text style={s.readyTitle}>Sıra: {name(team)}</Text>
-          <Text style={s.readySub}>Anlatacak kişi telefonu alsın.{'\n'}Tur {Math.floor(turn / 2) + 1}/{turns} · {secs} saniye</Text>
-          <Pressable onPress={countDown} style={s.white}><Text style={[s.whiteText, { color: TEAM_COLORS[team][0] }]}>Hazırım  ▶</Text></Pressable>
+          <Text style={s.readyTitle}>{L('Sıra: {0}', name(team))}</Text>
+          <Text style={s.readySub}>{L('Anlatacak kişi telefonu alsın.\nTur {0}/{1} · {2} saniye', Math.floor(turn / 2) + 1, turns, secs)}</Text>
+          <Pressable onPress={countDown} style={s.white}><Text style={[s.whiteText, { color: TEAM_COLORS[team][0] }]}>{L('Hazırım  ▶')}</Text></Pressable>
         </LinearGradient>
-        <Pressable onPress={toggleMusic} style={s.link}><Text style={s.linkText}>{music ? '🎵 Müzik açık' : '🔇 Müzik kapalı'}</Text></Pressable>
-        <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>Oyundan çık</Text></Pressable>
+        <Pressable onPress={toggleMusic} style={s.link}><Text style={s.linkText}>{music ? L('🎵 Müzik açık') : L('🔇 Müzik kapalı')}</Text></Pressable>
+        <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>{L('Oyundan çık')}</Text></Pressable>
       </>
     );
   }
@@ -196,8 +197,8 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
     return (
       <LinearGradient colors={TEAM_COLORS[team]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={[s.ready, s.countBox]}>
         <Text style={s.readyTitle}>{name(team)}</Text>
-        <Animated.Text style={[count > 0 ? s.countNum : s.countGo, { opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.3, 1] }) }] }]}>{count > 0 ? count : 'Başla!'}</Animated.Text>
-        <Text style={s.readySub}>Hazır ol…</Text>
+        <Animated.Text style={[count > 0 ? s.countNum : s.countGo, { opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.3, 1] }) }] }]}>{count > 0 ? count : L('Başla!')}</Animated.Text>
+        <Text style={s.readySub}>{L('Hazır ol…')}</Text>
       </LinearGradient>
     );
   }
@@ -207,12 +208,12 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
     return (
       <>
         <View style={s.top}>
-          <Text style={s.teamName} numberOfLines={1}>{name(team)} · {turnScore(marks.map((x) => x.m))} puan</Text>
+          <Text style={s.teamName} numberOfLines={1}>{L('{0} · {1} puan', name(team), turnScore(marks.map((x) => x.m)))}</Text>
           <Text style={[s.time, remain <= 5 && { color: C.danger }]}>⏱ {remain}</Text>
         </View>
         <View style={s.barBg}><View style={[s.barFill, { width: `${(remain / secs) * 100}%`, backgroundColor: remain <= 5 ? C.danger : TEAM_COLORS[team][0] }]} /></View>
         {paused ? (
-          <View style={[s.taboo, s.pausedBox]}><Text style={s.readyEmoji}>⏸</Text><Text style={s.readyTitle}>Duraklatıldı</Text></View>
+          <View style={[s.taboo, s.pausedBox]}><Text style={s.readyEmoji}>⏸</Text><Text style={s.readyTitle}>{L('Duraklatıldı')}</Text></View>
         ) : (
           <View style={s.taboo}>
             <LinearGradient colors={TEAM_COLORS[team]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.wordBox}>
@@ -222,12 +223,12 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
           </View>
         )}
         <View style={s.actions}>
-          <Pressable disabled={paused} onPress={() => mark('ban')} style={[s.act, { backgroundColor: '#dc2626' }, paused && s.off]}><Text style={s.actIcon}>✗</Text><Text style={s.actText}>Yasak</Text></Pressable>
-          <Pressable disabled={paused || passLeft <= 0} onPress={() => mark('pass')} style={[s.act, { backgroundColor: '#d97706' }, (paused || passLeft <= 0) && s.off]}><Text style={s.actIcon}>↷</Text><Text style={s.actText}>Pas ({passLeft})</Text></Pressable>
-          <Pressable disabled={paused} onPress={() => mark('ok')} style={[s.act, { backgroundColor: '#16a34a' }, paused && s.off]}><Text style={s.actIcon}>✓</Text><Text style={s.actText}>Bildi</Text></Pressable>
+          <Pressable disabled={paused} onPress={() => mark('ban')} style={[s.act, { backgroundColor: '#dc2626' }, paused && s.off]}><Text style={s.actIcon}>✗</Text><Text style={s.actText}>{L('Yasak')}</Text></Pressable>
+          <Pressable disabled={paused || passLeft <= 0} onPress={() => mark('pass')} style={[s.act, { backgroundColor: '#d97706' }, (paused || passLeft <= 0) && s.off]}><Text style={s.actIcon}>↷</Text><Text style={s.actText}>{L('Pas ({0})', passLeft)}</Text></Pressable>
+          <Pressable disabled={paused} onPress={() => mark('ok')} style={[s.act, { backgroundColor: '#16a34a' }, paused && s.off]}><Text style={s.actIcon}>✓</Text><Text style={s.actText}>{L('Bildi')}</Text></Pressable>
         </View>
-        <Pressable onPress={pause} style={s.link}><Text style={s.linkText}>{paused ? '▶ Devam et' : '⏸ Duraklat'}</Text></Pressable>
-        {paused ? <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>Oyundan çık</Text></Pressable> : null}
+        <Pressable onPress={pause} style={s.link}><Text style={s.linkText}>{paused ? L('▶ Devam et') : L('⏸ Duraklat')}</Text></Pressable>
+        {paused ? <Pressable onPress={toMenu} style={s.link}><Text style={s.linkText}>{L('Oyundan çık')}</Text></Pressable> : null}
       </>
     );
   }
@@ -236,17 +237,17 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
     const n = turnScore(marks.map((x) => x.m));
     return (
       <>
-        <ScreenHeader emoji="⏰" title="Süre bitti!" subtitle={`${name(team)}: ${n > 0 ? '+' : ''}${n} puan`} />
-        <Card title="Bu turun kartları" hint="Yanlış bastıysan üstüne dokunup düzelt.">
-          {marks.length === 0 ? <Text style={s.tip}>Bu turda kart işaretlenmedi.</Text> : null}
+        <ScreenHeader emoji="⏰" title={L('Süre bitti!')} subtitle={L('{0}: {1}{2} puan', name(team), n > 0 ? '+' : '', n)} />
+        <Card title={L('Bu turun kartları')} hint={L('Yanlış bastıysan üstüne dokunup düzelt.')}>
+          {marks.length === 0 ? <Text style={s.tip}>{L('Bu turda kart işaretlenmedi.')}</Text> : null}
           {marks.map((x, k) => (
             <Pressable key={k} onPress={() => cycle(k)} style={s.row}>
               <Text style={s.rowWord}>{cardOf(CARDS[x.i], wordLang, banLang).word}</Text>
-              <Text style={[s.rowMark, { color: x.m === 'ok' ? C.success : x.m === 'ban' ? C.danger : C.warn }]}>{x.m === 'ok' ? '✓ Bildi' : x.m === 'ban' ? '✗ Yasak' : '↷ Pas'}</Text>
+              <Text style={[s.rowMark, { color: x.m === 'ok' ? C.success : x.m === 'ban' ? C.danger : C.warn }]}>{x.m === 'ok' ? L('✓ Bildi') : x.m === 'ban' ? L('✗ Yasak') : L('↷ Pas')}</Text>
             </Pressable>
           ))}
         </Card>
-        <Pressable onPress={confirmTurn} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Tamam, devam  →</Text></Pressable>
+        <Pressable onPress={confirmTurn} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Tamam, devam  →')}</Text></Pressable>
       </>
     );
   }
@@ -256,11 +257,11 @@ export function TabooGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay?
     <>
       <LinearGradient colors={winner < 0 ? ['#7c3aed', '#db2777'] : TEAM_COLORS[winner]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.ready}>
         <Text style={s.readyEmoji}>{winner < 0 ? '🤝' : '🏆'}</Text>
-        <Text style={s.readyTitle}>{winner < 0 ? 'Berabere!' : `${name(winner)} kazandı!`}</Text>
+        <Text style={s.readyTitle}>{winner < 0 ? L('Berabere!') : L('{0} kazandı!', name(winner))}</Text>
       </LinearGradient>
       {scoreBoard}
       <View style={{ gap: 10 }}>
-        <Pressable onPress={gated(() => { setPhase('menu'); })} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni oyun</Text></Pressable>
+        <Pressable onPress={gated(() => { setPhase('menu'); })} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Yeni oyun')}</Text></Pressable>
         <ProNudge pro={pro} onBuy={onBuy} />
       </View>
       <AdBanner pro={pro} />

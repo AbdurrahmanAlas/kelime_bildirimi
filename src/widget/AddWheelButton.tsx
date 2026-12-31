@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Alert, AppState, Pressable, StyleSheet, Text } from 'react-native';
 import { getWidgetInfo } from 'react-native-android-widget';
 import { addWidgetToHome } from './pin';
+import { L } from '../i18n';
 
 const COLOR = '#f97316';
 const count = async () => { try { return (await getWidgetInfo('WheelWidget')).length; } catch { return 0; } };
@@ -23,7 +24,7 @@ export function AddWheelButton() {
     setAdded(n > 0);
     if (pending.current && n > before.current) {
       pending.current = false; stop(); setWaiting(false);
-      Alert.alert('Eklendi ✓', 'Mini çark ana ekranına eklendi. Ana ekrana dönüp oynayabilirsin.');
+      Alert.alert(L('Eklendi ✓'), L('Mini çark ana ekranına eklendi. Ana ekrana dönüp oynayabilirsin.'));
     }
   }, []);
 
@@ -51,7 +52,7 @@ export function AddWheelButton() {
   return (
     <Pressable onPress={press} style={({ pressed }) => [s.btn, (pressed || waiting || added) && s.on]}>
       <Text style={s.text}>
-        {waiting ? '⏳ Ekleniyor…' : added ? '✓ Mini çark ana ekranda (bir tane daha ekle)' : '🎡 Mini çarkı ana ekrana ekle'}
+        {waiting ? L('⏳ Ekleniyor…') : added ? L('✓ Mini çark ana ekranda (bir tane daha ekle)') : L('🎡 Mini çarkı ana ekrana ekle')}
       </Text>
     </Pressable>
   );

@@ -19,13 +19,14 @@ import { Mistakes, loadMistakes } from './Mistakes';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
+import { L, lz } from '../i18n';
 
 export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle' | 'listen' | 'taboo';
 let nextMode: GameMode = 'wheel';
 /** Başka bir sekmeden belli bir oyunu açmak için: önce bunu çağır, sonra Öğren sekmesine geç. */
 export const openGame = (m: GameMode) => { nextMode = m; };
 
-const MODES: [GameMode, string, string][] = [['wheel', '🎡', 'Çark'], ['match', '🔗', 'Eşleştir'], ['listen', '🎧', 'Dinle'], ['quiz', '🎯', 'Quiz'], ['puzzle', '🧩', 'Bulmaca'], ['taboo', '🤫', 'Yasak']];
+const MODES: [GameMode, string, string][] = lz([['wheel', '🎡', 'Çark'], ['match', '🔗', 'Eşleştir'], ['listen', '🎧', 'Dinle'], ['quiz', '🎯', 'Quiz'], ['puzzle', '🧩', 'Bulmaca'], ['taboo', '🤫', 'Yasak']]);
 
 /** "Öğren" sekmesi: Kartlar (çevir ve tekrar et) ve Quiz (sınav). */
 export function Learn(props: ScreenProps) {
@@ -45,9 +46,9 @@ export function Learn(props: ScreenProps) {
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
       {!playing && (
         <View style={ds.joinRow}>
-          <TextInput value={entry} onChangeText={(v) => setEntry(v.replace(/\D/g, '').slice(0, 4))} keyboardType="number-pad" maxLength={4} placeholder="Oda kodu (4 rakam)" placeholderTextColor={C.muted} style={ds.joinInput} />
+          <TextInput value={entry} onChangeText={(v) => setEntry(v.replace(/\D/g, '').slice(0, 4))} keyboardType="number-pad" maxLength={4} placeholder={L('Oda kodu (4 rakam)')} placeholderTextColor={C.muted} style={ds.joinInput} />
           <Pressable disabled={entry.length !== 4} onPress={() => { setJoinCode(entry); setEntry(''); setDuel(true); }} style={[ds.joinBtn, { backgroundColor: props.t.accent }, entry.length !== 4 && { opacity: 0.5 }]}>
-            <Text style={ds.joinText}>Odaya katıl</Text>
+            <Text style={ds.joinText}>{L('Odaya katıl')}</Text>
           </Pressable>
         </View>
       )}
@@ -62,8 +63,8 @@ export function Learn(props: ScreenProps) {
       )}
       {!playing && wrongCount > 0 && (
         <Pressable onPress={() => setMistakes(true)} style={ds.mistakes}>
-          <Text style={ds.joinText}>🌱 Yanlışlarım · {wrongCount} kelime</Text>
-          <Text style={ds.joinText}>Tekrar et ›</Text>
+          <Text style={ds.joinText}>{L('🌱 Yanlışlarım · {0} kelime', wrongCount)}</Text>
+          <Text style={ds.joinText}>{L('Tekrar et ›')}</Text>
         </Pressable>
       )}
       {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'taboo' ? <TabooGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
@@ -94,10 +95,10 @@ function DuelBanner({ t, onPress }: { t: ScreenProps['t']; onPress: () => void }
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={ds.band}>
           <Text style={ds.sword}>⚔️</Text>
           <View style={{ flex: 1 }}>
-            <Text style={ds.title}>Arkadaşlarınla yarış</Text>
-            <Text style={ds.sub}>Oda kur, 4 haneli kodla yarış</Text>
+            <Text style={ds.title}>{L('Arkadaşlarınla yarış')}</Text>
+            <Text style={ds.sub}>{L('Oda kur, 4 haneli kodla yarış')}</Text>
           </View>
-          <Animated.View style={[ds.badge, { opacity: blink }]}><Text style={ds.badgeText}>YENİ</Text></Animated.View>
+          <Animated.View style={[ds.badge, { opacity: blink }]}><Text style={ds.badgeText}>{L('YENİ')}</Text></Animated.View>
           <Text style={ds.arrow}>›</Text>
         </LinearGradient>
       </Animated.View>

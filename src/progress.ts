@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useState } from 'react';
+import { L, lz } from './i18n';
 
 // Öğrenme yolculuğu: XP, seri (streak), günlük hedef, bilinen kelimeler ve rozetler. Hepsi cihazda tutulur.
 const KEY = 'progress.v1';
@@ -111,7 +112,7 @@ export async function recordCards(knownWords: string[], total: number) {
 }
 
 // ---- Seviye (XP) ve rozetler
-export const LEVEL_NAMES = ['Acemi', 'Meraklı', 'Öğrenci', 'Gezgin', 'Kâşif', 'Usta', 'Bilge', 'Dilbaz', 'Efsane'];
+export const LEVEL_NAMES = lz(['Acemi', 'Meraklı', 'Öğrenci', 'Gezgin', 'Kâşif', 'Usta', 'Bilge', 'Dilbaz', 'Efsane']);
 export function levelFor(xp: number): { level: number; name: string; into: number; need: number } {
   let level = 1, floor = 0, need = 100;
   while (xp >= floor + need) { floor += need; level++; need = 100 + (level - 1) * 60; }
@@ -121,21 +122,21 @@ export function levelFor(xp: number): { level: number; name: string; into: numbe
 export type Badge = { id: string; emoji: string; title: string; text: string; ok: boolean };
 export function badgesFor(p: Progress): Badge[] {
   return [
-    { id: 'first', emoji: '🌱', title: 'İlk adım', text: 'İlk XP\'ni kazan', ok: p.xp > 0 },
-    { id: 'quiz1', emoji: '🎯', title: 'Quiz zamanı', text: 'İlk quiz turunu bitir', ok: p.quizzes >= 1 },
-    { id: 'perfect', emoji: '💯', title: 'Kusursuz', text: 'Bir turu hatasız bitir', ok: p.perfect >= 1 },
-    { id: 's3', emoji: '🔥', title: '3 gün seri', text: '3 gün üst üste çalış', ok: p.bestStreak >= 3 },
-    { id: 's7', emoji: '⚡', title: '7 gün seri', text: 'Bir hafta bırakma', ok: p.bestStreak >= 7 },
-    { id: 's30', emoji: '🏆', title: '30 gün seri', text: 'Bir ay boyunca her gün', ok: p.bestStreak >= 30 },
-    { id: 'k50', emoji: '📗', title: '50 kelime', text: '50 kelimeyi öğren', ok: p.known.length >= 50 },
-    { id: 'k250', emoji: '📘', title: '250 kelime', text: '250 kelimeyi öğren', ok: p.known.length >= 250 },
-    { id: 'k1000', emoji: '📕', title: '1000 kelime', text: '1000 kelimeyi öğren', ok: p.known.length >= 1000 },
-    { id: 'cards', emoji: '🃏', title: 'Kart ustası', text: '100 kart çalış', ok: p.cards >= 100 },
-    { id: 'match1', emoji: '🧩', title: 'Eşleştirmeci', text: 'İlk eşleştirmeyi bitir', ok: (p.matches ?? 0) >= 1 },
-    { id: 'wheel1', emoji: '🎡', title: 'Çark dönüyor', text: 'İlk harf çarkını bitir', ok: (p.wheels ?? 0) >= 1 },
-    { id: 'puz1', emoji: '🧩', title: 'Bulmaca avcısı', text: 'İlk kelime bulmacayı çöz', ok: (p.puzzles ?? 0) >= 1 },
-    { id: 'puz10', emoji: '🔎', title: 'Bulmaca ustası', text: '10 bulmaca çöz', ok: (p.puzzles ?? 0) >= 10 },
-    { id: 'xp1000', emoji: '💎', title: '1000 XP', text: '1000 XP topla', ok: p.xp >= 1000 },
+    { id: 'first', emoji: '🌱', title: L('İlk adım'), text: L('İlk XP\'ni kazan'), ok: p.xp > 0 },
+    { id: 'quiz1', emoji: '🎯', title: L('Quiz zamanı'), text: L('İlk quiz turunu bitir'), ok: p.quizzes >= 1 },
+    { id: 'perfect', emoji: '💯', title: L('Kusursuz'), text: L('Bir turu hatasız bitir'), ok: p.perfect >= 1 },
+    { id: 's3', emoji: '🔥', title: L('3 gün seri'), text: L('3 gün üst üste çalış'), ok: p.bestStreak >= 3 },
+    { id: 's7', emoji: '⚡', title: L('7 gün seri'), text: L('Bir hafta bırakma'), ok: p.bestStreak >= 7 },
+    { id: 's30', emoji: '🏆', title: L('30 gün seri'), text: L('Bir ay boyunca her gün'), ok: p.bestStreak >= 30 },
+    { id: 'k50', emoji: '📗', title: L('50 kelime'), text: L('50 kelimeyi öğren'), ok: p.known.length >= 50 },
+    { id: 'k250', emoji: '📘', title: L('250 kelime'), text: L('250 kelimeyi öğren'), ok: p.known.length >= 250 },
+    { id: 'k1000', emoji: '📕', title: L('1000 kelime'), text: L('1000 kelimeyi öğren'), ok: p.known.length >= 1000 },
+    { id: 'cards', emoji: '🃏', title: L('Kart ustası'), text: L('100 kart çalış'), ok: p.cards >= 100 },
+    { id: 'match1', emoji: '🧩', title: L('Eşleştirmeci'), text: L('İlk eşleştirmeyi bitir'), ok: (p.matches ?? 0) >= 1 },
+    { id: 'wheel1', emoji: '🎡', title: L('Çark dönüyor'), text: L('İlk harf çarkını bitir'), ok: (p.wheels ?? 0) >= 1 },
+    { id: 'puz1', emoji: '🧩', title: L('Bulmaca avcısı'), text: L('İlk kelime bulmacayı çöz'), ok: (p.puzzles ?? 0) >= 1 },
+    { id: 'puz10', emoji: '🔎', title: L('Bulmaca ustası'), text: L('10 bulmaca çöz'), ok: (p.puzzles ?? 0) >= 10 },
+    { id: 'xp1000', emoji: '💎', title: L('1000 XP'), text: L('1000 XP topla'), ok: p.xp >= 1000 },
   ];
 }
 
@@ -162,11 +163,11 @@ export function reminderPlan(now: Date, hour: number, p: Pick<Progress, 'todayXp
     if (d.getTime() <= now.getTime() + 60000) continue;
     if (k === 0 && doneToday) continue;
     let title: string, body: string;
-    if (k === 0 && p.streak > 0) { title = `🔥 ${p.streak} günlük serin tehlikede!`; body = 'Bugün sadece 2 dakika ayır, serin bozulmasın.'; }
-    else if (k === 0) { title = '📚 Bugünkü hedefin seni bekliyor'; body = 'Birkaç kart ya da bir quiz yeter. Hadi başla!'; }
-    else if (k === 1 && doneToday && p.streak > 0) { title = `🔥 ${p.streak + 1}. güne hazır mısın?`; body = 'Serini sürdür: bugünün kelimeleri hazır.'; }
-    else if (k === 1) { title = '🌱 Seni özledik'; body = 'Bugün 2 dakikanı ver, yeniden başlayalım.'; }
-    else { title = '👋 Kelimeler seni bekliyor'; body = 'Her gün biraz, büyük fark. Bugün bir tur oyna!'; }
+    if (k === 0 && p.streak > 0) { title = L('🔥 {0} günlük serin tehlikede!', p.streak); body = L('Bugün sadece 2 dakika ayır, serin bozulmasın.'); }
+    else if (k === 0) { title = L('📚 Bugünkü hedefin seni bekliyor'); body = L('Birkaç kart ya da bir quiz yeter. Hadi başla!'); }
+    else if (k === 1 && doneToday && p.streak > 0) { title = L('🔥 {0}. güne hazır mısın?', p.streak + 1); body = L('Serini sürdür: bugünün kelimeleri hazır.'); }
+    else if (k === 1) { title = L('🌱 Seni özledik'); body = L('Bugün 2 dakikanı ver, yeniden başlayalım.'); }
+    else { title = L('👋 Kelimeler seni bekliyor'); body = L('Her gün biraz, büyük fark. Bugün bir tur oyna!'); }
     out.push({ date: d, title, body });
   }
   return out;

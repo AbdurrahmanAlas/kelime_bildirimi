@@ -30,14 +30,15 @@ import { setVoiceOverrides, warmUpSpeech } from './src/speech';
 import { scheduleStreakReminders } from './src/streak';
 import { More } from './src/screens/More';
 import { Onboarding } from './src/screens/Onboarding';
+import { L, initLang, lz, onLang, uiLang } from './src/i18n';
 
-const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap; color: string }[] = [
+const TABS: { id: Tab; label: string; icon: keyof typeof Ionicons.glyphMap; color: string }[] = lz([
   { id: 'learn', label: 'Öğren', icon: 'game-controller', color: '#34d399' },
   { id: 'home', label: 'Bugün', icon: 'sunny', color: '#fbbf24' },
   { id: 'words', label: 'Kelimeler', icon: 'library', color: '#60a5fa' },
   { id: 'journey', label: 'Yolculuk', icon: 'rocket', color: '#c084fc' },
   { id: 'more', label: 'Ayarlar', icon: 'settings', color: '#fb923c' },
-];
+]);
 
 /** Alt sekme düğmesi: seçilince simge yaylanarak büyür ve renklenir. */
 function TabButton({ icon, label, on, accent, onPress }: { icon: keyof typeof Ionicons.glyphMap; label: string; on: boolean; accent: string; onPress: () => void }) {
@@ -70,6 +71,7 @@ function Main() {
   useEffect(() => { setVoiceOverrides(st.voices); }, [st.voices]);
   useEffect(() => { widgetAlarmSet(st.widgetIntervalMin ?? st.intervalMin); }, [st.widgetIntervalMin, st.intervalMin]);
   const [ready, setReady] = useState(false);
+  const [lang, setLang] = useState(uiLang());
   const [racing, setRacing] = useState(false);
   const [tab, setTabRaw] = useState<Tab>('learn');
   const [sub, setSub] = useState<'content' | 'look' | 'more'>('content');
@@ -130,6 +132,7 @@ function Main() {
 
   useEffect(() => {
     (async () => {
+      setLang(await initLang());
       // Pro durumu, kelime seçiminden önce bilinmeli (ilk bildirim planı doğru havuzdan yapılsın).
       setAdminState(await loadAdmin());
       const p = await loadAccess();
@@ -185,13 +188,24 @@ function Main() {
     return () => { sub.remove(); cleanup(); lowSub?.remove(); unTrial(); clearInterval(trialTimer); };
   }, [refreshStatus, applyPro, applyRemote]);
 
+  // Uygulama dili değişince ekran yeniden kurulur; widget ve bildirimler de yeni dilde hazırlanır
+  useEffect(() => onLang((l) => {
+    setLang(l);
+    void (async () => {
+      await refreshWidgets(stRef.current);
+      await rescheduleAll(stRef.current);
+      await scheduleStreakReminders(stRef.current);
+      await refreshStatus();
+    })();
+  }), [refreshStatus]);
+
   const update = useCallback(async (patch: Partial<Settings>) => {
     let denied = false;
     const hadPermission = patch.enabled ? await permissionGranted() : true;
     if (patch.enabled && !(await ensurePermission())) {
       denied = true;
-      Alert.alert('İzin gerekli', 'Bildirimleri telefon ayarlarından açmalısın.', [
-        { text: 'Vazgeç' }, { text: 'Ayarları aç', onPress: () => Linking.openSettings() },
+      Alert.alert(L('İzin gerekli'), L('Bildirimleri telefon ayarlarından açmalısın.'), [
+        { text: L('Vazgeç') }, { text: L('Ayarları aç'), onPress: () => Linking.openSettings() },
       ]);
     }
     const before = stRef.current;
@@ -209,19 +223,19 @@ function Main() {
   }, [refreshStatus]);
 
   const onTest = async () => {
-    if (!(await ensurePermission())) return Alert.alert('Bildirim izni verilmedi');
+    if (!(await ensurePermission())) return Alert.alert(L('Bildirim izni verilmedi'));
     await sendTest(st);
-    Alert.alert('Test gönderildi', '5 saniye içinde sessiz bir bildirim gelmeli. Ekranı kilitleyip kilit ekranında da bak.');
+    Alert.alert(L('Test gönderildi'), L('5 saniye içinde sessiz bir bildirim gelmeli. Ekranı kilitleyip kilit ekranında da bak.'));
   };
 
   if (!ready) return null;
   const t = themeOf(st.theme);
   // "Pro'yu gör": kurulum bittiyse Ayarlar'daki Pro kartına götürür (orada seçenekler ve fiyatlar var)
   const onBuy = () => {
-    if (!stRef.current.onboarded) Alert.alert('Kelime Pro', "Kurulumu bitirdikten sonra Ayarlar sekmesinden Pro'ya geçebilirsin.");
+    if (!stRef.current.onboarded) Alert.alert(L('Kelime Pro'), L('Kurulumu bitirdikten sonra Ayarlar sekmesinden Pro\'ya geçebilirsin.'));
     else { setSub('more'); setTabRaw('more'); }
   };
-  const unavailable = () => Alert.alert('Satın alma şu an kullanılamıyor', 'Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.');
+  const unavailable = () => Alert.alert(L('Satın alma şu an kullanılamıyor'), L('Uygulamayı Google Play üzerinden kurduğundan emin ol ve tekrar dene.'));
   const onBuyLifetime = async () => { try { await buyPro(); } catch { unavailable(); } };
   const onBuySub = async () => { try { await buySub(); } catch { unavailable(); } };
   const onAdminChange = () => { setSt({ ...stRef.current }); refreshWidgets(stRef.current); rescheduleAll(stRef.current); };
@@ -230,7 +244,7 @@ function Main() {
     return (
       <>
         <StatusBar style="light" />
-        <Onboarding {...props} onDone={refreshStatus} />
+        <Onboarding key={lang} {...props} onDone={refreshStatus} />
       </>
     );
   }
@@ -242,16 +256,16 @@ function Main() {
   const onRestore = async () => {
     const ok = await restorePro();
     await applyPro(ok || trialActive());
-    Alert.alert(ok ? 'Satın alımın geri yüklendi' : 'Geri yüklenecek satın alım bulunamadı');
+    Alert.alert(ok ? L('Satın alımın geri yüklendi') : L('Geri yüklenecek satın alım bulunamadı'));
   };
 
   return (
-    <LinearGradient colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
+    <LinearGradient key={lang} colors={[t.bg1, t.bg2]} style={[s.root, { paddingTop: insets.top }]}>
       <StatusBar style="light" />
       <Backdrop t={t} />
       {tab === 'more' && (
         <View style={s.subBar}>
-          <SubTabs value={sub} onChange={setSub} options={[{ id: 'content', label: 'İçerik', icon: 'albums', color: '#38bdf8' }, { id: 'look', label: 'Görünüm', icon: 'color-palette', color: '#f472b6' }, { id: 'more', label: 'Ayarlar', icon: 'settings', color: '#fb923c' }]} />
+          <SubTabs value={sub} onChange={setSub} options={[{ id: 'content', label: L('İçerik'), icon: 'albums', color: '#38bdf8' }, { id: 'look', label: L('Görünüm'), icon: 'color-palette', color: '#f472b6' }, { id: 'more', label: L('Ayarlar'), icon: 'settings', color: '#fb923c' }]} />
         </View>
       )}
       <ScrollView ref={scrollRef} contentContainerStyle={[s.content, { paddingBottom: 110 + insets.bottom }]} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">

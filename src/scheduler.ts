@@ -4,6 +4,7 @@ import { Settings } from './storage';
 import { Word, emojiPrefix, exampleFor, exampleLangs, txs } from './words';
 import { nextSlots, wordAt } from './wordPicker';
 import { themeOf } from './theme';
+import { L } from './i18n';
 
 // iOS en fazla 64 bekleyen yerel bildirime izin verir; 60 tanesini planlıyoruz.
 // Android'de daha fazlası mümkün (5 dk sıklıkta gün boyu yetsin diye 150).
@@ -28,7 +29,7 @@ export async function ensureChannel() {
   // Yüksek önem: bildirim ekranın üstünden açılır; ses ve titreşim yok.
   for (const id of OLD_CHANNELS) await Notifications.deleteNotificationChannelAsync(id);
   await Notifications.setNotificationChannelAsync(CHANNEL, {
-    name: 'Kelimeler',
+    name: L('Kelimeler'),
     importance: Notifications.AndroidImportance.HIGH,
     sound: null,
     vibrationPattern: null,
@@ -163,7 +164,7 @@ export async function scheduledCount(): Promise<number> {
 export async function sendTest(s: Settings) {
   await ensureChannel();
   const w = wordAt(new Date(), s);
-  const { title, body } = w ? formatWord(w, s) : { title: 'Test', body: 'Bildirimler çalışıyor' };
+  const { title, body } = w ? formatWord(w, s) : { title: 'Test', body: L('Bildirimler çalışıyor') };
   await Notifications.scheduleNotificationAsync({
     content: { title, body, color: themeOf(s.theme).accent, sound: false },
     trigger: {

@@ -18,7 +18,8 @@ class PinnedReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent?) {
     val id = intent?.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, -1) ?: -1
     if (id > 0) Pinned.remember(context, id)
-    Toast.makeText(context, "Widget ana ekrana eklendi ✅", Toast.LENGTH_LONG).show()
+    val msg = if (java.util.Locale.getDefault().language == "tr") "Widget ana ekrana eklendi ✅" else "Widget added to the home screen ✅"
+    Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
   }
 }
 

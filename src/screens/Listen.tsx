@@ -14,6 +14,7 @@ import { AdBanner, ExtraPlayButton, ProNudge, afterGame, noteGameDone } from '..
 import { recordQuiz } from '../progress';
 import { Question, buildRound, endMessage, levelPool, loadQuiz, starsFor, updateWeak, ROUND_SIZE, TASTE_SIZE } from '../quiz';
 import { LISTEN_FREE_PER_DAY, ListenStats, grantListenExtra, listenLeft, listenTasteUsed, loadListen, saveListen } from '../listen';
+import { L } from '../i18n';
 
 type Phase = 'menu' | 'play' | 'end';
 const SLOW = 0.5;
@@ -53,7 +54,7 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
     if (blocked) return;
     const weak = new Set((await loadQuiz()).weak);
     const round = buildRound(pool, weak, find, clueLang, false, Math.random, isTaste ? TASTE_SIZE : ROUND_SIZE);
-    if (round.length < TASTE_SIZE) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
+    if (round.length < TASTE_SIZE) { setMsg(L('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.')); return; }
     setMsg(''); setTaste(isTaste && lv !== 'ALL' ? lv : undefined);
     right.current = []; wrong.current = [];
     setI(0); setPicked(null); setShown(false); setCorrect(0); setQs(round); setPhase('play');
@@ -87,25 +88,25 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
     return (
       <>
         <GameHero
-          colors={['#0ea5e9', '#6366f1']} emoji="🎧" title="Dinle ve bul" subtitle="Kelimeyi dinle, anlamını seç. Sesini aç!"
-          cta={blocked ? 'Bugünlük bitti' : isTaste ? 'Tadımlık başla  ▶' : 'Başla  ▶'} ctaDisabled={!!blocked || !stats} onCta={() => void begin()}
-          note={!pro && !isTaste ? `Bugün ${left} hak kaldı` : isTaste ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
+          colors={['#0ea5e9', '#6366f1']} emoji="🎧" title={L('Dinle ve bul')} subtitle={L('Kelimeyi dinle, anlamını seç. Sesini aç!')}
+          cta={blocked ? L('Bugünlük bitti') : isTaste ? L('Tadımlık başla  ▶') : L('Başla  ▶')} ctaDisabled={!!blocked || !stats} onCta={() => void begin()}
+          note={!pro && !isTaste ? L('Bugün {0} hak kaldı', left) : isTaste ? L('🔒 Bu seviyeden ücretsiz tadımlık') : undefined}
         />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={L('▶️ Reklam izle, {0} seviyesini bugünlük aç', levelLabel(lv))} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantListenExtra(); setStats(await loadListen()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
-            <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : '💎 Sınırsız oynamak için Pro'}</Text>
+            <Text style={s.btnText}>{blocked === 'taste' ? L('💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç') : L('💎 Sınırsız oynamak için Pro')}</Text>
           </Pressable>
         ) : null}
-        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
-          <Text style={s.label}>👂 Duyacağın dil</Text>
+        <Collapsible title={L('🌍 Dil')} value={pairLabel(clueLang, find)}>
+          <Text style={s.label}>{L('👂 Duyacağın dil')}</Text>
           <Row cols={3}>{LANGS.map((l) => <Chip key={l.code} accent={t.accent} on={find === l.code} onPress={() => setFind(l.code)} label={`${l.flag} ${l.name}`} />)}</Row>
-          <Text style={s.label}>💬 Şıkların dili</Text>
+          <Text style={s.label}>{L('💬 Şıkların dili')}</Text>
           <Row cols={3}>{LANGS.filter((l) => l.code !== find).map((l) => <Chip key={l.code} accent={t.accent} on={clueLang === l.code} onPress={() => setClue(l.code)} label={`${l.flag} ${l.name}`} />)}</Row>
         </Collapsible>
-        <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+        <Collapsible title={L('📚 Seviye')} value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Collapsible>
         <AdBanner pro={pro} />
@@ -117,14 +118,14 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
     const stars = starsFor(correct, qs.length);
     return (
       <>
-        <ScreenHeader emoji="🏁" title="Tur bitti" />
+        <ScreenHeader emoji="🏁" title={L('Tur bitti')} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.stars}>{[0, 1, 2].map((k) => (k < stars ? '⭐' : '☆')).join(' ')}</Text>
           <Text style={s.heroBig}>{correct} / {qs.length}</Text>
           <Text style={s.heroSub}>{endMessage(stars)}</Text>
         </LinearGradient>
         {wrong.current.length > 0 && (
-          <Card title="Tekrar dinle" hint="Dokun, sesli dinle">
+          <Card title={L('Tekrar dinle')} hint={L('Dokun, sesli dinle')}>
             {wrong.current.map((q, k) => (
               <Pressable key={k} onPress={() => speak(q.prompt, q.from)} style={s.row}>
                 <Text style={s.word}>{emojiPrefix(q.word, st.showEmoji)}{q.prompt}</Text>
@@ -134,9 +135,9 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
           </Card>
         )}
         <View style={{ gap: 10 }}>
-          {!taste && <Pressable onPress={gated(() => { if (listenLeft(stats!, pro) > 0) void begin(); else setPhase('menu'); })} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni tur</Text></Pressable>}
-          {taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>
+          {!taste && <Pressable onPress={gated(() => { if (listenLeft(stats!, pro) > 0) void begin(); else setPhase('menu'); })} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Yeni tur')}</Text></Pressable>}
+          {taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Bu seviyenin tamamını Pro ile aç')}</Text></Pressable> : null}
+          <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>{L('Menüye dön')}</Text></Pressable>
           <ProNudge pro={pro} onBuy={onBuy} />
         </View>
         <AdBanner pro={pro} />
@@ -155,10 +156,10 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
       </View>
       <View style={s.card}>
         <Pressable onPress={() => speak(q.prompt, q.from)} style={[s.big, { backgroundColor: t.accent }]}><Text style={s.bigText}>🔊</Text></Pressable>
-        <Pressable onPress={() => speak(q.prompt, q.from, SLOW)} style={s.slow}><Text style={s.slowText}>🐢 Yavaş dinle</Text></Pressable>
+        <Pressable onPress={() => speak(q.prompt, q.from, SLOW)} style={s.slow}><Text style={s.slowText}>{L('🐢 Yavaş dinle')}</Text></Pressable>
         {done || shown
           ? <Text style={s.reveal}>{q.prompt}</Text>
-          : <Pressable onPress={() => setShown(true)} hitSlop={10}><Text style={s.linkText}>Duyamıyorum, yazıyı göster</Text></Pressable>}
+          : <Pressable onPress={() => setShown(true)} hitSlop={10}><Text style={s.linkText}>{L('Duyamıyorum, yazıyı göster')}</Text></Pressable>}
       </View>
       <View style={{ gap: 10 }}>
         {q.options.map((o, k) => {
@@ -173,7 +174,7 @@ export function ListenGame({ st, t, pro, onBuy, onPlay }: ScreenProps & { onPlay
         })}
       </View>
       {done && picked !== q.answer && (
-        <Pressable onPress={() => next(correct)} style={[s.btn, { backgroundColor: t.accent, marginTop: 14 }]}><Text style={s.btnText}>Devam  →</Text></Pressable>
+        <Pressable onPress={() => next(correct)} style={[s.btn, { backgroundColor: t.accent, marginTop: 14 }]}><Text style={s.btnText}>{L('Devam  →')}</Text></Pressable>
       )}
     </>
   );

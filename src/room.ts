@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ROOM_DB } from './config';
 import { Challenge } from './challenge';
+import { L } from './i18n';
 
 // Oda: 4 haneli kodla girilen yarışma. Oda, oyunun tohumunu ve ayarlarını tutar (herkes AYNI soruları görür),
 // oyuncular da ilerlemelerini yazar. Firebase REST ile; ek kütüphane yok, hesap yok.
@@ -27,10 +28,10 @@ async function api(path: string, method = 'GET', body?: unknown): Promise<any> {
   const timer = setTimeout(() => ctl.abort(), 8000);
   try {
     const res = await fetch(`${ROOM_DB}/rooms/${path}.json`, { method, body: body === undefined ? undefined : JSON.stringify(body), signal: ctl.signal });
-    if (!res.ok) throw new RoomError(res.status === 401 || res.status === 403 ? 'Sunucu izin vermedi.' : `Sunucu hatası (${res.status}).`);
+    if (!res.ok) throw new RoomError(res.status === 401 || res.status === 403 ? L('Sunucu izin vermedi.') : L('Sunucu hatası ({0}).', res.status));
     return await res.json();
   } catch (e) {
-    throw e instanceof RoomError ? e : new RoomError('Bağlantı yok. İnternetini kontrol et.');
+    throw e instanceof RoomError ? e : new RoomError(L('Bağlantı yok. İnternetini kontrol et.'));
   } finally { clearTimeout(timer); }
 }
 
@@ -46,20 +47,20 @@ export async function createRoom(ch: Challenge, pid: string, name: string, rnd: 
     if (typeof saved?.at === 'number') skew = saved.at - Date.now();
     return code;
   }
-  throw new RoomError('Boş oda bulunamadı, tekrar dene.');
+  throw new RoomError(L('Boş oda bulunamadı, tekrar dene.'));
 }
 
 export async function joinRoom(code: string, pid: string, name: string, version: number): Promise<Room> {
   const room = await getRoom(code);
-  if (!room || serverNow() - room.at > ROOM_LIFE) throw new RoomError('Bu kodla açık oda yok.');
-  if (room.v !== version) throw new RoomError('Uygulama sürümleri farklı. Herkes uygulamayı güncellesin.');
+  if (!room || serverNow() - room.at > ROOM_LIFE) throw new RoomError(L('Bu kodla açık oda yok.'));
+  if (room.v !== version) throw new RoomError(L('Uygulama sürümleri farklı. Herkes uygulamayı güncellesin.'));
   const players = room.p ?? {};
   if (players[pid]) {
     syncClock(await api(`${code}/p/${pid}`, 'PATCH', { t: TS }));
     return room;
   }
   const used = Object.values(players).map((p) => p.k);
-  if (used.length >= MAX_PLAYERS) throw new RoomError(`Oda dolu (en çok ${MAX_PLAYERS} kişi).`);
+  if (used.length >= MAX_PLAYERS) throw new RoomError(L('Oda dolu (en çok {0} kişi).', MAX_PLAYERS));
   let k = 0;
   while (used.includes(k)) k++;
   const me: Player = { n: name, k };

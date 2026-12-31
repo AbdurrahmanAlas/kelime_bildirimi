@@ -1,3 +1,4 @@
+import { lz } from './i18n';
 export const C = {
   text: '#FFFFFF',
   muted: 'rgba(255,255,255,0.62)',
@@ -21,7 +22,7 @@ export type Theme = {
   accent: string;
 };
 
-export const THEMES: Theme[] = [
+export const THEMES: Theme[] = lz([
   { id: 'sunset', name: 'Gün batımı', g1: '#FF5F6D', g2: '#FFC371', bg1: '#2E1020', bg2: '#140A1C', accent: '#FF7A59' },
   { id: 'ocean', name: 'Okyanus', g1: '#1FA2FF', g2: '#12D8FA', bg1: '#08233A', bg2: '#050F1E', accent: '#38BDF8' },
   { id: 'purple', name: 'Mor rüya', g1: '#8E2DE2', g2: '#4A00E0', bg1: '#241046', bg2: '#0C0720', accent: '#A855F7' },
@@ -30,7 +31,7 @@ export const THEMES: Theme[] = [
   { id: 'neon', name: 'Neon', g1: '#F953C6', g2: '#4A00E0', bg1: '#2A0B3A', bg2: '#0E0620', accent: '#F953C6' },
   { id: 'gold', name: 'Altın', g1: '#F7971E', g2: '#FFD200', bg1: '#33220A', bg2: '#150E05', accent: '#FFB020' },
   { id: 'rose', name: 'Gül', g1: '#EE0979', g2: '#FF6A00', bg1: '#35091F', bg2: '#16060E', accent: '#F43F5E' },
-];
+]);
 
 export function themeOf(id?: string): Theme {
   return THEMES.find((t) => t.id === id) ?? THEMES[0];

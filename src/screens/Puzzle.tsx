@@ -20,6 +20,7 @@ import {
   DIFFS, Diff, FREE_PUZZLES_PER_DAY, grantPuzzleExtra, PUZZLE_LANGS, Puzzle as PuzzleT, PuzzleStats, dailyDone, diffOf, generate, loadPuzzle, matchPath,
   puzzlePool, puzzleTasteUsed, puzzlesLeft, savePuzzle, seedOf, seeded, snapPath, starsForPuzzle, xpForPuzzle,
 } from '../puzzle';
+import { L } from '../i18n';
 
 const FOUND = ['#34d399', '#60a5fa', '#f472b6', '#fbbf24', '#a78bfa', '#fb923c', '#2dd4bf', '#f87171', '#a3e635', '#38bdf8', '#e879f9', '#facc15'];
 type Phase = 'menu' | 'play' | 'end';
@@ -66,7 +67,7 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
     const { pool, taste: isTaste } = puzzlePool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf(dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const p = generate(pool, find, clueLang, d, level, rnd);
-    if (!p) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
+    if (!p) { setMsg(L('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.')); return; }
     setMsg(''); setPz(p); setDaily(!ch && isDaily); setTaste(!ch && !isDaily && isTaste && level !== 'ALL' ? level : undefined); t0.current = Date.now();
     setFound(new Set()); setSel([]); setHints(0); setHintCell(null); setRes(null); setPhase('play');
   };
@@ -117,22 +118,22 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
     return (
       <>
         <GameHero
-          colors={GAME_COLORS.puzzle} emoji="🧩" title="Kelime Bulmaca" subtitle="Harflerin arasına saklanmış kelimeleri bul. Parmağını sürükle."
-          cta={blocked === 'diff' ? '🔒 Pro gerekli' : blocked ? 'Bugünlük bitti' : locked ? 'Tadımlık başla  ▶' : 'Bulmaca başlat  ▶'} ctaDisabled={!!blocked} onCta={() => begin(false)}
-          note={!pro && !locked && blocked !== 'diff' ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
+          colors={GAME_COLORS.puzzle} emoji="🧩" title={L('Kelime Bulmaca')} subtitle={L('Harflerin arasına saklanmış kelimeleri bul. Parmağını sürükle.')}
+          cta={blocked === 'diff' ? L('🔒 Pro gerekli') : blocked ? L('Bugünlük bitti') : locked ? L('Tadımlık başla  ▶') : L('Bulmaca başlat  ▶')} ctaDisabled={!!blocked} onCta={() => begin(false)}
+          note={!pro && !locked && blocked !== 'diff' ? L('Bugün {0} hak kaldı', left) : locked ? L('🔒 Bu seviyeden ücretsiz tadımlık') : undefined}
         />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={L('▶️ Reklam izle, {0} seviyesini bugünlük aç', levelLabel(lv))} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantPuzzleExtra(); setStats(await loadPuzzle()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
             <Text style={s.btnText}>
-              {blocked === 'diff' ? '💎 Zor ve Usta için Pro\'yu aç' : blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${FREE_PUZZLES_PER_DAY} bulmaca bitti · Sınırsız için Pro`}
+              {blocked === 'diff' ? L('💎 Zor ve Usta için Pro\'yu aç') : blocked === 'taste' ? L('💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç') : L('💎 Bugünkü {0} bulmaca bitti · Sınırsız için Pro', FREE_PUZZLES_PER_DAY)}
             </Text>
           </Pressable>
         ) : null}
-        <DailyRow title="Günün bulmacası" sub="Herkese aynı bulmaca · +25 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
-        <Text style={s.sectionLabel}>Zorluk</Text>
+        <DailyRow title={L('Günün bulmacası')} sub={L('Herkese aynı bulmaca · +25 XP bonus')} done={!dailyOk} onPress={() => begin(true)} />
+        <Text style={s.sectionLabel}>{L('Zorluk')}</Text>
         <View style={s.tiles}>
           {DIFFS.map((d) => (
             <Pressable key={d.id} onPress={() => setDiff(d.id)} style={[s.dTile, diff === d.id && { borderColor: '#fff', backgroundColor: 'rgba(255,255,255,0.16)' }]}>
@@ -142,11 +143,11 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
             </Pressable>
           ))}
         </View>
-        <Text style={s.dHint}>{dd.words} kelime · {dd.text}</Text>
-        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+        <Text style={s.dHint}>{L('{0} kelime · {1}', dd.words, dd.text)}</Text>
+        <Collapsible title={L('🌍 Dil')} value={pairLabel(clueLang, find)}>
           <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
-        <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+        <Collapsible title={L('📚 Seviye')} value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Collapsible>
         <AdBanner pro={pro} />
@@ -157,14 +158,14 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
   if (phase === 'end' && pz && res) {
     return (
       <>
-        <ScreenHeader emoji="🏁" title="Bulmaca çözüldü!" />
+        <ScreenHeader emoji="🏁" title={L('Bulmaca çözüldü!')} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.stars}>{'⭐'.repeat(res.stars)}{'☆'.repeat(3 - res.stars)}</Text>
-          <Text style={s.heroBig}>{pz.words.length} kelime buldun</Text>
-          <Text style={s.heroSub}>{hints === 0 ? 'İpucu kullanmadan! 👑' : `${hints} ipucu kullandın`}</Text>
-          <Text style={s.xpPill}>+{res.xp} XP</Text>
+          <Text style={s.heroBig}>{L('{0} kelime buldun', pz.words.length)}</Text>
+          <Text style={s.heroSub}>{hints === 0 ? L('İpucu kullanmadan! 👑') : L('{0} ipucu kullandın', hints)}</Text>
+          <Text style={s.xpPill}>{L('+{0} XP', res.xp)}</Text>
         </LinearGradient>
-        <Card title="Öğrendiklerin" hint="Dokun, sesli dinle">
+        <Card title={L('Öğrendiklerin')} hint={L('Dokun, sesli dinle')}>
           {pz.words.map((w, i) => (
             <Pressable key={i} onPress={() => speak(w.word[pz.find] ?? '', pz.find)} style={s.learnRow}>
               <Text style={[s.learnWord, { color: FOUND[i % FOUND.length] }]}>{w.word[pz.find]}</Text>
@@ -173,10 +174,10 @@ export function PuzzleGame({ st, t, update, pro, onBuy, challenge }: ScreenProps
           ))}
         </Card>
         <View style={{ gap: 10 }}>
-          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni bulmaca</Text></Pressable> : null}
-          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('⚔️ Meydana dön')}</Text></Pressable> : null}
+          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Yeni bulmaca')}</Text></Pressable> : null}
+          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Bu seviyenin tamamını Pro ile aç')}</Text></Pressable> : null}
+          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>{L('Menüye dön')}</Text></Pressable>}
           <ProNudge pro={pro} onBuy={onBuy} />
         </View>
         <AdBanner pro={pro} />
@@ -247,7 +248,7 @@ function Play({ st, update, pz, size, found, sel, setSel, onRelease, hintCell, t
         <Pressable onPress={() => update({ sfx: !st.sfx })} hitSlop={8}><Text style={{ fontSize: 18 }}>{st.sfx ? '🔊' : '🔇'}</Text></Pressable>
         <Pressable onPress={() => update({ music: !st.music })} hitSlop={8}><Text style={{ fontSize: 18, opacity: st.music ? 1 : 0.4 }}>🎵</Text></Pressable>
       </View>
-      <Text style={s.modeLine}>{daily ? '☀️ Günün bulmacası · ' : ''}{flag(pz.find)} kelimeleri bul · ipuçları {flag(pz.clueLang)}</Text>
+      <Text style={s.modeLine}>{L('{0}{1} kelimeleri bul · ipuçları {2}', daily ? L('☀️ Günün bulmacası · ') : '', flag(pz.find), flag(pz.clueLang))}</Text>
       <View style={[s.gridWrap, { width: gridPx + 16 }]}>
         <View {...pan.panHandlers} style={{ width: gridPx, height: gridPx }}>
           <View pointerEvents="none" style={{ width: gridPx, height: gridPx }}>
@@ -280,7 +281,7 @@ function Play({ st, update, pz, size, found, sel, setSel, onRelease, hintCell, t
         })}
       </View>
       <Pressable onPress={onHint} disabled={done || found.size === pz.words.length} style={[s.btn, s.btnGhost, { marginTop: 14 }]}>
-        <Text style={s.btnText}>💡 İpucu ver {hints ? `(${hints})` : ''}</Text>
+        <Text style={s.btnText}>{L('💡 İpucu ver {0}', hints ? `(${hints})` : '')}</Text>
       </Pressable>
     </>
   );

@@ -4,15 +4,16 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Pulse } from '../ui';
 import { AdBanner, ExtraPlayButton } from '../ads';
 import { CHAPTERS_FREE_PER_DAY, MapState, chapterSec, chaptersLeft, currentChapter, grantChapterExtra, totalStars } from '../wheelMap';
+import { L, lz } from '../i18n';
 
-const SECTIONS: { name: string; emoji: string; colors: [string, string] }[] = [
+const SECTIONS: { name: string; emoji: string; colors: [string, string] }[] = lz([
   { name: 'Başlangıç', emoji: '🌱', colors: ['#10b981', '#06b6d4'] },
   { name: 'Gelişen', emoji: '🌿', colors: ['#3b82f6', '#6366f1'] },
   { name: 'Orta', emoji: '⚡', colors: ['#f59e0b', '#f97316'] },
   { name: 'İleri', emoji: '🔥', colors: ['#f97316', '#ef4444'] },
   { name: 'Uzman', emoji: '💎', colors: ['#8b5cf6', '#ec4899'] },
   { name: 'Efsane', emoji: '👑', colors: ['#eab308', '#d946ef'] },
-];
+]);
 const ZIG = [50, 72, 82, 72, 50, 28, 18, 28]; // yolun kıvrımı (ekran genişliğinin yüzdesi)
 const xOf = (i: number) => ZIG[i % ZIG.length];
 
@@ -34,7 +35,7 @@ export function WheelMapView({ map, lang, pro, accent, msg, onPlay, onBack, onBu
   return (
     <>
       <View style={m.head}>
-        <Pressable onPress={onBack} hitSlop={12} style={m.pill}><Text style={m.back}>‹ Geri</Text></Pressable>
+        <Pressable onPress={onBack} hitSlop={12} style={m.pill}><Text style={m.back}>{L('‹ Geri')}</Text></Pressable>
         <View style={m.pill}><Text style={m.total}>⭐ {totalStars(map, lang)}</Text></View>
         {!pro && <View style={m.pill}><Text style={m.back}>🎟 {left}</Text></View>}
       </View>
@@ -50,7 +51,7 @@ export function WheelMapView({ map, lang, pro, accent, msg, onPlay, onBack, onBu
       <LinearGradient colors={S.colors} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={m.hero}>
         <Text style={m.bg}>{S.emoji}</Text>
         <Text style={m.heroTitle}>{S.emoji} {S.name}</Text>
-        <Text style={m.heroSub}>Bölüm {first}–{first + 9} · geçmek için 10'da 6</Text>
+        <Text style={m.heroSub}>{L('Bölüm {0}–{1} · geçmek için 10\'da 6', first, first + 9)}</Text>
         <View style={m.barBg}><View style={[m.barFill, { width: `${(secStars / 30) * 100}%` }]} /></View>
         <Text style={m.barText}>⭐ {secStars} / 30</Text>
       </LinearGradient>
@@ -59,7 +60,7 @@ export function WheelMapView({ map, lang, pro, accent, msg, onPlay, onBack, onBu
       {!pro && left <= 0 && (
         <View style={{ gap: 10, marginBottom: 14 }}>
           <ExtraPlayButton accent={accent} onGrant={async () => { await grantChapterExtra(); onRefresh(); }} />
-          <Pressable onPress={onBuy} style={[m.buy, { backgroundColor: accent }]}><Text style={m.buyText}>💎 Bugünkü {CHAPTERS_FREE_PER_DAY} bölüm bitti · Sınırsız için Pro</Text></Pressable>
+          <Pressable onPress={onBuy} style={[m.buy, { backgroundColor: accent }]}><Text style={m.buyText}>{L('💎 Bugünkü {0} bölüm bitti · Sınırsız için Pro', CHAPTERS_FREE_PER_DAY)}</Text></Pressable>
         </View>
       )}
 
@@ -82,9 +83,9 @@ export function WheelMapView({ map, lang, pro, accent, msg, onPlay, onBack, onBu
             <View key={n}>
               <View style={[m.row, { height: isCur ? 118 : 94 }]}>
                 <View style={[m.stop, { left: `${xOf(i)}%` }]}>
-                  {isCur && <Text style={m.flag}>▼ SIRADAKİ</Text>}
+                  {isCur && <Text style={m.flag}>{L('▼ SIRADAKİ')}</Text>}
                   {isCur ? <Pulse amount={0.08}>{node}</Pulse> : node}
-                  <Text style={[m.under, got > 0 && { color: '#fbbf24' }]}>{got > 0 ? '★'.repeat(got) + '☆'.repeat(3 - got) : `${chapterSec(n)} sn`}</Text>
+                  <Text style={[m.under, got > 0 && { color: '#fbbf24' }]}>{got > 0 ? '★'.repeat(got) + '☆'.repeat(3 - got) : L('{0} sn', chapterSec(n))}</Text>
                 </View>
               </View>
               {i < 9 && (
@@ -101,8 +102,8 @@ export function WheelMapView({ map, lang, pro, accent, msg, onPlay, onBack, onBu
 
       <Pressable disabled={left <= 0} onPress={() => play(cur)} style={[m.cta, left <= 0 && { opacity: 0.5 }]}>
         <LinearGradient colors={SECTIONS[curSec].colors} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={m.ctaIn}>
-          <Text style={m.ctaText}>{left > 0 ? `Bölüm ${cur} · Oyna  ▶` : 'Bugünlük bitti'}</Text>
-          <Text style={m.ctaSub}>10 soru · soru başı {chapterSec(cur)} saniye</Text>
+          <Text style={m.ctaText}>{left > 0 ? L('Bölüm {0} · Oyna  ▶', cur) : L('Bugünlük bitti')}</Text>
+          <Text style={m.ctaSub}>{L('10 soru · soru başı {0} saniye', chapterSec(cur))}</Text>
         </LinearGradient>
       </Pressable>
       <AdBanner pro={pro} />

@@ -4,6 +4,7 @@ import { Settings } from '../storage';
 import { Example, Word, emojiPrefix, exampleLangs, tx, txs } from '../words';
 import { ROW_MIN_FIT, ARROW_DP, MAIN_SIZE, REST_SIZE, ROW_MAIN_SIZE, ROW_REST_SIZE, bgSpec, fitScale, langColor, textRoom } from '../appearance';
 import { exampleSize, isPhrase, phraseLines, planLayout } from '../layoutPlan';
+import { L } from '../i18n';
 
 type Hex = `#${string}`;
 const LINE_COLOR = '#FFFFFF55' as Hex;
@@ -187,7 +188,7 @@ export function WordWidget({ words, settings, widthDp = 300, heightDp = 150 }: {
           }}
         >
           {(phrase || items.length > 0) ? children : (
-            <TextWidget text="Uygulamayı açıp ayarları yapın" style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
+            <TextWidget text={L('Uygulamayı açıp ayarları yapın')} style={{ fontSize: 14, color: '#FFFFFF', ...shadow }} />
           )}
         </FlexWidget>
         {settings.showArrows && <Arrow label="›" action="NEXT" />}

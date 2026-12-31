@@ -9,6 +9,7 @@ import { Pressable } from 'react-native';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
 import { allowedLevels, freeTotal, isFreeWord } from '../entitlement';
+import { L } from '../i18n';
 
 export function Library({ st, t, pro, onBuy }: ScreenProps) {
   const [q, setQ] = useState('');
@@ -32,22 +33,22 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
 
   return (
     <>
-      <ScreenHeader emoji="📚" title="Kelimeler" subtitle={`${pool.length} kelime · ${all ? 'tüm seviyeler' : 'seçili seviyeler: ' + levels.map((x) => LEVEL_SHORT[x]).join(', ')}`} />
+      <ScreenHeader emoji="📚" title={L('Kelimeler')} subtitle={L('{0} kelime · {1}', pool.length, all ? L('tüm seviyeler') : L('seçili seviyeler: ') + levels.map((x) => LEVEL_SHORT[x]).join(', '))} />
       <View style={{ marginBottom: 12 }}>
         <Segmented accent={t.accent} value={all ? 'all' : 'sel'} onChange={(v) => setAll(v === 'all')}
-          options={[{ id: 'sel', label: 'Seçili seviyeler' }, { id: 'all', label: 'Tüm kelimeler' }]} />
+          options={[{ id: 'sel', label: L('Seçili seviyeler') }, { id: 'all', label: L('Tüm kelimeler') }]} />
       </View>
       <TextInput
         value={q}
         onChangeText={setQ}
-        placeholder="Kelime ara (herhangi bir dilde)"
+        placeholder={L('Kelime ara (herhangi bir dilde)')}
         placeholderTextColor="rgba(255,255,255,0.4)"
         style={s.input}
       />
       {lockedCount > 0 && (
         <Pressable onPress={onBuy} style={s.upsell}>
-          <Text style={s.upsellTitle}>🔒 {lockedCount} kelime ve cümle daha seni bekliyor</Text>
-          <Text style={s.upsellText}>A1 ve A2'nin devamı, B1, B2, C1, C2, sınav paketleri (YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca) ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.</Text>
+          <Text style={s.upsellTitle}>{L('🔒 {0} kelime ve cümle daha seni bekliyor', lockedCount)}</Text>
+          <Text style={s.upsellText}>{L('A1 ve A2\'nin devamı, B1, B2, C1, C2, sınav paketleri (YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca) ve günlük konuşma Pro ile açılır. Reklamlar da kalkar.')}</Text>
         </Pressable>
       )}
       <AdBanner pro={pro} />
@@ -72,9 +73,9 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
           {(i + 1) % 25 === 0 && <AdBanner pro={pro} />}
         </React.Fragment>
       ))}
-      {shown.length === 0 && <Text style={s.empty}>Sonuç bulunamadı.</Text>}
+      {shown.length === 0 && <Text style={s.empty}>{L('Sonuç bulunamadı.')}</Text>}
       {pool.length > shown.length && !q && (
-        <Text style={s.empty}>İlk 150 kelime gösteriliyor. Aramak için yukarıdaki kutuyu kullan.</Text>
+        <Text style={s.empty}>{L('İlk 150 kelime gösteriliyor. Aramak için yukarıdaki kutuyu kullan.')}</Text>
       )}
     </>
   );

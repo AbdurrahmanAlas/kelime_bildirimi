@@ -4,6 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
 import { Pulse } from '../ui';
 import { levelFor, useProgress } from '../progress';
+import { L } from '../i18n';
 
 const CONFETTI = ['🎉', '✨', '⭐', '🎊', '💜', '🧡', '💚'];
 
@@ -62,11 +63,11 @@ export function WheelResult({ title, stars, correct, total, xp, note, primary }:
   const fill = useRef(new Animated.Value(0)).current;
   useEffect(() => { Animated.timing(fill, { toValue: lv.into / lv.need, duration: 1100, delay: 500, useNativeDriver: false }).start(); }, [lv.into, lv.need]);
   const [head, colors]: [string, [string, string, string]] =
-    correct === total ? ['KUSURSUZ! 👑', ['#f59e0b', '#ec4899', '#8b5cf6']]
-      : stars >= 3 ? ['Muhteşem! 🔥', ['#ec4899', '#8b5cf6', '#3b82f6']]
-        : stars === 2 ? ['Harika gidiyorsun! 🚀', ['#8b5cf6', '#3b82f6', '#06b6d4']]
-          : stars === 1 ? ['Güzel! Biraz daha 💪', ['#10b981', '#06b6d4', '#3b82f6']]
-            : ['Pes etmek yok! 🌱', ['#f97316', '#ef4444', '#ec4899']];
+    correct === total ? [L('KUSURSUZ! 👑'), ['#f59e0b', '#ec4899', '#8b5cf6']]
+      : stars >= 3 ? [L('Muhteşem! 🔥'), ['#ec4899', '#8b5cf6', '#3b82f6']]
+        : stars === 2 ? [L('Harika gidiyorsun! 🚀'), ['#8b5cf6', '#3b82f6', '#06b6d4']]
+          : stars === 1 ? [L('Güzel! Biraz daha 💪'), ['#10b981', '#06b6d4', '#3b82f6']]
+            : [L('Pes etmek yok! 🌱'), ['#f97316', '#ef4444', '#ec4899']];
   return (
     <>
       <View style={r.top}>
@@ -90,7 +91,7 @@ export function WheelResult({ title, stars, correct, total, xp, note, primary }:
           <Star on={stars >= 3} delay={750} big={false} />
         </View>
         <Text style={r.score}>{shown}<Text style={r.of}> / {total}</Text></Text>
-        <Text style={r.sub}>doğru</Text>
+        <Text style={r.sub}>{L('doğru')}</Text>
         {note ? <Text style={r.note}>{note}</Text> : null}
       </LinearGradient>
 
@@ -99,17 +100,17 @@ export function WheelResult({ title, stars, correct, total, xp, note, primary }:
           <Text style={r.chipBig}>{xp === null ? '—' : `+${xpShown}`}</Text><Text style={r.chipLbl}>✨ XP</Text>
         </LinearGradient>
         <LinearGradient colors={['#f97316', '#ef4444']} style={r.chip}>
-          <Text style={r.chipBig}>{p.streak}</Text><Text style={r.chipLbl}>🔥 gün seri</Text>
+          <Text style={r.chipBig}>{p.streak}</Text><Text style={r.chipLbl}>{L('🔥 gün seri')}</Text>
         </LinearGradient>
         <LinearGradient colors={['#0d9488', '#0284c7']} style={r.chip}>
-          <Text style={r.chipBig}>%{total ? Math.round((correct / total) * 100) : 0}</Text><Text style={r.chipLbl}>🎯 isabet</Text>
+          <Text style={r.chipBig}>%{total ? Math.round((correct / total) * 100) : 0}</Text><Text style={r.chipLbl}>{L('🎯 isabet')}</Text>
         </LinearGradient>
       </View>
 
       <View style={r.level}>
         <View style={r.levelRow}>
-          <Text style={r.levelName}>Seviye {lv.level} · {lv.name}</Text>
-          <Text style={r.levelNext}>{lv.need - lv.into} XP kaldı 🎁</Text>
+          <Text style={r.levelName}>{L('Seviye {0} · {1}', lv.level, lv.name)}</Text>
+          <Text style={r.levelNext}>{L('{0} XP kaldı 🎁', lv.need - lv.into)}</Text>
         </View>
         <View style={r.barBg}>
           <Animated.View style={[r.barFill, { width: fill.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }]} />

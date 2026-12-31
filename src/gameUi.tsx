@@ -8,6 +8,7 @@ import { isFreeLevel } from './entitlement';
 import { QUIZ_LEVELS } from './quiz';
 import { LANGS, LEVEL_SHORT, Lang } from './words';
 import { PUZZLE_LANGS } from './puzzle';
+import { L } from './i18n';
 
 // Oyun menüleri için ortak, sade ve canlı bileşenler.
 export const GAME_COLORS = {
@@ -47,7 +48,7 @@ export function DailyRow({ title, sub, done, onPress }: { title: string; sub: st
         <Text style={g.dailyTitle}>{title}</Text>
         {!done && <Text style={g.dailySub}>{sub}</Text>}
       </View>
-      <Text style={[g.dailyGo, { color: done ? C.muted : '#fed7aa' }]}>{done ? 'Tamam ✓' : 'Başla ›'}</Text>
+      <Text style={[g.dailyGo, { color: done ? C.muted : '#fed7aa' }]}>{done ? L('Tamam ✓') : L('Başla ›')}</Text>
     </Pressable>
   );
 }
@@ -115,12 +116,12 @@ export function LevelPicker({ value, onChange, pro, accent, showLocks = true }: 
   const lock = (x: PLevel) => (showLocks && !pro && !isFreeLevel(x) ? '🔒 ' : '');
   return (
     <View>
-      <Chip accent={accent} on={value === 'ALL'} onPress={() => onChange('ALL')} label="Hepsi" />
-      <Text style={g.pickLabel}>🏫 Sınıf</Text>
+      <Chip accent={accent} on={value === 'ALL'} onPress={() => onChange('ALL')} label={L('Hepsi')} />
+      <Text style={g.pickLabel}>{L('🏫 Sınıf')}</Text>
       <Row cols={2}>
         {GRADES.map((x) => <Chip key={x.id} accent={accent} on={value === x.id} onPress={() => onChange(x.id)} label={`${lock(x.id)}${x.emoji} ${x.label}\n${x.sub}`} />)}
       </Row>
-      <Text style={g.pickLabel}>📚 Seviye ve sınav</Text>
+      <Text style={g.pickLabel}>{L('📚 Seviye ve sınav')}</Text>
       <Row cols={3}>
         {QUIZ_LEVELS.map((x) => <Chip key={x} accent={accent} on={value === x} onPress={() => onChange(x)} label={`${lock(x)}${LEVEL_SHORT[x]}`} />)}
       </Row>
@@ -137,9 +138,9 @@ export const pairLabel = (clue: Lang, find: Lang) => `${langInfo(clue)?.flag} �
 export function LangPair({ find, clue, onFind, onClue, accent }: { find: Lang; clue: Lang; onFind: (l: Lang) => void; onClue: (l: Lang) => void; accent: string }) {
   return (
     <View>
-      <Text style={[g.pickLabel, { marginTop: 0 }]}>🎯 Öğrenmek istediğin dil (şıklar)</Text>
+      <Text style={[g.pickLabel, { marginTop: 0 }]}>{L('🎯 Öğrenmek istediğin dil (şıklar)')}</Text>
       <Row cols={3}>{PUZZLE_LANGS.map((l) => <Chip key={l} accent={accent} on={find === l} onPress={() => onFind(l)} label={`${langInfo(l)?.flag} ${langInfo(l)?.name}`} />)}</Row>
-      <Text style={g.pickLabel}>❓ Soru dili</Text>
+      <Text style={g.pickLabel}>{L('❓ Soru dili')}</Text>
       <Row cols={3}>{PUZZLE_LANGS.filter((l) => l !== find).map((l) => <Chip key={l} accent={accent} on={clue === l} onPress={() => onClue(l)} label={`${langInfo(l)?.flag} ${langInfo(l)?.name}`} />)}</Row>
     </View>
   );

@@ -1,5 +1,6 @@
 import { Lang, WORDS } from './words';
 import { PLevel } from './grades';
+import { lz } from './i18n';
 
 // Meydan okuma: oyunun tohumu ve ayarları odada durur (room.ts); aynı odaya giren herkes AYNI soruları görür.
 export type Game = 'wheel' | 'puzzle' | 'quiz' | 'match';
@@ -13,7 +14,7 @@ export type ChallengeRun = {
   onMarks?: (marks: string) => void;
 };
 
-export const GAME_LABEL: Record<Game, string> = { wheel: '🎡 Harf çarkı', puzzle: '🧩 Kelime bulmaca', quiz: '🎯 Quiz', match: '🔗 Eşleştir' };
+export const GAME_LABEL: Record<Game, string> = lz({ wheel: '🎡 Harf çarkı', puzzle: '🧩 Kelime bulmaca', quiz: '🎯 Quiz', match: '🔗 Eşleştir' });
 
 // ---- puanlama (üç oyunda da: yüksek puan kazanır; eşitlikte kısa süre)
 export const wheelScore = (correct: number, bonus: number) => correct * 100 + bonus;

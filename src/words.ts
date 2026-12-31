@@ -1,13 +1,14 @@
+import { lz } from './i18n';
 export type Lang = 'tr' | 'en' | 'de' | 'es' | 'fr' | 'ar';
 
-export const LANGS: { code: Lang; name: string; flag: string }[] = [
+export const LANGS: { code: Lang; name: string; flag: string }[] = lz([
   { code: 'tr', name: 'Türkçe', flag: '🇹🇷' },
   { code: 'en', name: 'English', flag: '🇬🇧' },
   { code: 'de', name: 'Deutsch', flag: '🇩🇪' },
   { code: 'es', name: 'Español', flag: '🇪🇸' },
   { code: 'fr', name: 'Français', flag: '🇫🇷' },
   { code: 'ar', name: 'العربية', flag: '🇸🇦' },
-];
+]);
 
 import data from '../data/words.json';
 import examplesData from '../data/examples.json';
@@ -15,7 +16,7 @@ import cikmisData from '../data/yds_cikmis.json';
 
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'CIKMIS' | 'IELTS' | 'YOKDIL' | 'TOEFL' | 'TOEIC' | 'GOETHE' | 'DAILY';
 export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'CIKMIS', 'IELTS', 'YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE', 'DAILY'];
-export const LEVEL_LABEL: Record<Level, string> = {
+export const LEVEL_LABEL: Record<Level, string> = lz({
   A1: 'Başlangıç · A1',
   A2: 'Temel · A2',
   B1: 'Orta · B1',
@@ -30,17 +31,17 @@ export const LEVEL_LABEL: Record<Level, string> = {
   TOEIC: 'TOEIC · iş İngilizcesi',
   GOETHE: 'Almanca sınavları',
   DAILY: 'Günlük konuşma',
-};
+});
 /** Kısa gösterim (özet satırlarında). */
-export const LEVEL_SHORT: Record<Level, string> = {
+export const LEVEL_SHORT: Record<Level, string> = lz({
   A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', CIKMIS: 'YDS Çıkmış', IELTS: 'IELTS', YOKDIL: 'YÖKDİL', TOEFL: 'TOEFL', TOEIC: 'TOEIC', GOETHE: 'Almanca', DAILY: 'Konuşma',
-};
+});
 /** Seviye seçicide gruplar. */
-export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
+export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = lz([
   { title: 'Genel seviyeler', levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
   { title: 'Sınav hazırlığı', levels: ['YDS', 'CIKMIS', 'YOKDIL', 'IELTS', 'TOEFL', 'TOEIC', 'GOETHE'] },
   { title: 'Konuşma', levels: ['DAILY'] },
-];
+]);
 
 // es, fr ve ar bazı kelimelerde yoktur; o dilleri seçen kullanıcıya sadece tam çevirisi olan kelimeler gelir.
 export type Word = { tr: string; en: string; de: string; es?: string; fr?: string; ar?: string; emoji?: string; level: Level };

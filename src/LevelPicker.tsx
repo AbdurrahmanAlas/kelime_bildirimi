@@ -4,11 +4,12 @@ import { Ionicons } from '@expo/vector-icons';
 import { LEVEL_GROUPS, LEVEL_LABEL, LEVEL_SHORT, Level, WORDS, inLevel } from './words';
 import { C } from './theme';
 import { allowedLevels, freeCount, isFreeLevel } from './entitlement';
+import { L, lz } from './i18n';
 
-const SUB: Record<string, string> = {
+const SUB: Record<string, string> = lz({
   A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'İleri', C1: 'Üst düzey', C2: 'Uzman',
   YDS: 'Sınav hazırlığı', CIKMIS: 'YDS çıkmış', IELTS: 'Sınav hazırlığı', YOKDIL: 'Akademik', TOEFL: 'Üniversite', TOEIC: 'İş hayatı', GOETHE: 'Goethe · TestDaF · telc', DAILY: 'Günlük konuşma',
-};
+});
 
 /** Tek bir seviye kartı: kod, ad, kelime sayısı (kısmen ücretsizse ilerleme çubuğu) ve durum simgesi. */
 function LevelCard({ lv, total, free, selected, locked, accent, onPress }: {
@@ -39,7 +40,7 @@ function LevelCard({ lv, total, free, selected, locked, accent, onPress }: {
         </View>
         <Text style={s.name} numberOfLines={1}>{SUB[lv]}</Text>
         <Text style={s.count}>
-          {partial ? `${free} / ${total} kelime` : `${total} ${lv === 'DAILY' ? 'cümle' : 'kelime'}`}
+          {partial ? L('{0} / {1} kelime', free, total) : `${total} ${lv === 'DAILY' ? L('cümle') : 'kelime'}`}
         </Text>
         {partial ? (
           <View style={s.bar}><View style={[s.fill, { width: `${Math.max(4, (free / total) * 100)}%`, backgroundColor: accent }]} /></View>
@@ -72,9 +73,9 @@ export function LevelPicker({ levels, pro, accent, onChange, onBuy }: {
   const press = (lv: Level) => {
     if (!pro && !isFreeLevel(lv)) {
       Alert.alert(
-        'Pro ile açılır',
-        `${LEVEL_LABEL[lv]} (${counts[lv] ?? 0} ${lv === 'DAILY' ? 'cümle' : 'kelime'}) Kelime Pro ile açılır. Pro ile toplam ${total} kelime ve cümlenin tamamı açılır, reklamlar kalkar. Tek seferlik ödeme.`,
-        [{ text: 'Vazgeç', style: 'cancel' }, { text: "Pro'yu gör", onPress: onBuy }],
+        L('Pro ile açılır'),
+        L('{0} ({1} {2}) Kelime Pro ile açılır. Pro ile toplam {3} kelime ve cümlenin tamamı açılır, reklamlar kalkar. Tek seferlik ödeme.', LEVEL_LABEL[lv], counts[lv] ?? 0, lv === 'DAILY' ? L('cümle') : 'kelime', total),
+        [{ text: L('Vazgeç'), style: 'cancel' }, { text: L('Pro\'yu gör'), onPress: onBuy }],
       );
       return;
     }

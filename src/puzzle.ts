@@ -3,6 +3,7 @@ import { PLevel } from './grades';
 import { Lang, Level, Word, tx, txs } from './words';
 import { levelPool } from './quiz';
 import { freshFirst, markSeen } from './recent';
+import { lz } from './i18n';
 
 // Kelime bulmaca: harf ızgarasında gizlenmiş kelimeleri bul. İpucu başka dilde (ör. Türkçe), aranan kelime öğrendiğin dilde.
 export type Dir = [number, number];
@@ -10,12 +11,12 @@ export type Diff = { id: 'easy' | 'mid' | 'hard' | 'master'; label: string; emoj
 const D4: Dir[] = [[0, 1], [1, 0]];
 const D5: Dir[] = [[0, 1], [1, 0], [1, 1]];
 const D8: Dir[] = [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]];
-export const DIFFS: Diff[] = [
+export const DIFFS: Diff[] = lz([
   { id: 'easy', label: 'Kolay', emoji: '🌱', size: 7, words: 6, minLen: 3, maxLen: 6, dirs: D4, text: 'Sağa ve aşağı', xp: 20, pro: false },
   { id: 'mid', label: 'Orta', emoji: '🌿', size: 9, words: 8, minLen: 4, maxLen: 8, dirs: D5, text: 'Çapraz da var', xp: 35, pro: false },
   { id: 'hard', label: 'Zor', emoji: '🔥', size: 10, words: 10, minLen: 4, maxLen: 9, dirs: D8, text: 'Her yöne, tersten de', xp: 55, pro: true },
   { id: 'master', label: 'Usta', emoji: '👑', size: 12, words: 12, minLen: 5, maxLen: 11, dirs: D8, text: 'Büyük ızgara, uzun kelimeler', xp: 80, pro: true },
-];
+]);
 export const diffOf = (id: Diff['id']) => DIFFS.find((d) => d.id === id)!;
 
 /** Aranabilecek diller. Arapça: harfler tek tek, kelimeler sağdan sola aranır; hareke ve elif türleri sadeleştirilir. */

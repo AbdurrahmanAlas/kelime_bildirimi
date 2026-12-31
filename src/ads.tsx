@@ -7,6 +7,7 @@ import { ADMOB_BANNER_ID, ADMOB_INTERSTITIAL_ID, ADMOB_REWARDED_ID, OPEN_ALL, US
 import { C } from './theme';
 import { noteGameForReview } from './review';
 import { HOUR, MAX_HOURS, REWARD_HOURS, grantTrial, useTrialLeft } from './trial';
+import { L } from './i18n';
 
 let initPromise: Promise<boolean> | null = null;
 
@@ -58,18 +59,18 @@ export function RewardCard({ pro }: { pro: boolean }) {
     setBusy(true);
     const ok = await showRewarded();
     setBusy(false);
-    if (ok) { await grantTrial(); Alert.alert('Teşekkürler 🎉', `${REWARD_HOURS} saat boyunca tüm seviyeler açık, reklam yok.`); }
-    else Alert.alert('Reklam hazır değil', 'Şu an gösterilecek reklam bulunamadı. Biraz sonra tekrar dene.');
+    if (ok) { await grantTrial(); Alert.alert(L('Teşekkürler 🎉'), L('{0} saat boyunca tüm seviyeler açık, reklam yok.', REWARD_HOURS)); }
+    else Alert.alert(L('Reklam hazır değil'), L('Şu an gösterilecek reklam bulunamadı. Biraz sonra tekrar dene.'));
   };
   return (
     <Pressable onPress={onPress} disabled={busy || full} style={{ backgroundColor: C.card, borderWidth: 1, borderColor: C.cardBorder, borderRadius: 18, padding: 14, marginBottom: 14, opacity: busy ? 0.6 : 1 }}>
       <Text style={{ color: C.text, fontSize: 15, fontWeight: '800' }}>
-        {left > 0 ? `🔓 Tüm seviyeler açık · ${hrs} sa ${mins} dk kaldı` : `▶️ Reklam izle, ${REWARD_HOURS} saat tüm seviyeler açık`}
+        {left > 0 ? L('🔓 Tüm seviyeler açık · {0} sa {1} dk kaldı', hrs, mins) : L('▶️ Reklam izle, {0} saat tüm seviyeler açık', REWARD_HOURS)}
       </Text>
       <Text style={{ color: C.muted, fontSize: 13, marginTop: 4 }}>
-        {full ? 'En fazla süredesin. Süre azalınca tekrar izleyebilirsin.'
-          : left > 0 ? `Bir reklam daha izle, ${REWARD_HOURS} saat daha ekle (en fazla ${MAX_HOURS} saat).`
-          : busy ? 'Reklam yükleniyor...' : 'B1-C2, YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca sınavları ve günlük konuşma açılır, reklam çıkmaz. Bildirim ve widget da yeni kelimelerle gelir.'}
+        {full ? L('En fazla süredesin. Süre azalınca tekrar izleyebilirsin.')
+          : left > 0 ? L('Bir reklam daha izle, {0} saat daha ekle (en fazla {1} saat).', REWARD_HOURS, MAX_HOURS)
+          : busy ? L('Reklam yükleniyor...') : L('B1-C2, YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca sınavları ve günlük konuşma açılır, reklam çıkmaz. Bildirim ve widget da yeni kelimelerle gelir.')}
       </Text>
     </Pressable>
   );
@@ -89,7 +90,7 @@ export function AdBanner({ pro: entitled }: { pro: boolean }) {
 
   if (pro) return null;
   // Test APK'sında (yönetici modu açık derleme) reklam yüklenemezse nedenini göster.
-  if (ADMIN_ENABLED && (failed)) return <Text style={{ color: '#ffb4a8', fontSize: 12, textAlign: 'center', marginVertical: 8 }}>Reklam yüklenemedi: {err}</Text>;
+  if (ADMIN_ENABLED && (failed)) return <Text style={{ color: '#ffb4a8', fontSize: 12, textAlign: 'center', marginVertical: 8 }}>{L('Reklam yüklenemedi: {0}', err)}</Text>;
   if (!ready || failed) return null;
   const unitId = USE_TEST_ADS || !ADMOB_BANNER_ID ? TestIds.ADAPTIVE_BANNER : ADMOB_BANNER_ID;
   return (
@@ -171,11 +172,11 @@ export function ExtraPlayButton({ onGrant, accent, label }: { onGrant: () => voi
     const ok = await showRewarded();
     setBusy(false);
     if (ok) await onGrant();
-    else Alert.alert('Reklam hazır değil', 'Şu an gösterilecek reklam bulunamadı. Biraz sonra tekrar dene.');
+    else Alert.alert(L('Reklam hazır değil'), L('Şu an gösterilecek reklam bulunamadı. Biraz sonra tekrar dene.'));
   };
   return (
     <Pressable onPress={go} disabled={busy} style={{ borderRadius: 18, paddingVertical: 15, alignItems: 'center', borderWidth: 2, borderColor: accent, backgroundColor: 'rgba(255,255,255,0.06)', opacity: busy ? 0.6 : 1 }}>
-      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? 'Reklam yükleniyor…' : label ?? '▶️ Kısa reklam izle, +3 hak kazan'}</Text>
+      <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>{busy ? L('Reklam yükleniyor…') : label ?? L('▶️ Kısa reklam izle, +3 hak kazan')}</Text>
     </Pressable>
   );
 }
@@ -185,7 +186,7 @@ export function ProNudge({ pro, onBuy }: { pro: boolean; onBuy: () => void }) {
   if (pro) return null;
   return (
     <Pressable onPress={onBuy} style={{ alignItems: 'center', paddingVertical: 8 }}>
-      <Text style={{ color: C.muted, fontSize: 13, fontWeight: '700' }}>💎 Reklamsız ve sınırsız oyna · <Text style={{ color: '#fed7aa' }}>Pro'yu gör</Text></Text>
+      <Text style={{ color: C.muted, fontSize: 13, fontWeight: '700' }}>{L('💎 Reklamsız ve sınırsız oyna ·')}{' '}<Text style={{ color: '#fed7aa' }}>{L('Pro\'yu gör')}</Text></Text>
     </Pressable>
   );
 }

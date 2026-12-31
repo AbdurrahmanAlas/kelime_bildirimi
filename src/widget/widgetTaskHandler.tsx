@@ -2,6 +2,7 @@ import React from 'react';
 import type { WidgetTaskHandlerProps } from 'react-native-android-widget';
 import { bumpOffset, getOffset, loadSettings, setWidgetStamp } from '../storage';
 import { loadAccess } from '../trial';
+import { initLang } from '../i18n';
 import { setProFlag } from '../entitlement';
 import { loadCachedConfig } from '../remoteConfig';
 import { topUpNotifications } from '../scheduler';
@@ -12,6 +13,7 @@ import { loadMini, nextQuestion, pick } from './miniWheel';
 
 export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
   if (props.widgetAction === 'WIDGET_DELETED') return;
+  await initLang();
 
   if (props.widgetInfo.widgetName === 'WheelWidget') {
     const pro = await loadAccess();

@@ -16,11 +16,12 @@ import { PUZZLE_LANGS, DIFFS } from '../puzzle';
 import { WHEEL_SECS } from '../wheel';
 import { Challenge, ChallengeRun, GAME_LABEL, Game, fmtTime, newChallenge } from '../challenge';
 import { COUNTDOWN, Me, Player, Room, colorOf, createRoom, getRoom, joinRoom, loadMe, saveMe, serverNow, standings, startRoom, updatePlayer } from '../room';
+import { L } from '../i18n';
 
 const MEDAL = ['🥇', '🥈', '🥉'];
 // Kalabalık odada oyun ekranı dolmasın: üstte ilk birkaç kişi + sen, çarkta en çok 8 renkli nokta.
 const STRIP_TOP = 5, MAX_PIPS = 8, CROWD = 10;
-const msgOf = (e: unknown) => (e instanceof Error ? e.message : 'Bir sorun oldu.');
+const msgOf = (e: unknown) => (e instanceof Error ? e.message : L('Bir sorun oldu.'));
 
 /** Meydan okuma: oda kur, 4 haneli kodu söyle, aynı soruları aynı anda (ya da sonradan) çöz. */
 export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinCode?: string }) {
@@ -80,7 +81,7 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
   }, [room, now]);
 
   const persist = (m: Me) => { setMe(m); void saveMe(m); };
-  const myName = me?.name.trim() || 'Oyuncu';
+  const myName = me?.name.trim() || L('Oyuncu');
 
   const open = async (fn: () => Promise<string>) => {
     if (busy) return;
@@ -102,15 +103,15 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
     if (!me || !joinCode || autoJoined.current) return;
     autoJoined.current = true;
     if (me.name.trim()) void join(joinCode);
-    else setNote('Takma adını yaz, sonra "Gir"e bas.');
+    else setNote(L('Takma adını yaz, sonra "Gir"e bas.'));
   }, [me]);
 
   // Yarış sürerken geri tuşu / kaydırma / ✕ ile kendiliğinden çıkılmaz: önce sorulur
   const exitGame = () => {
     if (finished.current) return setPlaying(false);
-    Alert.alert('Yarıştan çıkılsın mı?', 'Çıkarsan bu yarışa geri dönemezsin.', [
-      { text: 'Oyuna devam', style: 'cancel' },
-      { text: 'Çık', style: 'destructive', onPress: () => setPlaying(false) },
+    Alert.alert(L('Yarıştan çıkılsın mı?'), L('Çıkarsan bu yarışa geri dönemezsin.'), [
+      { text: L('Oyuna devam'), style: 'cancel' },
+      { text: L('Çık'), style: 'destructive', onPress: () => setPlaying(false) },
     ]);
   };
   useEffect(() => { onRace?.(playing); return () => onRace?.(false); }, [playing]);
@@ -151,11 +152,11 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
           {strip.map(([id, p]) => (
             <View key={id} style={[s.tag, { borderColor: colorOf(p.k) }]}>
               <View style={[s.tagDot, { backgroundColor: colorOf(p.k) }]} />
-              <Text style={s.tagText} numberOfLines={1}>{id === me.pid ? 'Sen' : p.n}</Text>
+              <Text style={s.tagText} numberOfLines={1}>{id === me.pid ? L('Sen') : p.n}</Text>
               <Text style={[s.tagText, { color: colorOf(p.k) }]}>{p.d ? `🏁 ${p.s}` : room.g === 'wheel' ? `✓${(p.m ?? '').split('o').length - 1}` : p.b ? '…' : '⏳'}</Text>
             </View>
           ))}
-          {all.length > strip.length && <Text style={s.tagText}>+{all.length - strip.length} kişi</Text>}
+          {all.length > strip.length && <Text style={s.tagText}>{L('+{0} kişi', all.length - strip.length)}</Text>}
         </View>
         <Game_ {...props} challenge={run} key={`${code}-${room.s}`} />
       </>
@@ -166,42 +167,42 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
   if (code) {
     const list = room ? standings(room) : [];
     const host = room?.host === me.pid;
-    const invite = () => Share.share({ message: `⚔️ Kelime Pop'ta odama gel!\n${room ? GAME_LABEL[room.g] : ''}\n\n🔑 Oda kodu: ${code}\n\nUygulamada: Öğren → Meydan oku → kodu yaz.` });
+    const invite = () => Share.share({ message: L('⚔️ Kelime Pop\'ta odama gel!\n{0}\n\n🔑 Oda kodu: {1}\n\nUygulamada: Öğren → Meydan oku → kodu yaz.', room ? GAME_LABEL[room.g] : '', code) });
     return (
       <>
-        <Pressable onPress={leave} style={s.backBtn} hitSlop={10}><Text style={s.back}>‹  Geri (odadan çık)</Text></Pressable>
+        <Pressable onPress={leave} style={s.backBtn} hitSlop={10}><Text style={s.back}>{L('‹  Geri (odadan çık)')}</Text></Pressable>
         <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
-          <Text style={s.heroSub}>ODA KODU</Text>
+          <Text style={s.heroSub}>{L('ODA KODU')}</Text>
           <View style={s.digits}>
             {code.split('').map((d, i) => <View key={i} style={s.digit}><Text style={s.digitText}>{d}</Text></View>)}
           </View>
-          {room && <Text style={s.heroSub}>{GAME_LABEL[room.g]} · {pairLabel(room.c, room.f)}{room.g === 'wheel' ? ` · ${room.x} sn` : ''}</Text>}
-          <Pressable onPress={invite} style={s.invite}><Text style={s.btnText}>📤 Kodu arkadaşlarına gönder</Text></Pressable>
+          {room && <Text style={s.heroSub}>{GAME_LABEL[room.g]} · {pairLabel(room.c, room.f)}{room.g === 'wheel' ? L(' · {0} sn', room.x) : ''}</Text>}
+          <Pressable onPress={invite} style={s.invite}><Text style={s.btnText}>{L('📤 Kodu arkadaşlarına gönder')}</Text></Pressable>
         </LinearGradient>
 
-        {!room || !mine ? <Text style={s.hint}>Bağlanıyor…</Text> : (
+        {!room || !mine ? <Text style={s.hint}>{L('Bağlanıyor…')}</Text> : (
           <>
             {counting ? (
               <Text style={s.count}>{Math.min(3, Math.max(1, Math.ceil(startsIn! / 1000)))}</Text>
             ) : mine.d ? null : mine.b ? (
-              <Text style={s.hint}>Oyunu yarıda bıraktın. Yeni yarış için yeni oda kur.</Text>
+              <Text style={s.hint}>{L('Oyunu yarıda bıraktın. Yeni yarış için yeni oda kur.')}</Text>
             ) : room.start ? (
-              <Pulse><Pressable onPress={begin} style={[s.big, { backgroundColor: t.accent }]}><Text style={s.bigText}>▶ Oyna</Text></Pressable></Pulse>
+              <Pulse><Pressable onPress={begin} style={[s.big, { backgroundColor: t.accent }]}><Text style={s.bigText}>{L('▶ Oyna')}</Text></Pressable></Pulse>
             ) : host ? (
               <Pulse><Pressable onPress={() => { waiting.current = true; void startRoom(code).catch((e) => setNote(msgOf(e))); }} style={[s.big, { backgroundColor: '#22c55e' }]}>
-                <Text style={s.bigText}>🚀 Herkes geldi, başlat</Text>
+                <Text style={s.bigText}>{L('🚀 Herkes geldi, başlat')}</Text>
               </Pressable></Pulse>
             ) : (
-              <Text style={s.wait}>⏳ Odayı kuran başlatınca oyun kendiliğinden açılacak</Text>
+              <Text style={s.wait}>{L('⏳ Odayı kuran başlatınca oyun kendiliğinden açılacak')}</Text>
             )}
 
-            <Text style={s.step}>{mine.d ? '🏆 SIRALAMA' : `OYUNCULAR · ${list.length}`}</Text>
+            <Text style={s.step}>{mine.d ? L('🏆 SIRALAMA') : L('OYUNCULAR · {0}', list.length)}</Text>
             {list.map(([id, p], i) => (
               <View key={id} style={[s.player, { borderColor: colorOf(p.k) }]}>
                 <View style={[s.avatar, { backgroundColor: colorOf(p.k) }]}><Text style={s.avatarText}>{p.d ? MEDAL[i] ?? i + 1 : p.n.slice(0, 1).toUpperCase()}</Text></View>
                 <View style={{ flex: 1 }}>
-                  <Text style={s.name} numberOfLines={1}>{p.n}{id === me.pid ? ' (sen)' : ''}{id === room.host ? ' 👑' : ''}</Text>
-                  <Text style={s.sub}>{p.d ? `${p.r}/${p.o} · ${fmtTime(p.ms ?? 0)}` : p.b ? 'oynuyor…' : 'hazır'}</Text>
+                  <Text style={s.name} numberOfLines={1}>{p.n}{id === me.pid ? L(' (sen)') : ''}{id === room.host ? ' 👑' : ''}</Text>
+                  <Text style={s.sub}>{p.d ? `${p.r}/${p.o} · ${fmtTime(p.ms ?? 0)}` : p.b ? L('oynuyor…') : L('hazır')}</Text>
                 </View>
                 {p.d ? <Text style={[s.score, { color: colorOf(p.k) }]}>{p.s}</Text> : null}
               </View>
@@ -214,52 +215,52 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
   }
 
   // ---------- Giriş
-  const extra = game === 'wheel' ? `${x.wheel} saniye` : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : '10 soru';
+  const extra = game === 'wheel' ? L('{0} saniye', x.wheel) : game === 'puzzle' ? `${DIFFS.find((d) => d.id === x.puzzle)?.emoji} ${DIFFS.find((d) => d.id === x.puzzle)?.label}` : L('10 soru');
   return (
     <>
       <LinearGradient colors={['#ef4444', '#8b5cf6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.entryHero}>
-        <Pressable onPress={onBack} style={s.cornerBack} hitSlop={12} accessibilityLabel="Geri"><Text style={s.cornerBackText}>‹</Text></Pressable>
-        <Text style={s.heroTitle}>⚔️ Meydan oku</Text>
-        <Text style={s.entrySub}>4 haneli kodla yarış · internet gerekir</Text>
+        <Pressable onPress={onBack} style={s.cornerBack} hitSlop={12} accessibilityLabel={L('Geri')}><Text style={s.cornerBackText}>‹</Text></Pressable>
+        <Text style={s.heroTitle}>{L('⚔️ Meydan oku')}</Text>
+        <Text style={s.entrySub}>{L('4 haneli kodla yarış · internet gerekir')}</Text>
       </LinearGradient>
 
       <View style={s.nameRow}>
-        <Text style={s.nameLabel}>Takma adın</Text>
-        <TextInput value={me.name} onChangeText={(name) => persist({ ...me, name: name.slice(0, 14) })} placeholder="Örn. Ali" placeholderTextColor={C.muted} style={s.nameInput} maxLength={14} />
+        <Text style={s.nameLabel}>{L('Takma adın')}</Text>
+        <TextInput value={me.name} onChangeText={(name) => persist({ ...me, name: name.slice(0, 14) })} placeholder={L('Örn. Ali')} placeholderTextColor={C.muted} style={s.nameInput} maxLength={14} />
       </View>
 
-      <Text style={s.step}>ODAYA KATIL</Text>
+      <Text style={s.step}>{L('ODAYA KATIL')}</Text>
       <View style={s.joinRow}>
         <TextInput value={entry} onChangeText={(v) => setEntry(v.replace(/\D/g, '').slice(0, 4))} keyboardType="number-pad" placeholder="0000" placeholderTextColor="rgba(255,255,255,0.25)" style={s.codeInput} maxLength={4} />
-        <Pressable disabled={entry.length !== 4 || busy} onPress={() => join(entry)} style={[s.joinBtn, { backgroundColor: t.accent }, (entry.length !== 4 || busy) && { opacity: 0.5 }]}><Text style={s.bigText}>Gir</Text></Pressable>
+        <Pressable disabled={entry.length !== 4 || busy} onPress={() => join(entry)} style={[s.joinBtn, { backgroundColor: t.accent }, (entry.length !== 4 || busy) && { opacity: 0.5 }]}><Text style={s.bigText}>{L('Gir')}</Text></Pressable>
       </View>
-      {me.code ? <Pressable onPress={() => join(me.code!)} style={s.last}><Text style={s.lastText}>↩ Son odama dön ({me.code})</Text></Pressable> : null}
+      {me.code ? <Pressable onPress={() => join(me.code!)} style={s.last}><Text style={s.lastText}>{L('↩ Son odama dön ({0})', me.code)}</Text></Pressable> : null}
       {note ? <Text style={s.note}>{note}</Text> : null}
 
-      <Text style={[s.step, { marginTop: 18 }]}>YA DA YENİ ODA KUR</Text>
+      <Text style={[s.step, { marginTop: 18 }]}>{L('YA DA YENİ ODA KUR')}</Text>
       <View style={{ flexDirection: 'row', gap: 10, marginBottom: 14 }}>
-        <GameTile emoji="🎡" label="Harf çarkı" colors={GAME_COLORS.wheel} on={game === 'wheel'} onPress={() => setGame('wheel')} />
-        <GameTile emoji="🧩" label="Bulmaca" colors={GAME_COLORS.puzzle} on={game === 'puzzle'} onPress={() => setGame('puzzle')} />
-        <GameTile emoji="🔗" label="Eşleştir" colors={GAME_COLORS.match} on={game === 'match'} onPress={() => setGame('match')} />
-        <GameTile emoji="🎯" label="Quiz" colors={GAME_COLORS.quiz} on={game === 'quiz'} onPress={() => setGame('quiz')} />
+        <GameTile emoji="🎡" label={L('Harf çarkı')} colors={GAME_COLORS.wheel} on={game === 'wheel'} onPress={() => setGame('wheel')} />
+        <GameTile emoji="🧩" label={L('Bulmaca')} colors={GAME_COLORS.puzzle} on={game === 'puzzle'} onPress={() => setGame('puzzle')} />
+        <GameTile emoji="🔗" label={L('Eşleştir')} colors={GAME_COLORS.match} on={game === 'match'} onPress={() => setGame('match')} />
+        <GameTile emoji="🎯" label={L('Quiz')} colors={GAME_COLORS.quiz} on={game === 'quiz'} onPress={() => setGame('quiz')} />
       </View>
-      <Collapsible title="🌍 Dil" value={pairLabel(clue, find)}>
+      <Collapsible title={L('🌍 Dil')} value={pairLabel(clue, find)}>
         <LangPair find={find} clue={clue} onFind={setFind} onClue={(l) => props.update({ clueLang: l })} accent={t.accent} />
       </Collapsible>
-      <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+      <Collapsible title={L('📚 Seviye')} value={levelLabel(lv)}>
         <LevelPicker value={lv} onChange={setLv} pro={true} accent={t.accent} showLocks={false} />
       </Collapsible>
       {(game === 'wheel' || game === 'puzzle') && (
-        <Collapsible title={game === 'wheel' ? '⏱ Süre' : '🎚 Zorluk'} value={extra}>
+        <Collapsible title={game === 'wheel' ? L('⏱ Süre') : L('🎚 Zorluk')} value={extra}>
           {game === 'wheel'
-            ? <Row cols={4}>{WHEEL_SECS.map((w) => <Chip key={w} accent={t.accent} on={x.wheel === String(w)} onPress={() => setX({ ...x, wheel: String(w) })} label={`${w} sn`} />)}</Row>
+            ? <Row cols={4}>{WHEEL_SECS.map((w) => <Chip key={w} accent={t.accent} on={x.wheel === String(w)} onPress={() => setX({ ...x, wheel: String(w) })} label={L('{0} sn', w)} />)}</Row>
             : <Row cols={4}>{DIFFS.map((d) => <Chip key={d.id} accent={t.accent} on={x.puzzle === d.id} onPress={() => setX({ ...x, puzzle: d.id })} label={`${d.emoji} ${d.label}`} />)}</Row>}
         </Collapsible>
       )}
       <Pulse amount={0.03}>
         <Pressable disabled={busy} onPress={create}>
           <LinearGradient colors={GAME_COLORS[game]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.big}>
-            <Text style={s.bigText}>{busy ? 'Bekle…' : '🏠 Oda kur'}</Text>
+            <Text style={s.bigText}>{busy ? L('Bekle…') : L('🏠 Oda kur')}</Text>
           </LinearGradient>
         </Pressable>
       </Pulse>

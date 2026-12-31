@@ -19,6 +19,7 @@ import { PUZZLE_LANGS, seedOf, seeded } from '../puzzle';
 import {
   MATCH_FREE_PER_DAY, MATCH_PAIRS, MATCH_ROUNDS, MATCH_SEC, MatchRound, MatchStats, buildMatch, grantMatchExtra, loadMatch, matchDailyDone, matchLeft, matchScore, matchStars, matchTasteUsed, matchXp, saveMatch,
 } from '../match';
+import { L } from '../i18n';
 
 type Phase = 'menu' | 'play' | 'end';
 const flag = (l: Lang) => LANGS.find((x) => x.code === l)?.flag ?? '';
@@ -66,7 +67,7 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const { pool, taste: isTaste } = levelPool(level, ch ? true : pro || un.has(level), find, clueLang);
     const rnd = ch ? seeded(ch.s) : isDaily ? seeded(seedOf('match' + dayKey() + find + (pro ? 'p' : 'f'))) : Math.random;
     const rs = buildMatch(pool, find, clueLang, rnd);
-    if (rs.length < MATCH_ROUNDS) { setMsg('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.'); return; }
+    if (rs.length < MATCH_ROUNDS) { setMsg(L('Bu seçimde yeterli kelime çıkmadı. Başka seviye ya da dil dene.')); return; }
     setMsg(''); setRounds(rs); setOut(null);
     setDaily(!ch && isDaily); setTaste(!ch && !isDaily && isTaste && level !== 'ALL' ? level : undefined);
     rightN.current = 0; mistakes.current = 0; bonus.current = 0; comboRef.current = 0; setCombo(0);
@@ -177,23 +178,23 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     return (
       <>
         <GameHero
-          colors={GAME_COLORS.match} emoji="🔗" title="Eşleştir" subtitle="Kelimeyi anlamıyla eşleştir. 3 tur, hızlı ol, kombo yap!"
-          cta={blocked ? 'Bugünlük bitti' : locked ? 'Tadımlık başla  ▶' : 'Başla  ▶'} ctaDisabled={!!blocked} onCta={() => begin(false)}
-          note={!pro && !locked ? `Bugün ${left} hak kaldı` : locked ? '🔒 Bu seviyeden ücretsiz tadımlık' : undefined}
+          colors={GAME_COLORS.match} emoji="🔗" title={L('Eşleştir')} subtitle={L('Kelimeyi anlamıyla eşleştir. 3 tur, hızlı ol, kombo yap!')}
+          cta={blocked ? L('Bugünlük bitti') : locked ? L('Tadımlık başla  ▶') : L('Başla  ▶')} ctaDisabled={!!blocked} onCta={() => begin(false)}
+          note={!pro && !locked ? L('Bugün {0} hak kaldı', left) : locked ? L('🔒 Bu seviyeden ücretsiz tadımlık') : undefined}
         />
         {msg ? <Text style={s.warn}>{msg}</Text> : null}
-        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={`▶️ Reklam izle, ${levelLabel(lv)} seviyesini bugünlük aç`} onGrant={() => un.grant(lv as Level)} /></View>}
+        {!pro && lv !== 'ALL' && !isFreeLevel(lv as Level) && !un.has(lv) && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} label={L('▶️ Reklam izle, {0} seviyesini bugünlük aç', levelLabel(lv))} onGrant={() => un.grant(lv as Level)} /></View>}
         {blocked === 'limit' && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => { await grantMatchExtra(); setStats(await loadMatch()); }} /></View>}
         {blocked ? (
           <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent, marginBottom: 14 }]}>
-            <Text style={s.btnText}>{blocked === 'taste' ? '💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç' : `💎 Bugünkü ${MATCH_FREE_PER_DAY} eşleştirme bitti · Sınırsız için Pro`}</Text>
+            <Text style={s.btnText}>{blocked === 'taste' ? L('💎 Bu seviyenin tadımlığı bugün bitti · Pro ile aç') : L('💎 Bugünkü {0} eşleştirme bitti · Sınırsız için Pro', MATCH_FREE_PER_DAY)}</Text>
           </Pressable>
         ) : null}
-        <DailyRow title="Günün eşleştirmesi" sub="Herkese aynı kelimeler · +20 XP bonus" done={!dailyOk} onPress={() => begin(true)} />
-        <Collapsible title="🌍 Dil" value={pairLabel(clueLang, find)}>
+        <DailyRow title={L('Günün eşleştirmesi')} sub={L('Herkese aynı kelimeler · +20 XP bonus')} done={!dailyOk} onPress={() => begin(true)} />
+        <Collapsible title={L('🌍 Dil')} value={pairLabel(clueLang, find)}>
           <LangPair find={find} clue={clueLang} onFind={setFind} onClue={(l) => update({ clueLang: l })} accent={t.accent} />
         </Collapsible>
-        <Collapsible title="📚 Seviye" value={levelLabel(lv)}>
+        <Collapsible title={L('📚 Seviye')} value={levelLabel(lv)}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Collapsible>
         <AdBanner pro={pro} />
@@ -205,15 +206,15 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     const total = MATCH_ROUNDS * MATCH_PAIRS;
     return (
       <>
-        <ScreenHeader emoji="🏁" title="Eşleştirme bitti!" />
+        <ScreenHeader emoji="🏁" title={L('Eşleştirme bitti!')} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.stars}>{'⭐'.repeat(out.stars)}{'☆'.repeat(3 - out.stars)}</Text>
-          <Text style={s.heroBig}>{out.right} / {total} eşleşme</Text>
-          <Text style={s.heroSub}>{out.mistakes === 0 && out.right === total ? 'Hatasız! 👑' : `${out.mistakes} yanlış · ${out.score} puan`}</Text>
-          <Text style={s.xpPill}>{ch && !challenge!.firstPlay ? 'Tekrar oynadın · XP yok' : `+${out.xp} XP`}</Text>
+          <Text style={s.heroBig}>{L('{0} / {1} eşleşme', out.right, total)}</Text>
+          <Text style={s.heroSub}>{out.mistakes === 0 && out.right === total ? L('Hatasız! 👑') : L('{0} yanlış · {1} puan', out.mistakes, out.score)}</Text>
+          <Text style={s.xpPill}>{ch && !challenge!.firstPlay ? L('Tekrar oynadın · XP yok') : L('+{0} XP', out.xp)}</Text>
         </LinearGradient>
         {out.missed.length ? (
-          <Card title="Yetişemediklerin" hint="Dokun, sesli dinle">
+          <Card title={L('Yetişemediklerin')} hint={L('Dokun, sesli dinle')}>
             {out.missed.map((m, i) => (
               <Pressable key={i} onPress={() => speak(m.a, find)} style={s.learnRow}>
                 <Text style={s.learnWord}>{m.a}</Text>
@@ -223,10 +224,10 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
           </Card>
         ) : null}
         <View style={{ gap: 10 }}>
-          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
-          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>Yeni eşleştirme</Text></Pressable> : null}
-          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable> : null}
-          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('⚔️ Meydana dön')}</Text></Pressable> : null}
+          {!ch && !daily && !taste ? <Pressable onPress={gated(() => begin(false))} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('Yeni eşleştirme')}</Text></Pressable> : null}
+          {!ch && taste ? <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Bu seviyenin tamamını Pro ile aç')}</Text></Pressable> : null}
+          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>{L('Menüye dön')}</Text></Pressable>}
           <ProNudge pro={pro} onBuy={onBuy} />
         </View>
         <AdBanner pro={pro} />
@@ -251,7 +252,7 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
     <>
       <View style={s.top}>
         <Pressable onPress={() => (ch ? challenge!.onExit() : setPhase('menu'))} hitSlop={12}><Text style={s.close}>✕</Text></Pressable>
-        <Text style={s.roundText}>Tur {r + 1}/{rounds.length}</Text>
+        <Text style={s.roundText}>{L('Tur {0}/{1}', r + 1, rounds.length)}</Text>
         <Text style={[s.combo, combo < 2 && { opacity: 0.35 }]}>🔥 x{combo}</Text>
       </View>
       <View style={s.barBg}><View style={[s.barFill, { width: `${remain * 100}%`, backgroundColor: barColor }]} /></View>
@@ -263,7 +264,7 @@ export function MatchGame({ st, t, update, pro, onBuy, challenge, onPlay }: Scre
         <View style={{ flex: 1, gap: 10 }}>{round.left.map((pi) => tile(pi, round.pairs[pi].a, 'l'))}</View>
         <View style={{ flex: 1, gap: 10 }}>{round.right.map((pi) => tile(pi, round.pairs[pi].c, 'r'))}</View>
       </View>
-      <Text style={s.hint}>Önce bir kelimeye, sonra anlamına dokun.</Text>
+      <Text style={s.hint}>{L('Önce bir kelimeye, sonra anlamına dokun.')}</Text>
     </>
   );
 }

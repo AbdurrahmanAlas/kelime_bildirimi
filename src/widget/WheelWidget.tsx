@@ -2,6 +2,7 @@ import React from 'react';
 import { FlexWidget, SvgWidget, TextWidget } from 'react-native-android-widget';
 import { alphabetFor } from '../wheel';
 import { MiniState } from './miniWheel';
+import { L } from '../i18n';
 
 type Hex = `#${string}`;
 const OK = '#34D399' as Hex, BAD = '#F87171' as Hex;
@@ -29,7 +30,7 @@ export function wheelSvg(state: MiniState): string {
     + (q?.emoji
       ? `<text x="100" y="118" font-size="64" text-anchor="middle">${q.emoji}</text>`
       : `<text x="100" y="112" font-size="58" font-weight="bold" text-anchor="middle" fill="#FFFFFF">${q?.letter ?? '?'}</text>`)
-    + `<text x="100" y="146" font-size="20" font-weight="bold" text-anchor="middle" fill="#FDBA74">seri ${state.streak}</text>`;
+    + L('<text x="100" y="146" font-size="20" font-weight="bold" text-anchor="middle" fill="#FDBA74">seri {0}</text>', state.streak);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 208 208">${center}${dots}</svg>`;
 }
 
@@ -73,7 +74,7 @@ export function WheelWidget({ state, widthDp = 320, heightDp = 150 }: { state: M
         </FlexWidget>
       ) : (
         <FlexWidget clickAction="NEXT" style={{ flex: 1, height: 'match_parent', alignItems: 'center', justifyContent: 'center' }}>
-          <TextWidget text="Başlamak için dokun ▶" style={{ fontSize: 15, fontWeight: 'bold', color: '#FFFFFF', textAlign: 'center' }} />
+          <TextWidget text={L('Başlamak için dokun ▶')} style={{ fontSize: 15, fontWeight: 'bold', color: '#FFFFFF', textAlign: 'center' }} />
         </FlexWidget>
       )}
     </FlexWidget>

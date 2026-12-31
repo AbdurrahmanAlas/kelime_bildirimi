@@ -6,8 +6,9 @@ import { LEVELS, LEVEL_LABEL, WORDS, inLevel } from '../words';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { badgesFor, dayKey, levelFor, setGoal, useProgress } from '../progress';
+import { L, lz } from '../i18n';
 
-const DAY_NAMES = ['Pz', 'Pt', 'Sa', 'Ça', 'Pe', 'Cu', 'Ct'];
+const DAY_NAMES = lz(['Pz', 'Pt', 'Sa', 'Ça', 'Pe', 'Cu', 'Ct']);
 
 /** "Yolculuk": seri, XP seviyesi, günlük hedef, haftalık takvim, seviye ilerlemesi, rozetler. */
 export function Journey({ t, pro, onBuy }: ScreenProps) {
@@ -20,29 +21,29 @@ export function Journey({ t, pro, onBuy }: ScreenProps) {
   const got = badges.filter((b) => b.ok).length;
   return (
     <>
-      <ScreenHeader emoji="🚀" title="Yolculuğum" subtitle="Her gün biraz, büyük fark." />
+      <ScreenHeader emoji="🚀" title={L('Yolculuğum')} subtitle={L('Her gün biraz, büyük fark.')} />
       <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
         <View style={s.heroTop}>
           <View style={{ flex: 1 }}>
-            <Text style={s.lvlName}>Seviye {lv.level} · {lv.name}</Text>
-            <Text style={s.xpText}>{p.xp} XP</Text>
+            <Text style={s.lvlName}>{L('Seviye {0} · {1}', lv.level, lv.name)}</Text>
+            <Text style={s.xpText}>{L('{0} XP', p.xp)}</Text>
           </View>
-          <View style={s.streakBox}><Text style={s.streakNum}>🔥 {p.streak}</Text><Text style={s.streakLbl}>gün seri</Text></View>
+          <View style={s.streakBox}><Text style={s.streakNum}>🔥 {p.streak}</Text><Text style={s.streakLbl}>{L('gün seri')}</Text></View>
         </View>
         <View style={s.barBg}><View style={[s.barFill, { width: `${(lv.into / lv.need) * 100}%` }]} /></View>
-        <Text style={s.barLbl}>Sonraki seviyeye {lv.need - lv.into} XP</Text>
+        <Text style={s.barLbl}>{L('Sonraki seviyeye {0} XP', lv.need - lv.into)}</Text>
       </LinearGradient>
 
-      <Card title="Günlük hedef" icon="flag" hint={goalPct >= 1 ? 'Bugünkü hedefi tamamladın! 🎉' : `${p.todayXp} / ${p.goal} XP`}>
+      <Card title={L('Günlük hedef')} icon="flag" hint={goalPct >= 1 ? L('Bugünkü hedefi tamamladın! 🎉') : L('{0} / {1} XP', p.todayXp, p.goal)}>
         <View style={s.goalBg}><View style={[s.goalFill, { backgroundColor: goalPct >= 1 ? C.success : t.accent, width: `${goalPct * 100}%` }]} /></View>
         <View style={{ marginTop: 12 }}>
           <Row cols={3}>
-            {[20, 30, 50].map((g) => <Chip key={g} accent={t.accent} on={p.goal === g} onPress={() => setGoal(g)} label={g === 20 ? 'Rahat 20' : g === 30 ? 'Normal 30' : 'Hırslı 50'} />)}
+            {[20, 30, 50].map((g) => <Chip key={g} accent={t.accent} on={p.goal === g} onPress={() => setGoal(g)} label={g === 20 ? L('Rahat 20') : g === 30 ? L('Normal 30') : L('Hırslı 50')} />)}
           </Row>
         </View>
       </Card>
 
-      <Card title="Bu hafta" icon="calendar">
+      <Card title={L('Bu hafta')} icon="calendar">
         <View style={s.week}>
           {week.map((d) => {
             const on = p.days.includes(dayKey(d));
@@ -57,12 +58,12 @@ export function Journey({ t, pro, onBuy }: ScreenProps) {
       </Card>
 
       <View style={s.stats}>
-        <View style={s.stat}><Text style={s.statNum}>{p.known.length}</Text><Text style={s.statLbl}>öğrenilen kelime</Text></View>
-        <View style={s.stat}><Text style={s.statNum}>{p.quizzes}</Text><Text style={s.statLbl}>quiz turu</Text></View>
-        <View style={s.stat}><Text style={s.statNum}>{p.bestStreak}</Text><Text style={s.statLbl}>en uzun seri</Text></View>
+        <View style={s.stat}><Text style={s.statNum}>{p.known.length}</Text><Text style={s.statLbl}>{L('öğrenilen kelime')}</Text></View>
+        <View style={s.stat}><Text style={s.statNum}>{p.quizzes}</Text><Text style={s.statLbl}>{L('quiz turu')}</Text></View>
+        <View style={s.stat}><Text style={s.statNum}>{p.bestStreak}</Text><Text style={s.statLbl}>{L('en uzun seri')}</Text></View>
       </View>
 
-      <Card title="Seviye ilerlemesi" icon="stats-chart" hint="Öğrendiğin kelimelerin seviyelere dağılımı">
+      <Card title={L('Seviye ilerlemesi')} icon="stats-chart" hint={L('Öğrendiğin kelimelerin seviyelere dağılımı')}>
         <View style={{ gap: 10 }}>
           {LEVELS.filter((l) => l !== 'DAILY').map((l) => {
             const all = WORDS.filter((w) => inLevel(w, l));
@@ -77,7 +78,7 @@ export function Journey({ t, pro, onBuy }: ScreenProps) {
         </View>
       </Card>
 
-      <Card title={`Rozetler  ${got}/${badges.length}`} icon="ribbon">
+      <Card title={L('Rozetler  {0}/{1}', got, badges.length)} icon="ribbon">
         <View style={s.badges}>
           {badges.map((b) => (
             <View key={b.id} style={[s.badge, !b.ok && { opacity: 0.35 }]}>
@@ -89,7 +90,7 @@ export function Journey({ t, pro, onBuy }: ScreenProps) {
         </View>
       </Card>
       {!pro && (
-        <Pressable onPress={onBuy} style={s.pro}><Text style={s.proText}>💎 Pro ile tüm seviyeleri aç, daha hızlı ilerle</Text></Pressable>
+        <Pressable onPress={onBuy} style={s.pro}><Text style={s.proText}>{L('💎 Pro ile tüm seviyeleri aç, daha hızlı ilerle')}</Text></Pressable>
       )}
     </>
   );

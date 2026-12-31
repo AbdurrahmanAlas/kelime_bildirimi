@@ -4,6 +4,7 @@ import { Settings } from './storage';
 import { getProgress, loadProgress, reminderPlan } from './progress';
 import { permissionGranted } from './scheduler';
 import { themeOf } from './theme';
+import { L } from './i18n';
 
 const CHANNEL = 'streak';
 let busy = false;
@@ -20,7 +21,7 @@ export async function scheduleStreakReminders(s: Settings) {
     await loadProgress();
     if (Platform.OS === 'android') {
       await Notifications.setNotificationChannelAsync(CHANNEL, {
-        name: 'Seri ve hedef hatırlatması', importance: Notifications.AndroidImportance.DEFAULT, enableVibrate: false,
+        name: L('Seri ve hedef hatırlatması'), importance: Notifications.AndroidImportance.DEFAULT, enableVibrate: false,
       });
     }
     const plan = reminderPlan(new Date(), s.reminderHour, getProgress());

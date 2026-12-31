@@ -17,6 +17,7 @@ import { openGame } from './Learn';
 import { levelFor, useProgress } from '../progress';
 import { speakAll } from '../speech';
 import { SpeakButton } from '../ui';
+import { L } from '../i18n';
 
 export type Tab = 'home' | 'content' | 'look' | 'words' | 'quiz' | 'learn' | 'journey' | 'more';
 
@@ -30,7 +31,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
   const w = wordAt(new Date(), st);
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
   const hour = new Date().getHours();
-  const greeting = hour < 5 ? 'İyi geceler' : hour < 12 ? 'Günaydın' : hour < 18 ? 'İyi günler' : 'İyi akşamlar';
+  const greeting = hour < 5 ? L('İyi geceler') : hour < 12 ? L('Günaydın') : hour < 18 ? L('İyi günler') : L('İyi akşamlar');
 
   // Kelime değişince kart yumuşakça belirir
   const anim = useRef(new Animated.Value(1)).current;
@@ -50,20 +51,20 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
   }, [loadWidgets]);
   const addWidget = () => {
     if (!widgets) return void addWidgetToHome();
-    Alert.alert('Widget zaten eklendi ✅', 'Ana ekranda bir tane daha olsun mu?', [{ text: 'Vazgeç', style: 'cancel' }, { text: 'Bir tane daha', onPress: () => { void addWidgetToHome(); } }]);
+    Alert.alert(L('Widget zaten eklendi ✅'), L('Ana ekranda bir tane daha olsun mu?'), [{ text: L('Vazgeç'), style: 'cancel' }, { text: L('Bir tane daha'), onPress: () => { void addWidgetToHome(); } }]);
   };
 
-  const interval = st.intervalMin >= 60 ? `${st.intervalMin / 60} saat` : `${st.intervalMin} dk`;
+  const interval = st.intervalMin >= 60 ? L('{0} saat', st.intervalMin / 60) : L('{0} dk', st.intervalMin);
   const summary = [
     st.langs.map((l) => names[l]).join(' · '),
     allowedLevels(st.levels, pro).map((x) => LEVEL_SHORT[x]).join(', '),
-    `${interval}'de bir`,
-    st.showExamples ? 'Kelime + cümle' : 'Sadece kelime',
+    L('{0}\'de bir', interval),
+    st.showExamples ? L('Kelime + cümle') : L('Sadece kelime'),
   ];
 
   return (
     <>
-      <ScreenHeader emoji="🌞" title={greeting} subtitle="Bugünün kelimeleri hazır" />
+      <ScreenHeader emoji="🌞" title={greeting} subtitle={L('Bugünün kelimeleri hazır')} />
 
 
       <Animated.View style={{ opacity: anim, transform: [{ scale: anim.interpolate({ inputRange: [0, 1], outputRange: [0.95, 1] }) }] }}>
@@ -73,7 +74,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         <Animated.Text style={[h.heroEmoji, { transform: [{ translateY: anim.interpolate({ inputRange: [0, 1], outputRange: [10, 0] }) }, { rotate: '-8deg' }] }]}>{st.levels.includes('DAILY') ? '💬' : '📖'}</Animated.Text>
         <View style={h.heroChip}>
           <View style={h.heroDot} />
-          <Text style={h.heroLabel}>{st.enabled ? 'ŞU ANKİ KELİME' : 'ÖNİZLEME'}</Text>
+          <Text style={h.heroLabel}>{st.enabled ? L('ŞU ANKİ KELİME') : L('ÖNİZLEME')}</Text>
         </View>
         <Text style={[h.heroMain, { color: langColor(st, st.langs[0]) }]}>{w ? emojiPrefix(w, st.showEmoji) + tx(w, st.langs[0]) : '—'}</Text>
         {st.langs.slice(1).map((l) => (
@@ -90,11 +91,11 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
       </LinearGradient>
       </Animated.View>
 
-      <Card icon="eye" title="Nasıl görünsün?">
+      <Card icon="eye" title={L('Nasıl görünsün?')}>
         <View style={h.rowBetween}>
           <View style={{ flex: 1, paddingRight: 12 }}>
-            <Text style={h.rowTitle}>Bildirim</Text>
-            <Text style={h.rowHint}>{st.enabled ? count > 0 ? `Açık · ${interval}'de bir · ${String(st.startHour).padStart(2, '0')}:00-${String(st.endHour % 24).padStart(2, '0')}:00` : 'Açık · henüz planlanmadı' : 'Kapalı'}</Text>
+            <Text style={h.rowTitle}>{L('Bildirim')}</Text>
+            <Text style={h.rowHint}>{st.enabled ? count > 0 ? L('Açık · {0}\'de bir · {1}:00-{2}:00', interval, String(st.startHour).padStart(2, '0'), String(st.endHour % 24).padStart(2, '0')) : L('Açık · henüz planlanmadı') : L('Kapalı')}</Text>
           </View>
           <Switch value={st.enabled} onValueChange={(enabled) => update({ enabled })}
             trackColor={{ true: t.accent, false: 'rgba(255,255,255,0.2)' }} thumbColor="#fff" />
@@ -105,31 +106,31 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
             <View style={h.divider} />
             <View style={h.rowBetween}>
               <View style={{ flex: 1, paddingRight: 12 }}>
-                <Text style={h.rowTitle}>Widget</Text>
-                <Text style={[h.rowHint, widgets > 0 && { color: '#4ade80', fontWeight: '800' }]}>{widgets > 0 ? `✅ ${widgets} widget eklendi` : 'Ana ekranda büyük kelime kartı'}</Text>
-                <Text style={[h.rowHint, { color: t.accent, fontWeight: '800' }]} onPress={() => showWidgetHelp()}>Ekranda görünmüyor mu? ›</Text>
+                <Text style={h.rowTitle}>{L('Widget')}</Text>
+                <Text style={[h.rowHint, widgets > 0 && { color: '#4ade80', fontWeight: '800' }]}>{widgets > 0 ? L('✅ {0} widget eklendi', widgets) : L('Ana ekranda büyük kelime kartı')}</Text>
+                <Text style={[h.rowHint, { color: t.accent, fontWeight: '800' }]} onPress={() => showWidgetHelp()}>{L('Ekranda görünmüyor mu? ›')}</Text>
               </View>
               <Pressable style={[h.smallBtn, { backgroundColor: widgets > 0 ? 'rgba(255,255,255,0.14)' : t.accent }]} onPress={addWidget}>
-                <Text style={h.smallBtnText}>{widgets > 0 ? 'Bir tane daha' : 'Ekle'}</Text>
+                <Text style={h.smallBtnText}>{widgets > 0 ? L('Bir tane daha') : L('Ekle')}</Text>
               </Pressable>
             </View>
             <View style={h.divider} />
             <Pressable style={h.rowBetween} onPress={() => Linking.openSettings()}>
               <View style={{ flex: 1, paddingRight: 12 }}>
-                <Text style={h.rowTitle}>Kilit ekranı</Text>
+                <Text style={h.rowTitle}>{L('Kilit ekranı')}</Text>
                 <Text style={h.rowHint}>
                   {Number(Platform.Version) >= 36
-                    ? 'Destekleniyor: kilit ekranına uzun basıp widget ekleyebilirsin. Bildirimler de görünür.'
-                    : 'Kilit ekranında bildirim olarak görünür (widget için Android 16 gerekir).'}
+                    ? L('Destekleniyor: kilit ekranına uzun basıp widget ekleyebilirsin. Bildirimler de görünür.')
+                    : L('Kilit ekranında bildirim olarak görünür (widget için Android 16 gerekir).')}
                 </Text>
               </View>
-              <Text style={[h.link, { color: t.accent }]}>Ayarlar ›</Text>
+              <Text style={[h.link, { color: t.accent }]}>{L('Ayarlar ›')}</Text>
             </Pressable>
           </>
         )}
       </Card>
 
-      <Card icon="options" title="Şu anki ayarların">
+      <Card icon="options" title={L('Şu anki ayarların')}>
         <Row>
           {summary.map((x) => (
             <View key={x} style={h.tag}><Text style={h.tagText}>{x}</Text></View>
@@ -137,24 +138,24 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </Row>
         <View style={[h.rowBetween, { marginTop: 14, gap: 10 }]}>
           <Pressable style={[h.pill, { backgroundColor: t.accent }]} onPress={() => goTo('content')}>
-            <Text style={h.pillText}>İçeriği düzenle</Text>
+            <Text style={h.pillText}>{L('İçeriği düzenle')}</Text>
           </Pressable>
           <Pressable style={[h.pill, { backgroundColor: 'rgba(255,255,255,0.14)' }]} onPress={() => goTo('look')}>
-            <Text style={h.pillText}>Görünümü düzenle</Text>
+            <Text style={h.pillText}>{L('Görünümü düzenle')}</Text>
           </Pressable>
         </View>
       </Card>
 
       {lowPower && !hideSaver && Platform.OS === 'android' && (
         <View style={h.warn}>
-          <View style={h.rowBetween}><Text style={h.warnTitle}>🔋 Pil tasarrufu açık</Text><Pressable onPress={() => setHideSaver(true)} hitSlop={12}><Text style={h.warnText}>Gizle ✕</Text></Pressable></View>
-          <Text style={h.warnText}>Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelime Pop'a izin ver.</Text>
+          <View style={h.rowBetween}><Text style={h.warnTitle}>{L('🔋 Pil tasarrufu açık')}</Text><Pressable onPress={() => setHideSaver(true)} hitSlop={12}><Text style={h.warnText}>{L('Gizle ✕')}</Text></Pressable></View>
+          <Text style={h.warnText}>{L('Telefon arka plandaki işleri kısıtlıyor; widget ve bildirimler gecikebilir. Pil tasarrufunu kapat ya da Kelime Pop\'a izin ver.')}</Text>
           <View style={[h.rowBetween, { marginTop: 10, gap: 10 }]}>
             <Pressable style={[h.pill, { backgroundColor: t.accent }]} onPress={() => openBatterySaverSettings()}>
-              <Text style={h.pillText}>Pil tasarrufunu kapat</Text>
+              <Text style={h.pillText}>{L('Pil tasarrufunu kapat')}</Text>
             </Pressable>
             <Pressable style={[h.pill, { backgroundColor: 'rgba(255,255,255,0.14)' }]} onPress={() => openBatterySettings()}>
-              <Text style={h.pillText}>Uygulamaya izin ver</Text>
+              <Text style={h.pillText}>{L('Uygulamaya izin ver')}</Text>
             </Pressable>
           </View>
         </View>
@@ -164,8 +165,8 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.journey}>
           <View style={{ flexDirection: 'row', alignItems: 'center' }}>
             <View style={{ flex: 1 }}>
-              <Text style={h.jLvl}>Seviye {lvl.level} · {lvl.name}</Text>
-              <Text style={h.jGoal}>{goalPct >= 1 ? 'Bugünkü hedef tamam 🎉' : `Bugünkü hedef: ${prog.todayXp}/${prog.goal} XP`}</Text>
+              <Text style={h.jLvl}>{L('Seviye {0} · {1}', lvl.level, lvl.name)}</Text>
+              <Text style={h.jGoal}>{goalPct >= 1 ? L('Bugünkü hedef tamam 🎉') : L('Bugünkü hedef: {0}/{1} XP', prog.todayXp, prog.goal)}</Text>
             </View>
             <View style={h.jStreak}><Text style={h.jStreakNum}>🔥 {prog.streak}</Text></View>
           </View>
@@ -173,7 +174,7 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
         </LinearGradient>
       </Pressable>
       <View style={h.games}>
-        {([['wheel', '🎡', 'Harf çarkı', 'A\'dan Z\'ye'], ['puzzle', '🧩', 'Bulmaca', 'Kelimeyi bul'], ['match', '🔗', 'Eşleştir', 'Hızlı oyun'], ['quiz', '🎯', 'Quiz', 'Kendini dene'], ['listen', '🎧', 'Dinle ve bul', 'Kulağını alıştır'], ['taboo', '🤫', 'Yasak Kelime', 'Takımla oyna']] as const).map(([id, emoji, title, text]) => (
+        {([['wheel', '🎡', L('Harf çarkı'), L('A\'dan Z\'ye')], ['puzzle', '🧩', L('Bulmaca'), L('Kelimeyi bul')], ['match', '🔗', L('Eşleştir'), L('Hızlı oyun')], ['quiz', '🎯', L('Quiz'), L('Kendini dene')], ['listen', '🎧', L('Dinle ve bul'), L('Kulağını alıştır')], ['taboo', '🤫', L('Yasak Kelime'), L('Takımla oyna')]] as const).map(([id, emoji, title, text]) => (
           <Pressable key={id} onPress={() => { openGame(id); goTo('learn'); }} style={h.gameCard}>
             <Text style={h.quizEmoji}>{emoji}</Text>
             <View style={{ flex: 1 }}><Text style={h.quizTitle} numberOfLines={1}>{title}</Text><Text style={h.quizText} numberOfLines={1}>{text}</Text></View>
@@ -184,8 +185,8 @@ export function Home({ st, t, update, pro, onBuy, count, goTo, lowPower }: Scree
       {!realPro && (
         <Pressable onPress={onBuy}>
           <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={h.proCard}>
-            <Text style={h.proTitle}>💎 Kelime Pro</Text>
-            <Text style={h.proText}>{WORDS.length - freeTotal()} kelime ve cümle daha: A1 ve A2'nin devamı, B1'den C2'ye, YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca sınavları ve günlük konuşma. Reklamsız. Tek seferlik ödeme.</Text>
+            <Text style={h.proTitle}>{L('💎 Kelime Pro')}</Text>
+            <Text style={h.proText}>{L('{0} kelime ve cümle daha: A1 ve A2\'nin devamı, B1\'den C2\'ye, YDS, IELTS, YÖKDİL, TOEFL, TOEIC, Almanca sınavları ve günlük konuşma. Reklamsız. Tek seferlik ödeme.', WORDS.length - freeTotal())}</Text>
           </LinearGradient>
         </Pressable>
       )}

@@ -3,6 +3,7 @@ import { PLevel, gradeWords } from './grades';
 import { freshFirst, markSeen } from './recent';
 import { Lang, Level, WORDS, Word, tx, txs } from './words';
 import { norm } from './puzzle';
+import { lz } from './i18n';
 
 // Harf çarkı (Passaparola): her harf için bir soru, 3 şık, kısa süre. Şıkların hepsi o harfle başlar.
 export type WQ = { letter: string; word: Word; prompt: string; options: string[]; answer: number };
@@ -22,9 +23,9 @@ export const alphabetFor = (l: Lang) => (l === 'tr' ? TR : l === 'ar' ? AR : AZ)
 
 /** Resimli çark havuzu: emojisi olan temel kelimeler (herkese açık, seviye seçiminden bağımsız). */
 export type PicLevel = 'ALL' | 'G1' | 'EASY' | 'MID' | 'HARD';
-export const PIC_LEVELS: { id: PicLevel; label: string }[] = [
+export const PIC_LEVELS: { id: PicLevel; label: string }[] = lz([
   { id: 'ALL', label: 'Hepsi' }, { id: 'G1', label: '🧸 1. sınıf' }, { id: 'EASY', label: '🟢 Kolay' }, { id: 'MID', label: '🟡 Orta' }, { id: 'HARD', label: '🔴 Zor' },
-];
+]);
 export const picturePool = (lv: PicLevel = 'ALL'): Word[] => {
   const first = lv === 'G1' ? gradeWords('G1') : null;
   const levels: Record<string, string[]> = { EASY: ['A1'], MID: ['A2'], HARD: ['B1', 'B2'] };

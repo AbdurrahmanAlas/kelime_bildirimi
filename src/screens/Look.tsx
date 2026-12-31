@@ -11,13 +11,14 @@ import { WidgetPreview } from '../WidgetPreview';
 import { WidgetBg } from '../storage';
 import { ScreenProps } from './types';
 import { AdBanner } from '../ads';
+import { L, lz } from '../i18n';
 
-const BGS: { id: WidgetBg; label: string }[] = [
+const BGS: { id: WidgetBg; label: string }[] = lz([
   { id: 'clear', label: 'Şeffaf' },
   { id: 'dark', label: 'Koyu cam' },
   { id: 'color', label: 'Renkli' },
   { id: 'solid', label: 'Düz renk' },
-];
+]);
 
 export function Look({ st, t, update, pro }: ScreenProps) {
   const names = Object.fromEntries(LANGS.map((l) => [l.code, l.name]));
@@ -28,15 +29,15 @@ export function Look({ st, t, update, pro }: ScreenProps) {
 
   return (
     <>
-      <ScreenHeader emoji="🎨" title="Görünüm" subtitle="Değişiklikler anında widget'a ve bildirime yansır." />
+      <ScreenHeader emoji="🎨" title={L('Görünüm')} subtitle={L('Değişiklikler anında widget\'a ve bildirime yansır.')} />
 
       <WidgetPreview st={st} words={words} />
 
-      <Card icon="text" title="Yazı boyutu" hint="Widget ve önizlemedeki yazıları büyütüp küçültür">
+      <Card icon="text" title={L('Yazı boyutu')} hint={L('Widget ve önizlemedeki yazıları büyütüp küçültür')}>
         <Stepper valueText={`%${pct}`} onMinus={() => setScale(st.fontScale - 0.1)} onPlus={() => setScale(st.fontScale + 0.1)} />
       </Card>
 
-      <Card icon="color-fill" title="Widget arka planı">
+      <Card icon="color-fill" title={L('Widget arka planı')}>
         <Row cols={2}>
           {BGS.map((b) => (
             <Chip key={b.id} accent={t.accent} label={b.label} on={st.widgetBg === b.id} onPress={() => update({ widgetBg: b.id })} />
@@ -44,22 +45,22 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         </Row>
         {st.widgetBg !== 'clear' && (
           <View style={{ marginTop: 16 }}>
-            <Text style={l.label}>Saydamlık: %{st.widgetOpacity}</Text>
+            <Text style={l.label}>{L('Saydamlık: %{0}', st.widgetOpacity)}</Text>
             <Stepper valueText={`%${st.widgetOpacity}`} onMinus={() => setOpacity(st.widgetOpacity - 10)} onPlus={() => setOpacity(st.widgetOpacity + 10)} />
           </View>
         )}
         {st.widgetBg === 'solid' && (
           <View style={{ marginTop: 16 }}>
-            <Text style={l.label}>Arka plan rengi</Text>
+            <Text style={l.label}>{L('Arka plan rengi')}</Text>
             <Swatches colors={PALETTE} value={st.widgetSolid} onPick={(c) => update({ widgetSolid: c })} />
           </View>
         )}
         {st.widgetBg === 'color' && (
-          <Text style={[l.label, { marginTop: 14 }]}>Renkli arka plan, aşağıdaki temanın renklerini kullanır.</Text>
+          <Text style={[l.label, { marginTop: 14 }]}>{L('Renkli arka plan, aşağıdaki temanın renklerini kullanır.')}</Text>
         )}
       </Card>
 
-      <Card icon="color-palette" title="Dil renkleri" hint="Her dil için ayrı renk seç">
+      <Card icon="color-palette" title={L('Dil renkleri')} hint={L('Her dil için ayrı renk seç')}>
         {st.langs.map((code) => (
           <View key={code} style={{ marginBottom: 14 }}>
             <Text style={[l.langName, { color: langColor(st, code) }]}>{names[code]}</Text>
@@ -69,42 +70,42 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         ))}
       </Card>
 
-      <Card icon="grid" title="Yerleşim" hint="Kelimeler yan yana (thousand | bin), altında çizgi ve örnek cümleler alt alta">
+      <Card icon="grid" title={L('Yerleşim')} hint={L('Kelimeler yan yana (thousand | bin), altında çizgi ve örnek cümleler alt alta')}>
         <Row cols={2}>
-          <Chip accent={t.accent} label="Yan yana" on={st.layout === 'row'} onPress={() => update({ layout: 'row' })} />
-          <Chip accent={t.accent} label="Alt alta" on={st.layout === 'column'} onPress={() => update({ layout: 'column' })} />
+          <Chip accent={t.accent} label={L('Yan yana')} on={st.layout === 'row'} onPress={() => update({ layout: 'row' })} />
+          <Chip accent={t.accent} label={L('Alt alta')} on={st.layout === 'column'} onPress={() => update({ layout: 'column' })} />
         </Row>
         <View style={{ height: 12 }} />
         <Row cols={2}>
-          <Chip accent={t.accent} label="Oklar açık" on={st.showArrows} onPress={() => update({ showArrows: true })} />
-          <Chip accent={t.accent} label="Oklar kapalı" on={!st.showArrows} onPress={() => update({ showArrows: false })} />
+          <Chip accent={t.accent} label={L('Oklar açık')} on={st.showArrows} onPress={() => update({ showArrows: true })} />
+          <Chip accent={t.accent} label={L('Oklar kapalı')} on={!st.showArrows} onPress={() => update({ showArrows: false })} />
         </Row>
         <View style={{ height: 12 }} />
         <Row cols={2}>
-          <Chip accent={t.accent} label="Çizgiler açık" on={st.showLines} onPress={() => update({ showLines: true })} />
-          <Chip accent={t.accent} label="Çizgiler kapalı" on={!st.showLines} onPress={() => update({ showLines: false })} />
+          <Chip accent={t.accent} label={L('Çizgiler açık')} on={st.showLines} onPress={() => update({ showLines: true })} />
+          <Chip accent={t.accent} label={L('Çizgiler kapalı')} on={!st.showLines} onPress={() => update({ showLines: false })} />
         </Row>
         <View style={{ height: 12 }} />
         <Row cols={2}>
-          <Chip accent={t.accent} label="Emoji açık 😀" on={st.showEmoji !== false} onPress={() => update({ showEmoji: true })} />
-          <Chip accent={t.accent} label="Emoji kapalı" on={st.showEmoji === false} onPress={() => update({ showEmoji: false })} />
+          <Chip accent={t.accent} label={L('Emoji açık 😀')} on={st.showEmoji !== false} onPress={() => update({ showEmoji: true })} />
+          <Chip accent={t.accent} label={L('Emoji kapalı')} on={st.showEmoji === false} onPress={() => update({ showEmoji: false })} />
         </Row>
-        <Text style={[l.label, { marginTop: 10 }]}>‹ › oklarına dokununca önceki / sıradaki kelime gelir. Cümleler yalnızca widget yeterince yüksekse görünür: widget'ı uzun basıp yukarı doğru büyüt. Cümle ve kelime sayısı İçerik sekmesinde.</Text>
+        <Text style={[l.label, { marginTop: 10 }]}>{L('‹ › oklarına dokununca önceki / sıradaki kelime gelir. Cümleler yalnızca widget yeterince yüksekse görünür: widget\'ı uzun basıp yukarı doğru büyüt. Cümle ve kelime sayısı İçerik sekmesinde.')}</Text>
       </Card>
 
-      <Card icon="brush" title="Yazı stili">
+      <Card icon="brush" title={L('Yazı stili')}>
         <Row cols={2}>
-          <Chip accent={t.accent} label="Gölge açık" on={st.shadow} onPress={() => update({ shadow: true })} />
-          <Chip accent={t.accent} label="Gölge kapalı" on={!st.shadow} onPress={() => update({ shadow: false })} />
+          <Chip accent={t.accent} label={L('Gölge açık')} on={st.shadow} onPress={() => update({ shadow: true })} />
+          <Chip accent={t.accent} label={L('Gölge kapalı')} on={!st.shadow} onPress={() => update({ shadow: false })} />
         </Row>
         <View style={{ height: 12 }} />
         <Row cols={2}>
-          <Chip accent={t.accent} label="Ortala" on={st.align === 'center'} onPress={() => update({ align: 'center' })} />
-          <Chip accent={t.accent} label="Sola yasla" on={st.align === 'left'} onPress={() => update({ align: 'left' })} />
+          <Chip accent={t.accent} label={L('Ortala')} on={st.align === 'center'} onPress={() => update({ align: 'center' })} />
+          <Chip accent={t.accent} label={L('Sola yasla')} on={st.align === 'left'} onPress={() => update({ align: 'left' })} />
         </Row>
       </Card>
 
-      <Card icon="sparkles" title="Tema" hint="Uygulama, renkli widget ve bildirim vurgu rengi">
+      <Card icon="sparkles" title={L('Tema')} hint={L('Uygulama, renkli widget ve bildirim vurgu rengi')}>
         <View style={l.themes}>
           {THEMES.map((th) => (
             <Pressable key={th.id} onPress={() => update({ theme: th.id as ThemeId })} style={l.themeItem}>
@@ -116,8 +117,8 @@ export function Look({ st, t, update, pro }: ScreenProps) {
         </View>
       </Card>
 
-      <Card icon="help-circle" title="Widget nasıl eklenir?"
-        hint="Ana ekranda boş bir yere uzun bas → Widget'lar → Kelime Pop. Android 16 ve üstünde kilit ekranına da eklenebilir." />
+      <Card icon="help-circle" title={L('Widget nasıl eklenir?')}
+        hint={L('Ana ekranda boş bir yere uzun bas → Widget\'lar → Kelime Pop. Android 16 ve üstünde kilit ekranına da eklenebilir.')} />
 
       <AdBanner pro={pro} />
     </>

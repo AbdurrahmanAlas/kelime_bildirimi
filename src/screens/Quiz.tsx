@@ -15,6 +15,7 @@ import { recordQuiz } from '../progress';
 import { quizScore } from '../challenge';
 import { seeded } from '../puzzle';
 import { Question, QuizStats, buildRound, endMessage, levelPool, loadQuiz, roundsLeft, saveRound, starsFor, tasteUsed, QUIZ_LEVELS, ROUND_SIZE, TASTE_SIZE, grantQuizExtra } from '../quiz';
+import { L } from '../i18n';
 
 type Dir = 'ab' | 'ba' | 'mix';
 type Phase = 'menu' | 'play' | 'end';
@@ -117,46 +118,46 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
     const sameLang = a === b;
     return (
       <>
-        <ScreenHeader emoji="🎯" title="Quiz" subtitle="10 soruluk kısa turlar. Süre yok, baskı yok." />
+        <ScreenHeader emoji="🎯" title={L('Quiz')} subtitle={L('10 soruluk kısa turlar. Süre yok, baskı yok.')} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
-          <Text style={s.heroBig}>{stats.rounds === 0 ? 'İlk turuna hazır mısın?' : `${stats.rounds} tur tamamladın`}</Text>
+          <Text style={s.heroBig}>{stats.rounds === 0 ? L('İlk turuna hazır mısın?') : L('{0} tur tamamladın', stats.rounds)}</Text>
           <Text style={s.heroSub}>
-            {stats.best ? `En iyi: ${stats.best}/${ROUND_SIZE}` : 'Bildiklerini pekiştir, bilmediklerini öğren.'}
-            {stats.weak.length ? `  ·  🌱 ${stats.weak.length} kelime tekrar bekliyor` : ''}
+            {stats.best ? L('En iyi: {0}/{1}', stats.best, ROUND_SIZE) : L('Bildiklerini pekiştir, bilmediklerini öğren.')}
+            {stats.weak.length ? L('  ·  🌱 {0} kelime tekrar bekliyor', stats.weak.length) : ''}
           </Text>
           <Pressable disabled={!canPlay} onPress={() => start()} style={[s.go, !canPlay && { opacity: 0.5 }]}>
-            <Text style={s.goText}>{isTasteLevel ? (tasteDone ? 'Tadımlık bugün bitti' : 'Tadımlık dene  ▶') : left > 0 ? 'Başla  ▶' : 'Bugünlük bitti'}</Text>
+            <Text style={s.goText}>{isTasteLevel ? (tasteDone ? L('Tadımlık bugün bitti') : L('Tadımlık dene  ▶')) : left > 0 ? L('Başla  ▶') : L('Bugünlük bitti')}</Text>
           </Pressable>
         </LinearGradient>
-        <Card title="Seviye" hint={isTasteLevel ? '🔒 Bu seviyenin tamamı Pro ile açılır. Her gün 5 soruluk ücretsiz tadımlık oynayabilirsin.' : 'Hangi seviyeden soru gelsin?'}>
+        <Card title={L('Seviye')} hint={isTasteLevel ? L('🔒 Bu seviyenin tamamı Pro ile açılır. Her gün 5 soruluk ücretsiz tadımlık oynayabilirsin.') : L('Hangi seviyeden soru gelsin?')}>
           <LevelPicker value={lv} onChange={setLv} pro={pro} accent={t.accent} />
         </Card>
         {!sameLang && (
-          <Card title="Soru yönü" hint={`${flag(a)} ${langName(a)}  ⇄  ${flag(b)} ${langName(b)}`}>
+          <Card title={L('Soru yönü')} hint={`${flag(a)} ${langName(a)}  ⇄  ${flag(b)} ${langName(b)}`}>
             <Row cols={3}>
               <Chip accent={t.accent} on={dir === 'ab'} onPress={() => setDir('ab')} label={`${a.toUpperCase()} → ${b.toUpperCase()}`} />
               <Chip accent={t.accent} on={dir === 'ba'} onPress={() => setDir('ba')} label={`${b.toUpperCase()} → ${a.toUpperCase()}`} />
-              <Chip accent={t.accent} on={dir === 'mix'} onPress={() => setDir('mix')} label="Karışık" />
+              <Chip accent={t.accent} on={dir === 'mix'} onPress={() => setDir('mix')} label={L('Karışık')} />
             </Row>
           </Card>
         )}
-        <Card title="Nasıl çalışır?" icon="sparkles">
-          <Text style={s.tip}>• Yukarıdan istediğin seviyeyi seç, hepsinde quiz var.</Text>
-          <Text style={s.tip}>• Yanlış bildiklerin 🌱 listeye girer ve sonraki turlarda daha sık karşına çıkar.</Text>
-          <Text style={s.tip}>• Doğru bilince listeden çıkar. Yani zamanla sadece zorlandıklarını çalışırsın.</Text>
+        <Card title={L('Nasıl çalışır?')} icon="sparkles">
+          <Text style={s.tip}>{L('• Yukarıdan istediğin seviyeyi seç, hepsinde quiz var.')}</Text>
+          <Text style={s.tip}>{L('• Yanlış bildiklerin 🌱 listeye girer ve sonraki turlarda daha sık karşına çıkar.')}</Text>
+          <Text style={s.tip}>{L('• Doğru bilince listeden çıkar. Yani zamanla sadece zorlandıklarını çalışırsın.')}</Text>
         </Card>
         {!pro && !isTasteLevel && (
           <>
           {left === 0 && <View style={{ marginBottom: 10 }}><ExtraPlayButton accent={t.accent} onGrant={async () => setStats(await (async () => { await grantQuizExtra(); return loadQuiz(); })())} /></View>}
           <Pressable onPress={left > 0 ? undefined : onBuy} style={s.quota}>
             <Text style={s.quotaText}>
-              {left > 0 ? `Bugün ${left} tur hakkın var` : 'Bugünkü ücretsiz turların bitti. Yarın yenilenir.'}
+              {left > 0 ? L('Bugün {0} tur hakkın var', left) : L('Bugünkü ücretsiz turların bitti. Yarın yenilenir.')}
             </Text>
-            {left === 0 && <Text style={s.quotaPro}>💎 Pro ile sınırsız oyna →</Text>}
+            {left === 0 && <Text style={s.quotaPro}>{L('💎 Pro ile sınırsız oyna →')}</Text>}
           </Pressable>
           </>
         )}
-        {pool.length < 12 && <Text style={s.warn}>Bu dil çifti için yeterli kelime yok. İçerik sekmesinden başka seviye ya da dil seç.</Text>}
+        {pool.length < 12 && <Text style={s.warn}>{L('Bu dil çifti için yeterli kelime yok. İçerik sekmesinden başka seviye ya da dil seç.')}</Text>}
         <AdBanner pro={pro} />
       </>
     );
@@ -168,15 +169,15 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
     const left2 = roundsLeft(stats, pro);
     return (
       <>
-        <ScreenHeader emoji="🏁" title="Tur bitti" />
+        <ScreenHeader emoji="🏁" title={L('Tur bitti')} />
         <LinearGradient colors={[t.g1, t.g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.hero}>
           <Text style={s.stars}>{[0, 1, 2].map((k) => (k < stars ? '⭐' : '☆')).join(' ')}</Text>
           <Text style={s.heroBig}>{correct} / {qs.length}</Text>
           <Text style={s.heroSub}>{endMessage(stars)}</Text>
-          {reward && <Text style={s.xpPill}>+{reward.xp} XP{reward.levelUp ? '  ·  🎉 Seviye atladın!' : ''}{reward.goal ? '  ·  ✅ Günlük hedef tamam' : ''}</Text>}
+          {reward && <Text style={s.xpPill}>{L('+{0} XP{1}{2}', reward.xp, reward.levelUp ? L('  ·  🎉 Seviye atladın!') : '', reward.goal ? L('  ·  ✅ Günlük hedef tamam') : '')}</Text>}
         </LinearGradient>
         {wrongList.length > 0 && (
-          <Card title="Tekrar bak" hint="Bunlar 🌱 listene eklendi, sonraki turlarda yine gelecek.">
+          <Card title={L('Tekrar bak')} hint={L('Bunlar 🌱 listene eklendi, sonraki turlarda yine gelecek.')}>
             {wrongList.map((q, k) => (
               <View key={k} style={s.wrongRow}>
                 <Text style={[s.wrongQ]}>{emojiPrefix(q.word, st.showEmoji)}{q.prompt}</Text>
@@ -185,22 +186,22 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
             ))}
           </Card>
         )}
-        {wrongList.length === 0 && <Text style={s.perfect}>Hepsini bildin! 🎉</Text>}
+        {wrongList.length === 0 && <Text style={s.perfect}>{L('Hepsini bildin! 🎉')}</Text>}
         <View style={{ gap: 10, marginTop: 4 }}>
-          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>⚔️ Meydana dön</Text></Pressable> : null}
+          {ch ? <Pressable onPress={challenge!.onExit} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('⚔️ Meydana dön')}</Text></Pressable> : null}
           {!ch && wrongList.length > 0 && (
-            <Pressable onPress={() => start(wrongList)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>🌱 Yanlışları tekrar çöz</Text></Pressable>
+            <Pressable onPress={() => start(wrongList)} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('🌱 Yanlışları tekrar çöz')}</Text></Pressable>
           )}
           {ch ? null : taste ? (
-            <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>💎 Bu seviyenin tamamını Pro ile aç</Text></Pressable>
+            <Pressable onPress={onBuy} style={[s.btn, { backgroundColor: t.accent }]}><Text style={s.btnText}>{L('💎 Bu seviyenin tamamını Pro ile aç')}</Text></Pressable>
           ) : (
             <Pressable disabled={left2 === 0} onPress={gated(() => start())} style={[s.btn, s.btnGhost, left2 === 0 && { opacity: 0.5 }]}>
-              <Text style={s.btnText}>{left2 > 0 ? 'Yeni tur' : 'Bugünlük bitti'}</Text>
+              <Text style={s.btnText}>{left2 > 0 ? L('Yeni tur') : L('Bugünlük bitti')}</Text>
             </Pressable>
           )}
-          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>Menüye dön</Text></Pressable>}
+          {!ch && <Pressable onPress={gated(() => setPhase('menu'))} style={s.link}><Text style={s.linkText}>{L('Menüye dön')}</Text></Pressable>}
           <ProNudge pro={pro} onBuy={onBuy} />
-          {!ch && !pro && left2 === 0 && <Pressable onPress={onBuy} style={s.link}><Text style={[s.linkText, { color: '#fff' }]}>💎 Pro ile sınırsız oyna</Text></Pressable>}
+          {!ch && !pro && left2 === 0 && <Pressable onPress={onBuy} style={s.link}><Text style={[s.linkText, { color: '#fff' }]}>{L('💎 Pro ile sınırsız oyna')}</Text></Pressable>}
         </View>
       </>
     );
@@ -219,13 +220,13 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
         </View>
         <Text style={s.count}>{i + 1}/{qs.length}</Text>
       </View>
-      <Text style={s.combo}>{combo >= 2 ? `🔥 ${combo} üst üste` : ' '}</Text>
+      <Text style={s.combo}>{combo >= 2 ? L('🔥 {0} üst üste', combo) : ' '}</Text>
       <Animated.View style={{ opacity: card, transform: [{ translateX: shake }, { translateY: card.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }] }}>
         <View style={s.qCard}>
           <Text style={s.qLang}>{flag(q.from)} {langName(q.from)}</Text>
           <Text style={s.qText}>{emojiPrefix(q.word, st.showEmoji)}{q.prompt}</Text>
           <SpeakButton onPress={() => speak(q.prompt, q.from)} accent={t.accent} size={40} />
-          <Text style={s.qHint}>{flag(q.to)} {langName(q.to)} karşılığı hangisi?</Text>
+          <Text style={s.qHint}>{L('{0} {1} karşılığı hangisi?', flag(q.to), langName(q.to))}</Text>
         </View>
         <View style={{ gap: 10 }}>
           {q.options.map((o, k) => {
@@ -244,11 +245,11 @@ export function Quiz({ st, t, pro, onBuy, challenge }: ScreenProps) {
       </Animated.View>
       {picked !== null && (
         <View style={{ marginTop: 14 }}>
-          {!lastWrong && <Text style={s.nice}>{['Doğru! 👍', 'Süper! ✨', 'Aynen öyle 🎯', 'Harika! 🙌'][i % 4]}</Text>}
+          {!lastWrong && <Text style={s.nice}>{[L('Doğru! 👍'), L('Süper! ✨'), L('Aynen öyle 🎯'), L('Harika! 🙌')][i % 4]}</Text>}
           {lastWrong && (
             <>
               {ex ? <Text style={s.example}>“{ex.en}”{ex.tr ? `\n${ex.tr}` : ''}</Text> : null}
-              <Pressable onPress={() => next(i, correct, wrongList)} style={[s.btn, { backgroundColor: t.accent, marginTop: 12 }]}><Text style={s.btnText}>Devam  →</Text></Pressable>
+              <Pressable onPress={() => next(i, correct, wrongList)} style={[s.btn, { backgroundColor: t.accent, marginTop: 12 }]}><Text style={s.btnText}>{L('Devam  →')}</Text></Pressable>
             </>
           )}
         </View>

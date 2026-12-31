@@ -4,6 +4,7 @@ import { PLevel, gradeWords, isGrade } from './grades';
 import { freshFirst, markSeen } from './recent';
 import { Settings } from './storage';
 import { allowedLevels, isFreeLevel, isFreeWord } from './entitlement';
+import { L } from './i18n';
 
 // Quiz: kısa turlar (10 soru), 4 şık, anında geri bildirim. Yanlış yapılanlar "zayıf kelimeler"e girer ve sonraki turlarda daha sık çıkar.
 export const ROUND_SIZE = 10;
@@ -88,7 +89,7 @@ export const starsFor = (correct: number, total: number): number => {
 };
 
 export const endMessage = (stars: number): string =>
-  stars === 3 ? 'Harika! Kusursuza yakın 🏆' : stars === 2 ? 'Çok iyi gidiyorsun 👏' : stars === 1 ? 'Fena değil, devam et 💪' : 'Sorun değil, tekrar etmek öğretir 🌱';
+  stars === 3 ? L('Harika! Kusursuza yakın 🏆') : stars === 2 ? L('Çok iyi gidiyorsun 👏') : stars === 1 ? L('Fena değil, devam et 💪') : L('Sorun değil, tekrar etmek öğretir 🌱');
 
 // ---- Saklama
 const KEY = 'quiz.v1';
