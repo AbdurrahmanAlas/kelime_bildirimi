@@ -11,9 +11,10 @@ export const LANGS: { code: Lang; name: string; flag: string }[] = [
 
 import data from '../data/words.json';
 import examplesData from '../data/examples.json';
+import cikmisData from '../data/yds_cikmis.json';
 
-export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'IELTS' | 'YOKDIL' | 'TOEFL' | 'TOEIC' | 'GOETHE' | 'DAILY';
-export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS', 'YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE', 'DAILY'];
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | 'YDS' | 'CIKMIS' | 'IELTS' | 'YOKDIL' | 'TOEFL' | 'TOEIC' | 'GOETHE' | 'DAILY';
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'CIKMIS', 'IELTS', 'YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE', 'DAILY'];
 export const LEVEL_LABEL: Record<Level, string> = {
   A1: 'Başlangıç · A1',
   A2: 'Temel · A2',
@@ -22,6 +23,7 @@ export const LEVEL_LABEL: Record<Level, string> = {
   C1: 'Üst düzey · C1',
   C2: 'Uzman · C2',
   YDS: 'YDS',
+  CIKMIS: 'YDS Çıkmış Kelimeler',
   IELTS: 'IELTS',
   YOKDIL: 'YÖKDİL / ÜDS',
   TOEFL: 'TOEFL',
@@ -31,12 +33,12 @@ export const LEVEL_LABEL: Record<Level, string> = {
 };
 /** Kısa gösterim (özet satırlarında). */
 export const LEVEL_SHORT: Record<Level, string> = {
-  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', IELTS: 'IELTS', YOKDIL: 'YÖKDİL', TOEFL: 'TOEFL', TOEIC: 'TOEIC', GOETHE: 'Almanca', DAILY: 'Konuşma',
+  A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', YDS: 'YDS', CIKMIS: 'YDS Çıkmış', IELTS: 'IELTS', YOKDIL: 'YÖKDİL', TOEFL: 'TOEFL', TOEIC: 'TOEIC', GOETHE: 'Almanca', DAILY: 'Konuşma',
 };
 /** Seviye seçicide gruplar. */
 export const LEVEL_GROUPS: { title: string; levels: Level[] }[] = [
   { title: 'Genel seviyeler', levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
-  { title: 'Sınav hazırlığı', levels: ['YDS', 'YOKDIL', 'IELTS', 'TOEFL', 'TOEIC', 'GOETHE'] },
+  { title: 'Sınav hazırlığı', levels: ['YDS', 'CIKMIS', 'YOKDIL', 'IELTS', 'TOEFL', 'TOEIC', 'GOETHE'] },
   { title: 'Konuşma', levels: ['DAILY'] },
 ];
 
@@ -69,6 +71,12 @@ export const txs = (w: Word, l: Lang, max = 24): string => shortGloss(tx(w, l), 
 export const hasAll = (w: Word, langs: Lang[]): boolean => langs.every((l) => !!w[l]);
 
 export const WORDS = data as Word[];
+
+// "YDS Çıkmış" kelimelerin kendi seviyesi de vardır (B2, C1, YDS...): bu liste ek bir seviye gibi davranır.
+const CIKMIS = new Set((cikmisData as string[]).map((x) => x.toLowerCase()));
+/** Kelime bu seviyeden sayılır mı? */
+export const inLevel = (w: Word, lv: Level): boolean => (lv === 'CIKMIS' ? CIKMIS.has(w.en.toLowerCase()) : w.level === lv);
+export const inLevels = (w: Word, lvs: Level[]): boolean => lvs.some((lv) => inLevel(w, lv));
 
 export type Example = { en: string; tr: string; de?: string; es?: string; fr?: string; ar?: string };
 const EXAMPLES = examplesData as Record<string, Example>;

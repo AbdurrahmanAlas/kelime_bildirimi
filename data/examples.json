@@ -59718,5 +59718,149 @@
   "en": "Perhaps we can go tomorrow.",
   "tr": "Belki yarın gidebiliriz.",
   "de": "Vielleicht können wir morgen gehen."
+ },
+ "excessive": {
+  "en": "Excessive noise can harm your health.",
+  "tr": "Aşırı gürültü sağlığına zarar verebilir.",
+  "de": "Übermäßiger Lärm kann der Gesundheit schaden.",
+  "es": "El ruido excesivo puede dañar la salud.",
+  "fr": "Un bruit excessif peut nuire à la santé.",
+  "ar": "الضوضاء المفرطة قد تضر بصحتك."
+ },
+ "unreliable": {
+  "en": "The old bus is very unreliable.",
+  "tr": "Eski otobüs hiç güvenilir değil.",
+  "de": "Der alte Bus ist sehr unzuverlässig.",
+  "es": "El autobús viejo es muy poco fiable.",
+  "fr": "Le vieux bus est très peu fiable.",
+  "ar": "الحافلة القديمة لا يمكن الاعتماد عليها."
+ },
+ "reliably": {
+  "en": "This clock works reliably.",
+  "tr": "Bu saat sorunsuz, güvenilir çalışır.",
+  "de": "Diese Uhr funktioniert zuverlässig.",
+  "es": "Este reloj funciona de forma fiable.",
+  "fr": "Cette horloge fonctionne de manière fiable.",
+  "ar": "هذه الساعة تعمل بشكل موثوق."
+ },
+ "cut down on": {
+  "en": "I want to cut down on sugar.",
+  "tr": "Şekeri azaltmak istiyorum.",
+  "de": "Ich möchte weniger Zucker essen.",
+  "es": "Quiero reducir el azúcar.",
+  "fr": "Je veux réduire le sucre.",
+  "ar": "أريد أن أقلل من السكر."
+ },
+ "keep off": {
+  "en": "Please keep off the grass.",
+  "tr": "Lütfen çimlere basmayın.",
+  "de": "Bitte den Rasen nicht betreten.",
+  "es": "Por favor, no pise el césped.",
+  "fr": "Veuillez ne pas marcher sur la pelouse.",
+  "ar": "الرجاء عدم المشي على العشب."
+ },
+ "draw on": {
+  "en": "Writers often draw on their memories.",
+  "tr": "Yazarlar çoğu zaman anılarından yararlanır.",
+  "de": "Autoren greifen oft auf ihre Erinnerungen zurück.",
+  "es": "Los escritores suelen recurrir a sus recuerdos.",
+  "fr": "Les écrivains puisent souvent dans leurs souvenirs.",
+  "ar": "كثيراً ما يستفيد الكتّاب من ذكرياتهم."
+ },
+ "get away from": {
+  "en": "We need to get away from the city.",
+  "tr": "Şehirden uzaklaşmamız lazım.",
+  "de": "Wir müssen mal raus aus der Stadt.",
+  "es": "Necesitamos alejarnos de la ciudad.",
+  "fr": "Nous avons besoin de nous éloigner de la ville.",
+  "ar": "نحتاج إلى الابتعاد عن المدينة."
+ },
+ "fight back against": {
+  "en": "Doctors fight back against the disease.",
+  "tr": "Doktorlar hastalığa karşı koyuyor.",
+  "de": "Die Ärzte wehren sich gegen die Krankheit.",
+  "es": "Los médicos luchan contra la enfermedad.",
+  "fr": "Les médecins ripostent contre la maladie.",
+  "ar": "يقاوم الأطباء المرض."
+ },
+ "hand down": {
+  "en": "They hand down this recipe to their children.",
+  "tr": "Bu tarifi çocuklarına aktarırlar.",
+  "de": "Sie geben dieses Rezept an ihre Kinder weiter.",
+  "es": "Transmiten esta receta a sus hijos.",
+  "fr": "Ils transmettent cette recette à leurs enfants.",
+  "ar": "يورّثون هذه الوصفة لأبنائهم."
+ },
+ "refrain from": {
+  "en": "Please refrain from smoking here.",
+  "tr": "Lütfen burada sigara içmekten kaçının.",
+  "de": "Bitte sehen Sie hier vom Rauchen ab.",
+  "es": "Por favor, absténgase de fumar aquí.",
+  "fr": "Veuillez vous abstenir de fumer ici.",
+  "ar": "الرجاء الامتناع عن التدخين هنا."
+ },
+ "dispose of": {
+  "en": "We must dispose of the waste safely.",
+  "tr": "Atıkları güvenle bertaraf etmeliyiz.",
+  "de": "Wir müssen den Abfall sicher entsorgen.",
+  "es": "Debemos deshacernos de los residuos con seguridad.",
+  "fr": "Nous devons nous débarrasser des déchets en toute sécurité.",
+  "ar": "يجب أن نتخلص من النفايات بأمان."
+ },
+ "rest on": {
+  "en": "His argument rests on two facts.",
+  "tr": "Onun savı iki gerçeğe dayanıyor.",
+  "de": "Sein Argument beruht auf zwei Fakten.",
+  "es": "Su argumento se basa en dos hechos.",
+  "fr": "Son argument repose sur deux faits.",
+  "ar": "تستند حجته إلى حقيقتين."
+ },
+ "tear apart": {
+  "en": "The dog can tear apart the toy.",
+  "tr": "Köpek oyuncağı paramparça edebilir.",
+  "de": "Der Hund kann das Spielzeug zerreißen.",
+  "es": "El perro puede destrozar el juguete.",
+  "fr": "Le chien peut déchirer le jouet.",
+  "ar": "يمكن للكلب أن يمزّق اللعبة."
+ },
+ "put aside": {
+  "en": "I put aside some money every month.",
+  "tr": "Her ay bir kenara biraz para koyarım.",
+  "de": "Ich lege jeden Monat etwas Geld beiseite.",
+  "es": "Aparto algo de dinero cada mes.",
+  "fr": "Je mets un peu d'argent de côté chaque mois.",
+  "ar": "أدّخر بعض المال كل شهر."
+ },
+ "get away with": {
+  "en": "He cannot get away with this lie.",
+  "tr": "Bu yalan onun yanına kâr kalamaz.",
+  "de": "Mit dieser Lüge kommt er nicht davon.",
+  "es": "No puede salirse con la suya con esta mentira.",
+  "fr": "Il ne peut pas s'en tirer avec ce mensonge.",
+  "ar": "لا يمكنه أن يفلت بهذه الكذبة."
+ },
+ "look around for": {
+  "en": "I will look around for a new flat.",
+  "tr": "Yeni bir daire bakınacağım.",
+  "de": "Ich werde mich nach einer neuen Wohnung umsehen.",
+  "es": "Buscaré un piso nuevo por ahí.",
+  "fr": "Je vais chercher un nouvel appartement.",
+  "ar": "سأبحث عن شقة جديدة."
+ },
+ "pass down": {
+  "en": "Old stories pass down through families.",
+  "tr": "Eski hikâyeler aileden aileye kuşaklarca geçer.",
+  "de": "Alte Geschichten werden in Familien weitergegeben.",
+  "es": "Las viejas historias se legan en las familias.",
+  "fr": "Les vieilles histoires se transmettent dans les familles.",
+  "ar": "تنتقل القصص القديمة عبر العائلات."
+ },
+ "pass for": {
+  "en": "She could pass for a student.",
+  "tr": "Onu öğrenci sanabilirsiniz.",
+  "de": "Sie könnte als Studentin durchgehen.",
+  "es": "Podría pasar por estudiante.",
+  "fr": "Elle pourrait passer pour une étudiante.",
+  "ar": "يمكن أن تُحسب طالبة."
  }
 }

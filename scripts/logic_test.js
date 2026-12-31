@@ -141,7 +141,7 @@ ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve 
 // ---- seviye tanımları
 ok(LEVEL_GROUPS.flatMap((g) => g.levels).sort().join() === [...LEVELS].sort().join(), 'seviye grupları tüm seviyeleri tam kapsıyor');
 ok(LEVELS.every((l) => LEVEL_LABEL[l] && LEVEL_SHORT[l]), 'her seviyenin etiketi var');
-ok(LEVELS.every((l) => WORDS.filter((w) => w.level === l).length >= (['YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE'].includes(l) ? 200 : 500)), 'her seviyede yeterli kelime var');
+ok(LEVELS.filter((l) => l !== 'CIKMIS').every((l) => WORDS.filter((w) => w.level === l).length >= (['YOKDIL', 'TOEFL', 'TOEIC', 'GOETHE'].includes(l) ? 200 : 500)), 'her seviyede yeterli kelime var'); // CIKMIS ek liste, ayrıca sınanır
 
 // ---- kısaltma
 ok(shortGloss('yapmak, uygulamak, yerine getirmek') === 'yapmak, uygulamak', 'shortGloss uzun karşılığı kısaltıyor');
@@ -357,6 +357,14 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     const rv = load(ROOT + '/src/review.ts');
     const day = 24 * 3600 * 1000, now = 1000 * day;
     ok(rv.shouldAsk({ games: 8, first: now - 3 * day, asked: 0 }, now) && !rv.shouldAsk({ games: 7, first: now - 3 * day, asked: 0 }, now) && !rv.shouldAsk({ games: 20, first: now - day, asked: 0 }, now) && !rv.shouldAsk({ games: 20, first: 0, asked: now - 10 * day }, now), 'puan penceresi: 8 oyun, 2 gün, 90 günde bir');
+  }
+
+  // ---- YDS Çıkmış seviyesi
+  {
+    const wd = load(ROOT + '/src/words.ts'), qz2 = load(ROOT + '/src/quiz.ts'), wh2 = load(ROOT + '/src/wheel.ts');
+    const list = wd.WORDS.filter((w) => wd.inLevel(w, 'CIKMIS'));
+    const pool = qz2.levelPool('CIKMIS', true, 'tr', 'en').pool;
+    ok(list.length === 126 && pool.length > 100 && wh2.buildWheel(pool, 'en', 'tr').length >= 15 && list.every((w) => wd.exampleFor(w)), `YDS Çıkmış: ${list.length} kelime, hepsi cümleli, çark kuruluyor`);
   }
 
   // ---- bölüm haritası

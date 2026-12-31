@@ -3778,7 +3778,7 @@
   "emoji": "✍️"
  },
  {
-  "tr": "roman",
+  "tr": "roman, yeni",
   "en": "novel",
   "de": "Roman",
   "es": "novela",
@@ -29814,7 +29814,7 @@
   "ar": "رف"
  },
  {
-  "tr": "vardiya",
+  "tr": "vardiya, değişim",
   "en": "shift",
   "de": "Schicht",
   "level": "A2",
@@ -107541,5 +107541,167 @@
   "fr": "peine capitale",
   "level": "IELTS",
   "ar": "عقوبة الإعدام"
+ },
+ {
+  "tr": "aşırı, fazla",
+  "en": "excessive",
+  "de": "übermäßig",
+  "es": "excesivo",
+  "fr": "excessif",
+  "level": "YDS",
+  "ar": "مفرط"
+ },
+ {
+  "tr": "güvenilmez",
+  "en": "unreliable",
+  "de": "unzuverlässig",
+  "es": "poco fiable",
+  "fr": "peu fiable",
+  "level": "YDS",
+  "ar": "غير موثوق"
+ },
+ {
+  "tr": "güvenilir biçimde",
+  "en": "reliably",
+  "de": "zuverlässig",
+  "es": "de forma fiable",
+  "fr": "de manière fiable",
+  "level": "YDS",
+  "ar": "بشكل موثوق"
+ },
+ {
+  "tr": "azaltmak, kısmak",
+  "en": "cut down on",
+  "de": "reduzieren",
+  "es": "reducir",
+  "fr": "réduire",
+  "level": "YDS",
+  "ar": "يقلل من"
+ },
+ {
+  "tr": "uzak durmak, basmamak",
+  "en": "keep off",
+  "de": "fernbleiben",
+  "es": "no pisar",
+  "fr": "ne pas marcher sur",
+  "level": "YDS",
+  "ar": "يبتعد عن"
+ },
+ {
+  "tr": "yararlanmak",
+  "en": "draw on",
+  "de": "zurückgreifen auf",
+  "es": "recurrir a",
+  "fr": "puiser dans",
+  "level": "YDS",
+  "ar": "يستفيد من"
+ },
+ {
+  "tr": "uzaklaşmak, kaçmak",
+  "en": "get away from",
+  "de": "wegkommen von",
+  "es": "alejarse de",
+  "fr": "s'éloigner de",
+  "level": "YDS",
+  "ar": "يبتعد هرباً من"
+ },
+ {
+  "tr": "karşı koymak, direnmek",
+  "en": "fight back against",
+  "de": "sich wehren gegen",
+  "es": "luchar contra",
+  "fr": "riposter contre",
+  "level": "YDS",
+  "ar": "يقاوم"
+ },
+ {
+  "tr": "kuşaktan kuşağa aktarmak",
+  "en": "hand down",
+  "de": "weitergeben",
+  "es": "transmitir",
+  "fr": "transmettre",
+  "level": "YDS",
+  "ar": "يورّث"
+ },
+ {
+  "tr": "-den kaçınmak",
+  "en": "refrain from",
+  "de": "absehen von",
+  "es": "abstenerse de",
+  "fr": "s'abstenir de",
+  "level": "YDS",
+  "ar": "يمتنع عن"
+ },
+ {
+  "tr": "elden çıkarmak, bertaraf etmek",
+  "en": "dispose of",
+  "de": "entsorgen",
+  "es": "deshacerse de",
+  "fr": "se débarrasser de",
+  "level": "YDS",
+  "ar": "يتخلص من"
+ },
+ {
+  "tr": "-e dayanmak",
+  "en": "rest on",
+  "de": "beruhen auf",
+  "es": "basarse en",
+  "fr": "reposer sur",
+  "level": "YDS",
+  "ar": "يستند إلى"
+ },
+ {
+  "tr": "paramparça etmek",
+  "en": "tear apart",
+  "de": "zerreißen",
+  "es": "destrozar",
+  "fr": "déchirer",
+  "level": "YDS",
+  "ar": "يمزّق"
+ },
+ {
+  "tr": "bir kenara koymak, biriktirmek",
+  "en": "put aside",
+  "de": "beiseitelegen",
+  "es": "apartar",
+  "fr": "mettre de côté",
+  "level": "YDS",
+  "ar": "يدّخر جانباً"
+ },
+ {
+  "tr": "cezasız kurtulmak",
+  "en": "get away with",
+  "de": "davonkommen mit",
+  "es": "salirse con la suya",
+  "fr": "s'en tirer avec",
+  "level": "YDS",
+  "ar": "يفلت من العقاب على"
+ },
+ {
+  "tr": "arayıp bakınmak",
+  "en": "look around for",
+  "de": "sich umsehen nach",
+  "es": "buscar por ahí",
+  "fr": "chercher autour de soi",
+  "level": "YDS",
+  "ar": "يبحث حوله عن"
+ },
+ {
+  "tr": "sonraki kuşağa devretmek",
+  "en": "pass down",
+  "de": "vererben",
+  "es": "legar",
+  "fr": "léguer",
+  "level": "YDS",
+  "ar": "ينقل عبر الأجيال"
+ },
+ {
+  "tr": "yerine geçmek, sanılmak",
+  "en": "pass for",
+  "de": "durchgehen als",
+  "es": "pasar por",
+  "fr": "passer pour",
+  "level": "YDS",
+  "ar": "يُحسب على أنه"
  }
 ]

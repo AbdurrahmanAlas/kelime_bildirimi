@@ -1,4 +1,4 @@
-import { Level, WORDS, Word } from './words';
+import { Level, WORDS, Word, inLevel } from './words';
 import { PLevel, gradeWords, isGrade } from './grades';
 
 /**
@@ -38,7 +38,7 @@ function freeWords(): Set<Word> {
 /** Bu kelime ücretsiz pakette açık mı? */
 export const isFreeWord = (w: Word) => freeWords().has(w);
 /** Bir seviyede ücretsiz açık kelime sayısı. */
-export const freeCount = (lv: Level) => WORDS.filter((w) => w.level === lv && isFreeWord(w)).length;
+export const freeCount = (lv: Level) => WORDS.filter((w) => inLevel(w, lv) && isFreeWord(w)).length;
 export const freeTotal = () => freeWords().size;
 
 /** Seçili seviyelerden kullanıcının erişebildikleri; hiçbiri kalmazsa ücretsiz seviyeler. */

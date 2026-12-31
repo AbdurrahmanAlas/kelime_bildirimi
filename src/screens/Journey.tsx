@@ -2,7 +2,7 @@ import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { C } from '../theme';
-import { LEVELS, LEVEL_LABEL, WORDS } from '../words';
+import { LEVELS, LEVEL_LABEL, WORDS, inLevel } from '../words';
 import { Card, Chip, Row, ScreenHeader } from '../ui';
 import { ScreenProps } from './types';
 import { badgesFor, dayKey, levelFor, setGoal, useProgress } from '../progress';
@@ -65,7 +65,7 @@ export function Journey({ t, pro, onBuy }: ScreenProps) {
       <Card title="Seviye ilerlemesi" icon="stats-chart" hint="Öğrendiğin kelimelerin seviyelere dağılımı">
         <View style={{ gap: 10 }}>
           {LEVELS.filter((l) => l !== 'DAILY').map((l) => {
-            const all = WORDS.filter((w) => w.level === l);
+            const all = WORDS.filter((w) => inLevel(w, l));
             const n = all.filter((w) => known.has(w.en)).length;
             return (
               <View key={l}>

@@ -1,13 +1,13 @@
 import React, { useMemo, useRef } from 'react';
 import { Alert, Animated, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { LEVEL_GROUPS, LEVEL_LABEL, LEVEL_SHORT, Level, WORDS } from './words';
+import { LEVEL_GROUPS, LEVEL_LABEL, LEVEL_SHORT, Level, WORDS, inLevel } from './words';
 import { C } from './theme';
 import { allowedLevels, freeCount, isFreeLevel } from './entitlement';
 
 const SUB: Record<string, string> = {
   A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'İleri', C1: 'Üst düzey', C2: 'Uzman',
-  YDS: 'Sınav hazırlığı', IELTS: 'Sınav hazırlığı', YOKDIL: 'Akademik', TOEFL: 'Üniversite', TOEIC: 'İş hayatı', GOETHE: 'Goethe · TestDaF · telc', DAILY: 'Günlük konuşma',
+  YDS: 'Sınav hazırlığı', CIKMIS: 'YDS çıkmış', IELTS: 'Sınav hazırlığı', YOKDIL: 'Akademik', TOEFL: 'Üniversite', TOEIC: 'İş hayatı', GOETHE: 'Goethe · TestDaF · telc', DAILY: 'Günlük konuşma',
 };
 
 /** Tek bir seviye kartı: kod, ad, kelime sayısı (kısmen ücretsizse ilerleme çubuğu) ve durum simgesi. */
@@ -63,6 +63,7 @@ export function LevelPicker({ levels, pro, accent, onChange, onBuy }: {
   const counts = useMemo(() => {
     const c: Record<string, number> = {};
     for (const w of WORDS) c[w.level] = (c[w.level] ?? 0) + 1;
+    c.CIKMIS = WORDS.filter((w) => inLevel(w, 'CIKMIS')).length;
     return c;
   }, []);
   const active = allowedLevels(levels, pro);

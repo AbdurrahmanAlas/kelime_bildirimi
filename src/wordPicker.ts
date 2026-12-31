@@ -1,5 +1,5 @@
 import { Settings } from './storage';
-import { WORDS, Word, hasAll } from './words';
+import { WORDS, Word, hasAll, inLevels } from './words';
 import { allowedLevels, isFreeWord, isPro } from './entitlement';
 
 export function poolFor(s: Settings): Word[] {
@@ -9,9 +9,10 @@ export function poolFor(s: Settings): Word[] {
   const used: Record<string, number> = {};
   // Kullanıcı "her seviyeden N kelime" seçtiyse, her seviyenin ilk N kelimesi döngüye girer
   return WORDS.filter((w) => {
-    if (!lv.includes(w.level) || (free && !isFreeWord(w)) || !hasAll(w, s.langs)) return false;
-    used[w.level] = (used[w.level] ?? 0) + 1;
-    return used[w.level] <= lim;
+    if (!inLevels(w, lv) || (free && !isFreeWord(w)) || !hasAll(w, s.langs)) return false;
+    const k = lv.includes(w.level) ? w.level : 'CIKMIS';
+    used[k] = (used[k] ?? 0) + 1;
+    return used[k] <= lim;
   });
 }
 

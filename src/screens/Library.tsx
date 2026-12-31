@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
-import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx, emojiPrefix } from '../words';
+import { LANGS, LEVEL_SHORT, WORDS, exampleFor, exampleLangs, hasAll, tx, emojiPrefix, inLevels } from '../words';
 import { C } from '../theme';
 import { langColor } from '../appearance';
 import { Card, ScreenHeader, Segmented, SpeakButton } from '../ui';
@@ -15,7 +15,7 @@ export function Library({ st, t, pro, onBuy }: ScreenProps) {
   const [all, setAll] = useState(false); // false: seçili seviyeler, true: tüm kelimeler
   const levels = allowedLevels(st.levels, pro);
   const pool = useMemo(
-    () => WORDS.filter((w) => (all ? w.level !== 'DAILY' && (pro || isFreeWord(w)) : levels.includes(w.level) && (pro || isFreeWord(w))) && hasAll(w, st.langs)),
+    () => WORDS.filter((w) => (all ? w.level !== 'DAILY' && (pro || isFreeWord(w)) : inLevels(w, levels) && (pro || isFreeWord(w))) && hasAll(w, st.langs)),
     [levels.join(), st.langs, all, pro],
   );
   const lockedCount = useMemo(

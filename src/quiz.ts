@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Lang, Level, LEVELS, Word, WORDS, hasAll, tx, txs } from './words';
+import { Lang, Level, LEVELS, Word, WORDS, hasAll, tx, txs, inLevel, inLevels } from './words';
 import { PLevel, gradeWords, isGrade } from './grades';
 import { freshFirst, markSeen } from './recent';
 import { Settings } from './storage';
@@ -26,14 +26,14 @@ export function levelPool(lv: PLevel | 'ALL', pro: boolean, from: Lang, to: Lang
     return { pool: WORDS.filter((w) => w.level !== 'DAILY' && (pro || isFreeWord(w)) && okLang(w)), taste: false };
   }
   const locked = !pro && !isFreeLevel(lv as Level);
-  return { pool: WORDS.filter((w) => w.level === (lv as Level) && (pro || locked || isFreeWord(w)) && okLang(w)), taste: locked };
+  return { pool: WORDS.filter((w) => inLevel(w, lv as Level) && (pro || locked || isFreeWord(w)) && okLang(w)), taste: locked };
 }
 
 /** Quiz kelime havuzu: kullanıcının seçili ve erişebildiği seviyeler (günlük konuşma cümleleri hariç), iki dilde de çevirisi olanlar. */
 export function quizPool(st: Settings, pro: boolean, from: Lang, to: Lang): Word[] {
   const levels = allowedLevels(st.levels, pro).filter((l) => l !== 'DAILY');
   const lv = levels.length ? levels : allowedLevels(['A1', 'A2'], pro);
-  return WORDS.filter((w) => lv.includes(w.level) && (pro || isFreeWord(w)) && hasAll(w, [from, to]) && tx(w, from).length <= 40 && tx(w, to).length <= 60);
+  return WORDS.filter((w) => inLevels(w, lv) && (pro || isFreeWord(w)) && hasAll(w, [from, to]) && tx(w, from).length <= 40 && tx(w, to).length <= 60);
 }
 
 function shuffle<T>(a: T[], rnd: () => number = Math.random): T[] {
