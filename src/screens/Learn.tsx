@@ -16,6 +16,7 @@ import { MatchGame } from './Match';
 import { ListenGame } from './Listen';
 import { TabooGame } from './Taboo';
 import { ChallengeScreen } from './Challenge';
+import { KosuScreen } from './Kosu';
 import { Mistakes, loadMistakes } from './Mistakes';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
@@ -34,6 +35,7 @@ export function Learn(props: ScreenProps) {
   const [mode, setMode] = useState<GameMode>(nextMode);
   useEffect(() => { nextMode = 'wheel'; }, []);
   const [duel, setDuel] = useState(false);
+  const [kosu, setKosu] = useState(false);
   const [joinCode, setJoinCode] = useState<string | undefined>();
   const [entry, setEntry] = useState('');
   const [playing, setPlaying] = useState(false);
@@ -44,6 +46,19 @@ export function Learn(props: ScreenProps) {
   if (mistakes) return <Mistakes {...props} onBack={() => setMistakes(false)} />;
   return (
     <>
+      {kosu && <KosuScreen {...props} onClose={() => setKosu(false)} />}
+      {!playing && (
+        <Pressable onPress={() => setKosu(true)} style={{ marginBottom: 10 }}>
+          <LinearGradient colors={['#f59e0b', '#ef4444']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={ds.band}>
+            <Text style={ds.sword}>🏃</Text>
+            <View style={{ flex: 1 }}>
+              <Text style={ds.title}>{L('Kelime Koşusu')}</Text>
+              <Text style={ds.sub}>{L('Koş, kelime öğren, araç kazan')}</Text>
+            </View>
+            <Text style={ds.arrow}>›</Text>
+          </LinearGradient>
+        </Pressable>
+      )}
       {!playing && <DuelBanner t={props.t} onPress={() => setDuel(true)} />}
       {!playing && (
         <View style={ds.joinRow}>

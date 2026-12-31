@@ -1,0 +1,410 @@
+// Dünya: sahne, ışık, virajlı yol ve haritalar (Meydan, Talas, Erciyes).
+"use strict";
+const T = THREE, $ = id => document.getElementById(id);
+const SERIT = 2.4, UZAK = 140;
+
+// Viraj ve yokuş: uzaktaki köşeler yana/aşağı bükülür. Oynanış (şeritler) etkilenmez.
+const VIRAJ = { value: new T.Vector2(0, 0) };
+T.ShaderChunk.common += "\nuniform vec2 uViraj;\n";
+T.ShaderChunk.project_vertex = T.ShaderChunk.project_vertex.replace("gl_Position = projectionMatrix * mvPosition;",
+  "if (projectionMatrix[2][3] == -1.0) { float uz = clamp(-mvPosition.z - 8.0, 0.0, 125.0); mvPosition.x += uViraj.x * uz * uz; mvPosition.y += uViraj.y * uz * uz; }\ngl_Position = projectionMatrix * mvPosition;");
+T.Material.prototype.onBeforeCompile = s => { s.uniforms.uViraj = VIRAJ; };
+
+const renderer = new T.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+document.body.prepend(renderer.domElement);
+const scene = new T.Scene();
+const camera = new T.PerspectiveCamera(62, 1, .1, 420);
+function boyutla() {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.fov = camera.aspect < .7 ? 70 : 60;
+  camera.updateProjectionMatrix();
+}
+addEventListener("resize", boyutla); boyutla();
+
+function doku(w, h, ciz, rx = 1, ry = 1) {
+  const c = document.createElement("canvas"); c.width = w; c.height = h;
+  ciz(c.getContext("2d"), w, h);
+  const d = new T.CanvasTexture(c); d.colorSpace = T.SRGBColorSpace;
+  d.wrapS = d.wrapT = T.RepeatWrapping; d.repeat.set(rx, ry);
+  d.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  return d;
+}
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = T.PCFSoftShadowMap;
+renderer.toneMapping = T.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+// boya, cam ve krom yansısın diye küçük bir "stüdyo gökyüzü" ortam haritası
+{
+  const ortam = new T.Scene(), pmrem = new T.PMREMGenerator(renderer);
+  ortam.background = doku(4, 128, (x, w, h) => {
+    const g = x.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, "#7fb0e6"); g.addColorStop(.45, "#f4f8ff"); g.addColorStop(.55, "#9a8a76"); g.addColorStop(1, "#3a332c");
+    x.fillStyle = g; x.fillRect(0, 0, w, h);
+  });
+  for (const [x, y, z] of [[6, 5, 3], [-7, 4, -2], [0, 8, -6]]) {
+    const panel = new T.Mesh(new T.PlaneGeometry(4, 2), new T.MeshBasicMaterial({ color: new T.Color(4, 4, 4), side: T.DoubleSide }));
+    panel.position.set(x, y, z); panel.lookAt(0, 0, 0); ortam.add(panel);
+  }
+  scene.environment = pmrem.fromScene(ortam, .02).texture;
+}
+const gokyuzu = (ust, orta, alt) => doku(4, 256, (x, w, h) => {
+  const g = x.createLinearGradient(0, 0, 0, h);
+  g.addColorStop(0, ust); g.addColorStop(.38, orta); g.addColorStop(.52, alt); g.addColorStop(1, alt);
+  x.fillStyle = g; x.fillRect(0, 0, w, h);
+});
+const yari = new T.HemisphereLight(0xdcebff, 0x8a7560, 1.9);
+const gunes = new T.DirectionalLight(0xffe0b0, 2.4);
+gunes.position.set(10, 18, 8); gunes.target.position.set(0, 0, -18);
+gunes.castShadow = true; gunes.shadow.mapSize.set(1024, 1024); gunes.shadow.bias = -.0005;
+Object.assign(gunes.shadow.camera, { left: -26, right: 26, top: 36, bottom: -36, near: 1, far: 80 });
+scene.add(yari, gunes, gunes.target);
+
+const malzemeler = {}, geolar = {};
+const mat = r => r.isMaterial ? r : malzemeler[r] || (malzemeler[r] = new T.MeshLambertMaterial({ color: r }));
+const geo = (ad, yap) => geolar[ad] || (geolar[ad] = yap());
+function parca(grup, g, renk, x = 0, y = 0, z = 0) {
+  const m = new T.Mesh(g, mat(renk)); m.position.set(x, y, z);
+  m.castShadow = m.receiveShadow = true; grup.add(m); return m;
+}
+const kutu = (g, w, h, d, r, x, y, z) => parca(g, geo(`k${w},${h},${d}`, () => new T.BoxGeometry(w, h, d)), r, x, y, z);
+const silindir = (g, r1, r2, h, r, x, y, z, n = 14) => parca(g, geo(`s${r1},${r2},${h},${n}`, () => new T.CylinderGeometry(r1, r2, h, n)), r, x, y, z);
+const kure = (g, yc, r, x, y, z) => parca(g, geo(`y${yc}`, () => new T.SphereGeometry(yc, 16, 12)), r, x, y, z);
+const kapsul = (g, yc, boy, r, x, y, z) => parca(g, geo(`p${yc},${boy}`, () => new T.CapsuleGeometry(yc, boy, 6, 12)), r, x, y, z);
+const koni = (g, yc, h, r, x, y, z, n = 16) => parca(g, geo(`c${yc},${h},${n}`, () => new T.ConeGeometry(yc, h, n)), r, x, y, z);
+const kubbe = (g, yc, r, x, y, z) => parca(g, geo(`d${yc}`, () => new T.SphereGeometry(yc, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2)), r, x, y, z);
+const kaplama = d => new T.MeshLambertMaterial({ map: d });
+
+// kesme taş, parke ve dükkân dokuları
+function tasDoku(renk, derz, rx, ry) {
+  return kaplama(doku(256, 256, (x, w, h) => {
+    x.fillStyle = derz; x.fillRect(0, 0, w, h);
+    for (let s = 0; s < 8; s++) for (let i = -1; i < 4; i++) {
+      x.fillStyle = renk; x.fillRect(i * 64 + (s % 2) * 32 + 2, s * 32 + 2, 61, 29);
+      x.fillStyle = `rgba(${Math.random() < .5 ? "0,0,0" : "255,255,255"},${Math.random() * .14})`;
+      x.fillRect(i * 64 + (s % 2) * 32 + 2, s * 32 + 2, 61, 29);
+    }
+  }, rx, ry));
+}
+const kesmeTas = tasDoku("#d8c49c", "#9d8a68", 2, 1.5);
+const beyazTas = tasDoku("#ece3cc", "#b5a88a", 1, 2);
+const bazalt = tasDoku("#5f5853", "#2f2b29", 3, 1.5);
+const sucukMat = kaplama(doku(128, 64, (x, w, h) => {
+  x.fillStyle = "#8c2a1c"; x.fillRect(0, 0, w, h);
+  for (let i = 0; i < 260; i++) {
+    x.fillStyle = ["#5e150e", "#a8402a", "#e3b59a", "#6f1d12"][Math.random() * 4 | 0];
+    x.beginPath(); x.arc(Math.random() * w, Math.random() * h, 1 + Math.random() * 2, 0, 7); x.fill();
+  }
+}, 3, 1));
+const pastirmaMat = kaplama(doku(64, 128, (x, w, h) => {
+  x.fillStyle = "#c2601f"; x.fillRect(0, 0, w, h);
+  x.fillStyle = "#8e1f18"; x.fillRect(10, 10, w - 20, h - 20);
+  x.strokeStyle = "#e8b59b"; x.lineWidth = 3;
+  for (let y = 24; y < h - 16; y += 22) { x.beginPath(); x.moveTo(14, y); x.bezierCurveTo(26, y + 10, 40, y - 8, 50, y + 4); x.stroke(); }
+}));
+
+// kangal (at nalı) sucuk
+function kangal(grup, x, y, z, olcek = 1) {
+  const g = new T.Group();
+  const egri = geo("kangal", () => new T.TubeGeometry(new T.CatmullRomCurve3(
+    [[-.2, .35], [-.24, -.05], [-.17, -.33], [0, -.43], [.17, -.33], [.24, -.05], [.2, .35]].map(([a, b]) => new T.Vector3(a, b, 0))), 32, .09, 10));
+  parca(g, egri, sucukMat);
+  for (const a of [-.2, .2]) kure(g, .09, sucukMat, a, .35, 0);
+  silindir(g, .012, .012, .44, 0xe8ddc0, 0, .4, 0, 6).rotation.z = Math.PI / 2;
+  g.position.set(x, y, z); g.scale.setScalar(olcek); grup.add(g); return g;
+}
+
+function tabela(yazi, w, h, zemin = "#b3261e") {
+  const c = document.createElement("canvas"); c.width = 512; c.height = Math.round(512 * h / w);
+  const x = c.getContext("2d");
+  x.fillStyle = zemin; x.fillRect(0, 0, c.width, c.height);
+  x.strokeStyle = "#fff"; x.lineWidth = 12; x.strokeRect(10, 10, c.width - 20, c.height - 20);
+  x.fillStyle = "#fff"; x.textAlign = "center"; x.textBaseline = "middle"; x.font = "bold 64px system-ui,sans-serif";
+  x.fillText(yazi, c.width / 2, c.height / 2, c.width - 50);
+  const doku = new T.CanvasTexture(c); doku.colorSpace = T.SRGBColorSpace;
+  return new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map: doku }));
+}
+
+function dag(x, z, yc, yuk) {
+  const g = new T.ConeGeometry(yc, yuk, 48, 24), p = g.attributes.position, renkler = [], c = new T.Color();
+  for (let i = 0; i < p.count; i++) {
+    const px = p.getX(i), py = p.getY(i), pz = p.getZ(i), o = py / yuk + .5;
+    const a = Math.atan2(pz, px), puruz = 1 + (Math.sin(a * 7) * .08 + Math.sin(a * 17 + o * 9) * .05) * (1 - o);
+    p.setX(i, px * puruz); p.setZ(i, pz * puruz);
+    c.set(o > .66 + Math.sin(a * 11) * .07 + Math.sin(a * 23) * .03 ? 0xfdfbff : o > .3 ? 0x6e7896 : 0x6f7f86);
+    renkler.push(c.r, c.g, c.b);
+  }
+  g.setAttribute("color", new T.Float32BufferAttribute(renkler, 3)); g.computeVertexNormals();
+  const m = new T.Mesh(g, new T.MeshLambertMaterial({ vertexColors: true, fog: false }));
+  m.position.set(x, yuk / 2 - 2, z); scene.add(m);
+}
+dag(-6, -310, 95, 68); dag(92, -330, 65, 36); dag(-118, -330, 75, 33);
+// ---- yol kenarı yapıları (ön yüz +z, yol +x yönünde olacak şekilde döndürülür) ----
+function saatKulesi() {
+  const g = new T.Group();
+  kutu(g, 3, .5, 3, bazalt, 0, .25, 0);
+  kutu(g, 2.4, 2.4, 2.4, beyazTas, 0, 1.7, 0);
+  kutu(g, .8, 1.3, .1, 0x5a3b26, 0, 1.15, 1.21);
+  kutu(g, 2.7, .25, 2.7, 0xf3ecd8, 0, 3, 0);
+  silindir(g, .85, 1, 4.2, beyazTas, 0, 5.2, 0, 8);
+  silindir(g, 1.2, 1, .35, 0xf3ecd8, 0, 7.4, 0, 8);
+  silindir(g, .8, .8, 1.6, beyazTas, 0, 8.35, 0, 8);
+  const kadran = doku(128, 128, x => {
+    x.fillStyle = "#fff"; x.beginPath(); x.arc(64, 64, 60, 0, 7); x.fill();
+    x.strokeStyle = "#222"; x.lineWidth = 7; x.stroke();
+    for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; x.fillRect(62 + Math.cos(a) * 46, 62 + Math.sin(a) * 46, 5, 5); x.fillStyle = "#222"; }
+    x.beginPath(); x.moveTo(64, 28); x.lineTo(64, 64); x.lineTo(90, 76); x.stroke();
+  });
+  const m = new T.MeshBasicMaterial({ map: kadran, transparent: true });
+  parca(g, new T.CircleGeometry(.55, 24), m, 0, 8.4, .81);
+  koni(g, 1, 1.4, 0x4d6273, 0, 9.85, 0, 8);
+  silindir(g, .04, .04, .8, 0xd9a93a, 0, 10.9, 0);
+  return g;
+}
+function cami() {
+  const g = new T.Group(), kursun = new T.MeshPhongMaterial({ color: 0x8494a6, shininess: 40 });
+  kutu(g, 6, 3.4, 5, kesmeTas, 0, 1.7, 0);
+  for (let x = -2.2; x <= 2.3; x += 1.1) {          // kemerli son cemaat yeri
+    kutu(g, .62, 1.3, .1, 0x4b3a2c, x, .65, 2.51);
+    parca(g, geo("kemer", () => new T.CircleGeometry(.31, 16, 0, Math.PI)), 0x4b3a2c, x, 1.3, 2.56);
+    kubbe(g, .5, kursun, x, 3.4, 2);
+  }
+  silindir(g, 2, 2, .9, kesmeTas, 0, 3.85, -.3, 8);
+  kubbe(g, 1.95, kursun, 0, 4.3, -.3);
+  koni(g, .08, .8, 0xd9a93a, 0, 6.6, -.3);
+  for (const x of [-3.5, 3.5]) {
+    silindir(g, .32, .42, 9, beyazTas, x, 4.5, 1);
+    silindir(g, .62, .34, .4, kesmeTas, x, 7.3, 1);
+    silindir(g, .25, .28, 2, beyazTas, x, 10, 1);
+    koni(g, .38, 2, kursun, x, 12, 1);
+  }
+  return g;
+}
+function kumbet() {                                  // Selçuklu kümbeti
+  const g = new T.Group();
+  kutu(g, 3.6, 1.2, 3.6, kesmeTas, 0, .6, 0);
+  silindir(g, 1.6, 1.6, 3.2, kesmeTas, 0, 2.8, 0, 12);
+  silindir(g, 1.8, 1.65, .35, 0xf0e3c0, 0, 4.55, 0, 12);
+  koni(g, 1.75, 2.4, kesmeTas, 0, 5.9, 0, 12);
+  return g;
+}
+function sur() {
+  const g = new T.Group();
+  kutu(g, 10, 4, 1.6, bazalt, 0, 2, 0);
+  for (let x = -4.6; x <= 4.7; x += 1.15) kutu(g, .65, .7, 1.6, bazalt, x, 4.35, 0);
+  for (const x of [-5, 5]) {
+    silindir(g, 1.5, 1.7, 5.4, bazalt, x, 2.7, 0, 16);
+    for (let a = 0; a < 8; a++) kutu(g, .45, .6, .45, bazalt, x + Math.cos(a * .785) * 1.25, 5.7, Math.sin(a * .785) * 1.25);
+  }
+  const bayrak = doku(150, 100, x => {
+    x.fillStyle = "#e30a17"; x.fillRect(0, 0, 150, 100);
+    x.fillStyle = "#fff"; x.beginPath(); x.arc(50, 50, 25, 0, 7); x.fill();
+    x.fillStyle = "#e30a17"; x.beginPath(); x.arc(56, 50, 20, 0, 7); x.fill();
+    x.fillStyle = "#fff"; x.beginPath();
+    for (let i = 0; i < 5; i++) { const a = Math.PI + i * Math.PI * 4 / 5; x.lineTo(88 + Math.cos(a) * 13, 50 + Math.sin(a) * 13); }
+    x.fill();
+  });
+  parca(g, new T.PlaneGeometry(1.8, 1.2), new T.MeshBasicMaterial({ map: bayrak }), 0, 2.6, .82);
+  return g;
+}
+function sucukcu() {                                 // sucuk-pastırma dükkânı
+  const g = new T.Group();
+  kutu(g, 6, 5.6, 4, 0xe9cfa8, 0, 2.8, 0);
+  kutu(g, 6.3, .3, 4.3, 0xa4452f, 0, 5.75, 0);
+  for (const x of [-2, 0, 2]) { kutu(g, 1.1, 1.3, .1, 0xf6efe0, x, 4.5, 2.01); kutu(g, .9, 1.1, .12, 0x3b5870, x, 4.5, 2.02); }
+  kutu(g, 5.4, 2.3, .1, 0x3a241a, 0, 1.15, 2.01);
+  const t = tabela("SUCUK • PASTIRMA", 5.6, .8); t.position.set(0, 3.25, 2.12); g.add(t);
+  for (let i = 0; i < 10; i++) kutu(g, .57, .08, 1.1, i % 2 ? 0xffffff : 0xc0291f, -2.57 + i * .57, 2.7, 2.5).rotation.x = .35;
+  silindir(g, .03, .03, 5.2, 0x777777, 0, 2.3, 2.35, 6).rotation.z = Math.PI / 2;
+  for (let x = -2.3; x <= 2.4; x += .65) kangal(g, x, 1.9, 2.35, .85);
+  kutu(g, 5.4, .8, .9, 0x8a5a33, 0, .4, 2.6);
+  for (let x = -2.3; x <= 2.4; x += .5) kutu(g, .34, .16, .7, pastirmaMat, x, .9, 2.6);
+  for (const yon of [-1, 1]) {                     // koşarken görünen yan yüzler
+    const y = new T.Group(); y.position.x = yon * 3.02; y.rotation.y = yon * Math.PI / 2; g.add(y);
+    const yt = tabela("KAYSERİ SUCUĞU", 3.6, .8); yt.position.set(0, 3.5, .04); y.add(yt);
+    for (const x of [-.9, .9]) { kutu(y, 1.1, 1.3, .06, 0xf6efe0, x, 4.6, 0); kutu(y, .9, 1.1, .08, 0x3b5870, x, 4.6, 0); }
+    silindir(y, .03, .03, 3.4, 0x6f4a28, 0, 2.7, .2, 6).rotation.z = Math.PI / 2;
+    for (let x = -1.4; x <= 1.5; x += .7) kangal(y, x, 2.25, .2, .95);
+  }
+  return g;
+}
+function agac() {
+  const g = new T.Group();
+  silindir(g, .14, .24, 2, 0x6e4a2e, 0, 1, 0, 8);
+  [[0, 2.7, 0, 1], [.6, 2.4, .2, .7], [-.6, 2.5, -.1, .72], [.1, 3.4, .1, .7]].forEach(([x, y, z, r], i) =>
+    parca(g, geo(`yaprak${r}`, () => new T.IcosahedronGeometry(r, 1)), i % 2 ? 0x5c9a48 : 0x457f3b, x, y, z));
+  return g;
+}
+function lamba() {
+  const g = new T.Group(), demir = 0x1f4f4a;
+  silindir(g, .07, .14, 3.6, demir, 0, 1.8, 0, 8);
+  silindir(g, .22, .14, .45, new T.MeshBasicMaterial({ color: 0xffedb0 }), 0, 3.8, 0, 6);
+  koni(g, .32, .28, demir, 0, 4.17, 0, 6);
+  return g;
+}
+const evDokulari = ["#e8d3b9", "#c9775a", "#efe8da", "#9fb6c9", "#d9b36c"].map(renk => kaplama(doku(256, 256, x => {
+  x.fillStyle = renk; x.fillRect(0, 0, 256, 256);
+  for (let s = 0; s < 4; s++) for (let i = 0; i < 4; i++) {
+    const px = 12 + i * 62, py = 10 + s * 62;
+    x.fillStyle = "#f7f3ea"; x.fillRect(px, py, 46, 46);
+    x.fillStyle = Math.random() < .2 ? "#f2c56b" : "#3d5a74"; x.fillRect(px + 4, py + 4, 38, 38);
+    x.fillStyle = "#ffffff55"; x.beginPath(); x.moveTo(px + 4, py + 4); x.lineTo(px + 30, py + 4); x.lineTo(px + 4, py + 30); x.fill();
+    x.fillStyle = "#f7f3ea"; x.fillRect(px + 21, py + 4, 4, 38);
+    x.fillStyle = "#00000040"; x.fillRect(px - 3, py + 46, 52, 7);
+  }
+})));
+let evNo = 0;
+function apartman() {
+  const g = new T.Group(), n = evNo++, h = 7 + (n * 3) % 5;
+  kutu(g, 6, h, 4, evDokulari[n % 5], 0, h / 2, 0);
+  kutu(g, 6.3, .25, 4.3, 0x8d4a36, 0, h + .12, 0);
+  kutu(g, 1, .8, 1, 0x9aa0a6, 1.6, h + .6, 0);
+  return g;
+}
+function reklam() {
+  const g = new T.Group();
+  for (const x of [-1.3, 1.3]) silindir(g, .08, .08, 2.6, 0x555555, x, 1.3, 0);
+  const t = tabela("BURAYA REKLAM VER", 3.4, 1.4); t.position.y = 3; g.add(t);
+  return g;
+}
+
+// ---- Talas: taş konaklar, kavaklar, bağlar
+function konak() {
+  const g = new T.Group(), n = evNo++, h = 4.6 + (n % 3) * 1.1;
+  kutu(g, 6, h, 4, n % 2 ? kesmeTas : beyazTas, 0, h / 2, 0);
+  for (const x of [-1.8, 0, 1.8]) for (const y of [1.3, h - 1.3]) {
+    kutu(g, .8, 1.1, .1, 0x6b4126, x, y, 2.01);
+    parca(g, geo("kemer2", () => new T.CircleGeometry(.4, 16, 0, Math.PI)), 0x6b4126, x, y + .55, 2.04);
+  }
+  kutu(g, 2.6, .18, 1, 0x7a5232, 0, h - 2.05, 2.4);
+  for (let x = -1.2; x <= 1.21; x += .4) kutu(g, .07, .6, .07, 0x5a3b26, x, h - 1.7, 2.85);
+  koni(g, 4.6, 1.5, 0xa4452f, 0, h + .75, 0, 4).rotation.y = Math.PI / 4;
+  return g;
+}
+function kavak() {
+  const g = new T.Group();
+  silindir(g, .12, .2, 1.6, 0x8a7a64, 0, .8, 0, 8);
+  kure(g, .8, 0x5f8f3c, 0, 3.4, 0).scale.set(.85, 3, .85);
+  return g;
+}
+function bag() {
+  const g = new T.Group();
+  kutu(g, 5, .7, .5, bazalt, 0, .35, 1);
+  for (let x = -2; x <= 2; x += 1) {
+    silindir(g, .05, .07, 1.1, 0x6e4a2e, x, .55, -.3, 6);
+    parca(g, geo("yaprakB", () => new T.IcosahedronGeometry(.55, 1)), 0x4f8a34, x, 1.2, -.3);
+    kure(g, .14, 0x6d3f8c, x + .2, .95, .1);
+  }
+  return g;
+}
+// ---- Erciyes: karlı çamlar, dağ evleri, telesiyej
+function cam() {
+  const g = new T.Group();
+  silindir(g, .15, .22, 1, 0x5a3b26, 0, .5, 0, 8);
+  [[1.3, 1.6, 1.6], [1.05, 1.4, 2.5], [.75, 1.2, 3.3]].forEach(([r, h, y]) => {
+    koni(g, r, h, 0x2f5d45, 0, y, 0, 10); koni(g, r * .55, h * .5, 0xf5f8ff, 0, y + h * .28, 0, 10);
+  });
+  return g;
+}
+function dagEvi() {
+  const g = new T.Group();
+  kutu(g, 5, 2.8, 4, 0x8a5a33, 0, 1.4, 0);
+  for (let y = .4; y < 2.8; y += .45) kutu(g, 5.08, .07, 4.08, 0x5c3a20, 0, y, 0);
+  for (const x of [-1.4, 1.4]) kutu(g, 1, .9, .1, new T.MeshBasicMaterial({ color: 0xffd98a }), x, 1.5, 2.02);
+  koni(g, 4.1, 2.2, 0xf2f6ff, 0, 3.9, 0, 4).rotation.y = Math.PI / 4;
+  return g;
+}
+function teleferik() {
+  const g = new T.Group();
+  silindir(g, .16, .24, 7, 0x8b96a3, 0, 3.5, 0, 8);
+  kutu(g, 2.6, .16, .3, 0x8b96a3, 0, 7, 0);
+  for (const x of [-1.1, 1.1]) { silindir(g, .03, .03, 1.4, 0x333333, x, 6.2, 0, 5); kutu(g, .9, .7, .7, 0xd62828, x, 5.3, 0); }
+  return g;
+}
+function birlestir(grup) {
+  grup.updateMatrixWorld(true);
+  const kova = new Map();
+  grup.traverse(o => {
+    if (!o.isMesh) return;
+    const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()).applyMatrix4(o.matrixWorld);
+    if (!kova.has(o.material)) kova.set(o.material, []);
+    kova.get(o.material).push(g);
+  });
+  const yeni = new T.Group();
+  for (const [m, parcalar] of kova) {
+    const g = new T.BufferGeometry();
+    for (const [ad, n] of [["position", 3], ["normal", 3], ["uv", 2]]) {
+      const dizi = new Float32Array(parcalar.reduce((t, p) => t + p.attributes[ad].count * n, 0));
+      let i = 0;
+      for (const p of parcalar) { dizi.set(p.attributes[ad].array, i); i += p.attributes[ad].array.length; }
+      g.setAttribute(ad, new T.BufferAttribute(dizi, n));
+    }
+    parcalar.forEach(p => p.dispose());
+    const mesh = new T.Mesh(g, m); mesh.castShadow = mesh.receiveShadow = true; yeni.add(mesh);
+  }
+  return yeni;
+}
+
+// ---- harita kurulumu
+const HARITALAR = {
+  meydan: { ad: "Meydan Koşusu", gok: ["#3f7fc4", "#9cc8ea", "#f6dcb8"], sis: 0xe6d8c6, cim: 0x7d9a55, yol: "#77756f", kaldirim: ["#c9b79a", "#b2664a"], isik: 0xffe0b0,
+    sira: () => [sucukcu, saatKulesi, apartman, cami, apartman, sur, kumbet, sucukcu, apartman, reklam], yakin: () => [agac, lamba] },
+  talas: { ad: "Talas Koşusu", gok: ["#5b6fc0", "#e7a98f", "#ffd9a0"], sis: 0xf0cfa8, cim: 0x8a8f4a, yol: "#8a735c", kaldirim: ["#cdbb98", "#b7a382"], isik: 0xffc27a,
+    sira: () => [konak, bag, konak, kumbet, konak, bag, sucukcu, konak, kavak, reklam], yakin: () => [kavak, lamba] },
+  erciyes: { ad: "Erciyes Koşusu", gok: ["#2f6fc0", "#a9d4f5", "#eef6ff"], sis: 0xe4eefb, cim: 0xf1f5fc, yol: "#aab6c6", kaldirim: ["#eef3fb", "#e2eaf6"], isik: 0xfff4e0,
+    sira: () => [dagEvi, cam, cam, teleferik, cam, dagEvi, cam, teleferik, cam, reklam], yakin: () => [cam, lamba] },
+};
+const parkeDoku = renk => doku(256, 256, (x, w, h) => {
+  x.fillStyle = renk; x.fillRect(0, 0, w, h);
+  for (let s = 0; s < 8; s++) for (let i = -1; i < 8; i++) {
+    x.fillStyle = `rgba(${Math.random() < .5 ? "0,0,0" : "255,255,255"},${.04 + Math.random() * .14})`; x.fillRect(i * 32 + (s % 2) * 16 + 1, s * 32 + 1, 30, 30);
+  }
+}, 3, 100);
+const karoDoku = (a, b) => doku(128, 128, x => {
+  x.fillStyle = a; x.fillRect(0, 0, 128, 128); x.fillStyle = b; x.fillRect(0, 0, 64, 64); x.fillRect(64, 64, 64, 64);
+}, 4, 130);
+// yol parçaları viraja uyabilsin diye boyunca bölünür
+function serit3(g, w, h, d, renk, x, y, z) {
+  return parca(g, geo(`u${w},${h},${d}`, () => new T.BoxGeometry(w, h, d, 1, 1, 90)), renk, x, y, z);
+}
+const yol = new T.Group(); scene.add(yol);
+const zeminMat = { cim: new T.MeshLambertMaterial(), yol: new T.MeshLambertMaterial(), kaldirim: new T.MeshLambertMaterial() };
+serit3(yol, 7.6, .2, 260, zeminMat.yol, 0, -.1, -110);
+for (const x of [-7.8, 7.8]) serit3(yol, 8, .2, 260, zeminMat.kaldirim, x, -.08, -110);
+for (const x of [-60, 60]) serit3(yol, 100, .2, 300, zeminMat.cim, x, -.3, -120);
+for (const x of [-3.9, 3.9]) serit3(yol, .3, .24, 260, 0xe9e1cf, x, .02, -110);
+for (const k of [-SERIT / 2, SERIT / 2]) serit3(yol, .07, .02, 260, 0xf4efe2, k, .012, -110);
+const cizgiler = [];
+for (let i = 0; i < 40; i++) for (const s of [-1, 0, 1]) cizgiler.push(kutu(yol, .5, .02, .18, 0xd8d0bf, s * SERIT, .008, -i * 4.5));
+
+const DONGU = 224, hazir = new Map();
+let manzara = [], haritaAd = "";
+function yapi(yap) {
+  if (yap === apartman || yap === konak) return birlestir(yap());
+  if (!hazir.has(yap)) hazir.set(yap, birlestir(yap()));
+  return hazir.get(yap).clone();
+}
+function kenaraKoy(g, x, z) {
+  g.position.set(x, 0, z); if (Math.abs(x) > 4.9) g.rotation.y = x < 0 ? Math.PI / 2 : -Math.PI / 2;
+  g.traverse(o => o.frustumCulled = false);
+  scene.add(g); manzara.push(g);
+}
+function haritaKur(ad) {
+  if (ad === haritaAd) return;
+  haritaAd = ad; const h = HARITALAR[ad];
+  manzara.forEach(m => scene.remove(m)); manzara = [];
+  scene.background = gokyuzu(...h.gok); scene.fog = new T.Fog(h.sis, 70, 200);
+  gunes.color.set(h.isik);
+  zeminMat.cim.color.set(h.cim);
+  zeminMat.yol.map?.dispose(); zeminMat.yol.map = parkeDoku(h.yol); zeminMat.yol.needsUpdate = true;
+  zeminMat.kaldirim.map?.dispose(); zeminMat.kaldirim.map = karoDoku(...h.kaldirim); zeminMat.kaldirim.needsUpdate = true;
+  const sira = h.sira(), yakin = h.yakin();
+  for (let i = 0; i < 16; i++) {
+    const z = -i * 14 + 4;
+    kenaraKoy(yapi(sira[i % 10]), -10.5, z);
+    kenaraKoy(yapi(sira[(i + 3) % 10]), 10.5, z - 3);
+    for (const x of [-5.3, 5.3]) kenaraKoy(yapi(yakin[i % 2]), x, z - 7);
+  }
+}
+yol.traverse(o => o.frustumCulled = false);

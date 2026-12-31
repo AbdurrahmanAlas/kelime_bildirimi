@@ -707,5 +707,12 @@
 "Telefonun dili": "Phone language",
 "Kolay": "Easy",
 "Zor": "Hard",
-"doğru": "correct"
+"doğru": "correct",
+"Bu bir Koşu odası. Öğren → Kelime Koşusu içinden katıl.": "This is a Run room. Join it from Learn → Word Run.",
+"Kelime Koşusu": "Word Run",
+"Koş, kelime öğren, araç kazan": "Run, learn words, win rides",
+"Koşu yarışı": "Run race",
+"Bu kod başka bir oyunun odası.": "This code belongs to another game.",
+"{0}. sınıf": "Grade {0}",
+"🏃 Kelime Koşusu yarışına gel!\n\n🔑 Oda kodu: {0}\n\nUygulamada: Öğren → Kelime Koşusu → Arkadaşınla yarış.": "🏃 Join my Word Run race!\n\n🔑 Room code: {0}\n\nIn the app: Learn → Word Run → Race a friend."
 }

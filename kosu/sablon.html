@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Erciyes Koşusu</title>
+<meta name="claude:search" content="Erciyes Koşusu, Kayseri temalı üç boyutlu kelime öğrenme koşu oyunu. Karakter, harita ve araç seçilir, koşarken İngilizce, Almanca gibi dillerde kelime öğrenilir ve doğru bildikçe yeni araçlar açılır.">
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#8ec5ee;font-family:system-ui,sans-serif;color:#fff;touch-action:none;user-select:none;-webkit-user-select:none}
+  canvas{display:block}
+  [hidden]{display:none!important}
+  button,select{font-family:inherit}
+  #hud{position:fixed;top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;display:flex;justify-content:space-between;font-weight:900;font-size:19px;text-shadow:0 2px 4px #000a;pointer-events:none}
+  #ust{position:fixed;top:calc(38px + env(safe-area-inset-top));left:12px;right:12px;text-align:center;font-weight:800;font-size:14px;text-shadow:0 2px 4px #000a;pointer-events:none;white-space:pre-line}
+  #seviyeCubuk{width:160px;height:6px;margin:4px auto;background:#0006;border-radius:3px;overflow:hidden}
+  #seviyeCubuk i{display:block;height:100%;width:0;background:#facc15}
+  #rakipler{position:fixed;left:8px;top:calc(96px + env(safe-area-inset-top));font-size:13px;font-weight:800;text-shadow:0 1px 3px #000;pointer-events:none;white-space:pre;line-height:1.5}
+  .orta{position:fixed;left:50%;transform:translateX(-50%);width:max-content;max-width:88vw;text-align:center;border-radius:16px;padding:8px 16px;font-weight:800;pointer-events:none;box-shadow:0 6px 18px #0006}
+  #kart{top:calc(104px + env(safe-area-inset-top));background:#fff;color:#1c2b3a}
+  #kart b{display:block;font-size:22px;color:#b3261e}
+  #kapiSoru{top:calc(104px + env(safe-area-inset-top));background:#14532d;font-size:18px;white-space:pre-wrap;line-height:1.6}
+  #duyuru{top:calc(190px + env(safe-area-inset-top))}
+  #soru{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0b1e3380;z-index:3}
+  .kutu{background:#fff;color:#1c2b3a;border-radius:22px;padding:18px 20px;width:min(310px,84vw);text-align:center;box-shadow:0 10px 40px #0007}
+  #soruKelime{font-size:30px;font-weight:900;color:#b3261e}
+  #siklar button{display:block;width:100%;margin-top:10px;border:0;border-radius:14px;background:#1d4e89;color:#fff;font-size:19px;font-weight:800;padding:12px}
+  #siklar .dogru{background:#15803d}
+  #siklar .soluk{opacity:.4}
+  #sureCubuk{height:8px;background:#f2b01e;border-radius:4px;margin-top:10px}
+  #menu{position:fixed;left:0;right:0;bottom:0;z-index:2;background:linear-gradient(#0b1e3300,#0b1e33e6 18%);padding:44px 14px calc(14px + env(safe-area-inset-bottom));max-height:64%;overflow-y:auto;touch-action:pan-y;text-align:center}
+  #menu h1{margin:0 0 6px;font-size:26px;text-shadow:0 3px 8px #000}
+  #sekmeler{display:flex;gap:6px;justify-content:center;margin:8px 0}
+  .cip{border:2px solid #ffffff44;background:#ffffff1f;color:#fff;border-radius:14px;padding:8px 12px;font-size:14px;font-weight:800;white-space:nowrap}
+  .cip.sec{background:#f59e0b;border-color:#fff;color:#1c1400}
+  .cip.kilit{opacity:.5}
+  .serit{display:flex;gap:8px;overflow-x:auto;padding:4px 2px;touch-action:pan-x}
+  .serit>:first-child{margin-left:auto}.serit>:last-child{margin-right:auto}
+  .nokta{flex:0 0 34px;height:34px;border-radius:50%;border:3px solid #ffffff55}
+  .nokta.sec{border-color:#fff;transform:scale(1.18)}
+  .satir{font-size:13px;opacity:.9;margin:8px 0 4px;font-weight:700}
+  select{font-size:15px;padding:6px 8px;border-radius:10px;border:0}
+  #basla{margin-top:12px;width:100%;border:0;border-radius:16px;background:linear-gradient(90deg,#ef4444,#f59e0b);color:#fff;font-size:22px;font-weight:900;padding:14px;box-shadow:0 6px 0 #7f1d1d}
+  #ozet{list-style:none;padding:0;margin:6px 0;font-size:14px;columns:2;text-align:left}
+  #yarisBtn{margin-top:14px;width:100%;background:#7c3aed}
+  #cik{position:fixed;top:calc(8px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:4;border:0;border-radius:12px;background:#0007;color:#fff;font-size:16px;padding:4px 14px}
+</style>
+</head>
+<body>
+<div id="hud"><span id="skor">0</span><span id="manti">🌭 0</span></div>
+<button id="cik" hidden>✕</button>
+<div id="ust" hidden><span id="asama"></span><div id="seviyeCubuk"><i></i></div><span id="rozet"></span></div>
+<div id="rakipler"></div>
+<div id="kart" class="orta" hidden></div>
+<div id="kapiSoru" class="orta" hidden></div>
+<div id="duyuru" class="orta" hidden></div>
+<div id="soru" hidden><div class="kutu">
+  <div id="soruBaslik"></div><div id="soruKelime"></div>
+  <div id="siklar"></div><p id="soruSonuc"></p><div id="sureCubuk"></div>
+</div></div>
+<div id="menu">
+  <h1 id="baslik"></h1>
+  <div id="sonuc" class="satir"></div>
+  <ul id="ozet"></ul>
+  <div id="sekmeler"></div>
+  <div id="icerik"></div>
+  <button id="basla"></button>
+  <button id="yarisBtn" class="cip" hidden></button>
+</div>
+<!--SCRIPTS-->
+</body>
+</html>

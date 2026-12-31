@@ -1,0 +1,227 @@
+// Karakterler ve araçlar (hepsi özgün çizim; gerçek marka yok).
+"use strict";
+const standart = {};
+const boya = (renk, puruz = .75, metal = 0) => standart[`${renk},${puruz},${metal}`] ||= new T.MeshStandardMaterial({ color: renk, roughness: puruz, metalness: metal });
+
+const KARAKTERLER = [
+  { id: "kerem", ad: "Kerem", ten: 0xd9a07a, ust: 0x1d6a86, alt: 0x2f4468, sac: 0x33221a, tip: "kisa", aksan: 0xd62828 },
+  { id: "elif", ad: "Elif", ten: 0xe8b592, ust: 0xc2375f, alt: 0x27303f, sac: 0x5a3018, tip: "atkuyrugu", aksan: 0xffd166 },
+  { id: "zeynep", ad: "Zeynep", ten: 0xe0aa84, ust: 0x6d4a8c, alt: 0x3b3b4f, sac: 0x0f766e, tip: "esarp", aksan: 0xf4f1de },
+  { id: "mert", ad: "Mert", ten: 0xb97a52, ust: 0x222222, alt: 0x8a7a5c, sac: 0x141010, tip: "kasket", aksan: 0xf59e0b },
+  { id: "defne", ad: "Defne", ten: 0xf0c4a4, ust: 0x2e8b57, alt: 0x4a5a80, sac: 0xc9862f, tip: "uzun", aksan: 0x2563eb },
+  { id: "haci", ad: "Hacı Dayı", en: "Uncle Haci", ten: 0xcf9470, ust: 0x6b5138, alt: 0x3a3f45, sac: 0xb9b9b9, tip: "dayi", aksan: 0x374151 },
+];
+
+function insanYap(k) {
+  const govde = new T.Group();
+  const ten = boya(k.ten, .6), ust = boya(k.ust), alt = boya(k.alt, .85), sac = boya(k.sac, .55), aksan = boya(k.aksan);
+  // gövde: döndürülmüş profil (omuz geniş, bel dar)
+  const profil = [[0, 0], [.25, .02], [.22, .18], [.25, .38], [.33, .56], [.36, .68], [.32, .76], [.2, .82], [.09, .85], [0, .86]].map(([x, y]) => new T.Vector2(x, y));
+  parca(govde, geo("torso", () => new T.LatheGeometry(profil, 28)), ust, 0, 1.02, 0).scale.z = .66;
+  kapsul(govde, .23, .12, alt, 0, 1.02, 0).scale.set(1.15, .75, .8);
+  silindir(govde, .085, .1, .18, ten, 0, 1.92, 0);
+  silindir(govde, .26, .27, .07, boya(0x1b1b1b, .4), 0, 1.08, 0, 24).scale.z = .68;
+  const bas = new T.Group(); bas.position.y = 2.15; bas.scale.setScalar(.93); govde.add(bas);
+  kure(bas, .17, ten, 0, -.09, -.045).scale.set(1, .85, 1.05);          // çene
+  kure(bas, .24, ten, 0, 0, 0).scale.set(.93, 1.12, .96);
+  for (const x of [-.085, .085]) {
+    kure(bas, .03, boya(0xf3efe9, .25), x, .018, -.207).scale.set(1.15, .75, .7);
+    kure(bas, .016, boya(0x2a1a10, .1), x, .018, -.229);
+    kapsul(bas, .013, .06, ten, x, .048, -.222).rotation.z = Math.PI / 2;       // göz kapağı
+    kapsul(bas, .011, .075, sac, x * 1.02, .088, -.222).rotation.z = Math.PI / 2 + (x < 0 ? .08 : -.08);
+  }
+  kapsul(bas, .022, .055, ten, 0, -.025, -.228).rotation.x = -.25;
+  kure(bas, .03, ten, 0, -.062, -.232);
+  kapsul(bas, .014, .065, boya(0xa8524a, .35), 0, -.12, -.216).rotation.z = Math.PI / 2;
+  for (const x of [-.34, .34]) kure(govde, .1, ust, x * .92, 1.7, 0).scale.set(1.15, .95, .9);
+  for (const x of [-.225, .225]) kure(bas, .048, ten, x, -.01, 0);
+  const tepe = (r, renk, y = .045, z = .025) => parca(bas, geo(`tepe${r}`, () => new T.SphereGeometry(r, 24, 16, 0, Math.PI * 2, 0, Math.PI * .5)), renk, 0, y, z);
+  const ense = (r, renk, y, z) => kure(bas, r, renk, 0, y, z);
+  if (k.tip === "kisa") { tepe(.252, sac).rotation.x = .25; ense(.19, sac, .02, .09); for (let i = 0; i < 7; i++) kure(bas, .07, sac, -.15 + i * .05, .24 - Math.abs(i - 3) * .018, -.09); }
+  if (k.tip === "uzun") { tepe(.265, sac).rotation.x = .2; kapsul(bas, .2, .3, sac, 0, -.14, .13).scale.set(1.15, 1, .6); }
+  if (k.tip === "atkuyrugu") { tepe(.258, sac).rotation.x = .3; kure(bas, .08, aksan, 0, .08, .25); kapsul(bas, .085, .36, sac, 0, -.16, .34).rotation.x = -.35; }
+  if (k.tip === "esarp") { tepe(.272, sac, .03, .03).rotation.x = .22; ense(.235, sac, -.04, .08); parca(bas, geo("esarpUc", () => new T.ConeGeometry(.3, .5, 20)), sac, 0, -.33, .08).scale.z = .6; }
+  if (k.tip === "kasket") { ense(.2, sac, 0, .08); tepe(.262, aksan, .08, .01); kutu(bas, .28, .035, .2, aksan, 0, .09, -.29); }
+  if (k.tip === "dayi") { ense(.215, sac, -.03, .075); tepe(.255, aksan, .11, .02); kutu(bas, .3, .045, .17, aksan, 0, .115, -.26); kapsul(bas, .032, .11, sac, 0, -.09, -.228).rotation.z = Math.PI / 2; }
+  // yaka, fermuar ve sırt çantası
+  parca(govde, geo("yaka", () => new T.TorusGeometry(.13, .055, 10, 24)), aksan, 0, 1.84, 0).rotation.x = Math.PI / 2;
+  kutu(govde, .022, .6, .02, boya(0xd9d9d9, .3, .8), 0, 1.45, -.225);
+  const canta = boya(0xc7772e);
+  kapsul(govde, .17, .24, canta, 0, 1.44, .29).scale.set(1.2, 1, .65);
+  kapsul(govde, .1, .08, canta, 0, 1.3, .39).scale.set(1.5, 1, .5);
+  for (const x of [-.2, .2]) kutu(govde, .065, .55, .03, boya(0x7a4518), x, 1.55, .215);
+  const uzuv = (x, y, r1, r2, r3, u, a, renk, altRenk, ayak) => {
+    const kok = new T.Group(); kok.position.set(x, y, 0); govde.add(kok);
+    kure(kok, r1, renk, 0, 0, 0); silindir(kok, r1, r2, u, renk, 0, -u / 2, 0, 16); kure(kok, r2, renk, 0, -u, 0);
+    const eklem = new T.Group(); eklem.position.y = -u; kok.add(eklem);
+    silindir(eklem, r2, r3, a, altRenk, 0, -a / 2, 0, 16);
+    if (ayak) {
+      kapsul(eklem, .1, .2, boya(0xf4f4f4, .5), 0, -a - .02, -.08).rotation.x = Math.PI / 2;
+      kutu(eklem, .18, .05, .38, aksan, 0, -a - .11, -.08);
+    } else {
+      kure(eklem, r3, altRenk, 0, -a, 0); kure(eklem, .07, ten, 0, -a - .07, 0).scale.set(.8, 1.2, .6);
+      kapsul(eklem, .022, .05, ten, x < 0 ? .05 : -.05, -a - .06, -.02);
+    }
+    return { kok, eklem };
+  };
+  const bacaklar = [-.15, .15].map(x => uzuv(x, 1.01, .14, .1, .075, .46, .42, alt, alt, true));
+  const kollar = [-.39, .39].map(x => uzuv(x, 1.69, .095, .076, .056, .38, .34, ust, ust, false));
+  return { govde, bacaklar, kollar };
+}
+
+// ---- araçlar: kaç doğru kelimeyle açıldığı "gerek" alanında
+const ARACLAR = [
+  { id: "yaya", ad: "Koşarak", en: "On foot", gerek: 0, hiz: 1, emoji: "🏃" },
+  { id: "scooter", ad: "Scooter", en: "Scooter", gerek: 10, hiz: 1.06, emoji: "🛴" },
+  { id: "bisiklet", ad: "Bisiklet", en: "Bicycle", gerek: 25, hiz: 1.1, emoji: "🚲" },
+  { id: "motor", ad: "Motosiklet", en: "Motorbike", gerek: 50, hiz: 1.16, emoji: "🏍️" },
+  { id: "sehir", ad: "Şehir arabası", en: "City car", gerek: 90, hiz: 1.2, emoji: "🚗" },
+  { id: "spor", ad: "Spor araba", en: "Sports car", gerek: 150, hiz: 1.27, emoji: "🏎️" },
+  { id: "super", ad: "Süper araba", en: "Supercar", gerek: 250, hiz: 1.35, emoji: "🚀" },
+];
+const RENKLER = [0xd11f2f, 0x1565d8, 0xf5b700, 0x10a37f, 0x7c3aed, 0x111317, 0xf4f6f8, 0xf26522];
+
+const siyah = () => boya(0x17181b, .55), krom = () => boya(0xd8dde3, .22, .9);
+function teker(g, x, y, z, r, en, ince) {
+  const t = new T.Group(); t.position.set(x, y, z); g.add(t);
+  if (ince) {
+    parca(t, geo(`lastik${r}`, () => new T.TorusGeometry(r, .055, 10, 32)), siyah()).rotation.y = Math.PI / 2;
+    for (let i = 0; i < 4; i++) kutu(t, .02, r * 2, .025, krom(), 0, 0, 0).rotation.x = i * Math.PI / 4;
+  } else {
+    const kalin = r * .28;
+    parca(t, geo(`tl${r}`, () => new T.TorusGeometry(r - kalin, kalin, 16, 40)), siyah()).rotation.y = Math.PI / 2;
+    silindir(t, r * .5, r * .5, en * .5, boya(0x2a2d31, .4, .7), 0, 0, 0, 32).rotation.z = Math.PI / 2;
+    parca(t, geo(`jant${r}`, () => new T.TorusGeometry(r * .58, .028, 10, 36)), krom(), x < 0 ? -en * .36 : en * .36).rotation.y = Math.PI / 2;
+    for (let i = 0; i < 5; i++) {
+      const kol = new T.Group(); kol.rotation.x = i * Math.PI * .4; t.add(kol);
+      kutu(kol, .04, r * .56, .07, krom(), x < 0 ? -en * .34 : en * .34, r * .29, 0);
+    }
+    silindir(t, r * .14, r * .14, en * .9, krom(), 0, 0, 0, 16).rotation.z = Math.PI / 2;
+  }
+  return t;
+}
+// yan profilden (z, y) kalınlık verilip yuvarlatılmış, yukarı doğru daralan kaporta
+function kaporta(g, ad, sekil, en, daralma, y0, malzeme) {
+  return parca(g, geo(ad, () => {
+    const s = new T.Shape(); sekil(s);
+    const e = new T.ExtrudeGeometry(s, { depth: en - .24, bevelEnabled: true, bevelThickness: .12, bevelSize: .025, bevelOffset: -.025, bevelSegments: 8, curveSegments: 40 });
+    e.translate(0, 0, -(en - .24) / 2); e.rotateY(-Math.PI / 2);
+    const p = e.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const burun = Math.max(0, Math.abs(p.getZ(i)) - 1) * .16;      // ön ve arka uçlar incelir
+      p.setX(i, p.getX(i) * (1 - Math.max(0, p.getY(i) - y0) * daralma - burun));
+    }
+    e.computeVertexNormals();
+    return e;
+  }), malzeme);
+}
+const V = (z, y) => new T.Vector2(z, y);
+const boyaliMat = {};
+const arabaBoyasi = renk => boyaliMat[renk] ||= new T.MeshPhysicalMaterial({ color: renk, roughness: .32, metalness: .45, clearcoat: 1, clearcoatRoughness: .06, envMapIntensity: 1.1 });
+let camMat;
+function arabaYap(tur, renk) {
+  const g = new T.Group(), tekerler = [], govdeMat = arabaBoyasi(renk);
+  camMat ||= new T.MeshPhysicalMaterial({ color: 0x0b1622, roughness: .04, metalness: .7, clearcoat: 1, envMapIntensity: 1.6 });
+  const P = {
+    sehir: { r: .34, on: -1.55, arka: 1.5, ust: [V(1.5, .78), V(1.25, .98), V(.6, 1.0), V(-.6, .96), V(-1.25, .84), V(-1.55, .62)], cam: [V(-.85, .92), V(-.35, 1.45), V(.35, 1.55), V(.95, 1.45), V(1.32, .95)], tavan: [1.53, .25], k: 0 },
+    spor: { r: .36, on: -1.75, arka: 1.62, ust: [V(1.62, .82), V(1.2, .94), V(.3, .84), V(-.7, .8), V(-1.4, .66), V(-1.75, .46)], cam: [V(-.65, .78), V(-.05, 1.19), V(.35, 1.27), V(.75, 1.18), V(1.25, .86)], tavan: [1.25, .3], k: 1 },
+    super: { r: .38, on: -1.9, arka: 1.7, ust: [V(1.7, .82), V(1.15, .9), V(.2, .74), V(-.8, .68), V(-1.5, .5), V(-1.9, .32)], cam: [V(-.85, .64), V(-.1, 1.05), V(.3, 1.11), V(.7, 1.0), V(1.3, .78)], tavan: [1.09, .28], k: 2 },
+  }[tur];
+  const zt = 1.08, yay = P.r + .07;
+  kaporta(g, "govde-" + tur, s => {
+    s.moveTo(P.on, .26);
+    for (const z of [-zt, zt]) { s.lineTo(z - yay, .26); s.absarc(z, P.r, yay, Math.PI, 0, true); s.lineTo(z + yay, .26); }
+    s.lineTo(P.arka, .32); s.lineTo(P.arka + .05, .6);
+    s.splineThru(P.ust);
+  }, 1.82, .09, .5, govdeMat);
+  kaporta(g, "cam-" + tur, s => { s.moveTo(P.cam[0].x, P.cam[0].y); s.splineThru(P.cam.slice(1)); }, 1.5, .34, .8, camMat);
+  // tavan paneli ve direkler
+  kapsul(g, .045, P.tavan[1] * 2.2, govdeMat, -.4, P.tavan[0], .36).rotation.x = Math.PI / 2;
+  kapsul(g, .045, P.tavan[1] * 2.2, govdeMat, .4, P.tavan[0], .36).rotation.x = Math.PI / 2;
+  kutu(g, .82, .05, P.tavan[1] * 2.4, govdeMat, 0, P.tavan[0] - .02, .36);
+  // iç çamurluk, marşpiyel
+  kutu(g, 1.3, .34, 2.5, siyah(), 0, .45, 0);
+  for (const x of [-.86, .86]) kutu(g, .1, .12, 2 * zt - 2 * yay + .08, siyah(), x, .29, 0);
+  for (const z of [-zt, zt]) for (const x of [-.82, .82]) tekerler.push(teker(g, x, P.r, z, P.r, .3));
+  const stop = new T.MeshBasicMaterial({ color: 0xff1f1f }), far = new T.MeshBasicMaterial({ color: 0xfff8d8 });
+  const arkaY = P.k === 0 ? .72 : .68;
+  kutu(g, 1.3, .045, .05, stop, 0, arkaY, P.arka + .1);
+  for (const x of [-.55, .55]) {
+    kapsul(g, .05, .22, stop, x, arkaY, P.arka + .09).rotation.z = Math.PI / 2;
+    kapsul(g, .05, .2, far, x * 1.05, P.ust[5].y - .02, P.on - .04).rotation.z = Math.PI / 2;
+    kapsul(g, .07, .12, govdeMat, x * 1.72, P.cam[0].y + .12, P.cam[0].x + .2).rotation.z = Math.PI / 2;
+    silindir(g, .075, .075, .14, krom(), x * .9, .37, P.arka + .02, 18).rotation.x = Math.PI / 2;
+    silindir(g, .05, .05, .15, siyah(), x * .9, .37, P.arka + .025, 18).rotation.x = Math.PI / 2;
+  }
+  const plaka = tabela("38 KP 038", .66, .17, "#1d4ed8"); plaka.position.set(0, .52, P.arka + .15); g.add(plaka);
+  kutu(g, 1.1, .1, .1, siyah(), 0, .3, P.arka + .03);          // difüzör
+  kutu(g, .8, .12, .05, siyah(), 0, .34, P.on - .05);          // ön ızgara
+  if (P.k) {
+    const h = P.ust[0].y + (P.k === 2 ? .3 : .14);
+    for (const x of [-.55, .55]) kutu(g, .05, h - P.ust[0].y + .1, .12, siyah(), x, (h + P.ust[0].y) / 2, P.arka - .2);
+    kapsul(g, .035, 1.55, P.k === 2 ? siyah() : govdeMat, 0, h, P.arka - .18).rotation.z = Math.PI / 2;
+  }
+  return { g, tekerler };
+}
+function aracYap(id, renk) {
+  if (id === "sehir" || id === "spor" || id === "super") return { ...arabaYap(id, renk), otur: "ic" };
+  const g = new T.Group(), tekerler = [], govdeMat = boya(renk, .3, .15);
+  const boru = (a, b, r = .045, m = govdeMat) => {
+    const va = new T.Vector3(...a), vb = new T.Vector3(...b), d = vb.clone().sub(va);
+    const s = silindir(g, r, r, +d.length().toFixed(3), m, 0, 0, 0, 10);
+    s.position.copy(va).add(vb).multiplyScalar(.5); s.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize());
+  };
+  if (id === "scooter") {
+    for (const z of [-.7, .6]) tekerler.push(teker(g, 0, .2, z, .2, .12));
+    kutu(g, .42, .09, 1.05, govdeMat, 0, .26, -.05);
+    boru([0, .25, -.62], [0, 1.45, -.56], .05, krom()); boru([-.38, 1.45, -.56], [.38, 1.45, -.56], .04, siyah());
+  } else if (id === "bisiklet") {
+    for (const z of [-.72, .72]) tekerler.push(teker(g, 0, .45, z, .42, .1, true));
+    boru([0, .45, .72], [0, .42, .05]); boru([0, .42, .05], [0, 1.0, .28]); boru([0, 1.0, .28], [0, .45, .72]);
+    boru([0, .42, .05], [0, 1.02, -.52]); boru([0, .96, .26], [0, 1.02, -.52]); boru([0, .45, -.72], [0, 1.25, -.5]);
+    boru([-.34, 1.28, -.5], [.34, 1.28, -.5], .035, siyah()); kutu(g, .16, .07, .36, siyah(), 0, 1.06, .3);
+  } else {
+    for (const z of [-.8, .75]) tekerler.push(teker(g, 0, .34, z, .34, .24));
+    kapsul(g, .24, .65, govdeMat, 0, .7, -.08).rotation.x = Math.PI / 2;
+    kapsul(g, .2, .45, siyah(), 0, .9, .3).rotation.x = Math.PI / 2;
+    kutu(g, .34, .42, .3, govdeMat, 0, .95, -.62).rotation.x = -.4;
+    boru([0, .34, -.8], [0, 1.18, -.55], .06, krom()); boru([-.4, 1.2, -.52], [.4, 1.2, -.52], .04, siyah());
+    boru([.2, .4, .2], [.24, .42, 1.0], .08, krom());
+    kapsul(g, .17, .12, govdeMat, 0, 1.06, -.62).scale.set(1.25, 1, 1);
+    kure(g, .11, new T.MeshBasicMaterial({ color: 0xfff8d8 }), 0, 1.04, -.8);
+    for (const z of [-.8, .75]) parca(g, geo("camurluk", () => new T.TorusGeometry(.4, .05, 8, 24, Math.PI * .7)), govdeMat, 0, .34, z).rotation.set(0, Math.PI / 2, 0);
+    kutu(g, .2, .1, .08, new T.MeshBasicMaterial({ color: 0xff2a2a }), 0, .85, .72);
+  }
+  return { g, tekerler, otur: id === "scooter" ? "ayakta" : "sele" };
+}
+
+// sürücü + araç birleşik model
+function surucuYap(karakterId, aracId, renk) {
+  const k = KARAKTERLER.find(k => k.id === karakterId) || KARAKTERLER[0];
+  const kok = new T.Group(), insan = insanYap(k), arac = aracId === "yaya" ? null : aracYap(aracId, renk);
+  kok.add(insan.govde);
+  if (arac) kok.add(arac.g);
+  const durus = arac?.otur;
+  if (durus === "ic") insan.govde.visible = false;
+  if (durus === "ayakta") insan.govde.position.set(0, .3, .1);
+  if (durus === "sele") insan.govde.position.set(0, .12, .22);
+  return {
+    kok,
+    canlandir(adim, havada) {
+      const s = Math.sin(adim);
+      if (arac) arac.tekerler.forEach(t => t.rotation.x = -adim * .9);
+      insan.bacaklar.forEach((b, i) => {
+        const f = i ? -s : s;
+        if (durus === "sele") { b.kok.rotation.x = 1.25 + (aracId === "bisiklet" ? f * .35 : 0); b.eklem.rotation.x = -1.35 - (aracId === "bisiklet" ? f * .3 : 0); }
+        else if (durus === "ayakta") { b.kok.rotation.x = i ? -.12 : .18; b.eklem.rotation.x = -.15; }
+        else { b.kok.rotation.x = havada ? (i ? -.3 : .9) : f * .85; b.eklem.rotation.x = havada ? -1.3 : -Math.max(0, -Math.cos(adim) * (i ? -1 : 1)) * 1.4 - .12; }
+      });
+      insan.kollar.forEach((a, i) => {
+        if (durus === "sele" || durus === "ayakta") { a.kok.rotation.x = 1.05; a.eklem.rotation.x = .35; }
+        else { a.kok.rotation.x = (i ? s : -s) * .8; a.eklem.rotation.x = 1.15; }
+        a.kok.rotation.z = (i ? 1 : -1) * .07;
+      });
+      insan.govde.rotation.x = durus === "sele" ? (aracId === "motor" ? -.45 : -.3) : durus ? -.05 : -.1;
+    },
+  };
+}

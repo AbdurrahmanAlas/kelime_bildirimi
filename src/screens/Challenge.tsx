@@ -15,7 +15,8 @@ import { Quiz } from './Quiz';
 import { PUZZLE_LANGS, DIFFS } from '../puzzle';
 import { WHEEL_SECS } from '../wheel';
 import { Challenge, ChallengeRun, GAME_LABEL, Game, fmtTime, newChallenge } from '../challenge';
-import { COUNTDOWN, Me, Player, Room, colorOf, createRoom, getRoom, joinRoom, loadMe, saveMe, serverNow, standings, startRoom, updatePlayer } from '../room';
+import { COUNTDOWN, Me, Player, Room, colorOf, createRoom, getRoom, joinRoom, loadMe, saveMe, serverNow, standings, startRoom, updatePlayer, RoomError } from '../room';
+import { isRunRoom } from '../kosu/data';
 import { L } from '../i18n';
 
 const MEDAL = ['🥇', '🥈', '🥉'];
@@ -94,7 +95,11 @@ export function ChallengeScreen(props: ScreenProps & { onBack: () => void; joinC
     setBusy(false);
   };
   const create = () => open(() => createRoom(newChallenge(game, lv, find, clue, x[game], myName), me!.pid, myName));
-  const join = (c: string) => open(async () => { await joinRoom(c, me!.pid, myName, WORDS.length); return c; });
+  const join = (c: string) => open(async () => {
+    if (isRunRoom(await getRoom(c))) throw new RoomError(L('Bu bir Koşu odası. Öğren → Kelime Koşusu içinden katıl.'));
+    await joinRoom(c, me!.pid, myName, WORDS.length);
+    return c;
+  });
   const leave = () => { setCode(null); setRoom(null); setPlaying(false); setNote(''); persist({ ...me!, code: undefined }); };
 
   // Öğren sayfasından kodla gelindiyse ve takma ad kayıtlıysa doğrudan odaya gir

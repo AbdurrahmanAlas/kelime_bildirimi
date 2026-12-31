@@ -36,6 +36,22 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   ent.setProFlag(true);
 }
 
+// ---- Kelime Koşusu
+{
+  const run = load(ROOT + '/src/kosu/data.ts');
+  ent.setProFlag(false);
+  const free = run.soloConfig({ ui: 'tr', to: 'en', from: 'tr', langs: ['en', 'tr'], pro: false, save: null });
+  ok(free.paths.seviye[0].words.length >= 20 && !free.paths.seviye[0].locked, 'koşu: ücretsizde A1 açık');
+  ok(free.paths.seviye.slice(2).every((x) => x.locked && x.words.length === 0), 'koşu: ücretsizde B1 ve sonrası kilitli');
+  const full = run.soloConfig({ ui: 'tr', to: 'en', from: 'tr', langs: ['en', 'tr'], pro: true, save: null });
+  ok(full.paths.seviye.every((x) => !x.locked) && full.paths.sinif.every((x) => !x.locked), "koşu: Pro'da tüm aşamalar açık");
+  const race = () => run.raceConfig({ ui: 'tr', to: 'de', from: 'tr', level: 'B1', seed: 1234, color: '#fff', save: null });
+  ok(JSON.stringify(race()) === JSON.stringify(race()), 'koşu yarışı: aynı tohum aynı kelimeler');
+  const page = run.injectConfig('<script>/*KOSU_AYAR*/</script>', { ...race(), save: '</script>$&' });
+  ok(page.indexOf('</script>') === page.length - 9 && page.includes('window.KOSU='), 'koşu: ayar sayfayı bozmadan yerleşir');
+  ent.setProFlag(true);
+}
+
 // ---- yönetici kodu
 ok(adm.checkAdminCode('yanlis') === false && adm.checkAdminCode('') === false && adm.checkAdminCode('KW-AAAAAAAA') === false, 'yanlış yönetici kodu reddedilir');
 ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve boşluktan etkilenmez');

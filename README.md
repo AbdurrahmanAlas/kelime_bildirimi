@@ -7,6 +7,11 @@
 - Paketler: Ücretsiz (A1'den 150 + A2'den 100 = 250 kelime, reklamlı) ve Kelime Pro (tüm içerik, reklamsız; Ömür boyu ya da isteğe bağlı yıllık abonelik)
 - Widget: koyu cam / renkli / şeffaf, oklu, bildirimden bağımsız seviye seçimi (Pro)
 
+## Kelime Koşusu
+- Öğren → 🏃 Kelime Koşusu: 3D koşu oyunu (Meydan, Talas, Erciyes), araç kazanma, 4 haneli kodla yarış (mevcut oda sistemi).
+- Oyunun kaynağı `kosu/`; uygulamaya gömülen `src/kosu/html.ts` üretilir: **`kosu/` değişince `node kosu/derle.js` çalıştır**.
+- `react-native-webview` yerel modül olduğu için yeni bir APK/AAB derlemesi gerekir.
+
 ## Geliştirme
 - `npm install` (postinstall: `patch-package`, native yamaları uygular)
 - `npm run verify`: tip denetimi + veri denetimi + mantık testleri

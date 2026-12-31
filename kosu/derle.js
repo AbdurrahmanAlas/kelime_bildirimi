@@ -1,0 +1,17 @@
+// Koşu oyununu tek dosyaya paketler: node kosu/derle.js
+// Çıktı: src/kosu/html.ts (uygulama, internetsiz çalışır). "--demo <dosya>" verilirse tarayıcı demosu da üretir.
+const fs = require('fs');
+const path = require('path');
+const root = path.join(__dirname, '..');
+const oku = (f) => fs.readFileSync(path.join(__dirname, f), 'utf8');
+const sablon = oku('sablon.html');
+const kodlar = ['dunya.js', 'karakter.js', 'oyun.js'].map((f) => `<script>\n${oku(f)}\n</script>`).join('\n');
+const three = fs.readFileSync(path.join(root, 'node_modules/three/build/three.min.js'), 'utf8').replace(/<\/script/gi, '<\\/script');
+const html = sablon.replace('<!--SCRIPTS-->', () => `<script>/*KOSU_AYAR*/</script>\n<script>${three}</script>\n${kodlar}`);
+fs.mkdirSync(path.join(root, 'src/kosu'), { recursive: true });
+fs.writeFileSync(path.join(root, 'src/kosu/html.ts'), `// OTOMATİK ÜRETİLDİ: node kosu/derle.js (elle değiştirme)\nexport const KOSU_HTML: string = ${JSON.stringify(html)};\n`);
+const i = process.argv.indexOf('--demo');
+if (i > 0) {
+  const cdn = '<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>\n<script src="kelimeler.js"></script>';
+  fs.writeFileSync(process.argv[i + 1], sablon.replace('<!--SCRIPTS-->', () => `${cdn}\n${kodlar}`));
+}
