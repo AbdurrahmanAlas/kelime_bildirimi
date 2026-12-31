@@ -17,7 +17,7 @@ function demoAyari() {
   };
 }
 
-const kayit = Object.assign({ karakter: "kerem", arac: "yaya", renk: 0, harita: "oto", yol: "seviye", asama: {}, asamaDogru: 0, toplam: 0, rekor: 0 }, CFG.save || {});
+const kayit = Object.assign({ karakter: "kerem", arac: "yaya", renk: 0, harita: "oto", yol: "seviye", asama: {}, asamaDogru: 0, toplam: 0, rekor: 0, mod: "bolum", secili: {}, yildiz: {} }, CFG.save || {});
 if (!CFG.paths[kayit.yol]) kayit.yol = Object.keys(CFG.paths)[0];
 function kaydet() {
   if (CFG.demo) { try { localStorage.setItem("kosu-kayit", JSON.stringify(kayit)); } catch {} }
@@ -26,9 +26,19 @@ function kaydet() {
 const asamalar = () => CFG.paths[YARIS ? "yaris" : kayit.yol];
 // Pro gerektiren ilk seviyenin sırası (yoksa liste sonu)
 const kilit = () => { const i = asamalar().findIndex(a => a.locked); return i < 0 ? asamalar().length : i; };
-const asamaNo = () => YARIS ? 0 : Math.max(0, Math.min(kayit.asama[kayit.yol] || 0, asamalar().length - 1, kilit() - 1));
+// ---- bölümler: her kelime seviyesi 5 bölüm
+const BOLUM = 5, UCUS_SURE = 10;
+const bolumModu = () => !YARIS && kayit.mod === "bolum";
+const yildiz = n => kayit.yildiz[`${kayit.yol}:${n}`] || 0;
+const bolumAsama = n => Math.floor((n - 1) / BOLUM);
+// her seviyenin ilk bölümü açıktır (istediğin seviyeden başla), sonrakiler sırayla açılır
+const bolumAcik = n => !asamalar()[bolumAsama(n)].locked && ((n - 1) % BOLUM === 0 || yildiz(n - 1) > 0);
+const seciliBolum = () => { const n = kayit.secili[kayit.yol] || 1; return n <= asamalar().length * BOLUM && bolumAcik(n) ? n : 1; };
+const bolumBoyu = n => 450 + n * 15;
+const hedefDogru = n => 3 + Math.min(3, bolumAsama(n) >> 1);
+const asamaNo = () => bolumModu() ? bolumAsama(seciliBolum()) : YARIS ? 0 : Math.max(0, Math.min(kayit.asama[kayit.yol] || 0, asamalar().length - 1, kilit() - 1));
 const HARITA_SIRA = ["meydan", "talas", "erciyes"];
-const haritaSec = () => YARIS ? HARITA_SIRA[YARIS.seed % 3] : kayit.harita === "oto" ? HARITA_SIRA[asamaNo() % 3] : kayit.harita;
+const haritaSec = () => YARIS ? HARITA_SIRA[YARIS.seed % 3] : kayit.harita !== "oto" ? kayit.harita : HARITA_SIRA[(bolumModu() ? seciliBolum() - 1 : asamaNo()) % 3];
 const ASAMA_HEDEF = 8;          // bir sonraki seviyeye geçmek için gereken doğru
 
 // ---- rastgelelik: yarışta herkes aynı parkuru ve aynı soruları görür
@@ -61,12 +71,15 @@ const oyuncu = new T.Group(); scene.add(oyuncu);
 const golge = new T.Mesh(new T.CircleGeometry(.62, 24), new T.MeshBasicMaterial({ color: 0, transparent: true, opacity: .2 }));
 golge.rotation.x = -Math.PI / 2; golge.position.y = .05; scene.add(golge);
 
-function surucuKur(arac = O.arac || kayit.arac) {
+function surucuKur(arac = O.ucus > 0 ? "ucak" : yerAraci(O.arac || kayit.arac)) {
   if (surucu) oyuncu.remove(surucu.kok);
   const renk = YARIS ? parseInt(YARIS.color.slice(1), 16) : RENKLER[kayit.renk];
   surucu = surucuYap(kayit.karakter, arac, renk); oyuncu.add(surucu.kok);
   surucu.canlandir(0, false);
 }
+
+// uçak seçiliyse koşu havada başlar, inince süper arabayla devam eder
+const yerAraci = id => id === "ucak" && durum === "kosu" ? "super" : id;
 
 // ---- engeller
 const sucukModel = kangal(new T.Group(), 0, 0, 0, 1.1);
@@ -144,6 +157,7 @@ function cevapla(w, dogru) {
   tekrar = tekrar.filter(x => x !== w);
   O.dogru++; O.seri++; O.puan += 100 * Math.min(O.seri, 5) * (O.kat > 0 ? 3 : 1); O.kat = 10;
   bip(660, .1); setTimeout(() => bip(990, .18), 90);
+  if (O.seri % 5 === 0) havalan(M("5 doğru üst üste: havalanıyorsun!", "5 in a row: take off!"));
   if (YARIS) {                                // yarışta her 2 doğru cevapta araç yükselir
     const i = Math.min(ARACLAR.length - 1, O.dogru >> 1);
     if (ARACLAR[i].id !== O.arac) aracaBin(ARACLAR[i]);
@@ -152,11 +166,16 @@ function cevapla(w, dogru) {
   const once = kayit.toplam++;
   const acilan = ARACLAR.find(a => a.gerek > once && a.gerek <= kayit.toplam);
   if (acilan) { kayit.arac = acilan.id; aracaBin(acilan); }
-  if (++kayit.asamaDogru >= ASAMA_HEDEF) seviyeAtla();
+  if (!bolumModu() && ++kayit.asamaDogru >= ASAMA_HEDEF) seviyeAtla();
   kaydet();
 }
+function havalan(mesaj, sure = UCUS_SURE) {
+  O.ucus = sure; surucuKur(); duyur(`✈️ ${mesaj}`, "#0369a1");
+  for (let i = 0; i < 14; i++) ekle(sucuklar, sucukModel.clone(), serit, -14 - i * 4, UCUS_Y, { serit });
+  [330, 440, 550, 660].forEach((f, i) => setTimeout(() => bip(f, .2), i * 90));
+}
 function aracaBin(a) {
-  O.arac = a.id; surucuKur(a.id);
+  O.arac = a.id; surucuKur();
   duyur(`${a.emoji} ${M("Yeni araç: ", "New ride: ")}${M(a.ad, a.en)}!`, "#7c3aed");
   setTimeout(() => bip(1320, .3), 200);
 }
@@ -214,6 +233,7 @@ function kutuAc() {
       [M("🛡️ Kalkan: bir çarpma affedilir!", "🛡️ Shield!"), () => O.kalkan = 1],
       [M("🎁 +10 sucuk!", "🎁 +10 sausages!"), () => O.sucuk += 10],
       [M("✖️3 Puan 10 saniye üç kat!", "✖️3 Triple score!"), () => O.kat = 10],
+      [M("✈️ Uçak bileti!", "✈️ Plane ticket!"), () => havalan(M("Havalanıyorsun!", "Take off!"))],
     ], rSoru);
     yap(); duyur(ad, "#7c3aed"); bip(1200, .2); return;
   }
@@ -240,10 +260,11 @@ function basla() {
   rParkur = YARIS ? tohumlu(YARIS.seed) : Math.random;
   rSoru = YARIS ? tohumlu(YARIS.seed ^ 0x5f3759df) : Math.random;
   temizle();
-  Object.assign(O, { asamaNo: asamaNo(), puan: 0, mesafe: 0, sucuk: 0, dogru: 0, seri: 0, kat: 0, miknatis: 0, kalkan: 0, sersem: 0, sure: 0, gorulen: [], sorulan: new Map(), soru: null, kapi: null, arac: YARIS ? "yaya" : kayit.arac, sonraki: 40, sKart: 1, sKutu: 6, sKapi: 18, sViraj: 3, viraj: 0, yokus: 0, sBildir: 0 });
-  haritaKur(haritaSec()); surucuKur(O.arac);
-  serit = 0; y = vy = egilme = 0; oyuncu.position.x = 0;
-  durum = "kosu"; soyle(" ");
+  Object.assign(O, { asamaNo: asamaNo(), puan: 0, mesafe: 0, sucuk: 0, dogru: 0, seri: 0, kat: 0, miknatis: 0, kalkan: 0, ucus: 0, bitis: false, bekle: YARIS ? 0 : 2.4, bolum: seciliBolum(), sersem: 0, sure: 0, gorulen: [], sorulan: new Map(), soru: null, kapi: null, arac: YARIS ? "yaya" : kayit.arac, sonraki: 40, sKart: 1, sKutu: 6, sKapi: 18, sViraj: 3, viraj: 0, yokus: 0, sBildir: 0 });
+  durum = "kosu";
+  haritaKur(haritaSec()); surucuKur();
+  serit = 0; y = vy = egilme = 0; oyuncu.position.x = 0; soyle(" ");
+  if (kayit.arac === "ucak" && !YARIS) havalan(M("Uçakla başlıyorsun!", "You start in the air!"), 12);
   $("menu").hidden = true; $("ust").hidden = false; $("cik").hidden = false; $("basla").blur();
 }
 function temizle() {
@@ -253,16 +274,27 @@ function temizle() {
   $("soruSonuc").textContent = "";
 }
 const puan = () => Math.floor(O.puan + O.sucuk * 10);
-function bitir(carpti) {
+function bitir(carpti, tamam) {
   if (durum !== "kosu") return;
   durum = "menu"; bip(110, .5);
   const p = puan(), dogruS = O.dogru, toplamS = O.sorulan.size, yeni = p > kayit.rekor;
   if (yeni) kayit.rekor = p;
+  let yildizlar = 0;
+  if (tamam) {                                 // bitirdin + hedef doğru + hatasız
+    yildizlar = 1 + (dogruS >= hedefDogru(O.bolum)) + (dogruS > 0 && dogruS === toplamS);
+    const k = `${kayit.yol}:${O.bolum}`;
+    kayit.yildiz[k] = Math.max(kayit.yildiz[k] || 0, yildizlar);
+    const sonraki = O.bolum + 1;
+    kayit.secili[kayit.yol] = sonraki <= asamalar().length * BOLUM && bolumAcik(sonraki) ? sonraki : O.bolum;
+    [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => bip(f, .25), i * 130));
+    konfeti();
+  }
   kaydet();
   temizle();
   $("ust").hidden = true; $("cik").hidden = !!CFG.demo; VIRAJ.value.set(0, 0);
   gonder({ t: "end", score: p, right: dogruS, total: toplamS, meters: Math.floor(O.mesafe), ms: Math.floor(O.sure * 1000) });
-  menuCiz(`${carpti ? M("Çarptın! ", "Crashed! ") : ""}${p} ${M("puan", "pts")} · ${Math.floor(O.mesafe)} m · 🌭 ${O.sucuk} · ✅ ${dogruS}/${toplamS}${yeni ? M(" · Yeni rekor!", " · New record!") : ""}`);
+  O.ucus = 0; oyuncu.position.y = 0; surucuKur(kayit.arac); haritaKur(haritaSec());
+  menuCiz(`${carpti ? M("Çarptın! ", "Crashed! ") : ""}${tamam ? `${"⭐".repeat(yildizlar)} ${M("Bölüm", "Level")} ${O.bolum} ${M("tamam!", "done!")} ` : ""}${p} ${M("puan", "pts")} · ${Math.floor(O.mesafe)} m · 🌭 ${O.sucuk} · ✅ ${dogruS}/${toplamS}${yeni ? M(" · Yeni rekor!", " · New record!") : ""}`);
   if (YARIS) { $("menu").hidden = true; }
 }
 
@@ -270,6 +302,7 @@ function hareket(h) {
   if (durum !== "kosu" || O.soru) return;
   if (h === "sol" && serit > -1) serit--;
   if (h === "sag" && serit < 1) serit++;
+  if (O.ucus > 0) return;
   if (h === "yukari" && y === 0) { vy = 11.5; egilme = 0; bip(440, .12); }
   if (h === "asagi") { egilme = .7; if (y > 0) vy = -16; bip(220, .1); }
 }
@@ -318,7 +351,28 @@ function yarisGuncelle(dt) {
   if (O.sBildir <= 0) { O.sBildir = 1.5; gonder({ t: "tick", score: puan(), dist: Math.floor(O.mesafe), veh: ARACLAR.findIndex(a => a.id === O.arac), right: O.dogru }); }
 }
 
+function konfeti() {
+  for (let i = 0; i < 70; i++) {
+    const e = document.createElement("i");
+    e.style.cssText = `position:fixed;z-index:5;pointer-events:none;width:9px;height:14px;top:-20px;left:${Math.random() * 100}%;background:hsl(${Math.random() * 360} 90% 55%)`;
+    document.body.append(e);
+    e.animate([{ transform: "none" }, { transform: `translate(${Math.random() * 120 - 60}px,${innerHeight + 40}px) rotate(${Math.random() * 900}deg)` }], { duration: 1600 + Math.random() * 1400, delay: Math.random() * 400 }).onfinish = () => e.remove();
+  }
+}
+function bitisKapisi() {
+  const g = new T.Group();
+  for (const x of [-3.7, 3.7]) silindir(g, .16, .2, 5, 0xd62828, x, 2.5, 0);
+  const t = tabela(M("🏁 BİTİŞ 🏁", "🏁 FINISH 🏁"), 7.4, 1.3, "#111827"); t.position.y = 4.6; g.add(t);
+  nesne(g, "bitis", 0, 0, -(bolumBoyu(O.bolum) - O.mesafe), {});
+}
+const UCUS_Y = 4.6;
+
 function guncelle(dt) {
+  if (O.bekle > 0) {                           // 3-2-1 geri sayımı
+    const once = Math.ceil(O.bekle / .8); O.bekle -= dt; const simdi = Math.ceil(O.bekle / .8);
+    if (simdi !== once) { bip(simdi > 0 ? 500 : 1000, .15); duyur(simdi > 0 ? String(simdi) : M("BAŞLA!", "GO!"), "#b91c1c"); }
+    return;
+  }
   O.sure += dt;
   if (YARIS && O.sure >= YARIS.seconds) { bitir(false); return; }
   if (O.soru) {
@@ -351,7 +405,17 @@ function guncelle(dt) {
 
   for (const c of cizgiler) { c.position.z += d; if (c.position.z > 9) c.position.z -= 180; }
   for (const m of manzara) { m.position.z += d; if (m.position.z > 18) m.position.z -= DONGU; }
-  if (O.mesafe >= O.sonraki && !O.kapi) dalga();
+  if (bolumModu()) {
+    if (!O.bitis && bolumBoyu(O.bolum) - O.mesafe <= UZAK) { O.bitis = true; bitisKapisi(); }
+    if (O.mesafe >= bolumBoyu(O.bolum)) { bitir(false, true); return; }
+  }
+  const bitiseYakin = bolumModu() && bolumBoyu(O.bolum) - O.mesafe < UZAK;
+  if (O.mesafe >= O.sonraki && !O.kapi && !bitiseYakin) dalga();
+  if (O.ucus > 0 && (O.ucus -= dt) <= 0) {       // iniş: önündeki engeller temizlenir
+    O.ucus = 0; surucuKur();
+    engeller = engeller.filter(e => e.position.z < -35 || (scene.remove(e), false));
+    sucuklar = sucuklar.filter(m => m.position.y < 2 || (scene.remove(m), false));
+  }
 
   O.sKart -= dt; O.sKutu -= dt; O.sKapi -= dt;
   if (O.sKart <= 0 && !O.kapi) {
@@ -360,14 +424,15 @@ function guncelle(dt) {
     b.textContent = `${w[2]} ${w[0]}`; s.textContent = w[1]; $("kart").replaceChildren(b, s); $("kart").hidden = false; soyle(w[0]);
     nesne(yaziLevha([`${w[2]} ${w[0]}`, w[1]], 2.8, 1.7, "#0f3d63", "#ffffff"), "tabela", (rSoru() < .5 ? -1 : 1) * 4.6, 3, -60, {});
   }
-  if (O.sKutu <= 0 && !O.kapi) {
-    O.sKutu = 9 + rSoru() * 4;
+  if (O.sKutu <= 0 && !O.kapi && !bitiseYakin) {
+    O.sKutu = 8 + rSoru() * 3;
     nesne(kutuYap(), "kutu", ((rSoru() * 3 | 0) - 1) * SERIT, 3.1, -55, {});
     duyur(M("🎁 Sürpriz kutu geliyor: zıpla!", "🎁 Surprise box: jump!"), "#b45309");
   }
-  if (O.sKapi <= 0 && !O.kapi) { O.sKapi = 20; kapiAc(); }
+  if (O.sKapi <= 0 && !O.kapi && !bitiseYakin) { O.sKapi = bolumModu() ? 11 : 18; kapiAc(); }
 
-  vy -= 32 * dt; y = Math.max(0, y + vy * dt); if (y === 0) vy = Math.max(vy, 0);
+  if (O.ucus > 0) { y += (UCUS_Y - y) * Math.min(1, dt * 3); vy = 0; }
+  else { vy -= 32 * dt; y = Math.max(0, y + vy * dt); if (y === 0) vy = Math.max(vy, 0); }
   egilme = Math.max(0, egilme - dt);
   oyuncu.position.x += (serit * SERIT - oyuncu.position.x) * Math.min(1, dt * 14);
 
@@ -376,6 +441,7 @@ function guncelle(dt) {
     const u = n.userData;
     if (u.tur === "kutu") {
       n.rotation.y = Math.sin(performance.now() / 300) * .35;
+      n.position.y = O.ucus > 0 ? UCUS_Y + .6 : 3.1;
       if (!u.bitti && Math.abs(n.position.z) < 1.2 && Math.abs(oyuncu.position.x - n.position.x) < 1.1 && y > .5) { u.bitti = true; n.visible = false; kutuAc(); }
     } else if (u.tur === "kapi" && O.kapi && n.position.z >= 0) {
       const q = O.kapi, dogru = q.secenekler[serit + 1] === q.w; O.kapi = null; $("kapiSoru").hidden = true;
@@ -390,7 +456,7 @@ function guncelle(dt) {
     const u = e.userData;
     e.position.z += d + u.gelen * dt;
     const temas = Math.abs(e.position.z) < (u.tip === "kac" ? 1.2 : .6) && Math.abs(oyuncu.position.x - u.serit * SERIT) < 1.3;
-    if (!temas || u.gecti || (u.tip === "atla" && y > .85) || (u.tip === "egil" && egilme > 0 && y < .4)) continue;
+    if (!temas || u.gecti || O.ucus > 0 || y > 2.6 || (u.tip === "atla" && y > .85) || (u.tip === "egil" && egilme > 0 && y < .4)) continue;
     u.gecti = true;
     if (O.kalkan) { O.kalkan = 0; e.position.z = 99; duyur(M("🛡️ Kalkan seni korudu!", "🛡️ Shield saved you!"), "#7c3aed"); }
     else if (YARIS) { O.sersem = 1.5; O.puan = Math.max(0, O.puan - 150); O.seri = 0; e.position.z = 99; bip(110, .4); duyur("💥 -150", "#b91c1c"); }
@@ -399,7 +465,7 @@ function guncelle(dt) {
   for (const m of sucuklar) {
     m.position.z += d; m.rotation.y += dt * 4;
     if (O.miknatis > 0 && m.position.z > -18) m.position.x += (oyuncu.position.x - m.position.x) * Math.min(1, dt * 8);
-    if (m.visible && Math.abs(m.position.z) < 1 && Math.abs(oyuncu.position.x - m.position.x) < 1 && y < 1.6) { m.visible = false; O.sucuk++; bip(880); }
+    if (m.visible && Math.abs(m.position.z) < 1 && Math.abs(oyuncu.position.x - m.position.x) < 1 && Math.abs(y + 1 - m.position.y) < 1.6) { m.visible = false; O.sucuk++; bip(880); }
   }
   const at = n => n.position.z < 10 || (scene.remove(n), false);
   engeller = engeller.filter(at); sucuklar = sucuklar.filter(at);
@@ -410,8 +476,8 @@ function hudYaz() {
   if (durum !== "kosu") { $("skor").textContent = "🏆 " + kayit.rekor; $("manti").textContent = "✅ " + kayit.toplam; return; }
   $("skor").textContent = puan(); $("manti").textContent = "🌭 " + O.sucuk;
   const a = asamalar()[O.asamaNo];
-  $("asama").textContent = YARIS ? `⏱ ${Math.max(0, Math.ceil(YARIS.seconds - O.sure))} · ${a.label}` : `${a.label} · ${HARITALAR[haritaAd].ad}`;
-  $("seviyeCubuk").firstChild.style.width = (YARIS ? O.sure / YARIS.seconds : kayit.asamaDogru / ASAMA_HEDEF) * 100 + "%";
+  $("asama").textContent = bolumModu() ? `${M("Bölüm", "Level")} ${O.bolum} · ${a.label} · ✅ ${O.dogru}/${hedefDogru(O.bolum)}` : YARIS ? `⏱ ${Math.max(0, Math.ceil(YARIS.seconds - O.sure))} · ${a.label}` : `${a.label} · ${HARITALAR[haritaAd].ad}`;
+  $("seviyeCubuk").firstChild.style.width = (bolumModu() ? Math.min(1, O.mesafe / bolumBoyu(O.bolum)) : YARIS ? O.sure / YARIS.seconds : kayit.asamaDogru / ASAMA_HEDEF) * 100 + "%";
   $("rozet").textContent = [O.kat > 0 && `✖️3 ${Math.ceil(O.kat)}`, O.miknatis > 0 && `🧲 ${Math.ceil(O.miknatis)}`, O.kalkan && "🛡️", O.seri > 1 && `🔥${O.seri}`].filter(Boolean).join("  ");
 }
 
@@ -431,13 +497,15 @@ function menuCiz(sonuc) {
       const li = document.createElement("li"); li.textContent = `${O.sorulan.has(w) ? (O.sorulan.get(w) ? "✅" : "❌") : "•"} ${w[0]} = ${w[1]}`; li.onclick = () => soyle(w[0]); return li;
     }));
   }
-  $("basla").textContent = $("sonuc").textContent ? M("TEKRAR KOŞ", "RUN AGAIN") : M("KOŞ!", "RUN!");
+  $("basla").textContent = bolumModu() ? `${M("BÖLÜM", "LEVEL")} ${seciliBolum()} ▶` : $("sonuc").textContent ? M("TEKRAR KOŞ", "RUN AGAIN") : M("KOŞ!", "RUN!");
   $("sekmeler").replaceChildren(...[["oyna", M("Yol", "Road")], ["karakter", M("Karakter", "Runner")], ["garaj", M("Garaj", "Garage")]].map(([id, ad]) => dugme(ad, sekme === id, () => { sekme = id; menuCiz(); })));
   const ic = [];
   if (sekme === "oyna") {
+    ic.push(serit_([["bolum", M("🗺️ Bölümler", "🗺️ Levels")], ["sonsuz", M("♾️ Sonsuz koşu", "♾️ Endless")]].map(([id, ad]) => dugme(ad, kayit.mod === id, () => { kayit.mod = id; yenile(); }))));
     ic.push(serit_([["oto", M("Otomatik", "Auto")], ["meydan", "Meydan"], ["talas", "Talas"], ["erciyes", "Erciyes"]].map(([id, ad]) => dugme(ad, kayit.harita === id, () => { kayit.harita = id; yenile(); }))));
     if (Object.keys(CFG.paths).length > 1) ic.push(yazi(M("İlerleme yolu", "Path")), serit_([["seviye", M("Seviye (A1 → IELTS)", "Levels (A1 → IELTS)")], ["sinif", M("Sınıflar", "School years")]].map(([id, ad]) => dugme(ad, kayit.yol === id, () => { kayit.yol = id; kayit.asamaDogru = 0; yenile(); }))));
-    ic.push(yazi(M(`Başlangıç seviyesi (${ASAMA_HEDEF} doğruda bir üst seviye)`, `Start level (${ASAMA_HEDEF} correct to level up)`)), serit_(asamalar().map((a, i) => {
+    if (kayit.mod === "bolum") ic.push(...bolumHaritasi());
+    else ic.push(yazi(M(`Başlangıç seviyesi (${ASAMA_HEDEF} doğruda bir üst seviye)`, `Start level (${ASAMA_HEDEF} correct to level up)`)), serit_(asamalar().map((a, i) => {
       const kilit = !!a.locked;
       return dugme((kilit ? "🔒 " : "") + a.label, i === asamaNo(), () => { if (kilit) return gonder({ t: "buy" }); kayit.asama[kayit.yol] = i; kayit.asamaDogru = 0; yenile(); }, kilit);
     })));
@@ -459,6 +527,23 @@ function menuCiz(sonuc) {
   }
   $("icerik").replaceChildren(...ic);
 }
+// seçili kelime seviyesinin 5 bölümü ve seviye şeridi
+function bolumHaritasi() {
+  const sec = seciliBolum(), asama = bolumAsama(sec);
+  const seviyeler = serit_(asamalar().map((a, i) => dugme((a.locked ? "🔒 " : "") + a.label, i === asama, () => {
+    if (a.locked) return gonder({ t: "buy" });
+    kayit.secili[kayit.yol] = i * BOLUM + 1; yenile();
+  }, a.locked)));
+  const harita = document.createElement("div"); harita.id = "bolumler";
+  for (let i = 1; i <= BOLUM; i++) {
+    const n = asama * BOLUM + i, b = document.createElement("button");
+    b.className = "bolum" + (n === sec ? " sec" : ""); b.disabled = !bolumAcik(n);
+    b.innerHTML = `<b>${bolumAcik(n) ? n : "🔒"}</b><small>${"★".repeat(yildiz(n))}${"☆".repeat(3 - yildiz(n))}</small>`;
+    b.onclick = () => { kayit.secili[kayit.yol] = n; yenile(); };
+    harita.append(b);
+  }
+  return [seviyeler, harita, yazi(M(`Bölüm ${sec}: ${bolumBoyu(sec)} m koş, ⭐⭐ için ${hedefDogru(sec)} doğru, ⭐⭐⭐ için hatasız.`, `Level ${sec}: run ${bolumBoyu(sec)} m. 2★: ${hedefDogru(sec)} correct. 3★: no mistakes.`))];
+}
 function yenile() { haritaKur(haritaSec()); O.arac = null; surucuKur(kayit.arac); kaydet(); menuCiz(); }
 
 $("basla").onclick = basla;
@@ -477,7 +562,7 @@ let once = 0;
 renderer.setAnimationLoop(t => {
   const dt = Math.min((t - once) / 1000, .05); once = t;
   if (durum === "kosu") guncelle(dt);
-  const kosuyor = durum === "kosu" && !O.soru;
+  const kosuyor = durum === "kosu" && !O.soru && !(O.bekle > 0);
   oyuncu.position.y = y + (kosuyor && y === 0 && egilme === 0 && O.arac === "yaya" ? Math.abs(Math.cos(adim)) * .08 : 0);
   oyuncu.scale.y = egilme > 0 ? .55 : 1;
   oyuncu.rotation.z = durum === "kosu" ? (serit * SERIT - oyuncu.position.x) * -.07 : 0;
@@ -486,7 +571,7 @@ renderer.setAnimationLoop(t => {
     if (kosuyor) surucu.canlandir(adim, y > 0);
     oyuncu.rotation.y = 0;
     const uzak = O.arac === "yaya" ? 0 : .8;
-    camera.position.set(oyuncu.position.x * .45, 4.4 + uzak * .3, 7 + uzak); camera.lookAt(camera.position.x, 1.7, -8);
+    camera.position.set(oyuncu.position.x * .45, 4.4 + uzak * .3 + y * .65, 7 + uzak + (O.ucus > 0 ? 1.5 : 0)); camera.lookAt(camera.position.x, 1.7 + y * .55, -8);
   } else {                                 // menüde seçilen karakter/araç önden döner
     oyuncu.position.x = 0; oyuncu.rotation.y = Math.PI + Math.sin(t / 1400) * .9;
     camera.position.set(0, 2.3, 6.6); camera.lookAt(0, -.75, 0);

@@ -8,7 +8,7 @@
 - Widget: koyu cam / renkli / şeffaf, oklu, bildirimden bağımsız seviye seçimi (Pro)
 
 ## Kelime Koşusu
-- Öğren → 🏃 Kelime Koşusu: 3D koşu oyunu (Meydan, Talas, Erciyes), araç kazanma, 4 haneli kodla yarış (mevcut oda sistemi).
+- Öğren → 🏃 Kelime Koşusu: 3D koşu oyunu (Meydan, Talas, Erciyes), yıldızlı bölümler ve sonsuz koşu, araç kazanma, uçuş, 4 haneli kodla yarış (mevcut oda sistemi).
 - Oyunun kaynağı `kosu/`; uygulamaya gömülen `src/kosu/html.ts` üretilir: **`kosu/` değişince `node kosu/derle.js` çalıştır**.
 - `react-native-webview` yerel modül olduğu için yeni bir APK/AAB derlemesi gerekir.
 

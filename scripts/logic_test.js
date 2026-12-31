@@ -52,6 +52,30 @@ const { WordWidget } = load(ROOT + '/src/widget/WordWidget.tsx');
   ent.setProFlag(true);
 }
 
+// ---- Koşu yarış odası: oda kurma, katılma ve sıralama (sahte sunucu)
+const kosuOdasi = async () => {
+  const room = load(ROOT + '/src/room.ts');
+  const db = {};
+  const realFetch = global.fetch;
+  global.fetch = async (url, o = {}) => {
+    const keys = url.split('/rooms/')[1].replace('.json', '').split('/');
+    const last = keys.pop();
+    const parent = keys.reduce((n, k) => (n[k] ??= {}), db);
+    const body = o.body && JSON.parse(o.body, (_, v) => (v && v['.sv'] ? Date.now() : v));
+    if (o.method === 'PUT') parent[last] = body;
+    if (o.method === 'PATCH') parent[last] = { ...parent[last], ...body };
+    return { ok: true, json: async () => JSON.parse(JSON.stringify(parent[last] ?? null)) };
+  };
+  const code = await room.createRoom({ g: 'run', s: 5, l: 'A1', f: 'en', c: 'tr', x: '90', n: '', v: 1 }, 'a', 'Ali');
+  await room.joinRoom(code, 'b', 'Veli', 1);
+  await room.updatePlayer(code, 'a', { d: 1, s: 900, m: '410|3' });
+  await room.updatePlayer(code, 'b', { d: 1, s: 1200, m: '500|7' });
+  const r = await room.getRoom(code);
+  ok(r.g === 'run' && r.p.a.k !== r.p.b.k, 'koşu odası: iki oyuncu farklı renk alır');
+  ok(room.standings(r)[0][0] === 'b', 'koşu odası: yüksek puan önde');
+  global.fetch = realFetch;
+};
+
 // ---- yönetici kodu
 ok(adm.checkAdminCode('yanlis') === false && adm.checkAdminCode('') === false && adm.checkAdminCode('KW-AAAAAAAA') === false, 'yanlış yönetici kodu reddedilir');
 ok(adm.hashCode('abc') === adm.hashCode(' ABC '), 'kod büyük/küçük harf ve boşluktan etkilenmez');
@@ -549,6 +573,7 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(tb.tabooLeft(s, false) === 0 && tb.tabooLeft(await tb.grantTabooExtra(), false) === 3, 'yasak kelime: günde 3 maç, reklam +3');
   }
 
+  await kosuOdasi();
   console.log(`\nmantık testleri: ${passes} geçti, ${fails} kaldı`);
   process.exit(fails ? 1 : 0);
 })();

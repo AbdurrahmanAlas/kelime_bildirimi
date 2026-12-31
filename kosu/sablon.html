@@ -39,9 +39,14 @@
   .nokta.sec{border-color:#fff;transform:scale(1.18)}
   .satir{font-size:13px;opacity:.9;margin:8px 0 4px;font-weight:700}
   select{font-size:15px;padding:6px 8px;border-radius:10px;border:0}
-  #basla{margin-top:12px;width:100%;border:0;border-radius:16px;background:linear-gradient(90deg,#ef4444,#f59e0b);color:#fff;font-size:22px;font-weight:900;padding:14px;box-shadow:0 6px 0 #7f1d1d}
+  #basla{position:sticky;bottom:0;z-index:1;margin-top:12px;width:100%;border:0;border-radius:16px;background:linear-gradient(90deg,#ef4444,#f59e0b);color:#fff;font-size:22px;font-weight:900;padding:14px;box-shadow:0 6px 0 #7f1d1d}
   #ozet{list-style:none;padding:0;margin:6px 0;font-size:14px;columns:2;text-align:left}
   #yarisBtn{margin-top:14px;width:100%;background:#7c3aed}
+  #bolumler{display:flex;justify-content:center;gap:9px;margin:10px 0 4px}
+  .bolum{width:56px;height:60px;border-radius:18px;border:3px solid #ffffff66;background:linear-gradient(#38bdf8,#1d4ed8);color:#fff;box-shadow:0 5px 0 #0b2a5e;padding:0}
+  .bolum b{display:block;font-size:20px}.bolum small{color:#fde047;font-size:12px}
+  .bolum.sec{background:linear-gradient(#fbbf24,#ea580c);border-color:#fff;transform:translateY(-4px)}
+  .bolum:disabled{filter:grayscale(1);opacity:.55}
   #cik{position:fixed;top:calc(8px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:4;border:0;border-radius:12px;background:#0007;color:#fff;font-size:16px;padding:4px 14px}
 </style>
 </head>

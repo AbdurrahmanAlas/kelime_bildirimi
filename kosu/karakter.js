@@ -78,6 +78,7 @@ const ARACLAR = [
   { id: "sehir", ad: "Şehir arabası", en: "City car", gerek: 90, hiz: 1.2, emoji: "🚗" },
   { id: "spor", ad: "Spor araba", en: "Sports car", gerek: 150, hiz: 1.27, emoji: "🏎️" },
   { id: "super", ad: "Süper araba", en: "Supercar", gerek: 250, hiz: 1.35, emoji: "🚀" },
+  { id: "ucak", ad: "Uçak", en: "Plane", gerek: 400, hiz: 1.45, emoji: "✈️" },
 ];
 const RENKLER = [0xd11f2f, 0x1565d8, 0xf5b700, 0x10a37f, 0x7c3aed, 0x111317, 0xf4f6f8, 0xf26522];
 
@@ -163,7 +164,27 @@ function arabaYap(tur, renk) {
   }
   return { g, tekerler };
 }
+function ucakYap(renk) {
+  const g = new T.Group(), govde = arabaBoyasi(renk), beyaz = arabaBoyasi(0xf4f6f8);
+  kapsul(g, .42, 2.1, govde, 0, .9, 0).rotation.x = Math.PI / 2;
+  kapsul(g, .3, .5, new T.MeshPhysicalMaterial({ color: 0x0b1622, roughness: .05, metalness: .7, clearcoat: 1 }), 0, 1.2, -.45).rotation.x = Math.PI / 2;
+  const kanat = (ad, aciklik, kok, uc, y, z, m) => parca(g, geo(ad, () => {
+    const s = new T.Shape([[-aciklik, uc], [-aciklik, 0], [0, -kok / 2], [aciklik, 0], [aciklik, uc], [0, kok / 2]].map(([a, b]) => new T.Vector2(a, b)));
+    const e = new T.ExtrudeGeometry(s, { depth: .05, bevelEnabled: true, bevelSize: .04, bevelThickness: .04, bevelSegments: 3 });
+    e.rotateX(Math.PI / 2); return e;
+  }), m, 0, y, z);
+  kanat("anaKanat", 2.3, 1.0, .35, .85, .05, beyaz);
+  kanat("kuyrukKanat", .95, .55, .22, 1.0, 1.3, beyaz);
+  kutu(g, .08, .75, .5, govde, 0, 1.55, 1.35).rotation.x = .35;
+  for (const x of [-1.1, 1.1]) { kapsul(g, .16, .35, govde, x, .62, -.1).rotation.x = Math.PI / 2; kure(g, .08, krom(), x, .62, -.5); }
+  const pervaneler = [-1.1, 1.1].map(x => {
+    const p = new T.Group(); p.position.set(x, .62, -.56); g.add(p);
+    kutu(p, .9, .07, .02, siyah(), 0, 0, 0); kutu(p, .07, .9, .02, siyah(), 0, 0, 0); return p;
+  });
+  return { g, tekerler: [], pervaneler };
+}
 function aracYap(id, renk) {
+  if (id === "ucak") return { ...ucakYap(renk), otur: "ic" };
   if (id === "sehir" || id === "spor" || id === "super") return { ...arabaYap(id, renk), otur: "ic" };
   const g = new T.Group(), tekerler = [], govdeMat = boya(renk, .3, .15);
   const boru = (a, b, r = .045, m = govdeMat) => {
@@ -210,6 +231,7 @@ function surucuYap(karakterId, aracId, renk) {
     canlandir(adim, havada) {
       const s = Math.sin(adim);
       if (arac) arac.tekerler.forEach(t => t.rotation.x = -adim * .9);
+      arac?.pervaneler?.forEach(p => p.rotation.z = performance.now() / 25);
       insan.bacaklar.forEach((b, i) => {
         const f = i ? -s : s;
         if (durus === "sele") { b.kok.rotation.x = 1.25 + (aracId === "bisiklet" ? f * .35 : 0); b.eklem.rotation.x = -1.35 - (aracId === "bisiklet" ? f * .3 : 0); }
