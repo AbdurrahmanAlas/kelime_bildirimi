@@ -4,19 +4,25 @@ import { freshFirst, markSeen } from './recent';
 
 // "Yasak Kelime": anlatan kişi, karttaki yasak sözleri kullanmadan kelimeyi takımına anlattırır. Tek telefon, iki takım.
 export type TLang = 'tr' | 'en';
-type Raw = [string, string, string[], string[]]; // en, tr, Türkçe yasaklar, İngilizce yasaklar
+type Raw = [string, string, string[], string[], Diff]; // en, tr, Türkçe yasaklar, İngilizce yasaklar, zorluk
+export type Diff = 1 | 2 | 3; // kolay, orta, zor
+export const cardCount = (diff: Diff | 0) => (diff ? CARDS.filter((c) => c[4] === diff).length : CARDS.length);
 export const CARDS = data as unknown as Raw[];
 export type TabooCard = { word: string; banned: string[] };
 
 /** wordLang: büyük yazılan kelimenin dili · banLang: yasak sözlerin dili. */
-export const cardOf = (c: Raw, wordLang: TLang, banLang: TLang): TabooCard => ({
-  word: wordLang === 'tr' ? c[1] : c[0],
+export const cardOf = (c: Raw, wordLang: TLang, banLang: TLang): TabooCard => {
+  const word = wordLang === 'tr' ? c[1] : c[0];
+  const list = banLang === 'tr' ? c[2] : c[3];
   // Kelime ile yasaklar farklı dildeyse, kelimenin o dildeki karşılığı da yasaktır
-  banned: wordLang === banLang ? (banLang === 'tr' ? c[2] : c[3]) : [banLang === 'tr' ? c[1] : c[0], ...(banLang === 'tr' ? c[2] : c[3])],
-});
+  const all = wordLang === banLang ? list : [banLang === 'tr' ? c[1] : c[0], ...list];
+  // İki dilde aynı yazılan kelimeler (pizza gibi) kendi yasak listesine girmez
+  return { word, banned: [...new Set(all)].filter((b) => b.toLowerCase() !== word.toLowerCase()) };
+};
 
-export function shuffledDeck(rnd: () => number = Math.random): number[] {
-  const a = CARDS.map((_, i) => i);
+/** diff = 0: karışık (tüm kartlar). */
+export function shuffledDeck(diff: Diff | 0 = 0, rnd: () => number = Math.random): number[] {
+  const a = CARDS.map((_, i) => i).filter((i) => !diff || CARDS[i][4] === diff);
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return rnd === Math.random ? freshFirst(a, tabooKey) : a;
 }
@@ -24,10 +30,10 @@ const tabooKey = (i: number) => 't:' + CARDS[i][0];
 /** Ekranda açılan kart: sonraki maçlarda en sona kalır. */
 export const seenCard = (i: number) => markSeen([tabooKey(i)]);
 
-export const PASS_LIMIT = 3;
+export const PASS_LIMIT = 3; // varsayılan pas hakkı
 export type Mark = 'ok' | 'ban' | 'pass';
-/** Bildi +1, yasak söz −1, pas 0. */
-export const turnScore = (marks: Mark[]): number => marks.reduce((n, m) => n + (m === 'ok' ? 1 : m === 'ban' ? -1 : 0), 0);
+/** Bildi +1, yasak söz −ceza (varsayılan 1), pas 0. */
+export const turnScore = (marks: Mark[], penalty = 1): number => marks.reduce((n, m) => n + (m === 'ok' ? 1 : m === 'ban' ? -penalty : 0), 0);
 
 export const TABOO_FREE_PER_DAY = 3;
 const KEY = 'taboo.v1';

@@ -707,5 +707,16 @@
 "Telefonun dili": "Phone language",
 "Kolay": "Easy",
 "Zor": "Hard",
-"doğru": "correct"
+"doğru": "correct",
+"🎲 Karışık": "🎲 Mixed",
+"Pas hakkı": "Skips",
+"Yasak sözü söyleyince ceza": "Penalty for saying a taboo word",
+"−{0} puan": "−{0} points",
+"• Bildi: +1 puan · Yasak sözü söyleyen ceza yer: zil çalar, puan gider.": "• Got it: +1 point · Say a taboo word and the buzzer sounds and you lose points.",
+"YASAK!": "TABOO!",
+"Oyun ayarları": "Game settings",
+"Tur süresi": "Turn time",
+"Takım başına tur": "Turns per team",
+"Yasak cezası": "Taboo penalty",
+"{0} puan": "{0} points"
 }

@@ -527,8 +527,9 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     const tb = load(ROOT + '/src/taboo.ts');
     ok(tb.CARDS.length > 500 && new Set(tb.CARDS.map((c) => c[0])).size === tb.CARDS.length, `yasak kelime: ${tb.CARDS.length} tekrarsız kart`);
     const all = tb.CARDS.flatMap((c) => ['tr', 'en'].flatMap((w) => ['tr', 'en'].map((b) => tb.cardOf(c, w, b))));
-    ok(all.every((k) => k.word && k.banned.length >= 3 && new Set(k.banned).size === k.banned.length), 'yasak kelime: her kartta en az 3 farklı yasak söz');
-    ok(tb.turnScore(['ok', 'ok', 'ban', 'pass']) === 1, 'yasak kelime: puan');
+    ok(all.every((k) => k.word && k.banned.length >= 5 && new Set(k.banned).size === k.banned.length && !k.banned.includes(k.word)), 'yasak kelime: her kartta en az 5 farklı yasak söz');
+    ok(tb.turnScore(['ok', 'ok', 'ban', 'pass']) === 1 && tb.turnScore(['ok', 'ban'], 3) === -2, 'yasak kelime: puan ve ceza');
+    ok([1, 2, 3].every((d) => tb.shuffledDeck(d).length === tb.cardCount(d) && tb.cardCount(d) > 150 && tb.shuffledDeck(d).every((i) => tb.CARDS[i][4] === d)) && tb.cardCount(0) === tb.CARDS.length && tb.CARDS.length >= 1000, `yasak kelime: zorluk seviyeleri (${[1, 2, 3].map(tb.cardCount)})`);
     let s = await tb.startTabooMatch(); s = await tb.startTabooMatch(); s = await tb.startTabooMatch();
     ok(tb.tabooLeft(s, false) === 0 && tb.tabooLeft(await tb.grantTabooExtra(), false) === 3, 'yasak kelime: günde 3 maç, reklam +3');
   }
