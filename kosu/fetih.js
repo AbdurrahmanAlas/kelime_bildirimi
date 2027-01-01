@@ -266,9 +266,8 @@ function gumburtu() {
 }
 
 const fetihte = () => haritaAd === "fetih";
-// her karede: kumaş, alev, asker ve tören
+// her karede: kumaş, alev, yürüyenler ve tören
 function fetihCanlandir(ms, dt) {
-  if (!fetihte()) return;
   const s = ms / 1000;
   for (const k of kumaslar) {
     const p = k.g.attributes.position;
@@ -279,7 +278,7 @@ function fetihCanlandir(ms, dt) {
     p.needsUpdate = true; k.g.computeVertexNormals();
   }
   alevler1453.forEach((a, i) => { a.scale.set(1 + Math.sin(s * 17 + i) * .18, 1 + Math.sin(s * 23 + i * 2) * .3, 1); a.rotation.z = Math.sin(s * 9 + i) * .12; });
-  atesIsik.forEach((l, i) => l.intensity = 26 + Math.sin(s * 19 + i * 3) * 6 + Math.random() * 4);
+  if (fetihte()) atesIsik.forEach((l, i) => l.intensity = 26 + Math.sin(s * 19 + i * 3) * 6 + Math.random() * 4);
   askerler.forEach((a, i) => a.s.canlandir(s * 5 + i * 1.3, false));
   if (toren?.kapi.parent) {
     if (toren.t < 0 && toren.kapi.position.z > -42) toren.t = 0;

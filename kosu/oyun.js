@@ -364,8 +364,10 @@ function basla() {
   Object.assign(O, { asamaNo: asamaNo(), puan: 0, mesafe: 0, sucuk: 0, dogru: 0, seri: 0, kat: 0, miknatis: 0, kalkan: 0, ucus: 0, kat_: 1, koruma: 0, turbo: 0, enerji: 0, zemin: 0, dolu: [0, 0, 0], platformSonra: 120, bitis: false, bekle: YARIS ? 0 : 2.4, bolum: seciliBolum(), sersem: 0, sure: 0, gorulen: [], sorulan: new Map(), soru: null, kapi: null, arac: YARIS ? "yaya" : kayit.arac, sonraki: 40, sKart: 1, sKutu: 6, sKapi: 18, sViraj: 3, viraj: 0, yokus: 0, sBildir: 0 });
   durum = "kosu";
   haritaKur(haritaSec()); surucuKur();
-  O.giris = fetihte() && !YARIS ? GIRIS : 0;
-  if (O.giris) { geceAyari(1); duyur(M("29 Mayıs 1453 · Gemiler karadan yürüyor", "1453 · Ships over land"), "#7f1d1d"); }
+  O.girisSure = fetihte() ? GIRIS : 3;
+  O.giris = YARIS ? 0 : O.girisSure;
+  if (O.giris && fetihte()) { geceAyari(1); duyur(M("29 Mayıs 1453 · Gemiler karadan yürüyor", "1453 · Ships over land"), "#7f1d1d"); }
+  else if (O.giris) duyur("📍 " + HARITALAR[haritaAd].ad, "#14233a");
   serit = 0; y = vy = egilme = 0; oyuncu.position.x = 0; soyle(" ");
   if (ucarMi(kayit.arac) && !YARIS) havalan(M("Uçuş başlıyor!", "Take off!"), Infinity);
   $("menu").hidden = true; $("ust").hidden = false; $("cik").hidden = false; $("basla").blur();
@@ -482,7 +484,7 @@ function gezGuncelle(dt) {
   }
 }
 
-addEventListener("pointerdown", () => { if (durum === "kosu" && O.giris > 0 && O.giris < GIRIS - .5) O.giris = .001; });
+addEventListener("pointerdown", () => { if (durum === "kosu" && O.giris > 0 && O.giris < O.girisSure - .5) O.giris = .001; });
 
 function hareket(h) {
   if (durum !== "kosu" || O.soru) return;
@@ -582,7 +584,7 @@ function guncelle(dt) {
   if (O.giris > 0) {
     O.giris = Math.max(0, O.giris - dt);
     for (const m of manzara) { m.position.z += 5 * dt; if (m.position.z > 18) m.position.z -= DONGU; }
-    if (!O.giris) geceAyari(0);
+    if (!O.giris && fetihte()) geceAyari(0);
     return;
   }
   if (O.bekle > 0) {                           // 3-2-1 geri sayımı
@@ -820,6 +822,8 @@ renderer.setAnimationLoop(t => {
   else if (durum === "gez") gezGuncelle(dt);
   selaleDoku.offset.y = t / 900 % 1;
   fetihCanlandir(t, dt);
+  atmosferCanlandir(t, dt, durum === "kosu" ? nesneler.find(n => n.userData.tur === "bitis")?.position : null);
+  if (durum !== "menu") kaliteAyarla(dt);
   const kosuyor = durum === "kosu" && !O.soru && !(O.bekle > 0);
   oyuncu.position.y = y + (kosuyor && y === 0 && egilme === 0 && O.arac === "yaya" ? Math.abs(Math.cos(adim)) * .08 : 0);
   oyuncu.scale.y = egilme > 0 ? .55 : 1;
@@ -838,9 +842,9 @@ renderer.setAnimationLoop(t => {
     camera.position.set(oyuncu.position.x * .45, 4.4 + uzak * .45 + y * .65, 7 + uzak);
     const bak = vek(camera.position.x, 1.7 + y * .55, -8);
     if (O.giris > 0) {
-      const a = (O.giris / GIRIS) ** 1.5;
-      camera.position.lerp(vek(Math.sin(O.giris) * 7, 34, 24), a); bak.lerp(vek(0, 0, -55), a);
-    } else if (fetihte()) { camera.position.x += Math.sin(t / 2300) * .25; camera.position.y += Math.sin(t / 1700) * .15; }   // kamera hiç durmaz
+      const a = (O.giris / O.girisSure) ** 1.5;
+      camera.position.lerp(vek(Math.sin(O.giris) * 7, fetihte() ? 34 : 20, 24), a); bak.lerp(vek(0, 0, -55), a);
+    } else { camera.position.x += Math.sin(t / 2300) * .25; camera.position.y += Math.sin(t / 1700) * .15; }   // kamera hiç durmaz
     camera.lookAt(bak);
   } else if (durum === "gez") {
     camera.position.set(oyuncu.position.x, 8.5, oyuncu.position.z + 10.5); camera.lookAt(oyuncu.position.x, 1.2, oyuncu.position.z - 2);

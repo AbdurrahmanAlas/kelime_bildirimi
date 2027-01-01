@@ -21,15 +21,15 @@ function insanYap(k) {
   kapsul(govde, .23, .12, alt, 0, 1.02, 0).scale.set(1.15, .75, .8);
   silindir(govde, .085, .1, .18, ten, 0, 1.92, 0);
   silindir(govde, .26, .27, .07, boya(0x1b1b1b, .4), 0, 1.08, 0, 24).scale.z = .68;
-  const bas = new T.Group(); bas.position.y = 2.24; bas.scale.setScalar(1.2); govde.add(bas);
+  const bas = new T.Group(); bas.position.y = 2.18; bas.scale.setScalar(.98); govde.add(bas);
   kure(bas, .17, ten, 0, -.085, -.045).scale.set(1.05, .85, 1.05);       // çene
   kure(bas, .24, ten, 0, 0, 0).scale.set(.98, 1.08, .96);
   const iris = boya(k.goz || 0x3b2414, .15), isik = new T.MeshBasicMaterial({ color: 0xffffff });
   for (const x of [-.085, .085]) {                                        // büyük, parlak gözler
-    kure(bas, .052, boya(0xfaf7f2, .2), x, .015, -.195).scale.set(1, 1.15, .65);
-    kure(bas, .031, iris, x * .96, .01, -.224).scale.set(1, 1.1, .6);
-    kure(bas, .016, boya(0x0b0b0b, .1), x * .95, .01, -.24).scale.z = .5;
-    kure(bas, .008, isik, x * .95 + .012, .024, -.246);
+    kure(bas, .04, boya(0xf3eee6, .25), x, .015, -.2).scale.set(1.1, .85, .65);
+    kure(bas, .022, iris, x * .96, .012, -.22).scale.z = .6;
+    kure(bas, .011, boya(0x0b0b0b, .1), x * .95, .012, -.232).scale.z = .5;
+    kure(bas, .005, isik, x * .95 + .008, .022, -.237);
     kapsul(bas, .014, .075, sac, x * 1.05, .1, -.218).rotation.z = Math.PI / 2 + (x < 0 ? .14 : -.14);
     kure(bas, .035, boya(0xe58f7c, .8), x * 1.75, -.07, -.185).scale.set(1, .6, .4);   // yanak
   }

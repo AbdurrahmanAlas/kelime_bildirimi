@@ -64,7 +64,7 @@ const kenar = new T.DirectionalLight(0x9fd0ff, 1.1); kenar.position.set(-8, 6, -
 scene.add(yari, gunes, gunes.target, kenar);
 
 const malzemeler = {}, geolar = {};
-const mat = r => r.isMaterial ? r : malzemeler[r] || (malzemeler[r] = new T.MeshLambertMaterial({ color: r }));
+const mat = r => r.isMaterial ? r : malzemeler[r] || (malzemeler[r] = new T.MeshStandardMaterial({ color: r, roughness: .78, envMapIntensity: .35 }));
 const geo = (ad, yap) => geolar[ad] || (geolar[ad] = yap());
 function parca(grup, g, renk, x = 0, y = 0, z = 0) {
   const m = new T.Mesh(g, mat(renk)); m.position.set(x, y, z);
@@ -76,7 +76,7 @@ const kure = (g, yc, r, x, y, z) => parca(g, geo(`y${yc}`, () => new T.SphereGeo
 const kapsul = (g, yc, boy, r, x, y, z) => parca(g, geo(`p${yc},${boy}`, () => new T.CapsuleGeometry(yc, boy, 6, 12)), r, x, y, z);
 const koni = (g, yc, h, r, x, y, z, n = 16) => parca(g, geo(`c${yc},${h},${n}`, () => new T.ConeGeometry(yc, h, n)), r, x, y, z);
 const kubbe = (g, yc, r, x, y, z) => parca(g, geo(`d${yc}`, () => new T.SphereGeometry(yc, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2)), r, x, y, z);
-const kaplama = d => new T.MeshLambertMaterial({ map: d });
+const kaplama = d => new T.MeshStandardMaterial({ map: d, roughness: .85, envMapIntensity: .3 });
 
 // kesme taş, parke ve dükkân dokuları
 function tasDoku(renk, derz, rx, ry) {
@@ -488,7 +488,7 @@ function serit3(g, w, h, d, renk, x, y, z) {
   return parca(g, geo(`u${w},${h},${d}`, () => new T.BoxGeometry(w, h, d, 1, 1, 90)), renk, x, y, z);
 }
 const yol = new T.Group(); scene.add(yol);
-const zeminMat = { cim: new T.MeshLambertMaterial(), yol: new T.MeshLambertMaterial(), kaldirim: new T.MeshLambertMaterial() };
+const zeminMat = Object.fromEntries(["cim", "yol", "kaldirim"].map(k => [k, new T.MeshStandardMaterial({ roughness: k === "yol" ? .72 : .92, envMapIntensity: .3 })]));
 serit3(yol, 7.6, .2, 260, zeminMat.yol, 0, -.1, -110);
 for (const x of [-7.8, 7.8]) serit3(yol, 8, .2, 260, zeminMat.kaldirim, x, -.08, -110);
 for (const x of [-60, 60]) serit3(yol, 100, .2, 300, zeminMat.cim, x, -.3, -120);
@@ -523,7 +523,7 @@ function haritaKur(ad) {
   zeminMat.cim.color.set(h.cim);
   zeminMat.yol.map?.dispose(); zeminMat.yol.map = parkeDoku(h.yol); zeminMat.yol.needsUpdate = true;
   zeminMat.kaldirim.map?.dispose(); zeminMat.kaldirim.map = karoDoku(...h.kaldirim); zeminMat.kaldirim.needsUpdate = true;
-  fetihKur(!!h.fetih);
+  fetihKur(!!h.fetih); karKur(false); ufuk.visible = !!h.fetih; minareler.visible = false;
   if (h.fetih) { scene.fog = new T.Fog(h.sis, 45, 230); gunes.intensity = 2; fetihDiz(); return; }
   const sira = h.sira(), yakin = h.yakin();
   for (let i = 0; i < 16; i++) {
@@ -532,6 +532,7 @@ function haritaKur(ad) {
     kenaraKoy(yapi(sira[(i + 3) % 10]), 10.5, z - 3);
     for (const x of [-5.3, 5.3]) kenaraKoy(yapi(yakin[i % 2]), x, z - 7);
   }
+  zeminKabart(); atmosferDiz(ad);
 }
 yol.traverse(o => o.frustumCulled = false);
 // vapurdayken yol suya döner
