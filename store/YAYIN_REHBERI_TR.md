@@ -33,7 +33,7 @@ Ana mağaza girişi → metinleri `store/LISTING_TR.md` dosyasından yapıştır
 - Simge: `store/play-icon-512.png`
 - Özellik grafiği: `store/feature-graphic-1024x500.png`
 - Telefon ekran görüntüleri: **SENİN:** kurulu uygulamadan 2-8 tane al (aşağıdaki liste).
-- Kategori: Eğitim. İletişim e-postası: `yazilimci.alas@gmail.com`.
+- Kategori: Eğitim. İletişim e-postası: `kocluk.egitim3@gmail.com`.
 
 ### Ekran görüntüsü listesi
 1. Bugün ekranı (büyük kelime kartı)

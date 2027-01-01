@@ -23,7 +23,7 @@ Kelime Pop, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 • Tüm ayarlarınız (dil, sıklık, görünüm) yalnızca telefonunuzda saklanır.
 • Uygulama içinde Google AdMob reklamları gösterilebilir. AdMob, reklam göstermek için cihazınızın reklam kimliğini ve sınırlı cihaz bilgisini kullanabilir. Tek seferlik satın alma ile reklamlar kapatılabilir. Satın alma işlemi Google Play üzerinden yapılır.
 • Avrupa Ekonomik Alanı'ndaki kullanıcılara reklam izni penceresi gösterilir.
-• İletişim: yazilimci.alas@gmail.com
+• İletişim: kocluk.egitim3@gmail.com
 • Uygulama hesap oluşturmanızı veya giriş yapmanızı istemez.
 • Kelime listesi uygulamanın içindedir, internet bağlantısı gerekmez.
 • Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
@@ -200,8 +200,8 @@ export function More({ st, t, update, pro, granted, count, onTest, prices, onBuy
         )}
         <Text style={s.small}>{L('{0} kelime · 6 dil (Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Arapça)', WORDS.length)}</Text>
         <Text style={s.small}>{L('Kelimeler bildirim ve widget ile gün içinde sana gelir. İnternet gerekmez, hesap gerekmez.')}</Text>
-        <Pressable onPress={() => Linking.openURL('mailto:yazilimci.alas@gmail.com')}>
-          <Text style={[s.small, { color: t.accent, fontWeight: '700' }]}>{L('İletişim: yazilimci.alas@gmail.com')}</Text>
+        <Pressable onPress={() => Linking.openURL('mailto:kocluk.egitim3@gmail.com')}>
+          <Text style={[s.small, { color: t.accent, fontWeight: '700' }]}>{L('İletişim: kocluk.egitim3@gmail.com')}</Text>
         </Pressable>
       </Card>
 

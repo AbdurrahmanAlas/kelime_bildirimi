@@ -15,6 +15,6 @@ Kelime Pop, kişisel verilerinizi kendisi toplamaz veya saklamaz.
 - Bildirim izni yalnızca size kelime bildirimleri göstermek için kullanılır.
 - Uygulamayı sildiğinizde tüm ayarlar telefonunuzdan silinir.
 
-İletişim: yazilimci.alas@gmail.com
+İletişim: kocluk.egitim3@gmail.com
 
 
