@@ -469,6 +469,8 @@ const HARITALAR = {
     sira: () => [saz, flamingo, saz, kayik, saz, flamingo, saz, saz, kayik, reklam], yakin: () => [saz, lamba] },
   istanbul: { kisa: "İstanbul", ad: "İstanbul Koşusu", gok: ["#3564b0", "#b9cdf0", "#ffd1b3"], sis: 0xd9d3e6, cim: 0x1f6f9e, yol: "#6f6a72", kaldirim: ["#d8cfc4", "#b9aea3"], isik: 0xffd9b0, dagYok: true,
     sira: () => [yali, cami, yali, galata, yali, cami, yali, kayik, yali, reklam], yakin: () => [agac, lamba] },
+  fetih: { kisa: "1453 Fetih", ad: "1453: Gemiler Karadan", gok: ["#27365f", "#b97f6a", "#f3c58a"], sis: 0xbd9a86, cim: 0x3f3020, yol: "#4a3523", kaldirim: ["#4a3523", "#4a3523"], isik: 0xffc27a, dagYok: true, fetih: true,
+    sira: () => [], yakin: () => [] },
   gece: { kisa: "Gece", ad: "Gece Koşusu", gok: ["#050a1f", "#121d45", "#37305f"], sis: 0x241f45, cim: 0x1d2b30, yol: "#4a4a5c", kaldirim: ["#55506a", "#474260"], isik: 0x9fb4ff, karanlik: true,
     sira: () => [apartman, cami, sucukcu, saatKulesi, apartman, sur, kumbet, apartman, sucukcu, reklam], yakin: () => [lamba, agac] },
 };
@@ -490,8 +492,9 @@ const zeminMat = { cim: new T.MeshLambertMaterial(), yol: new T.MeshLambertMater
 serit3(yol, 7.6, .2, 260, zeminMat.yol, 0, -.1, -110);
 for (const x of [-7.8, 7.8]) serit3(yol, 8, .2, 260, zeminMat.kaldirim, x, -.08, -110);
 for (const x of [-60, 60]) serit3(yol, 100, .2, 300, zeminMat.cim, x, -.3, -120);
-for (const x of [-3.9, 3.9]) serit3(yol, .3, .24, 260, 0xe9e1cf, x, .02, -110);
-for (const k of [-SERIT / 2, SERIT / 2]) serit3(yol, .07, .02, 260, 0xf4efe2, k, .012, -110);
+const seritBoyasi = [
+  ...[-3.9, 3.9].map(x => serit3(yol, .3, .24, 260, 0xe9e1cf, x, .02, -110)),
+  ...[-SERIT / 2, SERIT / 2].map(k => serit3(yol, .07, .02, 260, 0xf4efe2, k, .012, -110))];
 const cizgiler = [];
 for (let i = 0; i < 40; i++) for (const s of [-1, 0, 1]) cizgiler.push(kutu(yol, .5, .02, .18, 0xd8d0bf, s * SERIT, .008, -i * 4.5));
 
@@ -499,8 +502,9 @@ const DONGU = 224, hazir = new Map();
 let manzara = [], haritaAd = "";
 function yapi(yap) {
   if ([apartman, konak, yali, periBacasi, balonSus, kayalik, kayaKilise].includes(yap)) return birlestir(yap());
-  if (!hazir.has(yap)) hazir.set(yap, birlestir(yap()));
-  return hazir.get(yap).clone();
+  // "canli" parçalar (alev, kumaş, sis) birleştirilmez, sonradan eklenir
+  const g = [cadir].includes(yap) ? birlestir(yap()) : (hazir.has(yap) || hazir.set(yap, birlestir(yap())), hazir.get(yap).clone());
+  yap.canli?.(g); return g;
 }
 function kenaraKoy(g, x, z) {
   g.position.set(x, 0, z); if (Math.abs(x) > 4.9) g.rotation.y = x < 0 ? Math.PI / 2 : -Math.PI / 2;
@@ -519,6 +523,8 @@ function haritaKur(ad) {
   zeminMat.cim.color.set(h.cim);
   zeminMat.yol.map?.dispose(); zeminMat.yol.map = parkeDoku(h.yol); zeminMat.yol.needsUpdate = true;
   zeminMat.kaldirim.map?.dispose(); zeminMat.kaldirim.map = karoDoku(...h.kaldirim); zeminMat.kaldirim.needsUpdate = true;
+  fetihKur(!!h.fetih);
+  if (h.fetih) { scene.fog = new T.Fog(h.sis, 45, 230); gunes.intensity = 2; fetihDiz(); return; }
   const sira = h.sira(), yakin = h.yakin();
   for (let i = 0; i < 16; i++) {
     const z = -i * 14 + 4;

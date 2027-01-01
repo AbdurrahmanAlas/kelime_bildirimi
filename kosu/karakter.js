@@ -322,7 +322,7 @@ function surucuYap(karakterId, aracId, renk, kiyafet) {
   if (durus === "sele") insan.govde.position.set(0, .12, .22);
   if (durus === "binek") insan.govde.position.set(0, aracId === "esek" ? .34 : .5, .12);
   return {
-    kok,
+    kok, insan,
     canlandir(adim, havada) {
       const s = Math.sin(adim);
       if (arac) arac.tekerler.forEach(t => t.rotation.x = -adim * .9);
