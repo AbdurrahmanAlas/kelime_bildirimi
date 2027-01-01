@@ -517,6 +517,9 @@ function kenaraKoy(g, x, z) {
 }
 function haritaKur(ad) {
   if (ad === haritaAd) return;
+  haritaInsa(ad); havaUygula(ad);
+}
+function haritaInsa(ad) {
   suYap(false);
   haritaAd = ad; const h = HARITALAR[ad];
   manzara.forEach(m => scene.remove(m)); manzara = [];

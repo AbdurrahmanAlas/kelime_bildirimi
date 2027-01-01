@@ -95,7 +95,7 @@ function atmosferDiz(ad) {
   }
   // kaldırımda yürüyen insanlar
   for (let i = 0; i < a.insan; i++) {
-    const k = KARAKTERLER[(i * 5 + 1) % KARAKTERLER.length];
+    const k = KARAKTERLER[(i * 5 + 1) % 6];
     const s = surucuYap(k.id, "yaya", 0, i % 2 ? RENKLER[i % RENKLER.length] : null);
     s.kok.traverse(o => { o.castShadow = false; o.frustumCulled = false; }); sikistir(s.kok);
     s.kok.position.set((i % 2 ? 1 : -1) * (6.1 + i % 3 * .4), 0, -10 - i * 19); s.kok.rotation.y = i % 3 ? Math.PI : 0;

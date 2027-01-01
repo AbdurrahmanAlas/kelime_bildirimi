@@ -92,13 +92,18 @@ function yagmurKur() {
 }
 
 // ---- ıslak yol: kamera yer düzlemine göre aynalanıp ayrı dokuya çizilir
-const aynaHedef = new T.WebGLRenderTarget(384, 768), aynaKamera = new T.PerspectiveCamera(), aynaMatris = new T.Matrix4();
+const aynaHedef = new T.WebGLRenderTarget(384, 768), aynaKamera = new T.PerspectiveCamera(), aynaGor = new T.Matrix4(), aynaIz = new T.Matrix4();
 const islakMat = new T.ShaderMaterial({
   transparent: true, depthWrite: false,
-  uniforms: { uAyna: { value: aynaHedef.texture }, uMatris: { value: aynaMatris }, uZaman: ZAMAN, uKayma: { value: 0 } },
+  uniforms: { uAyna: { value: aynaHedef.texture }, uGor: { value: aynaGor }, uIz: { value: aynaIz }, uViraj: VIRAJ, uZaman: ZAMAN, uKayma: { value: 0 } },
   vertexShader: `
-    uniform mat4 uMatris; varying vec4 vAyna; varying vec3 vDunya;
-    void main() { vec4 w = modelMatrix * vec4(position, 1.0); vDunya = w.xyz; vAyna = uMatris * w; gl_Position = projectionMatrix * viewMatrix * w; }`,
+    uniform mat4 uGor, uIz; uniform vec2 uViraj; varying vec4 vAyna; varying vec3 vDunya;
+    void main() {
+      vec4 w = modelMatrix * vec4(position, 1.0); vDunya = w.xyz;
+      vec4 a = uGor * w; float ua = clamp(-a.z - 8.0, 0.0, 125.0); a.x -= uViraj.x * ua * ua; vAyna = uIz * a;   // aynada x ters döner
+      vec4 g = viewMatrix * w; float ug = clamp(-g.z - 8.0, 0.0, 125.0); g.x += uViraj.x * ug * ug;
+      gl_Position = projectionMatrix * g;
+    }`,
   fragmentShader: `
     uniform sampler2D uAyna; uniform float uZaman, uKayma; varying vec4 vAyna; varying vec3 vDunya;
     float h(vec2 p) { return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5); }
@@ -115,7 +120,7 @@ const islakMat = new T.ShaderMaterial({
       #include <colorspace_fragment>
     }`,
 });
-const islak = new T.Mesh(new T.PlaneGeometry(13, 130).rotateX(-Math.PI / 2), islakMat);
+const islak = new T.Mesh(new T.PlaneGeometry(13, 130, 1, 60).rotateX(-Math.PI / 2), islakMat);
 islak.position.set(0, .03, -52); islak.visible = false; islak.frustumCulled = false; scene.add(islak);
 let aynaAcik = true;
 function aynaCiz() {
@@ -124,10 +129,13 @@ function aynaCiz() {
   const yon = camera.getWorldDirection(new T.Vector3()); yon.y = -yon.y;
   aynaKamera.up.set(0, -1, 0); aynaKamera.lookAt(yon.add(aynaKamera.position));
   aynaKamera.updateMatrixWorld(); aynaKamera.projectionMatrix.copy(camera.projectionMatrix);
-  aynaMatris.set(.5, 0, 0, .5, 0, .5, 0, .5, 0, 0, .5, .5, 0, 0, 0, 1).multiply(aynaKamera.projectionMatrix).multiply(aynaKamera.matrixWorldInverse);
+  aynaGor.copy(aynaKamera.matrixWorldInverse);
+  aynaIz.set(.5, 0, 0, .5, 0, .5, 0, .5, 0, 0, .5, .5, 0, 0, 0, 1).multiply(aynaKamera.projectionMatrix);
   const gizle = [islak, yol, golge, yagmur].filter(o => o?.visible);
   gizle.forEach(o => o.visible = false);
+  VIRAJ.value.x *= -1;
   renderer.setRenderTarget(aynaHedef); renderer.render(scene, aynaKamera); renderer.setRenderTarget(null);
+  VIRAJ.value.x *= -1;
   gizle.forEach(o => o.visible = true);
 }
 
@@ -157,6 +165,46 @@ function londraKur(acik) {
   if (!acik) return;
   gunes.position.set(22, 10, 7); Object.assign(gunes.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, far: 110 }); gunes.shadow.camera.updateProjectionMatrix();   // alçak güneş, uzun gölge
 }
+function guvercinDiz(n) {
+  londraKok ||= scene.add(new T.Group()).children.at(-1);
+  for (let i = 0; i < n; i++) {
+    const p = guvercin(); sikistir(p.g); p.hiz = new T.Vector3();
+    guvercinKondur(p, -18 - (i / 7 | 0) * 38); londraKok.add(p.g); guvercinler.push(p);
+  }
+}
+
+// ---- hava: her mekanda seçilebilir; "oto" mekanın kendi havasıdır
+const OTO_HAVA = { meydan: "islak", istanbul: "islak", gece: "yagmur" };
+const KUSLU = ["meydan", "talas", "istanbul", "gece"];
+let HAVA = "oto";
+function havaUygula(ad) {
+  const h = HARITALAR[ad];
+  zeminMat.kaldirim.color.set(0xffffff);
+  if (h.londra || h.rota || h.fetih) return;
+  if (KUSLU.includes(ad)) guvercinDiz(14);
+  const hava = HAVA === "oto" ? OTO_HAVA[ad] : HAVA;
+  if (!hava) return;
+  if (gunesDisk && (hava === "yagmur" || hava === "kar")) gunesDisk.visible = false;
+  if (hava === "islak" || hava === "yagmur") islak.visible = aynaAcik;
+  if (hava === "yagmur") {
+    if (!yagmur) yagmurKur();
+    yagmur.visible = true;
+    if (!h.karanlik) { scene.background = gokyuzu("#3c4a63", "#8b97ab", "#c3c9d2"); scene.fog = new T.Fog(0xa9b1bf, 55, 190); gunes.intensity = 1.2; yari.intensity = 1.7; }
+  }
+  if (hava === "kar") {
+    karKur(true); zeminMat.cim.color.set(0xeef3fb); zeminMat.kaldirim.color.set(0xdbe6fa);
+    if (!h.karanlik) { scene.background = gokyuzu("#7d93b5", "#c7d6ea", "#eef3fa"); scene.fog = new T.Fog(0xdde6f2, 50, 185); gunes.color.set(0xeaf2ff); gunes.intensity = 1.9; }
+  }
+  if (hava === "gunbatimi") {
+    scene.background = gokyuzu("#26336b", "#dd7261", "#ffc27a"); scene.fog = new T.Fog(0xc98470, 65, 220);
+    gunes.color.set(0xff9a55); gunes.intensity = 3; yari.intensity = 1.3;
+    gunes.position.set(22, 10, 7); Object.assign(gunes.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, far: 110 }); gunes.shadow.camera.updateProjectionMatrix();
+    if (!gunesDisk) gunesKur();
+    gunesDisk.visible = true;
+    for (const m of manzara) m.traverse(o => { if (o.isMesh && !o.material.transparent && !askerler.some(a => a.s.kok === m)) o.castShadow = true; });   // uzun gölgeler
+  }
+}
+
 function londraDiz() {
   const P = pbr();
   const ekle = (o, x, z, don = 0) => { o.position.set(x, 0, z); o.rotation.y = don; scene.add(o); manzara.push(o); return o; };
@@ -184,15 +232,17 @@ function londraDiz() {
     s.kok.position.set((i % 2 ? 1 : -1) * (8.1 + i % 3 * .55), 0, -6 - i * 17); s.kok.rotation.y = i % 4 < 2 ? Math.PI : 0;
     scene.add(s.kok); manzara.push(s.kok); askerler.push({ s });
   }
-  for (let i = 0; i < 21; i++) {
-    const p = guvercin(); sikistir(p.g); p.hiz = new T.Vector3();
-    guvercinKondur(p, -18 - (i / 7 | 0) * 38); londraKok.add(p.g); guvercinler.push(p);
-  }
+  guvercinDiz(21);
   if (!yagmur) yagmurKur();
   yagmur.visible = true; islak.visible = aynaAcik;
 }
 function londraCanlandir(ms, dt, hizim, kosuyor) {
-  if (!londraKok) return;
+  if (kosuyor && islak.visible) islakMat.uniforms.uKayma.value = (islakMat.uniforms.uKayma.value + hizim * dt) % 1000;
+  if (yagmur?.visible) {
+    const d = yagmur.geometry.attributes.position.array;
+    for (let i = 0; i < d.length; i += 6) { let y = d[i + 1] - dt * 13; if (y < 0) y += 13; d[i + 1] = y; d[i + 4] = y + .45; }
+    yagmur.geometry.attributes.position.needsUpdate = true;
+  }
   otobusler.forEach(b => { if (kosuyor) b.position.z += dt * 5; });
   for (const p of guvercinler) {
     if (kosuyor) p.g.position.z += hizim * dt;
@@ -207,8 +257,4 @@ function londraCanlandir(ms, dt, hizim, kosuyor) {
     }
     if (p.g.position.z > 10 || p.g.position.y > 16) guvercinKondur(p, -110 - Math.random() * 20);
   }
-  const d = yagmur.geometry.attributes.position.array;
-  for (let i = 0; i < d.length; i += 6) { let y = d[i + 1] - dt * 13; if (y < 0) y += 13; d[i + 1] = y; d[i + 4] = y + .45; }
-  yagmur.geometry.attributes.position.needsUpdate = true;
-  if (kosuyor) islakMat.uniforms.uKayma.value = (islakMat.uniforms.uKayma.value + hizim * dt) % 1000;
 }

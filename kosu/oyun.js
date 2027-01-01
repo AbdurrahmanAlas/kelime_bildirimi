@@ -13,7 +13,7 @@ function demoAyari() {
   return { ...cfg, demo: true, save: oku("kosu-kayit", null) };
 }
 
-const kayit = Object.assign({ karakter: "kerem", arac: "yaya", renk: 0, harita: "oto", yol: "seviye", asama: {}, asamaDogru: 0, toplam: 0, rekor: 0, mod: "bolum", secili: {}, yildiz: {}, isim: "", kiyafet: -1, gez: 0 }, CFG.save || {});
+const kayit = Object.assign({ karakter: "kerem", arac: "yaya", renk: 0, harita: "oto", yol: "seviye", asama: {}, asamaDogru: 0, toplam: 0, rekor: 0, mod: "bolum", secili: {}, yildiz: {}, isim: "", kiyafet: -1, gez: 0, hava: "oto" }, CFG.save || {});
 if (!CFG.paths[kayit.yol]) kayit.yol = Object.keys(CFG.paths)[0];
 function kaydet() {
   if (CFG.demo) { try { localStorage.setItem("kosu-kayit", JSON.stringify(kayit)); } catch {} }
@@ -617,7 +617,8 @@ function guncelle(dt) {
     O.sViraj = 4 + rParkur() * 4;
     const guc = Math.min(1, .55 + O.asamaNo * .12);
     O.viraj = sec([-1, -.6, 0, .6, 1], rParkur) * .0022 * guc; O.yokus = sec([-1, 0, 0, .5], rParkur) * .0009;
-    if (haritaAd === "londra") O.viraj = O.yokus = 0;          // dümdüz cadde, yansıma için de gerekli
+    if (haritaAd === "londra") O.viraj = O.yokus = 0;          // dümdüz cadde
+    if (islak.visible) O.yokus = 0;                            // yansıma düz zemin ister
   }
   VIRAJ.value.x += (O.viraj - VIRAJ.value.x) * Math.min(1, dt * .9);
   VIRAJ.value.y += (O.yokus - VIRAJ.value.y) * Math.min(1, dt * .7);
@@ -749,6 +750,7 @@ function menuCiz(sonuc) {
     if (kayit.mod !== "gez") {
       izgara.append(
         acilir(M("📍 Mekan", "📍 Place"), [["oto", M("Otomatik", "Auto")], ...HARITA_SIRA.map(id => [id, HARITALAR[id].kisa])], kayit.harita, v => kayit.harita = v),
+        acilir(M("🌦️ Hava", "🌦️ Weather"), [["oto", M("Otomatik", "Auto")], ["gunbatimi", M("Gün batımı", "Sunset")], ["yagmur", M("Yağmurlu", "Rain")], ["kar", M("Karlı", "Snow")]], kayit.hava, v => { kayit.hava = HAVA = v; haritaAd = ""; }),
         acilir(M("🚗 Araç", "🚗 Ride"), ARACLAR.map(a => [a.id, `${a.emoji} ${M(a.ad, a.en)}${kayit.toplam < a.gerek ? ` 🔒${a.gerek}` : ""}`, kayit.toplam < a.gerek]), kayit.arac, v => kayit.arac = v));
     }
     if (Object.keys(CFG.paths).length > 1) izgara.append(acilir(M("🎓 Yol", "🎓 Path"), [["seviye", "A1 → IELTS"], ["sinif", M("Sınıflar", "School years")]], kayit.yol, v => { kayit.yol = v; kayit.asamaDogru = 0; }));
@@ -816,6 +818,7 @@ $("yarisBtn").hidden = false;
 $("yarisBtn").textContent = M("⚔️ Arkadaşınla yarış", "⚔️ Race a friend");
 $("yarisBtn").onclick = () => CFG.demo ? duyur(M("Arkadaşla yarış Kelime Pop uygulamasında: oda kur, kodu gönder.", "Racing is in the Word Pop app."), "#7c3aed") : gonder({ t: "race" });
 
+HAVA = YARIS ? "oto" : kayit.hava || "oto";
 haritaKur(haritaSec());
 surucuKur(kayit.arac);
 menuCiz("");
@@ -863,7 +866,7 @@ renderer.setAnimationLoop(t => {
   }
   hudYaz();
   londraCanlandir(t, dt, hiz, kosuyor);
-  miniHarita(durum === "kosu" && haritaAd === "londra");
-  if (haritaAd === "londra") { VIRAJ.value.set(0, 0); aynaCiz(); }
+  miniHarita(durum === "kosu" && !(O.ucus > 0));
+  if (islak.visible) { VIRAJ.value.y = 0; if (haritaAd === "londra") VIRAJ.value.x = 0; aynaCiz(); }
   renderer.render(scene, camera);
 });

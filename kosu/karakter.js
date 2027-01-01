@@ -298,8 +298,8 @@ function helikopterYap(renk) {
   return { g, tekerler: [], rotor: [ana, kuyruk] };
 }
 function aracYap(id, renk) {
-  if (id === "at") return { ...atYap(atRengi), otur: "binek" };
-  if (id === "esek" || id === "aslan") return { ...hayvanYap(id), otur: "binek" };
+  if (id === "at" || id === "esek" || id === "aslan") return { ...atYap(id === "at" ? atRengi : id), otur: "binek" };
+  if (id === "yok") return { ...hayvanYap(id), otur: "binek" };
   if (id === "otobus") return { ...otobusYap(renk), otur: "ic" };
   if (id === "vapur") return { ...vapurYap(renk), otur: "ic" };
   if (id === "helikopter") return { ...helikopterYap(renk), otur: "ic" };

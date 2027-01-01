@@ -42,7 +42,8 @@ function sdfAgi(f, alt, ust, adim) {
   return g;
 }
 
-const AT_RENK = { doru: { post: 0x8a4b24, yele: 0x1c0f07, corap: 0xece6da }, kir: { post: 0xf1ede4, yele: 0xd8d2c6, corap: 0xd8d2c6 } };
+const AT_RENK = { doru: { post: 0x8a4b24, yele: 0x1c0f07, corap: 0xece6da }, kir: { post: 0xf1ede4, yele: 0xd8d2c6, corap: 0xd8d2c6 },
+  esek: { post: 0x8d8a86, yele: 0x3f3c39, corap: 0xcfccc6, kulak: 1, olcek: .9 }, aslan: { post: 0xd29a45, yele: 0x7a3f12, corap: 0xd29a45, aslan: 1, olcek: .95 } };
 const atGeo = {}, tuyMat = new T.MeshStandardMaterial({ vertexColors: true, roughness: .62, envMapIntensity: .35 });
 function atGovdeGeo(tur) {
   if (atGeo[tur]) return atGeo[tur];
@@ -62,7 +63,7 @@ function atGovdeGeo(tur) {
     const y = p.getY(i), z = p.getZ(i);
     c.set(r.post);
     if (y < .98) c.multiplyScalar(.8);
-    if (z < -1.24) c.multiplyScalar(.35);                         // burun ucu
+    if (z < -1.24) c.multiplyScalar(r.aslan ? 1.15 : .35);         // burun ucu
     renk.push(c.r, c.g, c.b);
   }
   g.setAttribute("color", new T.Float32BufferAttribute(renk, 3));
@@ -73,12 +74,20 @@ function atYap(tur = "doru") {
   const g = new T.Group(), r = AT_RENK[tur];
   const post = boya(r.post, .65), yele = boya(r.yele, .9), corap = boya(r.corap, .8), toynak = boya(0x1a1410, .5);
   const govde = new T.Mesh(atGovdeGeo(tur), tuyMat); govde.castShadow = true; g.add(govde);
-  for (let i = 0; i < 9; i++) kapsul(g, .045, .17, yele, 0, 1.98 - i * .075, -.86 + i * .055).rotation.x = -.9;   // yele
-  kapsul(g, .055, .12, yele, 0, 2.03, -.98).rotation.x = .9;
+  if (r.aslan) {                                                   // aslan yelesi
+    for (let i = 0; i < 18; i++) kure(g, .17, yele, Math.cos(i * .35) * .3, 1.82 + Math.sin(i * .35) * .3, -.92 + (i % 2) * .08);
+    kure(g, .3, yele, 0, 1.68, -.8);
+    kure(g, .05, boya(0x0b0b0b, .3), 0, 1.6, -1.41);
+  } else {
+    for (let i = 0; i < 9; i++) kapsul(g, .045, r.kulak ? .08 : .17, yele, 0, 1.98 - i * .075, -.86 + i * .055).rotation.x = -.9;
+    kapsul(g, .055, .12, yele, 0, 2.03, -.98).rotation.x = .9;
+  }
+  if (r.kulak) for (const x of [-.13, .13]) koni(g, .075, .4, post, x * 1.3, 2.24, -.9, 10).rotation.z = -x * 2.2;
   for (const x of [-.115, .115]) kure(g, .028, boya(0x0b0b0b, .2), x, 1.84, -1.08);
   const kuyruk = new T.Group(); kuyruk.position.set(0, 1.32, .8); g.add(kuyruk);
   kapsul(kuyruk, .075, .3, yele, 0, -.13, .1).rotation.x = -.7;
-  koni(kuyruk, .14, .75, yele, 0, -.6, .24, 10).rotation.x = .12;
+  if (tur === "doru" || tur === "kir") koni(kuyruk, .14, .75, yele, 0, -.6, .24, 10).rotation.x = .12;
+  else { silindir(kuyruk, .04, .03, .55, post, 0, -.5, .24, 8).rotation.x = -.15; kure(kuyruk, .1, yele, 0, -.8, .29); }
   kutu(g, .66, .07, .62, boya(0x16325c, .8), 0, 1.46, .06);
   kapsul(g, .13, .26, boya(0x2a1a10, .45), 0, 1.51, .06).rotation.x = Math.PI / 2;
   const U = .5, A = .52;
@@ -108,5 +117,6 @@ function atYap(tur = "doru") {
     govde.position.y = havada ? 0 : Math.abs(Math.sin(adim * .55)) * .05;
   }
   ik(0, false);
+  g.scale.setScalar(r.olcek || 1);
   return { g, tekerler: [], ik };
 }
