@@ -406,6 +406,51 @@ function yali() {
   koni(g, 4.4, 1.4, 0x8d3b2b, 0, 4.9, 0, 4).rotation.y = Math.PI / 4;
   return g;
 }
+// ---- Kapuzbaşı: kayalıklar, akan şelaleler, köpük, kızılçamlar
+const selaleDoku = doku(128, 256, (x, w, h) => {
+  x.fillStyle = "#8fd0ea"; x.fillRect(0, 0, w, h);
+  for (let i = 0; i < 260; i++) {
+    x.fillStyle = `rgba(255,255,255,${.25 + Math.random() * .7})`;
+    x.fillRect(Math.random() * w, Math.random() * h, 1 + Math.random() * 3, 12 + Math.random() * 46);
+  }
+}, 1, 2);
+const selaleMat = new T.MeshBasicMaterial({ map: selaleDoku, transparent: true, opacity: .92 });
+const kayaMat = [0x8b8178, 0x766c63, 0x9a8f83].map(c => new T.MeshStandardMaterial({ color: c, roughness: 1, flatShading: true }));
+function kaya(g, r, x, y, z, i) {
+  const m = parca(g, geo(`kaya${r}`, () => new T.DodecahedronGeometry(r, 1)), kayaMat[i % 3], x, y, z);
+  m.rotation.set(i * 1.7, i * 2.3, i); m.scale.set(1, 1.15 + (i % 3) * .2, .8); return m;
+}
+function selale() {
+  const g = new T.Group();
+  for (let i = 0; i < 22; i++) kaya(g, 1.6, (i % 6) * 1.5 - 3.8 + Math.sin(i) * .4, .8 + Math.floor(i / 6) * 2.1, -1.4 - (i % 2) * .5, i);
+  for (const [x, en] of [[-1.6, 1.5], [1.2, 2.1]]) {
+    parca(g, geo(`su${en}`, () => new T.PlaneGeometry(en, 8.4, 1, 8)), selaleMat, x, 4.3, .35).rotation.x = -.06;
+    for (let i = 0; i < 9; i++) kure(g, .38, new T.MeshBasicMaterial({ color: 0xf2fbff }), x + Math.sin(i * 2.4) * en * .6, .25 + (i % 3) * .15, .6 + (i % 2) * .4).scale.y = .6;
+  }
+  for (const x of [-3.5, 3.6]) { silindir(g, .14, .2, 1.6, 0x5a3b26, x, 8, -1.6, 7); koni(g, 1.1, 2.4, 0x2f6b3f, x, 9.8, -1.6, 9); }
+  return g;
+}
+function kayalik() {
+  const g = new T.Group(), n = evNo++;
+  for (let i = 0; i < 9; i++) kaya(g, 1.5, (i % 4) * 1.6 - 2.4, .9 + Math.floor(i / 4) * 1.9, -(i % 2), i + n);
+  return g;
+}
+function kizilcam() {
+  const g = new T.Group();
+  silindir(g, .16, .26, 2.6, 0x8a5a3a, 0, 1.3, 0, 8);
+  for (const [x, y, z, r] of [[0, 3.4, 0, 1.15], [.7, 3, .3, .8], [-.7, 3.1, -.2, .8], [0, 4.3, 0, .75]])
+    parca(g, geo(`ky${r}`, () => new T.IcosahedronGeometry(r, 1)), 0x35703c, x, y, z).scale.y = .75;
+  return g;
+}
+// ---- Soğanlı Vadisi: kaya kiliseleri
+function kayaKilise() {
+  const g = new T.Group(), n = evNo++, h = 6 + n % 3;
+  silindir(g, 1.6, 3, h, 0xc9a27c, 0, h / 2, 0, 9);
+  koni(g, 1.9, 2.2, 0x9c7658, 0, h + 1, 0, 9);
+  kutu(g, 1, 1.5, .2, 0x3f2a1d, 0, .75, 2.75); parca(g, geo("kkemer", () => new T.CircleGeometry(.5, 16, 0, Math.PI)), 0x3f2a1d, 0, 1.5, 2.87);
+  for (const x of [-.8, .8]) { kutu(g, .45, .6, .2, 0x3f2a1d, x, 3.4, 2.25); kutu(g, .45, .6, .2, 0x3f2a1d, x * .6, 5, 1.9); }
+  return g;
+}
 // ---- harita kurulumu
 const HARITALAR = {
   meydan: { kisa: "Meydan", ad: "Meydan Koşusu", gok: ["#3f7fc4", "#9cc8ea", "#f6dcb8"], sis: 0xe6d8c6, cim: 0x7d9a55, yol: "#77756f", kaldirim: ["#c9b79a", "#b2664a"], isik: 0xffe0b0,
@@ -414,6 +459,10 @@ const HARITALAR = {
     sira: () => [konak, bag, konak, kumbet, konak, bag, sucukcu, konak, kavak, reklam], yakin: () => [kavak, lamba] },
   erciyes: { kisa: "Erciyes", ad: "Erciyes Koşusu", gok: ["#2f6fc0", "#a9d4f5", "#eef6ff"], sis: 0xe4eefb, cim: 0xf1f5fc, yol: "#aab6c6", kaldirim: ["#eef3fb", "#e2eaf6"], isik: 0xfff4e0,
     sira: () => [dagEvi, cam, cam, teleferik, cam, dagEvi, cam, teleferik, cam, reklam], yakin: () => [cam, lamba] },
+  kapuzbasi: { kisa: "Kapuzbaşı Şelalesi", ad: "Kapuzbaşı Koşusu", gok: ["#2f78c4", "#a9dcf0", "#e8f6ee"], sis: 0xcfe6dc, cim: 0x4f8a45, yol: "#8f8068", kaldirim: ["#a99a7c", "#958768"], isik: 0xfff2d4, dagYok: true,
+    sira: () => [selale, kizilcam, kayalik, selale, kizilcam, kayalik, selale, dagEvi, kizilcam, reklam], yakin: () => [kizilcam, lamba] },
+  soganli: { kisa: "Soğanlı Vadisi", ad: "Soğanlı Koşusu", gok: ["#4476b8", "#e9c7a0", "#fbe6bd"], sis: 0xf1dab4, cim: 0xa89a5a, yol: "#9c7f60", kaldirim: ["#c7a47e", "#b8946f"], isik: 0xffd9a0,
+    sira: () => [kayaKilise, periBacasi, kavak, kayaKilise, bag, periBacasi, kayaKilise, kavak, balonSus, reklam], yakin: () => [kavak, lamba] },
   kapadokya: { kisa: "Kapadokya", ad: "Kapadokya Koşusu", gok: ["#3b5fa8", "#f3a683", "#ffe2b0"], sis: 0xf6d2ae, cim: 0xcf9f72, yol: "#a8815f", kaldirim: ["#dcb48c", "#cfa47c"], isik: 0xffc890,
     sira: () => [periBacasi, balonSus, periBacasi, periBacasi, balonSus, periBacasi, konak, periBacasi, balonSus, reklam], yakin: () => [kavak, lamba] },
   sazlik: { kisa: "Sultan Sazlığı", ad: "Sultan Sazlığı Koşusu", gok: ["#4a8fd0", "#bfe3ea", "#f3f0d2"], sis: 0xd8e8dc, cim: 0x3f8fa8, yol: "#9a7a52", kaldirim: ["#a98a5e", "#947650"], isik: 0xfff0cc, dagYok: false,
@@ -449,7 +498,7 @@ for (let i = 0; i < 40; i++) for (const s of [-1, 0, 1]) cizgiler.push(kutu(yol,
 const DONGU = 224, hazir = new Map();
 let manzara = [], haritaAd = "";
 function yapi(yap) {
-  if ([apartman, konak, yali, periBacasi, balonSus].includes(yap)) return birlestir(yap());
+  if ([apartman, konak, yali, periBacasi, balonSus, kayalik, kayaKilise].includes(yap)) return birlestir(yap());
   if (!hazir.has(yap)) hazir.set(yap, birlestir(yap()));
   return hazir.get(yap).clone();
 }

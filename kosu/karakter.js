@@ -77,12 +77,12 @@ function insanYap(k) {
 const ARACLAR = [
   { id: "yaya", ad: "Koşarak", en: "On foot", gerek: 0, hiz: 1, emoji: "🏃" },
   { id: "scooter", ad: "Scooter", en: "Scooter", gerek: 3, hiz: 1.05, emoji: "🛴" },
-  { id: "bisiklet", ad: "Bisiklet", en: "Bicycle", gerek: 8, hiz: 1.08, emoji: "🚲" },
+  { id: "bisiklet", ad: "Bisiklet", en: "Bicycle", gerek: 0, hiz: 1.08, emoji: "🚲" },
   { id: "esek", ad: "Eşek", en: "Donkey", gerek: 14, hiz: 1.09, emoji: "🫏" },
   { id: "at", ad: "At", en: "Horse", gerek: 22, hiz: 1.13, emoji: "🐎" },
   { id: "aslan", ad: "Aslan", en: "Lion", gerek: 32, hiz: 1.16, emoji: "🦁" },
   { id: "motor", ad: "Motosiklet", en: "Motorbike", gerek: 45, hiz: 1.18, emoji: "🏍️" },
-  { id: "sehir", ad: "Araba", en: "Car", gerek: 60, hiz: 1.2, emoji: "🚗" },
+  { id: "sehir", ad: "Araba", en: "Car", gerek: 0, hiz: 1.2, emoji: "🚗" },
   { id: "otobus", ad: "Otobüs", en: "Bus", gerek: 80, hiz: 1.2, emoji: "🚌" },
   { id: "vapur", ad: "Vapur", en: "Ferry", gerek: 100, hiz: 1.2, emoji: "⛴️" },
   { id: "spor", ad: "Spor araba", en: "Sports car", gerek: 125, hiz: 1.28, emoji: "🏎️" },
@@ -310,8 +310,9 @@ function aracYap(id, renk) {
 }
 
 // sürücü + araç birleşik model
-function surucuYap(karakterId, aracId, renk) {
-  const k = KARAKTERLER.find(k => k.id === karakterId) || KARAKTERLER[0];
+function surucuYap(karakterId, aracId, renk, kiyafet) {
+  const secili = KARAKTERLER.find(k => k.id === karakterId) || KARAKTERLER[0];
+  const k = kiyafet != null ? { ...secili, ust: kiyafet } : secili;
   const kok = new T.Group(), insan = insanYap(k), arac = aracId === "yaya" ? null : aracYap(aracId, renk);
   kok.add(insan.govde);
   if (arac) kok.add(arac.g);
