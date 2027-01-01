@@ -34,7 +34,7 @@ const bolumBoyu = n => 1200 + n * 40;                 // yaklaşık 1-2 dakika
 const hedefDogru = n => 5 + Math.min(4, bolumAsama(n) >> 1);
 const asamaNo = () => bolumModu() ? bolumAsama(seciliBolum()) : YARIS ? 0 : Math.max(0, Math.min(kayit.asama[kayit.yol] || 0, asamalar().length - 1, kilit() - 1));
 const HARITA_SIRA = Object.keys(HARITALAR);
-const OTO_SIRA = HARITA_SIRA.filter(k => k !== "rota");
+const OTO_SIRA = HARITA_SIRA.filter(k => k !== "rota" && k !== "londra");
 const haritaSec = () => YARIS ? OTO_SIRA[YARIS.seed % OTO_SIRA.length] : kayit.harita !== "oto" ? kayit.harita : OTO_SIRA[(bolumModu() ? seciliBolum() - 1 : asamaNo()) % OTO_SIRA.length];
 const ASAMA_HEDEF = 8;          // bir sonraki seviyeye geçmek için gereken doğru
 
@@ -71,7 +71,8 @@ golge.rotation.x = -Math.PI / 2; golge.position.y = .05; scene.add(golge);
 function surucuKur(arac = O.ucus > 0 ? (ucarMi(O.arac) ? O.arac : "ucak") : yerAraci(O.arac || kayit.arac)) {
   if (surucu) oyuncu.remove(surucu.kok);
   const renk = YARIS ? parseInt(YARIS.color.slice(1), 16) : RENKLER[kayit.renk];
-  surucu = surucuYap(kayit.karakter, arac, renk, YARIS ? null : RENKLER[kayit.kiyafet]); oyuncu.add(surucu.kok);
+  const polis = haritaAd === "londra" && !YARIS;          // Londra'da devriye üniforması giyilir
+  surucu = surucuYap(polis ? "polis" : kayit.karakter, arac, renk, YARIS || polis ? null : RENKLER[kayit.kiyafet]); oyuncu.add(surucu.kok);
   suYap(arac === "vapur");
   surucu.canlandir(0, false);
 }
@@ -371,6 +372,7 @@ function basla() {
   else if (O.giris) duyur("📍 " + HARITALAR[haritaAd].ad, "#14233a");
   serit = 0; y = vy = egilme = 0; oyuncu.position.x = 0; soyle(" ");
   if (haritaAd === "rota" && !YARIS && !ucarMi(O.arac)) O.arac = "jet";
+  if (haritaAd === "londra" && !YARIS && O.arac === "yaya") { O.arac = "at"; surucuKur(); }
   if (ucarMi(O.arac) && !YARIS) havalan(M("Uçuş başlıyor!", "Take off!"), Infinity);
   $("menu").hidden = true; $("ust").hidden = false; $("cik").hidden = false; $("basla").blur();
 }
@@ -503,7 +505,8 @@ function hareket(h) {
   if (h === "asagi") { egilme = .7; if (y > O.zemin + .05) vy = -16; bip(220, .1); }
 }
 addEventListener("keydown", e => {
-  const h = { ArrowLeft: "sol", ArrowRight: "sag", ArrowUp: "yukari", ArrowDown: "asagi", " ": "yukari" }[e.key];
+  const h = { ArrowLeft: "sol", ArrowRight: "sag", ArrowUp: "yukari", ArrowDown: "asagi", " ": "yukari", a: "sol", d: "sag", w: "yukari", s: "asagi" }[e.key];
+  if (e.target.tagName === "INPUT") return;
   if (h && durum === "kosu") { e.preventDefault(); if (!e.repeat) hareket(h); }
 });
 let bx = null, by = 0;
@@ -614,6 +617,7 @@ function guncelle(dt) {
     O.sViraj = 4 + rParkur() * 4;
     const guc = Math.min(1, .55 + O.asamaNo * .12);
     O.viraj = sec([-1, -.6, 0, .6, 1], rParkur) * .0022 * guc; O.yokus = sec([-1, 0, 0, .5], rParkur) * .0009;
+    if (haritaAd === "londra") O.viraj = O.yokus = 0;          // dümdüz cadde, yansıma için de gerekli
   }
   VIRAJ.value.x += (O.viraj - VIRAJ.value.x) * Math.min(1, dt * .9);
   VIRAJ.value.y += (O.yokus - VIRAJ.value.y) * Math.min(1, dt * .7);
@@ -858,5 +862,8 @@ renderer.setAnimationLoop(t => {
     camera.position.set(0, 2.3, 7.2); camera.lookAt(0, -1.05, 0);
   }
   hudYaz();
+  londraCanlandir(t, dt, hiz, kosuyor);
+  miniHarita(durum === "kosu" && haritaAd === "londra");
+  if (haritaAd === "londra") { VIRAJ.value.set(0, 0); aynaCiz(); }
   renderer.render(scene, camera);
 });

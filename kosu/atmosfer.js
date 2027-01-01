@@ -127,7 +127,7 @@ function atmosferCanlandir(ms, dt, bitisKonumu) {
     for (let i = 0; i < p.count; i++) { let y = p.getY(i) - dt * 1.6; if (y < 0) y += 14; p.setY(i, y); p.setX(i, p.getX(i) + Math.sin(ms / 700 + i) * dt * .3); }
     p.needsUpdate = true;
   }
-  if (bitisKonumu && !fetihte() && bitisKonumu.z > -50 && ms - sonFisek > 330) {
+  if (bitisKonumu && !fetihte() && haritaAd !== "londra" && bitisKonumu.z > -50 && ms - sonFisek > 330) {
     sonFisek = ms; fisekPatlat(new T.Vector3((Math.random() - .5) * 10, 5 + Math.random() * 3, bitisKonumu.z - 4));
   }
   for (let i = fisekler.length - 1; i >= 0; i--) {
@@ -145,7 +145,7 @@ function kaliteAyarla(dt) {
   kareSure += dt; if (++kareSay < 90) return;
   if (kareSure / kareSay > .036) {
     kalite--;
-    if (kalite === 1) { renderer.setPixelRatio(1); boyutla(); }
+    if (kalite === 1) { renderer.setPixelRatio(1); boyutla(); aynaAcik = islak.visible = false; }
     else { renderer.shadowMap.enabled = false; scene.traverse(o => { if (o.material) [].concat(o.material).forEach(m => m.needsUpdate = true); }); }
   }
   kareSay = kareSure = 0;

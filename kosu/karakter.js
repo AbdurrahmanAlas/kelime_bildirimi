@@ -10,6 +10,7 @@ const KARAKTERLER = [
   { id: "mert", ad: "Mert", ten: 0xb97a52, ust: 0x222222, alt: 0x8a7a5c, sac: 0x141010, tip: "kasket", aksan: 0xf59e0b },
   { id: "defne", ad: "Defne", ten: 0xf0c4a4, ust: 0x2e8b57, alt: 0x4a5a80, sac: 0xc9862f, tip: "uzun", aksan: 0x2563eb },
   { id: "haci", ad: "Hacı Dayı", en: "Uncle Haci", ten: 0xcf9470, ust: 0x6b5138, alt: 0x3a3f45, sac: 0xb9b9b9, tip: "dayi", aksan: 0x374151 },
+  { id: "polis", ad: "Atlı Polis", en: "Mounted police", ten: 0xd9a07a, ust: 0x14213d, alt: 0x10182b, sac: 0x33221a, tip: "kisa", aksan: 0x14213d, polis: true },
 ];
 
 function insanYap(k) {
@@ -49,10 +50,12 @@ function insanYap(k) {
   kutu(govde, .022, .6, .02, boya(0xd9d9d9, .3, .8), 0, 1.45, -.225);
   kure(govde, .19, ust, 0, 1.76, .17).scale.set(1.25, .75, .7);            // kapüşon
   for (const x of [-.07, .07]) kapsul(govde, .012, .2, aksan, x, 1.65, -.232);  // bağcık
+  if (!k.polis) {
   const canta = boya(0xc7772e);
   kapsul(govde, .17, .24, canta, 0, 1.44, .29).scale.set(1.2, 1, .65);
   kapsul(govde, .1, .08, canta, 0, 1.3, .39).scale.set(1.5, 1, .5);
   for (const x of [-.2, .2]) kutu(govde, .065, .55, .03, boya(0x7a4518), x, 1.55, .215);
+  }
   const uzuv = (x, y, r1, r2, r3, u, a, renk, altRenk, ayak) => {
     const kok = new T.Group(); kok.position.set(x, y, 0); govde.add(kok);
     kure(kok, r1, renk, 0, 0, 0); silindir(kok, r1, r2, u, renk, 0, -u / 2, 0, 16); kure(kok, r2, renk, 0, -u, 0);
@@ -295,7 +298,8 @@ function helikopterYap(renk) {
   return { g, tekerler: [], rotor: [ana, kuyruk] };
 }
 function aracYap(id, renk) {
-  if (id === "esek" || id === "at" || id === "aslan") return { ...hayvanYap(id), otur: "binek" };
+  if (id === "at") return { ...atYap(atRengi), otur: "binek" };
+  if (id === "esek" || id === "aslan") return { ...hayvanYap(id), otur: "binek" };
   if (id === "otobus") return { ...otobusYap(renk), otur: "ic" };
   if (id === "vapur") return { ...vapurYap(renk), otur: "ic" };
   if (id === "helikopter") return { ...helikopterYap(renk), otur: "ic" };
@@ -333,10 +337,21 @@ function aracYap(id, renk) {
 }
 
 // sürücü + araç birleşik model
+// fosforlu yelek, sırt yazısı ve beyaz kasket
+let atRengi = "doru";
+function polisKiyafeti(govde) {
+  const yelek = boya(0xd7f205, .55), gri = boya(0xdfe6ee, .2, .7);
+  parca(govde, geo("yelek", () => new T.CylinderGeometry(.35, .27, .62, 24, 1, true)), yelek, 0, 1.47, 0).scale.z = .7;
+  for (const y of [1.28, 1.4]) parca(govde, geo(`serit${y}`, () => new T.CylinderGeometry(y < 1.3 ? .292 : .305, y < 1.3 ? .286 : .3, .05, 24, 1, true)), gri, 0, y, 0).scale.z = .72;
+  const yazi = tabela("POLİS", .44, .15, "#14213d"); yazi.position.set(0, 1.62, .262); govde.add(yazi);
+  silindir(govde, .255, .23, .14, boya(0xf6f6f6, .5), 0, 2.46, 0, 24); silindir(govde, .234, .234, .06, 0x14213d, 0, 2.38, 0, 24);
+  kutu(govde, .26, .025, .12, 0x0b0f1a, 0, 2.36, -.25);
+}
 function surucuYap(karakterId, aracId, renk, kiyafet) {
   const secili = KARAKTERLER.find(k => k.id === karakterId) || KARAKTERLER[0];
   const k = kiyafet != null ? { ...secili, ust: kiyafet } : secili;
   const kok = new T.Group(), insan = insanYap(k), arac = aracId === "yaya" ? null : aracYap(aracId, renk);
+  if (k.polis) polisKiyafeti(insan.govde);
   kok.add(insan.govde);
   if (arac) kok.add(arac.g);
   const durus = arac?.otur;
@@ -352,6 +367,7 @@ function surucuYap(karakterId, aracId, renk, kiyafet) {
       arac?.pervaneler?.forEach(p => p.rotation.z = performance.now() / 25);
       arac?.rotor?.forEach((p, i) => p.rotation[i ? "x" : "y"] = performance.now() / 30);
       arac?.ayaklar?.forEach((a, i) => a.rotation.x = havada ? (i < 2 ? .9 : -.9) : Math.sin(adim * .9 + (i < 2 ? 0 : 2.2) + (i % 2) * .5) * .65);
+      arac?.ik?.(adim, havada);
       arac?.duman?.forEach((d, i) => d.position.x = Math.sin(performance.now() / 300 + i) * .12);
       insan.bacaklar.forEach((b, i) => {
         const f = i ? -s : s;

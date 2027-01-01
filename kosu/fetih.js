@@ -230,8 +230,7 @@ const atesIsik = [-1, 1].map(k => { const l = new T.PointLight(0xff8a2a, 0, 26, 
 // ---- bitiş: beyaz atıyla Fatih elini kaldırır, toplar ateşlenir
 let toren = null;
 function fatihYap() {
-  const s = surucuYap("haci", "at", 0, 0x8e1c1c), beyaz = boya(0xf1ede4, .75), gri = boya(0xd8d2c6, .9);
-  s.kok.traverse(o => { if (!o.isMesh) return; const c = o.material.color?.getHex(); if (c === 0x8a4b24) o.material = beyaz; else if (c === 0x2a1608) o.material = gri; });
+  atRengi = "kir"; const s = surucuYap("haci", "at", 0, 0x8e1c1c); atRengi = "doru";
   const sarik = boya(0xf7f4ec, .8);
   kure(s.kok, .36, sarik, 0, 3.08, .14).scale.y = .72; kure(s.kok, .17, boya(0x8e1c1c), 0, 3.3, .14);
   s.canlandir(0, false); sikistir(s.kok);

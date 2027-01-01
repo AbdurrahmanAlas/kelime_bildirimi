@@ -471,6 +471,8 @@ const HARITALAR = {
     sira: () => [yali, cami, yali, galata, yali, cami, yali, kayik, yali, reklam], yakin: () => [agac, lamba] },
   rota: { kisa: "Gün Batımı Rotası (Jet)", ad: "Gün Batımı Rotası", gok: ["#1b2a5c", "#d96a62", "#ffc476"], sis: 0xc47866, cim: 0x2f3a28, yol: "#6a5a56", kaldirim: ["#7a6a60", "#6a5a52"], isik: 0xffa860, dagYok: true, rota: true, gunBatimi: true,
     sira: () => [], yakin: () => [] },
+  londra: { kisa: "Londra (Atlı Polis)", ad: "Londra: Atlı Devriye", gok: ["#2a3a6b", "#c9707a", "#ffbe7a"], sis: 0xb88080, cim: 0x2c2a30, yol: "#55525a", kaldirim: ["#8f8790", "#7f7781"], isik: 0xff9a55, dagYok: true, londra: true, gunBatimi: false,
+    sira: () => [], yakin: () => [] },
   fetih: { kisa: "1453 Fetih", ad: "1453: Gemiler Karadan", gok: ["#27365f", "#b97f6a", "#f3c58a"], sis: 0xbd9a86, cim: 0x3f3020, yol: "#4a3523", kaldirim: ["#4a3523", "#4a3523"], isik: 0xffc27a, dagYok: true, fetih: true,
     sira: () => [], yakin: () => [] },
   gece: { kisa: "Gece", ad: "Gece Koşusu", gok: ["#050a1f", "#121d45", "#37305f"], sis: 0x241f45, cim: 0x1d2b30, yol: "#4a4a5c", kaldirim: ["#55506a", "#474260"], isik: 0x9fb4ff, karanlik: true,
@@ -518,7 +520,7 @@ function haritaKur(ad) {
   suYap(false);
   haritaAd = ad; const h = HARITALAR[ad];
   manzara.forEach(m => scene.remove(m)); manzara = [];
-  rotaKur(h);
+  rotaKur(h); londraKur(!!h.londra);
   scene.background = gokyuzu(...h.gok); scene.fog = new T.Fog(h.sis, 70, 200);
   gunes.color.set(h.isik);
   gunes.intensity = h.karanlik ? 1.1 : 2.4; yari.intensity = h.karanlik ? 1.2 : 1.9;
@@ -528,6 +530,7 @@ function haritaKur(ad) {
   zeminMat.kaldirim.map?.dispose(); zeminMat.kaldirim.map = karoDoku(...h.kaldirim); zeminMat.kaldirim.needsUpdate = true;
   fetihKur(!!h.fetih); karKur(false); ufuk.visible = !!h.fetih; minareler.visible = false;
   if (h.fetih) { scene.fog = new T.Fog(h.sis, 45, 230); gunes.intensity = 2; fetihDiz(); return; }
+  if (h.londra) { scene.fog = new T.Fog(h.sis, 60, 260); gunes.intensity = 2.9; yari.intensity = 1.25; londraDiz(); return; }
   if (h.rota) { scene.fog = new T.Fog(h.sis, 70, 230); gunes.intensity = 2.8; rotaDiz(); return; }
   const sira = h.sira(), yakin = h.yakin();
   for (let i = 0; i < 16; i++) {
