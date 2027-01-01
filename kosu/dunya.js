@@ -1,4 +1,4 @@
-// Dünya: sahne, ışık, virajlı yol ve haritalar (Meydan, Talas, Erciyes).
+// Dünya: sahne, ışık, virajlı yol ve haritalar.
 "use strict";
 const T = THREE, $ = id => document.getElementById(id);
 const SERIT = 2.4, UZAK = 140;
@@ -141,7 +141,9 @@ function dag(x, z, yc, yuk) {
   const m = new T.Mesh(g, new T.MeshLambertMaterial({ vertexColors: true, fog: false }));
   m.position.set(x, yuk / 2 - 2, z); scene.add(m);
 }
+const daglarOnce = scene.children.length;
 dag(-6, -310, 95, 68); dag(92, -330, 65, 36); dag(-118, -330, 75, 33);
+const daglar = scene.children.slice(daglarOnce);
 // ---- yol kenarı yapıları (ön yüz +z, yol +x yönünde olacak şekilde döndürülür) ----
 function saatKulesi() {
   const g = new T.Group();
@@ -348,14 +350,78 @@ function birlestir(grup) {
   return yeni;
 }
 
+// ---- Kapadokya: peri bacaları, sıcak hava balonları
+function periBacasi() {
+  const g = new T.Group(), n = evNo++;
+  for (const [x, z, h] of [[0, 0, 5 + n % 3], [2.2, 1, 3.4], [-2.1, -.6, 4]]) {
+    silindir(g, .55, 1.15, h, 0xd9b08c, x, h / 2, z, 12); koni(g, .95, 1.3, 0x8a6650, x, h + .55, z, 12);
+    kutu(g, .45, .65, .1, 0x5b3b28, x, 1.6, z + .95);
+  }
+  return g;
+}
+function balonSus() {
+  const g = new T.Group(), n = evNo++, renk = [0xe63946, 0xf59e0b, 0x7c3aed, 0x10a37f, 0x1d6fd8][n % 5], y = 10 + n % 4;
+  kure(g, 2.2, renk, 0, y, 0).scale.y = 1.15; kure(g, 2.22, 0xfff3d6, 0, y, 0).scale.set(.55, 1.14, 1.01);
+  koni(g, 1.25, 1.6, renk, 0, y - 2.7, 0, 16).rotation.x = Math.PI; kutu(g, .8, .6, .8, 0x8a5a33, 0, y - 4.2, 0);
+  kure(g, 1.2, 0xc9976a, 0, 0, 0).scale.y = .6;
+  return g;
+}
+// ---- Sultan Sazlığı: sazlar, kayıklar, flamingolar
+function saz() {
+  const g = new T.Group();
+  for (let i = 0; i < 16; i++) {
+    const x = Math.sin(i * 7.3) * 1.8, z = Math.cos(i * 3.7) * 1.2, h = 1.4 + (i % 4) * .35;
+    silindir(g, .03, .05, h, 0x8a9a3f, x, h / 2, z, 5); kapsul(g, .08, .25, 0x7a4a22, x, h + .15, z);
+  }
+  return g;
+}
+function flamingo() {
+  const g = new T.Group();
+  for (const [x, z] of [[-1, 0], [.7, .6], [1.5, -.8]]) {
+    for (const k of [-.1, .1]) silindir(g, .025, .025, 1, 0xe0637f, x + k, .5, z, 5);
+    kure(g, .32, 0xff8fab, x, 1.15, z).scale.set(1, .8, 1.4);
+    kapsul(g, .06, .55, 0xff8fab, x, 1.55, z + .42).rotation.x = .25;
+    kure(g, .12, 0xff8fab, x, 1.92, z + .52); koni(g, .05, .2, 0x222222, x, 1.86, z + .68, 8).rotation.x = 2.2;
+  }
+  return g;
+}
+function kayik() {
+  const g = new T.Group();
+  kapsul(g, .5, 2.4, 0x8a5a33, 0, .35, 0).rotation.z = Math.PI / 2;
+  kutu(g, 2.6, .12, .6, 0x5c3a20, 0, .82, 0);
+  return g;
+}
+// ---- İstanbul: yalılar, Galata kulesi, vapur iskelesi
+function galata() {
+  const g = new T.Group();
+  silindir(g, 1.5, 1.75, 7, kesmeTas, 0, 3.5, 0, 20); silindir(g, 1.85, 1.6, .4, beyazTas, 0, 7.1, 0, 20);
+  silindir(g, 1.4, 1.4, 1.4, beyazTas, 0, 8, 0, 20); koni(g, 1.7, 2.8, 0x4d6273, 0, 10.1, 0, 20);
+  for (let a = 0; a < 10; a++) kutu(g, .3, .7, .1, 0x3b2a1c, Math.sin(a * .628) * 1.42, 8, Math.cos(a * .628) * 1.42).rotation.y = a * .628;
+  return g;
+}
+function yali() {
+  const g = new T.Group(), n = evNo++, renk = [0xc0563f, 0xf2e8d5, 0x7f9db9, 0xd9a441][n % 4];
+  kutu(g, 5.5, 4.2, 4, renk, 0, 2.1, 0); kutu(g, 2.4, 2, .7, renk, 0, 3, 2.2);
+  for (let x = -2.1; x <= 2.2; x += 1.05) for (const y of [1.2, 3.1]) { kutu(g, .62, 1.1, .06, 0xffffff, x, y, Math.abs(x) < 1.3 && y > 2 ? 2.57 : 2.01); kutu(g, .46, .94, .08, 0x2f4b66, x, y, Math.abs(x) < 1.3 && y > 2 ? 2.57 : 2.02); }
+  koni(g, 4.4, 1.4, 0x8d3b2b, 0, 4.9, 0, 4).rotation.y = Math.PI / 4;
+  return g;
+}
 // ---- harita kurulumu
 const HARITALAR = {
-  meydan: { ad: "Meydan Koşusu", gok: ["#3f7fc4", "#9cc8ea", "#f6dcb8"], sis: 0xe6d8c6, cim: 0x7d9a55, yol: "#77756f", kaldirim: ["#c9b79a", "#b2664a"], isik: 0xffe0b0,
+  meydan: { kisa: "Meydan", ad: "Meydan Koşusu", gok: ["#3f7fc4", "#9cc8ea", "#f6dcb8"], sis: 0xe6d8c6, cim: 0x7d9a55, yol: "#77756f", kaldirim: ["#c9b79a", "#b2664a"], isik: 0xffe0b0,
     sira: () => [sucukcu, saatKulesi, apartman, cami, apartman, sur, kumbet, sucukcu, apartman, reklam], yakin: () => [agac, lamba] },
-  talas: { ad: "Talas Koşusu", gok: ["#5b6fc0", "#e7a98f", "#ffd9a0"], sis: 0xf0cfa8, cim: 0x8a8f4a, yol: "#8a735c", kaldirim: ["#cdbb98", "#b7a382"], isik: 0xffc27a,
+  talas: { kisa: "Talas", ad: "Talas Koşusu", gok: ["#5b6fc0", "#e7a98f", "#ffd9a0"], sis: 0xf0cfa8, cim: 0x8a8f4a, yol: "#8a735c", kaldirim: ["#cdbb98", "#b7a382"], isik: 0xffc27a,
     sira: () => [konak, bag, konak, kumbet, konak, bag, sucukcu, konak, kavak, reklam], yakin: () => [kavak, lamba] },
-  erciyes: { ad: "Erciyes Koşusu", gok: ["#2f6fc0", "#a9d4f5", "#eef6ff"], sis: 0xe4eefb, cim: 0xf1f5fc, yol: "#aab6c6", kaldirim: ["#eef3fb", "#e2eaf6"], isik: 0xfff4e0,
+  erciyes: { kisa: "Erciyes", ad: "Erciyes Koşusu", gok: ["#2f6fc0", "#a9d4f5", "#eef6ff"], sis: 0xe4eefb, cim: 0xf1f5fc, yol: "#aab6c6", kaldirim: ["#eef3fb", "#e2eaf6"], isik: 0xfff4e0,
     sira: () => [dagEvi, cam, cam, teleferik, cam, dagEvi, cam, teleferik, cam, reklam], yakin: () => [cam, lamba] },
+  kapadokya: { kisa: "Kapadokya", ad: "Kapadokya Koşusu", gok: ["#3b5fa8", "#f3a683", "#ffe2b0"], sis: 0xf6d2ae, cim: 0xcf9f72, yol: "#a8815f", kaldirim: ["#dcb48c", "#cfa47c"], isik: 0xffc890,
+    sira: () => [periBacasi, balonSus, periBacasi, periBacasi, balonSus, periBacasi, konak, periBacasi, balonSus, reklam], yakin: () => [kavak, lamba] },
+  sazlik: { kisa: "Sultan Sazlığı", ad: "Sultan Sazlığı Koşusu", gok: ["#4a8fd0", "#bfe3ea", "#f3f0d2"], sis: 0xd8e8dc, cim: 0x3f8fa8, yol: "#9a7a52", kaldirim: ["#a98a5e", "#947650"], isik: 0xfff0cc, dagYok: false,
+    sira: () => [saz, flamingo, saz, kayik, saz, flamingo, saz, saz, kayik, reklam], yakin: () => [saz, lamba] },
+  istanbul: { kisa: "İstanbul", ad: "İstanbul Koşusu", gok: ["#3564b0", "#b9cdf0", "#ffd1b3"], sis: 0xd9d3e6, cim: 0x1f6f9e, yol: "#6f6a72", kaldirim: ["#d8cfc4", "#b9aea3"], isik: 0xffd9b0, dagYok: true,
+    sira: () => [yali, cami, yali, galata, yali, cami, yali, kayik, yali, reklam], yakin: () => [agac, lamba] },
+  gece: { kisa: "Gece", ad: "Gece Koşusu", gok: ["#050a1f", "#121d45", "#37305f"], sis: 0x241f45, cim: 0x1d2b30, yol: "#4a4a5c", kaldirim: ["#55506a", "#474260"], isik: 0x9fb4ff, karanlik: true,
+    sira: () => [apartman, cami, sucukcu, saatKulesi, apartman, sur, kumbet, apartman, sucukcu, reklam], yakin: () => [lamba, agac] },
 };
 const parkeDoku = renk => doku(256, 256, (x, w, h) => {
   x.fillStyle = renk; x.fillRect(0, 0, w, h);
@@ -383,7 +449,7 @@ for (let i = 0; i < 40; i++) for (const s of [-1, 0, 1]) cizgiler.push(kutu(yol,
 const DONGU = 224, hazir = new Map();
 let manzara = [], haritaAd = "";
 function yapi(yap) {
-  if (yap === apartman || yap === konak) return birlestir(yap());
+  if ([apartman, konak, yali, periBacasi, balonSus].includes(yap)) return birlestir(yap());
   if (!hazir.has(yap)) hazir.set(yap, birlestir(yap()));
   return hazir.get(yap).clone();
 }
@@ -399,6 +465,8 @@ function haritaKur(ad) {
   manzara.forEach(m => scene.remove(m)); manzara = [];
   scene.background = gokyuzu(...h.gok); scene.fog = new T.Fog(h.sis, 70, 200);
   gunes.color.set(h.isik);
+  gunes.intensity = h.karanlik ? 1.1 : 2.4; yari.intensity = h.karanlik ? 1.2 : 1.9;
+  daglar.forEach(m => m.visible = !h.dagYok);
   zeminMat.cim.color.set(h.cim);
   zeminMat.yol.map?.dispose(); zeminMat.yol.map = parkeDoku(h.yol); zeminMat.yol.needsUpdate = true;
   zeminMat.kaldirim.map?.dispose(); zeminMat.kaldirim.map = karoDoku(...h.kaldirim); zeminMat.kaldirim.needsUpdate = true;

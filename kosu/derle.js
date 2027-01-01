@@ -12,6 +12,11 @@ fs.mkdirSync(path.join(root, 'src/kosu'), { recursive: true });
 fs.writeFileSync(path.join(root, 'src/kosu/html.ts'), `// OTOMATİK ÜRETİLDİ: node kosu/derle.js (elle değiştirme)\nexport const KOSU_HTML: string = ${JSON.stringify(html)};\n`);
 const i = process.argv.indexOf('--demo');
 if (i > 0) {
-  const cdn = '<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>\n<script src="kelimeler.js"></script>';
+  // tarayıcı demosu uygulamayla aynı veri modülünü kullanır: tüm seviyeler
+  const { load } = require('../scripts/_loader');
+  load(path.join(root, 'src/entitlement.ts')).setProFlag(true);
+  const { soloConfig } = load(path.join(root, 'src/kosu/data.ts'));
+  const demo = Object.fromEntries(['en', 'de'].map((to) => [to, soloConfig({ ui: 'tr', to, from: 'tr', langs: ['tr', 'en', 'de'], pro: true, save: null })]));
+  const cdn = `<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>\n<script>const KOSU_DEMO = ${JSON.stringify(demo).replace(/</g, '\\u003c')};</script>`;
   fs.writeFileSync(process.argv[i + 1], sablon.replace('<!--SCRIPTS-->', () => `${cdn}\n${kodlar}`));
 }
