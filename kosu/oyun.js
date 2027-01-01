@@ -34,7 +34,8 @@ const bolumBoyu = n => 1200 + n * 40;                 // yaklaşık 1-2 dakika
 const hedefDogru = n => 5 + Math.min(4, bolumAsama(n) >> 1);
 const asamaNo = () => bolumModu() ? bolumAsama(seciliBolum()) : YARIS ? 0 : Math.max(0, Math.min(kayit.asama[kayit.yol] || 0, asamalar().length - 1, kilit() - 1));
 const HARITA_SIRA = Object.keys(HARITALAR);
-const haritaSec = () => YARIS ? HARITA_SIRA[YARIS.seed % HARITA_SIRA.length] : kayit.harita !== "oto" ? kayit.harita : HARITA_SIRA[(bolumModu() ? seciliBolum() - 1 : asamaNo()) % HARITA_SIRA.length];
+const OTO_SIRA = HARITA_SIRA.filter(k => k !== "rota");
+const haritaSec = () => YARIS ? OTO_SIRA[YARIS.seed % OTO_SIRA.length] : kayit.harita !== "oto" ? kayit.harita : OTO_SIRA[(bolumModu() ? seciliBolum() - 1 : asamaNo()) % OTO_SIRA.length];
 const ASAMA_HEDEF = 8;          // bir sonraki seviyeye geçmek için gereken doğru
 
 // ---- rastgelelik: yarışta herkes aynı parkuru ve aynı soruları görür
@@ -369,7 +370,8 @@ function basla() {
   if (O.giris && fetihte()) { geceAyari(1); duyur(M("29 Mayıs 1453 · Gemiler karadan yürüyor", "1453 · Ships over land"), "#7f1d1d"); }
   else if (O.giris) duyur("📍 " + HARITALAR[haritaAd].ad, "#14233a");
   serit = 0; y = vy = egilme = 0; oyuncu.position.x = 0; soyle(" ");
-  if (ucarMi(kayit.arac) && !YARIS) havalan(M("Uçuş başlıyor!", "Take off!"), Infinity);
+  if (haritaAd === "rota" && !YARIS && !ucarMi(O.arac)) O.arac = "jet";
+  if (ucarMi(O.arac) && !YARIS) havalan(M("Uçuş başlıyor!", "Take off!"), Infinity);
   $("menu").hidden = true; $("ust").hidden = false; $("cik").hidden = false; $("basla").blur();
 }
 function temizle() {
@@ -822,6 +824,9 @@ renderer.setAnimationLoop(t => {
   else if (durum === "gez") gezGuncelle(dt);
   selaleDoku.offset.y = t / 900 % 1;
   fetihCanlandir(t, dt);
+  const ucan = durum === "kosu" && O.ucus > 0;
+  rotaCanlandir(t, dt, ucan && O.arac === "jet", durum === "kosu" && O.turbo > 0, oyuncu.position);
+  yol.visible = durum !== "gez" && !(ucan && haritaAd === "rota");
   atmosferCanlandir(t, dt, durum === "kosu" ? nesneler.find(n => n.userData.tur === "bitis")?.position : null);
   if (durum !== "menu") kaliteAyarla(dt);
   const kosuyor = durum === "kosu" && !O.soru && !(O.bekle > 0);
@@ -838,7 +843,7 @@ renderer.setAnimationLoop(t => {
   if (durum === "kosu") {
     if (kosuyor) surucu.canlandir(adim, y > 0);
     oyuncu.rotation.y = 0;
-    const uzak = O.arac === "yaya" ? 0 : ["otobus", "vapur", "helikopter", "ucak"].includes(O.arac) || O.ucus > 0 ? 2.6 : .8;
+    const uzak = O.arac === "yaya" ? 0 : ["otobus", "vapur", "helikopter", "ucak", "jet"].includes(O.arac) || O.ucus > 0 ? 2.6 : .8;
     camera.position.set(oyuncu.position.x * .45, 4.4 + uzak * .45 + y * .65, 7 + uzak);
     const bak = vek(camera.position.x, 1.7 + y * .55, -8);
     if (O.giris > 0) {

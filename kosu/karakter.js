@@ -89,6 +89,7 @@ const ARACLAR = [
   { id: "super", ad: "Süper araba", en: "Supercar", gerek: 155, hiz: 1.35, emoji: "🚀" },
   { id: "helikopter", ad: "Helikopter", en: "Helicopter", gerek: 190, hiz: 1.3, emoji: "🚁", ucar: true },
   { id: "ucak", ad: "Uçak", en: "Plane", gerek: 230, hiz: 1.45, emoji: "✈️", ucar: true },
+  { id: "jet", ad: "Savaş Jeti", en: "Fighter jet", gerek: 260, hiz: 1.55, emoji: "🛩️", ucar: true },
 ];
 const RENKLER = [0xd11f2f, 0x1565d8, 0xf5b700, 0x10a37f, 0x7c3aed, 0x111317, 0xf4f6f8, 0xf26522];
 
@@ -193,6 +194,27 @@ function ucakYap(renk) {
   });
   return { g, tekerler: [], pervaneler };
 }
+// savaş jeti: metal gövde, delta kanat, çift dikey kuyruk, cam kokpit, parlayan egzoz
+function jetYap(renk) {
+  const g = new T.Group();
+  const metal = new T.MeshPhysicalMaterial({ color: 0x8d97a6, roughness: .28, metalness: .95, clearcoat: .4 });
+  const boyali = arabaBoyasi(renk), cam = new T.MeshPhysicalMaterial({ color: 0x1a2a3c, roughness: .03, metalness: .9, clearcoat: 1 });
+  const profil = [[0, -2.4], [.09, -2.05], [.22, -1.4], [.36, -.6], [.42, .3], [.38, 1.1], [.3, 1.55]].map(([r, y]) => new T.Vector2(r, y));
+  parca(g, geo("jetgovde", () => new T.LatheGeometry(profil, 24).rotateX(Math.PI / 2)), metal, 0, .9, 0);
+  kure(g, .24, cam, 0, 1.2, -.85).scale.set(.9, .85, 2.6);
+  const levha = (ad, noktalar, m, y) => parca(g, geo(ad, () => new T.ExtrudeGeometry(new T.Shape(noktalar.map(([a, b]) => new T.Vector2(a, b))), { depth: .05, bevelEnabled: true, bevelSize: .025, bevelThickness: .025 }).rotateX(Math.PI / 2)), m, 0, y, 0);
+  levha("jetkanat", [[0, -1], [2.25, .75], [2.25, 1.05], [.45, 1.15], [-.45, 1.15], [-2.25, 1.05], [-2.25, .75]], metal, .9);
+  levha("jetarka", [[0, .7], [1.15, 1.55], [1.15, 1.8], [-1.15, 1.8], [-1.15, 1.55]], boyali, .96);
+  for (const x of [-1, 1]) {
+    const k = parca(g, geo("jetdikey", () => new T.ExtrudeGeometry(new T.Shape([[0, 0], [.95, 0], [1.05, .9], [.7, .9]].map(([a, b]) => new T.Vector2(a, b))), { depth: .05, bevelEnabled: false }).rotateY(-Math.PI / 2)), boyali, x * .34, 1.15, .7);
+    k.rotation.z = -x * .3;
+    kutu(g, .24, .3, 1.5, metal, x * .46, .82, .2);
+    silindir(g, .17, .2, .45, 0x2b2d33, x * .24, .88, 1.65, 16).rotation.x = Math.PI / 2;
+    parca(g, geo("jetalev", () => new T.CircleGeometry(.14, 16)), new T.MeshBasicMaterial({ color: 0xffa94d }), x * .24, .88, 1.89);
+    kapsul(g, .07, .8, boyali, x * 2.28, .88, .85).rotation.x = Math.PI / 2;
+  }
+  return { g, tekerler: [] };
+}
 // binek hayvanları: aynı iskelet, renk ve ayrıntı farklı
 function hayvanYap(tur) {
   const g = new T.Group();
@@ -278,6 +300,7 @@ function aracYap(id, renk) {
   if (id === "vapur") return { ...vapurYap(renk), otur: "ic" };
   if (id === "helikopter") return { ...helikopterYap(renk), otur: "ic" };
   if (id === "ucak") return { ...ucakYap(renk), otur: "ic" };
+  if (id === "jet") return { ...jetYap(renk), otur: "ic" };
   if (id === "sehir" || id === "spor" || id === "super") return { ...arabaYap(id, renk), otur: "ic" };
   const g = new T.Group(), tekerler = [], govdeMat = boya(renk, .3, .15);
   const boru = (a, b, r = .045, m = govdeMat) => {

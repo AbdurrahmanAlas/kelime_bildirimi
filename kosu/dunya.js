@@ -455,7 +455,7 @@ function kayaKilise() {
 const HARITALAR = {
   meydan: { kisa: "Meydan", ad: "Meydan Koşusu", gok: ["#3f7fc4", "#9cc8ea", "#f6dcb8"], sis: 0xe6d8c6, cim: 0x7d9a55, yol: "#77756f", kaldirim: ["#c9b79a", "#b2664a"], isik: 0xffe0b0,
     sira: () => [sucukcu, saatKulesi, apartman, cami, apartman, sur, kumbet, sucukcu, apartman, reklam], yakin: () => [agac, lamba] },
-  talas: { kisa: "Talas", ad: "Talas Koşusu", gok: ["#5b6fc0", "#e7a98f", "#ffd9a0"], sis: 0xf0cfa8, cim: 0x8a8f4a, yol: "#8a735c", kaldirim: ["#cdbb98", "#b7a382"], isik: 0xffc27a,
+  talas: { gunBatimi: true, kisa: "Talas", ad: "Talas Koşusu", gok: ["#5b6fc0", "#e7a98f", "#ffd9a0"], sis: 0xf0cfa8, cim: 0x8a8f4a, yol: "#8a735c", kaldirim: ["#cdbb98", "#b7a382"], isik: 0xffc27a,
     sira: () => [konak, bag, konak, kumbet, konak, bag, sucukcu, konak, kavak, reklam], yakin: () => [kavak, lamba] },
   erciyes: { kisa: "Erciyes", ad: "Erciyes Koşusu", gok: ["#2f6fc0", "#a9d4f5", "#eef6ff"], sis: 0xe4eefb, cim: 0xf1f5fc, yol: "#aab6c6", kaldirim: ["#eef3fb", "#e2eaf6"], isik: 0xfff4e0,
     sira: () => [dagEvi, cam, cam, teleferik, cam, dagEvi, cam, teleferik, cam, reklam], yakin: () => [cam, lamba] },
@@ -463,12 +463,14 @@ const HARITALAR = {
     sira: () => [selale, kizilcam, kayalik, selale, kizilcam, kayalik, selale, dagEvi, kizilcam, reklam], yakin: () => [kizilcam, lamba] },
   soganli: { kisa: "Soğanlı Vadisi", ad: "Soğanlı Koşusu", gok: ["#4476b8", "#e9c7a0", "#fbe6bd"], sis: 0xf1dab4, cim: 0xa89a5a, yol: "#9c7f60", kaldirim: ["#c7a47e", "#b8946f"], isik: 0xffd9a0,
     sira: () => [kayaKilise, periBacasi, kavak, kayaKilise, bag, periBacasi, kayaKilise, kavak, balonSus, reklam], yakin: () => [kavak, lamba] },
-  kapadokya: { kisa: "Kapadokya", ad: "Kapadokya Koşusu", gok: ["#3b5fa8", "#f3a683", "#ffe2b0"], sis: 0xf6d2ae, cim: 0xcf9f72, yol: "#a8815f", kaldirim: ["#dcb48c", "#cfa47c"], isik: 0xffc890,
+  kapadokya: { gunBatimi: true, kisa: "Kapadokya", ad: "Kapadokya Koşusu", gok: ["#3b5fa8", "#f3a683", "#ffe2b0"], sis: 0xf6d2ae, cim: 0xcf9f72, yol: "#a8815f", kaldirim: ["#dcb48c", "#cfa47c"], isik: 0xffc890,
     sira: () => [periBacasi, balonSus, periBacasi, periBacasi, balonSus, periBacasi, konak, periBacasi, balonSus, reklam], yakin: () => [kavak, lamba] },
   sazlik: { kisa: "Sultan Sazlığı", ad: "Sultan Sazlığı Koşusu", gok: ["#4a8fd0", "#bfe3ea", "#f3f0d2"], sis: 0xd8e8dc, cim: 0x3f8fa8, yol: "#9a7a52", kaldirim: ["#a98a5e", "#947650"], isik: 0xfff0cc, dagYok: false,
     sira: () => [saz, flamingo, saz, kayik, saz, flamingo, saz, saz, kayik, reklam], yakin: () => [saz, lamba] },
   istanbul: { kisa: "İstanbul", ad: "İstanbul Koşusu", gok: ["#3564b0", "#b9cdf0", "#ffd1b3"], sis: 0xd9d3e6, cim: 0x1f6f9e, yol: "#6f6a72", kaldirim: ["#d8cfc4", "#b9aea3"], isik: 0xffd9b0, dagYok: true,
     sira: () => [yali, cami, yali, galata, yali, cami, yali, kayik, yali, reklam], yakin: () => [agac, lamba] },
+  rota: { kisa: "Gün Batımı Rotası (Jet)", ad: "Gün Batımı Rotası", gok: ["#1b2a5c", "#d96a62", "#ffc476"], sis: 0xc47866, cim: 0x2f3a28, yol: "#6a5a56", kaldirim: ["#7a6a60", "#6a5a52"], isik: 0xffa860, dagYok: true, rota: true, gunBatimi: true,
+    sira: () => [], yakin: () => [] },
   fetih: { kisa: "1453 Fetih", ad: "1453: Gemiler Karadan", gok: ["#27365f", "#b97f6a", "#f3c58a"], sis: 0xbd9a86, cim: 0x3f3020, yol: "#4a3523", kaldirim: ["#4a3523", "#4a3523"], isik: 0xffc27a, dagYok: true, fetih: true,
     sira: () => [], yakin: () => [] },
   gece: { kisa: "Gece", ad: "Gece Koşusu", gok: ["#050a1f", "#121d45", "#37305f"], sis: 0x241f45, cim: 0x1d2b30, yol: "#4a4a5c", kaldirim: ["#55506a", "#474260"], isik: 0x9fb4ff, karanlik: true,
@@ -516,6 +518,7 @@ function haritaKur(ad) {
   suYap(false);
   haritaAd = ad; const h = HARITALAR[ad];
   manzara.forEach(m => scene.remove(m)); manzara = [];
+  rotaKur(h);
   scene.background = gokyuzu(...h.gok); scene.fog = new T.Fog(h.sis, 70, 200);
   gunes.color.set(h.isik);
   gunes.intensity = h.karanlik ? 1.1 : 2.4; yari.intensity = h.karanlik ? 1.2 : 1.9;
@@ -525,6 +528,7 @@ function haritaKur(ad) {
   zeminMat.kaldirim.map?.dispose(); zeminMat.kaldirim.map = karoDoku(...h.kaldirim); zeminMat.kaldirim.needsUpdate = true;
   fetihKur(!!h.fetih); karKur(false); ufuk.visible = !!h.fetih; minareler.visible = false;
   if (h.fetih) { scene.fog = new T.Fog(h.sis, 45, 230); gunes.intensity = 2; fetihDiz(); return; }
+  if (h.rota) { scene.fog = new T.Fog(h.sis, 70, 230); gunes.intensity = 2.8; rotaDiz(); return; }
   const sira = h.sira(), yakin = h.yakin();
   for (let i = 0; i < 16; i++) {
     const z = -i * 14 + 4;
@@ -533,6 +537,7 @@ function haritaKur(ad) {
     for (const x of [-5.3, 5.3]) kenaraKoy(yapi(yakin[i % 2]), x, z - 7);
   }
   zeminKabart(); atmosferDiz(ad);
+  yol.visible = true;
 }
 yol.traverse(o => o.frustumCulled = false);
 // vapurdayken yol suya döner
