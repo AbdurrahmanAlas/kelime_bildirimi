@@ -315,6 +315,15 @@ for (const [levels, langs] of [[['A1'], ['en', 'tr']], [['YDS', 'IELTS'], ['en',
     ok(ss.today === 1 && pz.puzzlesLeft(ss, false) === 2 && pz.puzzlesLeft(ss, true) === 99, 'günlük bulmaca hakkı');
   }
 
+  // ---- dini bilgi çarkı
+  {
+    const d = load(ROOT + '/src/dini.ts');
+    ok(d.DINI.length >= 230, `dini: soru sayısı (${d.DINI.length})`);
+    ok(d.DINI.every((r) => r[0] === r[1][0].toLocaleUpperCase('tr') && new Set([r[1], r[3], r[4]]).size === 3), 'dini: harf cevapla uyumlu, şıklar farklı');
+    const q = d.buildDini();
+    ok(q.length >= 20 && new Set(q.map((x) => x.letter)).size === q.length && q.every((x) => x.options[x.answer]), `dini: çark kuruluyor (${q.length})`);
+  }
+
   // ---- sınıf seviyeleri
   {
     const gr = load(ROOT + '/src/grades.ts'), qz = load(ROOT + '/src/quiz.ts'), en = load(ROOT + '/src/entitlement.ts'), wh = load(ROOT + '/src/wheel.ts');

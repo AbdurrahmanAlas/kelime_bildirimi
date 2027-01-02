@@ -20,9 +20,10 @@ import { Mistakes, loadMistakes } from './Mistakes';
 import { QUIZ_LEVELS, TASTE_SIZE, ROUND_SIZE, levelPool, loadQuiz, pickRound, updateWeak } from '../quiz';
 import { recordCards } from '../progress';
 import { AdBanner, ProNudge, afterGame, noteGameDone } from '../ads';
-import { L, lz } from '../i18n';
+import { L, lz, uiLang } from '../i18n';
+import { DiniWheel } from './DiniWheel';
 
-export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle' | 'listen' | 'taboo';
+export type GameMode = 'wheel' | 'match' | 'quiz' | 'puzzle' | 'listen' | 'taboo' | 'dini';
 let nextMode: GameMode = 'wheel';
 /** Başka bir sekmeden belli bir oyunu açmak için: önce bunu çağır, sonra Öğren sekmesine geç. */
 export const openGame = (m: GameMode) => { nextMode = m; };
@@ -55,8 +56,9 @@ export function Learn(props: ScreenProps) {
       )}
       {!playing && (
         <View style={ds.modes}>
-          {MODES.map(([id, emoji, label]) => (
-            <Pressable key={id} onPress={() => { setPlaying(false); setMode(id); }} style={[ds.mode, mode === id && { backgroundColor: props.t.accent }]}>
+          {/* Dini Bilgi Çarkı yalnız Türkçe arayüzde görünür (sorular Türkçe). */}
+          {(uiLang() === 'tr' ? [...MODES, ['dini', '🕌', 'Dini Bilgi Çarkı'] as (typeof MODES)[number]] : MODES).map(([id, emoji, label]) => (
+            <Pressable key={id} onPress={() => { setPlaying(false); setMode(id); }} style={[ds.mode, id === 'dini' && { width: '100%' }, mode === id && { backgroundColor: props.t.accent }]}>
               <Text style={[ds.modeText, mode === id && { color: '#fff' }]} numberOfLines={1}>{emoji} {label}</Text>
             </Pressable>
           ))}
@@ -68,7 +70,7 @@ export function Learn(props: ScreenProps) {
           <Text style={ds.joinText}>{L('Tekrar et ›')}</Text>
         </Pressable>
       )}
-      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'taboo' ? <TabooGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : <PuzzleGame {...props} />}
+      {mode === 'wheel' ? <WheelGame {...props} onPlay={setPlaying} /> : mode === 'match' ? <MatchGame {...props} onPlay={setPlaying} /> : mode === 'listen' ? <ListenGame {...props} onPlay={setPlaying} /> : mode === 'taboo' ? <TabooGame {...props} onPlay={setPlaying} /> : mode === 'quiz' ? <Quiz {...props} /> : mode === 'dini' ? <DiniWheel {...props} onPlay={setPlaying} /> : <PuzzleGame {...props} />}
     </>
   );
 }
