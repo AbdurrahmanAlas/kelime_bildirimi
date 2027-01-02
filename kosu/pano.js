@@ -22,9 +22,8 @@ function panoCiz(p) {
     x.fillStyle = zemin; x.fillRect(0, 0, w, h);
     x.strokeStyle = yazi; x.lineWidth = 8; x.strokeRect(12, 12, w - 24, h - 24);
     x.fillStyle = yazi; x.textAlign = "center"; x.textBaseline = "middle";
-    x.font = "72px system-ui,sans-serif"; if (k[2]) x.fillText(k[2], w / 2, 76);
-    x.font = "bold 74px system-ui,sans-serif"; x.fillText(k[0], w / 2, k[2] ? 172 : 130, w - 50);
-    x.font = "44px system-ui,sans-serif"; x.fillText(k[1], w / 2, k[2] ? 250 : 230, w - 50);
+    x.font = "bold 128px system-ui,sans-serif"; x.fillText(k[0], w / 2, 100, w - 44);          // yoldan okunacak kadar iri
+    x.font = "bold 92px system-ui,sans-serif"; x.fillText(k[1], w / 2, 232, w - 44);
   }
   p.doku.needsUpdate = true;
 }
@@ -52,10 +51,10 @@ function panoDiz(ad) {
   panolar.length = 0;
   const h = HARITALAR[ad];
   if (h.rota || h.fetih) return;                    // uçuş rotası ve 1453'te pano olmaz
-  const uzak = h.londra ? 7.9 : 6.2;
+  const uzak = h.londra ? 8.2 : 6.5;
   for (let i = 0; i < 8; i++) {
     const yan = i % 2 ? 1 : -1, p = panoYap(i % 4 === 1);
-    p.g.scale.setScalar(1.25); p.g.position.set(yan * uzak, 0, -i * 28 - 12); p.g.rotation.y = -yan * .42; p.z = p.g.position.z;
+    p.g.scale.setScalar(1.6); p.g.position.set(yan * uzak, 0, -i * 28 - 12); p.g.rotation.y = -yan * .42; p.z = p.g.position.z;
     scene.add(p.g); manzara.push(p.g); panolar.push(p);
   }
 }

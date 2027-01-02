@@ -298,7 +298,7 @@ function yaziLevha(satirlar, w, h, zemin, renk) {
   x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = renk;
   const boy = c.height / satirlar.length;
   satirlar.forEach((s, i) => {
-    x.font = `bold ${Math.min(boy * .62, 130) | 0}px system-ui,sans-serif`;
+    x.font = `bold ${Math.min(boy * .78, 170) | 0}px system-ui,sans-serif`;
     x.fillText(s, c.width / 2, boy * (i + .5), c.width - 40);
   });
   const d = new T.CanvasTexture(c); d.colorSpace = T.SRGBColorSpace;
@@ -319,6 +319,13 @@ function kutuYap() {
 }
 function nesne(n, tur, x, yuk, z, veri) {
   n.position.set(x, yuk, z); n.userData.tur = tur; Object.assign(n.userData, veri); n.traverse(o => o.frustumCulled = false); scene.add(n); nesneler.push(n);
+}
+// kelime, yolun üstünden geçen büyük bir tak ile karşıdan okunur
+function yolUstuTabela(w) {
+  const g = new T.Group();
+  const levha = yaziLevha([`${w[2]} ${w[0]}`.trim(), w[1]], 6.8, 2.6, "#0f3d63", "#ffffff"); levha.position.y = 6; g.add(levha);
+  for (const x of [-3.7, 3.7]) silindir(g, .1, .12, 7.3, 0x8a9099, x, 3.65, 0, 8);
+  return g;
 }
 function kapiAc() {
   const q = soruHazirla(); O.kapi = q;
@@ -655,7 +662,8 @@ function guncelle(dt) {
     O.sKart = 5.5;
     const w = yeniKelime(), b = document.createElement("b"), s = document.createElement("span");
     b.textContent = `${w[2]} ${w[0]}`; s.textContent = w[1]; $("kart").replaceChildren(b, s); $("kart").hidden = false; soyle(w[0]);
-    nesne(yaziLevha([`${w[2]} ${w[0]}`, w[1]], 2.8, 1.7, "#0f3d63", "#ffffff"), "tabela", (rSoru() < .5 ? -1 : 1) * 4.6, 3, -60, {});
+    rSoru();                                  // yarışta rastgele sırası değişmesin
+    if (!(O.ucus > 0)) nesne(yolUstuTabela(w), "tabela", 0, 0, -70, {});
   }
   if (O.sKutu <= 0 && !O.kapi && O.sKapi > 0 && !bitiseYakin) {
     O.sKutu = 8 + rSoru() * 3;
