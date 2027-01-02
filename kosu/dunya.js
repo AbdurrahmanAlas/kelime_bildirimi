@@ -247,15 +247,32 @@ function lamba() {
   koni(g, .32, .28, demir, 0, 4.17, 0, 6);
   return g;
 }
-const evDokulari = ["#e8d3b9", "#c9775a", "#efe8da", "#9fb6c9", "#d9b36c"].map(renk => kaplama(doku(256, 256, x => {
-  x.fillStyle = renk; x.fillRect(0, 0, 256, 256);
-  for (let s = 0; s < 4; s++) for (let i = 0; i < 4; i++) {
-    const px = 12 + i * 62, py = 10 + s * 62;
-    x.fillStyle = "#f7f3ea"; x.fillRect(px, py, 46, 46);
-    x.fillStyle = Math.random() < .2 ? "#f2c56b" : "#3d5a74"; x.fillRect(px + 4, py + 4, 38, 38);
-    x.fillStyle = "#ffffff55"; x.beginPath(); x.moveTo(px + 4, py + 4); x.lineTo(px + 30, py + 4); x.lineTo(px + 4, py + 30); x.fill();
-    x.fillStyle = "#f7f3ea"; x.fillRect(px + 21, py + 4, 4, 38);
-    x.fillStyle = "#00000040"; x.fillRect(px - 3, py + 46, 52, 7);
+const DUKKANLAR = [["ECZANE", "#b3261e"], ["FIRIN", "#8a4b12"], ["KAYSERİ MANTISI", "#14532d"], ["KİTAPEVİ", "#1e3a8a"], ["ÇAY OCAĞI", "#7f1d1d"]];
+const evDokulari = ["#e8d3b9", "#c9775a", "#efe8da", "#9fb6c9", "#d9b36c"].map((renk, n) => kaplama(doku(512, 512, x => {
+  x.fillStyle = renk; x.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 2600; i++) { x.fillStyle = Math.random() < .5 ? "#ffffff18" : "#00000014"; x.fillRect(Math.random() * 512, Math.random() * 512, 3, 3); }   // sıva
+  for (let s = 0; s < 4; s++) {
+    x.fillStyle = "#00000022"; x.fillRect(0, s * 96 + 92, 512, 5);                                   // kat silmesi
+    for (let i = 0; i < 4; i++) {
+      const px = 24 + i * 124, py = 14 + s * 96;
+      x.fillStyle = "#f7f3ea"; x.fillRect(px, py, 82, 70);
+      x.fillStyle = Math.random() < .2 ? "#f2c56b" : "#3d5a74"; x.fillRect(px + 6, py + 6, 70, 58);
+      x.fillStyle = "#ffffff4d"; x.beginPath(); x.moveTo(px + 6, py + 6); x.lineTo(px + 52, py + 6); x.lineTo(px + 6, py + 52); x.fill();
+      x.fillStyle = "#f7f3ea"; x.fillRect(px + 38, py + 6, 5, 58);
+      if ((s + i + n) % 3 === 0) {                                                                   // balkon korkuluğu
+        x.fillStyle = "#3a3f46"; x.fillRect(px - 12, py + 48, 106, 5); x.fillRect(px - 12, py + 74, 106, 7);
+        for (let k = 0; k <= 8; k++) x.fillRect(px - 12 + k * 13, py + 50, 3, 26);
+      } else { x.fillStyle = "#00000040"; x.fillRect(px - 5, py + 70, 92, 9); }
+    }
+  }
+  const [ad, zemin] = DUKKANLAR[n];                                                                  // zemin kat dükkânı
+  x.fillStyle = zemin; x.fillRect(0, 392, 512, 42);
+  x.fillStyle = "#fff"; x.font = "bold 30px system-ui,sans-serif"; x.textAlign = "center"; x.textBaseline = "middle"; x.fillText(ad, 256, 414);
+  for (let i = 0; i < 12; i++) { x.fillStyle = i % 2 ? "#f4efe4" : zemin; x.fillRect(i * 43, 434, 43, 16); }   // tente
+  for (const px of [16, 190, 364]) {
+    x.fillStyle = "#2a2f36"; x.fillRect(px, 450, 132, 62); x.fillStyle = "#8fd0e8"; x.fillRect(px + 6, 456, 120, 56);
+    for (let k = 0; k < 6; k++) { x.fillStyle = `hsl(${k * 55 + n * 40} 60% 55%)`; x.fillRect(px + 12 + k * 19, 486, 13, 20); }
+    x.fillStyle = "#ffffff55"; x.fillRect(px + 16, 456, 14, 56);
   }
 })));
 let evNo = 0;
@@ -264,6 +281,11 @@ function apartman() {
   kutu(g, 6, h, 4, evDokulari[n % 5], 0, h / 2, 0);
   kutu(g, 6.3, .25, 4.3, 0x8d4a36, 0, h + .12, 0);
   kutu(g, 1, .8, 1, 0x9aa0a6, 1.6, h + .6, 0);
+  for (const [bx, kat] of [[-1.5, .42], [1.5, .62], [-1.5, .82]]) {                       // çıkma balkonlar
+    kutu(g, 1.7, .1, .7, 0xcfc8ba, bx, h * kat, 2.3); kutu(g, 1.7, .06, .05, 0x3a3f46, bx, h * kat + .55, 2.62);
+    for (let k = -.8; k <= .81; k += .4) kutu(g, .04, .5, .04, 0x3a3f46, bx + k, h * kat + .3, 2.62);
+  }
+  kutu(g, 5.6, .08, .9, DUKKANLAR[n % 5][1], 0, h * .17, 2.4).rotation.x = .25;             // dükkân tentesi
   return g;
 }
 function reklam() {
@@ -467,7 +489,7 @@ const HARITALAR = {
     sira: () => [periBacasi, balonSus, periBacasi, periBacasi, balonSus, periBacasi, konak, periBacasi, balonSus, reklam], yakin: () => [kavak, lamba] },
   sazlik: { kisa: "Sultan Sazlığı", ad: "Sultan Sazlığı Koşusu", gok: ["#4a8fd0", "#bfe3ea", "#f3f0d2"], sis: 0xd8e8dc, cim: 0x3f8fa8, yol: "#9a7a52", kaldirim: ["#a98a5e", "#947650"], isik: 0xfff0cc, dagYok: false,
     sira: () => [saz, flamingo, saz, kayik, saz, flamingo, saz, saz, kayik, reklam], yakin: () => [saz, lamba] },
-  istanbul: { kisa: "İstanbul", ad: "İstanbul Koşusu", gok: ["#3564b0", "#b9cdf0", "#ffd1b3"], sis: 0xd9d3e6, cim: 0x1f6f9e, yol: "#6f6a72", kaldirim: ["#d8cfc4", "#b9aea3"], isik: 0xffd9b0, dagYok: true,
+  istanbul: { sahil: true, kisa: "İstanbul", ad: "İstanbul Koşusu", gok: ["#3564b0", "#b9cdf0", "#ffd1b3"], sis: 0xd9d3e6, cim: 0x1f6f9e, yol: "#6f6a72", kaldirim: ["#d8cfc4", "#b9aea3"], isik: 0xffd9b0, dagYok: true,
     sira: () => [yali, cami, yali, galata, yali, cami, yali, kayik, yali, reklam], yakin: () => [agac, lamba] },
   rota: { kisa: "Gün Batımı Rotası (Jet)", ad: "Gün Batımı Rotası", gok: ["#1b2a5c", "#d96a62", "#ffc476"], sis: 0xc47866, cim: 0x2f3a28, yol: "#6a5a56", kaldirim: ["#7a6a60", "#6a5a52"], isik: 0xffa860, dagYok: true, rota: true, gunBatimi: true,
     sira: () => [], yakin: () => [] },
@@ -553,7 +575,8 @@ function haritaInsa(ad) {
   for (let i = 0; i < 16; i++) {
     const z = -i * 14 + 4;
     kenaraKoy(yapi(sira[i % 10]), -10.5, z);
-    kenaraKoy(yapi(sira[(i + 3) % 10]), 10.5, z - 3);
+    if (h.sahil) kenaraKoy(yapi(korkuluk), 7.4, z - 3);       // sağ taraf deniz
+    else kenaraKoy(yapi(sira[(i + 3) % 10]), 10.5, z - 3);
     for (const x of [-5.3, 5.3]) kenaraKoy(yapi(yakin[i % 2]), x, z - 7);
   }
   zeminKabart(); atmosferDiz(ad);

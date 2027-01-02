@@ -40,8 +40,10 @@ function insanYap(k) {
   const tepe = (r, renk, y = .045, z = .025) => parca(bas, geo(`tepe${r}`, () => new T.SphereGeometry(r, 24, 16, 0, Math.PI * 2, 0, Math.PI * .5)), renk, 0, y, z);
   const ense = (r, renk, y, z) => kure(bas, r, renk, 0, y, z);
   if (k.tip === "kisa") { tepe(.252, sac).rotation.x = .25; ense(.19, sac, .02, .09); for (let i = 0; i < 7; i++) kure(bas, .07, sac, -.15 + i * .05, .24 - Math.abs(i - 3) * .018, -.09); }
-  if (k.tip === "uzun") { tepe(.265, sac).rotation.x = .2; kapsul(bas, .2, .3, sac, 0, -.14, .13).scale.set(1.15, 1, .6); }
-  if (k.tip === "atkuyrugu") { tepe(.258, sac).rotation.x = .3; kure(bas, .08, aksan, 0, .08, .25); kapsul(bas, .085, .36, sac, 0, -.16, .34).rotation.x = -.35; }
+  const ucusan = [];
+  const salkim = (ana, y, z) => { const p = new T.Group(); p.position.set(0, y, z); ana.add(p); ucusan.push(p); return p; };
+  if (k.tip === "uzun") { tepe(.265, sac).rotation.x = .2; kapsul(salkim(bas, .02, .13), .2, .3, sac, 0, -.16, 0).scale.set(1.15, 1, .6); }
+  if (k.tip === "atkuyrugu") { tepe(.258, sac).rotation.x = .3; kure(bas, .08, aksan, 0, .08, .25); kapsul(salkim(bas, .08, .26), .085, .36, sac, 0, -.24, .08).rotation.x = -.35; }
   if (k.tip === "esarp") { tepe(.272, sac, .03, .03).rotation.x = .22; ense(.235, sac, -.04, .08); parca(bas, geo("esarpUc", () => new T.ConeGeometry(.3, .5, 20)), sac, 0, -.33, .08).scale.z = .6; }
   if (k.tip === "kasket") { ense(.2, sac, 0, .08); tepe(.262, aksan, .08, .01); kutu(bas, .28, .035, .2, aksan, 0, .09, -.29); }
   if (k.tip === "dayi") { ense(.215, sac, -.03, .075); tepe(.255, aksan, .11, .02); kutu(bas, .3, .045, .17, aksan, 0, .115, -.26); kapsul(bas, .032, .11, sac, 0, -.09, -.228).rotation.z = Math.PI / 2; }
@@ -73,7 +75,11 @@ function insanYap(k) {
   };
   const bacaklar = [-.15, .15].map(x => uzuv(x, 1.01, .14, .1, .075, .46, .42, alt, alt, true));
   const kollar = [-.39, .39].map(x => uzuv(x, 1.69, .095, .076, .056, .38, .34, ust, ust, false));
-  return { govde, bacaklar, kollar };
+  if (!k.polis) {                                                      // rüzgârda uçuşan atkı
+    const atki = salkim(govde, 1.84, .15);
+    kutu(atki, .11, .34, .025, aksan, .1, -.17, .04); kutu(atki, .09, .22, .025, aksan, -.03, -.11, .06);
+  }
+  return { govde, bacaklar, kollar, ucusan };
 }
 
 // ---- araçlar: kaç doğru kelimeyle açıldığı "gerek" alanında
@@ -136,7 +142,7 @@ const arabaBoyasi = renk => boyaliMat[renk] ||= new T.MeshPhysicalMaterial({ col
 let camMat;
 function arabaYap(tur, renk) {
   const g = new T.Group(), tekerler = [], govdeMat = arabaBoyasi(renk);
-  camMat ||= new T.MeshPhysicalMaterial({ color: 0x0b1622, roughness: .04, metalness: .7, clearcoat: 1, envMapIntensity: 1.6 });
+  camMat ||= new T.MeshPhysicalMaterial({ color: 0x14283c, roughness: .04, metalness: .7, clearcoat: 1, envMapIntensity: 1.6, transparent: true, opacity: .55 });
   const P = {
     sehir: { r: .34, on: -1.55, arka: 1.5, ust: [V(1.5, .78), V(1.25, .98), V(.6, 1.0), V(-.6, .96), V(-1.25, .84), V(-1.55, .62)], cam: [V(-.85, .92), V(-.35, 1.45), V(.35, 1.55), V(.95, 1.45), V(1.32, .95)], tavan: [1.53, .25], k: 0 },
     spor: { r: .36, on: -1.75, arka: 1.62, ust: [V(1.62, .82), V(1.2, .94), V(.3, .84), V(-.7, .8), V(-1.4, .66), V(-1.75, .46)], cam: [V(-.65, .78), V(-.05, 1.19), V(.35, 1.27), V(.75, 1.18), V(1.25, .86)], tavan: [1.25, .3], k: 1 },
@@ -150,6 +156,12 @@ function arabaYap(tur, renk) {
     s.splineThru(P.ust);
   }, 1.82, .09, .5, govdeMat);
   kaporta(g, "cam-" + tur, s => { s.moveTo(P.cam[0].x, P.cam[0].y); s.splineThru(P.cam.slice(1)); }, 1.5, .34, .8, camMat);
+  // iç mekân: koltuklar, torpido, direksiyon ve sürücü
+  const dosemeY = P.cam[0].y;
+  for (const x of [-.36, .36]) { kutu(g, .42, .5, .14, 0x2b2320, x, dosemeY + .08, .62); kutu(g, .42, .1, .42, 0x2b2320, x, dosemeY - .1, .4); }
+  kutu(g, 1.3, .12, .24, 0x15171a, 0, dosemeY + .02, P.cam[0].x + .3);
+  parca(g, geo("direksiyon", () => new T.TorusGeometry(.15, .025, 8, 20)), siyah(), -.36, dosemeY + .1, P.cam[0].x + .5).rotation.x = -.35;
+  kure(g, .13, 0xd7a07a, -.36, dosemeY + .28, .45); kapsul(g, .13, .16, 0x2f5d8a, -.36, dosemeY + .06, .48);
   // tavan paneli ve direkler
   kapsul(g, .045, P.tavan[1] * 2.2, govdeMat, -.4, P.tavan[0], .36).rotation.x = Math.PI / 2;
   kapsul(g, .045, P.tavan[1] * 2.2, govdeMat, .4, P.tavan[0], .36).rotation.x = Math.PI / 2;
@@ -360,9 +372,10 @@ function surucuYap(karakterId, aracId, renk, kiyafet) {
   if (durus === "sele") insan.govde.position.set(0, .12, .22);
   if (durus === "binek") insan.govde.position.set(0, aracId === "esek" ? .34 : .5, .12);
   return {
-    kok, insan,
+    kok, insan, arac,
     canlandir(adim, havada) {
-      const s = Math.sin(adim);
+      const s = Math.sin(adim), ruzgar = kok.userData.ruzgar ?? .3, an = performance.now() / 90;
+      insan.ucusan.forEach((u, i) => { u.rotation.x = -ruzgar * (i ? 1.15 : .5) + Math.sin(an + i * 2) * .18 * (.3 + ruzgar); u.rotation.z = Math.sin(an * .7 + i) * .1 * ruzgar; });
       if (arac) arac.tekerler.forEach(t => t.rotation.x = -adim * .9);
       arac?.pervaneler?.forEach(p => p.rotation.z = performance.now() / 25);
       arac?.rotor?.forEach((p, i) => p.rotation[i ? "x" : "y"] = performance.now() / 30);
