@@ -123,8 +123,9 @@ const islakMat = new T.ShaderMaterial({
 const islak = new T.Mesh(new T.PlaneGeometry(13, 130, 1, 60).rotateX(-Math.PI / 2), islakMat);
 islak.position.set(0, .03, -52); islak.visible = false; islak.frustumCulled = false; scene.add(islak);
 let aynaAcik = true;
+let aynaKare = 0;
 function aynaCiz() {
-  if (!islak.visible) return;
+  if (!islak.visible || (kayit.grafik !== "guzel" && aynaKare++ % 2)) return;   // akıcı modda iki karede bir
   aynaKamera.position.set(camera.position.x, -camera.position.y, camera.position.z);
   const yon = camera.getWorldDirection(new T.Vector3()); yon.y = -yon.y;
   aynaKamera.up.set(0, -1, 0); aynaKamera.lookAt(yon.add(aynaKamera.position));
@@ -181,7 +182,7 @@ function havaUygula(ad) {
   const h = HARITALAR[ad];
   zeminMat.kaldirim.color.set(0xffffff);
   if (h.londra || h.rota || h.fetih) return;
-  if (KUSLU.includes(ad)) guvercinDiz(14);
+  if (KUSLU.includes(ad)) guvercinDiz(8);
   const hava = HAVA === "oto" ? OTO_HAVA[ad] : HAVA;
   if (!hava) return;
   if (gunesDisk && (hava === "yagmur" || hava === "kar")) gunesDisk.visible = false;
@@ -226,7 +227,7 @@ function londraDiz() {
   for (const k of [-1, 1]) serit3(londraKok, 2.9, .02, 260, 0x3b3d45, k * 5.6, .022, -110);
   for (let i = 0; i < 3; i++) { const b = ekle(hazirla(otobusLondra), i % 2 ? 5.6 : -5.6, -30 - i * 62); otobusler.push(b); }
   // yaya kalabalığı
-  for (let i = 0; i < 10; i++) {
+  for (let i = 0; i < (kayit.grafik === "guzel" ? 10 : 5); i++) {
     const s = surucuYap(KARAKTERLER[i % 6].id, "yaya", 0, i % 3 ? RENKLER[(i + 2) % RENKLER.length] : 0x2b2f3a);
     s.kok.traverse(m => { m.castShadow = false; m.frustumCulled = false; }); sikistir(s.kok);
     s.kok.position.set((i % 2 ? 1 : -1) * (8.1 + i % 3 * .55), 0, -6 - i * 17); s.kok.rotation.y = i % 4 < 2 ? Math.PI : 0;

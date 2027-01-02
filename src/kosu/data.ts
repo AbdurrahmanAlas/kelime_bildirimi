@@ -5,7 +5,7 @@ import { isFreeWord } from '../entitlement';
 
 export const RUN_GAME = 'run';
 export const RACE_SECS = 90;
-const SAMPLE = 120; // her seviyeden oyuna giden kelime sayısı
+const SAMPLE = 400; // her seviyeden oyuna giden kelime sayısı
 const CEFR: PLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'YDS', 'IELTS'];
 
 /** [öğrenilen dildeki kelime, ana dildeki karşılığı, emoji, İngilizcesi (takip anahtarı)] */

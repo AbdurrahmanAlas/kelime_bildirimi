@@ -499,15 +499,29 @@ for (const x of [-60, 60]) serit3(yol, 100, .2, 300, zeminMat.cim, x, -.3, -120)
 const seritBoyasi = [
   ...[-3.9, 3.9].map(x => serit3(yol, .3, .24, 260, 0xe9e1cf, x, .02, -110)),
   ...[-SERIT / 2, SERIT / 2].map(k => serit3(yol, .07, .02, 260, 0xf4efe2, k, .012, -110))];
-const cizgiler = [];
-for (let i = 0; i < 40; i++) for (const s of [-1, 0, 1]) cizgiler.push(kutu(yol, .5, .02, .18, 0xd8d0bf, s * SERIT, .008, -i * 4.5));
+const cizgiler = [(() => {
+  const parcalar = [];
+  for (let i = 0; i < 40; i++) for (const s of [-1, 0, 1]) parcalar.push(new T.BoxGeometry(.5, .02, .18).toNonIndexed().translate(s * SERIT, .008, -i * 4.5));
+  const g = new T.BufferGeometry();
+  for (const [ad, n] of [["position", 3], ["normal", 3], ["uv", 2]]) {
+    const d = new Float32Array(parcalar.reduce((t, p) => t + p.attributes[ad].count * n, 0));
+    let i = 0; for (const p of parcalar) { d.set(p.attributes[ad].array, i); i += p.attributes[ad].array.length; }
+    g.setAttribute(ad, new T.BufferAttribute(d, n));
+  }
+  const m = new T.Mesh(g, mat(0xd8d0bf)); m.receiveShadow = true; yol.add(m); return m;
+})()];
 
-const DONGU = 224, hazir = new Map();
+const DONGU = 224, hazir = new Map(), cesitler = new Map();
 let manzara = [], haritaAd = "";
 function yapi(yap) {
-  if ([apartman, konak, yali, periBacasi, balonSus, kayalik, kayaKilise].includes(yap)) return birlestir(yap());
+  if ([apartman, konak, yali, periBacasi, balonSus, kayalik, kayaKilise, cadir].includes(yap)) {
+    const L = cesitler.get(yap) || cesitler.set(yap, []).get(yap);
+    if (L.length < 3) L.push(birlestir(yap()));
+    const kopya = L[Math.random() * L.length | 0].clone(); yap.canli?.(kopya); return kopya;
+  }
   // "canli" parçalar (alev, kumaş, sis) birleştirilmez, sonradan eklenir
-  const g = [cadir].includes(yap) ? birlestir(yap()) : (hazir.has(yap) || hazir.set(yap, birlestir(yap())), hazir.get(yap).clone());
+  if (!hazir.has(yap)) hazir.set(yap, birlestir(yap()));
+  const g = hazir.get(yap).clone();
   yap.canli?.(g); return g;
 }
 function kenaraKoy(g, x, z) {
@@ -517,12 +531,12 @@ function kenaraKoy(g, x, z) {
 }
 function haritaKur(ad) {
   if (ad === haritaAd) return;
-  haritaInsa(ad); havaUygula(ad);
+  haritaInsa(ad); panoDiz(ad); havaUygula(ad); manzaraBirlestir();
 }
 function haritaInsa(ad) {
   suYap(false);
   haritaAd = ad; const h = HARITALAR[ad];
-  manzara.forEach(m => scene.remove(m)); manzara = [];
+  manzara.forEach(m => { scene.remove(m); if (m.userData.birlesik) m.traverse(o => o.geometry?.dispose()); }); manzara = [];
   rotaKur(h); londraKur(!!h.londra);
   scene.background = gokyuzu(...h.gok); scene.fog = new T.Fog(h.sis, 70, 200);
   gunes.color.set(h.isik);

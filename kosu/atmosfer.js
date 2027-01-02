@@ -94,7 +94,7 @@ function atmosferDiz(ad) {
     }
   }
   // kaldırımda yürüyen insanlar
-  for (let i = 0; i < a.insan; i++) {
+  for (let i = 0; i < (kayit.grafik === "guzel" ? a.insan : Math.ceil(a.insan / 2)); i++) {
     const k = KARAKTERLER[(i * 5 + 1) % 6];
     const s = surucuYap(k.id, "yaya", 0, i % 2 ? RENKLER[i % RENKLER.length] : null);
     s.kok.traverse(o => { o.castShadow = false; o.frustumCulled = false; }); sikistir(s.kok);
@@ -138,15 +138,14 @@ function atmosferCanlandir(ms, dt, bitisKonumu) {
   }
 }
 
-// yavaş telefonda otomatik hafifletme: önce çözünürlük, sonra gölge
+// yavaş telefonda otomatik hafifletme: önce yansıma ve çözünürlük, sonra daha da düşük çözünürlük
 let kareSay = 0, kareSure = 0, kalite = 2;
 function kaliteAyarla(dt) {
   if (!kalite || document.hidden) return;
-  kareSure += dt; if (++kareSay < 90) return;
-  if (kareSure / kareSay > .036) {
+  kareSure += dt; if (++kareSay < 60) return;
+  if (kareSure / kareSay > .028) {                   // saniyede 36 karenin altı
     kalite--;
-    if (kalite === 1) { renderer.setPixelRatio(1); boyutla(); aynaAcik = islak.visible = false; }
-    else { renderer.shadowMap.enabled = false; scene.traverse(o => { if (o.material) [].concat(o.material).forEach(m => m.needsUpdate = true); }); }
+    renderer.setPixelRatio(kalite ? 1 : .8); boyutla(); aynaAcik = islak.visible = false;
   }
   kareSay = kareSure = 0;
 }
