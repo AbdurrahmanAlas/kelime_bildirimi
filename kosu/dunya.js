@@ -8,6 +8,7 @@ const VIRAJ = { value: new T.Vector2(0, 0) };
 T.ShaderChunk.common += "\nuniform vec2 uViraj;\n";
 T.ShaderChunk.project_vertex = T.ShaderChunk.project_vertex.replace("gl_Position = projectionMatrix * mvPosition;",
   "if (projectionMatrix[2][3] == -1.0) { float uz = clamp(-mvPosition.z - 8.0, 0.0, 125.0); mvPosition.x += uViraj.x * uz * uz; mvPosition.y += uViraj.y * uz * uz; }\ngl_Position = projectionMatrix * mvPosition;");
+T.ShaderChunk.colorspace_fragment += "\n#ifdef TONE_MAPPING\n gl_FragColor.rgb = clamp(mix(vec3(dot(gl_FragColor.rgb, vec3(0.299, 0.587, 0.114))), gl_FragColor.rgb, 1.22), 0.0, 1.0);\n#endif\n";
 T.Material.prototype.onBeforeCompile = s => { s.uniforms.uViraj = VIRAJ; };
 
 const renderer = new T.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
@@ -34,7 +35,7 @@ function doku(w, h, ciz, rx = 1, ry = 1) {
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = T.PCFSoftShadowMap;
 renderer.toneMapping = T.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.15;
+renderer.toneMappingExposure = 1.22;
 // boya, cam ve krom yansısın diye küçük bir "stüdyo gökyüzü" ortam haritası
 {
   const ortam = new T.Scene(), pmrem = new T.PMREMGenerator(renderer);

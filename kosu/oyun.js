@@ -248,6 +248,7 @@ function cevapla(w, dogru) {
   O.sorulan.set(w, dogru);
   gonder({ t: "answer", en: w[3], ok: dogru });
   soyle(w[0]);
+  canliSevinc(dogru);
   if (!dogru) { O.seri = 0; tekrar.push(w); bip(160, .35); return; }
   tekrar = tekrar.filter(x => x !== w);
   turboDoldur(34);
@@ -901,6 +902,7 @@ renderer.setAnimationLoop(t => {
   londraCanlandir(t, dt, hiz, kosuyor);
   panoCanlandir();
   gercekCanlandir(t, dt);
+  canliCanlandir(t, dt);
   miniHarita(durum === "kosu" && !(O.ucus > 0));
   yansimaCiz();
   if (islak.visible) { VIRAJ.value.y = 0; if (haritaAd === "londra") VIRAJ.value.x = 0; aynaCiz(); }

@@ -5,7 +5,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const oku = (f) => fs.readFileSync(path.join(__dirname, f), 'utf8');
 const sablon = oku('sablon.html');
-const kodlar = ['dunya.js', 'karakter.js', 'fetih.js', 'atmosfer.js', 'rota.js', 'at.js', 'londra.js', 'pano.js', 'gercek.js', 'oyun.js'].map((f) => `<script>\n${oku(f)}\n</script>`).join('\n');
+const kodlar = ['dunya.js', 'karakter.js', 'fetih.js', 'atmosfer.js', 'rota.js', 'at.js', 'londra.js', 'pano.js', 'gercek.js', 'canli.js', 'oyun.js'].map((f) => `<script>\n${oku(f)}\n</script>`).join('\n');
 const three = fs.readFileSync(path.join(root, 'node_modules/three/build/three.min.js'), 'utf8').replace(/<\/script/gi, '<\\/script');
 // serbest lisanslı fotoğraflar (kosu/foto) panolara gömülür
 const fotoListe = path.join(__dirname, 'foto/liste.json');
